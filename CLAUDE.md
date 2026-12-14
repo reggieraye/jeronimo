@@ -15,7 +15,9 @@ Jeronimo is a local desktop language-learning app. Reggie Raye directs; Claude b
 - Less is more: close to one element per screen, easy wayfinding, never a black background.
 - The files in `docs/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
 - Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates (German crimson-brown, Russian slightly undersaturated Prussian blue, Spanish orange-leaning red); a complementary color appears only where contrast is needed.
-- Serif type with a strict hierarchy: each size and weight means one kind of text. Labels and table headings carry weight, like mid-twentieth-century language textbooks. Italics only where strictly necessary.
+- Type follows a strict hierarchy: each size and weight means one kind of text. Labels and table headings carry weight, like mid-twentieth-century language textbooks. Italics only where strictly necessary.
+- Typeface: Source Serif 4 is the working choice for all text and is not final. IBM Plex Sans stays a live alternative for glosses, the rail and other small text if the serif disappoints there. Reggie decides by eye from the font specimen page.
+- Spanish ink is `#C6361C` for now.
 - No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores stay off the landing page.
 - Artwork is human-made and public domain, approved by Reggie one image at a time, each with a two-line caption (what it is; the book or collection).
 

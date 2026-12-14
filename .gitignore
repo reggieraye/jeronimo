@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+*.log
+.DS_Store
+
+# Learner data and service keys never enter the repository.
+*.sqlite
+*.sqlite-*
+keys.bin
+.env
+.env.*

@@ -1,0 +1,22 @@
+{
+  "code": "de",
+  "name": "German",
+  "status": "active",
+  "script": "Latin",
+  "explanationLanguage": "en",
+  "license": "CC BY-SA 4.0",
+  "palette": {
+    "ink": "#7D1D22",
+    "paper": "#F3E9E5",
+    "rule": "#DCCAC4",
+    "tint": "#E9D9D3",
+    "track": "#D9B4B0",
+    "text": "#2B1B19",
+    "muted": "#6A524D",
+    "onInk": "#FBF3F0",
+    "contrast": "#2F5D4E"
+  },
+  "tile": { "art": "friedrich-watzmann", "focus": [50, 22] },
+  "dictionary": { "name": "WordReference", "urlTemplate": "https://www.wordreference.com/deen/{word}" },
+  "sections": ["sections/nouns-and-gender.json"]
+}

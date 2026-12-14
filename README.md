@@ -2,12 +2,34 @@
 
 A local desktop app for learning languages to conversational fluency, named after St Jerome.
 
-Originated by Reggie Raye. Source available for noncommercial use under the PolyForm Noncommercial License 1.0.0.
+Originated by Reggie Raye. Source available for noncommercial use under the PolyForm Noncommercial License 1.0.0 (see `LICENSE` and `NOTICE`). Language packs under `packs/` carry their own share-alike license.
 
-This repository is at the start of its build. See `docs/brief.md` for what is being built and `CLAUDE.md` for the standing rules.
+See `docs/brief.md` for what is being built, `docs/spec.md` for the detail, and `CLAUDE.md` for the standing rules.
 
-## Before the first session
+## Running it
 
-1. Export the spec from the Claude doc as Markdown and save it as `docs/spec.md`.
-2. Open this folder in VS Code and start Claude Code.
-3. First instruction: "Read CLAUDE.md and docs/brief.md, then begin phase 1."
+Node 22.12 or later is required.
+
+```
+npm install
+npm run dev
+```
+
+`npm test` runs the automated tests, which need no network and no service keys.
+
+## Where things are
+
+| Folder | Holds |
+| --- | --- |
+| `packs/` | One folder per language: plain files the app reads as they are |
+| `src/main/` | The desktop shell: pack loading, the local database, key storage |
+| `src/renderer/` | The interface |
+| `src/shared/` | Types and checks used by both |
+| `tests/` | Automated tests |
+| `docs/` | The brief, the spec and the early mockups |
+
+Your profile and progress are stored in your user data folder, outside this repository. Service keys are encrypted there by the operating system and are never exported, backed up or committed.
+
+## Status
+
+Phase 1 of 7: the shell, first-run setup, the landing page, one static German section, and a font specimen (Settings, then Font specimen).

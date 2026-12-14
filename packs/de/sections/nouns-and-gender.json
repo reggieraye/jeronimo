@@ -1,0 +1,231 @@
+{
+  "id": "nouns-and-gender",
+  "title": "Every noun has a gender",
+  "parts": [
+    {
+      "kind": "art",
+      "short": "Plate: Saint Jerome in his study",
+      "phrase": "Plate: Saint Jerome in his study, engraved by Dürer in 1514",
+      "pages": [{ "type": "art", "art": "duerer-saint-jerome" }]
+    },
+    {
+      "kind": "grammar",
+      "short": "Grammar: gender and the article",
+      "phrase": "Grammar: every German noun has one of three genders, shown by its article",
+      "pages": [
+        {
+          "type": "rule",
+          "heading": "Three genders",
+          "body": [
+            "Every German noun is masculine, feminine or neuter. The gender seldom follows from the meaning, so it is learned with the noun. Learn each noun with its article and its plural, as one item."
+          ],
+          "table": {
+            "columns": ["", "One", "Several"],
+            "rows": [
+              { "label": "Masculine", "cells": ["*der* Tisch", "*die* Tische"] },
+              { "label": "Feminine", "cells": ["*die* Lampe", "*die* Lampen"] },
+              { "label": "Neuter", "cells": ["*das* Buch", "*die* Bücher"] }
+            ]
+          }
+        },
+        {
+          "type": "rule",
+          "heading": "The indefinite article",
+          "body": [
+            "The word for a or an is ein before a masculine or neuter noun and eine before a feminine noun. In the plural there is no indefinite article: the noun stands alone."
+          ],
+          "table": {
+            "columns": ["", "The", "A, an", "Several"],
+            "rows": [
+              { "label": "Masculine", "cells": ["*der* Tisch", "*ein* Tisch", "Tische"] },
+              { "label": "Feminine", "cells": ["*die* Lampe", "*eine* Lampe", "Lampen"] },
+              { "label": "Neuter", "cells": ["*das* Buch", "*ein* Buch", "Bücher"] }
+            ]
+          }
+        },
+        {
+          "type": "rule",
+          "heading": "The nominative",
+          "body": [
+            "German marks the part a noun plays in the sentence by changing its article. The form a dictionary gives is the nominative. The subject of a sentence stands in the nominative, and so does a noun that follows the verb sein, to be."
+          ],
+          "examples": [
+            { "target": "*Der* Tisch ist alt.", "gloss": "The table is old." },
+            { "target": "Das ist *eine* Lampe.", "gloss": "That is a lamp." },
+            { "target": "*Die* Bücher sind neu.", "gloss": "The books are new." }
+          ]
+        },
+        {
+          "type": "rule",
+          "heading": "Plurals are learned, not derived",
+          "body": [
+            "German forms its plurals in several ways, and the noun does not announce which one it takes. Every plural takes the article die, whatever the gender of the noun."
+          ],
+          "table": {
+            "columns": ["Pattern", "One", "Several"],
+            "rows": [
+              { "label": "Adds e", "cells": ["*der* Tisch", "*die* Tische"] },
+              { "label": "Adds e, changes the vowel", "cells": ["*der* Stuhl", "*die* Stühle"] },
+              { "label": "Adds n or en", "cells": ["*die* Tür", "*die* Türen"] },
+              { "label": "Adds er, changes the vowel", "cells": ["*das* Buch", "*die* Bücher"] },
+              { "label": "No change", "cells": ["*das* Fenster", "*die* Fenster"] },
+              { "label": "Adds s", "cells": ["*das* Sofa", "*die* Sofas"] }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "instruction": "Write each noun with its article and its plural, from memory.",
+          "prompts": [
+            { "prompt": "table" },
+            { "prompt": "lamp" },
+            { "prompt": "book" },
+            { "prompt": "chair" },
+            { "prompt": "window" }
+          ]
+        },
+        {
+          "type": "exercise",
+          "instruction": "Translate into German.",
+          "prompts": [
+            { "prompt": "The lamp is new." },
+            { "prompt": "That is a chair." },
+            { "prompt": "The windows are old." }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "short": "Nouns: twelve things in a room",
+      "phrase": "New items: twelve things in a room, each with its article and its plural",
+      "pages": [
+        { "type": "item", "headword": "*der* Tisch, *die* Tische", "gloss": "table", "example": "Der Tisch ist groß.", "exampleGloss": "The table is big." },
+        { "type": "item", "headword": "*der* Stuhl, *die* Stühle", "gloss": "chair", "example": "Der Stuhl ist alt.", "exampleGloss": "The chair is old." },
+        { "type": "item", "headword": "*der* Schrank, *die* Schränke", "gloss": "cupboard, wardrobe", "example": "Der Schrank ist leer.", "exampleGloss": "The cupboard is empty." },
+        { "type": "item", "headword": "*der* Teppich, *die* Teppiche", "gloss": "carpet, rug", "example": "Der Teppich ist rot.", "exampleGloss": "The carpet is red." },
+        { "type": "item", "headword": "*die* Lampe, *die* Lampen", "gloss": "lamp", "example": "Die Lampe ist neu.", "exampleGloss": "The lamp is new." },
+        { "type": "item", "headword": "*die* Tür, *die* Türen", "gloss": "door", "example": "Die Tür ist offen.", "exampleGloss": "The door is open." },
+        { "type": "item", "headword": "*die* Uhr, *die* Uhren", "gloss": "clock, watch", "example": "Die Uhr ist alt.", "exampleGloss": "The clock is old." },
+        { "type": "item", "headword": "*die* Wand, *die* Wände", "gloss": "wall", "example": "Die Wand ist weiß.", "exampleGloss": "The wall is white." },
+        { "type": "item", "headword": "*das* Buch, *die* Bücher", "gloss": "book", "example": "Das Buch ist dick.", "exampleGloss": "The book is thick." },
+        { "type": "item", "headword": "*das* Fenster, *die* Fenster", "gloss": "window", "example": "Das Fenster ist klein.", "exampleGloss": "The window is small." },
+        { "type": "item", "headword": "*das* Bett, *die* Betten", "gloss": "bed", "example": "Das Bett ist weich.", "exampleGloss": "The bed is soft." },
+        { "type": "item", "headword": "*das* Bild, *die* Bilder", "gloss": "picture", "example": "Das Bild ist schön.", "exampleGloss": "The picture is beautiful." }
+      ]
+    },
+    {
+      "kind": "reading",
+      "short": "Reading: the seven young kids",
+      "phrase": "Reading: a short retelling of a Grimm tale, then a proverb to learn by heart",
+      "pages": [
+        {
+          "type": "reading",
+          "channel": "graded",
+          "title": "Der Wolf und die sieben Geißlein",
+          "paragraphs": [
+            "Das ist ein Haus. Das Haus ist klein. Hier sind eine Mutter und sieben Kinder. Die Mutter ist eine Ziege. Die Kinder sind sieben Geißlein.",
+            "Die Mutter ist nicht da. Wer ist an der Tür? Das ist der Wolf! Der Wolf ist groß und böse. Die Tür ist offen.",
+            "Wo sind die Geißlein? Hier ist der Tisch, hier ist das Bett, hier ist der Schrank. Und dort ist die Uhr. Die Uhr ist groß und alt.",
+            "Der Wolf ist satt und müde. Sechs Geißlein sind weg. Aber die Uhr ist nicht leer: Dort ist das jüngste Geißlein. Es ist klein, aber klug."
+          ],
+          "source": "Retold for this pack after the Brothers Grimm, Kinder- und Hausmärchen, 1812"
+        },
+        {
+          "type": "reading",
+          "channel": "authentic",
+          "title": "Eigener Herd ist Goldes wert.",
+          "paragraphs": [],
+          "translation": "A hearth of one's own is worth gold.",
+          "source": "German proverb"
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "short": "Listening: the tale read aloud",
+      "phrase": "Listening: the tale read aloud, then four sentences to write down",
+      "pages": [
+        {
+          "type": "listening",
+          "title": "Der Wolf und die sieben Geißlein",
+          "instruction": "Listen to the tale once without the text. Then write down the four sentences as they are read to you."
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "short": "Speaking: what is in the room",
+      "phrase": "Speaking: tell a visitor what is in your room and what each thing is like",
+      "pages": [
+        {
+          "type": "speaking",
+          "persona": "Anna",
+          "accent": "Standard German",
+          "scenario": "Anna is seeing your room for the first time and asks about what she sees. Name each thing with its article and say one thing about it."
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "short": "Debrief: the conversation, corrected",
+      "phrase": "Debrief: your conversation written out, with each error and its correction",
+      "pages": [
+        {
+          "type": "debrief",
+          "turns": [
+            { "speaker": "Anna", "text": "Was ist das?" },
+            {
+              "speaker": "You",
+              "text": "Das ist ein Lampe.",
+              "error": { "wrong": "ein Lampe", "correction": "Das ist eine Lampe.", "tag": "Grammar" }
+            },
+            { "speaker": "Anna", "text": "Und ist die Lampe neu?" },
+            {
+              "speaker": "You",
+              "text": "Ja, die Lampe ist neu. Der Buch ist alt.",
+              "error": { "wrong": "Der Buch", "correction": "Das Buch ist alt.", "tag": "Grammar" }
+            }
+          ],
+          "reviewItems": ["*die* Lampe, *die* Lampen", "*das* Buch, *die* Bücher"]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "short": "Test: nouns, articles and plurals",
+      "phrase": "Test: translation both ways, dictation and a short description of a room",
+      "pages": [
+        {
+          "type": "exercise",
+          "instruction": "Translate into German.",
+          "prompts": [
+            { "prompt": "The door is open." },
+            { "prompt": "That is a picture." },
+            { "prompt": "The chairs are new, but the table is old." }
+          ]
+        },
+        {
+          "type": "exercise",
+          "instruction": "Translate into English.",
+          "prompts": [
+            { "prompt": "Die Wände sind weiß.", "target": true },
+            { "prompt": "Hier ist ein Bett und dort ist ein Schrank.", "target": true },
+            { "prompt": "Die Uhr ist nicht neu.", "target": true }
+          ]
+        },
+        {
+          "type": "exercise",
+          "instruction": "Describe a room in five sentences. Use at least six nouns, each with its article.",
+          "prompts": [{ "prompt": "" }],
+          "long": true
+        },
+        {
+          "type": "fixlist",
+          "heading": "To fix",
+          "items": ["*die* Wand, *die* Wände", "*das* Bild, *die* Bilder", "eine before a feminine noun"]
+        }
+      ]
+    }
+  ]
+}

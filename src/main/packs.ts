@@ -1,0 +1,39 @@
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
+import { join, resolve, sep } from 'node:path';
+import type { ArtRecord, GlossEntry, LoadedPack, PackManifest, Section } from '../shared/types';
+
+// Reads language packs from disk. This file must not import Electron, so the
+// tests can load the same packs in plain Node.
+
+function readJson<T>(path: string): T {
+  return JSON.parse(readFileSync(path, 'utf8')) as T;
+}
+
+export function loadPack(dir: string): LoadedPack {
+  const manifest = readJson<PackManifest>(join(dir, 'pack.json'));
+  const artPath = join(dir, 'art', 'art.json');
+  const glossPath = join(dir, 'glosses.json');
+  return {
+    manifest,
+    art: existsSync(artPath) ? readJson<ArtRecord[]>(artPath) : [],
+    glosses: existsSync(glossPath) ? readJson<Record<string, GlossEntry>>(glossPath) : {},
+    sections: manifest.sections.map((file) => readJson<Section>(join(dir, file))),
+  };
+}
+
+/** Every folder under `root` that holds a pack.json is a language. */
+export function loadPacks(root: string): LoadedPack[] {
+  if (!existsSync(root)) return [];
+  return readdirSync(root)
+    .filter((name) => statSync(join(root, name)).isDirectory() && existsSync(join(root, name, 'pack.json')))
+    .sort()
+    .map((name) => loadPack(join(root, name)));
+}
+
+/** Resolves a file inside the packs folder, refusing any path that escapes it. */
+export function resolvePackFile(root: string, relative: string): string | null {
+  const base = resolve(root);
+  const target = resolve(base, relative);
+  if (target !== base && !target.startsWith(base + sep)) return null;
+  return existsSync(target) ? target : null;
+}
