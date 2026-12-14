@@ -1,0 +1,63 @@
+# Jeronimo build brief
+
+Consolidated on December 14, 2026. This is the short form of the spec; `docs/spec.md` holds the detail (learning sequence, data model, sourcing, costs).
+
+## What it is
+
+A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license; each user downloads it, supplies their own service keys, and pays their own usage. Named after St Jerome, the polyglot.
+
+- Users at launch: Reggie and Andrea, each with a separate private profile. No comparison between profiles.
+- Languages at launch: Spanish (polish, entering at an advanced stage), German (from zero), Russian (tile present, dormant).
+- Platforms: Mac first, then Windows.
+- Study pattern: about 60 minutes a day on breaks, one language per session; a 10-minute review-only maintenance session three days a week in term.
+- Service budget: about $25 a month per user, enforced by a spend meter.
+
+## Learning design
+
+- Items (sounds, script units, words, chunks, constructions) in a prerequisite graph, each tracked for recognition, cued production and spontaneous production.
+- Spaced review with FSRS. Parameters fitted to the learner carry across languages.
+- A section has eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test.
+- Hard grammar from the start: rules stated outright with full paradigm tables. Open-ended exercises and tests, graded by a language model against a rubric. Pass mark 85%.
+- Readings below intermediate: graded text for volume, plus short authentic canonical passages to gloss and learn by heart. Authentic text is the default from intermediate on.
+- Conversation is turn-based voice with an illustrated, lightly animated character. No correction during conversation; a debrief follows, and every error becomes a review item.
+- Spanish: Mexican model for speaking; listening about 80% Latin American, 20% Spain, origin labeled. German: one standard accent from several speakers; regional varieties unlock at intermediate.
+- Placement: vocabulary-size test, sentence repetition, a recorded 10-minute conversation.
+
+## Screens
+
+- First run: create a profile, add languages, set preferences, enter service keys, then the landing page.
+- Landing (ochre): the Jeronimo logotype; one tile per language with a band in the language's ink, its name centered, an excerpt of a landscape painting, and a progress bar along the bottom; a settings link at the top right; the page scrolls at four or more languages. Paintings chosen so far: Friedrich's Watzmann (German), Church's Cotopaxi (Spanish), Shishkin's Morning in a Pine Forest (Russian).
+- Settings: service keys, difficulty, data download, add or remove a language, backup location, spend meter.
+- Section screen: a left rail and one part. The rail holds, top to bottom: the logotype (links to landing); finished parts, each a link back; the current part in a full descriptive phrase, set off by color depth or weight and not by size; the next part; the section progress bar at the foot.
+- Backtracking: every finished part stays open, with a mark at each place an error was made. There is no separate notebook.
+- Hover on a word shows a gloss stored in the language pack (no service call, works offline). A click opens that word's WordReference page when online. Nothing of WordReference's is copied in.
+- Tile progress shows the highest level reached on the A1 to C1 scale, with a thinner line for current retention.
+
+## Look
+
+- A 1950s pamphlet crossed with a mid-1990s DK book. Elegant, harmonious, visually rich, never barren and never overstimulating.
+- The logotype is a quill-style cursive in an eighteenth-century document hand. The mockups use Pinyon Script as a stand-in; the final mark is still to be made.
+- Palette and type rules are in `CLAUDE.md`.
+- Gender is not color-coded: the largest study (283 learners, 2015) found color alone no better than the plain article.
+- No reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
+- Conversation characters come from public-domain books of national types and costume; an image model derives small per-section variants, generated once and cached. Candidate sources are tabled in the spec.
+
+## Not settled
+
+- The final logotype.
+- Which artwork heads each section, and which figure represents each language.
+- How prominent test results should be; decide after two weeks of real use.
+- Measured language-model cost per conversation minute and per graded answer.
+- Whether Bilibin's illustrations ship in the repository or are linked.
+
+## Build phases
+
+Each phase ends with something Reggie can open. He approves before the next begins.
+
+1. Shell and page. Repository, first-run setup, landing page, one static German section in the settled look, a font specimen page. Done when Reggie approves the look.
+2. Engine. Data model, scheduler, review session, maintenance session, export, backup. Done when a simulated 60 days of reviews gives the expected intervals and an export restores into a fresh install.
+3. Services. The four service interfaces, key entry, spend meter, cached audio, grading. Done when model grades agree with hand grades on at least 45 of 50 answers per language and the voices pass by ear.
+4. Conversation. Push-to-talk, character, debrief, errors marked on finished parts. Done when a 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost.
+5. Spanish pack. Placement and the first six advanced sections with artwork and picture plates.
+6. German pack. Sounds and the first twelve sections.
+7. Release. Installers (Mac, then Windows), a read-me, a guide to writing language packs, the Russian stub.
