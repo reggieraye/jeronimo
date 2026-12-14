@@ -4,13 +4,13 @@ Consolidated on December 14, 2026. This is the short form of the spec; `docs/spe
 
 ## What it is
 
-A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license; each user downloads it, supplies their own service keys, and pays their own usage. Named after St Jerome, the polyglot.
+A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license; each user downloads it, supplies their own service keys, and pays their own usage. Named after St Jerome, the influential polyglot.
 
-- Users at launch: Reggie and Andrea, each with a separate private profile. No comparison between profiles.
+- Users at launch: Reggie and hopefully his girlfriend, each with a separate private profile. No comparison between profiles.
 - Languages at launch: Spanish (polish, entering at an advanced stage), German (from zero), Russian (tile present, dormant).
 - Platforms: Mac first, then Windows.
 - Study pattern: about 60 minutes a day on breaks, one language per session; a 10-minute review-only maintenance session three days a week in term.
-- Service budget: about $25 a month per user, enforced by a spend meter.
+- Service budget: about $25 a month per user, monitored by a spend meter. 
 
 ## Learning design
 
@@ -35,7 +35,7 @@ A local desktop app for learning languages to conversational fluency. One engine
 
 ## Look
 
-- A 1950s pamphlet crossed with a mid-1990s DK book. Elegant, harmonious, visually rich, never barren and never overstimulating.
+- A 1950s pamphlet crossed with a mid-1990s DK book. Elegant, harmonious, never barren, never overstimulating.
 - The logotype is a quill-style cursive in an eighteenth-century document hand. The mockups use Pinyon Script as a stand-in; the final mark is still to be made.
 - Palette and type rules are in `CLAUDE.md`.
 - Gender is not color-coded: the largest study (283 learners, 2015) found color alone no better than the plain article.
