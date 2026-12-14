@@ -91,7 +91,7 @@ a {
   text-decoration: none;
 }
 
-/* TITLE. The name of a section or of a page outside a language. Once per page at most. */
+/* TITLE. The name of a section or of a page outside a language, in title case. Once per page at most. */
 .t-section-title {
   margin: 0;
   font-size: var(--size-title);
@@ -134,11 +134,11 @@ a {
   font-style: italic;
 }
 
-/* TEXT: INSTRUCTION. Tells the learner what to do, in the imperative. Text size, strong weight. */
+/* TEXT: INSTRUCTION. Tells the learner what to do. Set as explanation; the imperative marks it. */
 .t-instruction {
   margin: 0;
   font-size: var(--size-text);
-  font-weight: var(--weight-strong);
+  font-weight: var(--weight-plain);
   line-height: var(--line-text);
   max-width: 66ch;
 }
@@ -159,7 +159,15 @@ a {
   color: var(--muted);
 }
 
-/* SMALL: NOTE. Sources, captions, and remarks about the app itself. */
+/* TEXT: PROMPT. What an exercise asks about, in either language. The quiet color, under a full-color instruction. */
+.t-prompt {
+  margin: 0;
+  font-size: var(--size-text);
+  line-height: var(--line-text);
+  color: var(--muted);
+}
+
+/* SMALL: NOTE. Attributions (a source, a speaker, a caption) and remarks about the app itself. */
 .t-gloss {
   margin: 0;
   font-family: var(--font-gloss);
@@ -172,7 +180,7 @@ a {
   margin-top: 28px;
 }
 
-/* SMALL: LABEL. Names a column, a field, or a speaker. The sans, strong weight. */
+/* SMALL: LABEL. Names a column or a field. The sans, strong weight. */
 .t-label {
   margin: 0;
   font-family: var(--font-sans);
@@ -209,10 +217,12 @@ a {
 /* ---------- Controls ---------- */
 
 .action {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
   background: var(--ink);
   color: var(--on-ink);
-  padding: 12px 28px;
+  padding: 0 28px;
   border-radius: 2px;
   font-family: var(--font-sans);
   font-size: var(--size-small);
@@ -531,7 +541,8 @@ textarea.field:focus {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 28px 28px 40px;
+  /* The foot is set so the progress bar shares a center line with Back and Continue. */
+  padding: 28px 28px 48px;
   border-right: 1px solid var(--rule);
   overflow-y: auto;
 }
@@ -617,6 +628,7 @@ button.rail-item:hover {
   bottom: -36px;
   margin: 0 -56px -36px;
   padding: 16px 56px 28px;
+  align-items: center;
   background: var(--paper);
 }
 
@@ -712,9 +724,6 @@ button.rail-item:hover {
   column-gap: 24px;
   row-gap: 16px;
   align-items: baseline;
-}
-.transcript > div > .t-label {
-  color: var(--muted);
 }
 .wrong {
   text-decoration: underline;

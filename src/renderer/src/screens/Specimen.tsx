@@ -9,7 +9,7 @@ interface Level {
 
 // One line per role in the type system, each shown as it appears in use.
 const LEVELS: Level[] = [
-  { name: 'Title · 40', sample: () => <p className="t-section-title">The gender of nouns</p> },
+  { name: 'Title · 40', sample: () => <p className="t-section-title">The Gender of Nouns</p> },
   { name: 'Heading · 26 strong', sample: () => <p className="t-rule-heading">The indefinite article</p> },
   {
     name: 'Passage · 26 plain',
@@ -23,20 +23,21 @@ const LEVELS: Level[] = [
       </p>
     ),
   },
-  { name: 'Instruction · 20 strong', sample: () => <p className="t-instruction">Translate into German.</p> },
+  { name: 'Instruction · 20', sample: () => <p className="t-instruction">Translate into German.</p> },
   {
     name: 'The language · 20',
     sample: (c) => <p className="t-target">{c ? 'Это дом. Дом маленький.' : 'Das Haus ist klein, aber die Fenster sind groß.'}</p>,
   },
   { name: 'Its English · 20 quiet', sample: () => <p className="t-translation">The house is small, but the windows are big.</p> },
-  { name: 'Note · 15 quiet', sample: () => <p className="t-gloss">Adapted from the Brothers Grimm (1812)</p> },
+  { name: 'Prompt · 20 quiet', sample: () => <p className="t-prompt">Die Wände sind weiß.</p> },
+  { name: 'Note · 15 quiet', sample: () => <p className="t-gloss">Adapted from the Brothers Grimm (1812) · Anna · Standard German</p> },
   { name: 'Label · 15 sans strong', sample: () => <p className="t-label">Masculine · Several · Minutes a day</p> },
   {
     name: 'Outline · 20 and 15',
     sample: () => (
       <div style={{ maxWidth: 240 }}>
         <p className="t-rail-title" style={{ marginBottom: 8 }}>
-          The gender of nouns
+          The Gender of Nouns
         </p>
         <div className="rail-item t-rail">Plate: Saint Jerome in his study</div>
         <div className="rail-item t-rail here">Grammar: gender and the article</div>
@@ -71,7 +72,7 @@ export function Specimen({ packs, onBack }: { packs: LoadedPack[]; onBack: () =>
         </div>
 
         <div className="specimen">
-          <h1 className="t-section-title">Font specimen</h1>
+          <h1 className="t-section-title">Font Specimen</h1>
 
           <div className="specimen-controls">
             {TYPE_CHOICES.map((option) => (

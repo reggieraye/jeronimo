@@ -93,14 +93,11 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
           <div className="prompts">
             {block.prompts.map((prompt, i) => (
               <label key={i} className="labeled">
-                {prompt.prompt &&
-                  (prompt.target ? (
-                    <span className="t-target">
-                      <Target plain>{prompt.prompt}</Target>
-                    </span>
-                  ) : (
-                    <span className="t-translation">{prompt.prompt}</span>
-                  ))}
+                {prompt.prompt && (
+                  <span className="t-prompt">
+                    <Target plain>{prompt.prompt}</Target>
+                  </span>
+                )}
                 {block.long ? <textarea className="field" spellCheck={false} /> : <input className="field" spellCheck={false} />}
               </label>
             ))}
@@ -174,7 +171,7 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
           <div className="figure-box">
             <p className="t-gloss">Figure to be chosen</p>
           </div>
-          <p className="t-label">
+          <p className="t-gloss">
             {block.persona} · {block.accent}
           </p>
           <p className="t-instruction">{block.scenario}</p>
@@ -193,7 +190,7 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
               const cut = turn.error ? turn.text.indexOf(turn.error.wrong) : -1;
               return (
                 <div key={i} style={{ display: 'contents' }}>
-                  <p className="t-label">{turn.speaker}</p>
+                  <p className="t-gloss">{turn.speaker}</p>
                   <p className="t-target">
                     {turn.error && cut >= 0 ? (
                       <>

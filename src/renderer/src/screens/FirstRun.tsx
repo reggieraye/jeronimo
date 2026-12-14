@@ -104,7 +104,7 @@ export function FirstRun({
           <div className="column">
             {step === 0 && (
               <>
-                <h1 className="t-section-title">Create a profile</h1>
+                <h1 className="t-section-title">Create a Profile</h1>
                 <p className="t-body">
                   Each learner gets their own private profile, stored on their own machine. Only you have access to your data.
                 </p>
@@ -119,14 +119,14 @@ export function FirstRun({
             )}
             {step === 1 && (
               <>
-                <h1 className="t-section-title">Choose your languages</h1>
+                <h1 className="t-section-title">Choose Your Languages</h1>
                 <LanguageEditor packs={packs} enrollments={enrollments} onChange={setEnrollments} />
                 <p className="t-gloss">{LATER}</p>
               </>
             )}
             {step === 2 && (
               <>
-                <h1 className="t-section-title">Global preferences</h1>
+                <h1 className="t-section-title">Global Preferences</h1>
                 <label className="labeled">
                   <span className="t-label">Minutes a day</span>
                   <input className="field" inputMode="numeric" value={dailyMinutes} onChange={(e) => setDailyMinutes(e.target.value)} />
@@ -151,7 +151,7 @@ export function FirstRun({
             )}
             {step === 3 && (
               <>
-                <h1 className="t-section-title">Service keys</h1>
+                <h1 className="t-section-title">Service Keys</h1>
                 <p className="t-body">
                   Jeronimo needs outside services to run, and each has its own service key. The good news is that this keeps Jeronimo
                   free, with its source public, and means your data is never stored anywhere but this computer. The “bad” news is that

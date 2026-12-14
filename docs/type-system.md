@@ -18,25 +18,29 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 
 | Role | What it is | Setting |
 | --- | --- | --- |
-| Title | The name of a section, or of a page outside a language. At most one per page | Serif, 40, plain |
+| Title | The name of a section, or of a page outside a language, in title case. At most one per page | Serif, 40, plain |
 | Heading | Names what follows it inside a part: a grammar rule, a reading | Serif, 26, strong |
 | Passage | A line of the language given whole to be learned by heart | Serif, 26, plain |
 | Explanation | English that explains | Serif, 20, plain |
-| Instruction | Tells the learner what to do | Serif, 20, strong |
+| Instruction | Tells the learner what to do | Serif, 20, plain: set as explanation, and marked by the imperative |
 | The language | Anything in the language being learned, tables included | Serif, 20, plain |
 | Its English | The translation beside a word or sentence of the language | Serif, 20, plain, quiet color |
-| Note | A source, a caption, or a remark about the app itself | Serif, 15, plain, quiet color |
-| Label | Names a column, a field, or a speaker; also the text of a button | Sans, 15, strong |
+| Prompt | What an exercise asks about, in either language | Serif, 20, plain, quiet color |
+| Note | Any attribution (a source, a speaker, a persona and accent, a caption), or a remark about the app itself | Serif, 15, plain, quiet color |
+| Label | Names a column or a field; also the text of a button | Sans, 15, strong |
 | Outline | The section's name, then its eight parts, in the left column | Serif, 20 for the name, 15 for the parts |
 
 The logotype is a drawing and sits outside the system.
 
 ## Rules that follow
 
-- **The language and its English are the same size.** They differ only in color. A table is set at the size of the text around it.
+- **The language and its English are the same size.** Where English stands beside the language as its translation, it takes the quiet color. A table is set at the size of the text around it.
+- **In an exercise the instruction is full color and every prompt is quiet,** whichever language the prompt is in. Color there separates what to do from what to do it to, and says nothing about the language.
 - **Weight picks out, color does not.** Inside running text, a cited form of the language is strong. An article in a paradigm is strong. Nothing in the language is colored.
 - **Italics have one use:** a word that is mentioned and not used, as in "the word for *a* is **ein**". Headings are never italic.
-- **A heading is strong and larger; an instruction is strong at text size.** So strong text at the left edge always means either "this names what follows" or "do this".
+- **Strong weight is for headings, labels, and cited forms.** An instruction is not strong; its wording marks it.
+- **Attributions all look alike.** Who said it, who wrote it, and where it comes from are all notes: small, plain, and quiet.
+- **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
 - **The outline says where you are.** The part being read is strong, parts already met are plain links, and parts ahead are faint. The body carries no second copy of the part's name.
 - **Nothing is centered for effect.** The plate that opens a section is centered, with the section's title under it. Everything else keeps one left edge.
 
