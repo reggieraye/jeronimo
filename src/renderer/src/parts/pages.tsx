@@ -48,9 +48,9 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
       return (
         <div className="block centered">
           {record && (
-            <figure className="plate" tabIndex={0}>
+            <figure className="plate">
               <img src={artUrl(pack, record.id)} alt={record.caption[0]} />
-              <figcaption className="caption">
+              <figcaption className="plate-caption">
                 <p className="t-gloss">{record.caption[0]}</p>
                 <p className="t-gloss">{record.caption[1]}</p>
               </figcaption>

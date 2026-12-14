@@ -6,15 +6,15 @@
   "explanationLanguage": "en",
   "license": "CC BY-SA 4.0",
   "palette": {
-    "ink": "#7D1D22",
-    "paper": "#F3E9E5",
-    "rule": "#DCCAC4",
-    "tint": "#E9D9D3",
-    "track": "#D9B4B0",
-    "text": "#2B1B19",
-    "muted": "#6A524D",
-    "onInk": "#FBF3F0",
-    "contrast": "#2F5D4E"
+    "ink": "#2C4A68",
+    "paper": "#E6EAEF",
+    "rule": "#C6CFDA",
+    "tint": "#C9D3DE",
+    "track": "#B4C1CF",
+    "text": "#1B2531",
+    "muted": "#46515E",
+    "onInk": "#F2F5F9",
+    "contrast": "#8A5A2B"
   },
   "tile": {
     "art": "friedrich-watzmann",
@@ -41,7 +41,101 @@
       "name": "Switzerland"
     }
   ],
-  "sections": [
-    "sections/nouns-and-gender.json"
+  "levels": [
+    {
+      "name": "A1",
+      "items": 1000
+    },
+    {
+      "name": "A2",
+      "items": 2000
+    },
+    {
+      "name": "B1",
+      "items": 3500
+    },
+    {
+      "name": "B2",
+      "items": 5000
+    },
+    {
+      "name": "C1",
+      "items": 8000
+    }
+  ],
+  "course": [
+    {
+      "level": "A1",
+      "units": [
+        {
+          "title": "Sounds and Spelling",
+          "sections": [
+            {
+              "title": "The Vowels and the Umlauts"
+            },
+            {
+              "title": "The Consonants"
+            },
+            {
+              "title": "Final Devoicing and Stress"
+            }
+          ]
+        },
+        {
+          "title": "Nouns and Verbs",
+          "sections": [
+            {
+              "title": "The Gender of Nouns",
+              "file": "sections/nouns-and-gender.json"
+            },
+            {
+              "title": "The Present Tense"
+            },
+            {
+              "title": "Word Order and Questions"
+            }
+          ]
+        },
+        {
+          "title": "The Accusative",
+          "sections": [
+            {
+              "title": "The Accusative Case"
+            },
+            {
+              "title": "Modal Verbs and the Sentence Bracket"
+            },
+            {
+              "title": "Separable Verbs and the Imperative"
+            }
+          ]
+        },
+        {
+          "title": "The Dative",
+          "sections": [
+            {
+              "title": "The Dative Case"
+            },
+            {
+              "title": "Two-Way Prepositions"
+            }
+          ]
+        },
+        {
+          "title": "The Past and the Subordinate Clause",
+          "sections": [
+            {
+              "title": "The Perfect Tense"
+            },
+            {
+              "title": "Possessives and Adjective Endings"
+            },
+            {
+              "title": "Subordinate Clauses"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -6,18 +6,49 @@
   "explanationLanguage": "en",
   "license": "CC BY-SA 4.0",
   "palette": {
-    "ink": "#2C4A68",
-    "paper": "#E6EAEF",
-    "rule": "#C6CFDA",
-    "tint": "#C9D3DE",
-    "track": "#B4C1CF",
-    "text": "#1B2531",
-    "muted": "#46515E",
-    "onInk": "#F2F5F9",
-    "contrast": "#8A5A2B"
+    "ink": "#7A3B1E",
+    "paper": "#F3EAE3",
+    "rule": "#DDCBBE",
+    "tint": "#E9D8CB",
+    "track": "#D9B9A3",
+    "text": "#2B1C14",
+    "muted": "#6A5346",
+    "onInk": "#FBF4EF",
+    "contrast": "#2C4A68"
   },
-  "tile": { "art": "shishkin-pine-forest", "focus": [48, 55] },
-  "dictionary": { "name": "WordReference", "urlTemplate": "https://www.wordreference.com/ruen/{word}" },
+  "tile": {
+    "art": "shishkin-pine-forest",
+    "focus": [
+      48,
+      55
+    ]
+  },
+  "dictionary": {
+    "name": "WordReference",
+    "urlTemplate": "https://www.wordreference.com/ruen/{word}"
+  },
+  "levels": [
+    {
+      "name": "A1",
+      "items": 1000
+    },
+    {
+      "name": "A2",
+      "items": 2000
+    },
+    {
+      "name": "B1",
+      "items": 3500
+    },
+    {
+      "name": "B2",
+      "items": 5000
+    },
+    {
+      "name": "C1",
+      "items": 8000
+    }
+  ],
   "note": "Russian is dormant. When it is activated, the first stage covers printed and handwritten Cyrillic, stress and vowel reduction, and hard and soft consonants.",
-  "sections": []
+  "course": []
 }

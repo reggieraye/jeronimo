@@ -51,9 +51,30 @@ export interface PackManifest {
   dictionary?: { name: string; urlTemplate: string };
   /** Regional variants a learner can prefer. The first is the default. */
   variants?: { id: string; name: string }[];
+  /** How many items the finished course holds by the end of each level, used to place the progress bar. */
+  levels?: { name: string; items: number }[];
   /** One sentence shown when the pack has no sections to open. */
   note?: string;
-  sections: string[];
+  /** The whole course in order: levels, their units, and each unit's sections. */
+  course: CourseLevel[];
+}
+
+/** One of the levels A1 to C1, with its units in order. */
+export interface CourseLevel {
+  level: string;
+  units: CourseUnit[];
+}
+
+/** About five sections on related grammar. Its title is in title case. */
+export interface CourseUnit {
+  title: string;
+  sections: CourseSectionRef[];
+}
+
+/** A section's place in the course. A section still to be written has a title and no file. */
+export interface CourseSectionRef {
+  title: string;
+  file?: string;
 }
 
 export const PART_KINDS = [
@@ -107,8 +128,38 @@ export interface Section {
   parts: Part[];
 }
 
+/** The two skills reviewed on screen. Spontaneous production is observed in conversation, from phase 4. */
+export const SKILLS = ['recognition', 'production'] as const;
+export type Skill = (typeof SKILLS)[number];
+
+export const ITEM_TYPES = ['sound', 'script', 'word', 'chunk', 'construction'] as const;
+export type ItemType = (typeof ITEM_TYPES)[number];
+
+/** One side of an item as it is reviewed: what is shown, and what is accepted in reply. */
+export interface ItemCard {
+  instruction: string;
+  prompt: string;
+  /** True when the prompt is in the language being learned. */
+  promptIsTarget?: boolean;
+  answers: string[];
+}
+
+/** One learnable unit. A noun is one item with its article and its plural. */
+export interface Item {
+  id: string;
+  type: ItemType;
+  level: string;
+  /** Frequency rank: 1 is the most frequent. */
+  rank: number;
+  /** The section that introduces it. */
+  section: string;
+  requires?: string[];
+  cards: Partial<Record<Skill, ItemCard>>;
+}
+
 export interface LoadedPack {
   manifest: PackManifest;
+  items: Item[];
   art: ArtRecord[];
   glosses: Record<string, GlossEntry>;
   sections: Section[];
@@ -122,7 +173,12 @@ export interface Enrollment {
 export const STRICTNESS = ['lenient', 'standard', 'strict'] as const;
 export type Strictness = (typeof STRICTNESS)[number];
 
+/** Break: full sessions with new material. Term: a short review-only session that protects what is known. */
+export const STUDY_MODES = ['break', 'term'] as const;
+export type StudyMode = (typeof STUDY_MODES)[number];
+
 export interface Preferences {
+  studyMode: StudyMode;
   dailyMinutes: number;
   /** In US dollars. */
   monthlyLimit: number;
@@ -144,10 +200,53 @@ export interface NewProfile extends Partial<Preferences> {
   enrollments: Enrollment[];
 }
 
+export interface Position {
+  part: number;
+  page: number;
+}
+
+/** What opening a language should lead to. */
+export interface StudyState {
+  mode: StudyMode;
+  /** Reviews waiting now. */
+  due: number;
+  /** The section to continue, or null when every section written so far is finished. */
+  sectionIndex: number | null;
+  position: Position;
+  /** The ids of the sections the learner has finished. */
+  finished: string[];
+}
+
+export interface ReviewCard {
+  itemId: string;
+  skill: Skill;
+  instruction: string;
+  prompt: string;
+  promptIsTarget: boolean;
+}
+
+export interface ReviewSession {
+  cards: ReviewCard[];
+  /** The session stops offering cards after this many minutes. */
+  minutes: number;
+}
+
+export interface ReviewResult {
+  correct: boolean;
+  /** The accepted answer, shown when the learner's answer was wrong. */
+  expected: string;
+}
+
 export const SERVICES = ['languageModel', 'textToSpeech', 'speechToText', 'pronunciation'] as const;
 export type Service = (typeof SERVICES)[number];
-export type KeyStatus = Record<Service, boolean>;
-export type KeyEntry = Partial<Record<Service, string>>;
+/** The provider whose key is stored for each service, or null where none is. */
+export type KeyStatus = Record<Service, string | null>;
+/** A key together with the provider it belongs to. */
+export interface KeyChoice {
+  provider: string;
+  key: string;
+}
+export type KeyEntry = Partial<Record<Service, KeyChoice>>;
 
 /** What the preload bridge exposes to the interface. */
 export interface Bridge {
@@ -159,6 +258,19 @@ export interface Bridge {
   updatePreferences(id: number, changes: Partial<Preferences>): Promise<Profile>;
   /** Opens the system folder chooser. Resolves to null if the learner cancels. */
   chooseFolder(): Promise<string | null>;
+  study(id: number, code: string): Promise<StudyState>;
+  /** Tile positions, from 0 to 1, by language code. */
+  progress(id: number): Promise<Record<string, number>>;
+  saveProgress(id: number, code: string, sectionId: string, position: Position, finished: boolean): Promise<void>;
+  reviewSession(id: number, code: string): Promise<ReviewSession>;
+  /** Checks an answer. With `record` false the answer is checked but the schedule is left alone. */
+  answerReview(id: number, code: string, itemId: string, skill: Skill, answer: string, responseMs: number, record: boolean): Promise<ReviewResult>;
+  /** Writes a backup if the learner has chosen a backup folder. */
+  endSession(id: number): Promise<void>;
+  /** Asks for a folder and writes the learner's data there. Resolves to the folder written, or null. */
+  exportData(id: number): Promise<string | null>;
+  /** Asks for an exported folder and restores it as a profile. Resolves to null if the learner cancels. */
+  restoreData(): Promise<Profile | null>;
   keyStatus(id: number): Promise<KeyStatus>;
   saveKeys(id: number, keys: KeyEntry): Promise<KeyStatus>;
   openExternal(url: string): Promise<void>;

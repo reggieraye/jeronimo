@@ -4,7 +4,9 @@ import { pathToFileURL } from 'node:url';
 import { loadPacks, resolvePackFile } from './packs';
 import { Store } from './store';
 import { KeyVault } from './keys';
-import type { Enrollment, KeyEntry, NewProfile, Preferences } from '../shared/types';
+import { Engine } from './engine';
+import { backupProfile, exportProfile, restoreProfile } from './export';
+import type { Enrollment, KeyEntry, NewProfile, Position, Preferences, Skill } from '../shared/types';
 
 const devUrl = process.env['ELECTRON_RENDERER_URL'];
 const packsRoot = join(app.getAppPath(), 'packs');
@@ -59,18 +61,56 @@ void app.whenReady().then(() => {
     decrypt: async (data) => (await safeStorage.decryptStringAsync(data)).result,
   });
 
-  ipcMain.handle('packs', () => loadPacks(packsRoot));
+  // Packs are read once at launch. They are plain files, so a restart picks up any change.
+  const packs = loadPacks(packsRoot);
+  const engine = new Engine(store, () => packs);
+  const chooseFolder = async (sender: Electron.WebContents, title: string): Promise<string | null> => {
+    const window = BrowserWindow.fromWebContents(sender);
+    const options: Electron.OpenDialogOptions = { title, properties: ['openDirectory', 'createDirectory'] };
+    const result = window ? await dialog.showOpenDialog(window, options) : await dialog.showOpenDialog(options);
+    return result.canceled ? null : (result.filePaths[0] ?? null);
+  };
+
+  ipcMain.handle('packs', () => packs);
+  ipcMain.handle('study', (_e, id: number, code: string) => engine.study(id, code, new Date()));
+  ipcMain.handle('progress', (_e, id: number) =>
+    Object.fromEntries(store.profile(id).enrollments.map((e) => [e.code, packs.some((p) => p.manifest.code === e.code) ? engine.progress(id, e.code) : 0])),
+  );
+  ipcMain.handle('saveProgress', (_e, id: number, code: string, sectionId: string, position: Position, finished: boolean) =>
+    engine.saveProgress(id, code, sectionId, position, finished, new Date()),
+  );
+  ipcMain.handle('reviewSession', (_e, id: number, code: string) => engine.reviewSession(id, code, new Date()));
+  ipcMain.handle(
+    'answerReview',
+    (_e, id: number, code: string, itemId: string, skill: Skill, answer: string, responseMs: number, record: boolean) =>
+      engine.answer(id, code, itemId, skill, answer, responseMs, record, new Date()),
+  );
+  ipcMain.handle('endSession', (_e, id: number) => {
+    try {
+      backupProfile(store, id, new Date());
+    } catch (error) {
+      // A backup folder that has gone missing must not stop the learner from studying.
+      console.error('Backup failed:', error);
+    }
+  });
+  ipcMain.handle('exportData', async (event, id: number) => {
+    const parent = await chooseFolder(event.sender, 'Choose where to save your coursework');
+    if (!parent) return null;
+    const now = new Date();
+    const folder = join(parent, `Jeronimo export ${now.toISOString().slice(0, 10)}`);
+    exportProfile(store, id, folder, now);
+    return folder;
+  });
+  ipcMain.handle('restoreData', async (event) => {
+    const folder = await chooseFolder(event.sender, 'Choose a Jeronimo export or backup');
+    return folder ? restoreProfile(store, folder) : null;
+  });
   ipcMain.handle('profiles', () => ({ profiles: store.profiles(), current: store.current() }));
   ipcMain.handle('createProfile', (_e, input: NewProfile) => store.createProfile(input));
   ipcMain.handle('selectProfile', (_e, id: number) => store.setCurrent(id));
   ipcMain.handle('setEnrollments', (_e, id: number, enrollments: Enrollment[]) => store.setEnrollments(id, enrollments));
   ipcMain.handle('updatePreferences', (_e, id: number, changes: Partial<Preferences>) => store.updatePreferences(id, changes));
-  ipcMain.handle('chooseFolder', async (event) => {
-    const window = BrowserWindow.fromWebContents(event.sender);
-    const options = { properties: ['openDirectory', 'createDirectory'] as ('openDirectory' | 'createDirectory')[] };
-    const result = window ? await dialog.showOpenDialog(window, options) : await dialog.showOpenDialog(options);
-    return result.canceled ? null : (result.filePaths[0] ?? null);
-  });
+  ipcMain.handle('chooseFolder', (event) => chooseFolder(event.sender, 'Choose a folder'));
   ipcMain.handle('keyStatus', (_e, id: number) => vault.status(id));
   ipcMain.handle('saveKeys', (_e, id: number, keys: KeyEntry) => vault.save(id, keys));
   ipcMain.handle('openExternal', async (_e, url: string) => {

@@ -1,0 +1,302 @@
+import { describe, expect, it } from 'vitest';
+import { existsSync, mkdtempSync, readdirSync, readFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { loadPacks } from '../src/main/packs';
+import { Store } from '../src/main/store';
+import { Engine, MAINTENANCE_MINUTES } from '../src/main/engine';
+import { backupProfile, BACKUPS_KEPT, exportProfile, restoreProfile, TABLES } from '../src/main/export';
+import { matches } from '../src/shared/answers';
+import { barPosition } from '../src/shared/levels';
+import type { StudyMode } from '../src/shared/types';
+
+const packs = loadPacks(join(__dirname, '..', 'packs'));
+const german = packs.find((p) => p.manifest.code === 'de')!;
+const SECTION = german.sections[0]!.id;
+const DAY = 24 * 60 * 60 * 1000;
+const START = new Date('2027-06-01T12:00:00Z');
+const day = (n: number) => new Date(START.getTime() + n * DAY);
+
+function setUp(mode: StudyMode = 'break') {
+  const store = new Store(':memory:');
+  const engine = new Engine(store, () => packs);
+  const profile = store.createProfile({ name: 'Learner', enrollments: [{ code: 'de', variant: 'de' }], studyMode: mode });
+  return { store, engine, id: profile.id };
+}
+
+/** The first accepted answer for a card, as a learner who knows it would type it. */
+function rightAnswer(itemId: string, skill: 'recognition' | 'production'): string {
+  return german.items.find((i) => i.id === itemId)!.cards[skill]!.answers[0]!;
+}
+
+/** Studies once a day for `days` days, answering everything due correctly at an ordinary pace. */
+function study(engine: Engine, id: number, days: number, from = 0) {
+  const perDay: number[] = [];
+  for (let d = from; d < from + days; d += 1) {
+    const { cards } = engine.reviewSession(id, 'de', day(d));
+    for (const card of cards) engine.answer(id, 'de', card.itemId, card.skill, rightAnswer(card.itemId, card.skill), 6000, true, day(d));
+    perDay.push(cards.length);
+  }
+  return perDay;
+}
+
+describe('releasing items', () => {
+  it('releases a section’s items once the vocabulary part is passed, and not before', () => {
+    const { store, engine, id } = setUp();
+    engine.saveProgress(id, 'de', SECTION, { part: 2, page: 0 }, false, START);
+    expect(store.itemStates(id, 'de')).toHaveLength(0);
+    engine.saveProgress(id, 'de', SECTION, { part: 3, page: 0 }, false, START);
+    const cards = german.items.reduce((n, item) => n + Object.keys(item.cards).length, 0);
+    expect(store.itemStates(id, 'de')).toHaveLength(cards);
+    // Saving again adds nothing and never moves the learner back.
+    engine.saveProgress(id, 'de', SECTION, { part: 1, page: 0 }, false, START);
+    expect(store.itemStates(id, 'de')).toHaveLength(cards);
+    expect(engine.study(id, 'de', START).position).toEqual({ part: 3, page: 0 });
+  });
+
+  it('holds an item back until the items it depends on are released', () => {
+    const { store, engine, id } = setUp();
+    engine.introduce(id, 'de', SECTION, START);
+    const released = new Set(store.itemStates(id, 'de').map((s) => s.item_id));
+    for (const item of german.items) for (const needed of item.requires ?? []) expect(released.has(needed)).toBe(true);
+  });
+
+  it('moves to the next section when one is finished', () => {
+    const { engine, id } = setUp();
+    expect(engine.study(id, 'de', START).sectionIndex).toBe(0);
+    engine.saveProgress(id, 'de', SECTION, { part: 7, page: 2 }, true, START);
+    expect(engine.study(id, 'de', START).sectionIndex).toBeNull();
+    expect(engine.study(id, 'de', START).finished).toEqual([SECTION]);
+  });
+});
+
+describe('sixty days of reviews', () => {
+  it('spaces reviews at the intervals the scheduler sets for a target retention of 90%', () => {
+    const { store, engine, id } = setUp('break');
+    engine.introduce(id, 'de', SECTION, START);
+    const perDay = study(engine, id, 60);
+
+    const log = store.reviewLog(id, 'de').filter((r) => r.item_id === 'de.noun.tisch' && r.skill === 'production');
+    const intervals = log.map((r) => r.scheduled_days);
+    const days = log.map((r) => Math.round((new Date(r.reviewed_at).getTime() - START.getTime()) / DAY));
+
+    // With every answer right: reviewed on days 0, 3, and 17, and next due on day 74.
+    expect(intervals).toEqual([3, 14, 57]);
+    expect(days).toEqual([0, 3, 17]);
+    // Each interval is the item's stability to within a day, as the memory model says it should be at 90%.
+    for (const r of log) expect(Math.abs(r.scheduled_days - r.stability)).toBeLessThanOrEqual(1);
+
+    const cards = store.itemStates(id, 'de').length;
+    expect(perDay[0]).toBe(cards);
+    expect(perDay.reduce((a, b) => a + b, 0)).toBe(cards * 3);
+    // Most days nothing is due.
+    expect(perDay.filter((n) => n === 0).length).toBeGreaterThan(50);
+
+    console.log('\nSixty days, every answer right, target retention 90% (der Tisch, production):');
+    console.table(log.map((r, i) => ({ review: i + 1, day: days[i], 'next interval (days)': r.scheduled_days, 'stability (days)': Number(r.stability.toFixed(1)) })));
+  });
+
+  it('lengthens the intervals in term, when the target retention is 80%', () => {
+    const { store, engine, id } = setUp('term');
+    engine.introduce(id, 'de', SECTION, START);
+    study(engine, id, 60);
+    const intervals = store
+      .reviewLog(id, 'de')
+      .filter((r) => r.item_id === 'de.noun.tisch' && r.skill === 'production')
+      .map((r) => r.scheduled_days);
+    expect(intervals).toEqual([8, 75]);
+    console.log('\nThe same item in term, target retention 80%: intervals of', intervals.join(' and '), 'days.');
+  });
+
+  it('brings a forgotten item back within two days and counts the lapse', () => {
+    const { store, engine, id } = setUp();
+    engine.introduce(id, 'de', SECTION, START);
+    study(engine, id, 4);
+    const before = store.itemStates(id, 'de').find((s) => s.item_id === 'de.noun.tisch' && s.skill === 'production')!;
+    const result = engine.answer(id, 'de', 'de.noun.tisch', 'production', 'die Tisch', 6000, true, day(17));
+    expect(result).toEqual({ correct: false, expected: 'der Tisch, die Tische' });
+    const after = store.itemStates(id, 'de').find((s) => s.item_id === 'de.noun.tisch' && s.skill === 'production')!;
+    expect(after.lapses).toBe(1);
+    expect(after.stability).toBeLessThan(before.stability);
+    // A lapse after a 14-day interval brings the item back within two days.
+    expect(after.scheduled_days).toBeLessThanOrEqual(2);
+    const back = (d: number) => engine.reviewSession(id, 'de', day(d)).cards.some((c) => c.itemId === 'de.noun.tisch' && c.skill === 'production');
+    expect(back(17 + after.scheduled_days)).toBe(true);
+  });
+
+  it('checks an answer without rescheduling when asked not to record it', () => {
+    const { store, engine, id } = setUp();
+    engine.introduce(id, 'de', SECTION, START);
+    expect(engine.answer(id, 'de', 'de.noun.buch', 'recognition', 'Book', 3000, false, START).correct).toBe(true);
+    expect(store.reviewLog(id, 'de')).toHaveLength(0);
+  });
+
+  it('rates a slow right answer as hard, which shortens the next interval', () => {
+    const { store, engine, id } = setUp();
+    engine.introduce(id, 'de', SECTION, START);
+    engine.answer(id, 'de', 'de.noun.buch', 'production', 'das Buch, die Bücher', 6000, true, START);
+    engine.answer(id, 'de', 'de.noun.bett', 'production', 'das Bett, die Betten', 30000, true, START);
+    const log = store.reviewLog(id, 'de');
+    expect(log.map((r) => r.rating)).toEqual([3, 2]);
+    expect(log[1]!.scheduled_days).toBeLessThan(log[0]!.scheduled_days);
+  });
+});
+
+describe('sessions', () => {
+  it('gives a term session ten minutes and orders it by frequency and risk', () => {
+    const { engine, id } = setUp('term');
+    engine.introduce(id, 'de', SECTION, START);
+    const session = engine.reviewSession(id, 'de', START);
+    expect(session.minutes).toBe(MAINTENANCE_MINUTES);
+    // Nothing has been reviewed, so every item is equally at risk and the most frequent comes first.
+    const ranks = session.cards.map((c) => german.items.find((i) => i.id === c.itemId)!.rank);
+    const firstPass = ranks.slice(0, german.items.length);
+    expect(firstPass).toEqual([...firstPass].sort((a, b) => a - b));
+  });
+
+  it('gives a full session a quarter of the daily minutes for reviews', () => {
+    const { store, engine, id } = setUp();
+    store.updatePreferences(id, { dailyMinutes: 60 });
+    expect(engine.reviewSession(id, 'de', START).minutes).toBe(15);
+  });
+
+  it('never shows both skills of one item back to back', () => {
+    const { engine, id } = setUp();
+    engine.introduce(id, 'de', SECTION, START);
+    const { cards } = engine.reviewSession(id, 'de', START);
+    for (let i = 1; i < cards.length; i += 1) expect(cards[i]!.itemId).not.toBe(cards[i - 1]!.itemId);
+  });
+});
+
+describe('progress', () => {
+  it('counts an item once its production would last thirty days', () => {
+    const { engine, id } = setUp();
+    engine.introduce(id, 'de', SECTION, START);
+    expect(engine.progress(id, 'de')).toBe(0);
+    study(engine, id, 20);
+    // After reviews on days 0, 3, and 17 every item's stability is about 57 days.
+    const expected = barPosition(german.items.length, german.manifest.levels!);
+    expect(engine.progress(id, 'de')).toBeCloseTo(expected, 10);
+    expect(expected).toBeGreaterThan(0);
+    expect(expected).toBeLessThan(0.01);
+  });
+
+  it('places item counts on the bar by level', () => {
+    const levels = [
+      { name: 'A1', items: 1000 },
+      { name: 'A2', items: 2000 },
+    ];
+    expect(barPosition(0, levels)).toBe(0);
+    expect(barPosition(500, levels)).toBeCloseTo(0.065, 10);
+    expect(barPosition(1000, levels)).toBeCloseTo(0.13, 10);
+    expect(barPosition(1500, levels)).toBeCloseTo(0.19, 10);
+    expect(barPosition(5000, levels)).toBeCloseTo(0.25, 10);
+    expect(barPosition(10, [])).toBe(0);
+  });
+});
+
+describe('checking answers', () => {
+  it('requires the language exactly, capitals and umlauts included', () => {
+    expect(matches('der Tisch, die Tische', ['der Tisch, die Tische'], true)).toBe(true);
+    expect(matches('  der Tisch  die Tische. ', ['der Tisch, die Tische'], true)).toBe(true);
+    expect(matches('der tisch, die tische', ['der Tisch, die Tische'], true)).toBe(false);
+    expect(matches('das Buch, die Bucher', ['das Buch, die Bücher'], true)).toBe(false);
+    expect(matches('die Tisch, die Tische', ['der Tisch, die Tische'], true)).toBe(false);
+  });
+
+  it('accepts English without regard to capitals or a leading article', () => {
+    expect(matches('The Table', ['table'], false)).toBe(true);
+    expect(matches('wardrobe', ['cupboard', 'wardrobe'], false)).toBe(true);
+    expect(matches('chair', ['table'], false)).toBe(false);
+    expect(matches('   ', ['table'], false)).toBe(false);
+  });
+});
+
+describe('export, restore, and backup', () => {
+  it('restores an export into a fresh install with nothing lost', () => {
+    const { store, engine, id } = setUp();
+    store.updatePreferences(id, { passMark: 90, strictness: 'strict', dailyMinutes: 45 });
+    store.setParameter(id, 'responseBaselineMs', 7000);
+    engine.saveProgress(id, 'de', SECTION, { part: 4, page: 0 }, false, START);
+    study(engine, id, 30);
+    engine.answer(id, 'de', 'de.noun.uhr', 'production', 'der Uhr', 5000, true, day(30));
+
+    const folder = join(mkdtempSync(join(tmpdir(), 'jeronimo-export-')), 'export');
+    exportProfile(store, id, folder, day(30));
+
+    const fresh = new Store(':memory:');
+    const restored = restoreProfile(fresh, folder);
+    const original = store.profile(id);
+
+    expect({ ...restored, id: 0 }).toEqual({ ...original, id: 0 });
+    expect(fresh.current()).toBe(restored.id);
+    expect(fresh.itemStates(restored.id, 'de')).toEqual(store.itemStates(id, 'de'));
+    expect(fresh.reviewLog(restored.id, 'de')).toEqual(store.reviewLog(id, 'de'));
+    expect(fresh.sectionProgress(restored.id, 'de')).toEqual(store.sectionProgress(id, 'de'));
+    expect(fresh.parameter(restored.id, 'responseBaselineMs', 0)).toBe(7000);
+
+    // Study carries on from the restored copy exactly as it would have from the original.
+    const next = new Engine(fresh, () => packs);
+    expect(next.reviewSession(restored.id, 'de', day(31))).toEqual(engine.reviewSession(id, 'de', day(31)));
+    expect(next.study(restored.id, 'de', day(31))).toEqual(engine.study(id, 'de', day(31)));
+  });
+
+  it('exports only the learner asked for', () => {
+    const { store, engine, id } = setUp();
+    const other = store.createProfile({ name: 'Someone else', enrollments: [{ code: 'de', variant: null }] });
+    engine.introduce(other.id, 'de', SECTION, START);
+    const folder = join(mkdtempSync(join(tmpdir(), 'jeronimo-export-')), 'export');
+    exportProfile(store, id, folder, START);
+    expect(readFileSync(join(folder, 'profile.json'), 'utf8')).not.toContain('Someone else');
+    expect(JSON.parse(readFileSync(join(folder, 'item_state.json'), 'utf8'))).toEqual([]);
+  });
+
+  it('describes every table and field it writes', () => {
+    const { store } = setUp();
+    const tables = (store.raw.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'").all() as { name: string }[])
+      .map((t) => t.name)
+      .filter((name) => name !== 'app_state');
+    expect(tables.sort()).toEqual(Object.keys(TABLES).sort());
+    for (const table of tables) {
+      const columns = (store.raw.prepare(`PRAGMA table_info(${table})`).all() as { name: string }[]).map((c) => c.name);
+      expect(Object.keys(TABLES[table]!.fields).sort(), table).toEqual(columns.sort());
+    }
+  });
+
+  it('refuses a folder that is not an export, and leaves the database untouched', () => {
+    const fresh = new Store(':memory:');
+    expect(() => restoreProfile(fresh, mkdtempSync(join(tmpdir(), 'jeronimo-empty-')))).toThrow();
+    expect(fresh.profiles()).toEqual([]);
+  });
+
+  it('writes a dated backup after a session and keeps only the newest ten', () => {
+    const { store, engine, id } = setUp();
+    expect(backupProfile(store, id, START)).toBeNull();
+
+    const folder = mkdtempSync(join(tmpdir(), 'jeronimo-backup-'));
+    store.updatePreferences(id, { backupFolder: folder });
+    engine.introduce(id, 'de', SECTION, START);
+    let last = '';
+    for (let d = 0; d < BACKUPS_KEPT + 3; d += 1) last = backupProfile(store, id, day(d))!;
+
+    const home = join(folder, 'Jeronimo backups', `Learner-${id}`);
+    const kept = readdirSync(home);
+    expect(kept).toHaveLength(BACKUPS_KEPT);
+    expect(kept.some((name) => name.startsWith('.'))).toBe(false);
+    expect(existsSync(join(last, 'review_log.json'))).toBe(true);
+
+    // A backup restores like any export.
+    const fresh = new Store(':memory:');
+    expect(fresh.itemStates(restoreProfile(fresh, last).id, 'de')).toEqual(store.itemStates(id, 'de'));
+  });
+
+  it('forgets a language’s study data when the language is removed', () => {
+    const { store, engine, id } = setUp();
+    engine.saveProgress(id, 'de', SECTION, { part: 4, page: 0 }, false, START);
+    study(engine, id, 2);
+    store.setEnrollments(id, []);
+    expect(store.itemStates(id, 'de')).toEqual([]);
+    expect(store.reviewLog(id, 'de')).toEqual([]);
+    expect(store.sectionProgress(id, 'de')).toEqual([]);
+  });
+});

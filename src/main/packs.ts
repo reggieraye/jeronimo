@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, resolve, sep } from 'node:path';
-import type { ArtRecord, GlossEntry, LoadedPack, PackManifest, Section } from '../shared/types';
+import { sectionFiles } from '../shared/course';
+import type { ArtRecord, GlossEntry, Item, LoadedPack, PackManifest, Section } from '../shared/types';
 
 // Reads language packs from disk. This file must not import Electron, so the
 // tests can load the same packs in plain Node.
@@ -13,11 +14,13 @@ export function loadPack(dir: string): LoadedPack {
   const manifest = readJson<PackManifest>(join(dir, 'pack.json'));
   const artPath = join(dir, 'art', 'art.json');
   const glossPath = join(dir, 'glosses.json');
+  const itemsPath = join(dir, 'items.json');
   return {
     manifest,
+    items: existsSync(itemsPath) ? readJson<Item[]>(itemsPath) : [],
     art: existsSync(artPath) ? readJson<ArtRecord[]>(artPath) : [],
     glosses: existsSync(glossPath) ? readJson<Record<string, GlossEntry>>(glossPath) : {},
-    sections: manifest.sections.map((file) => readJson<Section>(join(dir, file))),
+    sections: sectionFiles(manifest).map((file) => readJson<Section>(join(dir, file))),
   };
 }
 

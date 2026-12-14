@@ -32,4 +32,6 @@ Your profile and progress are stored in your user data folder, outside this repo
 
 ## Status
 
-Phase 1 of 7: the shell, first-run setup, the landing page, one static German section, and a font specimen (Settings, then Font specimen).
+Phase 2 of 7: the engine. Learner data model, spaced review with FSRS, the review session, review-only sessions for the school year, export, restore, and backup.
+
+`npm run simulate` prints sixty simulated days of reviews, with the interval set at each one.

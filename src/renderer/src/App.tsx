@@ -2,12 +2,10 @@ import { useEffect, useState } from 'react';
 import type { KeyEntry, LoadedPack, NewProfile, Profile } from '../../shared/types';
 import { bridge } from './bridge';
 import { Landing } from './screens/Landing';
-import { LanguageHome } from './screens/LanguageHome';
 import { FirstRun } from './screens/FirstRun';
 import { Profiles } from './screens/Profiles';
 import { Settings } from './screens/Settings';
-import { Specimen } from './screens/Specimen';
-import { SectionScreen } from './screens/SectionScreen';
+import { Study } from './screens/Study';
 
 type Route =
   | { name: 'loading' }
@@ -15,7 +13,6 @@ type Route =
   | { name: 'profiles' }
   | { name: 'landing' }
   | { name: 'settings' }
-  | { name: 'specimen' }
   | { name: 'language'; code: string };
 
 export function App() {
@@ -23,6 +20,7 @@ export function App() {
   const [packs, setPacks] = useState<LoadedPack[]>([]);
   const [profiles, setProfiles] = useState<Profile[]>([]);
   const [profileId, setProfileId] = useState<number | null>(null);
+  const [progress, setProgress] = useState<Record<string, number>>({});
 
   useEffect(() => {
     void (async () => {
@@ -38,9 +36,14 @@ export function App() {
 
   const profile = profiles.find((p) => p.id === profileId);
 
+  // The tile bars are read afresh whenever the landing page comes up.
+  useEffect(() => {
+    if (route.name === 'landing' && profileId !== null) void bridge().progress(profileId).then(setProgress);
+  }, [route.name, profileId, profile?.enrollments]);
+
   const finishSetup = async (input: NewProfile, keys: KeyEntry) => {
     const created = await bridge().createProfile(input);
-    const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.trim())) as KeyEntry;
+    const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.key.trim())) as KeyEntry;
     if (Object.keys(entered).length > 0) await bridge().saveKeys(created.id, entered);
     setProfiles((all) => [...all, created]);
     setProfileId(created.id);
@@ -55,20 +58,41 @@ export function App() {
 
   const home = () => setRoute({ name: 'landing' });
 
+  /** Leaving a language ends the session, which is when the backup is written. */
+  const endSession = () => {
+    if (profileId !== null) void bridge().endSession(profileId);
+    home();
+  };
+
+  const restored = (restoredProfile: Profile) => {
+    setProfiles((all) => [...all, restoredProfile]);
+    setProfileId(restoredProfile.id);
+    setRoute({ name: 'landing' });
+  };
+
   switch (route.name) {
     case 'loading':
       return <div className="theme" />;
 
     case 'firstRun':
       return (
-        <FirstRun packs={packs} onDone={finishSetup} onCancel={profiles.length > 0 ? () => setRoute({ name: 'profiles' }) : undefined} />
+        <FirstRun
+          packs={packs}
+          onDone={finishSetup}
+          onRestored={restored}
+          onCancel={profiles.length > 0 ? () => setRoute({ name: 'profiles' }) : undefined}
+        />
       );
 
     case 'profiles':
-      return <Profiles profiles={profiles} onChoose={(id) => void chooseProfile(id)} onNew={() => setRoute({ name: 'firstRun' })} />;
-
-    case 'specimen':
-      return <Specimen packs={packs} onBack={() => setRoute({ name: 'settings' })} />;
+      return (
+        <Profiles
+          profiles={profiles}
+          onChoose={(id) => void chooseProfile(id)}
+          onNew={() => setRoute({ name: 'firstRun' })}
+          onBack={profile ? () => setRoute({ name: 'settings' }) : undefined}
+        />
+      );
   }
 
   if (!profile) return <div className="theme" />;
@@ -78,6 +102,7 @@ export function App() {
       return (
         <Landing
           packs={profile.enrollments.flatMap((e) => packs.filter((p) => p.manifest.code === e.code))}
+          progress={progress}
           onOpen={(code) => setRoute({ name: 'language', code })}
           onSettings={() => setRoute({ name: 'settings' })}
         />
@@ -90,7 +115,6 @@ export function App() {
           profile={profile}
           onProfile={(updated) => setProfiles((all) => all.map((p) => (p.id === updated.id ? updated : p)))}
           onHome={home}
-          onSpecimen={() => setRoute({ name: 'specimen' })}
           onSwitchProfile={() => setRoute({ name: 'profiles' })}
         />
       );
@@ -98,8 +122,7 @@ export function App() {
     case 'language': {
       const pack = packs.find((p) => p.manifest.code === route.code);
       if (!pack) return <div className="theme" />;
-      const section = pack.sections[0];
-      return section ? <SectionScreen pack={pack} section={section} onHome={home} /> : <LanguageHome pack={pack} onHome={home} />;
+      return <Study key={pack.manifest.code} pack={pack} profile={profile} onHome={endSession} />;
     }
   }
 }

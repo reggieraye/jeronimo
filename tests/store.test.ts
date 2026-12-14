@@ -99,23 +99,26 @@ describe('key vault', () => {
     decrypt: async (data) => Buffer.from(data).reverse().toString('utf8'),
   };
 
-  it('stores keys per profile and reports only whether each exists', async () => {
+  it('stores keys per profile and reports only the provider of each', async () => {
     const path = join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'keys.bin');
     const vault = new KeyVault(path, cipher);
-    expect((await vault.status(1)).languageModel).toBe(false);
+    expect((await vault.status(1)).languageModel).toBeNull();
 
-    const status = await vault.save(1, { languageModel: ' secret ', textToSpeech: '' });
-    expect(status).toEqual({ languageModel: true, textToSpeech: false, speechToText: false, pronunciation: false });
-    expect((await vault.status(2)).languageModel).toBe(false);
+    const status = await vault.save(1, {
+      languageModel: { provider: 'google', key: ' secret ' },
+      textToSpeech: { provider: 'elevenlabs', key: '' },
+    });
+    expect(status).toEqual({ languageModel: 'google', textToSpeech: null, speechToText: null, pronunciation: null });
+    expect((await vault.status(2)).languageModel).toBeNull();
     expect(JSON.stringify(status)).not.toContain('secret');
 
-    expect((await new KeyVault(path, cipher).status(1)).languageModel).toBe(true);
-    expect((await vault.save(1, { languageModel: '' })).languageModel).toBe(false);
+    expect((await new KeyVault(path, cipher).status(1)).languageModel).toBe('google');
+    expect((await vault.save(1, { languageModel: { provider: 'google', key: '' } })).languageModel).toBeNull();
   });
 
   it('saves nothing when the computer cannot encrypt', async () => {
     const path = join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'keys.bin');
     const vault = new KeyVault(path, { ...cipher, available: async () => false });
-    await expect(vault.save(1, { languageModel: 'x' })).rejects.toThrow();
+    await expect(vault.save(1, { languageModel: { provider: 'anthropic', key: 'x' } })).rejects.toThrow();
   });
 });

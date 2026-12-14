@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { STRICTNESS, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type Preferences, type Profile, type Strictness } from '../../../shared/types';
+import { STRICTNESS, STUDY_MODES, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type Preferences, type Profile, type Strictness, type StudyMode } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
@@ -10,6 +10,11 @@ const STRICTNESS_MEANS: Record<Strictness, string> = {
   lenient: 'Small errors in spelling and accents are accepted.',
   standard: 'Every error is marked, but only errors of meaning or grammar lower the grade.',
   strict: 'Every error lowers the grade, including errors in accents and punctuation.',
+};
+
+const STUDY_MODE_NAMES: Record<StudyMode, string> = {
+  break: 'Full sessions, with new material',
+  term: 'Review only, 10 minutes',
 };
 
 /** A number that is saved when the learner leaves the field, if it is within range. */
@@ -41,7 +46,7 @@ function NumberSetting({
       <span className="t-label">{label}</span>
       <span className="with-unit">
         <input
-          className="field"
+          className="field short"
           inputMode="decimal"
           value={text}
           onChange={(e) => setText(e.target.value)}
@@ -65,26 +70,34 @@ export function Settings({
   profile,
   onProfile,
   onHome,
-  onSpecimen,
   onSwitchProfile,
 }: {
   packs: LoadedPack[];
   profile: Profile;
   onProfile: (profile: Profile) => void;
   onHome: () => void;
-  onSpecimen: () => void;
   onSwitchProfile: () => void;
 }) {
   const [status, setStatus] = useState<KeyStatus>();
   const [keys, setKeys] = useState<KeyEntry>({});
   const [message, setMessage] = useState('');
+  const [exported, setExported] = useState('');
+
+  const download = async () => {
+    try {
+      const folder = await bridge().exportData(profile.id);
+      if (folder) setExported(`Saved to ${folder}`);
+    } catch (error) {
+      setExported(error instanceof Error ? error.message : String(error));
+    }
+  };
 
   useEffect(() => {
     void bridge().keyStatus(profile.id).then(setStatus);
   }, [profile.id]);
 
   const saveKeys = async () => {
-    const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.trim())) as KeyEntry;
+    const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.key.trim())) as KeyEntry;
     try {
       setStatus(await bridge().saveKeys(profile.id, entered));
       setKeys({});
@@ -97,7 +110,7 @@ export function Settings({
   const setEnrollments = async (enrollments: Enrollment[]) => onProfile(await bridge().setEnrollments(profile.id, enrollments));
   const update = async (changes: Partial<Preferences>) => onProfile(await bridge().updatePreferences(profile.id, changes));
 
-  const dirty = Object.values(keys).some((value) => value?.trim());
+  const dirty = Object.values(keys).some((value) => value?.key.trim());
 
   return (
     <div className="theme">
@@ -111,11 +124,11 @@ export function Settings({
           </button>
         </div>
         <div className="page-center" style={{ justifyContent: 'flex-start', paddingTop: 24 }}>
-          <div className="column" style={{ gap: 44 }}>
+          <div className="column settings">
             <h1 className="t-section-title">Settings</h1>
 
             <section className="settings-group">
-              <h2 className="t-label ruled">Languages</h2>
+              <h2 className="t-rule-heading">Languages</h2>
               <LanguageEditor
                 packs={packs}
                 enrollments={profile.enrollments}
@@ -125,9 +138,29 @@ export function Settings({
             </section>
 
             <section className="settings-group">
-              <h2 className="t-label ruled">Session length</h2>
+              <h2 className="t-rule-heading">Sessions</h2>
+              <div className="setting">
+              <label className="labeled">
+                <span className="t-label">Study pattern</span>
+                <select className="select" value={profile.studyMode} onChange={(e) => void update({ studyMode: e.target.value as StudyMode })}>
+                  {STUDY_MODES.map((mode) => (
+                    <option key={mode} value={mode}>
+                      {STUDY_MODE_NAMES[mode]}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              {profile.studyMode === 'term' && (
+                <p className="t-gloss">
+                  Review-only sessions are meant for times when you cannot study regularly. They add no new material, and reviews
+                  come due less often.
+                </p>
+              )}
+              </div>
+              <div className="setting">
               <NumberSetting
                 label="Minutes a day"
+                unit="minutes"
                 value={profile.dailyMinutes}
                 min={5}
                 max={600}
@@ -137,10 +170,12 @@ export function Settings({
                 Each part of a session is scaled to this length. {split(profile.dailyMinutes)} A shorter session covers the same
                 course over more days. Reviews always come first.
               </p>
+              </div>
             </section>
 
             <section className="settings-group">
-              <h2 className="t-label ruled">Difficulty</h2>
+              <h2 className="t-rule-heading">Difficulty</h2>
+              <div className="setting">
               <NumberSetting
                 label="Passing threshold for tests"
                 unit="%"
@@ -149,6 +184,8 @@ export function Settings({
                 max={100}
                 onCommit={(passMark) => void update({ passMark })}
               />
+              </div>
+              <div className="setting">
               <label className="labeled">
                 <span className="t-label">Grading</span>
                 <select
@@ -167,10 +204,12 @@ export function Settings({
                 {STRICTNESS_MEANS[profile.strictness]} Both settings are saved now and take effect when tests are graded, in phase 3
                 of the build.
               </p>
+              </div>
             </section>
 
             <section className="settings-group">
-              <h2 className="t-label ruled">Spending</h2>
+              <h2 className="t-rule-heading">Spending</h2>
+              <div className="setting">
               <NumberSetting
                 label="Monthly spending limit on the AI tech that runs this app"
                 unit="USD"
@@ -183,10 +222,11 @@ export function Settings({
                 <div style={{ width: '0%' }} />
               </div>
               <p className="t-gloss">$0.00 spent this month. Spending is counted once service keys have been entered.</p>
+              </div>
             </section>
 
             <section className="settings-group">
-              <h2 className="t-label ruled">Service keys</h2>
+              <h2 className="t-rule-heading">Service keys</h2>
               <KeyFields values={keys} status={status} onChange={setKeys} />
               <div className="row">
                 <p className="t-gloss">{message || 'Keys are encrypted on this computer and never exported or backed up.'}</p>
@@ -197,20 +237,22 @@ export function Settings({
             </section>
 
             <section className="settings-group">
-              <h2 className="t-label ruled">Your data</h2>
+              <h2 className="t-rule-heading">Your data</h2>
+              <div className="setting">
               <BackupFolder folder={profile.backupFolder} onChange={(backupFolder) => void update({ backupFolder })} />
+              </div>
+              <div className="setting">
               <div className="row">
                 <p className="t-body">Download all of my coursework in an open format</p>
-                <button className="quiet" disabled>
+                <button className="quiet" onClick={() => void download()}>
                   Download
                 </button>
               </div>
-              <p className="t-gloss">Downloads will be available in the next phase of the build.</p>
+              <p className="t-gloss" style={{ overflowWrap: 'anywhere' }}>
+                {exported || 'The download can be restored on another computer from the first screen of a new installation.'}
+              </p>
+              </div>
             </section>
-
-            <button className="quiet" style={{ alignSelf: 'flex-start' }} onClick={onSpecimen}>
-              Font specimen
-            </button>
           </div>
         </div>
       </div>

@@ -1,19 +1,35 @@
 import { useEffect, useRef, useState } from 'react';
-import type { LoadedPack, Section } from '../../../shared/types';
+import { locate, placeName } from '../../../shared/course';
+import type { LoadedPack, Position, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { PackContext } from '../text';
 import { PageView } from '../parts/pages';
 
-interface Position {
-  part: number;
-  page: number;
-}
-
 const later = (a: Position, b: Position): Position => (a.part > b.part || (a.part === b.part && a.page > b.page) ? a : b);
 
-export function SectionScreen({ pack, section, onHome }: { pack: LoadedPack; section: Section; onHome: () => void }) {
-  const [at, setAt] = useState<Position>({ part: 0, page: 0 });
-  const [furthest, setFurthest] = useState<Position>({ part: 0, page: 0 });
+export function SectionScreen({
+  pack,
+  section,
+  start = { part: 0, page: 0 },
+  onPosition,
+  onContents,
+  onHome,
+}: {
+  pack: LoadedPack;
+  section: Section;
+  /** The furthest place the learner reached before. */
+  start?: Position;
+  /** Called with the furthest place reached, and with `finished` true when the last page is passed. */
+  onPosition?: (position: Position, finished: boolean) => void | Promise<void>;
+  /** Returns to the contents of the course. */
+  onContents: () => void;
+  onHome: () => void;
+}) {
+  // A saved place is checked against the section, in case the pack has changed since.
+  const part0 = Math.min(Math.max(start.part, 0), section.parts.length - 1);
+  const safeStart = { part: part0, page: Math.min(Math.max(start.page, 0), section.parts[part0]!.pages.length - 1) };
+  const [at, setAt] = useState<Position>(safeStart);
+  const [furthest, setFurthest] = useState<Position>(safeStart);
   const main = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -22,9 +38,14 @@ export function SectionScreen({ pack, section, onHome }: { pack: LoadedPack; sec
 
   const go = (next: Position) => {
     setAt(next);
-    setFurthest((f) => later(f, next));
+    const reached = later(furthest, next);
+    if (reached !== furthest) {
+      setFurthest(reached);
+      onPosition?.(reached, false);
+    }
   };
 
+  const place = locate(pack, section.id);
   const part = section.parts[at.part]!;
   const page = part.pages[at.page]!;
   const lastPage = at.page === part.pages.length - 1;
@@ -33,14 +54,17 @@ export function SectionScreen({ pack, section, onHome }: { pack: LoadedPack; sec
   const forward = () => {
     if (!lastPage) go({ part: at.part, page: at.page + 1 });
     else if (!lastPart) go({ part: at.part + 1, page: 0 });
-    else onHome();
+    else {
+      // The contents are read afresh once the section is recorded as finished.
+      void Promise.resolve(onPosition?.(at, true)).then(onContents);
+    }
   };
 
   // Back always leads somewhere: the page before, the end of the part before, or out of the section.
   const back = () => {
     if (at.page > 0) go({ part: at.part, page: at.page - 1 });
     else if (at.part > 0) go({ part: at.part - 1, page: section.parts[at.part - 1]!.pages.length - 1 });
-    else onHome();
+    else onContents();
   };
 
   // Progress is a bar, never a count of parts.
@@ -55,6 +79,17 @@ export function SectionScreen({ pack, section, onHome }: { pack: LoadedPack; sec
             Jeronimo
           </button>
 
+          <button className="t-rail rail-place" onClick={onContents}>
+            {place ? (
+              <>
+                {placeName(place)}:
+                <br />
+                {place.unitTitle}
+              </>
+            ) : (
+              'Contents'
+            )}
+          </button>
           <p className="t-rail-title">{section.title}</p>
           {section.parts.map((p, index) => {
             // The part being read carries weight; parts already met are links; parts ahead are faint.

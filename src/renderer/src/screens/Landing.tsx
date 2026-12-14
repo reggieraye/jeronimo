@@ -1,17 +1,16 @@
 import type { LoadedPack } from '../../../shared/types';
 import { paletteVars } from '../theme';
-import { BAND_TICKS, describeProgress, sampleProgress } from '../sample';
+import { BAND_TICKS, describeProgress } from '../../../shared/levels';
 
 export function artUrl(pack: LoadedPack, artId: string): string | undefined {
   const record = pack.art.find((a) => a.id === artId);
   return record ? `pack://${pack.manifest.code}/${record.file}` : undefined;
 }
 
-function Tile({ pack, onOpen }: { pack: LoadedPack; onOpen: () => void }) {
+function Tile({ pack, progress, onOpen }: { pack: LoadedPack; progress: number; onOpen: () => void }) {
   const { manifest } = pack;
   const art = pack.art.find((a) => a.id === manifest.tile?.art);
   const [x, y] = manifest.tile?.focus ?? [50, 50];
-  const progress = sampleProgress(manifest.code);
   return (
     <button className="tile" style={paletteVars(manifest.palette)} onClick={onOpen}>
       <div className="tile-band t-language-name">{manifest.name}</div>
@@ -31,10 +30,13 @@ function Tile({ pack, onOpen }: { pack: LoadedPack; onOpen: () => void }) {
 /** One tile per language, in the order given: the order the learner added them. */
 export function Landing({
   packs,
+  progress = {},
   onOpen,
   onSettings,
 }: {
   packs: LoadedPack[];
+  /** Bar positions from 0 to 1, by language code. */
+  progress?: Record<string, number>;
   onOpen: (code: string) => void;
   onSettings: () => void;
 }) {
@@ -48,9 +50,9 @@ export function Landing({
           </button>
         </div>
         <div className="page-center">
-          <div className="tiles">
+          <div className={packs.length > 3 ? 'tiles rows' : 'tiles'}>
             {packs.map((pack) => (
-              <Tile key={pack.manifest.code} pack={pack} onOpen={() => onOpen(pack.manifest.code)} />
+              <Tile key={pack.manifest.code} pack={pack} progress={progress[pack.manifest.code] ?? 0} onOpen={() => onOpen(pack.manifest.code)} />
             ))}
           </div>
         </div>

@@ -4,10 +4,13 @@ export function Profiles({
   profiles,
   onChoose,
   onNew,
+  onBack,
 }: {
   profiles: Profile[];
   onChoose: (id: number) => void;
   onNew: () => void;
+  /** Returns to where the learner came from. Absent when no profile is open yet. */
+  onBack?: () => void;
 }) {
   return (
     <div className="theme">
@@ -20,9 +23,18 @@ export function Profiles({
                 {profile.name}
               </button>
             ))}
-            <button className="quiet" style={{ alignSelf: 'flex-start', marginTop: 16 }} onClick={onNew}>
-              New profile
-            </button>
+            <div className="footer" style={{ marginTop: 16 }}>
+              {onBack ? (
+                <button className="quiet" onClick={onBack}>
+                  Back
+                </button>
+              ) : (
+                <span />
+              )}
+              <button className="quiet" onClick={onNew}>
+                New profile
+              </button>
+            </div>
           </div>
         </div>
       </div>

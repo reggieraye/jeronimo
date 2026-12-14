@@ -15,11 +15,14 @@ Jeronimo is a local desktop language-learning app. Reggie Raye directs; Claude b
 
 - Less is more: close to one element per screen, easy wayfinding, never a black background.
 - The files in `docs/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
-- Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates (German crimson-brown, Russian slightly undersaturated Prussian blue, Spanish orange-leaning red); a complementary color appears only where contrast is needed.
+- Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates; a complementary color appears only where contrast is needed. The inks are Spanish orange-leaning red, German Prussian blue, Russian russet brown, French purple, Italian olive, Polish crimson, Ukrainian sky blue, Mandarin emerald green, and Arabic goldenrod. An ink need not be a national color. What matters most is that the nine look good side by side on the landing page.
 - Type follows `docs/type-system.md`: four sizes (40, 26, 20, 15), two weights, Source Serif 4 for reading and IBM Plex Sans for labels and buttons. Every piece of text takes one role from that document and looks the same wherever it appears. Do not introduce a size, weight, or style outside it; if a screen seems to need one, raise it with Reggie.
 - Text in the language being learned is set at the same size as the English that explains it, tables included. A form is picked out by weight, never by color, and its English companion differs only by a quieter color. In an exercise the instruction is full color and every prompt is the quieter color, whichever language the prompt is in.
 - Italics only for a word that is mentioned and not used; never for headings. No small capitals.
+- A heading is never smaller than the text under it. The groups on the Settings page take the heading role.
 - Strong weight is for headings, labels, and cited forms of the language. Instructions and attributions are never bold. Every attribution (a source, a speaker, a persona and accent, a caption) is set the same way, as a note.
+- A course is divided into levels (A1 to C1), units, and sections, and the app always shows where the learner is among them. Name them the same way everywhere: "Level A1", "Unit 2: Nouns and Verbs", and "Level A1, Unit 2" for a section's place. In the contents of a course a level takes the heading role, a unit is text size and strong, and a section is text size and plain. The next section is marked by the Continue button on its row. A section behind the learner, finished or placed out of, carries a check in the language's ink and stays open for reference.
+- The names of units are titles, in title case, like the names of sections.
 - Section and page titles are in title case ("The Gender of Nouns"). Headings inside a part, outline entries, and labels are in sentence case.
 - One text column, flush left. Only the plate that opens a section is centered.
 - A page may scroll when its content belongs together in one piece; do not break a chunk up to fit the window. Use the window's empty space generously.
@@ -32,6 +35,13 @@ Jeronimo is a local desktop language-learning app. Reggie Raye directs; Claude b
 - Spanish ink is `#C6361C` for now.
 - No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores stay off the landing page.
 - Artwork is human-made and public domain, approved by Reggie one image at a time, each with a two-line caption (what it is; the book or collection).
+- The two caption lines stand below the artwork, set as a note. They do not appear on hover.
+- Choosing the artwork that opens a section:
+  - Prefer a work that matches the subject of the section, even allusively or metaphorically.
+  - Prefer a work made in the region of the language, or by someone from it.
+  - Prefer a horizontal work, which fits the window better.
+  - Draw on the master works that museums and Wikimedia Commons have released openly.
+- Choosing the painting on a language's tile: it should be evocative and romantic in the old sense, in the academic oil style, by a painter who traveled to or lived in the country, and cropped to a level of detail similar to the other tiles.
 
 ## Engineering rules
 

@@ -1,4 +1,5 @@
-import { PART_KINDS, type LoadedPack } from './types';
+import { ITEM_TYPES, PART_KINDS, SKILLS, type LoadedPack } from './types';
+import { LEVELS } from './levels';
 
 const HEX = /^#[0-9A-Fa-f]{6}$/;
 const PALETTE_KEYS = ['ink', 'paper', 'rule', 'tint', 'track', 'text', 'muted', 'onInk', 'contrast'] as const;
@@ -58,6 +59,58 @@ export function validatePack(pack: LoadedPack): string[] {
   for (const [word, entry] of Object.entries(pack.glosses)) {
     if (!entry.gloss) problems.push(`${where}: gloss for "${word}" is empty`);
     if (word !== word.toLowerCase()) problems.push(`${where}: gloss key "${word}" must be lowercase`);
+  }
+
+  const levelNames = LEVELS.map((l) => l.name as string);
+  let previous = 0;
+  for (const level of m.levels ?? []) {
+    if (!levelNames.includes(level.name)) problems.push(`${where}: unknown level "${level.name}"`);
+    if (!(level.items > previous)) problems.push(`${where}: level ${level.name} must hold more items than the level before it`);
+    previous = level.items;
+  }
+  if (pack.items.length > 0 && !m.levels?.length) problems.push(`${where}: a pack with items must say how many items each level holds`);
+
+  let levelAt = -1;
+  for (const level of m.course ?? []) {
+    const index = levelNames.indexOf(level.level);
+    if (index < 0) problems.push(`${where}: unknown level "${level.level}" in the course`);
+    else if (index <= levelAt) problems.push(`${where}: the levels of the course must be in order, each once`);
+    levelAt = Math.max(levelAt, index);
+    if (!level.units?.length) problems.push(`${where}, level ${level.level}: needs at least one unit`);
+    for (const unit of level.units ?? []) {
+      if (!unit.title) problems.push(`${where}, level ${level.level}: a unit has no title`);
+      if (!unit.sections?.length) problems.push(`${where}, unit "${unit.title}": needs at least one section`);
+      for (const ref of unit.sections ?? []) {
+        if (!ref.title) problems.push(`${where}, unit "${unit.title}": a section has no title`);
+      }
+    }
+  }
+  if (!Array.isArray(m.course)) problems.push(`${where}: the course is missing`);
+
+  const itemIds = new Set<string>();
+  const sectionIds = new Set(pack.sections.map((s) => s.id));
+  for (const item of pack.items) {
+    const at = `${where}, item ${item.id}`;
+    if (!item.id || itemIds.has(item.id)) problems.push(`${at}: id is missing or repeated`);
+    itemIds.add(item.id);
+    if (!ITEM_TYPES.includes(item.type)) problems.push(`${at}: unknown type "${item.type}"`);
+    if (!levelNames.includes(item.level)) problems.push(`${at}: unknown level "${item.level}"`);
+    if (!(item.rank >= 1)) problems.push(`${at}: rank must be 1 or more`);
+    if (!sectionIds.has(item.section)) problems.push(`${at}: section "${item.section}" is not in the pack`);
+    const skills = Object.keys(item.cards ?? {});
+    if (skills.length === 0) problems.push(`${at}: needs at least one card`);
+    for (const skill of skills) {
+      if (!(SKILLS as readonly string[]).includes(skill)) problems.push(`${at}: unknown skill "${skill}"`);
+      const card = item.cards[skill as (typeof SKILLS)[number]]!;
+      if (!card.instruction || !card.prompt || !card.answers?.length || card.answers.some((a) => !a)) {
+        problems.push(`${at}, ${skill}: needs an instruction, a prompt, and at least one answer`);
+      }
+    }
+  }
+  for (const item of pack.items) {
+    for (const needed of item.requires ?? []) {
+      if (!itemIds.has(needed)) problems.push(`${where}, item ${item.id}: requires "${needed}", which is not in the pack`);
+    }
   }
 
   for (const section of pack.sections) {

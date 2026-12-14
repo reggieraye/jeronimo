@@ -1,0 +1,123 @@
+import { useEffect, useRef } from 'react';
+import { outline } from '../../../shared/course';
+import type { LoadedPack } from '../../../shared/types';
+import { paletteVars } from '../theme';
+
+/** The mark on a section or unit that is behind the learner. */
+function Check({ label }: { label: string }) {
+  return (
+    <svg className="check" viewBox="0 0 20 20" role="img" aria-label={label}>
+      <path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" strokeWidth="2" />
+    </svg>
+  );
+}
+
+/**
+ * The contents of a course: its levels, their units, and each unit's sections.
+ * A section behind the learner, finished or placed out of, carries a check and
+ * can be opened again. The section to study next carries the Continue button. Sections further on are faint.
+ */
+export function Contents({
+  pack,
+  current,
+  finished,
+  note,
+  due,
+  onReview,
+  onOpen,
+  onHome,
+}: {
+  pack: LoadedPack;
+  /** The id of the section to study next, or null when there is none. */
+  current: string | null;
+  finished: string[];
+  /** A remark about the course, shown under its name. */
+  note?: string;
+  /** Reviews still waiting today. */
+  due: number;
+  onReview: () => void;
+  onOpen: (sectionId: string) => void;
+  onHome: () => void;
+}) {
+  const levels = outline(pack);
+  const here = useRef<HTMLLIElement>(null);
+
+  // A long course opens at the learner's place in it, unless reviews are waiting: that line is at the head of the page.
+  useEffect(() => {
+    if (due === 0) here.current?.scrollIntoView({ block: 'center' });
+  }, [due]);
+
+  return (
+    <div className="theme" style={paletteVars(pack.manifest.palette)}>
+      <div className="page">
+        <div className="page-top">
+          <button className="t-logotype" onClick={onHome}>
+            Jeronimo
+          </button>
+        </div>
+        <div className="page-center" style={{ justifyContent: 'flex-start', paddingTop: 24 }}>
+          <div className="column contents">
+            <div className="contents-head">
+              <h1 className="t-section-title">{pack.manifest.name}</h1>
+              {note && <p className="t-body">{note}</p>}
+              {due > 0 && (
+                <div className="contents-due">
+                  <p className="t-body">{due === 1 ? 'One review is due today.' : `${due} reviews are due today.`}</p>
+                  <button className="quiet" onClick={onReview}>
+                    Review
+                  </button>
+                </div>
+              )}
+            </div>
+            {levels.map((level) => (
+              <section key={level.level} className="contents-level">
+                <h2 className="t-rule-heading">Level {level.level}</h2>
+                {level.units.map((unit) => (
+                  <div key={unit.number} className="contents-unit">
+                    <div className="contents-unit-head">
+                      <h3 className="t-unit">
+                        Unit {unit.number}: {unit.title}
+                      </h3>
+                      {unit.sections.every((s) => s.id !== null && finished.includes(s.id)) && <Check label="Unit completed" />}
+                    </div>
+                    <ol className="contents-sections">
+                      {unit.sections.map((section) => {
+                        if (section.id !== null && section.id === current) {
+                          const id = section.id;
+                          return (
+                            <li key={section.title} ref={here} className="contents-row">
+                              <span className="t-body">{section.title}</span>
+                              <button className="action" onClick={() => onOpen(id)}>
+                                Continue
+                              </button>
+                            </li>
+                          );
+                        }
+                        if (section.id !== null && finished.includes(section.id)) {
+                          const id = section.id;
+                          return (
+                            <li key={section.title} className="contents-row">
+                              <button className="t-body contents-link" onClick={() => onOpen(id)}>
+                                {section.title}
+                              </button>
+                              <Check label="Completed" />
+                            </li>
+                          );
+                        }
+                        return (
+                          <li key={section.title} className="contents-row">
+                            <span className="t-body ahead">{section.title}</span>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  </div>
+                ))}
+              </section>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -104,7 +104,7 @@ Fonts are bundled with the app so they work offline. They must cover Latin and C
 
 - One section is eight parts, each on its own screen holding close to one element.
 - The left rail is fixed and holds only the items listed in the app map.
-- Each language has its own muted pastel paper color, set in its settings. Pages outside a language run from wheat to goldenrod. German is a crimson-brown, Russian a slightly undersaturated Prussian blue, Spanish an orange-leaning red. Within a language that color predominates, and a complementary color appears only where contrast is needed.
+- Each language has its own muted pastel paper color, set in its settings. Pages outside a language run from wheat to goldenrod. Spanish is an orange-leaning red, German Prussian blue, Russian russet brown, French purple, Italian olive, Polish crimson, Ukrainian sky blue, Mandarin emerald green, and Arabic goldenrod. Within a language that color predominates, and a complementary color appears only where contrast is needed.
 - Backtracking is always possible. Every completed section stays readable in full, and a small mark in the margin shows each place an error was made. The rail's list of finished parts leads back to them.
 
 ### Artwork
@@ -170,14 +170,29 @@ t^{*} = S_i \, \frac{\ln r}{\ln 0.9}
 
 t\* is the wait before the next review. r is the target retention: the recall probability at which a review is due. On breaks r is 0.9, so the wait equals S\_i. During the school year r is 0.8, so the wait is about 2.1 times S\_i and the review load roughly halves.
 
-### Stages
+### Levels, units, and sections
 
-| Stage | Level | Content | Exit test |
-| --- | --- | --- | --- |
-| 0. Sound and script | Before A1 | Sound contrasts trained with many voices, the script, about 300 words, survival chunks. About 20 hours | Dictation of simple sentences at 90% |
-| 1. Core | A1 to A2 | The 2,000 most frequent word families, all core morphology taught outright with paradigm tables | 15-minute conversation on prepared topics |
-| 2. Expansion | B1 to B2 | To 5,000 families, complex syntax, authentic text as the default | 30-minute unprepared conversation |
-| 3. Polish | C1 | Error-driven repair, long-tail and academic vocabulary, register, speed | Oral exam against C1 descriptors |
+A course is divided three ways, as a textbook series is. The level says how far the learner has come. The unit and the section say what is being studied now.
+
+| Division | What it is | Size |
+| --- | --- | --- |
+| Level | One of the five levels A1, A2, B1, B2, and C1. These are the levels on the tile's progress bar | Several months of daily study |
+| Unit | A run of about five sections on related grammar, closed by a review test | About 25 hours, so about a month at 60 minutes a day |
+| Section | One grammar topic, described below | About 5 hours, so 5 days at 60 minutes |
+
+The number of units in a level follows from its vocabulary. The figures are estimates until the packs are written.
+
+| Level | New items | Sections | Units | Test at the end of the level |
+| --- | --- | --- | --- | --- |
+| A1 | 1,000 | 25 | 5 | Dictation and a 10-minute conversation on prepared topics |
+| A2 | 1,000 | 25 | 5 | 15-minute conversation on prepared topics |
+| B1 | 1,500 | 38 | 8 | 20-minute unprepared conversation |
+| B2 | 1,500 | 38 | 8 | 30-minute unprepared conversation |
+| C1 | 3,000 | 75 | 15 | Oral exam against C1 descriptors |
+
+The method changes with the level. In A1 and A2 the 2,000 most frequent word families and all core morphology are taught outright with paradigm tables. In B1 and B2 the course reaches 5,000 families and complex syntax, and authentic text becomes the default. C1 is error-driven repair, long-tail and academic vocabulary, register, and speed.
+
+Each course opens with an introduction to sounds and spelling, which is the first unit of A1. It trains the sound contrasts with many voices and teaches the script, about 300 words, and survival chunks. It takes about 20 hours and ends with a dictation of simple sentences at 90%. It is a unit like any other, and is not a level of its own.
 
 ### Section
 
@@ -204,7 +219,7 @@ c is coverage. n is the number of running words in the text. k is how many of th
 
 Reviews open every session. Minutes for a 60-minute day:
 
-| Part | Stage 1 | Stage 3 |
+| Part | A1 and A2 | C1 |
 | --- | --- | --- |
 | Reviews | 15 | 10 |
 | Grammar and new items | 20 | 8 |
@@ -222,7 +237,7 @@ Maintenance review is 10 minutes, 3 days a week, reviews only, ordered by how fr
 N \approx \frac{R \, \bar{t}}{7}
 ```
 
-N is the number of items maintenance review can keep alive. R is reviews per week (225). t-bar is the average wait between reviews in days. At an average wait of 60 days, N is about 1,900 items, roughly one stage of the course. Beyond that, the least valuable items lapse and are relearned at the next break.
+N is the number of items maintenance review can keep alive. R is reviews per week (225). t-bar is the average wait between reviews in days. At an average wait of 60 days, N is about 1,900 items, roughly two levels of the course. Beyond that, the least valuable items lapse and are relearned at the next break.
 
 ### Placement
 
@@ -253,7 +268,9 @@ A language pack is a folder of plain files that the engine reads. Adding a langu
 | Art | Each image with its caption, source, and license |
 | Voices | Personas, accent regions, and the voice used for each |
 
-### Spanish: polish, entering at stage 3
+### Spanish: entering at C1
+
+The Spanish course is written from the start of A1, like every other course, so that a learner who knows nothing can begin it. Reggie's own placement puts him at C1. The sections he places out of stay open for reference and are marked with a check in the contents.
 
 Placement decides the exact repair list. From Reggie's own account it will include:
 
@@ -263,9 +280,9 @@ Placement decides the exact repair list. From Reggie's own account it will inclu
 - Long-tail vocabulary: frequency ranks 5,000 to 20,000, taught on picture plates grouped by field (the body and injuries, water and weather, kitchen, tools, verbs of motion).
 - Academic vocabulary: abstract nouns, connectors, and reporting verbs, met in essays and journalism.
 
-Spanish sections use the stage 3 time split. Listening runs 80% Latin American and 20% Spain, with each speaker's origin labeled.
+Spanish sections use the C1 time split. Listening runs 80% Latin American and 20% Spain, with each speaker's origin labeled.
 
-### German: restart at stage 0
+### German: restart at the introduction
 
 Placement credits the vocabulary Reggie already recognizes, so those items skip instruction, but sounds, gender, and grammar start from the beginning. Every noun is one item with its article and plural, and gender is tested on every production.
 
@@ -286,7 +303,7 @@ German has three standard varieties: those of Germany, Austria, and Switzerland.
 
 ### Russian: dormant
 
-The tile sits on the landing page at zero. The pack is a stub until Reggie activates it, at which point stage 0 covers printed and handwritten Cyrillic, stress and vowel reduction, and hard versus soft consonants.
+The tile sits on the landing page at zero. The pack is a stub until Reggie activates it, at which point the introduction covers printed and handwritten Cyrillic, stress and vowel reduction, and hard versus soft consonants.
 
 ### Mandarin: reserved, not built
 
@@ -311,15 +328,15 @@ Only public-domain or openly licensed material ships in the repository. Anything
 
 Mexico, Germany, and Russia in Perspective are country studies with a chapter on society. The institute's Cultural Orientation series, which is closer to a conduct manual, was not listed for these three when checked. Culture Matters is a general cross-cultural workbook, not country-specific. Photographs inside government guides can carry their own credits, so text is quoted and images are not reused. Reddit posts are not openly licensed and stay out of the repository.
 
-### Readings by stage
+### Readings by level
 
-| Stage | Graded channel | Authentic channel |
+| Level | Graded channel | Authentic channel |
 | --- | --- | --- |
-| 1 | Retellings of famous children's stories | Proverbs, rhymes, single lines of famous poems, glossed and learned by heart |
-| 2 | Graded culture and history pieces | Children's classics in the original, short stories, passages from out-of-copyright textbooks |
-| 3 | Off by default | Essays, literature, linked journalism. Model-written text only when nothing of the right length exists |
+| A1 and A2 | Retellings of famous children's stories | Proverbs, rhymes, single lines of famous poems, glossed and learned by heart |
+| B1 and B2 | Graded culture and history pieces | Children's classics in the original, short stories, passages from out-of-copyright textbooks |
+| C1 | Off by default | Essays, literature, linked journalism. Model-written text only when nothing of the right length exists |
 
-Conversation scenarios and listening use contemporary speech (interviews, film dialogue, broadcasts) at every stage, because literary register is the wrong model for speaking.
+Conversation scenarios and listening use contemporary speech (interviews, film dialogue, broadcasts) at every level, because literary register is the wrong model for speaking.
 
 ### Artwork
 
@@ -382,7 +399,7 @@ All learner data lives in one local SQLite database file and a plain-file export
 | --- | --- | --- |
 | Profile | User | Name, language of explanation, creation date |
 | Learner parameters | Shared parameter | Scheduler weights, grading strictness, pass mark, response-time baseline, error-tendency tags |
-| Enrollment | Language the user has added | Stage, active or dormant, accent mix, speaking model, daily minutes, intensity, paper color |
+| Enrollment | Language the user has added | Level, unit, active or dormant, accent mix, speaking model, daily minutes, intensity, paper color |
 | Item state | Item and skill | Stability, difficulty, last review, due date, lapses |
 | Review log | Review | Time, item, skill, prompt, answer, grade, response time |
 | Section progress | Section | Parts completed, test score |
@@ -441,10 +458,10 @@ C is the cost of one minute of conversation. a is the share of the minute the pa
 
 | A 60-minute day at | Voice cost per day | Voice cost over a 30-day month |
 | --- | --- | --- |
-| Stage 1 (8 minutes conversation, 5 retelling) | $0.38 | $11 |
-| Stage 3 (15 minutes conversation, 10 retelling) | $0.73 | $22 |
+| A1 and A2 (8 minutes conversation, 5 retelling) | $0.38 | $11 |
+| C1 (15 minutes conversation, 10 retelling) | $0.73 | $22 |
 
-Generating a section's cached audio once costs about $0.24. A stage 1 month leaves about $14 of the $25 for the language model; a stage 3 month leaves about $3 and will likely exceed the cap. School-year months cost under $1. The spend meter enforces the cap: when the month's total reaches it, conversation switches to typed turns until the user raises it.
+Generating a section's cached audio once costs about $0.24. A month at A1 or A2 leaves about $14 of the $25 for the language model; a month at C1 leaves about $3 and will likely exceed the cap. School-year months cost under $1. The spend meter enforces the cap: when the month's total reaches it, conversation switches to typed turns until the user raises it.
 
 ### Licensing
 
@@ -462,8 +479,8 @@ Seven milestones, each ending in something Reggie can open and judge. The look c
 | 2. Engine | Data model, scheduler, review session, maintenance review, export, backup | A simulated 60 days of reviews produces the expected intervals, and an export restores into a fresh install |
 | 3. Services | The four service interfaces, key entry, spend meter, cached audio, grading of open answers | Model grades agree with hand grades on at least 45 of 50 answers per language, and the accent voices pass by ear |
 | 4. Conversation | Push-to-talk conversation, persona and animated character, debrief, errors marked on the finished part | A 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost |
-| 5. Spanish pack | Placement, the first six stage 3 sections with artwork, picture plates | Placement returns a repair list, and a full section works offline apart from conversation |
-| 6. German pack | Stage 0 and the twelve sections listed, sound drills with scoring | Reggie completes section 1 and passes its dictation |
+| 5. Spanish pack | Placement, the first six C1 sections with artwork, picture plates | Placement returns a repair list, and a full section works offline apart from conversation |
+| 6. German pack | The introduction to sounds and the twelve sections listed, sound drills with scoring | Reggie completes section 1 and passes its dictation |
 | 7. Release | Installers, a read-me, a guide to writing language packs, the Russian stub | A second person installs it, adds keys, and reaches the landing page unaided |
 
 Every milestone carries automated tests that run with no network and no service keys.

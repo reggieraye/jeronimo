@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadPacks, resolvePackFile } from '../src/main/packs';
+import { locate, outline, placeName } from '../src/shared/course';
 import { validatePack } from '../src/shared/validate';
 import { tokenize } from '../src/shared/tokens';
 
@@ -42,6 +43,31 @@ describe('language packs', () => {
       }
     }
     expect([...missing]).toEqual([]);
+  });
+
+  it('places every German section in a level and a unit', () => {
+    const german = packs.find((p) => p.manifest.code === 'de')!;
+    const levels = outline(german);
+    expect(levels.map((l) => l.level)).toEqual(['A1']);
+    expect(levels[0]!.units.map((u) => u.number)).toEqual([1, 2, 3, 4, 5]);
+    // A written section is listed under the title in its own file; one still to be written has no id.
+    expect(levels[0]!.units[1]!.sections[0]).toEqual({ title: german.sections[0]!.title, id: german.sections[0]!.id });
+    expect(levels[0]!.units[0]!.sections.every((s) => s.id === null)).toBe(true);
+    const place = locate(german, german.sections[0]!.id)!;
+    expect(placeName(place)).toBe('Level A1, Unit 2');
+    expect(place.unitTitle).toBe('Nouns and Verbs');
+  });
+
+  it('reports a course whose levels are out of order or whose units are empty', () => {
+    const broken = structuredClone(packs.find((p) => p.manifest.code === 'de')!);
+    broken.manifest.course = [
+      { level: 'A2', units: [{ title: 'One', sections: [{ title: 'A Section' }] }] },
+      { level: 'A1', units: [{ title: '', sections: [] }] },
+    ];
+    const problems = validatePack(broken).join('\n');
+    expect(problems).toContain('levels of the course must be in order');
+    expect(problems).toContain('a unit has no title');
+    expect(problems).toContain('needs at least one section');
   });
 
   it('reports a pack that breaks the rules', () => {

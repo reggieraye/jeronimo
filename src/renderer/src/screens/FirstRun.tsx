@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import type { Enrollment, KeyEntry, LoadedPack, NewProfile } from '../../../shared/types';
+import type { Enrollment, KeyEntry, LoadedPack, NewProfile, Profile } from '../../../shared/types';
+import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
 import { LanguageEditor } from './LanguageEditor';
@@ -11,10 +12,13 @@ const LATER = 'This can be changed later in Settings.';
 export function FirstRun({
   packs,
   onDone,
+  onRestored,
   onCancel,
 }: {
   packs: LoadedPack[];
   onDone: (profile: NewProfile, keys: KeyEntry) => Promise<void>;
+  /** Called when the learner restores an export or a backup in place of creating a profile. */
+  onRestored: (profile: Profile) => void;
   onCancel?: () => void;
 }) {
   const [step, setStep] = useState(0);
@@ -54,6 +58,15 @@ export function FirstRun({
   };
   // A step label is a link once that step has been visited, as long as every step before it is complete.
   const canJump = (target: number) => target !== step && target <= reached && valid.slice(0, target).every(Boolean);
+
+  const restore = async () => {
+    try {
+      const profile = await bridge().restoreData();
+      if (profile) onRestored(profile);
+    } catch (error) {
+      setProblem(error instanceof Error ? error.message : String(error));
+    }
+  };
 
   const forward = async () => {
     if (step < STEPS.length - 1) return goTo(step + 1);
@@ -171,7 +184,9 @@ export function FirstRun({
                   Back
                 </button>
               ) : (
-                <span />
+                <button type="button" className="quiet" onClick={() => void restore()}>
+                  Restore from a backup
+                </button>
               )}
               <button type="submit" className="action" disabled={!ready || busy}>
                 {step === STEPS.length - 1 ? 'Finish' : 'Continue'}
