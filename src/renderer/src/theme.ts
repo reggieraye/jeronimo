@@ -31,8 +31,8 @@ export function paletteVars(p: Palette): CSSProperties {
 export type TypeChoice = 'serif' | 'plex-small';
 
 export const TYPE_CHOICES: { id: TypeChoice; label: string }[] = [
-  { id: 'serif', label: 'Source Serif 4 for notes and the outline' },
-  { id: 'plex-small', label: 'IBM Plex Sans for notes and the outline' },
+  { id: 'serif', label: 'Notes and the outline in Source Serif 4' },
+  { id: 'plex-small', label: 'Notes and the outline in IBM Plex Sans' },
 ];
 
 export function readTypeChoice(): TypeChoice {

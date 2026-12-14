@@ -18,8 +18,8 @@ export function BackupFolder({ folder, onChange }: { folder: string | null; onCh
         </button>
       </div>
       <p className="t-gloss">
-        After each session a copy of your coursework is saved here. A folder that syncs to the cloud protects it if this computer is
-        lost. Backups begin with the next phase of the build.
+        A copy of your coursework is saved here after each session. Choose a folder that syncs to the cloud to protect your work if
+        this computer is lost. Backups begin with the next phase of the build.
       </p>
     </div>
   );

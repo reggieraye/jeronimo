@@ -1,0 +1,60 @@
+# Jeronimo type system
+
+A draft, for Reggie to judge by eye on the font specimen page (Settings, then Font specimen). Where this and the type table in `docs/spec.md` disagree, this is newer and wins.
+
+The aim is that the look of a piece of text tells the reader what kind of text it is, the way it does in a well-set language textbook of the mid twentieth century. That takes few styles, used the same way every time.
+
+## The whole system
+
+- **Four sizes:** 40, 26, 20, and 15 pixels. Nothing is set at any other size.
+- **Two weights:** plain and strong.
+- **Two faces:** Source Serif 4 for everything that is read; IBM Plex Sans for labels and buttons, in sentence case.
+- **Three colors of text:** full, quiet, and faint. The language's ink is kept for the logotype and for things that are clicked.
+- **One alignment:** a single text column, flush left. Only the plate that opens a section is centered.
+
+## Roles
+
+Every piece of text takes exactly one role. A role looks the same wherever it appears.
+
+| Role | What it is | Setting |
+| --- | --- | --- |
+| Title | The name of a section, or of a page outside a language. At most one per page | Serif, 40, plain |
+| Heading | Names what follows it inside a part: a grammar rule, a reading | Serif, 26, strong |
+| Passage | A line of the language given whole to be learned by heart | Serif, 26, plain |
+| Explanation | English that explains | Serif, 20, plain |
+| Instruction | Tells the learner what to do | Serif, 20, strong |
+| The language | Anything in the language being learned, tables included | Serif, 20, plain |
+| Its English | The translation beside a word or sentence of the language | Serif, 20, plain, quiet color |
+| Note | A source, a caption, or a remark about the app itself | Serif, 15, plain, quiet color |
+| Label | Names a column, a field, or a speaker; also the text of a button | Sans, 15, strong |
+| Outline | The section's name, then its eight parts, in the left column | Serif, 20 for the name, 15 for the parts |
+
+The logotype is a drawing and sits outside the system.
+
+## Rules that follow
+
+- **The language and its English are the same size.** They differ only in color. A table is set at the size of the text around it.
+- **Weight picks out, color does not.** Inside running text, a cited form of the language is strong. An article in a paradigm is strong. Nothing in the language is colored.
+- **Italics have one use:** a word that is mentioned and not used, as in "the word for *a* is **ein**". Headings are never italic.
+- **A heading is strong and larger; an instruction is strong at text size.** So strong text at the left edge always means either "this names what follows" or "do this".
+- **The outline says where you are.** The part being read is strong, parts already met are plain links, and parts ahead are faint. The body carries no second copy of the part's name.
+- **Nothing is centered for effect.** The plate that opens a section is centered, with the section's title under it. Everything else keeps one left edge.
+
+## Writing rules that go with it
+
+- **An instruction is an imperative sentence:** "Translate into German." "Write down the four sentences." Never a fragment such as "To learn by heart."
+- **No instruction where the part already says what to do.** A reading needs no "Read this."
+- **A note is a full sentence or a plain citation,** never a slogan.
+- **Plain textbook phrasing.** Name a thing literally and use the ordinary textbook word: "Feedback: the corrected conversation", "The plural of nouns", "Vocabulary". No appositive flourishes, no "X, not Y" contrasts, no aphorisms, no clever titles.
+- **The Oxford comma, always.**
+
+## Space
+
+- Blocks on a page are 72 pixels apart; lines inside a block are 20 apart.
+- A source stands 48 pixels clear of the text it credits.
+- A short page sits in the middle of the window, with the room around it left empty. A long page scrolls; content that belongs together is not broken up to fit.
+
+## Open questions
+
+- Whether notes and the outline read better in the sans. The specimen page switches between the two.
+- Whether 20 pixels is the right text size once real sections are being studied for an hour at a time.

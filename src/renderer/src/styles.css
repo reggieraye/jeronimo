@@ -68,12 +68,21 @@ a {
   outline-offset: 3px;
 }
 
-/* ---------- The type hierarchy. Each class is one kind of text. ----------
-   Reading text is the serif, and the text of the language being learned is set
-   at the same size as the English that explains it, as in a printed grammar.
-   Labels, table headings, and buttons are a plain sans. */
+/* ---------- The type system. See docs/type-system.md. ----------
+   Four sizes, two weights, two faces. Every piece of text takes one role
+   below, and a role always looks the same wherever it appears. */
 
-/* The mark. Pinyon Script stands in until the final logotype is drawn. */
+:root {
+  --size-title: 40px;
+  --size-heading: 26px;
+  --size-text: 20px;
+  --size-small: 15px;
+  --line-text: 30px;
+  --weight-plain: 400;
+  --weight-strong: 600;
+}
+
+/* The mark. Outside the system: it is a drawing, not text. Pinyon Script stands in until it is made. */
 .t-logotype {
   font-family: var(--font-script);
   font-weight: 400;
@@ -82,94 +91,93 @@ a {
   text-decoration: none;
 }
 
-/* The name of a section, and of a setup or settings page. */
+/* TITLE. The name of a section or of a page outside a language. Once per page at most. */
 .t-section-title {
   margin: 0;
-  font-size: 40px;
-  font-weight: 400;
+  font-size: var(--size-title);
+  font-weight: var(--weight-plain);
   line-height: 1.15;
 }
 
-/* The name of a language on its tile. */
-.t-language-name {
-  font-size: 28px;
-  font-weight: 400;
-  line-height: 1.2;
-}
-
-/* Which of the eight parts this is, above the page. */
-.t-part-heading {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.4;
-  color: var(--muted);
-}
-
-/* A heading inside a part: the name of a grammar rule, the title of a reading. */
+/* HEADING. Names what follows it within a part: a grammar rule, a reading. */
 .t-rule-heading {
   margin: 0;
-  font-size: 26px;
-  font-weight: 600;
+  font-size: var(--size-heading);
+  font-weight: var(--weight-strong);
   line-height: 1.25;
 }
 
-/* Explanation in English. */
+/* The name of a language on its tile: heading size, plain weight, on the ink. */
+.t-language-name {
+  font-size: var(--size-heading);
+  font-weight: var(--weight-plain);
+  line-height: 1.25;
+}
+
+/* PASSAGE. A line of the language given whole to be learned by heart. Heading size, plain weight. */
+.t-passage {
+  margin: 0;
+  font-size: var(--size-heading);
+  font-weight: var(--weight-plain);
+  line-height: 1.4;
+}
+
+/* TEXT: EXPLANATION. English that explains. */
 .t-body {
   margin: 0;
-  font-size: 20px;
-  line-height: 30px;
+  font-size: var(--size-text);
+  line-height: var(--line-text);
   max-width: 66ch;
 }
-/* A word mentioned and not used: the one place italics are needed. */
+/* A word mentioned and not used: the one use of italics. */
 .t-body em {
   font-style: italic;
 }
 
-/* Anything in the language being learned. The same size as the explanation. */
+/* TEXT: INSTRUCTION. Tells the learner what to do, in the imperative. Text size, strong weight. */
+.t-instruction {
+  margin: 0;
+  font-size: var(--size-text);
+  font-weight: var(--weight-strong);
+  line-height: var(--line-text);
+  max-width: 66ch;
+}
+
+/* TEXT: THE LANGUAGE. Anything in the language being learned. Same size as the explanation. */
 .t-target {
   margin: 0;
-  font-size: 20px;
-  line-height: 30px;
+  font-size: var(--size-text);
+  line-height: var(--line-text);
   color: var(--text);
 }
 
-/* A line of the language standing alone as the one element on the screen. */
-.t-target-display {
-  margin: 0;
-  font-size: 28px;
-  line-height: 1.35;
-  color: var(--text);
-}
-
-/* The English beside a word or sentence of the language. Same face and size, a quieter color. */
+/* TEXT: ITS ENGLISH. The translation beside the language. Same face and size, the quiet color. */
 .t-translation {
   margin: 0;
-  font-size: 20px;
-  line-height: 30px;
+  font-size: var(--size-text);
+  line-height: var(--line-text);
   color: var(--muted);
 }
 
-/* Notes, sources, and captions. */
+/* SMALL: NOTE. Sources, captions, and remarks about the app itself. */
 .t-gloss {
   margin: 0;
   font-family: var(--font-gloss);
-  font-size: 15px;
+  font-size: var(--size-small);
   line-height: 1.5;
   color: var(--muted);
 }
-/* The sans reads larger than the serif, so it is set one pixel smaller. */
-:root[data-type='plex-small'] .t-gloss {
-  font-size: 14px;
+/* A source stands well clear of the text it credits. */
+.t-gloss.source {
+  margin-top: 28px;
 }
 
-/* Labels and table headings: a plain sans with weight. */
+/* SMALL: LABEL. Names a column, a field, or a speaker. The sans, strong weight. */
 .t-label {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: var(--size-small);
+  font-weight: var(--weight-strong);
   line-height: 1.4;
   color: var(--text);
 }
@@ -178,26 +186,24 @@ a {
   padding-bottom: 6px;
 }
 
-/* The section's name at the head of its outline. */
+/* OUTLINE. The section's name at text size, its parts at small size. */
 .t-rail-title {
   margin: 0;
-  font-size: 19px;
-  font-weight: 600;
+  font-size: var(--size-text);
+  font-weight: var(--weight-plain);
   line-height: 1.3;
   color: var(--text);
 }
-
-/* The parts listed in the outline. */
 .t-rail {
   font-family: var(--font-rail);
-  font-size: 16px;
-  line-height: 1.4;
+  font-size: var(--size-small);
+  line-height: 1.45;
   color: var(--text);
 }
 
 /* A form of the language picked out by weight. Never by color. */
 .strong {
-  font-weight: 600;
+  font-weight: var(--weight-strong);
 }
 
 /* ---------- Controls ---------- */
@@ -209,8 +215,8 @@ a {
   padding: 12px 28px;
   border-radius: 2px;
   font-family: var(--font-sans);
-  font-size: 15px;
-  font-weight: 600;
+  font-size: var(--size-small);
+  font-weight: var(--weight-strong);
   line-height: 1.4;
   text-decoration: none;
   white-space: nowrap;
@@ -222,8 +228,8 @@ a {
 
 .quiet {
   font-family: var(--font-sans);
-  font-size: 15px;
-  font-weight: 600;
+  font-size: var(--size-small);
+  font-weight: var(--weight-strong);
   line-height: 1.4;
   color: var(--ink);
   padding: 12px 0;
@@ -315,16 +321,14 @@ textarea.field:focus {
   border-left-width: 3px;
   padding: 6px 12px;
   font-family: var(--font-gloss);
-  font-size: 16px;
+  font-size: var(--size-small);
   font-weight: 400;
   font-style: normal;
   line-height: 1.5;
   letter-spacing: 0;
   color: var(--text);
 }
-:root[data-type='plex-small'] .w .tip {
-  font-size: 15px;
-}
+
 .w:hover .tip,
 .w:focus-visible .tip {
   display: block;
@@ -436,7 +440,7 @@ textarea.field:focus {
 }
 .steps .step {
   padding: 8px 0;
-  font-weight: 500;
+  font-weight: var(--weight-strong);
   color: color-mix(in srgb, var(--muted) 45%, var(--paper));
   border-bottom: 2px solid transparent;
   cursor: default;
@@ -451,7 +455,6 @@ textarea.field:focus {
 }
 .steps .step.now {
   color: var(--ink);
-  font-weight: 600;
   border-bottom: 2px solid var(--ink);
 }
 .row {
@@ -538,9 +541,9 @@ textarea.field:focus {
   align-self: flex-start;
 }
 .rail .t-rail-title {
-  margin-top: 24px;
-  padding-bottom: 12px;
-  margin-bottom: 6px;
+  margin-top: 28px;
+  padding-bottom: 14px;
+  margin-bottom: 8px;
   border-bottom: 1px solid var(--rule);
 }
 .rail-item {
@@ -556,7 +559,7 @@ button.rail-item:hover {
 }
 /* The part being read. */
 .rail-item.here {
-  font-weight: 600;
+  font-weight: var(--weight-strong);
 }
 /* Parts not yet reached. */
 .rail-item.ahead {
@@ -578,12 +581,6 @@ button.rail-item:hover {
   padding: 36px 56px;
   overflow-y: auto;
 }
-.main-top {
-  min-height: 24px;
-  width: 100%;
-  max-width: 680px;
-  margin: 0 auto;
-}
 /* A page is a column of blocks. A short page sits in the middle; a long one scrolls. */
 .stage {
   flex: 1 0 auto;
@@ -593,8 +590,8 @@ button.rail-item:hover {
   display: flex;
   flex-direction: column;
   justify-content: safe center;
-  gap: 64px;
-  padding: 32px 0 48px;
+  gap: 72px;
+  padding: 40px 0 56px;
 }
 .block {
   display: flex;
@@ -602,6 +599,7 @@ button.rail-item:hover {
   align-items: flex-start;
   gap: 20px;
 }
+/* Only the plate that opens a section is centered. Everything else keeps one left edge. */
 .block.centered {
   align-items: center;
   text-align: center;
@@ -717,7 +715,6 @@ button.rail-item:hover {
 }
 .transcript > div > .t-label {
   color: var(--muted);
-  font-weight: 500;
 }
 .wrong {
   text-decoration: underline;

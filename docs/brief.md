@@ -16,7 +16,7 @@ A local desktop app for learning languages to conversational fluency. One engine
 
 - Items (sounds, script units, words, chunks, constructions) in a prerequisite graph, each tracked for recognition, cued production, and spontaneous production.
 - Spaced review with FSRS. Parameters fitted to the learner carry across languages.
-- A section has eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test.
+- A section has eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test. On screen the learner sees textbook names for these: Plate, Grammar, Vocabulary, Reading, Listening, Conversation, Feedback, Test.
 - Hard grammar from the start: rules stated outright with full paradigm tables. Open-ended exercises and tests, graded by a language model against a rubric. Pass mark 85%.
 - Readings below intermediate: graded text for volume, plus short authentic canonical passages to gloss and learn by heart. Authentic text is the default from intermediate on.
 - Conversation is turn-based voice with an illustrated, lightly animated character. No correction during conversation; a debrief follows, and every error becomes a review item.
@@ -37,7 +37,7 @@ A local desktop app for learning languages to conversational fluency. One engine
 
 - A 1950s pamphlet crossed with a mid-1990s DK book. Elegant, harmonious, never barren, never overstimulating.
 - The logotype is a quill-style cursive in an eighteenth-century document hand. The mockups use Pinyon Script as a stand-in; the final mark is still to be made.
-- Palette and type rules are in `CLAUDE.md`.
+- Palette rules are in `CLAUDE.md`; type rules are in `docs/type-system.md`.
 - Gender is not color-coded: the largest study (283 learners, 2015) found color alone no better than the plain article.
 - No reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
 - Conversation characters come from public-domain books of national types and costume; an image model derives small per-section variants, generated once and cached. Candidate sources are tabled in the spec.

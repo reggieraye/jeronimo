@@ -89,7 +89,7 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
     case 'exercise':
       return (
         <div className="block">
-          <p className="t-body">{block.instruction}</p>
+          <p className="t-instruction">{block.instruction}</p>
           <div className="prompts">
             {block.prompts.map((prompt, i) => (
               <label key={i} className="labeled">
@@ -139,16 +139,15 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
               <Target>{paragraph}</Target>
             </p>
           ))}
-          <Note>{block.source}</Note>
+          <p className="t-gloss source">{block.source}</p>
         </div>
       ) : (
-        <div className="block centered">
-          <p className="t-body">To learn by heart.</p>
-          <p className="t-target-display">
+        <div className="block">
+          <p className="t-passage">
             <Target>{block.title}</Target>
           </p>
           {block.translation && <p className="t-translation">{block.translation}</p>}
-          <Note>{block.source}</Note>
+          <p className="t-gloss source">{block.source}</p>
         </div>
       );
 
@@ -158,33 +157,31 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
           <h2 className="t-rule-heading">
             <Target plain>{block.title}</Target>
           </h2>
-          <p className="t-body">{block.instruction}</p>
+          <p className="t-instruction">{block.instruction}</p>
           <div>
             <button className="action" disabled>
               Play
             </button>
           </div>
           <textarea className="field" spellCheck={false} aria-label="Dictation" />
-          <Note>The recording is made once a voice service is connected.</Note>
+          <Note>The recording will be available when a voice service key has been entered.</Note>
         </div>
       );
 
     case 'speaking':
       return (
-        <div className="block centered">
+        <div className="block">
           <div className="figure-box">
             <p className="t-gloss">Figure to be chosen</p>
           </div>
           <p className="t-label">
             {block.persona} · {block.accent}
           </p>
-          <p className="t-body" style={{ maxWidth: '48ch' }}>
-            {block.scenario}
-          </p>
+          <p className="t-instruction">{block.scenario}</p>
           <button className="action" disabled>
             Hold to speak
           </button>
-          <Note>Conversation opens once the voice services are connected.</Note>
+          <Note>Conversation will be available when the voice service keys have been entered.</Note>
         </div>
       );
 
@@ -230,7 +227,7 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
               </li>
             ))}
           </ul>
-          <Note>A specimen transcript. Real debriefs come from your own conversations.</Note>
+          <Note>This is a sample. Your own conversations will appear here.</Note>
         </div>
       );
 
@@ -245,7 +242,7 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
               </li>
             ))}
           </ul>
-          <Note>A specimen list. A real test ends with what your own answers show.</Note>
+          <Note>This is a sample. The list will be drawn from your own answers.</Note>
         </div>
       );
   }
@@ -260,7 +257,7 @@ export function PageView({ page, pack, section }: { page: Page; pack: LoadedPack
       ))}
       {graded && (
         <div className="block">
-          <Note>Answers are graded once a language model is connected.</Note>
+          <Note>Answers will be graded when a language model key has been entered.</Note>
         </div>
       )}
     </>

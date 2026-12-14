@@ -1,19 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import type { LoadedPack, PartKind, Section } from '../../../shared/types';
+import type { LoadedPack, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { PackContext } from '../text';
 import { PageView } from '../parts/pages';
-
-const PART_NAMES: Record<PartKind, string> = {
-  art: '',
-  grammar: 'Grammar',
-  items: 'New items',
-  reading: 'Reading',
-  listening: 'Listening',
-  speaking: 'Speaking',
-  debrief: 'Debrief',
-  test: 'Test',
-};
 
 interface Position {
   part: number;
@@ -97,7 +86,6 @@ export function SectionScreen({ pack, section, onHome }: { pack: LoadedPack; sec
         </nav>
 
         <div className="main" ref={main}>
-          <div className="main-top">{PART_NAMES[part.kind] && <p className="t-part-heading">{PART_NAMES[part.kind]}</p>}</div>
           <div className="stage" key={`${at.part}-${at.page}`}>
             <PageView page={page} pack={pack} section={section} />
           </div>

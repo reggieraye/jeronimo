@@ -86,7 +86,7 @@ The mockups on the design canvas gesture toward this interface and its informati
 
 ### Type hierarchy
 
-Each level is used for one kind of text and nothing else, so size and stroke always tell the reader what they are looking at.
+Each level is used for one kind of text and nothing else, so size and stroke always tell the reader what they are looking at. The table below is the first draft; `docs/type-system.md` replaces it.
 
 | Level | Used only for | Setting |
 | --- | --- | --- |

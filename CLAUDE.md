@@ -16,10 +16,17 @@ Jeronimo is a local desktop language-learning app. Reggie Raye directs; Claude b
 - Less is more: close to one element per screen, easy wayfinding, never a black background.
 - The files in `docs/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
 - Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates (German crimson-brown, Russian slightly undersaturated Prussian blue, Spanish orange-leaning red); a complementary color appears only where contrast is needed.
-- Type follows a strict hierarchy: each size and weight means one kind of text. Labels and table headings carry weight, like mid-twentieth-century language textbooks. Italics only where strictly necessary, such as a word that is mentioned and not used; never for headings.
-- Typeface: Source Serif 4 is the working choice for reading text and is not final. Labels, table headings, and buttons are IBM Plex Sans in sentence case, not small capitals. Plex stays a live alternative for notes and the section outline. Reggie decides by eye from the font specimen page.
+- Type follows `docs/type-system.md`: four sizes (40, 26, 20, 15), two weights, Source Serif 4 for reading and IBM Plex Sans for labels and buttons. Every piece of text takes one role from that document and looks the same wherever it appears. Do not introduce a size, weight, or style outside it; if a screen seems to need one, raise it with Reggie.
 - Text in the language being learned is set at the same size as the English that explains it, tables included. A form is picked out by weight, never by color, and its English companion differs only by a quieter color.
-- A page may scroll when its content belongs together in one piece; do not break a chunk up to fit the window.
+- Italics only for a word that is mentioned and not used; never for headings. No small capitals.
+- One text column, flush left. Only the plate that opens a section is centered.
+- A page may scroll when its content belongs together in one piece; do not break a chunk up to fit the window. Use the window's empty space generously.
+- Write like a mainstream, well-loved language textbook, and avoid the mannerisms of machine-written text. This applies to everything a learner reads and to the project's documents.
+  - Name a thing literally. "Feedback: the corrected conversation", not "Debrief: the conversation, corrected". "The plural of nouns", not "Plurals are learned, not derived".
+  - No appositive flourishes ("A, B"), no "X, not Y" contrasts, no aphorisms, no puffery, no coy or clever titles.
+  - Use the ordinary textbook word: vocabulary, exercise, feedback, sample. Not items, debrief, specimen.
+  - Prefer two plain sentences to one joined by a colon, semicolon, or dash.
+- Instructions to the learner are imperative sentences ("Translate into German."), never fragments. Give no instruction where the part's name already says what to do.
 - Spanish ink is `#C6361C` for now.
 - No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores stay off the landing page.
 - Artwork is human-made and public domain, approved by Reggie one image at a time, each with a two-line caption (what it is; the book or collection).

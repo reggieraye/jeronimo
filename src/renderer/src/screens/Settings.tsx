@@ -7,9 +7,9 @@ import { LanguageEditor } from './LanguageEditor';
 
 const STRICTNESS_NAMES: Record<Strictness, string> = { lenient: 'Lenient', standard: 'Standard', strict: 'Strict' };
 const STRICTNESS_MEANS: Record<Strictness, string> = {
-  lenient: 'Small slips in spelling and accents are let through.',
-  standard: 'A slip is marked, and counts only if it changes the meaning or the grammar.',
-  strict: 'Every slip counts, accents and punctuation included.',
+  lenient: 'Small errors in spelling and accents are accepted.',
+  standard: 'Every error is marked, but only errors of meaning or grammar lower the grade.',
+  strict: 'Every error lowers the grade, including errors in accents and punctuation.',
 };
 
 /** A number that is saved when the learner leaves the field, if it is within range. */
@@ -134,8 +134,8 @@ export function Settings({
                 onCommit={(dailyMinutes) => void update({ dailyMinutes })}
               />
               <p className="t-gloss">
-                Every part of a session is scaled to fit. {split(profile.dailyMinutes)} A shorter session covers the same course over
-                more days; reviews always come first.
+                Each part of a session is scaled to this length. {split(profile.dailyMinutes)} A shorter session covers the same
+                course over more days. Reviews always come first.
               </p>
             </section>
 
@@ -182,7 +182,7 @@ export function Settings({
               <div className="bar" role="img" aria-label="Spending this month">
                 <div style={{ width: '0%' }} />
               </div>
-              <p className="t-gloss">$0.00 spent this month. The meter begins counting when the services are connected.</p>
+              <p className="t-gloss">$0.00 spent this month. Spending is counted once service keys have been entered.</p>
             </section>
 
             <section className="settings-group">
@@ -205,7 +205,7 @@ export function Settings({
                   Download
                 </button>
               </div>
-              <p className="t-gloss">The download arrives with the next phase of the build, once there is coursework to save.</p>
+              <p className="t-gloss">Downloads will be available in the next phase of the build.</p>
             </section>
 
             <button className="quiet" style={{ alignSelf: 'flex-start' }} onClick={onSpecimen}>

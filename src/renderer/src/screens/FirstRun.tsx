@@ -104,7 +104,7 @@ export function FirstRun({
           <div className="column">
             {step === 0 && (
               <>
-                <h1 className="t-section-title">Who is learning?</h1>
+                <h1 className="t-section-title">Create a profile</h1>
                 <p className="t-body">
                   Each learner gets their own private profile, stored on their own machine. Only you have access to your data.
                 </p>
@@ -119,7 +119,7 @@ export function FirstRun({
             )}
             {step === 1 && (
               <>
-                <h1 className="t-section-title">Which languages?</h1>
+                <h1 className="t-section-title">Choose your languages</h1>
                 <LanguageEditor packs={packs} enrollments={enrollments} onChange={setEnrollments} />
                 <p className="t-gloss">{LATER}</p>
               </>
@@ -158,7 +158,7 @@ export function FirstRun({
                   you have to set up and pay for these services yourself, and each has its own approach to your data.
                 </p>
                 <p className="t-body">
-                  Reviews, readings, and drills work without keys. Conversation, grading, and new audio stay off until the keys are in.
+                  Reviews, readings, and drills work without keys. Conversation, grading, and new audio require them.
                 </p>
                 <KeyFields values={keys} onChange={setKeys} />
                 <p className="t-gloss">{LATER}</p>
