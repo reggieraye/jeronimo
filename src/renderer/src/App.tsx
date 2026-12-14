@@ -77,7 +77,7 @@ export function App() {
     case 'landing':
       return (
         <Landing
-          packs={packs.filter((p) => profile.languages.includes(p.manifest.code))}
+          packs={profile.enrollments.flatMap((e) => packs.filter((p) => p.manifest.code === e.code))}
           onOpen={(code) => setRoute({ name: 'language', code })}
           onSettings={() => setRoute({ name: 'settings' })}
         />

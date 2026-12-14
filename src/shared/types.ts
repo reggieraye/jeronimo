@@ -1,4 +1,4 @@
-// Types shared by the main process, the preload bridge and the interface.
+// Types shared by the main process, the preload bridge, and the interface.
 // A language pack is a folder of plain files; these types describe those files.
 
 /** The colors of one language. One ink predominates; `contrast` is the
@@ -34,7 +34,8 @@ export interface GlossEntry {
   lemma?: string;
 }
 
-export type PackStatus = 'active' | 'dormant';
+/** Active: has sections to study. Dormant: set aside by choice. Planned: selectable, with its course still to be written. */
+export type PackStatus = 'active' | 'dormant' | 'planned';
 
 export interface PackManifest {
   code: string;
@@ -44,9 +45,12 @@ export interface PackManifest {
   explanationLanguage: string;
   license: string;
   palette: Palette;
-  tile: { art: string; focus: [number, number] };
+  /** The painting on the landing tile. A pack may wait for its painting; the tile then shows the paper tint. */
+  tile?: { art: string; focus: [number, number] };
   /** Outside dictionary opened on a click. Nothing of it is copied in. */
   dictionary?: { name: string; urlTemplate: string };
+  /** Regional variants a learner can prefer. The first is the default. */
+  variants?: { id: string; name: string }[];
   /** One sentence shown when the pack has no sections to open. */
   note?: string;
   sections: string[];
@@ -69,11 +73,12 @@ export interface TableData {
   rows: { label?: string; cells: string[] }[];
 }
 
-export type Page =
+/** One element of a page. Text fields marked "prose" may cite a form of the language as *form* and mention a word as _word_. */
+export type Block =
   | { type: 'art'; art: string }
   | { type: 'rule'; heading: string; body: string[]; table?: TableData; examples?: { target: string; gloss: string }[] }
   | { type: 'exercise'; instruction: string; prompts: { prompt: string; target?: boolean }[]; long?: boolean }
-  | { type: 'item'; headword: string; gloss: string; example: string; exampleGloss: string }
+  | { type: 'items'; entries: { headword: string; gloss: string; example: string; exampleGloss: string }[] }
   | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; paragraphs: string[]; translation?: string; source: string }
   | { type: 'listening'; title: string; instruction: string }
   | { type: 'speaking'; persona: string; accent: string; scenario: string }
@@ -84,12 +89,15 @@ export type Page =
     }
   | { type: 'fixlist'; heading: string; items: string[] };
 
+/** One screen. Blocks that belong together share a page, which scrolls if it must. */
+export interface Page {
+  blocks: Block[];
+}
+
 export interface Part {
   kind: PartKind;
-  /** Short name, used for finished and upcoming parts in the rail. */
-  short: string;
-  /** Full descriptive phrase, used while the part is current. */
-  phrase: string;
+  /** The name shown in the section outline, at the level of a table of contents. */
+  title: string;
   pages: Page[];
 }
 
@@ -106,19 +114,34 @@ export interface LoadedPack {
   sections: Section[];
 }
 
-export interface Profile {
-  id: number;
-  name: string;
-  languages: string[];
-  dailyMinutes: number;
-  monthlyLimit: number;
+export interface Enrollment {
+  code: string;
+  variant: string | null;
 }
 
-export interface NewProfile {
-  name: string;
-  languages: string[];
+export const STRICTNESS = ['lenient', 'standard', 'strict'] as const;
+export type Strictness = (typeof STRICTNESS)[number];
+
+export interface Preferences {
   dailyMinutes: number;
+  /** In US dollars. */
   monthlyLimit: number;
+  /** The share of a test that must be right to pass, as a whole percentage. */
+  passMark: number;
+  strictness: Strictness;
+  backupFolder: string | null;
+}
+
+export interface Profile extends Preferences {
+  id: number;
+  name: string;
+  /** In the order the learner added them. */
+  enrollments: Enrollment[];
+}
+
+export interface NewProfile extends Partial<Preferences> {
+  name: string;
+  enrollments: Enrollment[];
 }
 
 export const SERVICES = ['languageModel', 'textToSpeech', 'speechToText', 'pronunciation'] as const;
@@ -132,7 +155,10 @@ export interface Bridge {
   profiles(): Promise<{ profiles: Profile[]; current: number | null }>;
   createProfile(input: NewProfile): Promise<Profile>;
   selectProfile(id: number): Promise<void>;
-  setLanguages(id: number, languages: string[]): Promise<Profile>;
+  setEnrollments(id: number, enrollments: Enrollment[]): Promise<Profile>;
+  updatePreferences(id: number, changes: Partial<Preferences>): Promise<Profile>;
+  /** Opens the system folder chooser. Resolves to null if the learner cancels. */
+  chooseFolder(): Promise<string | null>;
   keyStatus(id: number): Promise<KeyStatus>;
   saveKeys(id: number, keys: KeyEntry): Promise<KeyStatus>;
   openExternal(url: string): Promise<void>;

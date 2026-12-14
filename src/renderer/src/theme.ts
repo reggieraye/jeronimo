@@ -14,14 +14,6 @@ export const OCHRE: Palette = {
   contrast: '#2C4A68',
 };
 
-export const OCHRE_SCALE = [
-  { name: 'Wheat', hex: '#F5ECD3' },
-  { name: 'Straw', hex: '#EBDDB4' },
-  { name: 'Ochre', hex: '#D9BF73' },
-  { name: 'Gold', hex: '#C79A2E' },
-  { name: 'Goldenrod', hex: '#8A5F00' },
-];
-
 export function paletteVars(p: Palette): CSSProperties {
   return {
     '--ink': p.ink,
@@ -36,17 +28,16 @@ export function paletteVars(p: Palette): CSSProperties {
   } as CSSProperties;
 }
 
-export type TypeChoice = 'serif' | 'plex-gloss' | 'plex-small';
+export type TypeChoice = 'serif' | 'plex-small';
 
 export const TYPE_CHOICES: { id: TypeChoice; label: string }[] = [
-  { id: 'serif', label: 'Source Serif 4 for everything' },
-  { id: 'plex-gloss', label: 'IBM Plex Sans for glosses' },
-  { id: 'plex-small', label: 'IBM Plex Sans for glosses and the rail' },
+  { id: 'serif', label: 'Source Serif 4 for notes and the outline' },
+  { id: 'plex-small', label: 'IBM Plex Sans for notes and the outline' },
 ];
 
 export function readTypeChoice(): TypeChoice {
   const saved = globalThis.localStorage?.getItem('typeChoice');
-  return saved === 'plex-gloss' || saved === 'plex-small' ? saved : 'serif';
+  return saved === 'plex-small' ? saved : 'serif';
 }
 
 export function applyTypeChoice(choice: TypeChoice): void {

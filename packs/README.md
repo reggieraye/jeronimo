@@ -4,10 +4,10 @@ Each folder here is one language. The app reads these files as they are; adding 
 
 | File | Holds |
 | --- | --- |
-| `pack.json` | Name, script, status, colors, the tile painting, the outside dictionary address, and the list of section files |
+| `pack.json` | Name, script, status, colors, the tile painting, regional variants (eight at most), the outside dictionary address, and the list of section files |
 | `glosses.json` | The gloss shown when a word is hovered, keyed by the lowercase word |
 | `art/art.json` | One record per image: a two-line caption, maker, year, source address, and the basis for its public-domain status |
-| `sections/*.json` | One section each: eight parts in a fixed order, each part a list of pages |
+| `sections/*.json` | One section each: eight parts in a fixed order. Each part is a list of pages, and each page a list of blocks that belong together |
 
 Run `npm test` after editing a pack. The tests report any file that breaks the format.
 

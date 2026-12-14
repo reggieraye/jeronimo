@@ -26,9 +26,9 @@ npm run dev
 | `src/renderer/` | The interface |
 | `src/shared/` | Types and checks used by both |
 | `tests/` | Automated tests |
-| `docs/` | The brief, the spec and the early mockups |
+| `docs/` | The brief, the spec, and the early mockups |
 
-Your profile and progress are stored in your user data folder, outside this repository. Service keys are encrypted there by the operating system and are never exported, backed up or committed.
+Your profile and progress are stored in your user data folder, outside this repository. Service keys are encrypted there by the operating system and are never exported, backed up, or committed.
 
 ## Status
 

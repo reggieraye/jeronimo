@@ -13,7 +13,7 @@ export function Profiles({
     <div className="theme">
       <div className="page">
         <div className="page-center">
-          <h1 className="t-logotype landing-mark">Jeronimo</h1>
+          <h1 className="t-logotype" style={{ margin: 0, fontSize: 96 }}>Jeronimo</h1>
           <div className="column" style={{ maxWidth: 360, gap: 0 }}>
             {profiles.map((profile) => (
               <button key={profile.id} className="choice t-language-name" onClick={() => onChoose(profile.id)}>

@@ -16,7 +16,32 @@
     "onInk": "#FBF3F0",
     "contrast": "#2F5D4E"
   },
-  "tile": { "art": "friedrich-watzmann", "focus": [50, 22] },
-  "dictionary": { "name": "WordReference", "urlTemplate": "https://www.wordreference.com/deen/{word}" },
-  "sections": ["sections/nouns-and-gender.json"]
+  "tile": {
+    "art": "friedrich-watzmann",
+    "focus": [
+      50,
+      22
+    ]
+  },
+  "dictionary": {
+    "name": "WordReference",
+    "urlTemplate": "https://www.wordreference.com/deen/{word}"
+  },
+  "variants": [
+    {
+      "id": "de",
+      "name": "Germany"
+    },
+    {
+      "id": "at",
+      "name": "Austria"
+    },
+    {
+      "id": "ch",
+      "name": "Switzerland"
+    }
+  ],
+  "sections": [
+    "sections/nouns-and-gender.json"
+  ]
 }

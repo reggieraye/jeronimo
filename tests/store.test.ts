@@ -2,44 +2,92 @@ import { describe, expect, it } from 'vitest';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
 import { Store } from '../src/main/store';
 import { KeyVault, type Cipher } from '../src/main/keys';
 
 describe('profile store', () => {
+  const es = { code: 'es', variant: 'mx' };
+  const de = { code: 'de', variant: 'de' };
+  const ru = { code: 'ru', variant: null };
+
   it('keeps profiles separate and remembers the current one', () => {
     const store = new Store(':memory:');
     expect(store.profiles()).toEqual([]);
     expect(store.current()).toBeNull();
 
-    const first = store.createProfile({ name: ' First ', languages: ['de', 'es'], dailyMinutes: 60, monthlyLimit: 25 });
-    const second = store.createProfile({ name: 'Second', languages: ['es'], dailyMinutes: 30, monthlyLimit: 10 });
+    const first = store.createProfile({ name: ' First ', enrollments: [es, de] });
+    const second = store.createProfile({ name: 'Second', enrollments: [de], dailyMinutes: 30, monthlyLimit: 10 });
     expect(first.name).toBe('First');
-    expect(first.languages).toEqual(['de', 'es']);
-    expect(second.languages).toEqual(['es']);
+    expect(first).toMatchObject({ dailyMinutes: 60, monthlyLimit: 25, passMark: 85, strictness: 'standard', backupFolder: null });
+    expect(second.enrollments).toEqual([de]);
     expect(store.current()).toBe(second.id);
 
     store.setCurrent(first.id);
     expect(store.current()).toBe(first.id);
+    store.close();
+  });
 
-    expect(store.setLanguages(first.id, ['es', 'ru']).languages.sort()).toEqual(['es', 'ru']);
-    expect(store.profile(second.id).languages).toEqual(['es']);
+  it('keeps languages in the order the learner added them', () => {
+    const store = new Store(':memory:');
+    const profile = store.createProfile({ name: 'Order', enrollments: [es, de, ru] });
+    expect(profile.enrollments).toEqual([es, de, ru]);
+
+    const changed = store.setEnrollments(profile.id, [ru, { code: 'es', variant: 'ar' }]);
+    expect(changed.enrollments).toEqual([ru, { code: 'es', variant: 'ar' }]);
+    store.close();
+  });
+
+  it('saves preferences and refuses values out of range', () => {
+    const store = new Store(':memory:');
+    const profile = store.createProfile({ name: 'Prefs', enrollments: [es] });
+    const updated = store.updatePreferences(profile.id, { passMark: 90, strictness: 'strict', backupFolder: '/tmp/backups' });
+    expect(updated).toMatchObject({ passMark: 90, strictness: 'strict', backupFolder: '/tmp/backups', dailyMinutes: 60 });
+    expect(() => store.updatePreferences(profile.id, { passMark: 20 })).toThrow();
+    expect(() => store.updatePreferences(profile.id, { dailyMinutes: 0 })).toThrow();
+    expect(() => store.updatePreferences(profile.id, { monthlyLimit: -1 })).toThrow();
+    expect(store.profile(profile.id).passMark).toBe(90);
     store.close();
   });
 
   it('refuses a profile with no name', () => {
     const store = new Store(':memory:');
-    expect(() => store.createProfile({ name: '  ', languages: [], dailyMinutes: 60, monthlyLimit: 25 })).toThrow();
+    expect(() => store.createProfile({ name: '  ', enrollments: [] })).toThrow();
     store.close();
   });
 
   it('reopens an existing file without losing anything', () => {
     const path = join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'test.sqlite');
     const a = new Store(path);
-    a.createProfile({ name: 'Kept', languages: ['de'], dailyMinutes: 60, monthlyLimit: 25 });
+    a.createProfile({ name: 'Kept', enrollments: [de] });
     a.close();
     const b = new Store(path);
     expect(b.profiles().map((p) => p.name)).toEqual(['Kept']);
     b.close();
+  });
+
+  it('upgrades a database made by the first version', () => {
+    const path = join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'old.sqlite');
+    const old = new DatabaseSync(path);
+    old.exec(`
+      CREATE TABLE profile (id INTEGER PRIMARY KEY, name TEXT NOT NULL, explanation_language TEXT NOT NULL DEFAULT 'en',
+        daily_minutes INTEGER NOT NULL, monthly_limit REAL NOT NULL, created_at TEXT NOT NULL);
+      CREATE TABLE enrollment (profile_id INTEGER NOT NULL REFERENCES profile(id) ON DELETE CASCADE, language TEXT NOT NULL,
+        added_at TEXT NOT NULL, PRIMARY KEY (profile_id, language));
+      CREATE TABLE app_state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+      INSERT INTO profile VALUES (1, 'Early', 'en', 45, 20, '2026-12-14');
+      INSERT INTO enrollment VALUES (1, 'ru', '2026-12-14'), (1, 'de', '2026-12-14'), (1, 'es', '2026-12-14');
+      INSERT INTO app_state VALUES ('current_profile', '1');
+      PRAGMA user_version = 1;
+    `);
+    old.close();
+
+    const store = new Store(path);
+    const profile = store.profile(1);
+    expect(profile).toMatchObject({ name: 'Early', dailyMinutes: 45, monthlyLimit: 20, passMark: 85, strictness: 'standard' });
+    expect(profile.enrollments.map((e) => e.code)).toEqual(['de', 'es', 'ru']);
+    expect(store.current()).toBe(1);
+    store.close();
   });
 });
 

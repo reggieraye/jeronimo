@@ -9,8 +9,13 @@ const root = join(__dirname, '..', 'packs');
 const packs = loadPacks(root);
 
 describe('language packs', () => {
-  it('finds the three launch languages as plain folders', () => {
-    expect(packs.map((p) => p.manifest.code)).toEqual(['de', 'es', 'ru']);
+  it('offers exactly the nine languages, each a plain folder', () => {
+    expect(packs.map((p) => p.manifest.code)).toEqual(['ar', 'de', 'es', 'fr', 'it', 'pl', 'ru', 'uk', 'zh']);
+  });
+
+  it('gives every language its own ink', () => {
+    const inks = packs.map((p) => p.manifest.palette.ink.toUpperCase());
+    expect(new Set(inks).size).toBe(inks.length);
   });
 
   it.each(packs.map((p) => [p.manifest.code, p] as const))('%s is well formed', (_code, pack) => {
@@ -26,9 +31,9 @@ describe('language packs', () => {
     const skip = new Set(['der', 'die', 'das', 'ein', 'eine', 'es']);
     const missing = new Set<string>();
     for (const part of german.sections[0]!.parts) {
-      for (const page of part.pages) {
-        if (page.type !== 'reading') continue;
-        for (const text of [page.title, ...page.paragraphs]) {
+      for (const block of part.pages.flatMap((page) => page.blocks)) {
+        if (block.type !== 'reading') continue;
+        for (const text of [block.title, ...block.paragraphs]) {
           for (const token of tokenize(text)) {
             const word = token.text.toLowerCase();
             if (token.word && !skip.has(word) && !german.glosses[word]) missing.add(word);
@@ -40,7 +45,7 @@ describe('language packs', () => {
   });
 
   it('reports a pack that breaks the rules', () => {
-    const broken = structuredClone(packs[0]!);
+    const broken = structuredClone(packs.find((p) => p.manifest.code === 'de')!);
     broken.manifest.palette.paper = '#000000';
     broken.art[0]!.caption = ['Only one line', ''];
     broken.sections[0]!.parts.pop();
@@ -58,7 +63,7 @@ describe('language packs', () => {
 });
 
 describe('tokenize', () => {
-  it('separates words, punctuation and emphasis', () => {
+  it('separates words, punctuation, and emphasis', () => {
     expect(tokenize('*der* Tisch, *die* Tische')).toEqual([
       { text: 'der', word: true, strong: true },
       { text: ' ', word: false, strong: false },
@@ -70,7 +75,7 @@ describe('tokenize', () => {
     ]);
   });
 
-  it('keeps umlauts, eszett and Cyrillic inside a word', () => {
+  it('keeps umlauts, eszett, and Cyrillic inside a word', () => {
     expect(tokenize('Geißlein Bücher стол').filter((t) => t.word).map((t) => t.text)).toEqual(['Geißlein', 'Bücher', 'стол']);
   });
 });

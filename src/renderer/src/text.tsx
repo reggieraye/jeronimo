@@ -38,3 +38,22 @@ export function Target({ children, plain = false }: { children: string; plain?: 
     );
   });
 }
+
+/**
+ * Explanation in English. A form of the language being learned is cited as
+ * *form* and set with weight; a word that is mentioned and not used is written
+ * _word_ and set in italics, the one place italics are needed.
+ */
+export function Prose({ children }: { children: string }): ReactNode {
+  return children.split(/(\*[^*]+\*|_[^_]+_)/).map((piece, index) => {
+    if (piece.length > 2 && piece.startsWith('*') && piece.endsWith('*')) {
+      return (
+        <span className="strong" key={index}>
+          {piece.slice(1, -1)}
+        </span>
+      );
+    }
+    if (piece.length > 2 && piece.startsWith('_') && piece.endsWith('_')) return <em key={index}>{piece.slice(1, -1)}</em>;
+    return <span key={index}>{piece}</span>;
+  });
+}

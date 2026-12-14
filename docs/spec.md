@@ -13,7 +13,7 @@ One engine drives every language; a language is a content pack plus settings. Th
 | Study pattern | 60 minutes a day on breaks and in summer; 10 minutes, 3 days a week, during the school year |
 | Readings below intermediate | Two channels: graded text for volume, short authentic passages for the canon |
 | Spanish | Mexican model for speaking; listening mix 80% Latin American, 20% Spain |
-| German | One standard accent from several speakers; regional accents unlock at intermediate |
+| German | Three standard varieties (Germany, Austria, Switzerland); the learner picks the model for speaking, several speakers of it from the first day; listening in the other two unlocks at intermediate |
 | Conversation | Voice with an illustrated, lightly animated character; feedback after the conversation ends |
 | Progress bar | Position on the European A1 to C1 proficiency scale |
 | Offline | Reviews, readings, drills, and cached audio work offline; conversation and grading of open answers need a connection |
@@ -61,7 +61,7 @@ A first run starts at setup and ends on the landing page. A tile there opens tha
 | Settings (per language) | Accent mix, speaking model, daily minutes, intensity, background color, voice choices | Language home |
 | Setup and settings | On first run, four steps: create a profile, add languages, set preferences, enter service keys. Afterward the same screen holds data export, backup location, the monthly spend meter, and learner parameters shared across languages | Landing |
 
-The left rail holds, top to bottom: the Jeronimo logotype, which links to the landing page; the finished parts, each a link back; the current part, described in a full phrase and set in the language's ink; the next part; and the section's progress bar at the foot. It holds nothing else.
+The left rail holds, top to bottom: the Jeronimo logotype, which links to the landing page; the section's name; its eight parts, each named at the level of a table of contents; and the section's progress bar at the foot. The part being read carries weight, parts already met are links back, and parts not yet reached are faint. It holds nothing else.
 
 ## Interface and typography
 
@@ -82,7 +82,7 @@ The mockups on the design canvas gesture toward this interface and its informati
 - There are no reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
 - Scores stay off the landing page. A test ends with a list of what to fix.
 - Each user has a separate profile, private by default, with no comparison between users.
-- A tile's progress bar shows the highest level reached, with a thinner line for current retention, so a long gap does not read as failure.
+- A tile's progress bar shows the highest level reached, so a long gap does not read as failure. Subtle ticks mark where the A, B and C bands end.
 
 ### Type hierarchy
 
@@ -282,7 +282,7 @@ Placement credits the vocabulary Reggie already recognizes, so those items skip 
 11. Possessives; adjective endings after the definite article.
 12. Subordinate clauses with weil, dass, and wenn; verb-final order.
 
-Listening uses one standard accent from four to six speakers. Austrian and Swiss standard German unlock at B1. Graded readings retell Grimm tales; the authentic channel draws on proverbs, Struwwelpeter (1845), Max und Moritz (1865), and short poems.
+German has three standard varieties: those of Germany, Austria, and Switzerland. The learner picks one as the speaking model (Germany by default), and listening uses four to six speakers of it. Listening in the other two unlocks at B1. The Swiss German dialects, which differ from Swiss Standard German far more than the three standards differ from each other, are not offered. Whether the voice service has convincing Austrian and Swiss voices is checked with the Spanish accents in the third milestone; a variety without them is withdrawn. Graded readings retell Grimm tales; the authentic channel draws on proverbs, Struwwelpeter (1845), Max und Moritz (1865), and short poems.
 
 ### Russian: dormant
 
@@ -367,7 +367,7 @@ A language model grades each open answer against a rubric and returns a verdict,
 
 ### Voices and accents
 
-- Each language's settings hold an accent mix as weights (Spanish: 80 Latin American, 20 Spain), a speaking model (Mexican), and a level at which further varieties unlock (German: B1).
+- Each language's settings hold an accent mix as weights (Spanish: 80 Latin American, 20 Spain), a speaking model (Spanish: Mexican; German: the standard of Germany, Austria, or Switzerland), and a level at which listening in the other varieties unlocks (German: B1).
 - Several speakers of the chosen standard are used from the first day, since variety of voices trains the ear without confusing the learner's own accent.
 - Every recording and persona shows where the accent is from.
 - Audio for readings, example sentences, and drills is generated once with the user's own key and cached, so it plays offline afterward.
@@ -495,6 +495,13 @@ For each, the useful reactions are: what the lesson page feels like, how much is
 - [ ] Pack audio settled: language packs may ship generated audio. Spanish and German assets are prepared in advance, as many as possible, up to $100
 - [ ] Measured language-model cost per conversation minute and per graded answer
 - [ ] Russian coverage in pronunciation scoring, and whether Bilibin's illustrations, settled as the Russian art, ship in the repository or are linked
+
+## Icebox
+
+Ideas set aside until after the first working release.
+
+- A thinner line on each tile's progress bar showing current retention, beside the highest level reached.
+- Learner goals chosen at setup, such as passing a European proficiency exam or becoming conversational, which would then steer the direction of the course.
 
 ## Sources
 

@@ -16,8 +16,35 @@
     "onInk": "#FFF6F1",
     "contrast": "#1F5E63"
   },
-  "tile": { "art": "church-cotopaxi", "focus": [38, 45] },
-  "dictionary": { "name": "WordReference", "urlTemplate": "https://www.wordreference.com/es/en/translation.asp?spen={word}" },
-  "note": "The Spanish pack has no sections yet. Placement and the first six sections arrive in phase 5.",
+  "tile": {
+    "art": "church-cotopaxi",
+    "focus": [
+      38,
+      45
+    ]
+  },
+  "dictionary": {
+    "name": "WordReference",
+    "urlTemplate": "https://www.wordreference.com/es/en/translation.asp?spen={word}"
+  },
+  "variants": [
+    {
+      "id": "mx",
+      "name": "Mexico"
+    },
+    {
+      "id": "co",
+      "name": "Colombia"
+    },
+    {
+      "id": "ar",
+      "name": "Argentina"
+    },
+    {
+      "id": "es",
+      "name": "Spain"
+    }
+  ],
+  "note": "The Spanish course has not been written yet. Placement and the first six sections arrive in phase 5.",
   "sections": []
 }

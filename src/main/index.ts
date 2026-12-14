@@ -1,10 +1,10 @@
-import { app, BrowserWindow, ipcMain, net, protocol, safeStorage, shell } from 'electron';
+import { app, BrowserWindow, dialog, ipcMain, net, protocol, safeStorage, shell } from 'electron';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadPacks, resolvePackFile } from './packs';
 import { Store } from './store';
 import { KeyVault } from './keys';
-import type { KeyEntry, NewProfile } from '../shared/types';
+import type { Enrollment, KeyEntry, NewProfile, Preferences } from '../shared/types';
 
 const devUrl = process.env['ELECTRON_RENDERER_URL'];
 const packsRoot = join(app.getAppPath(), 'packs');
@@ -63,7 +63,14 @@ void app.whenReady().then(() => {
   ipcMain.handle('profiles', () => ({ profiles: store.profiles(), current: store.current() }));
   ipcMain.handle('createProfile', (_e, input: NewProfile) => store.createProfile(input));
   ipcMain.handle('selectProfile', (_e, id: number) => store.setCurrent(id));
-  ipcMain.handle('setLanguages', (_e, id: number, languages: string[]) => store.setLanguages(id, languages));
+  ipcMain.handle('setEnrollments', (_e, id: number, enrollments: Enrollment[]) => store.setEnrollments(id, enrollments));
+  ipcMain.handle('updatePreferences', (_e, id: number, changes: Partial<Preferences>) => store.updatePreferences(id, changes));
+  ipcMain.handle('chooseFolder', async (event) => {
+    const window = BrowserWindow.fromWebContents(event.sender);
+    const options = { properties: ['openDirectory', 'createDirectory'] as ('openDirectory' | 'createDirectory')[] };
+    const result = window ? await dialog.showOpenDialog(window, options) : await dialog.showOpenDialog(options);
+    return result.canceled ? null : (result.filePaths[0] ?? null);
+  });
   ipcMain.handle('keyStatus', (_e, id: number) => vault.status(id));
   ipcMain.handle('saveKeys', (_e, id: number, keys: KeyEntry) => vault.save(id, keys));
   ipcMain.handle('openExternal', async (_e, url: string) => {

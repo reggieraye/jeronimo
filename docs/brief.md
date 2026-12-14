@@ -7,20 +7,20 @@ Consolidated on December 14, 2026. This is the short form of the spec; `docs/spe
 A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license; each user downloads it, supplies their own service keys, and pays their own usage. Named after St Jerome, the influential polyglot.
 
 - Users at launch: Reggie and hopefully his girlfriend, each with a separate private profile. No comparison between profiles.
-- Languages at launch: Spanish (polish, entering at an advanced stage), German (from zero), Russian (tile present, dormant).
+- Languages offered: Spanish, German, Russian, French, Italian, Polish, Ukrainian, Mandarin, and Arabic, and no others for now. Spanish and German are built thoroughly, for immediate use: Spanish for polish, entering at an advanced stage, and German from zero. The first few sections of Russian are built to the same standard. The other six are stubs, with just enough content to make their tiles open. Every one of the nine gets a thorough placement exam, so that none has to be retrofitted later.
 - Platforms: Mac first, then Windows.
 - Study pattern: about 60 minutes a day on breaks, one language per session; a 10-minute review-only maintenance session three days a week in term.
 - Service budget: about $25 a month per user, monitored by a spend meter. 
 
 ## Learning design
 
-- Items (sounds, script units, words, chunks, constructions) in a prerequisite graph, each tracked for recognition, cued production and spontaneous production.
+- Items (sounds, script units, words, chunks, constructions) in a prerequisite graph, each tracked for recognition, cued production, and spontaneous production.
 - Spaced review with FSRS. Parameters fitted to the learner carry across languages.
 - A section has eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test.
 - Hard grammar from the start: rules stated outright with full paradigm tables. Open-ended exercises and tests, graded by a language model against a rubric. Pass mark 85%.
 - Readings below intermediate: graded text for volume, plus short authentic canonical passages to gloss and learn by heart. Authentic text is the default from intermediate on.
 - Conversation is turn-based voice with an illustrated, lightly animated character. No correction during conversation; a debrief follows, and every error becomes a review item.
-- Spanish: Mexican model for speaking; listening about 80% Latin American, 20% Spain, origin labeled. German: one standard accent from several speakers; regional varieties unlock at intermediate.
+- Spanish: Mexican model for speaking; listening about 80% Latin American, 20% Spain, origin labeled. German has three standard varieties (Germany, Austria, Switzerland); the learner picks one as the model for speaking, Germany by default, and hears several speakers of it from the first day. Listening in the other two unlocks at intermediate. The Swiss German dialects are a separate matter from Swiss Standard German and are not offered.
 - Placement: vocabulary-size test, sentence repetition, a recorded 10-minute conversation.
 
 ## Screens
@@ -28,10 +28,10 @@ A local desktop app for learning languages to conversational fluency. One engine
 - First run: create a profile, add languages, set preferences, enter service keys, then the landing page.
 - Landing (ochre): the Jeronimo logotype; one tile per language with a band in the language's ink, its name centered, an excerpt of a landscape painting, and a progress bar along the bottom; a settings link at the top right; the page scrolls at four or more languages. Paintings chosen so far: Friedrich's Watzmann (German), Church's Cotopaxi (Spanish), Shishkin's Morning in a Pine Forest (Russian).
 - Settings: service keys, difficulty, data download, add or remove a language, backup location, spend meter.
-- Section screen: a left rail and one part. The rail holds, top to bottom: the logotype (links to landing); finished parts, each a link back; the current part in a full descriptive phrase, set off by color depth or weight and not by size; the next part; the section progress bar at the foot.
+- Section screen: a left rail and one part. The rail holds, top to bottom: the logotype (links to landing); the section's name; its eight parts, each named at the level of a table of contents. The part being read carries weight, parts already met are links back, and parts not yet reached are faint. No color and no size marks the current part, and there are no Done, Now, or Next headings. The section progress bar sits at the foot. A Back control is always present.
 - Backtracking: every finished part stays open, with a mark at each place an error was made. There is no separate notebook.
 - Hover on a word shows a gloss stored in the language pack (no service call, works offline). A click opens that word's WordReference page when online. Nothing of WordReference's is copied in.
-- Tile progress shows the highest level reached on the A1 to C1 scale, with a thinner line for current retention.
+- Tile progress shows the highest level reached on the A1 to C1 scale, with subtle ticks where the A, B and C bands end.
 
 ## Look
 
@@ -60,4 +60,4 @@ Each phase ends with something Reggie can open. He approves before the next begi
 4. Conversation. Push-to-talk, character, debrief, errors marked on finished parts. Done when a 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost.
 5. Spanish pack. Placement and the first six advanced sections with artwork and picture plates.
 6. German pack. Sounds and the first twelve sections.
-7. Release. Installers (Mac, then Windows), a read-me, a guide to writing language packs, the Russian stub.
+7. Release. Installers (Mac, then Windows), a read-me, a guide to writing language packs, the first few Russian sections, stubs for the other six languages, and placement exams for all nine.

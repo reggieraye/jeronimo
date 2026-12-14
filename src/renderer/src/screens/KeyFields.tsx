@@ -7,6 +7,14 @@ export const SERVICE_NAMES: Record<Service, string> = {
   pronunciation: 'Pronunciation scoring',
 };
 
+/** The recommended provider for each service, with the shape of its key. */
+const RECOMMENDED: Record<Service, string> = {
+  languageModel: 'Recommended: Claude, sk-ant-…',
+  textToSpeech: 'Recommended: ElevenLabs, sk_…',
+  speechToText: 'Recommended: ElevenLabs Scribe, sk_…',
+  pronunciation: 'Recommended: Azure Speech, a 32-character key',
+};
+
 /** Four key fields. A key already stored is never shown again, only reported as stored. */
 export function KeyFields({
   values,
@@ -27,7 +35,7 @@ export function KeyFields({
             type="password"
             autoComplete="off"
             spellCheck={false}
-            placeholder={status?.[service] ? 'A key is stored. Type to replace it.' : 'No key yet'}
+            placeholder={status?.[service] ? 'A key is stored. Type to replace it.' : RECOMMENDED[service]}
             value={values[service] ?? ''}
             onChange={(event) => onChange({ ...values, [service]: event.target.value })}
           />

@@ -1,4 +1,4 @@
-/* Jeronimo: colors, the type hierarchy and page layout.
+/* Jeronimo: colors, the type hierarchy, and page layout.
    Colors come from variables set per theme, so a language never needs its own CSS. */
 
 :root {
@@ -20,9 +20,6 @@
   --contrast: #2c4a68;
 }
 
-:root[data-type='plex-gloss'] {
-  --font-gloss: var(--font-sans);
-}
 :root[data-type='plex-small'] {
   --font-gloss: var(--font-sans);
   --font-rail: var(--font-sans);
@@ -71,7 +68,10 @@ a {
   outline-offset: 3px;
 }
 
-/* ---------- The type hierarchy. Each class is one kind of text. ---------- */
+/* ---------- The type hierarchy. Each class is one kind of text. ----------
+   Reading text is the serif, and the text of the language being learned is set
+   at the same size as the English that explains it, as in a printed grammar.
+   Labels, table headings, and buttons are a plain sans. */
 
 /* The mark. Pinyon Script stands in until the final logotype is drawn. */
 .t-logotype {
@@ -97,90 +97,106 @@ a {
   line-height: 1.2;
 }
 
-/* The eight parts of a section. */
+/* Which of the eight parts this is, above the page. */
 .t-part-heading {
   margin: 0;
-  font-size: 17px;
-  font-weight: 600;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.14em;
-  line-height: 1.3;
-  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--muted);
 }
 
-/* The name of one grammar rule. The one place italics are used. */
+/* A heading inside a part: the name of a grammar rule, the title of a reading. */
 .t-rule-heading {
   margin: 0;
-  font-size: 22px;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.3;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.25;
 }
 
 /* Explanation in English. */
 .t-body {
   margin: 0;
-  font-size: 18px;
-  line-height: 28px;
+  font-size: 20px;
+  line-height: 30px;
   max-width: 66ch;
 }
+/* A word mentioned and not used: the one place italics are needed. */
+.t-body em {
+  font-style: italic;
+}
 
-/* Anything in the language being learned. */
+/* Anything in the language being learned. The same size as the explanation. */
 .t-target {
   margin: 0;
   font-size: 20px;
-  line-height: 32px;
+  line-height: 30px;
   color: var(--text);
 }
 
-/* Headwords and paradigm cells: the language being learned, as the one element on the screen. */
+/* A line of the language standing alone as the one element on the screen. */
 .t-target-display {
   margin: 0;
-  font-size: 26px;
+  font-size: 28px;
   line-height: 1.35;
   color: var(--text);
 }
 
-/* Translations and notes. */
+/* The English beside a word or sentence of the language. Same face and size, a quieter color. */
+.t-translation {
+  margin: 0;
+  font-size: 20px;
+  line-height: 30px;
+  color: var(--muted);
+}
+
+/* Notes, sources, and captions. */
 .t-gloss {
   margin: 0;
   font-family: var(--font-gloss);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
   color: var(--muted);
 }
 /* The sans reads larger than the serif, so it is set one pixel smaller. */
-:root[data-type='plex-gloss'] .t-gloss,
 :root[data-type='plex-small'] .t-gloss {
-  font-size: 13px;
+  font-size: 14px;
 }
 
-/* Labels and table headings: weighty small capitals over a hairline rule. */
+/* Labels and table headings: a plain sans with weight. */
 .t-label {
   margin: 0;
-  font-size: 17px;
+  font-family: var(--font-sans);
+  font-size: 14px;
   font-weight: 600;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
-  line-height: 1.3;
+  line-height: 1.4;
   color: var(--text);
 }
 .t-label.ruled {
   border-bottom: 1px solid var(--rule);
-  padding-bottom: 4px;
+  padding-bottom: 6px;
 }
 
-/* The parts listed in the rail. */
+/* The section's name at the head of its outline. */
+.t-rail-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+/* The parts listed in the outline. */
 .t-rail {
   font-family: var(--font-rail);
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.4;
-  color: var(--muted);
+  color: var(--text);
 }
 
-/* Emphasis inside the language being learned: the ink, and weight. Never a gender color. */
+/* A form of the language picked out by weight. Never by color. */
 .strong {
-  color: var(--ink);
   font-weight: 600;
 }
 
@@ -190,14 +206,14 @@ a {
   display: inline-block;
   background: var(--ink);
   color: var(--on-ink);
-  padding: 11px 28px 13px;
+  padding: 12px 28px;
   border-radius: 2px;
-  font-size: 17px;
+  font-family: var(--font-sans);
+  font-size: 15px;
   font-weight: 600;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
-  line-height: 1.3;
+  line-height: 1.4;
   text-decoration: none;
+  white-space: nowrap;
 }
 .action:disabled {
   background: var(--track);
@@ -205,11 +221,10 @@ a {
 }
 
 .quiet {
-  font-size: 17px;
+  font-family: var(--font-sans);
+  font-size: 15px;
   font-weight: 600;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
-  line-height: 1.3;
+  line-height: 1.4;
   color: var(--ink);
   padding: 12px 0;
   text-decoration: none;
@@ -224,7 +239,7 @@ a {
   width: 100%;
   font-family: var(--font-serif);
   font-size: 20px;
-  line-height: 32px;
+  line-height: 30px;
   color: var(--text);
   background: transparent;
   border: 0;
@@ -254,8 +269,19 @@ textarea.field:focus {
 }
 
 .bar {
+  position: relative;
   height: 6px;
   background: var(--track);
+}
+/* A faint notch where one proficiency band ends and the next begins. */
+.bar .tick {
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  margin-left: -1px;
+  background: var(--paper);
+  opacity: 0.75;
 }
 .bar > div {
   height: 100%;
@@ -289,16 +315,15 @@ textarea.field:focus {
   border-left-width: 3px;
   padding: 6px 12px;
   font-family: var(--font-gloss);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   font-style: normal;
   line-height: 1.5;
   letter-spacing: 0;
   color: var(--text);
 }
-:root[data-type='plex-gloss'] .w .tip,
 :root[data-type='plex-small'] .w .tip {
-  font-size: 13px;
+  font-size: 15px;
 }
 .w:hover .tip,
 .w:focus-visible .tip {
@@ -332,9 +357,9 @@ textarea.field:focus {
   padding: 16px 0;
 }
 
-.landing-mark {
+.page-top .landing-mark {
   margin: 0;
-  font-size: 96px;
+  font-size: 64px;
 }
 .tiles {
   display: flex;
@@ -350,6 +375,11 @@ textarea.field:focus {
   flex-direction: column;
   background: var(--paper);
   text-decoration: none;
+  transition: transform 160ms ease-out;
+}
+.tile:hover,
+.tile:focus-visible {
+  transform: scale(1.03);
 }
 .tile-band {
   height: 64px;
@@ -386,25 +416,12 @@ textarea.field:focus {
 .caption .t-gloss {
   color: var(--text);
 }
-.tile:hover .caption,
-.tile:focus-visible .caption,
 .plate:hover .caption,
 .plate:focus-within .caption {
   opacity: 1;
 }
-.tile-progress .bar {
-  height: 6px;
-}
-.tile-progress .retention {
-  height: 2px;
-  background: var(--paper);
-}
-.tile-progress .retention > div {
-  height: 100%;
-  background: var(--text);
-}
 
-/* Setup, settings and other single-column pages. */
+/* Setup, settings, and other single-column pages. */
 .column {
   width: 100%;
   max-width: 560px;
@@ -417,13 +434,25 @@ textarea.field:focus {
   gap: 28px;
   justify-content: center;
 }
-.steps .t-label {
-  color: var(--muted);
-  font-weight: 400;
+.steps .step {
+  padding: 8px 0;
+  font-weight: 500;
+  color: color-mix(in srgb, var(--muted) 45%, var(--paper));
+  border-bottom: 2px solid transparent;
+  cursor: default;
 }
-.steps .t-label.now {
+/* A step already visited is a link back. */
+.steps .step:enabled {
+  color: var(--muted);
+  cursor: pointer;
+}
+.steps .step:enabled:hover {
+  color: var(--ink);
+}
+.steps .step.now {
   color: var(--ink);
   font-weight: 600;
+  border-bottom: 2px solid var(--ink);
 }
 .row {
   display: flex;
@@ -445,6 +474,9 @@ textarea.field:focus {
   border-bottom: 1px solid var(--rule);
   cursor: pointer;
 }
+.choice:last-child {
+  border-bottom: 0;
+}
 .choice input {
   width: 18px;
   height: 18px;
@@ -455,6 +487,24 @@ textarea.field:focus {
   width: 28px;
   height: 28px;
   flex: none;
+}
+.select {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  line-height: 30px;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--text);
+  border-radius: 0;
+  padding: 4px 2px;
+  max-width: 100%;
+  cursor: pointer;
+}
+.with-unit {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
 }
 .labeled {
   display: flex;
@@ -487,25 +537,30 @@ textarea.field:focus {
   padding: 4px 0 8px;
   align-self: flex-start;
 }
-.rail .t-label {
-  margin-top: 22px;
-  margin-bottom: 4px;
+.rail .t-rail-title {
+  margin-top: 24px;
+  padding-bottom: 12px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
 }
 .rail-item {
   display: block;
-  padding: 9px 0;
+  padding: 8px 0;
   text-align: left;
   text-decoration: none;
 }
 button.rail-item:hover {
-  color: var(--text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
-.rail-item.viewing {
-  color: var(--text);
-}
-.rail-item.now {
-  color: var(--ink);
+/* The part being read. */
+.rail-item.here {
   font-weight: 600;
+}
+/* Parts not yet reached. */
+.rail-item.ahead {
+  color: color-mix(in srgb, var(--muted) 55%, var(--paper));
 }
 .rail .bar {
   margin-top: auto;
@@ -525,23 +580,46 @@ button.rail-item:hover {
 }
 .main-top {
   min-height: 24px;
-  text-align: center;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
 }
+/* A page is a column of blocks. A short page sits in the middle; a long one scrolls. */
 .stage {
-  flex: 1;
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
+  justify-content: safe center;
+  gap: 64px;
+  padding: 32px 0 48px;
+}
+.block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+.block.centered {
   align-items: center;
-  justify-content: center;
-  gap: 24px;
   text-align: center;
-  padding: 24px 0 32px;
 }
-.stage .t-body {
-  text-align: left;
+.block > .field,
+.block > .prompts,
+.block > .entries,
+.block > .transcript,
+.block > .t-label.ruled {
+  align-self: stretch;
 }
-.stage .t-body.centered {
-  text-align: center;
+.main > .footer {
+  flex: none;
+  position: sticky;
+  bottom: -36px;
+  margin: 0 -56px -36px;
+  padding: 16px 56px 28px;
+  background: var(--paper);
 }
 
 /* The plate at the head of a section. */
@@ -553,64 +631,70 @@ button.rail-item:hover {
 .plate img {
   display: block;
   max-width: 100%;
-  max-height: calc(100vh - 300px);
+  max-height: calc(100vh - 320px);
   min-height: 240px;
 }
 
-/* Paradigm tables, in the manner of a mid-century grammar. */
+/* Paradigm tables, set at the size of the text around them, as in a printed grammar. */
 .paradigm {
   border-collapse: separate;
   border-spacing: 0;
   text-align: left;
-  margin-top: 8px;
+  margin-top: 4px;
 }
 .paradigm th {
-  padding: 8px 28px 6px 12px;
+  padding: 6px 40px 6px 0;
   border-bottom: 1px solid var(--text);
   white-space: nowrap;
 }
 .paradigm td,
 .paradigm th[scope='row'] {
-  padding: 12px 28px 12px 12px;
+  padding: 8px 40px 8px 0;
   border-bottom: 1px solid var(--rule);
   white-space: nowrap;
 }
 .paradigm th[scope='row'] {
-  white-space: normal;
-  max-width: 220px;
   font-weight: 400;
   color: var(--muted);
-  letter-spacing: 0.08em;
 }
 .paradigm tbody tr:last-child td,
 .paradigm tbody tr:last-child th {
   border-bottom: 0;
 }
 
-.examples {
+/* The language on the left, its English on the right. */
+.pairs {
   display: grid;
   grid-template-columns: auto auto;
   column-gap: 40px;
-  row-gap: 10px;
+  row-gap: 6px;
   align-items: baseline;
-  text-align: left;
 }
 
 .prompts {
-  width: 100%;
-  max-width: 560px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
-  text-align: left;
+  gap: 24px;
 }
 
-.reading {
-  max-width: 600px;
+/* A vocabulary list: each word with its English, then a sentence with its English. */
+.entries {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  text-align: left;
+}
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 40px;
+  row-gap: 2px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.entry:last-child {
+  border-bottom: 0;
+}
+.headword {
+  font-weight: 600;
 }
 
 .figure-box {
@@ -625,18 +709,15 @@ button.rail-item:hover {
 }
 
 .transcript {
-  width: 100%;
-  max-width: 760px;
   display: grid;
-  grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1fr);
   column-gap: 24px;
-  row-gap: 18px;
+  row-gap: 16px;
   align-items: baseline;
-  text-align: left;
 }
-.transcript .t-label {
+.transcript > div > .t-label {
   color: var(--muted);
-  font-weight: 400;
+  font-weight: 500;
 }
 .wrong {
   text-decoration: underline;
@@ -648,7 +729,7 @@ button.rail-item:hover {
   border-left: 3px solid var(--contrast);
   padding-left: 14px;
 }
-.correction .t-gloss {
+.correction .t-label {
   color: var(--contrast);
 }
 
@@ -658,8 +739,7 @@ button.rail-item:hover {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  text-align: left;
+  gap: 6px;
 }
 
 /* ---------- The font specimen ---------- */
@@ -707,21 +787,5 @@ button.rail-item:hover {
   vertical-align: baseline;
 }
 .specimen-table td:first-child {
-  width: 150px;
-}
-.specimen-table td:nth-child(2) {
-  width: 250px;
-}
-.swatches {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 12px;
-}
-.swatches > div {
-  height: 84px;
-  padding: 10px 12px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  border: 1px solid var(--rule);
+  width: 300px;
 }
