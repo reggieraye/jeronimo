@@ -82,7 +82,7 @@ The mockups on the design canvas gesture toward this interface and its informati
 - There are no reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
 - Scores appear only on the Scores page, reached from Settings. A test ends by saying whether it was passed, with a list of what to fix.
 - Each user has a separate profile, private by default, with no comparison between users.
-- A tile's progress bar shows the highest level reached, so a long gap does not read as failure. Subtle ticks mark where the A, B and C bands end.
+- A tile's progress bar shows the learner's place in the course, so a long gap does not read as failure. The bar has five equal parts, one for each level, with a subtle tick between them, and the names of the levels appear under it while the pointer is on the tile. The levels differ in hours, but an even bar reads the same way for every learner, wherever placement puts them.
 
 ### Type hierarchy
 
@@ -250,13 +250,29 @@ Every learner takes the same test, about 20 minutes long. It covers four skills.
 | Writing | 4 | Translates sentences that grow harder, and writes one short message |
 | Speaking | 6 | Repeats sentences of growing length, then holds a conversation of about three minutes |
 
-Each part begins easy and stops once the answers are clearly beyond the learner, so a beginner is finished sooner. A learner who knows nothing of the language can say so and begin at A1 with no test.
+Each part begins easy and stops once the answers are clearly beyond the learner, so a beginner is finished sooner. The first page offers two other ways in, as quiet links under the button that begins the test. "I am new to this language" begins at A1. "Choose where to begin" opens the contents of the course.
 
 Each skill gets a level from A1 to C1 and a few sentences of feedback that say what is sound and what to work on. These levels appear at the end of the test and afterward on the Scores page.
 
 The learner begins at the first unit of the level of the weakest skill, but never more than one level below the next weakest. For example, a learner at C1 in reading and B2 in listening and writing, but A2 in speaking, begins at B1. The weakest skill decides because every section calls on all four. The limit is there because a learner with one weak skill would be bored by a course far below the others.
 
-The learner can begin elsewhere if the result seems wrong, and can take the test again. Items shown to be known start with long stability and skip instruction. Errors made in the test become review items.
+The learner can begin elsewhere if the result seems wrong, and can take the test at any time from Settings, where each language has one line for it. Errors made in the test become review items.
+
+### The language of the course text
+
+The course passes gradually from English into the language being learned. Adults learn grammar faster when it is explained in a language they know, so the change begins with the text that is easiest to follow.
+
+| Level | What changes to the target language |
+| --- | --- |
+| A1 | Nothing |
+| A2 | Short instructions that are repeated often, such as "Translate" and "Listen" |
+| B1 | All instructions, and simple definitions of vocabulary |
+| B2 | Explanations of grammar, and the explanations given with corrections |
+| C1 | Everything in the course |
+
+Settings holds one choice, "Language of the course text". It offers the gradual change, which is the default, or English throughout. There is no control for this on the pages of a section. Glosses on hover stay in English at every level. The pages outside a course stay in English.
+
+The packs therefore carry both versions of this text wherever a level calls for it. The setting is added in milestone 6, with the first units that need it.
 
 ### Why the sequence is fixed
 
@@ -269,13 +285,32 @@ A learner cannot shift a course toward vocabulary, conversation, or any other pa
 
 The choices that remain are the regional variant, the minutes a day, the strictness of grading, and the passing threshold. The question is worth reopening once the courses hold more practice than one learner needs. An emphasis could then choose among extra practice without touching the sequence.
 
-### Progress
+### The learner's place
 
-```latex
-P = \frac{\sum_i w_i \, m_i}{\sum_i w_i}
-```
+A learner has one place in each course: the section to study next. Everything the app shows about progress follows from it, so there is nothing else to keep in step.
 
-P is the progress bar's value. The sums run over every item in the language pack through C1. w\_i is the weight of item i, larger for more frequent items. m\_i is 1 when the item's cued-production stability is at least 30 days, and 0 otherwise. Level boundaries stored in the pack convert P to the A1 to C1 scale.
+- A section before the place carries a check, whether it was finished or skipped. A section after it carries none.
+- The Continue button stands at the place.
+- The bar on the tile is filled up to the place. A level is a fifth of the bar, and each of its sections is an equal share of that fifth.
+
+Four things move the place.
+
+| What happens | Where the place goes |
+| --- | --- |
+| The placement test is taken | The first section of the level where the learner begins |
+| The learner is new to the language | The first section of A1 |
+| The learner presses "Begin here" in a section | That section, whether it is earlier or later |
+| The learner passes the test of the section at the place | The next section |
+
+Moving the place earlier removes the checks after it. It deletes nothing. Answers, scores, conversations, and reviews are all kept.
+
+Any written section can be opened from the contents, wherever the place is, and everything in it works. Opening one does not move the place, and neither does passing its test. This lets a teacher or a curious learner look around freely.
+
+Only the section at the place adds to the reviews. What is already in the reviews stays there when the place moves, because it can still be forgotten. Anything before the place counts as known when the app decides whether an item is ready to be taught, so a learner who begins at B1 is not left waiting for items from A1. Skipped items are not themselves added to the reviews.
+
+A learner who has begun too far ahead fails the test and does not advance. The app says nothing about it beyond the usual result. The contents are always open, and an earlier section is two clicks away.
+
+This replaces an earlier measure of progress, which counted the items the learner would remember for 30 days. The bar can now go down, but only when the learner moves back on purpose.
 
 ### Parameters shared across languages
 
@@ -465,7 +500,7 @@ All learner data lives in one local SQLite database file and a plain-file export
 | --- | --- | --- |
 | Profile | User | Name, language of explanation, creation date |
 | Learner parameters | Shared parameter | Scheduler weights, grading strictness, pass mark, response-time baseline, error-tendency tags |
-| Enrollment | Language the user has added | Level, unit, active or dormant, accent mix, speaking model, daily minutes, intensity, paper color |
+| Enrollment | Language the user has added | The learner's place, level from placement for each skill, active or dormant, accent mix, speaking model, daily minutes, intensity, paper color |
 | Item state | Item and skill | Stability, difficulty, last review, due date, lapses |
 | Review log | Review | Time, item, skill, prompt, answer, grade, response time |
 | Section progress | Section | Parts completed, test score |
@@ -537,7 +572,7 @@ A noncommercial license makes the project source-available, which is not open so
 
 ## Build plan
 
-Eight milestones, each ending in something Reggie can open and judge. The look comes first, because it is the cheapest thing to get wrong late.
+Nine milestones, each ending in something Reggie can open and judge. The look comes first, because it is the cheapest thing to get wrong late.
 
 | Milestone | Delivers | Done when |
 | --- | --- | --- |
@@ -545,12 +580,33 @@ Eight milestones, each ending in something Reggie can open and judge. The look c
 | 2. Engine | Data model, scheduler, review session, maintenance review, export, backup | A simulated 60 days of reviews produces the expected intervals, and an export restores into a fresh install |
 | 3. Services | The four service interfaces, key entry, spend meter, cached audio, grading of open answers | Model grades agree with hand grades on at least 45 of 50 answers per language, and the accent voices pass by ear |
 | 4. Conversation | Push-to-talk conversation, persona and animated character, debrief, errors marked on the finished part | A 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost |
-| 5. Placement | The placement test for Spanish and German, its feedback, and the starting point it sets | Reggie has taken both and agrees with where each one puts him |
+| 5. Placement | The placement test for Spanish and German, with its feedback; the two other ways in; the learner's place, with "Begin here" in every written section; a line for the test in Settings | Reggie has taken both tests and agrees with where each one puts him, and has moved his place back and forth with nothing lost |
 | 6. A start at every level | One complete unit at each of the five levels, in Spanish and German, with artwork | Reggie has finished a section at the level where he was placed in each language |
 | 7. Release | Installers, a read-me, a guide to writing language packs, the first Russian sections, stubs, and placement tests for the other seven languages | A second person installs it, adds keys, and reaches the landing page unaided |
 | 8. The whole courses | The remaining units of Spanish and German, a level at a time | Each level is approved as it is finished |
+| 9. Any language | Adding a language that is not offered, from the language menu and the first run | A course in a tenth language opens, plays, and grades, and a speaker of it judges the first unit sound |
 
 Every milestone carries automated tests that run with no network and no service keys.
+
+### Trial invitations
+
+Most people have never made a service key, so the first invitations let a person try the app without one. Nothing is put in the app or the repository, since anything there can be read by anyone.
+
+- Reggie makes a separate set of keys for the trial, with a spending cap at each provider that allows one.
+- He sends each person a code privately. Entering it fills in all the keys.
+- After three weeks the app says that the trial has ended, and explains in simple words what keys are and how to get them. Reggie then cancels the trial keys at the providers, which is what truly ends access.
+- The learner's own work is kept, and carries on once they enter their own keys.
+
+How each provider caps a key is checked before this is built. It needs no server.
+
+### Adding a language
+
+The engine has no code for any one language, so a new one is a new folder of files. A learner names a language, and Claude writes the pack with the learner's own key: the course in outline first, then one section at a time as the learner reaches it, so that little is spent on a course that is abandoned.
+
+- The finished Spanish and German units serve as models, and every file is checked as the shipped packs are.
+- Before starting, the app says which services support the language. Some languages have no good voice or no pronunciation scoring.
+- Languages written without spaces between words, or from right to left, need work in the engine first.
+- The app marks such a course as experimental, because a beginner cannot tell when a lesson is wrong.
 
 ## Example projects to react to
 
@@ -584,7 +640,7 @@ For each, the useful reactions are: what the lesson page feels like, how much is
 
 Ideas set aside until after the first working release.
 
-- A thinner line on each tile's progress bar showing current retention, beside the highest level reached.
+- A thinner line on each tile's progress bar showing current retention, beside the learner's place.
 - Learner goals chosen at setup, such as passing a European proficiency exam or becoming conversational, which would then steer the direction of the course.
 
 ## Sources

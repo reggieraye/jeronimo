@@ -8,7 +8,7 @@ import { Engine, MAINTENANCE_MINUTES } from '../src/main/engine';
 import { backupProfile, BACKUPS_KEPT, exportProfile, restoreProfile, TABLES } from '../src/main/export';
 import { scores } from '../src/main/scores';
 import { matches } from '../src/shared/answers';
-import { barPosition } from '../src/shared/levels';
+import { barPosition, describeProgress, LEVEL_TICKS, levelAt } from '../src/shared/levels';
 import type { StudyMode } from '../src/shared/types';
 
 const packs = loadPacks(join(__dirname, '..', 'packs'));
@@ -188,11 +188,18 @@ describe('progress', () => {
       { name: 'A2', items: 2000 },
     ];
     expect(barPosition(0, levels)).toBe(0);
-    expect(barPosition(500, levels)).toBeCloseTo(0.065, 10);
-    expect(barPosition(1000, levels)).toBeCloseTo(0.13, 10);
-    expect(barPosition(1500, levels)).toBeCloseTo(0.19, 10);
-    expect(barPosition(5000, levels)).toBeCloseTo(0.25, 10);
+    expect(barPosition(500, levels)).toBeCloseTo(0.1, 10);
+    expect(barPosition(1000, levels)).toBeCloseTo(0.2, 10);
+    expect(barPosition(1500, levels)).toBeCloseTo(0.3, 10);
+    expect(barPosition(5000, levels)).toBeCloseTo(0.4, 10);
     expect(barPosition(10, [])).toBe(0);
+  });
+
+  it('gives each level an equal part of the bar, and names the one the learner is in', () => {
+    expect(LEVEL_TICKS).toEqual([0.2, 0.4, 0.6, 0.8]);
+    expect([0, 0.01, 0.2, 0.59, 0.6, 1].map(levelAt)).toEqual([null, 'A1', 'A2', 'B1', 'B2', 'C1']);
+    expect(describeProgress(0)).toBe('Not yet started');
+    expect(describeProgress(1)).toBe('Level C1, completed');
   });
 });
 

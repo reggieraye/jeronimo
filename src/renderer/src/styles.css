@@ -308,7 +308,7 @@ textarea.field:focus {
   height: 6px;
   background: var(--track);
 }
-/* A faint notch where one proficiency band ends and the next begins. */
+/* A faint notch between one level and the next. */
 .bar .tick {
   position: absolute;
   top: 0;
@@ -410,6 +410,29 @@ textarea.field:focus {
 .tile:hover,
 .tile:focus-visible {
   transform: scale(1.03);
+  z-index: 1;
+}
+.tile-levels {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding-top: 4px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 160ms ease-out;
+  pointer-events: none;
+}
+.tile:hover .tile-levels,
+.tile:focus-visible .tile-levels {
+  opacity: 1;
+}
+/* The level the learner is in. */
+.tile-levels .now {
+  font-weight: var(--weight-strong);
+  color: var(--text);
 }
 .tile-band {
   height: 64px;

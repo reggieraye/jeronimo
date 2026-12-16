@@ -1,32 +1,25 @@
 /**
- * Where each level ends along a progress bar, as a share of the study hours to
- * C1. The levels are not equal steps: each takes more hours than the one before
- * (roughly 95, 190, 375, 550, and 750 guided hours, after Cambridge's
- * estimates), so the bands are unequal in width.
+ * The levels in order. Each takes an equal fifth of a progress bar. They are not
+ * equal in hours, but a bar cut evenly can be read at a glance, and it reads the
+ * same way for a learner who begins at B2 as for one who begins at A1.
  */
-export const LEVELS = [
-  { name: 'A1', ends: 0.13 },
-  { name: 'A2', ends: 0.25 },
-  { name: 'B1', ends: 0.5 },
-  { name: 'B2', ends: 0.73 },
-  { name: 'C1', ends: 1 },
-] as const;
+export const LEVELS = [{ name: 'A1' }, { name: 'A2' }, { name: 'B1' }, { name: 'B2' }, { name: 'C1' }] as const;
 
-/** A faint tick where the A band ends and where the B band ends. */
-export const BAND_TICKS = [0.25, 0.73];
+/** A faint tick between each level and the next. */
+export const LEVEL_TICKS = LEVELS.slice(1).map((_, i) => (i + 1) / LEVELS.length);
 
-/** A sentence for the bar's tooltip, such as "78% of the way to B2 proficiency". */
+/** The level a position on the bar falls in, or null for a course not yet begun. */
+export function levelAt(progress: number): string | null {
+  if (progress <= 0) return null;
+  // The small allowance keeps a level just completed from being lost to rounding.
+  return LEVELS[Math.min(LEVELS.length - 1, Math.floor(progress * LEVELS.length + 1e-9))]!.name;
+}
+
+/** The bar in words, for a reader who cannot see it. */
 export function describeProgress(progress: number): string {
-  if (progress <= 0) return 'Not yet started';
-  let starts = 0;
-  for (const level of LEVELS) {
-    if (progress < level.ends) {
-      const share = Math.round(((progress - starts) / (level.ends - starts)) * 100);
-      return `${share}% of the way to ${level.name} proficiency`;
-    }
-    starts = level.ends;
-  }
-  return 'C1 proficiency reached';
+  const level = levelAt(progress);
+  if (level === null) return 'Not yet started';
+  return progress >= 1 ? 'Level C1, completed' : `Level ${level}`;
 }
 
 /**
@@ -34,16 +27,14 @@ export function describeProgress(progress: number): string {
  * in order, how many items the finished course holds by the end of that level.
  */
 export function barPosition(mastered: number, planned: { name: string; items: number }[]): number {
-  let startCount = 0;
-  let startAt = 0;
-  for (const level of LEVELS) {
-    const endCount = planned.find((p) => p.name === level.name)?.items;
-    if (endCount === undefined || endCount <= startCount) continue;
-    if (mastered < endCount) {
-      return startAt + ((mastered - startCount) / (endCount - startCount)) * (level.ends - startAt);
-    }
-    startCount = endCount;
-    startAt = level.ends;
+  let before = 0;
+  let position = 0;
+  for (const [index, level] of LEVELS.entries()) {
+    const after = planned.find((p) => p.name === level.name)?.items;
+    if (after === undefined || after <= before) continue;
+    position = (index + Math.min(1, (mastered - before) / (after - before))) / LEVELS.length;
+    if (mastered < after) break;
+    before = after;
   }
-  return planned.length > 0 && mastered >= startCount && startCount > 0 ? startAt : 0;
+  return Math.max(0, position);
 }
