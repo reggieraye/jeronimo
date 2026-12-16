@@ -1,0 +1,501 @@
+{
+  "id": "object-pronouns",
+  "title": "Direct and Indirect Object Pronouns",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: Cotopaxi",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "church-cotopaxi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: lo, la, le, and se",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "Direct and indirect objects",
+              "body": [
+                "The direct object receives the action of the verb. The indirect object is the person to whom or for whom it is done. In Mexico, as in most of Latin America, the direct object is *lo*, *la*, *los*, or *las*, and the indirect object is *le* or *les*.",
+                "Some verbs take an indirect object in Spanish where English has a direct one. Among them are *decir*, *pedir*, *preguntar*, and *contestar* when they name the person spoken to."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Direct",
+                  "Indirect"
+                ],
+                "rows": [
+                  {
+                    "label": "Him",
+                    "cells": [
+                      "*lo* vi",
+                      "*le* dije"
+                    ]
+                  },
+                  {
+                    "label": "Her",
+                    "cells": [
+                      "*la* vi",
+                      "*le* dije"
+                    ]
+                  },
+                  {
+                    "label": "Them",
+                    "cells": [
+                      "*los* vi, *las* vi",
+                      "*les* dije"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*La* vi ayer en el mercado.",
+                  "gloss": "I saw her yesterday at the market."
+                },
+                {
+                  "target": "*Le* pregunté por su mamá.",
+                  "gloss": "I asked her about her mother."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": "Two pronouns together",
+              "body": [
+                "When both pronouns appear, the indirect comes first. Before *lo*, *la*, *los*, or *las*, the pronouns *le* and *les* become *se*."
+              ],
+              "examples": [
+                {
+                  "target": "Le presté el paraguas. *Se lo* presté.",
+                  "gloss": "I lent him the umbrella. I lent it to him."
+                },
+                {
+                  "target": "Les mandé las fotos. *Se las* mandé.",
+                  "gloss": "I sent them the photos. I sent them to them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The doubled indirect object",
+              "body": [
+                "When the person is named after the verb with *a*, the pronoun *le* or *les* is normally used as well. It is required when the person comes before the verb."
+              ],
+              "examples": [
+                {
+                  "target": "*Le* presté un paraguas *a mi vecino*.",
+                  "gloss": "I lent my neighbor an umbrella."
+                },
+                {
+                  "target": "*A mis padres les* dije la verdad.",
+                  "gloss": "I told my parents the truth."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": "The place of the pronouns",
+              "body": [
+                "Pronouns stand before a conjugated verb. They are joined to the end of an infinitive, a gerund, or an affirmative command. Where a conjugated verb is followed by an infinitive or a gerund, both places are correct."
+              ],
+              "examples": [
+                {
+                  "target": "Quiero pedír*selo*. *Se lo* quiero pedir.",
+                  "gloss": "I want to ask him for it."
+                },
+                {
+                  "target": "Dí*melo*. No *me lo* digas.",
+                  "gloss": "Tell me. Do not tell me."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Rewrite each sentence, using pronouns for the words in parentheses.",
+              "prompts": [
+                {
+                  "prompt": "Di (el libro) (a mi hermana).",
+                  "answers": [
+                    "Se lo di."
+                  ]
+                },
+                {
+                  "prompt": "Mandé (las fotos) (a mis tíos).",
+                  "answers": [
+                    "Se las mandé."
+                  ]
+                },
+                {
+                  "prompt": "Presté (la bicicleta) (a Diego).",
+                  "answers": [
+                    "Se la presté."
+                  ]
+                },
+                {
+                  "prompt": "Conté (los chistes) (a mis amigos).",
+                  "answers": [
+                    "Se los conté."
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into Spanish.",
+              "prompts": [
+                {
+                  "prompt": "I saw her at the market.",
+                  "answers": [
+                    "La vi en el mercado."
+                  ]
+                },
+                {
+                  "prompt": "I gave him the keys, and he lost them.",
+                  "answers": [
+                    "Le di las llaves y las perdió.",
+                    "Le di las llaves, y las perdió."
+                  ]
+                },
+                {
+                  "prompt": "I told my brothers that I was tired.",
+                  "answers": [
+                    "Les dije a mis hermanos que estaba cansado.",
+                    "Les dije a mis hermanos que estaba cansada.",
+                    "A mis hermanos les dije que estaba cansado."
+                  ]
+                },
+                {
+                  "prompt": "If you need the car, ask him for it.",
+                  "answers": [
+                    "Si necesitas el coche, pídeselo.",
+                    "Si necesitas el carro, pídeselo."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: lending, asking, and forgetting",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "entries": [
+                {
+                  "headword": "se lo presté",
+                  "gloss": "I lent it to him",
+                  "example": "Me pidió el coche y se lo presté.",
+                  "exampleGloss": "He asked me for the car, and I lent it to him."
+                },
+                {
+                  "headword": "me lo devolvió",
+                  "gloss": "he gave it back to me",
+                  "example": "Le presté un libro y nunca me lo devolvió.",
+                  "exampleGloss": "I lent her a book, and she never gave it back to me."
+                },
+                {
+                  "headword": "se lo pedí",
+                  "gloss": "I asked him for it",
+                  "example": "No me lo ofreció, así que se lo pedí.",
+                  "exampleGloss": "He did not offer it to me, so I asked him for it."
+                },
+                {
+                  "headword": "le dije que no",
+                  "gloss": "I told him no",
+                  "example": "Quería venir con nosotros, pero le dije que no.",
+                  "exampleGloss": "She wanted to come with us, but I told her no."
+                },
+                {
+                  "headword": "me di cuenta",
+                  "gloss": "I realized",
+                  "example": "Cuando llegué a casa, me di cuenta de que no traía las llaves.",
+                  "exampleGloss": "When I got home, I realized that I did not have my keys."
+                },
+                {
+                  "headword": "se me olvidó",
+                  "gloss": "I forgot",
+                  "example": "Se me olvidó tu cumpleaños.",
+                  "exampleGloss": "I forgot your birthday."
+                },
+                {
+                  "headword": "me cae bien",
+                  "gloss": "I like him",
+                  "example": "Tu hermano me cae bien.",
+                  "exampleGloss": "I like your brother."
+                },
+                {
+                  "headword": "me hace falta",
+                  "gloss": "I need it",
+                  "example": "Me hace falta un paraguas.",
+                  "exampleGloss": "I need an umbrella."
+                },
+                {
+                  "headword": "me da pena",
+                  "gloss": "I am embarrassed",
+                  "example": "Me da pena pedirle dinero.",
+                  "exampleGloss": "I am embarrassed to ask him for money."
+                },
+                {
+                  "headword": "me da risa",
+                  "gloss": "it makes me laugh",
+                  "example": "Me da risa cuando se enoja.",
+                  "exampleGloss": "It makes me laugh when he gets angry."
+                },
+                {
+                  "headword": "la extraño",
+                  "gloss": "I miss her",
+                  "example": "Mi hermana vive lejos y la extraño mucho.",
+                  "exampleGloss": "My sister lives far away, and I miss her a lot."
+                },
+                {
+                  "headword": "no lo tomes a mal",
+                  "gloss": "don't take it the wrong way",
+                  "example": "No lo tomes a mal, pero prefiero ir solo.",
+                  "exampleGloss": "Do not take it the wrong way, but I would rather go alone."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: The Umbrella",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "El paraguas",
+              "paragraphs": [
+                "Hace dos años le presté un paraguas a mi vecino Ramón. Era un paraguas negro, bastante fino, que me había regalado mi abuela. Estaba lloviendo a cántaros y el pobre no tenía con qué taparse, así que se lo di sin pensarlo.",
+                "Pasaron las semanas y no me lo devolvió. Me daba pena pedírselo, porque Ramón me cae bien y no quería que lo tomara a mal. Un día le pregunté por el paraguas, como quien no quiere la cosa, y me dijo que se lo había prestado a su cuñada.",
+                "La cuñada se lo había dejado a un taxista, y al taxista se lo habían robado. Cuando por fin me lo contó todo, nos dio tanta risa que se me olvidó el coraje. A la semana siguiente me regaló un paraguas nuevo. Es rojo y horrible, pero no se lo presto a nadie."
+              ],
+              "source": "Written for this course"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.",
+              "paragraphs": [],
+              "translation": "In a village of La Mancha, whose name I do not care to recall, there lived not long ago one of those gentlemen with a lance in the rack, an old leather shield, a lean nag, and a swift greyhound.",
+              "source": "Miguel de Cervantes, El ingenioso hidalgo don Quijote de la Mancha (1605)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "El paraguas",
+              "instruction": "Listen to the story once without the text. Then write down the four sentences that are read to you.",
+              "text": [
+                "Hace dos años le presté un paraguas a mi vecino Ramón. Era un paraguas negro, bastante fino, que me había regalado mi abuela. Estaba lloviendo a cántaros y el pobre no tenía con qué taparse, así que se lo di sin pensarlo.",
+                "Pasaron las semanas y no me lo devolvió. Me daba pena pedírselo, porque Ramón me cae bien y no quería que lo tomara a mal. Un día le pregunté por el paraguas, como quien no quiere la cosa, y me dijo que se lo había prestado a su cuñada.",
+                "La cuñada se lo había dejado a un taxista, y al taxista se lo habían robado. Cuando por fin me lo contó todo, nos dio tanta risa que se me olvidó el coraje. A la semana siguiente me regaló un paraguas nuevo. Es rojo y horrible, pero no se lo presto a nadie."
+              ],
+              "dictation": [
+                "Se lo di sin pensarlo.",
+                "Pasaron las semanas y no me lo devolvió.",
+                "Me daba pena pedírselo.",
+                "Es rojo y horrible, pero no se lo presto a nadie."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: something you lent",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Lucía",
+              "scenario": "Tell Lucía about something you lent to someone. Say what it was, whom you lent it to, and how you got it back. Then help her decide what to do about her neighbor.",
+              "brief": "You are a friend of the learner's, and you use tú with each other. You are having coffee at your kitchen table in Mexico City. You have just remembered that your neighbor Ramón borrowed your ladder a month ago, and you are embarrassed to ask for it back. First you want to hear whether anything like this has happened to your friend: what they lent, to whom, whether they asked for it back, and how it ended. Later you tell them about Ramón and ask for advice, and you raise small objections to what they suggest. You are warm, curious, and a little indecisive.",
+              "items": [
+                "es.chunk.prestarselo",
+                "es.chunk.devolverselo",
+                "es.chunk.pedirselo",
+                "es.chunk.decirle",
+                "es.chunk.darse-cuenta",
+                "es.chunk.olvidarsele",
+                "es.chunk.caer-bien",
+                "es.chunk.dar-pena",
+                "es.rule.indirect-object"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: object pronouns",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into Spanish.",
+              "prompts": [
+                {
+                  "prompt": "I lent him my umbrella, and he never gave it back to me.",
+                  "answers": [
+                    "Le presté mi paraguas y nunca me lo devolvió.",
+                    "Le presté mi paraguas, y nunca me lo devolvió."
+                  ],
+                  "items": [
+                    "es.chunk.devolverselo",
+                    "es.rule.indirect-object"
+                  ]
+                },
+                {
+                  "prompt": "I have the photos, but I have not sent them to her.",
+                  "answers": [
+                    "Tengo las fotos, pero no se las he mandado.",
+                    "Tengo las fotos, pero no se las he enviado."
+                  ],
+                  "items": [
+                    "es.rule.se-before-lo"
+                  ]
+                },
+                {
+                  "prompt": "I called her yesterday, but she did not answer me.",
+                  "answers": [
+                    "La llamé ayer, pero no me contestó.",
+                    "Ayer la llamé, pero no me contestó."
+                  ],
+                  "items": [
+                    "es.rule.direct-object"
+                  ]
+                },
+                {
+                  "prompt": "When I realized it, I told my parents.",
+                  "answers": [
+                    "Cuando me di cuenta, les dije a mis padres.",
+                    "Cuando me di cuenta, se lo dije a mis padres.",
+                    "Cuando me di cuenta, les dije a mis papás.",
+                    "Cuando me di cuenta, se lo dije a mis papás."
+                  ],
+                  "items": [
+                    "es.chunk.darse-cuenta",
+                    "es.rule.indirect-object"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Me da pena pedírselo.",
+                  "target": true,
+                  "answers": [
+                    "I am embarrassed to ask him for it.",
+                    "I'm embarrassed to ask him for it.",
+                    "I am embarrassed to ask her for it.",
+                    "I'm embarrassed to ask her for it."
+                  ],
+                  "items": [
+                    "es.chunk.dar-pena"
+                  ]
+                },
+                {
+                  "prompt": "Se me olvidó decírtelo.",
+                  "target": true,
+                  "answers": [
+                    "I forgot to tell you.",
+                    "I forgot to tell you about it.",
+                    "I forgot to tell it to you."
+                  ],
+                  "items": [
+                    "es.chunk.olvidarsele"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Tell the story of something you lent or borrowed. Write six sentences, and use at least four object pronouns.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ],
+              "long": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

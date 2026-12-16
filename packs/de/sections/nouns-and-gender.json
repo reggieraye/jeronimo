@@ -192,34 +192,59 @@
               "instruction": "Write each noun with its article and its plural.",
               "prompts": [
                 {
-                  "prompt": "table"
+                  "prompt": "table",
+                  "answers": [
+                    "der Tisch, die Tische"
+                  ]
                 },
                 {
-                  "prompt": "lamp"
+                  "prompt": "lamp",
+                  "answers": [
+                    "die Lampe, die Lampen"
+                  ]
                 },
                 {
-                  "prompt": "book"
+                  "prompt": "book",
+                  "answers": [
+                    "das Buch, die Bücher"
+                  ]
                 },
                 {
-                  "prompt": "chair"
+                  "prompt": "chair",
+                  "answers": [
+                    "der Stuhl, die Stühle"
+                  ]
                 },
                 {
-                  "prompt": "window"
+                  "prompt": "window",
+                  "answers": [
+                    "das Fenster, die Fenster"
+                  ]
                 }
-              ]
+              ],
+              "fixed": true
             },
             {
               "type": "exercise",
               "instruction": "Translate into German.",
               "prompts": [
                 {
-                  "prompt": "The lamp is new."
+                  "prompt": "The lamp is new.",
+                  "answers": [
+                    "Die Lampe ist neu."
+                  ]
                 },
                 {
-                  "prompt": "That is a chair."
+                  "prompt": "That is a chair.",
+                  "answers": [
+                    "Das ist ein Stuhl."
+                  ]
                 },
                 {
-                  "prompt": "The windows are old."
+                  "prompt": "The windows are old.",
+                  "answers": [
+                    "Die Fenster sind alt."
+                  ]
                 }
               ]
             }
@@ -357,7 +382,19 @@
             {
               "type": "listening",
               "title": "Der Wolf und die sieben Geißlein",
-              "instruction": "Listen to the tale once without the text. Then write down the four sentences that are read to you."
+              "instruction": "Listen to the tale once without the text. Then write down the four sentences that are read to you.",
+              "text": [
+                "Das ist ein Haus. Das Haus ist klein. Hier sind eine Mutter und sieben Kinder. Die Mutter ist eine Ziege. Die Kinder sind sieben Geißlein.",
+                "Die Mutter ist nicht da. Wer ist an der Tür? Das ist der Wolf! Der Wolf ist groß und böse. Die Tür ist offen.",
+                "Wo sind die Geißlein? Hier ist der Tisch, hier ist das Bett, hier ist der Schrank. Und dort ist die Uhr. Die Uhr ist groß und alt.",
+                "Der Wolf ist satt und müde. Sechs Geißlein sind weg. Aber die Uhr ist nicht leer: Dort ist das jüngste Geißlein. Es ist klein, aber klug."
+              ],
+              "dictation": [
+                "Das Haus ist klein.",
+                "Der Wolf ist groß und böse.",
+                "Hier ist der Tisch, hier ist das Bett, hier ist der Schrank.",
+                "Aber die Uhr ist nicht leer."
+              ]
             }
           ]
         }
@@ -372,8 +409,18 @@
             {
               "type": "speaking",
               "persona": "Anna",
-              "accent": "Standard German",
-              "scenario": "Show Anna your room. Name each thing she asks about with its article, and say one thing about it."
+              "scenario": "Show Anna your room. Name each thing she asks about with its article, and say one thing about it.",
+              "brief": "You are a friend of the learner's, and you use du with each other. The learner has just moved into a new room and is showing it to you for the first time. You do not know what is in it. Ask about one thing at a time: what it is, whether it is old or new, big or small, and what color it is. Use only the present tense, sein, short main clauses, and everyday words for things in a room. Now and then, guess wrongly, so that the learner has to tell you what a thing really is.",
+              "items": [
+                "de.noun.tisch",
+                "de.noun.stuhl",
+                "de.noun.schrank",
+                "de.noun.lampe",
+                "de.noun.bett",
+                "de.noun.fenster",
+                "de.noun.bild",
+                "de.rule.indefinite-article"
+              ]
             }
           ]
         }
@@ -386,39 +433,7 @@
         {
           "blocks": [
             {
-              "type": "debrief",
-              "turns": [
-                {
-                  "speaker": "Anna",
-                  "text": "Was ist das?"
-                },
-                {
-                  "speaker": "You",
-                  "text": "Das ist ein Lampe.",
-                  "error": {
-                    "wrong": "ein Lampe",
-                    "correction": "Das ist eine Lampe.",
-                    "tag": "Grammar"
-                  }
-                },
-                {
-                  "speaker": "Anna",
-                  "text": "Und ist die Lampe neu?"
-                },
-                {
-                  "speaker": "You",
-                  "text": "Ja, die Lampe ist neu. Der Buch ist alt.",
-                  "error": {
-                    "wrong": "Der Buch",
-                    "correction": "Das Buch ist alt.",
-                    "tag": "Grammar"
-                  }
-                }
-              ],
-              "reviewItems": [
-                "*die* Lampe, *die* Lampen",
-                "*das* Buch, *die* Bücher"
-              ]
+              "type": "debrief"
             }
           ]
         }
@@ -435,13 +450,35 @@
               "instruction": "Translate into German.",
               "prompts": [
                 {
-                  "prompt": "The door is open."
+                  "prompt": "The door is open.",
+                  "answers": [
+                    "Die Tür ist offen.",
+                    "Die Tür ist auf."
+                  ],
+                  "items": [
+                    "de.noun.tür"
+                  ]
                 },
                 {
-                  "prompt": "That is a picture."
+                  "prompt": "That is a picture.",
+                  "answers": [
+                    "Das ist ein Bild."
+                  ],
+                  "items": [
+                    "de.noun.bild",
+                    "de.rule.nominative-after-sein"
+                  ]
                 },
                 {
-                  "prompt": "The chairs are new, but the table is old."
+                  "prompt": "The chairs are new, but the table is old.",
+                  "answers": [
+                    "Die Stühle sind neu, aber der Tisch ist alt."
+                  ],
+                  "items": [
+                    "de.noun.stuhl",
+                    "de.noun.tisch",
+                    "de.rule.plural-article"
+                  ]
                 }
               ]
             },
@@ -451,15 +488,40 @@
               "prompts": [
                 {
                   "prompt": "Die Wände sind weiß.",
-                  "target": true
+                  "target": true,
+                  "answers": [
+                    "The walls are white."
+                  ],
+                  "items": [
+                    "de.noun.wand"
+                  ]
                 },
                 {
                   "prompt": "Hier ist ein Bett und dort ist ein Schrank.",
-                  "target": true
+                  "target": true,
+                  "answers": [
+                    "Here is a bed and there is a cupboard.",
+                    "Here is a bed and there is a wardrobe.",
+                    "Here is a bed, and there is a cupboard.",
+                    "Here is a bed, and there is a wardrobe."
+                  ],
+                  "items": [
+                    "de.noun.bett",
+                    "de.noun.schrank"
+                  ]
                 },
                 {
                   "prompt": "Die Uhr ist nicht neu.",
-                  "target": true
+                  "target": true,
+                  "answers": [
+                    "The clock is not new.",
+                    "The clock isn't new.",
+                    "The watch is not new.",
+                    "The watch isn't new."
+                  ],
+                  "items": [
+                    "de.noun.uhr"
+                  ]
                 }
               ]
             }
@@ -483,12 +545,7 @@
           "blocks": [
             {
               "type": "fixlist",
-              "heading": "Items to review",
-              "items": [
-                "*die* Wand, *die* Wände",
-                "*das* Bild, *die* Bilder",
-                "*eine* before a feminine noun"
-              ]
+              "heading": "Answers to review"
             }
           ]
         }

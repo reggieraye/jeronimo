@@ -67,6 +67,32 @@
       "items": 8000
     }
   ],
-  "note": "The Spanish course has not been written yet. Placement and the first six sections arrive in phase 5.",
-  "course": []
+  "course": [
+    {
+      "level": "C1",
+      "units": [
+        {
+          "title": "Pronouns, Moods, and Conversation",
+          "sections": [
+            {
+              "title": "Direct and Indirect Object Pronouns",
+              "file": "sections/object-pronouns.json"
+            },
+            {
+              "title": "The Subjunctive in Time Clauses"
+            },
+            {
+              "title": "Si Clauses and the Sequence of Tenses"
+            },
+            {
+              "title": "Greetings, Telephone Calls, and Small Talk"
+            },
+            {
+              "title": "The Body and Its Injuries"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

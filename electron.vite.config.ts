@@ -5,7 +5,7 @@ import type { Plugin } from 'vite';
 // The built app loads nothing from outside itself. The policy is added only at
 // build time, because the development server needs inline scripts for reloading.
 const POLICY =
-  "default-src 'self'; img-src 'self' pack: data:; media-src 'self' pack:; style-src 'self' 'unsafe-inline'; font-src 'self' data:";
+  "default-src 'self'; img-src 'self' pack: data:; media-src 'self' pack: audio:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' audio:";
 
 const contentSecurityPolicy: Plugin = {
   name: 'content-security-policy',

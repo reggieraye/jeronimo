@@ -38,11 +38,12 @@ The logotype is a drawing and sits outside the system.
 
 - **The language and its English are the same size.** Where English stands beside the language as its translation, it takes the quiet color. A table is set at the size of the text around it.
 - **In an exercise the instruction is full color and every prompt is quiet,** whichever language the prompt is in. Color there separates what to do from what to do it to, and says nothing about the language.
-- **Weight picks out, color does not.** Inside running text, a cited form of the language is strong. An article in a paradigm is strong. Nothing in the language is colored.
+- **Weight picks out, color does not.** Inside running text, a cited form of the language is strong. An article in a paradigm is strong. Nothing in the language is colored, with one exception.
+- **A correction is marked in the answer itself,** as an editor marks a manuscript. The wrong words are struck out in the quiet color, and the right ones follow, strong and in the complementary color. The line and the weight carry the meaning without the color.
 - **Italics have one use:** a word that is mentioned and not used, as in "the word for *a* is **ein**". Headings are never italic.
 - **Strong weight is for headings, labels, and cited forms.** An instruction is not strong; its wording marks it.
 - **A heading is never smaller than the text under it.**
-- **A caption stands below its picture,** as a note of two lines. It does not appear on hover.
+- **A caption stands below its picture,** as a note of one line. It does not appear on hover.
 - **Attributions all look alike.** Who said it, who wrote it, and where it comes from are all notes: small, plain, and quiet.
 - **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A section's place is "Level A1, Unit 2". The names of units and sections are titles, in title case.
 - **In the contents, the next section is marked by the Continue button on its row,** not by weight or color. Sections behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Sections ahead are faint.
@@ -61,6 +62,7 @@ The logotype is a drawing and sits outside the system.
 ## Space
 
 - Blocks on a page are 72 pixels apart; lines inside a block are 20 apart.
+- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. One measure separates the unit from the name of the section. Two separate the heading as a whole from what is above it and below it.
 - A source stands 48 pixels clear of the text it credits.
 - A short page sits in the middle of the window, with the room around it left empty. A long page scrolls; content that belongs together is not broken up to fit.
 

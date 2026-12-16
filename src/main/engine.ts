@@ -1,6 +1,6 @@
 import { barPosition } from '../shared/levels';
 import { matches } from '../shared/answers';
-import type { Item, LoadedPack, Position, ReviewCard, ReviewResult, ReviewSession, Skill, StudyState } from '../shared/types';
+import type { Item, LoadedPack, Position, ReviewCard, ReviewResult, ReviewSession, Skill, StudyState, TrackedSkill } from '../shared/types';
 import { MASTERED_STABILITY_DAYS, Rating, retrievability, review, TARGET_RETENTION, type Grade } from './schedule';
 import type { ItemStateRow, Store } from './store';
 
@@ -17,6 +17,8 @@ export const MAINTENANCE_REVIEWS = 75;
 export const REVIEW_SHARE = 0.25;
 /** The response time, in milliseconds, against which an answer counts as slow or quick. */
 export const DEFAULT_RESPONSE_BASELINE_MS = 8000;
+/** An item made from the learner's own error is ranked among the common words, so a short session does not pass it over. */
+const PERSONAL_RANK = 300;
 
 interface Due {
   item: Item;
@@ -66,18 +68,44 @@ export class Engine {
     return added;
   }
 
+  /** Everything the learner reviews: the pack's items, and those made from their own errors. */
+  private items(profileId: number, code: string): Item[] {
+    const own = this.store.personalItems(profileId, code).map(
+      (row): Item => ({
+        id: row.item_id,
+        type: 'construction',
+        level: 'A1',
+        rank: PERSONAL_RANK,
+        section: row.section_id ?? '',
+        cards: { production: { instruction: row.instruction, prompt: row.prompt, answers: [row.answer] } },
+      }),
+    );
+    return [...this.pack(code).items, ...own];
+  }
+
+  /**
+   * Records that the learner used items correctly in conversation without being
+   * asked to. This is the one way spontaneous production is learned about.
+   */
+  observe(profileId: number, code: string, itemIds: string[], sentence: string, now: Date): void {
+    for (const itemId of itemIds) this.store.introduceItem(profileId, code, itemId, 'spontaneous', now.toISOString());
+    for (const state of this.store.itemStates(profileId, code)) {
+      if (state.skill === 'spontaneous' && itemIds.includes(state.item_id)) this.reschedule(profileId, code, state, Rating.Good, 'Conversation', sentence, 0, now);
+    }
+  }
+
   /** Every review that is due now: never reviewed, or likely enough to be forgotten. */
   private due(profileId: number, code: string, now: Date): Due[] {
-    const pack = this.pack(code);
     const target = TARGET_RETENTION[this.store.profile(profileId).studyMode];
     const weights = this.weights(profileId);
-    const byId = new Map(pack.items.map((item) => [item.id, item]));
+    const byId = new Map(this.items(profileId, code).map((item) => [item.id, item]));
     const due: Due[] = [];
     for (const state of this.store.itemStates(profileId, code)) {
+      const { skill } = state;
       const item = byId.get(state.item_id);
-      if (!item?.cards[state.skill]) continue;
+      if (skill === 'spontaneous' || !item?.cards[skill]) continue;
       const r = retrievability(state, now, weights);
-      if (r <= target) due.push({ item, skill: state.skill, state, retrievability: r });
+      if (r <= target) due.push({ item, skill, state, retrievability: r });
     }
     return due;
   }
@@ -125,7 +153,7 @@ export class Engine {
     record: boolean,
     now: Date,
   ): ReviewResult {
-    const item = this.pack(code).items.find((i) => i.id === itemId);
+    const item = this.items(profileId, code).find((i) => i.id === itemId);
     const card = item?.cards[skill];
     if (!item || !card) throw new Error(`No ${skill} card for item "${itemId}"`);
     const correct = matches(answer, card.answers, !card.promptIsTarget);
@@ -141,16 +169,43 @@ export class Engine {
     else if (responseMs > baseline * 2.5) rating = Rating.Hard;
     else if (responseMs < baseline * 0.4) rating = Rating.Easy;
 
-    const profile = this.store.profile(profileId);
-    const next = review(state, rating, now, profile.studyMode, this.weights(profileId));
+    this.reschedule(profileId, code, state, rating, card.prompt, answer, responseMs, now);
+    return result;
+  }
+
+  /**
+   * Returns items to the reviews after a test answer that used them was wrong.
+   * Each counts as forgotten. An item not yet released, or never reviewed, is
+   * left as it is, since it is already waiting.
+   */
+  miss(profileId: number, code: string, itemIds: string[], prompt: string, answer: string, now: Date): void {
+    for (const state of this.store.itemStates(profileId, code)) {
+      if (!itemIds.includes(state.item_id) || !state.last_review || state.skill !== 'production') continue;
+      this.reschedule(profileId, code, state, Rating.Again, prompt, answer, 0, now);
+    }
+  }
+
+  /** Sets an item's next review from a rating, and writes the review to the log. */
+  private reschedule(
+    profileId: number,
+    code: string,
+    state: ItemStateRow,
+    rating: Grade,
+    prompt: string,
+    answer: string,
+    responseMs: number,
+    now: Date,
+  ): void {
+    const skill: TrackedSkill = state.skill;
+    const next = review(state, rating, now, this.store.profile(profileId).studyMode, this.weights(profileId));
     this.store.saveItemState(profileId, code, next);
     this.store.logReview(profileId, code, {
-      item_id: itemId,
+      item_id: state.item_id,
       skill,
       reviewed_at: now.toISOString(),
-      prompt: card.prompt,
+      prompt,
       answer,
-      correct: correct ? 1 : 0,
+      correct: rating === Rating.Again ? 0 : 1,
       rating,
       response_ms: Math.round(responseMs),
       state: state.state,
@@ -159,7 +214,6 @@ export class Engine {
       difficulty: next.difficulty,
       scheduled_days: next.scheduled_days,
     });
-    return result;
   }
 
   /** Records the furthest place reached in a section, and releases its items once the vocabulary part is passed. */

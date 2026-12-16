@@ -1,0 +1,357 @@
+[
+  {
+    "id": "es.chunk.prestarselo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 2100,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "se lo presté",
+        "promptIsTarget": true,
+        "answers": [
+          "I lent it to him",
+          "I lent it to her",
+          "I lent it to them"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I lent it to him (He asked me for the car, and I lent it to him.)",
+        "answers": [
+          "se lo presté"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.devolverselo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 2300,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me lo devolvió",
+        "promptIsTarget": true,
+        "answers": [
+          "he gave it back to me",
+          "she gave it back to me",
+          "he returned it to me",
+          "she returned it to me"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "he gave it back to me (I lent her a book, and she never gave it back to me.)",
+        "answers": [
+          "me lo devolvió"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.pedirselo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 1900,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "se lo pedí",
+        "promptIsTarget": true,
+        "answers": [
+          "I asked him for it",
+          "I asked her for it",
+          "I asked them for it"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I asked him for it (He did not offer it to me, so I asked him for it.)",
+        "answers": [
+          "se lo pedí"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.decirle",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 900,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le dije que no",
+        "promptIsTarget": true,
+        "answers": [
+          "I told him no",
+          "I told her no",
+          "I said no to him",
+          "I said no to her"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I told him no (She wanted to come with us, but I told her no.)",
+        "answers": [
+          "le dije que no"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.darse-cuenta",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 700,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me di cuenta",
+        "promptIsTarget": true,
+        "answers": [
+          "I realized",
+          "I noticed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I realized (When I got home, I realized that I did not have my keys.)",
+        "answers": [
+          "me di cuenta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.olvidarsele",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 1200,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "se me olvidó",
+        "promptIsTarget": true,
+        "answers": [
+          "I forgot",
+          "I forgot it",
+          "it slipped my mind"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I forgot (I forgot your birthday.)",
+        "answers": [
+          "se me olvidó"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.caer-bien",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 2600,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me cae bien",
+        "promptIsTarget": true,
+        "answers": [
+          "I like him",
+          "I like her"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I like him (I like your brother.)",
+        "answers": [
+          "me cae bien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.hacer-falta",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 1500,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me hace falta",
+        "promptIsTarget": true,
+        "answers": [
+          "I need it",
+          "I need"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I need it (I need an umbrella.)",
+        "answers": [
+          "me hace falta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.dar-pena",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 2800,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me da pena",
+        "promptIsTarget": true,
+        "answers": [
+          "I am embarrassed",
+          "it embarrasses me",
+          "I'm embarrassed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I am embarrassed (I am embarrassed to ask him for money.)",
+        "answers": [
+          "me da pena"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.dar-risa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 3100,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me da risa",
+        "promptIsTarget": true,
+        "answers": [
+          "it makes me laugh"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "it makes me laugh (It makes me laugh when he gets angry.)",
+        "answers": [
+          "me da risa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.extranar",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 1700,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la extraño",
+        "promptIsTarget": true,
+        "answers": [
+          "I miss her"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I miss her (My sister lives far away, and I miss her a lot.)",
+        "answers": [
+          "la extraño"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.tomar-a-mal",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4200,
+    "section": "object-pronouns",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "no lo tomes a mal",
+        "promptIsTarget": true,
+        "answers": [
+          "don't take it the wrong way",
+          "do not take it the wrong way",
+          "don't take it badly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "don't take it the wrong way (Do not take it the wrong way, but I would rather go alone.)",
+        "answers": [
+          "no lo tomes a mal"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.indirect-object",
+    "type": "construction",
+    "level": "C1",
+    "rank": 60,
+    "section": "object-pronouns",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "A mis padres ___ dije la verdad. (I told my parents the truth.)",
+        "answers": [
+          "les"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.direct-object",
+    "type": "construction",
+    "level": "C1",
+    "rank": 61,
+    "section": "object-pronouns",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "A mi hermana ___ vi ayer. (I saw my sister yesterday.)",
+        "answers": [
+          "la"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.se-before-lo",
+    "type": "construction",
+    "level": "C1",
+    "rank": 62,
+    "section": "object-pronouns",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "A Diego ya ___ lo di. (I already gave it to Diego.)",
+        "answers": [
+          "se"
+        ]
+      }
+    }
+  }
+]

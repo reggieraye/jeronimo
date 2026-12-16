@@ -5,7 +5,6 @@ import '@fontsource-variable/source-serif-4/opsz-italic.css';
 import '@fontsource/ibm-plex-sans/400.css';
 import '@fontsource/ibm-plex-sans/500.css';
 import '@fontsource/ibm-plex-sans/600.css';
-import '@fontsource/pinyon-script/400.css';
 import './styles.css';
 import { App } from './App';
 import { applyTypeChoice, readTypeChoice } from './theme';

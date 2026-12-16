@@ -7,10 +7,18 @@ Consolidated on December 14, 2026. This is the short form of the spec; `docs/spe
 A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license; each user downloads it, supplies their own service keys, and pays their own usage. Named after St Jerome, the influential polyglot.
 
 - Users at launch: Reggie and hopefully his girlfriend, each with a separate private profile. No comparison between profiles.
-- Languages offered: Spanish, German, Russian, French, Italian, Polish, Ukrainian, Mandarin, and Arabic, and no others for now. Spanish and German are built thoroughly, for immediate use. Each is written as a whole course from the start of A1, so that the app can take up any learner wherever placement puts them, including a learner who knows nothing. Reggie enters Spanish at C1 and German from zero. The first few sections of Russian are built to the same standard. The other six are stubs, with just enough content to make their tiles open. Every one of the nine gets a thorough placement exam, so that none has to be retrofitted later.
+- Languages offered: Spanish, German, Russian, French, Italian, Polish, Ukrainian, Mandarin, and Arabic, and no others for now. Spanish and German are built thoroughly, for immediate use. Each is written as a whole course from the start of A1, so that the app can take up any learner wherever placement puts them, including a learner who knows nothing. Reggie takes the placement test in both, like any other learner. The first few sections of Russian are built to the same standard. The other six are stubs, with just enough content to make their tiles open. Every one of the nine gets a thorough placement exam, so that none has to be retrofitted later.
 - Platforms: Mac first, then Windows.
 - Study pattern: about 60 minutes a day on breaks, one language per session; a 10-minute review-only maintenance session three days a week in term.
 - Service budget: about $25 a month per user, monitored by a spend meter. 
+
+- Audience: any intelligent adult. The courses share one structure and approach, and none is shaped around Reggie's own gaps. Those belong to his placement, and not to the course.
+
+- One sequence for everyone. A learner chooses the regional variant, the minutes a day, the strictness of grading, and the passing threshold, and cannot change what a course teaches or in what order. The reasons are in `docs/spec.md`, under "Why the sequence is fixed".
+
+## Editorial vision
+
+The content teaches the culture along with the language. Most of it is traditional: the greatest writers, and the events, places, and works that educated people in that culture know. At least a quarter belongs to the twenty-first century, much of it as emails and text messages. About 15% is long-tail: unexpected, funny, and not found in standard textbooks. Nothing is overtly sexual, partisan, or occult. The rules are in `CLAUDE.md`, and the detail and examples are in `docs/spec.md`.
 
 ## Learning design
 
@@ -20,14 +28,15 @@ A local desktop app for learning languages to conversational fluency. One engine
 - A section has eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test. On screen the learner sees textbook names for these: Plate, Grammar, Vocabulary, Reading, Listening, Conversation, Feedback, Test.
 - Hard grammar from the start: rules stated outright with full paradigm tables. Open-ended exercises and tests, graded by a language model against a rubric. Pass mark 85%.
 - Readings below intermediate: graded text for volume, plus short authentic canonical passages to gloss and learn by heart. Authentic text is the default from intermediate on.
-- Conversation is turn-based voice with an illustrated, lightly animated character. No correction during conversation; a debrief follows, and every error becomes a review item.
+- Conversation is turn-based voice with an illustrated, lightly animated character. No correction during conversation; a debrief follows, and every error becomes a review item. Pronunciation scoring is part of it and not optional. Lingolix is the recommended service for it because it is easy to sign up for, and Azure Speech is the alternative.
 - Spanish: Mexican model for speaking; listening about 80% Latin American, 20% Spain, origin labeled. German has three standard varieties (Germany, Austria, Switzerland); the learner picks one as the model for speaking, Germany by default, and hears several speakers of it from the first day. Listening in the other two unlocks at intermediate. The Swiss German dialects are a separate matter from Swiss Standard German and are not offered.
-- Placement: vocabulary-size test, sentence repetition, a recorded 10-minute conversation. Placement sets the section where the learner begins. Every section before it stays open for reference, and is marked in the contents with the same check as a section the learner has finished.
+- Placement: a test of reading, listening, writing, and speaking, about 20 minutes long. Each skill gets a level from A1 to C1 and a few sentences of feedback. The learner begins at the level of the weakest skill, but never more than one level below the next weakest, so that one weak skill does not send a strong learner back to the beginning. Every section before it stays open for reference, and is marked in the contents with the same check as a section the learner has finished.
 
 ## Screens
 
 - First run: create a profile, add languages, set preferences, enter service keys, then the landing page.
 - Landing (ochre): the Jeronimo logotype; one tile per language with a band in the language's ink, its name centered, an excerpt of a landscape painting, and a progress bar along the bottom; a settings link at the top right; the page scrolls at four or more languages. Paintings chosen so far: Friedrich's Watzmann (German), Church's Cotopaxi (Spanish), Shishkin's Morning in a Pine Forest (Russian).
+- Scores: reached only from "Your data" in Settings. For each language, a score for each unit, a score for the whole course once three sections have been tested, and a line graph of pronunciation by conversation. No other page shows a score.
 - Settings: service keys, difficulty, data download, add or remove a language, backup location, spend meter.
 - Contents (in the language's ink): the language's name, then every level of the course with its units and their sections. Sections behind the learner, finished or placed out of, carry a check in the language's ink and can be opened. The next section carries the Continue button, and sections further on are faint. A unit carries the check once all of its sections do. Opening a tile leads here, after the day's reviews. Finishing a section returns here.
 - Section screen: a left rail and one part. The rail holds, top to bottom: the logotype (links to landing); the section's level and unit (links to the contents); the section's name; its eight parts, each named at the level of a table of contents. The part being read carries weight, parts already met are links back, and parts not yet reached are faint. No color and no size marks the current part, and there are no Done, Now, or Next headings. The section progress bar sits at the foot. A Back control is always present.
@@ -38,7 +47,7 @@ A local desktop app for learning languages to conversational fluency. One engine
 ## Look
 
 - A 1950s pamphlet crossed with a mid-1990s DK book. Elegant, harmonious, never barren, never overstimulating.
-- The logotype is a quill-style cursive in an eighteenth-century document hand. The mockups use Pinyon Script as a stand-in; the final mark is still to be made.
+- The logotype is a quill-style cursive in an eighteenth-century document hand. Reggie's drawing is the final mark. It takes the ink of the page it stands on.
 - Palette rules are in `CLAUDE.md`; type rules are in `docs/type-system.md`.
 - Gender is not color-coded: the largest study (283 learners, 2015) found color alone no better than the plain article.
 - No reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
@@ -46,10 +55,7 @@ A local desktop app for learning languages to conversational fluency. One engine
 
 ## Not settled
 
-- The final logotype.
-- Which artwork heads each section, and which figure represents each language.
-- How prominent test results should be; decide after two weeks of real use.
-- Measured language-model cost per conversation minute and per graded answer.
+- Which artwork heads each section.
 - Whether Bilibin's illustrations ship in the repository or are linked.
 
 ## Build phases
@@ -60,6 +66,7 @@ Each phase ends with something Reggie can open. He approves before the next begi
 2. Engine. Data model, scheduler, review session, maintenance session, export, backup. Done when a simulated 60 days of reviews gives the expected intervals and an export restores into a fresh install.
 3. Services. The four service interfaces, key entry, spend meter, cached audio, grading. Done when model grades agree with hand grades on at least 45 of 50 answers per language and the voices pass by ear.
 4. Conversation. Push-to-talk, character, debrief, errors marked on finished parts. Done when a 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost.
-5. Spanish pack. Placement and the first six advanced sections with artwork and picture plates.
-6. German pack. Sounds and the first twelve sections.
-7. Release. Installers (Mac, then Windows), a read-me, a guide to writing language packs, the first few Russian sections, stubs for the other six languages, and placement exams for all nine.
+5. Placement. The placement test for Spanish and German, its feedback, and the starting point it sets. Done when Reggie has taken both and agrees with where each one puts him.
+6. A start at every level. One complete unit at each of the five levels, in Spanish and in German, so that a learner placed anywhere can begin at once. Done when Reggie has finished a section at the level where he was placed in each language.
+7. Release. Installers (Mac, then Windows), a read-me, a guide to writing language packs, the first few Russian sections, stubs for the other six languages, and placement tests for the other seven.
+8. The whole courses. The remaining units of Spanish and German, a level at a time, beginning with the levels at which people are studying.

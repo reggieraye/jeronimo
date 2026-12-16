@@ -1,6 +1,11 @@
-import type { ReactNode } from 'react';
-import type { Block, LoadedPack, Page, Section, TableData } from '../../../shared/types';
-import { Prose, Target } from '../text';
+import { useContext, type ReactNode } from 'react';
+import { answerPlaces, placeOf } from '../../../shared/places';
+import type { Block, LoadedPack, Page, PartKind, Section, TableData } from '../../../shared/types';
+import { PackContext, Prose, Target } from '../text';
+import { Feedback, useAnswers } from './answers';
+import { Corrected } from './Corrected';
+import { Debrief, RuleErrors, Speaking } from './conversation';
+import { Listening } from './Listening';
 import { artUrl } from '../screens/Landing';
 
 // One renderer per kind of block. A page stacks the blocks that belong together.
@@ -41,7 +46,109 @@ function Note({ children }: { children: ReactNode }) {
   return <p className="t-gloss">{children}</p>;
 }
 
-function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; section: Section }) {
+type ExerciseBlock = Extract<Block, { type: 'exercise' }>;
+
+/** Prompts with a field under each. An exercise is checked on the spot. A test is graded whole, at its end. */
+function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: PartKind; page: number; index: number }) {
+  const answers = useAnswers();
+  const test = kind === 'test';
+  const places = block.prompts.map((_, i) => placeOf(kind, page, index, i));
+  const toCheck = places.filter((place) => answers.value(place).trim() && !answers.attempt(place));
+  const waiting = places.some((place) => answers.attempt(place)?.grade === null);
+  const readOnly = test && !answers.taking;
+  return (
+    <div className="block">
+      <p className="t-instruction">{block.instruction}</p>
+      <div className="prompts">
+        {block.prompts.map((prompt, i) => {
+          const place = places[i]!;
+          const field = {
+            className: 'field',
+            spellCheck: false,
+            autoComplete: 'off',
+            readOnly,
+            value: answers.value(place),
+            onChange: (event: { target: { value: string } }) => answers.write(place, event.target.value),
+          };
+          return (
+            <div key={i} className="labeled">
+              <label className="labeled">
+                {prompt.prompt && (
+                  <span className="t-prompt">
+                    <Target plain>{prompt.prompt}</Target>
+                  </span>
+                )}
+                {block.long ? <textarea aria-label={prompt.prompt ? undefined : block.instruction} {...field} /> : <input {...field} />}
+              </label>
+              <Feedback attempt={answers.attempt(place)} />
+            </div>
+          );
+        })}
+      </div>
+      {!test && (
+        <button type="button" className="quiet" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
+          {answers.busy ? 'Checking' : 'Check answers'}
+        </button>
+      )}
+      {!test && waiting && !answers.busy && answers.saved.problem && <Note>{answers.saved.problem}</Note>}
+    </div>
+  );
+}
+
+/** The end of the test: whether it was passed, then the answers to look at again. The score itself is on the Scores page. */
+function TestEnd({ heading, section }: { heading: string; section: Section }) {
+  const { saved, busy, taking } = useAnswers();
+  const pack = useContext(PackContext);
+  if (busy) return <p className="t-body">Your test is being graded.</p>;
+  if (!saved.test || taking) return <p className="t-body">You have not finished this test.</p>;
+  if (saved.test.score === null) {
+    return <p className="t-body">{saved.problem ?? 'Your answers are kept, and will be graded the next time you open this section.'}</p>;
+  }
+  const asked = new Map(answerPlaces(section).map((p) => [p.place, p]));
+  const wrong = saved.attempts.filter((a) => asked.get(a.place)?.test && !a.disputed && (a.grade ?? 1) < 1);
+  return (
+    <div className="block">
+      <p className="t-body">
+        {saved.test.passed ? 'You passed this test.' : 'You have not passed this test yet. Go over these answers, and then take it again.'}
+      </p>
+      {wrong.length > 0 && pack && (
+        <>
+          <p className="t-label ruled">{heading}</p>
+          <div className="prompts">
+            {wrong.map((a) => (
+              <div key={a.id}>
+                <p className="t-prompt">{asked.get(a.place)!.prompt || asked.get(a.place)!.instruction}</p>
+                {!a.answer && <p className="t-gloss">You gave no answer.</p>}
+                {a.corrected ? <Corrected given={a.answer} corrected={a.corrected} /> : <p className="t-target">{a.answer}</p>}
+                {a.errors.map((e, i) => (
+                  <p key={i} className="t-gloss">
+                    <Prose>{e.explanation}</Prose>
+                  </p>
+                ))}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function BlockView({
+  block,
+  pack,
+  section,
+  kind,
+  page,
+  index,
+}: {
+  block: Block;
+  pack: LoadedPack;
+  section: Section;
+  kind: PartKind;
+  page: number;
+  index: number;
+}) {
   switch (block.type) {
     case 'art': {
       const record = pack.art.find((a) => a.id === block.art);
@@ -52,7 +159,6 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
               <img src={artUrl(pack, record.id)} alt={record.caption[0]} />
               <figcaption className="plate-caption">
                 <p className="t-gloss">{record.caption[0]}</p>
-                <p className="t-gloss">{record.caption[1]}</p>
               </figcaption>
             </figure>
           )}
@@ -83,27 +189,12 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
               ))}
             </div>
           )}
+          <RuleErrors heading={block.heading} />
         </div>
       );
 
     case 'exercise':
-      return (
-        <div className="block">
-          <p className="t-instruction">{block.instruction}</p>
-          <div className="prompts">
-            {block.prompts.map((prompt, i) => (
-              <label key={i} className="labeled">
-                {prompt.prompt && (
-                  <span className="t-prompt">
-                    <Target plain>{prompt.prompt}</Target>
-                  </span>
-                )}
-                {block.long ? <textarea className="field" spellCheck={false} /> : <input className="field" spellCheck={false} />}
-              </label>
-            ))}
-          </div>
-        </div>
-      );
+      return <Exercise block={block} kind={kind} page={page} index={index} />;
 
     case 'items':
       return (
@@ -149,114 +240,25 @@ function BlockView({ block, pack, section }: { block: Block; pack: LoadedPack; s
       );
 
     case 'listening':
-      return (
-        <div className="block">
-          <h2 className="t-rule-heading">
-            <Target plain>{block.title}</Target>
-          </h2>
-          <p className="t-instruction">{block.instruction}</p>
-          <div>
-            <button className="action" disabled>
-              Play
-            </button>
-          </div>
-          <textarea className="field" spellCheck={false} aria-label="Dictation" />
-          <Note>The recording will be available when a voice service key has been entered.</Note>
-        </div>
-      );
+      return <Listening block={block} page={page} index={index} />;
 
     case 'speaking':
-      return (
-        <div className="block">
-          <div className="figure-box">
-            <p className="t-gloss">Figure to be chosen</p>
-          </div>
-          <p className="t-gloss">
-            {block.persona} · {block.accent}
-          </p>
-          <p className="t-instruction">{block.scenario}</p>
-          <button className="action" disabled>
-            Hold to speak
-          </button>
-          <Note>Conversation will be available when the voice service keys have been entered.</Note>
-        </div>
-      );
+      return <Speaking block={block} pack={pack} />;
 
     case 'debrief':
-      return (
-        <div className="block">
-          <div className="transcript">
-            {block.turns.map((turn, i) => {
-              const cut = turn.error ? turn.text.indexOf(turn.error.wrong) : -1;
-              return (
-                <div key={i} style={{ display: 'contents' }}>
-                  <p className="t-gloss">{turn.speaker}</p>
-                  <p className="t-target">
-                    {turn.error && cut >= 0 ? (
-                      <>
-                        <Target plain>{turn.text.slice(0, cut)}</Target>
-                        <span className="wrong">{turn.error.wrong}</span>
-                        <Target plain>{turn.text.slice(cut + turn.error.wrong.length)}</Target>
-                      </>
-                    ) : (
-                      <Target plain>{turn.text}</Target>
-                    )}
-                  </p>
-                  <div>
-                    {turn.error && (
-                      <div className="correction">
-                        <p className="t-label">{turn.error.tag}</p>
-                        <p className="t-target">
-                          <Target plain>{turn.error.correction}</Target>
-                        </p>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-          <p className="t-label ruled">Added to your reviews</p>
-          <ul className="plain-list">
-            {block.reviewItems.map((item, i) => (
-              <li key={i} className="t-target">
-                <Prose>{item}</Prose>
-              </li>
-            ))}
-          </ul>
-          <Note>This is a sample. Your own conversations will appear here.</Note>
-        </div>
-      );
+      return <Debrief />;
 
     case 'fixlist':
-      return (
-        <div className="block">
-          <p className="t-label ruled">{block.heading}</p>
-          <ul className="plain-list">
-            {block.items.map((item, i) => (
-              <li key={i} className="t-target">
-                <Prose>{item}</Prose>
-              </li>
-            ))}
-          </ul>
-          <Note>This is a sample. The list will be drawn from your own answers.</Note>
-        </div>
-      );
+      return <TestEnd heading={block.heading} section={section} />;
   }
 }
 
-export function PageView({ page, pack, section }: { page: Page; pack: LoadedPack; section: Section }) {
-  const graded = page.blocks.some((block) => block.type === 'exercise');
+export function PageView({ page, at, kind, pack, section }: { page: Page; at: number; kind: PartKind; pack: LoadedPack; section: Section }) {
   return (
     <>
       {page.blocks.map((block, index) => (
-        <BlockView key={index} block={block} pack={pack} section={section} />
+        <BlockView key={index} block={block} pack={pack} section={section} kind={kind} page={at} index={index} />
       ))}
-      {graded && (
-        <div className="block">
-          <Note>Answers will be graded when a language model key has been entered.</Note>
-        </div>
-      )}
     </>
   );
 }

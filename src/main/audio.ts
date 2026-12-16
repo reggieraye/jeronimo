@@ -1,0 +1,89 @@
+import { createHash, randomUUID } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { LoadedPack, Voice } from '../shared/types';
+import type { Services } from './services';
+import { ServiceError } from './services/types';
+
+/**
+ * Speech, made once and kept. The same words in the same voice are never paid
+ * for twice, and play without a connection afterward. The files hold course
+ * content and nothing about the learner, so every profile shares them.
+ */
+export class Speech {
+  private making = new Map<string, Promise<string>>();
+
+  constructor(
+    private folder: string,
+    private services: Services,
+  ) {}
+
+  /** The file for a name this class gave out, or null. Names are hashes, so no other file can be asked for. */
+  file(name: string): Buffer | null {
+    if (!/^[0-9a-f]{64}\.mp3$/.test(name)) return null;
+    const path = join(this.folder, name);
+    return existsSync(path) ? readFileSync(path) : null;
+  }
+
+  /** Reads `text` in a voice and returns the name of the file. */
+  async speak(profileId: number, voice: Voice, text: string): Promise<string> {
+    const provider = await this.services.provider(profileId, 'textToSpeech');
+    // Audio already made plays even after the key is gone, whichever provider made it.
+    const candidates = provider ? [provider] : ['elevenlabs', 'azure'];
+    const nameFor = (p: string) => {
+      const identity = [p, voice.ids[p] ?? `${voice.locale} ${voice.gender}`, voice.locale, text];
+      return `${createHash('sha256').update(JSON.stringify(identity)).digest('hex')}.mp3`;
+    };
+    for (const p of candidates) if (existsSync(join(this.folder, nameFor(p)))) return nameFor(p);
+    if (!provider) throw new ServiceError('noKey', 'The recording will be available when a text to speech key has been entered in Settings.');
+
+    const name = nameFor(provider);
+    let making = this.making.get(name);
+    if (!making) {
+      making = this.make(profileId, provider, voice, text, name).finally(() => this.making.delete(name));
+      this.making.set(name, making);
+    }
+    return making;
+  }
+
+  private async make(profileId: number, provider: string, voice: Voice, text: string, name: string): Promise<string> {
+    const audio = await this.say(profileId, provider, voice, text);
+    mkdirSync(this.folder, { recursive: true });
+    // Written whole under another name first, so a file cut short is never taken for a finished one.
+    const temporary = join(this.folder, `.${randomUUID()}`);
+    writeFileSync(temporary, audio);
+    renameSync(temporary, join(this.folder, name));
+    return name;
+  }
+
+  /** Speaks without keeping the result, for words that will not be said again. */
+  async say(profileId: number, provider: string, voice: Voice, text: string): Promise<Buffer> {
+    const id = voice.ids[provider] ?? (await this.standIn(profileId, voice));
+    return this.services.call(profileId, 'textToSpeech', (tts) => tts.speak({ text, voice: id, locale: voice.locale, format: 'mp3' }));
+  }
+
+  /** The provider's best-known voice for the locale, until one has been chosen by ear. */
+  private async standIn(profileId: number, voice: Voice): Promise<string> {
+    const offers = await this.services.offers(profileId, voice.locale);
+    const offer = offers.find((o) => o.gender.toLowerCase() === voice.gender) ?? offers[0];
+    if (!offer) throw new ServiceError('failed', `No voice with an accent from ${voice.accent} was found.`);
+    return offer.voice;
+  }
+}
+
+/** The speakers of the variant the learner has chosen, or of the pack's first variant. */
+export function speakers(pack: LoadedPack, variant: string | null): Voice[] {
+  const wanted = variant ?? pack.manifest.variants?.[0]?.id;
+  const chosen = pack.voices.filter((v) => v.variant === wanted);
+  return chosen.length > 0 ? chosen : pack.voices;
+}
+
+/**
+ * The voice of a conversation partner. A learner who has chosen another variant
+ * talks with a speaker of that variant, a man or a woman as the partner was.
+ */
+export function partnerVoice(pack: LoadedPack, variant: string | null, persona: string): Voice | undefined {
+  const written = pack.voices.find((v) => v.name === persona);
+  const group = speakers(pack, variant);
+  return group.find((v) => v.name === persona) ?? group.find((v) => v.gender === written?.gender) ?? group[0];
+}

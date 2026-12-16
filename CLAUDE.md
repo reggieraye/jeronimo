@@ -33,15 +33,32 @@ Jeronimo is a local desktop language-learning app. Reggie Raye directs; Claude b
   - Prefer two plain sentences to one joined by a colon, semicolon, or dash.
 - Instructions to the learner are imperative sentences ("Translate into German."), never fragments. Give no instruction where the part's name already says what to do.
 - Spanish ink is `#C6361C` for now.
-- No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores stay off the landing page.
-- Artwork is human-made and public domain, approved by Reggie one image at a time, each with a two-line caption (what it is; the book or collection).
-- The two caption lines stand below the artwork, set as a note. They do not appear on hover.
+- No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores appear only on the Scores page, which is reached from "Your data" in Settings. No other page shows a number for how well the learner did, the end of a test included. Learning a language means being comfortable making mistakes, so the app corrects them without keeping a visible tally.
+- Artwork is human-made and public domain, approved by Reggie one image at a time, each with a one-line caption that says what it is. The book or collection is kept in the image's record, for the credits in the library.
+- The caption stands below the artwork, set as a note. It does not appear on hover.
+- A recording does not name its speaker, unless speakers from different countries are heard together.
+- A correction is marked in the learner's own answer: the wrong words struck out in the quiet color, and the right ones written in after them, strong and in the complementary color.
+- The logotype is Reggie's own drawing, `src/renderer/src/assets/jeronimo.png`. It holds only a shape, which the ink of the page fills.
 - Choosing the artwork that opens a section:
   - Prefer a work that matches the subject of the section, even allusively or metaphorically.
   - Prefer a work made in the region of the language, or by someone from it.
   - Prefer a horizontal work, which fits the window better.
   - Draw on the master works that museums and Wikimedia Commons have released openly.
 - Choosing the painting on a language's tile: it should be evocative and romantic in the old sense, in the academic oil style, by a painter who traveled to or lived in the country, and cropped to a level of detail similar to the other tiles.
+
+## What the courses are about
+
+The detail and examples are in `docs/spec.md`, under "Editorial vision". These rules cover readings, proverbs, conversations, listening, vocabulary examples, and exercises.
+
+- The app is for any intelligent adult. No course is shaped around Reggie's own gaps. Every course has the same structure and approach, so that a learner placed anywhere in any language has a comparable experience. The sequence of a course is fixed, for the reasons given in `docs/spec.md`.
+- The content teaches the culture along with the language, from its historical high points to the present day.
+- Most of it is traditional and serious: the greatest writers, and the events, places, and works that educated people in that culture know.
+- At least a quarter of it belongs to the twenty-first century. Everyday written forms, such as emails and text messages, carry much of this share and are part of every course.
+- About 15% is long-tail: unexpected, funny, and not found in standard textbooks. It is still anchored in the language's own culture wherever it can be, and it still calls for the section's grammar and vocabulary.
+- Nothing is overtly sexual, partisan, or occult. Politics and dictators are fair subjects as history and as satire. A course does not campaign.
+- Facts are real and can be checked. Folklore is the actual folklore of a named people or place, with its source. Invented scenes are plainly invented, and no invented words are presented as a real quotation.
+- A figure from the past may be played in conversation. A living person may be discussed and is not played.
+- A writer still in copyright, such as Borges, is discussed, and linked where the text is online. The text itself is not copied in.
 
 ## Engineering rules
 

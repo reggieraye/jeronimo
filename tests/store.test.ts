@@ -116,6 +116,22 @@ describe('key vault', () => {
     expect((await vault.save(1, { languageModel: { provider: 'google', key: '' } })).languageModel).toBeNull();
   });
 
+  it('gives the main process the key with its region', async () => {
+    const vault = new KeyVault(join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'keys.bin'), cipher);
+    await vault.save(1, { pronunciation: { provider: 'azure', key: ' k ', region: ' East US ' } });
+    expect(await vault.key(1, 'pronunciation')).toEqual({ provider: 'azure', key: 'k', region: 'eastus' });
+    expect(await vault.key(1, 'languageModel')).toBeNull();
+  });
+
+  it('keeps both of two keys saved at the same moment', async () => {
+    const vault = new KeyVault(join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'keys.bin'), cipher);
+    await Promise.all([
+      vault.save(1, { languageModel: { provider: 'anthropic', key: 'a' } }),
+      vault.save(1, { pronunciation: { provider: 'lingolix', key: 'b' } }),
+    ]);
+    expect(await vault.status(1)).toMatchObject({ languageModel: 'anthropic', pronunciation: 'lingolix' });
+  });
+
   it('saves nothing when the computer cannot encrypt', async () => {
     const path = join(mkdtempSync(join(tmpdir(), 'jeronimo-')), 'keys.bin');
     const vault = new KeyVault(path, { ...cipher, available: async () => false });

@@ -1,0 +1,330 @@
+{
+  "verifiedBy": "Reggie Raye",
+  "answers": [
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I saw her yesterday.",
+      "answer": "La vi ayer.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I saw her yesterday.",
+      "answer": "Le vi ayer.",
+      "right": false,
+      "note": "The direct object is la."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I gave him the book.",
+      "answer": "Le di el libro.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I gave him the book.",
+      "answer": "Lo di el libro.",
+      "right": false,
+      "note": "The indirect object is le."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I gave it to her.",
+      "answer": "Se lo di.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I gave it to her.",
+      "answer": "Le lo di.",
+      "right": false,
+      "note": "Le becomes se before lo."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I told them the truth.",
+      "answer": "Les dije la verdad.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I told them the truth.",
+      "answer": "Los dije la verdad.",
+      "right": false,
+      "note": "The indirect object is les."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "When you arrive, call me.",
+      "answer": "Cuando llegues, llámame.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "When you arrive, call me.",
+      "answer": "Cuando llegas, llámame.",
+      "right": false,
+      "note": "A future event after cuando takes the subjunctive."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "When you arrive, call me.",
+      "answer": "Cuando llegue, llámeme.",
+      "right": true,
+      "note": "The formal address is equally right."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I hope you can come.",
+      "answer": "Espero que puedas venir.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I hope you can come.",
+      "answer": "Espero que puedes venir.",
+      "right": false,
+      "note": "Esperar que takes the subjunctive."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "If I had money, I would travel.",
+      "answer": "Si tuviera dinero, viajaría.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "If I had money, I would travel.",
+      "answer": "Si tendría dinero, viajaría.",
+      "right": false,
+      "note": "The si clause takes the imperfect subjunctive."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "If I had known, I would have come.",
+      "answer": "Si hubiera sabido, habría venido.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "If I had known, I would have come.",
+      "answer": "Si hubiera sabido, hubiera venido.",
+      "right": true,
+      "note": "Hubiera is accepted in the main clause."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "If I had known, I would have come.",
+      "answer": "Si habría sabido, habría venido.",
+      "right": false,
+      "note": "The si clause takes hubiera."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "We have lived here for three years.",
+      "answer": "Vivimos aquí desde hace tres años.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "We have lived here for three years.",
+      "answer": "Llevamos tres años viviendo aquí.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "We have lived here for three years.",
+      "answer": "Vivimos aquí por tres años atrás.",
+      "right": false,
+      "note": "Por tres años atrás does not express duration up to now."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The house was built in 1900.",
+      "answer": "La casa fue construida en 1900.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The house was built in 1900.",
+      "answer": "La casa se construyó en 1900.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The house was built in 1900.",
+      "answer": "La casa fue construido en 1900.",
+      "right": false,
+      "note": "The participle agrees with casa."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I am looking for my keys.",
+      "answer": "Estoy buscando mis llaves.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I am looking for my keys.",
+      "answer": "Estoy buscando para mis llaves.",
+      "right": false,
+      "note": "Buscar takes no preposition here."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "She is a doctor.",
+      "answer": "Es médica.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "She is a doctor.",
+      "answer": "Está médica.",
+      "right": false,
+      "note": "A profession takes ser."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The soup is cold.",
+      "answer": "La sopa está fría.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The soup is cold.",
+      "answer": "La sopa esta fría.",
+      "right": true,
+      "note": "Only an accent is missing, which is marked and does not lower the grade."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "We were tired.",
+      "answer": "Estábamos cansados.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "We were tired.",
+      "answer": "Éramos cansados.",
+      "right": false,
+      "note": "A passing state takes estar."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I like these shoes.",
+      "answer": "Me gustan estos zapatos.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I like these shoes.",
+      "answer": "Me gusta estos zapatos.",
+      "right": false,
+      "note": "The verb agrees with zapatos."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "It is important that he study.",
+      "answer": "Es importante que estudie.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "It is important that he study.",
+      "answer": "Es importante que estudia.",
+      "right": false,
+      "note": "Es importante que takes the subjunctive."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The problem is very serious.",
+      "answer": "El problema es muy grave.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "The problem is very serious.",
+      "answer": "La problema es muy grave.",
+      "right": false,
+      "note": "Problema is masculine."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "He spoke with me yesterday.",
+      "answer": "Habló conmigo ayer.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "He spoke with me yesterday.",
+      "answer": "Hablo conmigo ayer.",
+      "right": false,
+      "note": "Without its accent the verb is the present of yo."
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I need to talk to the manager.",
+      "answer": "Necesito hablar con el gerente.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into Spanish.",
+      "prompt": "I need to talk to the manager.",
+      "answer": "Nesecito hablar con el gerente.",
+      "right": true,
+      "note": "A misspelling is marked and does not lower the grade."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "No creo que venga.",
+      "answer": "I don't think he's coming.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "No creo que venga.",
+      "answer": "I don't believe she went.",
+      "right": false,
+      "note": "The tense is wrong."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Se me olvidó la cita.",
+      "answer": "I forgot the appointment.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Se me olvidó la cita.",
+      "answer": "They forgot my appointment.",
+      "right": false,
+      "note": "The person who forgot is the speaker."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Acaba de salir.",
+      "answer": "She just left.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Acaba de salir.",
+      "answer": "He finished going out.",
+      "right": false,
+      "note": "Acabar de means to have just done something."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Hace mucho que no nos vemos.",
+      "answer": "We haven't seen each other in a long time.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Hace mucho que no nos vemos.",
+      "answer": "We don't see each other much.",
+      "right": false,
+      "note": "The sentence measures the time since the last meeting."
+    }
+  ]
+}

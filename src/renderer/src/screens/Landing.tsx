@@ -1,6 +1,7 @@
 import type { LoadedPack } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { BAND_TICKS, describeProgress } from '../../../shared/levels';
+import { Logotype } from '../parts/Logotype';
 
 export function artUrl(pack: LoadedPack, artId: string): string | undefined {
   const record = pack.art.find((a) => a.id === artId);
@@ -44,7 +45,9 @@ export function Landing({
     <div className="theme">
       <div className="page">
         <div className="page-top">
-          <h1 className="t-logotype landing-mark">Jeronimo</h1>
+          <h1 className="mark">
+            <Logotype size="large" />
+          </h1>
           <button className="quiet" onClick={onSettings}>
             Settings
           </button>

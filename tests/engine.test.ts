@@ -6,6 +6,7 @@ import { loadPacks } from '../src/main/packs';
 import { Store } from '../src/main/store';
 import { Engine, MAINTENANCE_MINUTES } from '../src/main/engine';
 import { backupProfile, BACKUPS_KEPT, exportProfile, restoreProfile, TABLES } from '../src/main/export';
+import { scores } from '../src/main/scores';
 import { matches } from '../src/shared/answers';
 import { barPosition } from '../src/shared/levels';
 import type { StudyMode } from '../src/shared/types';
@@ -298,5 +299,35 @@ describe('export, restore, and backup', () => {
     expect(store.itemStates(id, 'de')).toEqual([]);
     expect(store.reviewLog(id, 'de')).toEqual([]);
     expect(store.sectionProgress(id, 'de')).toEqual([]);
+  });
+});
+
+describe('scores', () => {
+  it('scores units and pronunciation, and the whole course once three sections have been tested', () => {
+    const { store, engine, id } = setUp();
+    expect(scores(store, packs, id)).toEqual([]);
+    engine.saveProgress(id, 'de', SECTION, { part: 7, page: 2 }, false, START);
+    store.saveTestScore(id, 'de', SECTION, 0.8);
+    for (const [n, marks] of [[0, [70, 80]], [5, [90]]] as [number, number[]][]) {
+      const c = store.addConversation(id, 'de', { section_id: SECTION, scenario: '', persona: 'Anna', started_at: day(n).toISOString() });
+      marks.forEach((score, i) => {
+        store.addTurn(id, c, { speaker: 'learner', text: 'Ja.', recording: null });
+        store.savePronunciation(c, i, JSON.stringify({ score, weak: [] }));
+      });
+    }
+    const [german1] = scores(store, packs, id);
+    expect(german1).toMatchObject({ code: 'de', course: null, units: [{ level: 'A1', number: 2, title: 'Nouns and Verbs', score: 0.8 }] });
+    expect(german1!.pronunciation.map((p) => p.score)).toEqual([75, 90]);
+
+    // The same course with two more sections written and tested.
+    const longer = structuredClone(german);
+    const refs = longer.manifest.course[0]!.units[1]!.sections;
+    for (const n of [1, 2]) {
+      refs[n]!.file = `sections/extra-${n}.json`;
+      longer.sections.push({ ...structuredClone(german.sections[0]!), id: `extra-${n}` });
+      store.saveSectionProgress(id, 'de', `extra-${n}`, { part: 7, page: 2 }, null);
+      store.saveTestScore(id, 'de', `extra-${n}`, 0.8 + n / 10);
+    }
+    expect(scores(store, [longer], id)[0]!.course).toBeCloseTo(0.9);
   });
 });

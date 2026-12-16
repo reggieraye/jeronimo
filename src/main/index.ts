@@ -1,4 +1,4 @@
-import { app, BrowserWindow, dialog, ipcMain, net, protocol, safeStorage, shell } from 'electron';
+import { app, BrowserWindow, dialog, ipcMain, net, protocol, safeStorage, session, shell, systemPreferences } from 'electron';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadPacks, resolvePackFile } from './packs';
@@ -6,14 +6,26 @@ import { Store } from './store';
 import { KeyVault } from './keys';
 import { Engine } from './engine';
 import { backupProfile, exportProfile, restoreProfile } from './export';
-import type { Enrollment, KeyEntry, NewProfile, Position, Preferences, Skill } from '../shared/types';
+import { Services } from './services';
+import { ServiceError } from './services/types';
+import { speakers, Speech } from './audio';
+import { Assessor } from './assess';
+import { Conversations } from './conversation';
+import { scores } from './scores';
+import { Recordings } from './recordings';
+import { checkGrading, checkVoices } from './checks';
+import { checkConversation } from './rehearsal';
+import type { Enrollment, KeyChoice, KeyEntry, NewProfile, Position, Preferences, Service, Skill, Spoken } from '../shared/types';
 
 const devUrl = process.env['ELECTRON_RENDERER_URL'];
+/** `electron . --check=grading`, `--check=voices` or `--check=conversation` writes a report, opens it, and quits. */
+const check = process.argv.find((a) => a.startsWith('--check='))?.slice('--check='.length);
 const packsRoot = join(app.getAppPath(), 'packs');
 
-// Pack files (artwork now, audio later) reach the interface through pack://.
+// Pack files reach the interface through pack://, and recordings made for the learner through audio://.
 protocol.registerSchemesAsPrivileged([
   { scheme: 'pack', privileges: { standard: true, secure: true, supportFetchAPI: true } },
+  { scheme: 'audio', privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true } },
 ]);
 
 function createWindow(): void {
@@ -64,6 +76,49 @@ void app.whenReady().then(() => {
   // Packs are read once at launch. They are plain files, so a restart picks up any change.
   const packs = loadPacks(packsRoot);
   const engine = new Engine(store, () => packs);
+  const services = new Services(store, vault, fetch);
+  const speech = new Speech(join(app.getPath('userData'), 'audio'), services);
+  const recordings = new Recordings(join(app.getPath('userData'), 'recordings'));
+  const conversations = new Conversations(store, () => packs, services, speech, recordings, engine);
+  const assessor = new Assessor(store, () => packs, services, engine);
+
+  if (check) {
+    void (async () => {
+      try {
+        const context = { store, services, vault, fetcher: fetch, packs, packsRoot, folder: join(app.getPath('userData'), 'checks') };
+        const report = await (check === 'voices' ? checkVoices(context) : check === 'conversation' ? checkConversation(context) : checkGrading(context));
+        console.log(`Report: ${report}`);
+        await shell.openPath(report);
+      } catch (error) {
+        console.error(error instanceof Error ? error.message : error);
+        process.exitCode = 1;
+      }
+      store.close();
+      app.exit(Number(process.exitCode ?? 0));
+    })();
+    return;
+  }
+
+  recordings.sweep(store.recordings());
+
+  // The microphone is the one thing the interface may ask the system for.
+  session.defaultSession.setPermissionRequestHandler((_contents, permission, allow, details) => {
+    allow(permission === 'media' && 'mediaTypes' in details && (details.mediaTypes ?? []).every((type) => type === 'audio'));
+  });
+
+  protocol.handle('audio', (request) => {
+    const { hostname, pathname } = new URL(request.url);
+    const name = pathname.slice(1);
+    const audio = hostname === 'own' ? recordings.file(name) : speech.file(name);
+    if (!audio) return new Response('Not found', { status: 404 });
+    return new Response(new Uint8Array(audio), {
+      headers: {
+        'content-type': name.endsWith('.wav') ? 'audio/wav' : 'audio/mpeg',
+        'content-length': String(audio.length),
+        'access-control-allow-origin': '*',
+      },
+    });
+  });
   const chooseFolder = async (sender: Electron.WebContents, title: string): Promise<string | null> => {
     const window = BrowserWindow.fromWebContents(sender);
     const options: Electron.OpenDialogOptions = { title, properties: ['openDirectory', 'createDirectory'] };
@@ -87,7 +142,7 @@ void app.whenReady().then(() => {
   );
   ipcMain.handle('endSession', (_e, id: number) => {
     try {
-      backupProfile(store, id, new Date());
+      backupProfile(store, id, new Date(), recordings.folder);
     } catch (error) {
       // A backup folder that has gone missing must not stop the learner from studying.
       console.error('Backup failed:', error);
@@ -98,12 +153,12 @@ void app.whenReady().then(() => {
     if (!parent) return null;
     const now = new Date();
     const folder = join(parent, `Jeronimo export ${now.toISOString().slice(0, 10)}`);
-    exportProfile(store, id, folder, now);
+    exportProfile(store, id, folder, now, recordings.folder);
     return folder;
   });
   ipcMain.handle('restoreData', async (event) => {
     const folder = await chooseFolder(event.sender, 'Choose a Jeronimo export or backup');
-    return folder ? restoreProfile(store, folder) : null;
+    return folder ? restoreProfile(store, folder, recordings.folder) : null;
   });
   ipcMain.handle('profiles', () => ({ profiles: store.profiles(), current: store.current() }));
   ipcMain.handle('createProfile', (_e, input: NewProfile) => store.createProfile(input));
@@ -113,6 +168,44 @@ void app.whenReady().then(() => {
   ipcMain.handle('chooseFolder', (event) => chooseFolder(event.sender, 'Choose a folder'));
   ipcMain.handle('keyStatus', (_e, id: number) => vault.status(id));
   ipcMain.handle('saveKeys', (_e, id: number, keys: KeyEntry) => vault.save(id, keys));
+  ipcMain.handle('tryKey', (_e, service: Service, choice: KeyChoice) => services.tryKey(service, choice));
+  ipcMain.handle('scores', (_e, id: number) => scores(store, packs, id));
+  ipcMain.handle('spending', (_e, id: number) => services.spent(id));
+  ipcMain.handle('speak', async (_e, id: number, code: string, text: string, turn: number): Promise<Spoken> => {
+    const pack = packs.find((p) => p.manifest.code === code);
+    if (!pack) throw new Error(`No language pack "${code}"`);
+    const variant = store.profile(id).enrollments.find((e) => e.code === code)?.variant ?? null;
+    const voices = speakers(pack, variant);
+    const voice = voices[turn % voices.length];
+    if (!voice) return { problem: 'This language has no speakers yet.' };
+    try {
+      return { url: `audio://recording/${await speech.speak(id, voice, text)}`, speaker: voice.name, accent: voice.accent };
+    } catch (error) {
+      if (error instanceof ServiceError) return { problem: error.message };
+      throw error;
+    }
+  });
+  ipcMain.handle('answers', (_e, id: number, code: string, sectionId: string) => assessor.answers(id, code, sectionId));
+  ipcMain.handle('submitAnswers', (_e, id: number, code: string, sectionId: string, given: Record<string, string>) =>
+    assessor.submit(id, code, sectionId, given, new Date()),
+  );
+  ipcMain.handle('gradeWaiting', (_e, id: number, code: string, sectionId: string) => assessor.gradeWaiting(id, code, sectionId, new Date()));
+  ipcMain.handle('conversation', (_e, id: number, code: string, sectionId: string) => conversations.latest(id, code, sectionId));
+  ipcMain.handle('startConversation', (_e, id: number, code: string, sectionId: string) => conversations.start(id, code, sectionId, new Date()));
+  ipcMain.handle('say', (_e, id: number, conversation: number, audio: Uint8Array) => conversations.say(id, conversation, Buffer.from(audio), new Date()));
+  ipcMain.handle('endConversation', (_e, id: number, conversation: number) => conversations.end(id, conversation, new Date()));
+  ipcMain.handle('trySentence', (_e, id: number, code: string, sentence: string, audio: Uint8Array) =>
+    conversations.trySentence(id, code, sentence, Buffer.from(audio)),
+  );
+  ipcMain.handle('microphone', () =>
+    // Chromium's stand-in for a microphone, used in trials of the interface, needs no permission.
+    process.platform === 'darwin' && !app.commandLine.hasSwitch('use-fake-device-for-media-stream')
+      ? systemPreferences.askForMediaAccess('microphone')
+      : true,
+  );
+  ipcMain.handle('disputeGrade', (_e, id: number, code: string, sectionId: string, attemptId: number) =>
+    assessor.dispute(id, code, sectionId, attemptId),
+  );
   ipcMain.handle('openExternal', async (_e, url: string) => {
     if (typeof url === 'string' && url.startsWith('https://')) await shell.openExternal(url);
   });

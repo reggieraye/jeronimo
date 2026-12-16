@@ -87,6 +87,21 @@ export function validatePack(pack: LoadedPack): string[] {
   }
   if (!Array.isArray(m.course)) problems.push(`${where}: the course is missing`);
 
+  for (const voice of pack.voices) {
+    const at = `${where}, voice ${voice.name}`;
+    if (!voice.name || !voice.accent) problems.push(`${at}: needs a name and an accent`);
+    if (!variantIds.includes(voice.variant)) problems.push(`${at}: variant "${voice.variant}" is not in the manifest`);
+    if (!/^[a-z]{2,3}-[A-Z]{2}$/.test(voice.locale ?? '')) problems.push(`${at}: locale must be a language and a region, like es-MX`);
+    if (!['female', 'male'].includes(voice.gender)) problems.push(`${at}: gender must be female or male`);
+    if (voice.figure) {
+      const { art, eyes, mouth } = voice.figure;
+      if (!artIds.has(art)) problems.push(`${at}: figure "${art}" is not in the art records`);
+      const spots = [...(eyes ?? []), mouth];
+      const inside = (n: unknown) => typeof n === 'number' && n > 0 && n < 100;
+      if (!eyes?.length || eyes.length > 2 || spots.some((s) => !s || ![s.x, s.y, s.rx, s.ry].every(inside))) problems.push(`${at}: a figure needs one or two eyes and a mouth, in percentages`);
+    }
+  }
+
   const itemIds = new Set<string>();
   const sectionIds = new Set(pack.sections.map((s) => s.id));
   for (const item of pack.items) {
@@ -126,6 +141,23 @@ export function validatePack(pack: LoadedPack): string[] {
         for (const block of page.blocks ?? []) {
           if (block.type === 'art' && !artIds.has(block.art)) {
             problems.push(`${at}, ${part.kind}: art "${block.art}" is not in the art records`);
+          }
+          if (block.type === 'exercise') {
+            for (const prompt of block.prompts) {
+              if (block.fixed && !prompt.answers?.length) problems.push(`${at}, ${part.kind}: "${prompt.prompt}" is in a fixed exercise and needs its answers`);
+              for (const id of prompt.items ?? []) {
+                if (!itemIds.has(id)) problems.push(`${at}, ${part.kind}: "${prompt.prompt}" names item "${id}", which is not in the pack`);
+              }
+            }
+          }
+          if (block.type === 'speaking') {
+            if (!block.brief || !block.scenario) problems.push(`${at}, ${part.kind}: needs a scenario and a brief`);
+            if (!pack.voices.some((v) => v.name === block.persona)) problems.push(`${at}, ${part.kind}: "${block.persona}" is not among the voices`);
+            if (!block.items?.length) problems.push(`${at}, ${part.kind}: needs the items the conversation calls for`);
+            for (const id of block.items ?? []) if (!itemIds.has(id)) problems.push(`${at}, ${part.kind}: item "${id}" is not in the pack`);
+          }
+          if (block.type === 'listening' && (!block.text?.length || !block.dictation?.length)) {
+            problems.push(`${at}, ${part.kind}: needs a text to read aloud and sentences for dictation`);
           }
         }
       }

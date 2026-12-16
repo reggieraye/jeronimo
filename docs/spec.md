@@ -52,7 +52,7 @@ A first run starts at setup and ends on the landing page. A tile there opens tha
 | Screen | Holds | Leads to |
 | --- | --- | --- |
 | Landing | One tile per started language: a band in the language's ink with its name centered, an excerpt of a landscape painting, and a progress bar along the bottom. A settings link sits at the top right, and the page scrolls once there are four or more languages | Language home, setup and settings |
-| Placement | Vocabulary-size test, sentence-repetition test, recorded 10-minute conversation | Language home |
+| Placement | A test of reading, listening, writing, and speaking, then a level and feedback for each | Language home |
 | Language home | The next section, with its header art; the left rail | Section, maintenance review, library, settings |
 | Section | Eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test | Next part, or back to any finished part |
 | Maintenance review | A 10-minute review-only session for school weeks | Language home |
@@ -80,7 +80,7 @@ The mockups on the design canvas gesture toward this interface and its informati
 - Articles are not color-coded by gender. The largest study of the method (283 learners, 2015) found color alone no better than the plain article.
 - Hovering a word shows a gloss stored in the language pack, with no service call. Clicking opens that word's WordReference page when online. Nothing of WordReference's is copied into the app.
 - There are no reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
-- Scores stay off the landing page. A test ends with a list of what to fix.
+- Scores appear only on the Scores page, reached from Settings. A test ends by saying whether it was passed, with a list of what to fix.
 - Each user has a separate profile, private by default, with no comparison between users.
 - A tile's progress bar shows the highest level reached, so a long gap does not read as failure. Subtle ticks mark where the A, B and C bands end.
 
@@ -110,7 +110,7 @@ Fonts are bundled with the app so they work offline. They must cover Latin and C
 ### Artwork
 
 - Every section opens with a human-made vignette, engraving, cartouche, or sketch tied to that language, set at full column width.
-- Hovering shows a two-line caption: what it is on the first line, the book or collection it comes from on the second.
+- A one-line caption stands below the artwork and says what it is. The book or collection it comes from is kept in its record and listed in the library.
 - Low-frequency concrete vocabulary (bruise, puddle, drip) is taught on labeled picture plates in the DK manner, since an image is the strongest memory cue for a concrete noun.
 
 ### Conversation partner
@@ -241,7 +241,33 @@ N is the number of items maintenance review can keep alive. R is reviews per wee
 
 ### Placement
 
-Three diagnostics set the starting point in the graph: a vocabulary-size test sampled by frequency band, a sentence-repetition test (repeating sentences of growing length, a validated quick measure of proficiency), and a recorded 10-minute conversation analyzed for errors. Items shown to be known start with long stability and skip instruction.
+Every learner takes the same test, about 20 minutes long. It covers four skills.
+
+| Skill | Minutes | What the learner does |
+| --- | --- | --- |
+| Reading | 5 | Marks which words are known, from samples of the frequency bands with invented words mixed in, then answers questions on short passages that grow harder |
+| Listening | 5 | Answers questions on recordings that grow harder, and writes down sentences |
+| Writing | 4 | Translates sentences that grow harder, and writes one short message |
+| Speaking | 6 | Repeats sentences of growing length, then holds a conversation of about three minutes |
+
+Each part begins easy and stops once the answers are clearly beyond the learner, so a beginner is finished sooner. A learner who knows nothing of the language can say so and begin at A1 with no test.
+
+Each skill gets a level from A1 to C1 and a few sentences of feedback that say what is sound and what to work on. These levels appear at the end of the test and afterward on the Scores page.
+
+The learner begins at the first unit of the level of the weakest skill, but never more than one level below the next weakest. For example, a learner at C1 in reading and B2 in listening and writing, but A2 in speaking, begins at B1. The weakest skill decides because every section calls on all four. The limit is there because a learner with one weak skill would be bored by a course far below the others.
+
+The learner can begin elsewhere if the result seems wrong, and can take the test again. Items shown to be known start with long stability and skip instruction. Errors made in the test become review items.
+
+### Why the sequence is fixed
+
+A learner cannot shift a course toward vocabulary, conversation, or any other part of it. Sliders that would do this were considered on December 15, 2026, and left out for now.
+
+- The parts of a section depend on one another. The reading uses the section's vocabulary, the conversation calls for its grammar, and the test covers all of it. With less of one part, the others stop working.
+- Placement means the same thing for everyone only if everyone at a level has covered the same ground.
+- Learners tend to turn down the skill they are weakest in, which is the one that holds them back.
+- The app already adapts to each learner in ways that rest on evidence. Placement sets the starting point, the scheduler spaces reviews by what is being forgotten, and every error in conversation becomes a review.
+
+The choices that remain are the regional variant, the minutes a day, the strictness of grading, and the passing threshold. The question is worth reopening once the courses hold more practice than one learner needs. An emphasis could then choose among extra practice without touching the sequence.
 
 ### Progress
 
@@ -268,7 +294,9 @@ A language pack is a folder of plain files that the engine reads. Adding a langu
 | Art | Each image with its caption, source, and license |
 | Voices | Personas, accent regions, and the voice used for each |
 
-### Spanish: entering at C1
+### Spanish
+
+The list below is Reggie's own repair list. It shows what placement might return for one learner at C1. It does not set the focus of the Spanish course, which has the same structure and approach as every other course.
 
 The Spanish course is written from the start of A1, like every other course, so that a learner who knows nothing can begin it. Reggie's own placement puts him at C1. The sections he places out of stay open for reference and are marked with a check in the contents.
 
@@ -328,6 +356,44 @@ Only public-domain or openly licensed material ships in the repository. Anything
 
 Mexico, Germany, and Russia in Perspective are country studies with a chapter on society. The institute's Cultural Orientation series, which is closer to a conduct manual, was not listed for these three when checked. Culture Matters is a general cross-cultural workbook, not country-specific. Photographs inside government guides can carry their own credits, so text is quoted and images are not reused. Reddit posts are not openly licensed and stay out of the repository.
 
+### Editorial vision
+
+The content teaches the culture along with the language. A learner who finishes a course should know what an educated person in that culture knows, from its historical high points to the present day. This applies to readings, proverbs, conversations, listening, and the sentences in exercises.
+
+| Share | What it is | Examples |
+| --- | --- | --- |
+| Most | Traditional and serious. The greatest writers, and the events, places, and works that everyone in the culture knows | Cervantes and Borges in Spanish; the fall of the Berlin Wall in German; the language of the Stalin years in Russian |
+| At least a quarter | The twenty-first century. This share overlaps the other two | Emails, text messages, and everyday arrangements; the language of Russian politics under Putin |
+| About 15% | Long-tail. Unexpected, funny, and not found in standard textbooks | See below |
+
+Emails and text messages are part of every course, because people write them every day. They are taught as forms, with their openings, closings, abbreviations, and levels of formality.
+
+The long tail gives a course its flavor. These examples set the tone and are not a list to work through:
+
+- Plotting a bank robbery with an accomplice.
+- Negotiating with an incompetent blackmailer.
+- A text exchange on Zinder, a dating app, with someone who teases you and asks about yourself.
+- Explaining why you want to live long to a man who is 108 and extremely bored.
+- A naturalist describing the place in Mexico where the monarch butterflies come down each year, and what the people who live there say about them.
+- Famous UFO sightings, and haunted houses and gravestones that tourists visit.
+- Fidel Castro asking you to justify your lack of motivation.
+- The joke that Bielefeld does not exist.
+- The ghost of Konrad Adenauer boasting of his legislation and begging for your approval.
+
+A long-tail scene is played straight and does its work. It calls for the section's grammar and vocabulary as any other scene does, it is anchored in the culture wherever it can be, and the learner never has to find it funny in order to complete it.
+
+Limits:
+
+- Nothing is overtly sexual, partisan, or occult. A flirtation stays light. A ghost is a comic or literary figure.
+- Politics is treated as history, as language, and as satire. The course takes no side in a current contest.
+- A crime in a comic scene is a plot, and gives no instruction that would be useful in committing one.
+- Facts are real and carry a source. Folklore is the actual folklore of a named people or place.
+- Invented scenes are plainly invented. No invented words are presented as a real quotation.
+- A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
+- A writer still in copyright is discussed, and linked where the text is online. Borges, who died in 1986, is one. The text is not copied in.
+
+The shares are counted over a level and not within each section. When the packs are written, each reading, conversation, and listening piece records its period and whether it is long-tail, so that a test can report the shares.
+
 ### Readings by level
 
 | Level | Graded channel | Authentic channel |
@@ -386,7 +452,7 @@ A language model grades each open answer against a rubric and returns a verdict,
 
 - Each language's settings hold an accent mix as weights (Spanish: 80 Latin American, 20 Spain), a speaking model (Spanish: Mexican; German: the standard of Germany, Austria, or Switzerland), and a level at which listening in the other varieties unlocks (German: B1).
 - Several speakers of the chosen standard are used from the first day, since variety of voices trains the ear without confusing the learner's own accent.
-- Every recording and persona shows where the accent is from.
+- A persona shows where the accent is from. A recording does so only where speakers from different countries are heard together.
 - Audio for readings, example sentences, and drills is generated once with the user's own key and cached, so it plays offline afterward.
 
 Whether the chosen voice service offers convincing Mexican, Colombian, Rioplatense, and Castilian voices is checked in the second milestone. [Microsoft's pronunciation assessment](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) covers Spanish and German; Russian coverage is checked when Russian is activated.
@@ -444,7 +510,7 @@ Each outside service sits behind an interface, so any provider can be swapped wi
 | Language model | Claude | By usage; not yet measured for this app |
 | Text-to-speech | [ElevenLabs](https://cosupport.ai/articles/elevenlabs-pricing), fast model | $0.04 per 1,000 characters, about one minute of speech |
 | Speech-to-text | ElevenLabs Scribe, real-time | $0.22 per hour of audio |
-| Pronunciation scoring | [Azure Speech](https://learn.microsoft.com/en-us/answers/questions/5608069/pricing-and-usage-of-pronunciation-assessment-feat) | About $1.32 per hour of audio (a November 2025 figure) |
+| Pronunciation scoring | [Lingolix](https://lingolix.com/en/pricing), with Azure Speech as the alternative | 15 minutes a month free, then €5 a month for 180 minutes (read December 15, 2026). Azure is about $1.30 per hour of audio |
 
 ElevenLabs' packaged voice agents cost [$0.08 a minute plus the language model](https://www.stork.ai/blog/elevenlabs-agents-pricing-2026). Assembling the same conversation from the parts above costs well under half that, which is why the app uses turn-based voice.
 
@@ -471,7 +537,7 @@ A noncommercial license makes the project source-available, which is not open so
 
 ## Build plan
 
-Seven milestones, each ending in something Reggie can open and judge. The look comes first, because it is the cheapest thing to get wrong late.
+Eight milestones, each ending in something Reggie can open and judge. The look comes first, because it is the cheapest thing to get wrong late.
 
 | Milestone | Delivers | Done when |
 | --- | --- | --- |
@@ -479,9 +545,10 @@ Seven milestones, each ending in something Reggie can open and judge. The look c
 | 2. Engine | Data model, scheduler, review session, maintenance review, export, backup | A simulated 60 days of reviews produces the expected intervals, and an export restores into a fresh install |
 | 3. Services | The four service interfaces, key entry, spend meter, cached audio, grading of open answers | Model grades agree with hand grades on at least 45 of 50 answers per language, and the accent voices pass by ear |
 | 4. Conversation | Push-to-talk conversation, persona and animated character, debrief, errors marked on the finished part | A 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost |
-| 5. Spanish pack | Placement, the first six C1 sections with artwork, picture plates | Placement returns a repair list, and a full section works offline apart from conversation |
-| 6. German pack | The introduction to sounds and the twelve sections listed, sound drills with scoring | Reggie completes section 1 and passes its dictation |
-| 7. Release | Installers, a read-me, a guide to writing language packs, the Russian stub | A second person installs it, adds keys, and reaches the landing page unaided |
+| 5. Placement | The placement test for Spanish and German, its feedback, and the starting point it sets | Reggie has taken both and agrees with where each one puts him |
+| 6. A start at every level | One complete unit at each of the five levels, in Spanish and German, with artwork | Reggie has finished a section at the level where he was placed in each language |
+| 7. Release | Installers, a read-me, a guide to writing language packs, the first Russian sections, stubs, and placement tests for the other seven languages | A second person installs it, adds keys, and reaches the landing page unaided |
+| 8. The whole courses | The remaining units of Spanish and German, a level at a time | Each level is approved as it is finished |
 
 Every milestone carries automated tests that run with no network and no service keys.
 
@@ -510,7 +577,7 @@ For each, the useful reactions are: what the lesson page feels like, how much is
 - [ ] Screen model settled: one part per screen
 - [ ] Installer order settled: Mac first, then Windows, which is required for the app's second user
 - [ ] Pack audio settled: language packs may ship generated audio. Spanish and German assets are prepared in advance, as many as possible, up to $100
-- [ ] Measured language-model cost per conversation minute and per graded answer
+- [x] Measured cost. A conversation costs about $0.04 a minute in all, with Azure voices and Claude (a 7-minute rehearsal, December 15, 2026). Grading costs about $0.003 an answer
 - [ ] Russian coverage in pronunciation scoring, and whether Bilibin's illustrations, settled as the Russian art, ship in the repository or are linked
 
 ## Icebox

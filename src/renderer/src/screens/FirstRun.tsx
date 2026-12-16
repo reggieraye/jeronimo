@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import type { Enrollment, KeyEntry, LoadedPack, NewProfile, Profile } from '../../../shared/types';
+import { SERVICES, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type NewProfile, type Profile } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
 import { LanguageEditor } from './LanguageEditor';
+import { Logotype } from '../parts/Logotype';
 
 const STEPS = ['Profile', 'Languages', 'Preferences', 'Keys'] as const;
 const LATER = 'This can be changed later in Settings.';
@@ -31,6 +32,7 @@ export function FirstRun({
   const [backupFolder, setBackupFolder] = useState<string | null>(null);
   const [keys, setKeys] = useState<KeyEntry>({});
   const [busy, setBusy] = useState(false);
+  const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState('');
 
   const minutes = Number(dailyMinutes);
@@ -51,6 +53,7 @@ export function FirstRun({
     true,
   ];
   const ready = valid[step];
+  const entered = Object.fromEntries(SERVICES.map((s) => [s, keys[s]?.provider ?? null])) as KeyStatus;
 
   const goTo = (target: number) => {
     setStep(target);
@@ -85,13 +88,11 @@ export function FirstRun({
         className="page"
         onSubmit={(event) => {
           event.preventDefault();
-          if (ready && !busy) void forward();
+          if (ready && !busy && !checking) void forward();
         }}
       >
         <div className="page-top">
-          <span className="t-logotype" style={{ fontSize: 40 }}>
-            Jeronimo
-          </span>
+          <Logotype />
           {onCancel && (
             <button type="button" className="quiet" onClick={onCancel}>
               Cancel
@@ -171,9 +172,14 @@ export function FirstRun({
                   you have to set up and pay for these services yourself, and each has its own approach to your data.
                 </p>
                 <p className="t-body">
-                  Reviews, readings, and drills work without keys. Conversation, grading, and new audio require them.
+                  Paste each key, and it is checked at once. Reviews, readings, and drills work without keys. Grading and new audio require
+                  them, and conversation requires all four.
                 </p>
-                <KeyFields values={keys} onChange={setKeys} />
+                <KeyFields
+                  status={entered}
+                  onAccept={async (service, choice) => setKeys((now) => ({ ...now, [service]: choice }))}
+                  onBusy={setChecking}
+                />
                 <p className="t-gloss">{LATER}</p>
               </>
             )}
@@ -188,7 +194,7 @@ export function FirstRun({
                   Restore from a backup
                 </button>
               )}
-              <button type="submit" className="action" disabled={!ready || busy}>
+              <button type="submit" className="action" disabled={!ready || busy || checking}>
                 {step === STEPS.length - 1 ? 'Finish' : 'Continue'}
               </button>
             </div>

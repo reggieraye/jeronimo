@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import type { LoadedPack, ReviewCard, ReviewResult, ReviewSession } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
+import { Corrected } from '../parts/Corrected';
+import { Logotype } from '../parts/Logotype';
 
 interface Queued extends ReviewCard {
   /** A card missed earlier in this session. It is shown again until it is right, without changing the schedule. */
@@ -90,10 +92,11 @@ export function ReviewScreen({
   return (
     <div className="theme section" style={paletteVars(pack.manifest.palette)}>
       <nav className="rail" aria-label="Review">
-        <button className="t-logotype" onClick={onLeave}>
-          Jeronimo
+        <button className="mark" onClick={onLeave}>
+          <Logotype />
         </button>
         <p className="t-rail-title">Review</p>
+        <div className="rail-rule" />
         <div className="rail-spacer" />
         <div className="bar" role="img" aria-label="Review progress">
           <div style={{ width: `${(index / queue.length) * 100}%` }} />
@@ -125,7 +128,7 @@ export function ReviewScreen({
             {missed && (
               <div className="correction">
                 <p className="t-label">Answer</p>
-                <p className="t-target">{missed.expected}</p>
+                <Corrected given={answer} corrected={missed.expected} />
               </div>
             )}
           </div>

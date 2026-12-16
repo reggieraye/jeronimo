@@ -4,7 +4,6 @@
 :root {
   --font-serif: 'Source Serif 4 Variable', Georgia, serif;
   --font-sans: 'IBM Plex Sans', 'Helvetica Neue', sans-serif;
-  --font-script: 'Pinyon Script', cursive;
   /* The two places where the sans is still a live alternative. */
   --font-gloss: var(--font-serif);
   --font-rail: var(--font-serif);
@@ -82,13 +81,25 @@ a {
   --weight-strong: 600;
 }
 
-/* The mark. Outside the system: it is a drawing, not text. Pinyon Script stands in until it is made. */
-.t-logotype {
-  font-family: var(--font-script);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  text-decoration: none;
+/* The mark. Outside the system: it is a drawing, and the ink of the page fills its shape. */
+.mark {
+  margin: 0;
+  flex: none;
+  line-height: 0;
+}
+.logotype {
+  display: block;
+  width: 172px;
+  aspect-ratio: 1400 / 445;
+  background: var(--ink);
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+}
+.logotype.large {
+  width: 264px;
+}
+.logotype.largest {
+  width: 400px;
 }
 
 /* TITLE. The name of a section or of a page outside a language, in title case. Once per page at most. */
@@ -213,7 +224,7 @@ a {
 .t-rail {
   font-family: var(--font-rail);
   font-size: var(--size-small);
-  line-height: 1.45;
+  line-height: 20px;
   color: var(--text);
 }
 
@@ -366,9 +377,6 @@ textarea.field:focus {
   align-items: center;
   min-height: 56px;
 }
-.page-top .t-logotype {
-  font-size: 40px;
-}
 .page-center {
   flex: 1;
   display: flex;
@@ -379,10 +387,6 @@ textarea.field:focus {
   padding: 16px 0;
 }
 
-.page-top .landing-mark {
-  margin: 0;
-  font-size: 64px;
-}
 /* More than one row of tiles fills the window, so the rows keep clear of the logotype. */
 .tiles.rows {
   margin-top: 48px;
@@ -606,45 +610,59 @@ textarea.field:focus {
 
 .section {
   display: grid;
-  grid-template-columns: 264px minmax(0, 1fr);
+  grid-template-columns: 292px minmax(0, 1fr);
   height: 100vh;
 }
+/* The left column keeps to one measure, --line, the height of a line of its text.
+   Space between things is a half, one, or two of them, and grows with the
+   distance in meaning: least inside a name, most where the subject changes. */
 .rail {
+  --line: 22px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
   /* The foot is set so the progress bar shares a center line with Back and Continue. */
-  padding: 28px 28px 48px;
+  padding: 28px 28px 48px 32px;
   border-right: 1px solid var(--rule);
   overflow-y: auto;
 }
-.rail .t-logotype {
-  font-size: 40px;
-  padding: 4px 0 8px;
+.rail .mark {
   align-self: flex-start;
 }
 /* Where the section sits in the course. It leads back to the contents. */
 .rail-place {
-  margin-top: 44px;
+  margin-top: calc(var(--line) * 2);
   text-align: left;
   color: var(--muted);
 }
 .rail-place:hover {
   color: var(--ink);
 }
-/* Under the place line the name sits close. With no place line it keeps clear of the logotype. */
-.rail .rail-place + .t-rail-title {
-  margin-top: 6px;
+.rail-unit {
+  display: block;
+  text-wrap: balance;
 }
 .rail .t-rail-title {
-  margin-top: 44px;
-  padding-bottom: 14px;
-  margin-bottom: 24px;
-  border-bottom: 1px solid var(--rule);
+  margin-top: calc(var(--line) * 2);
+  line-height: 26px;
+  text-wrap: balance;
+}
+/* Where the place comes first, the name of the section follows a line below it. */
+.rail .rail-place + .t-rail-title {
+  margin-top: var(--line);
+}
+/* The rule closes the heading, and the outline begins well clear of it. */
+.rail-rule {
+  flex: none;
+  height: 1px;
+  margin: calc(var(--line) * 1.25) 0 calc(var(--line) * 1.5);
+  background: var(--rule);
 }
 .rail-item {
   display: block;
-  padding: 8px 0;
+  flex: none;
+  /* Half a line above and below: two names stand a full line apart, and the lines of one name stay together. */
+  padding: calc(var(--line) / 2) 0;
+  text-wrap: balance;
   text-align: left;
   text-decoration: none;
 }
@@ -720,10 +738,13 @@ button.rail-item:hover {
 /* The plate at the head of a section. */
 .plate {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   margin: 0;
   max-width: 100%;
 }
-/* The two caption lines stand under the plate, as notes. */
+/* The caption stands under the plate, as a note. */
 .plate-caption {
   margin-top: 12px;
   text-align: center;
@@ -774,7 +795,7 @@ button.rail-item:hover {
 .prompts {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 32px;
 }
 
 /* A vocabulary list: each word with its English, then a sentence with its English. */
@@ -797,20 +818,9 @@ button.rail-item:hover {
   font-weight: 600;
 }
 
-.figure-box {
-  width: 132px;
-  height: 132px;
-  background: var(--tint);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px;
-  text-align: center;
-}
-
 .transcript {
   display: grid;
-  grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
   column-gap: 24px;
   row-gap: 16px;
   align-items: baseline;
@@ -836,4 +846,215 @@ button.rail-item:hover {
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+/* A sentence to write down: its Play button, then its field. */
+.dictation {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 16px;
+}
+/* What belongs to the sentence stands under its field. */
+.dictation ~ * {
+  margin-left: 100px;
+}
+
+/* A service key. The field dims while the key is checked, then carries a check once it is stored. */
+.key-field {
+  position: relative;
+}
+.key-field .check {
+  position: absolute;
+  right: 0;
+  top: 9px;
+  pointer-events: none;
+}
+.checking {
+  opacity: 0.45;
+  transition: opacity 120ms ease-out;
+}
+
+/* ---------- The conversation partner ---------- */
+
+.character-figure {
+  margin: 0;
+}
+.character-figure figcaption {
+  margin-top: 8px;
+}
+/* An old print in one tone on the paper of the page, fading out at its edges. */
+.character {
+  --open: 0;
+  width: 280px;
+  height: 280px;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(closest-side, black 72%, transparent);
+}
+.character-sway {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  filter: grayscale(1) contrast(1.3) brightness(1.12);
+  transform-origin: 50% 100%;
+  animation: character-sway 7s ease-in-out infinite;
+}
+.character img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.character-mouth {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #4a4038 55%, transparent);
+  transform: translateY(25%) scaleY(calc(var(--open) * 0.75));
+}
+.character .character-jaw {
+  transform: translateY(calc(var(--open) * 1%));
+}
+.character-lid {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  animation: character-blink 5.3s linear infinite;
+}
+.character-lash {
+  position: absolute;
+  border-radius: 50%;
+  border-bottom: 1.5px solid #2b241d;
+}
+@keyframes character-sway {
+  0%,
+  100% {
+    transform: rotate(-0.5deg);
+  }
+  50% {
+    transform: rotate(0.5deg) translateY(-0.4%);
+  }
+}
+@keyframes character-blink {
+  0%,
+  96% {
+    opacity: 0;
+  }
+  97%,
+  99% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .character-sway,
+  .character-lid {
+    animation: none;
+  }
+}
+.talk-tools {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.corrections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* A correction, marked as an editor marks a manuscript: the wrong words struck out, the right ones written in. */
+.struck {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}
+.written-in {
+  color: var(--contrast);
+  font-weight: var(--weight-strong);
+  text-decoration: none;
+}
+
+/* A button whose recording is on its way. */
+.loading {
+  animation: loading 1.1s ease-in-out infinite;
+}
+@keyframes loading {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+/* ---------- The Scores page ---------- */
+
+.scores {
+  width: 100%;
+  border-collapse: collapse;
+}
+.scores th,
+.scores td {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  font-weight: var(--weight-plain);
+  text-align: left;
+  vertical-align: baseline;
+}
+.scores td {
+  padding-left: 24px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.scores .total th,
+.scores .total td {
+  border-bottom: 0;
+  font-weight: var(--weight-strong);
+}
+.graph {
+  position: relative;
+}
+.graph svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.graph text {
+  font-family: var(--font-gloss);
+  font-size: var(--size-small);
+  fill: var(--muted);
+}
+.graph .graph-value {
+  fill: var(--text);
+}
+.graph-rule {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+.graph-hair {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+.graph-line {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.graph-dot {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 2;
+}
+.graph-tip {
+  position: absolute;
+  transform: translate(-50%, calc(-100% - 12px));
+  padding: 4px 10px;
+  white-space: nowrap;
+  pointer-events: none;
+  color: var(--text);
+  background: color-mix(in srgb, var(--paper) 55%, white);
+  border: 1px solid var(--rule);
 }

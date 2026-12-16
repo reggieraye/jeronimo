@@ -1,0 +1,330 @@
+{
+  "verifiedBy": "Reggie Raye",
+  "answers": [
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The table is old.",
+      "answer": "Der Tisch ist alt.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The table is old.",
+      "answer": "Die Tisch ist alt.",
+      "right": false,
+      "note": "Tisch is masculine."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The table is old.",
+      "answer": "Der tisch ist alt.",
+      "right": true,
+      "note": "A missing capital is marked and does not lower the grade."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "That is a lamp.",
+      "answer": "Das ist eine Lampe.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "That is a lamp.",
+      "answer": "Das ist ein Lampe.",
+      "right": false,
+      "note": "Lampe is feminine."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The books are new.",
+      "answer": "Die Bücher sind neu.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The books are new.",
+      "answer": "Die Buchen sind neu.",
+      "right": false,
+      "note": "The plural of Buch is Bücher."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The chairs are new.",
+      "answer": "Die Stühle sind neu.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The chairs are new.",
+      "answer": "Die Stuhle sind neu.",
+      "right": false,
+      "note": "The plural needs its umlaut."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The chairs are new.",
+      "answer": "Die Stühle ist neu.",
+      "right": false,
+      "note": "The verb must be plural."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I have a dog.",
+      "answer": "Ich habe einen Hund.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I have a dog.",
+      "answer": "Ich habe ein Hund.",
+      "right": false,
+      "note": "The accusative is einen."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I do not have a car.",
+      "answer": "Ich habe kein Auto.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I do not have a car.",
+      "answer": "Ich habe nicht ein Auto.",
+      "right": false,
+      "note": "The negative of ein is kein."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "Today I am going home.",
+      "answer": "Heute gehe ich nach Hause.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "Today I am going home.",
+      "answer": "Heute ich gehe nach Hause.",
+      "right": false,
+      "note": "The verb stands in second position."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "Today I am going home.",
+      "answer": "Ich gehe heute nach Hause.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "She drives to Berlin.",
+      "answer": "Sie fährt nach Berlin.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "She drives to Berlin.",
+      "answer": "Sie fahrt nach Berlin.",
+      "right": false,
+      "note": "The stem vowel changes to ä."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "She drives to Berlin.",
+      "answer": "Sie fährt zu Berlin.",
+      "right": false,
+      "note": "A city takes nach."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I want to learn German.",
+      "answer": "Ich will Deutsch lernen.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I want to learn German.",
+      "answer": "Ich möchte Deutsch lernen.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I want to learn German.",
+      "answer": "Ich will lernen Deutsch.",
+      "right": false,
+      "note": "The infinitive stands at the end."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I get up at seven.",
+      "answer": "Ich stehe um sieben Uhr auf.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I get up at seven.",
+      "answer": "Ich aufstehe um sieben Uhr.",
+      "right": false,
+      "note": "The prefix separates and stands at the end."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I am helping the man.",
+      "answer": "Ich helfe dem Mann.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I am helping the man.",
+      "answer": "Ich helfe den Mann.",
+      "right": false,
+      "note": "Helfen takes the dative."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "He is coming with his sister.",
+      "answer": "Er kommt mit seiner Schwester.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "He is coming with his sister.",
+      "answer": "Er kommt mit seine Schwester.",
+      "right": false,
+      "note": "Mit takes the dative."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The book is on the table.",
+      "answer": "Das Buch liegt auf dem Tisch.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The book is on the table.",
+      "answer": "Das Buch ist auf dem Tisch.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The book is on the table.",
+      "answer": "Das Buch ist auf den Tisch.",
+      "right": false,
+      "note": "A location takes the dative."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "We went to the cinema yesterday.",
+      "answer": "Wir sind gestern ins Kino gegangen.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "We went to the cinema yesterday.",
+      "answer": "Wir haben gestern ins Kino gegangen.",
+      "right": false,
+      "note": "Gehen forms the perfect with sein."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "We went to the cinema yesterday.",
+      "answer": "Wir gingen gestern ins Kino.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I am staying home because I am sick.",
+      "answer": "Ich bleibe zu Hause, weil ich krank bin.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I am staying home because I am sick.",
+      "answer": "Ich bleibe zu Hause, weil ich bin krank.",
+      "right": false,
+      "note": "The verb stands at the end after weil."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "I am staying home because I am sick.",
+      "answer": "Ich bleibe zu Hause weil ich krank bin.",
+      "right": true,
+      "note": "A missing comma is marked and does not lower the grade."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The old man is reading.",
+      "answer": "Der alte Mann liest.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "The old man is reading.",
+      "answer": "Der alter Mann liest.",
+      "right": false,
+      "note": "After der the ending is -e."
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "What is your name?",
+      "answer": "Wie heißt du?",
+      "right": true
+    },
+    {
+      "instruction": "Translate into German.",
+      "prompt": "What is your name?",
+      "answer": "Wie heißen Sie?",
+      "right": true,
+      "note": "The formal address is equally right."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Die Uhr ist nicht neu.",
+      "answer": "The clock isn't new.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Die Uhr ist nicht neu.",
+      "answer": "The hour is not new.",
+      "right": false,
+      "note": "Uhr is a clock or a watch here."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Er hat keine Zeit.",
+      "answer": "He has no time.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Er hat keine Zeit.",
+      "answer": "He has the time.",
+      "right": false,
+      "note": "Keine makes the sentence negative."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Ich habe das Buch gelesen.",
+      "answer": "I read the book.",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Ich habe das Buch gelesen.",
+      "answer": "I have to read the book.",
+      "right": false,
+      "note": "The sentence is in the perfect tense."
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Wo wohnst du?",
+      "answer": "Where do you live?",
+      "right": true
+    },
+    {
+      "instruction": "Translate into English.",
+      "prompt": "Wo wohnst du?",
+      "answer": "Who do you live with?",
+      "right": false,
+      "note": "Wo means where."
+    }
+  ]
+}

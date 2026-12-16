@@ -1,6 +1,7 @@
-import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Profile } from '../shared/types';
+import { RECORDING } from './recordings';
 import type { Store } from './store';
 
 // Export, restore, and backup. An export is a folder of plain JSON files, one
@@ -60,8 +61,8 @@ export const TABLES: Record<string, TableDescription> = {
     fields: {
       profile_id: 'The profile this belongs to.',
       language: 'Language code of the pack.',
-      item_id: 'The item, as named in the pack’s items.json.',
-      skill: 'recognition or production.',
+      item_id: 'The item, as named in the pack’s items.json or in personal_item.',
+      skill: 'recognition, production, or spontaneous. The last is use in conversation without prompting.',
       state: 'FSRS state: 0 new, 1 learning, 2 review, 3 relearning.',
       stability: 'FSRS stability: days until the chance of recall falls to 90%.',
       difficulty: 'FSRS difficulty, from 1 (easy) to 10 (hard). 0 before the first review.',
@@ -81,7 +82,7 @@ export const TABLES: Record<string, TableDescription> = {
       profile_id: 'The profile this belongs to.',
       language: 'Language code of the pack.',
       item_id: 'The item reviewed.',
-      skill: 'recognition or production.',
+      skill: 'recognition, production, or spontaneous.',
       reviewed_at: 'When the review was made (ISO 8601, UTC).',
       prompt: 'What the learner was shown.',
       answer: 'What the learner typed.',
@@ -108,7 +109,7 @@ export const TABLES: Record<string, TableDescription> = {
     },
   },
   attempt: {
-    holds: 'One row per open answer or test answer. Filled from phase 3.',
+    holds: 'One row per answer to an exercise, a dictation, or a test. An answer given again is a new row.',
     fields: {
       id: 'Number of the attempt.',
       profile_id: 'The profile this belongs to.',
@@ -119,17 +120,36 @@ export const TABLES: Record<string, TableDescription> = {
       answer: 'What the learner wrote or said.',
       recording: 'File name of the audio recording, or null.',
       grade: 'Grade from 0 to 1, or null if not yet graded.',
-      rubric_scores: 'Scores against each line of the rubric, as JSON, or null.',
+      place: 'Where in the section the answer belongs: the part, then the page, the block, and the prompt, each counted from 0.',
+      errors: 'The errors found, as JSON: the kind of each, what was wrong, its correction, and an explanation. Null if not yet graded.',
+      rubric_scores: 'For a composition, scores from 0 to 4 against each line of the rubric, as JSON. Otherwise null.',
       corrected: 'The corrected version of the answer, or null.',
-      disputed: '1 if the learner disputed the grade.',
+      disputed: '1 if the learner disputed the grade. A disputed answer does not count toward a test score.',
+    },
+  },
+  personal_item: {
+    holds: 'One row per review item made from one of the learner’s own errors.',
+    fields: {
+      id: 'Number of the item, in the order items were made.',
+      profile_id: 'The profile this belongs to.',
+      language: 'Language code of the pack.',
+      item_id: 'The name by which item_state and review_log refer to it.',
+      section_id: 'The section the error was made in.',
+      created_at: 'When it was made (ISO 8601, UTC).',
+      instruction: 'What the review asks the learner to do.',
+      prompt: 'What the review shows.',
+      answer: 'What the review accepts.',
+      sentence: 'The whole sentence, put right.',
     },
   },
   conversation: {
-    holds: 'One row per conversation. Filled from phase 4.',
+    holds: 'One row per conversation.',
     fields: {
       id: 'Number of the conversation.',
       profile_id: 'The profile this belongs to.',
       language: 'Language code of the pack.',
+      section_id: 'The section it belongs to.',
+      feedback: 'What was made of it, as JSON: the items used, the items not used, and the sentences added to the reviews. Null until it is corrected.',
       scenario: 'The scenario brief given to the conversation partner.',
       persona: 'Name of the persona the partner played.',
       started_at: 'When the conversation began (ISO 8601, UTC).',
@@ -138,19 +158,20 @@ export const TABLES: Record<string, TableDescription> = {
     },
   },
   turn: {
-    holds: 'One row per turn of a conversation. Filled from phase 4.',
+    holds: 'One row per turn of a conversation.',
     fields: {
       id: 'Number of the turn.',
       profile_id: 'The profile this belongs to.',
       conversation_id: 'The conversation this turn belongs to.',
       position: 'Order of the turn within the conversation, from 0.',
       speaker: 'learner or partner.',
-      text: 'What was said.',
+      text: 'What was said. For the learner, what the speech service heard.',
+      pronunciation: 'For the learner, the pronunciation score from 0 to 100 and the words that fell short, as JSON. Null if not scored.',
       recording: 'File name of the audio recording, or null.',
     },
   },
   error: {
-    holds: 'One row per error logged from a conversation or a test. Filled from phase 4.',
+    holds: 'One row per error found in a conversation. Errors in exercises and tests are kept with their answers, in attempt.',
     fields: {
       id: 'Number of the error.',
       profile_id: 'The profile this belongs to.',
@@ -161,19 +182,23 @@ export const TABLES: Record<string, TableDescription> = {
       passage: 'The passage in which the error occurred.',
       correction: 'The corrected passage.',
       section_id: 'The section it links back to, or null.',
+      turn_position: 'Which turn of the conversation it was made in, from 0.',
+      explanation: 'The rule, in a sentence.',
+      rule: 'The heading of the grammar rule in that section that it breaks, or null.',
       conversation_id: 'The conversation it came from, or null.',
     },
   },
   spend_log: {
-    holds: 'One row per call to an outside service. Filled from phase 3.',
+    holds: 'One row per quantity billed in a call to an outside service. A call to a language model has two: input and output.',
     fields: {
       id: 'Number of the entry.',
       profile_id: 'The profile this belongs to.',
       spent_at: 'When the call was made (ISO 8601, UTC).',
       service: 'languageModel, textToSpeech, speechToText, or pronunciation.',
+      provider: 'The company that answered, for example anthropic or azure.',
       units: 'How much was used.',
       unit: 'What the units are, for example characters or seconds.',
-      cost: 'Cost in US dollars.',
+      cost: 'Cost in US dollars at the provider’s list price.',
     },
   },
 };
@@ -183,6 +208,7 @@ const ORDER = [
   'profile',
   'learner_parameter',
   'enrollment',
+  'personal_item',
   'item_state',
   'review_log',
   'section_progress',
@@ -209,8 +235,11 @@ function readme(): string {
   return lines.join('\n') + '\n';
 }
 
-/** Writes one learner's data into `folder`, which is created if need be. */
-export function exportProfile(store: Store, profileId: number, folder: string, now: Date): void {
+/**
+ * Writes one learner's data into `folder`, which is created if need be. With
+ * `recordings`, the folder where the app keeps them, the learner's are copied too.
+ */
+export function exportProfile(store: Store, profileId: number, folder: string, now: Date, recordings?: string): void {
   store.profile(profileId);
   mkdirSync(folder, { recursive: true });
   for (const table of ORDER) {
@@ -221,10 +250,19 @@ export function exportProfile(store: Store, profileId: number, folder: string, n
   writeFileSync(join(folder, 'fields.json'), JSON.stringify(TABLES, null, 2) + '\n');
   writeFileSync(join(folder, 'export.json'), JSON.stringify({ format: EXPORT_FORMAT, exportedAt: now.toISOString() }, null, 2) + '\n');
   writeFileSync(join(folder, 'README.txt'), readme());
+  if (recordings) copyMissing(store.recordings(profileId), recordings, join(folder, 'recordings'));
+}
+
+/** Copies the named files that are not there already. A recording never changes, so one copy is enough. */
+function copyMissing(names: string[], from: string, to: string): void {
+  const wanted = names.filter((name) => RECORDING.test(name) && existsSync(join(from, name)) && !existsSync(join(to, name)));
+  if (wanted.length === 0) return;
+  mkdirSync(to, { recursive: true });
+  for (const name of wanted) copyFileSync(join(from, name), join(to, name));
 }
 
 /** Restores an exported folder as a new profile and returns it. Nothing is written unless the whole export is sound. */
-export function restoreProfile(store: Store, folder: string): Profile {
+export function restoreProfile(store: Store, folder: string, recordings?: string): Profile {
   const metaPath = join(folder, 'export.json');
   if (!existsSync(metaPath)) throw new Error('That folder is not a Jeronimo export');
   const meta = JSON.parse(readFileSync(metaPath, 'utf8')) as { format: number };
@@ -268,6 +306,11 @@ export function restoreProfile(store: Store, folder: string): Profile {
     db.exec('ROLLBACK');
     throw error;
   }
+  if (recordings) {
+    // An export holds its recordings. A dated backup shares one folder of them with its neighbors.
+    const source = [join(folder, 'recordings'), join(folder, '..', 'recordings')].find((path) => existsSync(path));
+    if (source) copyMissing(store.recordings(newId), source, recordings);
+  }
   store.setCurrent(newId);
   return store.profile(newId);
 }
@@ -281,7 +324,7 @@ export const BACKUPS_KEPT = 10;
  * name and renamed when complete, so a sync client never uploads half of one.
  * The live database itself never sits in the backup folder.
  */
-export function backupProfile(store: Store, profileId: number, now: Date): string | null {
+export function backupProfile(store: Store, profileId: number, now: Date, recordings?: string): string | null {
   const profile = store.profile(profileId);
   if (!profile.backupFolder) return null;
   const safeName = profile.name.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'learner';
@@ -296,8 +339,10 @@ export function backupProfile(store: Store, profileId: number, now: Date): strin
   rmSync(target, { recursive: true, force: true });
   renameSync(temporary, target);
 
+  if (recordings) copyMissing(store.recordings(profileId), recordings, join(home, 'recordings'));
+
   const snapshots = readdirSync(home)
-    .filter((name) => !name.startsWith('.') && statSync(join(home, name)).isDirectory())
+    .filter((name) => /^\d{4}-/.test(name) && statSync(join(home, name)).isDirectory())
     .sort();
   for (const old of snapshots.slice(0, Math.max(0, snapshots.length - BACKUPS_KEPT))) {
     rmSync(join(home, old), { recursive: true, force: true });

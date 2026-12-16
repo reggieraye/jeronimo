@@ -4,6 +4,7 @@ import { bridge } from './bridge';
 import { Landing } from './screens/Landing';
 import { FirstRun } from './screens/FirstRun';
 import { Profiles } from './screens/Profiles';
+import { Scores } from './screens/Scores';
 import { Settings } from './screens/Settings';
 import { Study } from './screens/Study';
 
@@ -13,6 +14,7 @@ type Route =
   | { name: 'profiles' }
   | { name: 'landing' }
   | { name: 'settings' }
+  | { name: 'scores' }
   | { name: 'language'; code: string };
 
 export function App() {
@@ -116,8 +118,12 @@ export function App() {
           onProfile={(updated) => setProfiles((all) => all.map((p) => (p.id === updated.id ? updated : p)))}
           onHome={home}
           onSwitchProfile={() => setRoute({ name: 'profiles' })}
+          onScores={() => setRoute({ name: 'scores' })}
         />
       );
+
+    case 'scores':
+      return <Scores packs={packs} profile={profile} onBack={() => setRoute({ name: 'settings' })} onHome={home} />;
 
     case 'language': {
       const pack = packs.find((p) => p.manifest.code === route.code);

@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
-import { STRICTNESS, STUDY_MODES, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type Preferences, type Profile, type Strictness, type StudyMode } from '../../../shared/types';
+import { STRICTNESS, STUDY_MODES, type Enrollment, type KeyStatus, type LoadedPack, type Preferences, type Profile, type Strictness, type StudyMode } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
 import { LanguageEditor } from './LanguageEditor';
+import { Logotype } from '../parts/Logotype';
 
 const STRICTNESS_NAMES: Record<Strictness, string> = { lenient: 'Lenient', standard: 'Standard', strict: 'Strict' };
 const STRICTNESS_MEANS: Record<Strictness, string> = {
@@ -71,17 +72,18 @@ export function Settings({
   onProfile,
   onHome,
   onSwitchProfile,
+  onScores,
 }: {
   packs: LoadedPack[];
   profile: Profile;
   onProfile: (profile: Profile) => void;
   onHome: () => void;
   onSwitchProfile: () => void;
+  onScores: () => void;
 }) {
   const [status, setStatus] = useState<KeyStatus>();
-  const [keys, setKeys] = useState<KeyEntry>({});
-  const [message, setMessage] = useState('');
   const [exported, setExported] = useState('');
+  const [spent, setSpent] = useState(0);
 
   const download = async () => {
     try {
@@ -94,30 +96,18 @@ export function Settings({
 
   useEffect(() => {
     void bridge().keyStatus(profile.id).then(setStatus);
+    void bridge().spending(profile.id).then(setSpent);
   }, [profile.id]);
-
-  const saveKeys = async () => {
-    const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.key.trim())) as KeyEntry;
-    try {
-      setStatus(await bridge().saveKeys(profile.id, entered));
-      setKeys({});
-      setMessage('Keys stored.');
-    } catch (error) {
-      setMessage(error instanceof Error ? error.message : String(error));
-    }
-  };
 
   const setEnrollments = async (enrollments: Enrollment[]) => onProfile(await bridge().setEnrollments(profile.id, enrollments));
   const update = async (changes: Partial<Preferences>) => onProfile(await bridge().updatePreferences(profile.id, changes));
-
-  const dirty = Object.values(keys).some((value) => value?.key.trim());
 
   return (
     <div className="theme">
       <div className="page">
         <div className="page-top">
-          <button className="t-logotype" onClick={onHome}>
-            Jeronimo
+          <button className="mark" onClick={onHome}>
+            <Logotype />
           </button>
           <button className="quiet" onClick={onSwitchProfile}>
             {profile.name}
@@ -201,8 +191,7 @@ export function Settings({
                 </select>
               </label>
               <p className="t-gloss">
-                {STRICTNESS_MEANS[profile.strictness]} Both settings are saved now and take effect when tests are graded, in phase 3
-                of the build.
+                {STRICTNESS_MEANS[profile.strictness]}
               </p>
               </div>
             </section>
@@ -219,25 +208,34 @@ export function Settings({
                 onCommit={(monthlyLimit) => void update({ monthlyLimit })}
               />
               <div className="bar" role="img" aria-label="Spending this month">
-                <div style={{ width: '0%' }} />
+                <div style={{ width: `${profile.monthlyLimit > 0 ? Math.min(100, (spent / profile.monthlyLimit) * 100) : 0}%` }} />
               </div>
-              <p className="t-gloss">$0.00 spent this month. Spending is counted once service keys have been entered.</p>
+              <p className="t-gloss">
+                ${spent.toFixed(2)} spent this month, counted at each provider’s list price. Free allowances are not deducted. At the
+                limit, the paid services stop until you raise it or the month ends.
+              </p>
               </div>
             </section>
 
             <section className="settings-group">
               <h2 className="t-rule-heading">Service keys</h2>
-              <KeyFields values={keys} status={status} onChange={setKeys} />
-              <div className="row">
-                <p className="t-gloss">{message || 'Keys are encrypted on this computer and never exported or backed up.'}</p>
-                <button className="quiet" disabled={!dirty} onClick={() => void saveKeys()}>
-                  Store keys
-                </button>
-              </div>
+              <p className="t-gloss">
+                Paste a key, and it is checked and stored at once. Keys are encrypted on this computer and never exported or backed up.
+              </p>
+              <KeyFields
+                status={status}
+                onAccept={async (service, choice) => setStatus(await bridge().saveKeys(profile.id, { [service]: choice }))}
+              />
             </section>
 
             <section className="settings-group">
               <h2 className="t-rule-heading">Your data</h2>
+              <div className="row">
+                <p className="t-body">Scores for each course</p>
+                <button className="quiet" onClick={onScores}>
+                  Open
+                </button>
+              </div>
               <div className="setting">
               <BackupFolder folder={profile.backupFolder} onChange={(backupFolder) => void update({ backupFolder })} />
               </div>

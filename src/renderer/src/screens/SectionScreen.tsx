@@ -1,14 +1,22 @@
 import { useEffect, useRef, useState } from 'react';
 import { locate, placeName } from '../../../shared/course';
-import type { LoadedPack, Position, Section } from '../../../shared/types';
+import type { LoadedPack, Position, Profile, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { PackContext } from '../text';
+import { AnswersProvider, useSectionAnswers } from '../parts/answers';
+import { TalkProvider, useSectionTalk } from '../parts/conversation';
+import { usePreparedRecordings } from '../parts/Listening';
 import { PageView } from '../parts/pages';
+import { Logotype } from '../parts/Logotype';
+
+/** Ties short words such as "the" and "of" to the word after them, so that no line ends on one. */
+const kept = (title: string) => title.replace(/(?<!\p{L})(\p{L}{1,3}) /gu, '$1\u00a0');
 
 const later = (a: Position, b: Position): Position => (a.part > b.part || (a.part === b.part && a.page > b.page) ? a : b);
 
 export function SectionScreen({
   pack,
+  profile,
   section,
   start = { part: 0, page: 0 },
   onPosition,
@@ -16,6 +24,7 @@ export function SectionScreen({
   onHome,
 }: {
   pack: LoadedPack;
+  profile: Profile;
   section: Section;
   /** The furthest place the learner reached before. */
   start?: Position;
@@ -31,6 +40,9 @@ export function SectionScreen({
   const [at, setAt] = useState<Position>(safeStart);
   const [furthest, setFurthest] = useState<Position>(safeStart);
   const main = useRef<HTMLDivElement>(null);
+  const answers = useSectionAnswers(profile.id, pack.manifest.code, section);
+  const talk = useSectionTalk(profile.id, pack.manifest.code, section);
+  usePreparedRecordings(section, at.part, answers.speak);
 
   useEffect(() => {
     main.current?.scrollTo({ top: 0 });
@@ -50,10 +62,19 @@ export function SectionScreen({
   const page = part.pages[at.page]!;
   const lastPage = at.page === part.pages.length - 1;
   const lastPart = at.part === section.parts.length - 1;
+  const atEnd = lastPage && lastPart;
+  // A test not yet taken, or not passed, is taken before the section can be finished. One that cannot be graded yet does not hold the learner back.
+  const mustTake = atEnd && !answers.busy && (answers.taking || answers.saved.test?.passed === false);
 
   const forward = () => {
-    if (!lastPage) go({ part: at.part, page: at.page + 1 });
-    else if (!lastPart) go({ part: at.part + 1, page: 0 });
+    if (mustTake) {
+      answers.retakeTest();
+      go({ part: at.part, page: 0 });
+    } else if (!lastPage) {
+      go({ part: at.part, page: at.page + 1 });
+      // The last page of the test shows the result, so reaching it hands the test in.
+      if (lastPart && at.page + 1 === part.pages.length - 1 && answers.taking) void answers.submitTest();
+    } else if (!lastPart) go({ part: at.part + 1, page: 0 });
     else {
       // The contents are read afresh once the section is recorded as finished.
       void Promise.resolve(onPosition?.(at, true)).then(onContents);
@@ -75,41 +96,41 @@ export function SectionScreen({
     <PackContext.Provider value={pack}>
       <div className="theme section" style={paletteVars(pack.manifest.palette)}>
         <nav className="rail" aria-label="Section">
-          <button className="t-logotype" onClick={onHome}>
-            Jeronimo
+          <button className="mark" onClick={onHome}>
+            <Logotype />
           </button>
 
           <button className="t-rail rail-place" onClick={onContents}>
             {place ? (
               <>
-                {placeName(place)}:
-                <br />
-                {place.unitTitle}
+                {placeName(place)}
+                <span className="rail-unit">{kept(place.unitTitle)}</span>
               </>
             ) : (
               'Contents'
             )}
           </button>
           <p className="t-rail-title">{section.title}</p>
+          <div className="rail-rule" />
           {section.parts.map((p, index) => {
             // The part being read carries weight; parts already met are links; parts ahead are faint.
             if (index === at.part) {
               return (
                 <div key={p.kind} className="rail-item t-rail here" aria-current="step">
-                  {p.title}
+                  {kept(p.title)}
                 </div>
               );
             }
             if (index <= furthest.part) {
               return (
                 <button key={p.kind} className="rail-item t-rail" onClick={() => go({ part: index, page: 0 })}>
-                  {p.title}
+                  {kept(p.title)}
                 </button>
               );
             }
             return (
               <div key={p.kind} className="rail-item t-rail ahead">
-                {p.title}
+                {kept(p.title)}
               </div>
             );
           })}
@@ -122,14 +143,18 @@ export function SectionScreen({
 
         <div className="main" ref={main}>
           <div className="stage" key={`${at.part}-${at.page}`}>
-            <PageView page={page} pack={pack} section={section} />
+            <AnswersProvider value={answers}>
+              <TalkProvider value={talk}>
+                <PageView page={page} at={at.page} kind={part.kind} pack={pack} section={section} />
+              </TalkProvider>
+            </AnswersProvider>
           </div>
           <div className="footer">
             <button className="quiet" onClick={back}>
               Back
             </button>
-            <button className="action" onClick={forward}>
-              {lastPage && lastPart ? 'Finish' : 'Continue'}
+            <button className="action" onClick={forward} disabled={atEnd && answers.busy}>
+              {mustTake ? (answers.saved.test ? 'Take the test again' : 'Take the test') : atEnd ? 'Finish' : 'Continue'}
             </button>
           </div>
         </div>

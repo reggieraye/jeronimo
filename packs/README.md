@@ -6,6 +6,8 @@ Each folder here is one language. The app reads these files as they are; adding 
 | --- | --- |
 | `pack.json` | Name, script, status, colors, the tile painting, regional variants (eight at most), the outside dictionary address, and the course |
 | `items.json` | Every learnable item: its type, level, frequency rank, the section that introduces it, the items it depends on, and a card for each skill reviewed |
+| `voices.json` | The speakers: a name, a regional variant, where the accent is from, the voice used with each text-to-speech provider, and, for a speaker with a picture, the art record and where its eyes and mouth are, in percentages |
+| `grading.json` | Fifty answers graded by hand, used by `npm run check:grading` to test the grading of open answers. `verifiedBy` names the person who checked the grades |
 | `glosses.json` | The gloss shown when a word is hovered, keyed by the lowercase word |
 | `art/art.json` | One record per image: a two-line caption, maker, year, source address, and the basis for its public-domain status |
 | `sections/*.json` | One section each: eight parts in a fixed order. Each part is a list of pages, and each page a list of blocks that belong together |
@@ -30,6 +32,14 @@ Each folder here is one language. The app reads these files as they are; adding 
   }
 ]
 ```
+
+## Exercises
+
+A prompt may list `answers` that are known to be right. They are accepted at once, with no call to a language model, and any other answer is sent to be graded. An exercise marked `fixed` accepts the listed answers and no others, so it is checked without a connection. A prompt in a test may list `items`, which return to the learner's reviews when the answer is wrong.
+
+## Conversations
+
+A `speaking` block names its `persona`, tells the learner what to do in `scenario`, and tells the language model who the partner is and what happens in `brief`. Its `items` are the forms the conversation is built to call for. The grammar rules of the section are offered to the model when it corrects, so an error can be shown beside the rule it breaks.
 
 Run `npm test` after editing a pack. The tests report any file that breaks the format.
 

@@ -6,6 +6,9 @@ import { Contents } from './Contents';
 import { ReviewScreen } from './ReviewScreen';
 import { SectionScreen } from './SectionScreen';
 
+const REVIEW_ONLY = 'You are in review-only sessions, which add no new material.';
+const HOW_TO_CHANGE = 'To go on to new sections, change the study pattern in Settings.';
+
 type Stage =
   | { name: 'loading' }
   | { name: 'review'; session: ReviewSession }
@@ -46,13 +49,14 @@ export function Study({ pack, profile, onHome }: { pack: LoadedPack; profile: Pr
 
     case 'contents': {
       const { state } = stage;
-      const term = state.mode === 'term';
-      // In a review-only session no section is offered, though finished ones can still be reread.
+      // A review-only session offers no new section, though finished ones can still be reread. With no section
+      // finished there is nothing to review, so the language can still be begun.
+      const term = state.mode === 'term' && state.finished.length > 0;
       const next = term || state.sectionIndex === null ? null : pack.sections[state.sectionIndex]!;
       const note = term
         ? state.due > 0
-          ? 'You are in review-only sessions, which add no new material.'
-          : 'You are in review-only sessions, which add no new material. Nothing more is due for review today.'
+          ? `${REVIEW_ONLY} ${HOW_TO_CHANGE}`
+          : `${REVIEW_ONLY} Nothing more is due for review today. ${HOW_TO_CHANGE}`
         : pack.sections.length === 0
           ? (pack.manifest.note ?? 'This course has not been written yet.')
           : next === null
@@ -78,6 +82,7 @@ export function Study({ pack, profile, onHome }: { pack: LoadedPack; profile: Pr
         <SectionScreen
           key={section.id}
           pack={pack}
+          profile={profile}
           section={section}
           start={stage.position}
           onPosition={(position, finished) => bridge().saveProgress(profile.id, code, section.id, position, finished)}

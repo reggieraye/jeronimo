@@ -94,21 +94,48 @@ export interface TableData {
   rows: { label?: string; cells: string[] }[];
 }
 
+export interface ExercisePrompt {
+  prompt: string;
+  /** True when the prompt is in the language being learned, so that the answer is in English. */
+  target?: boolean;
+  /** Answers known to be right. They are accepted at once, with no call to a language model. */
+  answers?: string[];
+  /** Items that return to the learner's reviews when a test answer is wrong. */
+  items?: string[];
+}
+
 /** One element of a page. Text fields marked "prose" may cite a form of the language as *form* and mention a word as _word_. */
 export type Block =
   | { type: 'art'; art: string }
   | { type: 'rule'; heading: string; body: string[]; table?: TableData; examples?: { target: string; gloss: string }[] }
-  | { type: 'exercise'; instruction: string; prompts: { prompt: string; target?: boolean }[]; long?: boolean }
+  | {
+      type: 'exercise';
+      instruction: string;
+      prompts: ExercisePrompt[];
+      /** The answer is a short composition, graded against a rubric. */
+      long?: boolean;
+      /** Nothing but the listed answers is right, so the exercise is checked without a language model. */
+      fixed?: boolean;
+    }
   | { type: 'items'; entries: { headword: string; gloss: string; example: string; exampleGloss: string }[] }
   | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; paragraphs: string[]; translation?: string; source: string }
-  | { type: 'listening'; title: string; instruction: string }
-  | { type: 'speaking'; persona: string; accent: string; scenario: string }
+  /** `text` is read aloud whole. Each sentence of `dictation` is then read for the learner to write down. */
+  | { type: 'listening'; title: string; instruction: string; text: string[]; dictation: string[] }
   | {
-      type: 'debrief';
-      turns: { speaker: string; text: string; error?: { wrong: string; correction: string; tag: string } }[];
-      reviewItems: string[];
+      type: 'speaking';
+      /** The partner, by name, from the pack's voices. */
+      persona: string;
+      /** Tells the learner what to do. */
+      scenario: string;
+      /** Tells the language model who the partner is, where the two are, and what happens. In English. */
+      brief: string;
+      /** Items the conversation is built to call for. */
+      items: string[];
     }
-  | { type: 'fixlist'; heading: string; items: string[] };
+  /** The learner's latest conversation in this section, corrected. */
+  | { type: 'debrief' }
+  /** The end of the test, where the learner's own errors are listed. */
+  | { type: 'fixlist'; heading: string };
 
 /** One screen. Blocks that belong together share a page, which scrolls if it must. */
 export interface Page {
@@ -128,9 +155,11 @@ export interface Section {
   parts: Part[];
 }
 
-/** The two skills reviewed on screen. Spontaneous production is observed in conversation, from phase 4. */
+/** The two skills reviewed on screen. */
 export const SKILLS = ['recognition', 'production'] as const;
 export type Skill = (typeof SKILLS)[number];
+/** Spontaneous production is never asked for on a card. It is observed in conversation. */
+export type TrackedSkill = Skill | 'spontaneous';
 
 export const ITEM_TYPES = ['sound', 'script', 'word', 'chunk', 'construction'] as const;
 export type ItemType = (typeof ITEM_TYPES)[number];
@@ -157,8 +186,42 @@ export interface Item {
   cards: Partial<Record<Skill, ItemCard>>;
 }
 
+/** A persona who speaks the language, and the voice each text-to-speech provider uses for it. */
+export interface Voice {
+  name: string;
+  /** The regional variant it belongs to, as listed in the manifest. */
+  variant: string;
+  /** Where the accent is from, as shown to the learner. */
+  accent: string;
+  /** Language and region, for example es-MX. */
+  locale: string;
+  gender: 'female' | 'male';
+  /** By provider. Where a provider has none, its best-known voice for the locale is used. */
+  ids: Record<string, string>;
+  /** The picture shown while this persona speaks. */
+  figure?: Figure;
+}
+
+/** An ellipse on a figure: its center, its two radii, and its tilt in degrees. All but the tilt are percentages of the picture. */
+export interface Spot {
+  x: number;
+  y: number;
+  rx: number;
+  ry: number;
+  tilt?: number;
+}
+
+/** A bust cut square from a plate, and where its eyes and mouth are, so that it can blink and speak. */
+export interface Figure {
+  art: string;
+  /** Two, or one for a face in profile. */
+  eyes: Spot[];
+  mouth: Spot;
+}
+
 export interface LoadedPack {
   manifest: PackManifest;
+  voices: Voice[];
   items: Item[];
   art: ArtRecord[];
   glosses: Record<string, GlossEntry>;
@@ -245,8 +308,133 @@ export type KeyStatus = Record<Service, string | null>;
 export interface KeyChoice {
   provider: string;
   key: string;
+  /** Azure keys belong to one region. */
+  region?: string;
 }
 export type KeyEntry = Partial<Record<Service, KeyChoice>>;
+/** What came of trying a key with its provider. */
+export interface KeyTrial {
+  /** True when the provider turned the key away, so it is not worth storing. */
+  refused: boolean;
+  /** What went wrong, in words for the learner. Missing when the key was accepted. */
+  problem?: string;
+}
+
+export const ERROR_KINDS = ['meaning', 'grammar', 'word choice', 'spelling', 'accent', 'punctuation'] as const;
+export type ErrorKind = (typeof ERROR_KINDS)[number];
+
+/** One error in an answer. */
+export interface AnswerError {
+  kind: ErrorKind;
+  wrong: string;
+  correction: string;
+  explanation: string;
+}
+
+/** An answer as the learner gave it, with its grade once it has one. */
+export interface Attempt {
+  id: number;
+  /** Where in the section it belongs. See shared/places.ts. */
+  place: string;
+  answer: string;
+  /** From 0 to 1, or null while it waits to be graded. */
+  grade: number | null;
+  /** The whole answer put right, or null where nothing needed it. */
+  corrected: string | null;
+  errors: AnswerError[];
+  disputed: boolean;
+}
+
+/** The learner's answers in one section, the latest for each place. */
+export interface SectionAnswers {
+  attempts: Attempt[];
+  /** Null until the test has been taken. */
+  test: TestResult | null;
+  /** Why some answers are still waiting to be graded, in words for the learner. */
+  problem?: string;
+}
+
+export interface TestResult {
+  /** From 0 to 1, or null while an answer waits to be graded. */
+  score: number | null;
+  passed: boolean | null;
+}
+
+export const CONVERSATION_ERROR_KINDS = ['grammar', 'word choice', 'register', 'pronunciation'] as const;
+export type ConversationErrorKind = (typeof CONVERSATION_ERROR_KINDS)[number];
+
+export interface ConversationError {
+  kind: ConversationErrorKind;
+  /** The words at fault, as they stand in the turn. */
+  wrong: string;
+  /** The whole sentence put right, or for pronunciation the word itself. */
+  correction: string;
+  explanation: string;
+  /** The heading of the grammar rule in this section that it breaks, or null. */
+  rule: string | null;
+}
+
+export interface ConversationTurn {
+  speaker: 'learner' | 'partner';
+  text: string;
+  /** Address of the recording, or null for a turn with none. */
+  url: string | null;
+  /** From 0 to 100, or null where it was not scored. */
+  pronunciation: number | null;
+  errors: ConversationError[];
+}
+
+/** open: still going on. waiting: ended, with its feedback still to be made. ready: corrected. */
+export type ConversationState = 'open' | 'waiting' | 'ready';
+
+export interface Conversation {
+  id: number;
+  persona: string;
+  state: ConversationState;
+  turns: ConversationTurn[];
+  /** The section's items used correctly and without prompting, by the name the learner knows them by. */
+  used: string[];
+  /** Items the conversation called for that were not used. */
+  unused: string[];
+  /** Sentences added to the reviews, put right. */
+  reviews: string[];
+  /** In US dollars. */
+  cost: number;
+  /** Why the feedback is still to be made, in words for the learner. */
+  problem?: string;
+}
+
+/** What the partner said. */
+export interface PartnerTurn {
+  conversation: number;
+  text: string;
+  /** Null when the words could not be spoken. */
+  url: string | null;
+  /** What was understood of the learner's turn. */
+  heard?: string;
+}
+
+export interface SpokenAttempt {
+  score: number;
+  /** Words that were mispronounced or left out. */
+  weak: string[];
+}
+
+/** Anything that depends on an outside service: the result, or the reason there is none. */
+export type Outcome<T> = { ok: T } | { problem: string };
+
+/** One language's scores, shown only on the Scores page. */
+export interface LanguageScores {
+  code: string;
+  /** From 0 to 1, or null until enough sections have been tested. */
+  course: number | null;
+  units: { level: string; number: number; title: string; score: number }[];
+  /** One entry for each conversation, oldest first, from 0 to 100. */
+  pronunciation: { at: string; score: number }[];
+}
+
+/** A passage read aloud, or the reason it could not be. */
+export type Spoken = { url: string; speaker: string; accent: string } | { problem: string };
 
 /** What the preload bridge exposes to the interface. */
 export interface Bridge {
@@ -273,5 +461,31 @@ export interface Bridge {
   restoreData(): Promise<Profile | null>;
   keyStatus(id: number): Promise<KeyStatus>;
   saveKeys(id: number, keys: KeyEntry): Promise<KeyStatus>;
+  /** Asks the provider whether it accepts a key. Nothing is stored. */
+  tryKey(service: Service, choice: KeyChoice): Promise<KeyTrial>;
+  /** Scores by language, leaving out languages that have none. */
+  scores(id: number): Promise<LanguageScores[]>;
+  /** Dollars spent this calendar month. */
+  spending(id: number): Promise<number>;
+  /** Reads a passage aloud. Audio is made once and kept. `turn` picks among the speakers. */
+  speak(id: number, code: string, text: string, turn: number): Promise<Spoken>;
+  answers(id: number, code: string, sectionId: string): Promise<SectionAnswers>;
+  /** Keeps the answers given, by place, and grades them. */
+  submitAnswers(id: number, code: string, sectionId: string, answers: Record<string, string>): Promise<SectionAnswers>;
+  /** Grades any answers in the section that are still waiting. */
+  gradeWaiting(id: number, code: string, sectionId: string): Promise<SectionAnswers>;
+  /** The latest conversation in a section, or null. */
+  conversation(id: number, code: string, sectionId: string): Promise<Conversation | null>;
+  startConversation(id: number, code: string, sectionId: string): Promise<Outcome<PartnerTurn>>;
+  /** Sends what the learner said, as wav at 16 kHz, and resolves to the partner's reply. */
+  say(id: number, conversation: number, audio: Uint8Array): Promise<Outcome<PartnerTurn>>;
+  /** Ends a conversation and corrects it. Asking again tries again if the feedback could not be made. */
+  endConversation(id: number, conversation: number): Promise<Conversation>;
+  /** Scores one sentence said aloud. */
+  trySentence(id: number, code: string, sentence: string, audio: Uint8Array): Promise<Outcome<SpokenAttempt>>;
+  /** Asks the system for the microphone if need be. Resolves to false if it was refused. */
+  microphone(): Promise<boolean>;
+  /** Sets a grade aside. The answer no longer counts toward the score. */
+  disputeGrade(id: number, code: string, sectionId: string, attemptId: number): Promise<SectionAnswers>;
   openExternal(url: string): Promise<void>;
 }

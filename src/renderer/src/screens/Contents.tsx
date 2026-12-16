@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { outline } from '../../../shared/course';
 import type { LoadedPack } from '../../../shared/types';
 import { paletteVars } from '../theme';
+import { Logotype } from '../parts/Logotype';
 
 /** The mark on a section or unit that is behind the learner. */
 function Check({ label }: { label: string }) {
@@ -51,8 +52,8 @@ export function Contents({
     <div className="theme" style={paletteVars(pack.manifest.palette)}>
       <div className="page">
         <div className="page-top">
-          <button className="t-logotype" onClick={onHome}>
-            Jeronimo
+          <button className="mark" onClick={onHome}>
+            <Logotype />
           </button>
         </div>
         <div className="page-center" style={{ justifyContent: 'flex-start', paddingTop: 24 }}>
