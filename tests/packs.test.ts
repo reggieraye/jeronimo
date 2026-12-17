@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadPacks, resolvePackFile } from '../src/main/packs';
 import { locate, outline, placeName } from '../src/shared/course';
@@ -51,7 +51,7 @@ describe('language packs', () => {
     expect(levels.map((l) => l.level)).toEqual(['A1']);
     expect(levels[0]!.units.map((u) => u.number)).toEqual([1, 2, 3, 4, 5]);
     // A written section is listed under the title in its own file; one still to be written has no id.
-    expect(levels[0]!.units[1]!.sections[0]).toEqual({ title: german.sections[0]!.title, id: german.sections[0]!.id });
+    expect(levels[0]!.units[1]!.sections[0]).toEqual({ title: german.sections[0]!.title, id: german.sections[0]!.id, draft: false });
     expect(levels[0]!.units[0]!.sections.every((s) => s.id === null)).toBe(true);
     const place = locate(german, german.sections[0]!.id)!;
     expect(placeName(place)).toBe('Level A1, Unit 2');
@@ -85,6 +85,17 @@ describe('language packs', () => {
     expect(resolvePackFile(root, 'de/pack.json')).not.toBeNull();
     expect(resolvePackFile(root, '../package.json')).toBeNull();
     expect(resolvePackFile(root, 'de/../../package.json')).toBeNull();
+  });
+});
+
+describe('space', () => {
+  it('separates things only by the named distances', () => {
+    const css = readFileSync(join(__dirname, '..', 'src/renderer/src/styles.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    const loose = [...css.matchAll(/^\s*((?:margin|padding|(?:row-|column-)?gap)[a-z-]*):\s*([^;]+);/gm)]
+      .filter(([, , value]) => !/^(0|auto|\s|var\(--(space-[a-z]+|line)\)|calc\([^;]*var\(--(space-[a-z]+|line)\)[^;]*\))+$/.test(value!))
+      .map(([, name, value]) => `${name}: ${value}`);
+    // A tick is centered on its place by half its own width.
+    expect(loose).toEqual(['margin-left: -1px']);
   });
 });
 

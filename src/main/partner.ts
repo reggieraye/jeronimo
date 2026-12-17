@@ -17,6 +17,8 @@ export interface Setting {
   items: Item[];
   /** True in a placement test, where the aim is to hear how much the learner can do. */
   interview?: boolean;
+  /** The language in which errors are explained. English if it is not given. */
+  explainIn?: string;
 }
 
 export interface Said {
@@ -141,7 +143,7 @@ export interface Correction {
 
 export const GAP = '___';
 
-const correction = (rules: string[], items: Item[]) => ({
+const correction = (rules: string[], items: Item[], explainIn: string) => ({
   type: 'object',
   additionalProperties: false,
   required: ['errors', 'used'],
@@ -157,7 +159,7 @@ const correction = (rules: string[], items: Item[]) => ({
           kind: { type: 'string', enum: CONVERSATION_ERROR_KINDS.filter((k) => k !== 'pronunciation') },
           wrong: { type: 'string', description: 'The fewest words that hold the error, copied exactly from the turn.' },
           correction: { type: 'string', description: 'The sentence that holds the error, put right and otherwise unchanged.' },
-          explanation: { type: 'string', description: 'One plain sentence in American English that states the rule. Put asterisks around any form cited from the language, like *der*.' },
+          explanation: { type: 'string', description: `One plain sentence in ${explainIn === 'English' ? 'American English' : explainIn} that states the rule. Put asterisks around any form cited from the language, like *der*.` },
           rule: { type: 'string', enum: ['', ...rules], description: 'The rule of this section that it breaks, or empty.' },
           gap: { type: 'string', description: `The corrected sentence, with ${GAP} in place of the word or words that were wrong. Shorten a long sentence to the clause that matters.` },
           answer: { type: 'string', description: `Exactly what stands in place of ${GAP}.` },
@@ -173,7 +175,7 @@ const correction = (rules: string[], items: Item[]) => ({
   },
 });
 
-function correctionInstructions({ language, level, accent, items }: Setting): string {
+function correctionInstructions({ language, level, accent, items, explainIn = 'English' }: Setting): string {
   return `You correct a spoken conversation in ${language} between a learner at level ${level}, an adult speaker of English, and a partner from ${accent}. List the learner's errors.
 
 The transcript was made by speech recognition. Judge what was said, not how it was written down:
@@ -190,7 +192,7 @@ What is not an error:
 - The usage of any country where ${language} is spoken.
 - Something correct that could be said better. If you are not sure that it is wrong, leave it out.
 
-List each error once. If the learner makes the same error several times, list the first. Use the Oxford comma in your explanations.
+List each error once. If the learner makes the same error several times, list the first. ${explainIn === 'English' ? 'Use the Oxford comma in your explanations.' : `Write your explanations in ${explainIn}, in short plain sentences that a learner at level ${level} can read.`}
 
 ${items.length > 0 ? `Forms the conversation was built to call for:\n${itemList(items)}` : 'The conversation was built to call for no forms in particular, so the list of forms used is empty.'}
 
@@ -206,7 +208,7 @@ export async function correct(model: LanguageModel, setting: Setting, said: Said
     null,
     1,
   );
-  const { value, use } = await model.ask({ system: correctionInstructions(setting), user, schema: correction(rules, setting.items) });
+  const { value, use } = await model.ask({ system: correctionInstructions(setting), user, schema: correction(rules, setting.items, setting.explainIn ?? 'English') });
   const { errors, used } = (value ?? {}) as { errors?: unknown; used?: unknown };
   if (!Array.isArray(errors) || !Array.isArray(used)) {
     throw new ServiceError('failed', 'The feedback that came back could not be read.', use);

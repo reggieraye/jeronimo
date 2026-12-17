@@ -1,4 +1,5 @@
-import { placeAfter, placeAt, standing, startOf, type Standing } from '../shared/course';
+import { locate, placeAfter, placeAt, standing, startOf, type Standing } from '../shared/course';
+import { instructionIn } from '../shared/coursetext';
 import type { LevelName } from '../shared/levels';
 import { matches } from '../shared/answers';
 import type { Item, LoadedPack, Position, ReviewCard, ReviewResult, ReviewSession, Section, Skill, StudyState, TrackedSkill } from '../shared/types';
@@ -10,10 +11,6 @@ import type { ItemStateRow, Store } from './store';
 // state of its own; everything is in the store and the language packs. Every
 // method takes the current time, so tests can run months of study in a moment.
 
-/** A maintenance session is ten minutes, reviews only. */
-export const MAINTENANCE_MINUTES = 10;
-/** About 75 reviews fit in ten minutes at eight seconds each. */
-export const MAINTENANCE_REVIEWS = 75;
 /** How long one review takes, for telling the learner how long today's will be. */
 const SECONDS_A_REVIEW = 8;
 /** In a full session a quarter of the time goes to reviews: 15 minutes of 60. */
@@ -117,17 +114,19 @@ export class Engine {
 
   /** Everything the learner reviews: the pack's items, and those made from their own errors. */
   private items(profileId: number, code: string): Item[] {
+    const pack = this.pack(code);
+    const here = this.standing(profileId, code)?.level ?? 'A1';
     const own = this.store.personalItems(profileId, code).map(
       (row): Item => ({
         id: row.item_id,
         type: 'construction',
-        level: 'A1',
+        level: locate(pack, row.section_id ?? '')?.level ?? here,
         rank: PERSONAL_RANK,
         section: row.section_id ?? '',
         cards: { production: { instruction: row.instruction, prompt: row.prompt, answers: [row.answer] } },
       }),
     );
-    return [...this.pack(code).items, ...own];
+    return [...pack.items, ...own];
   }
 
   /**
@@ -159,8 +158,8 @@ export class Engine {
 
   /**
    * The reviews for one session. A full session takes everything due, the
-   * items closest to being forgotten first. A maintenance session takes at most
-   * 75, ordered by how frequent the item is and how close it is to being lost.
+   * items closest to being forgotten first. A review session takes as
+   * many as fit in it, ordered by how frequent the item is and how close it is to being lost.
    */
   reviewSession(profileId: number, code: string, now: Date): ReviewSession {
     const profile = this.store.profile(profileId);
@@ -169,8 +168,8 @@ export class Engine {
     let minutes: number;
     if (profile.studyMode === 'term') {
       const priority = (d: Due) => (1 - d.retrievability) / Math.log2(d.item.rank + 2);
-      chosen = due.sort((a, b) => priority(b) - priority(a)).slice(0, MAINTENANCE_REVIEWS);
-      minutes = MAINTENANCE_MINUTES;
+      chosen = due.sort((a, b) => priority(b) - priority(a)).slice(0, Math.floor((profile.reviewMinutes * 60) / SECONDS_A_REVIEW));
+      minutes = profile.reviewMinutes;
     } else {
       chosen = due.sort((a, b) => a.retrievability - b.retrievability || a.item.rank - b.item.rank);
       minutes = fullReviewMinutes(profile.dailyMinutes);
@@ -180,7 +179,8 @@ export class Engine {
     const second = chosen.filter((d) => !first.includes(d));
     const cards: ReviewCard[] = [...first, ...second].map((d) => {
       const card = d.item.cards[d.skill]!;
-      return { itemId: d.item.id, skill: d.skill, instruction: card.instruction, prompt: card.prompt, promptIsTarget: Boolean(card.promptIsTarget) };
+      const instruction = instructionIn(this.pack(code).phrases, card.instruction, d.item.level, profile.courseText);
+      return { itemId: d.item.id, skill: d.skill, instruction, prompt: card.prompt, promptIsTarget: Boolean(card.promptIsTarget) };
     });
     return { cards, minutes };
   }
@@ -281,11 +281,11 @@ export class Engine {
     const rows = this.store.sectionProgress(profileId, code);
     const at = this.standing(profileId, code);
     const row = rows.find((r) => r.section_id === at?.next);
-    const { studyMode, dailyMinutes } = this.store.profile(profileId);
+    const { studyMode, dailyMinutes, reviewMinutes } = this.store.profile(profileId);
     // Someone who has just spent twenty minutes on a test goes straight on to the course.
     const testedToday = this.store.placements(profileId, code).some((t) => t.finished_at && new Date(t.finished_at).toDateString() === now.toDateString());
     const due = testedToday ? 0 : this.due(profileId, code, now).length;
-    const longest = studyMode === 'term' ? MAINTENANCE_MINUTES : fullReviewMinutes(dailyMinutes);
+    const longest = studyMode === 'term' ? reviewMinutes : fullReviewMinutes(dailyMinutes);
     return {
       mode: studyMode,
       due,

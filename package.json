@@ -15,7 +15,8 @@
     "check:conversation": "electron-vite build && electron . --check=conversation",
     "check:voices": "electron-vite build && electron . --check=voices",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "simulate": "vitest run tests/engine.test.ts -t \"sixty days\" --silent=false --reporter=verbose"
+    "simulate": "vitest run tests/engine.test.ts -t \"sixty days\" --silent=false --reporter=verbose",
+    "dist:trial": "electron-vite build && electron-builder --mac --publish never"
   },
   "dependencies": {
     "@fontsource-variable/source-serif-4": "^5.3.2",
@@ -30,6 +31,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.3",

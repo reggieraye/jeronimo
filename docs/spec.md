@@ -203,7 +203,7 @@ A section is the unit of the course: one grammar topic, about 40 new items, two 
 3. New items. Each is met in a sentence and enters the review queue.
 4. Reading. One graded text, then one short authentic passage with marginal glosses, which can be set to learn by heart.
 5. Listening. The audio of a reading, followed by dictation.
-6. Speaking. A conversation scenario built to force the section's items, then a retelling of the same content in 4, 3, and 2 minutes.
+6. Speaking. A conversation scenario built to force the section's items, then a retelling of the same story twice, in 3 minutes and in 1. The retelling is recorded for the learner to hear, and is not corrected, sent, or kept.
 7. Debrief. The transcript with errors tagged; every error becomes a review item.
 8. Test. Translation both ways, dictation, a short composition, and spoken answers, graded against a rubric. The pass mark is 85%, and failed items return to the queue.
 
@@ -225,13 +225,13 @@ Reviews open every session. Minutes for a 60-minute day:
 | Grammar and new items | 20 | 8 |
 | Reading and listening | 12 | 17 |
 | Conversation and debrief | 8 | 15 |
-| Fluency retelling | 5 | 10 |
+| Fluency retelling | 4 | 4 |
 
 The intensity setting scales every part in proportion; reviews are capped by what is due.
 
 ### Maintenance review
 
-Maintenance review is 10 minutes, 3 days a week, reviews only, ordered by how frequent the item is and how close it is to being lost. A session fits about 75 reviews at 8 seconds each, so 225 a week.
+A full session is from 20 to 120 minutes, 60 by default, and a review session is from 5 to 20, 10 by default. Each keeps its own length. Maintenance review is 10 minutes, 3 days a week, reviews only, ordered by how frequent the item is and how close it is to being lost. A session fits about 75 reviews at 8 seconds each, so 225 a week.
 
 ```latex
 N \approx \frac{R \, \bar{t}}{7}
@@ -299,7 +299,8 @@ Four things move the place.
 | --- | --- |
 | The placement test is taken | The first section of the level where the learner begins |
 | The learner is new to the language | The first section of A1 |
-| The learner presses "Begin here" in a section | That section, whether it is earlier or later |
+| A learner with no place yet goes on from the first page of a section | That section |
+| The learner presses "Move my place here" in a section | That section, whether it is earlier or later |
 | The learner passes the test of the section at the place | The next section |
 
 Moving the place earlier removes the checks after it. It deletes nothing. Answers, scores, conversations, and reviews are all kept.
@@ -581,7 +582,7 @@ Nine milestones, each ending in something Reggie can open and judge. The look co
 | 2. Engine | Data model, scheduler, review session, maintenance review, export, backup | A simulated 60 days of reviews produces the expected intervals, and an export restores into a fresh install |
 | 3. Services | The four service interfaces, key entry, spend meter, cached audio, grading of open answers | Model grades agree with hand grades on at least 45 of 50 answers per language, and the accent voices pass by ear |
 | 4. Conversation | Push-to-talk conversation, persona and animated character, debrief, errors marked on the finished part | A 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost |
-| 5. Placement | The placement test for Spanish and German, with its feedback; the two other ways in; the learner's place, with "Begin here" in every written section; a line for the test in Settings | Reggie has taken both tests and agrees with where each one puts him, and has moved his place back and forth with nothing lost |
+| 5. Placement | The placement test for Spanish and German, with its feedback; the two other ways in; the learner's place, with "Move my place here" in every written section; a line for the test in Settings | Reggie has taken both tests and agrees with where each one puts him, and has moved his place back and forth with nothing lost |
 | 6. A start at every level | One complete unit at each of the five levels, in Spanish and German, with artwork | Reggie has finished a section at the level where he was placed in each language |
 | 7. Release | Installers, a read-me, a guide to writing language packs, the first Russian sections, stubs, and placement tests for the other seven languages | A second person installs it, adds keys, and reaches the landing page unaided |
 | 8. The whole courses | The remaining units of Spanish and German, a level at a time | Each level is approved as it is finished |

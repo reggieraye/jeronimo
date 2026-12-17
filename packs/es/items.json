@@ -1,5 +1,1147 @@
 [
   {
+    "id": "es.word.exigir",
+    "type": "word",
+    "level": "B2",
+    "rank": 2600,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "exigir",
+        "promptIsTarget": true,
+        "answers": [
+          "to demand",
+          "to require"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to demand (They demanded that their money be returned.)",
+        "answers": [
+          "exigir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.rogar",
+    "type": "word",
+    "level": "B2",
+    "rank": 2900,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rogar",
+        "promptIsTarget": true,
+        "answers": [
+          "to beg",
+          "to plead"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to beg (He begged us not to say anything.)",
+        "answers": [
+          "rogar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.insistir-en",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 1700,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "insistir en",
+        "promptIsTarget": true,
+        "answers": [
+          "to insist on",
+          "to insist"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to insist on (She insisted that I stay for dinner.)",
+        "answers": [
+          "insistir en"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.aconsejar",
+    "type": "word",
+    "level": "B2",
+    "rank": 2400,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aconsejar",
+        "promptIsTarget": true,
+        "answers": [
+          "to advise",
+          "to counsel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to advise (He advised me to bring a sweater.)",
+        "answers": [
+          "aconsejar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.sugerir",
+    "type": "word",
+    "level": "B2",
+    "rank": 1500,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sugerir",
+        "promptIsTarget": true,
+        "answers": [
+          "to suggest",
+          "to propose"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to suggest (She suggested that we leave early.)",
+        "answers": [
+          "sugerir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.prohibir",
+    "type": "word",
+    "level": "B2",
+    "rank": 2200,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prohibir",
+        "promptIsTarget": true,
+        "answers": [
+          "to forbid",
+          "to prohibit",
+          "to ban"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to forbid (They forbade the lighting of campfires.)",
+        "answers": [
+          "prohibir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.impedir",
+    "type": "word",
+    "level": "B2",
+    "rank": 1600,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "impedir",
+        "promptIsTarget": true,
+        "answers": [
+          "to prevent",
+          "to stop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to prevent (The fog prevented us from seeing the valley.)",
+        "answers": [
+          "impedir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.dejar-que",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 600,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dejar que",
+        "promptIsTarget": true,
+        "answers": [
+          "to let",
+          "to allow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to let (My parents did not let me go out alone.)",
+        "answers": [
+          "dejar que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.animar-a",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 2500,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "animar a",
+        "promptIsTarget": true,
+        "answers": [
+          "to encourage",
+          "to encourage to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to encourage (My grandmother encouraged me to study.)",
+        "answers": [
+          "animar a"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.convencer-de",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 1400,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "convencer de",
+        "promptIsTarget": true,
+        "answers": [
+          "to convince",
+          "to convince of",
+          "to persuade",
+          "to talk into"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to convince (I convinced him to come with us.)",
+        "answers": [
+          "convencer de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.oponerse-a",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 2300,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oponerse a",
+        "promptIsTarget": true,
+        "answers": [
+          "to oppose",
+          "to be against",
+          "to be opposed to",
+          "to object to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to oppose (The town opposed the cutting of the trees.)",
+        "answers": [
+          "oponerse a"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.hacer-caso",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 2000,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hacer caso",
+        "promptIsTarget": true,
+        "answers": [
+          "to pay attention",
+          "to pay attention to",
+          "to listen",
+          "to listen to",
+          "to obey",
+          "to heed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to pay attention (I asked him to lower his voice, but he did not pay attention to me.)",
+        "answers": [
+          "hacer caso"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.temer",
+    "type": "word",
+    "level": "B2",
+    "rank": 1800,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "temer",
+        "promptIsTarget": true,
+        "answers": [
+          "to fear",
+          "to be afraid",
+          "to be afraid of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to fear (They feared that the snowfall would kill the butterflies.)",
+        "answers": [
+          "temer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.esperar-a-que",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 1300,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "esperar a que",
+        "promptIsTarget": true,
+        "answers": [
+          "to wait for",
+          "to wait until"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to wait for (We waited for the sun to come out.)",
+        "answers": [
+          "esperar a que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.alegrarse-de",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 1900,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "alegrarse de",
+        "promptIsTarget": true,
+        "answers": [
+          "to be glad",
+          "to be glad about",
+          "to be happy about"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to be glad (I was glad that you called.)",
+        "answers": [
+          "alegrarse de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.extranarle",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 2700,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me extraña",
+        "promptIsTarget": true,
+        "answers": [
+          "I find it strange",
+          "it surprises me"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I find it strange (I found it strange that there was nobody there.)",
+        "answers": [
+          "me extraña"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.molestarle",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 1500,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me molesta",
+        "promptIsTarget": true,
+        "answers": [
+          "it bothers me",
+          "it annoys me"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "it bothers me (It bothered her that we made noise.)",
+        "answers": [
+          "me molesta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.lamentar",
+    "type": "word",
+    "level": "B2",
+    "rank": 2300,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lamentar",
+        "promptIsTarget": true,
+        "answers": [
+          "to regret",
+          "to be sorry"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to regret (He was sorry that we could not stay.)",
+        "answers": [
+          "lamentar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.lastima",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 2800,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "es una lástima",
+        "promptIsTarget": true,
+        "answers": [
+          "it is a pity",
+          "it's a pity",
+          "it is a shame",
+          "it's a shame"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "it is a pity (It was a pity that it was raining.)",
+        "answers": [
+          "es una lástima"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.hacer-falta-que",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 1500,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hace falta que",
+        "promptIsTarget": true,
+        "answers": [
+          "it is necessary",
+          "it is necessary that",
+          "it's necessary"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "it is necessary (It was necessary for someone to guide them.)",
+        "answers": [
+          "hace falta que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.cumbre",
+    "type": "word",
+    "level": "B2",
+    "rank": 3600,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la cumbre",
+        "promptIsTarget": true,
+        "answers": [
+          "summit",
+          "peak",
+          "top"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "summit (We reached the summit before noon.)",
+        "answers": [
+          "la cumbre, las cumbres",
+          "la cumbre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.ladera",
+    "type": "word",
+    "level": "B2",
+    "rank": 5200,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la ladera",
+        "promptIsTarget": true,
+        "answers": [
+          "hillside",
+          "slope",
+          "mountainside"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "hillside (The houses are on the hillside.)",
+        "answers": [
+          "la ladera, las laderas",
+          "la ladera"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.sendero",
+    "type": "word",
+    "level": "B2",
+    "rank": 4100,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el sendero",
+        "promptIsTarget": true,
+        "answers": [
+          "trail",
+          "path",
+          "footpath"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "trail (Do not leave the trail.)",
+        "answers": [
+          "el sendero, los senderos",
+          "el sendero"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.oyamel",
+    "type": "word",
+    "level": "B2",
+    "rank": 14000,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el oyamel",
+        "promptIsTarget": true,
+        "answers": [
+          "sacred fir",
+          "fir",
+          "fir tree",
+          "oyamel fir"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "sacred fir (The sacred fir grows in cold areas.)",
+        "answers": [
+          "el oyamel, los oyameles",
+          "el oyamel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.tronco",
+    "type": "word",
+    "level": "B2",
+    "rank": 3900,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el tronco",
+        "promptIsTarget": true,
+        "answers": [
+          "trunk",
+          "tree trunk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "trunk (She sat against the trunk of a tree.)",
+        "answers": [
+          "el tronco, los troncos",
+          "el tronco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.rama",
+    "type": "word",
+    "level": "B2",
+    "rank": 2900,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la rama",
+        "promptIsTarget": true,
+        "answers": [
+          "branch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "branch (A branch broke under the weight of the snow.)",
+        "answers": [
+          "la rama, las ramas",
+          "la rama"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.corteza",
+    "type": "word",
+    "level": "B2",
+    "rank": 5600,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la corteza",
+        "promptIsTarget": true,
+        "answers": [
+          "bark"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "bark (The bark protects the tree.)",
+        "answers": [
+          "la corteza, las cortezas",
+          "la corteza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.niebla",
+    "type": "word",
+    "level": "B2",
+    "rank": 3800,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la niebla",
+        "promptIsTarget": true,
+        "answers": [
+          "fog",
+          "mist"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "fog (There was so much fog that we lost the way.)",
+        "answers": [
+          "la niebla, las nieblas",
+          "la niebla"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.lena",
+    "type": "word",
+    "level": "B2",
+    "rank": 5800,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la leña",
+        "promptIsTarget": true,
+        "answers": [
+          "firewood"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "firewood (They used to go down to the village to sell firewood.)",
+        "answers": [
+          "la leña"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.talar",
+    "type": "word",
+    "level": "B2",
+    "rank": 7200,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "talar",
+        "promptIsTarget": true,
+        "answers": [
+          "to cut down",
+          "to fell",
+          "to cut down trees",
+          "to fell trees"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to cut down (They cut down half of the forest.)",
+        "answers": [
+          "talar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.ala",
+    "type": "word",
+    "level": "B2",
+    "rank": 2200,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el ala",
+        "promptIsTarget": true,
+        "answers": [
+          "wing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "wing (It had a broken wing.)",
+        "answers": [
+          "el ala, las alas",
+          "el ala"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.oruga",
+    "type": "word",
+    "level": "B2",
+    "rank": 8900,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la oruga",
+        "promptIsTarget": true,
+        "answers": [
+          "caterpillar"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "caterpillar (The caterpillar eats leaves for two weeks.)",
+        "answers": [
+          "la oruga, las orugas",
+          "la oruga"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.posarse",
+    "type": "word",
+    "level": "B2",
+    "rank": 6100,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "posarse",
+        "promptIsTarget": true,
+        "answers": [
+          "to land",
+          "to settle",
+          "to perch",
+          "to alight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to land (A butterfly landed on my hand.)",
+        "answers": [
+          "posarse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.aletear",
+    "type": "word",
+    "level": "B2",
+    "rank": 11000,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aletear",
+        "promptIsTarget": true,
+        "answers": [
+          "to flutter",
+          "to flap",
+          "to flap its wings"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to flutter (When they are cold, they flutter without flying.)",
+        "answers": [
+          "aletear"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.enjambre",
+    "type": "word",
+    "level": "B2",
+    "rank": 8200,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el enjambre",
+        "promptIsTarget": true,
+        "answers": [
+          "swarm"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "swarm (A swarm of bees crossed the garden.)",
+        "answers": [
+          "el enjambre, los enjambres",
+          "el enjambre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.levantar-vuelo",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 7600,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "levantar el vuelo",
+        "promptIsTarget": true,
+        "answers": [
+          "to take flight",
+          "to take off",
+          "to take wing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to take flight (The birds took flight when they heard us.)",
+        "answers": [
+          "levantar el vuelo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.invernar",
+    "type": "word",
+    "level": "B2",
+    "rank": 13000,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "invernar",
+        "promptIsTarget": true,
+        "answers": [
+          "to winter",
+          "to spend the winter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to winter (Monarchs spend the winter in Mexico.)",
+        "answers": [
+          "invernar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.helada",
+    "type": "word",
+    "level": "B2",
+    "rank": 6800,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la helada",
+        "promptIsTarget": true,
+        "answers": [
+          "frost"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "frost (The frost burned the flowers.)",
+        "answers": [
+          "la helada, las heladas",
+          "la helada"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.brotar",
+    "type": "word",
+    "level": "B2",
+    "rank": 5900,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "brotar",
+        "promptIsTarget": true,
+        "answers": [
+          "to sprout",
+          "to bud"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to sprout (The first leaves sprout in March.)",
+        "answers": [
+          "brotar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.emprender",
+    "type": "word",
+    "level": "B2",
+    "rank": 3100,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "emprender",
+        "promptIsTarget": true,
+        "answers": [
+          "to undertake",
+          "to set out on",
+          "to embark on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to undertake (In spring they set out on the return north.)",
+        "answers": [
+          "emprender"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.a-principios-de",
+    "type": "chunk",
+    "level": "B2",
+    "rank": 2100,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "a principios de",
+        "promptIsTarget": true,
+        "answers": [
+          "at the beginning of",
+          "early in"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "at the beginning of (They arrive at the beginning of November.)",
+        "answers": [
+          "a principios de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.imperfect-subjunctive-regular",
+    "type": "construction",
+    "level": "B2",
+    "rank": 300,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Quería que tú me ___ (llamar).",
+        "answers": [
+          "llamaras",
+          "llamases"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.imperfect-subjunctive-irregular",
+    "type": "construction",
+    "level": "B2",
+    "rank": 301,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Me pidió que yo le ___ (decir) la verdad.",
+        "answers": [
+          "dijera",
+          "dijese"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.imperfect-subjunctive-ser-ir",
+    "type": "construction",
+    "level": "B2",
+    "rank": 302,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "No creía que ustedes ___ (ser) hermanos.",
+        "answers": [
+          "fueran",
+          "fuesen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.subjunctive-after-past",
+    "type": "construction",
+    "level": "B2",
+    "rank": 303,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "production": {
+        "instruction": "Put the sentence into the past.",
+        "prompt": "Espero que vengas. Esperaba que ___.",
+        "answers": [
+          "vinieras",
+          "Esperaba que vinieras.",
+          "vinieses"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.infinitive-same-subject",
+    "type": "construction",
+    "level": "B2",
+    "rank": 304,
+    "section": "imperfect-subjunctive",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Yo quería ___ (ir) sola, pero mi madre quería que mi hermano me ___ (acompañar).",
+        "answers": [
+          "ir, acompañara",
+          "ir, acompañase"
+        ]
+      }
+    }
+  },
+  {
     "id": "es.chunk.prestarselo",
     "type": "chunk",
     "level": "C1",
@@ -350,6 +1492,1711 @@
         "prompt": "A Diego ya ___ lo di. (I already gave it to Diego.)",
         "answers": [
           "se"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.contar",
+    "type": "word",
+    "level": "A2",
+    "rank": 400,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "contar",
+        "promptIsTarget": true,
+        "answers": [
+          "to tell",
+          "to count",
+          "to tell a story",
+          "to narrate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to tell (a story) (My grandfather used to tell us stories about the Revolution.)",
+        "answers": [
+          "contar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.historia",
+    "type": "word",
+    "level": "A2",
+    "rank": 300,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la historia",
+        "promptIsTarget": true,
+        "answers": [
+          "story",
+          "history",
+          "tale"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "story (Mateo told me a very funny story.)",
+        "answers": [
+          "la historia, las historias",
+          "la historia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.pasar",
+    "type": "word",
+    "level": "A2",
+    "rank": 150,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pasar",
+        "promptIsTarget": true,
+        "answers": [
+          "to happen",
+          "to pass",
+          "to spend",
+          "to spend time",
+          "to go by"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to happen (What happened last night?)",
+        "answers": [
+          "pasar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.de-repente",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 1500,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "de repente",
+        "promptIsTarget": true,
+        "answers": [
+          "suddenly",
+          "all of a sudden"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "suddenly (Suddenly, the power went out.)",
+        "answers": [
+          "de repente",
+          "repentinamente"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.mientras",
+    "type": "word",
+    "level": "A2",
+    "rank": 500,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mientras",
+        "promptIsTarget": true,
+        "answers": [
+          "while",
+          "whilst",
+          "meanwhile"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "while (While I was cooking, I was listening to the radio.)",
+        "answers": [
+          "mientras"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.al-final",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 900,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "al final",
+        "promptIsTarget": true,
+        "answers": [
+          "in the end",
+          "at the end",
+          "finally",
+          "eventually"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "in the end (In the end, we found the hotel.)",
+        "answers": [
+          "al final"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.perderse",
+    "type": "word",
+    "level": "A2",
+    "rank": 1100,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "perderse",
+        "promptIsTarget": true,
+        "answers": [
+          "to get lost",
+          "to be lost",
+          "get lost"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to get lost (I got lost in downtown Guadalajara.)",
+        "answers": [
+          "perderse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.darse-cuenta-de",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 800,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "darse cuenta de",
+        "promptIsTarget": true,
+        "answers": [
+          "to realize",
+          "to notice",
+          "to become aware of",
+          "realize",
+          "to realise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to realize (At the airport, I realized that I did not have my passport.)",
+        "answers": [
+          "darse cuenta de",
+          "darse cuenta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.sonar",
+    "type": "word",
+    "level": "A2",
+    "rank": 1600,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sonar",
+        "promptIsTarget": true,
+        "answers": [
+          "to ring",
+          "to sound",
+          "to go off"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to ring (The phone rang at three in the morning.)",
+        "answers": [
+          "sonar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.anoche",
+    "type": "word",
+    "level": "A2",
+    "rank": 1300,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "anoche",
+        "promptIsTarget": true,
+        "answers": [
+          "last night",
+          "yesterday evening",
+          "last evening"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "last night (I did not sleep well last night.)",
+        "answers": [
+          "anoche"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.la-semana-pasada",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 1200,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la semana pasada",
+        "promptIsTarget": true,
+        "answers": [
+          "last week",
+          "the past week",
+          "the last week"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "last week (Last week we went to Puebla.)",
+        "answers": [
+          "la semana pasada",
+          "semana pasada"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.el-ano-pasado",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 1000,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el año pasado",
+        "promptIsTarget": true,
+        "answers": [
+          "last year",
+          "the past year",
+          "the last year"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "last year (Last year I was in Chile.)",
+        "answers": [
+          "el año pasado",
+          "año pasado"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.hace-ago",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 700,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hace dos años",
+        "promptIsTarget": true,
+        "answers": [
+          "two years ago"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "ago (I visited Oaxaca two years ago.)",
+        "answers": [
+          "hace"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.una-vez",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 600,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "una vez",
+        "promptIsTarget": true,
+        "answers": [
+          "once",
+          "one time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "once (Once I saw an erupting volcano.)",
+        "answers": [
+          "una vez"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.de-nino",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 2500,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "de niño",
+        "promptIsTarget": true,
+        "answers": [
+          "as a child",
+          "as a boy",
+          "when I was a child",
+          "when he was a child",
+          "as a kid"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "as a child (As a child, I played soccer every day.)",
+        "answers": [
+          "de niño, de niña",
+          "de niño",
+          "de niña"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.todos-los-dias",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 450,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "todos los días",
+        "promptIsTarget": true,
+        "answers": [
+          "every day",
+          "each day",
+          "daily"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "every day (Every day we took the subway.)",
+        "answers": [
+          "todos los días",
+          "todos los dias",
+          "cada día"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.a-menudo",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 1800,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "a menudo",
+        "promptIsTarget": true,
+        "answers": [
+          "often",
+          "frequently"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "often (We often went to the beach in summer.)",
+        "answers": [
+          "a menudo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.luego",
+    "type": "word",
+    "level": "A2",
+    "rank": 350,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "luego",
+        "promptIsTarget": true,
+        "answers": [
+          "then",
+          "later",
+          "afterward",
+          "afterwards",
+          "next"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "then (First we ate, and then we went to the movies.)",
+        "answers": [
+          "luego"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.rescate",
+    "type": "word",
+    "level": "A2",
+    "rank": 3500,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el rescate",
+        "promptIsTarget": true,
+        "answers": [
+          "rescue",
+          "the rescue",
+          "ransom"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "rescue (The rescue lasted almost a day.)",
+        "answers": [
+          "el rescate, los rescates",
+          "el rescate"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.rescatar",
+    "type": "word",
+    "level": "A2",
+    "rank": 3800,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rescatar",
+        "promptIsTarget": true,
+        "answers": [
+          "to rescue",
+          "to save",
+          "rescue"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to rescue (The firefighters rescued a dog.)",
+        "answers": [
+          "rescatar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.mina",
+    "type": "word",
+    "level": "A2",
+    "rank": 3000,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la mina",
+        "promptIsTarget": true,
+        "answers": [
+          "mine",
+          "the mine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "mine (My great-grandfather worked in a silver mine.)",
+        "answers": [
+          "la mina, las minas",
+          "la mina"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.minero",
+    "type": "word",
+    "level": "A2",
+    "rank": 4500,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el minero",
+        "promptIsTarget": true,
+        "answers": [
+          "miner",
+          "the miner",
+          "mineworker"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "miner (The miners came out of the mine at six.)",
+        "answers": [
+          "el minero, los mineros",
+          "el minero",
+          "la minera"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.tunel",
+    "type": "word",
+    "level": "A2",
+    "rank": 3600,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el túnel",
+        "promptIsTarget": true,
+        "answers": [
+          "tunnel",
+          "the tunnel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "tunnel (The train went into a long tunnel.)",
+        "answers": [
+          "el túnel, los túneles",
+          "el túnel",
+          "el tunel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.derrumbe",
+    "type": "word",
+    "level": "A2",
+    "rank": 6000,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el derrumbe",
+        "promptIsTarget": true,
+        "answers": [
+          "collapse",
+          "cave-in",
+          "landslide",
+          "rockfall",
+          "the collapse"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "collapse (After the rain, there was a landslide on the highway.)",
+        "answers": [
+          "el derrumbe, los derrumbes",
+          "el derrumbe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.atrapado",
+    "type": "word",
+    "level": "A2",
+    "rank": 4000,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "atrapado",
+        "promptIsTarget": true,
+        "answers": [
+          "trapped",
+          "caught",
+          "stuck"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "trapped (The cat was trapped in a tree.)",
+        "answers": [
+          "atrapado",
+          "atrapada"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.peligro",
+    "type": "word",
+    "level": "A2",
+    "rank": 1400,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el peligro",
+        "promptIsTarget": true,
+        "answers": [
+          "danger",
+          "peril",
+          "risk",
+          "the danger"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "danger (The miners knew that there was danger.)",
+        "answers": [
+          "el peligro, los peligros",
+          "el peligro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.sobrevivir",
+    "type": "word",
+    "level": "A2",
+    "rank": 2600,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sobrevivir",
+        "promptIsTarget": true,
+        "answers": [
+          "to survive",
+          "survive",
+          "to outlive"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to survive (The 33 miners survived 69 days underground.)",
+        "answers": [
+          "sobrevivir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.esperanza",
+    "type": "word",
+    "level": "A2",
+    "rank": 1700,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la esperanza",
+        "promptIsTarget": true,
+        "answers": [
+          "hope",
+          "the hope"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "hope (The families never lost hope.)",
+        "answers": [
+          "la esperanza, las esperanzas",
+          "la esperanza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.superficie",
+    "type": "word",
+    "level": "A2",
+    "rank": 2200,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la superficie",
+        "promptIsTarget": true,
+        "answers": [
+          "surface",
+          "the surface"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article.",
+        "prompt": "surface (The last miner reached the surface at night.)",
+        "answers": [
+          "la superficie, las superficies",
+          "la superficie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.pretimp-preterite-regular",
+    "type": "construction",
+    "level": "A2",
+    "rank": 200,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Anoche mis amigos ___ (cenar) en un restaurante.",
+        "answers": [
+          "cenaron",
+          "Anoche mis amigos cenaron en un restaurante."
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.pretimp-imperfect-regular",
+    "type": "construction",
+    "level": "A2",
+    "rank": 201,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "De niños, ___ (jugar, nosotros) en la calle.",
+        "answers": [
+          "jugábamos",
+          "De niños, jugábamos en la calle.",
+          "De niños jugábamos en la calle."
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.pretimp-irregular",
+    "type": "construction",
+    "level": "A2",
+    "rank": 202,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "El verano pasado ___ (ir, yo) a Monterrey.",
+        "answers": [
+          "fui",
+          "El verano pasado fui a Monterrey."
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.pretimp-choice",
+    "type": "construction",
+    "level": "A2",
+    "rank": 203,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Siempre ___ (ver, nosotros) la tele después de cenar.",
+        "answers": [
+          "veíamos",
+          "Siempre veíamos la tele después de cenar."
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.pretimp-together",
+    "type": "construction",
+    "level": "A2",
+    "rank": 204,
+    "section": "preterite-and-imperfect",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Yo leía cuando ___ (llegar) mi hermano.",
+        "answers": [
+          "llegó",
+          "Yo leía cuando llegó mi hermano."
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.departamento",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el departamento, los departamentos",
+        "promptIsTarget": true,
+        "answers": [
+          "apartment",
+          "flat",
+          "department"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "apartment (I rent an apartment in the Roma neighborhood.)",
+        "answers": [
+          "el departamento, los departamentos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.recamara",
+    "type": "word",
+    "level": "B1",
+    "rank": 4200,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la recámara, las recámaras",
+        "promptIsTarget": true,
+        "answers": [
+          "bedroom",
+          "room"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "bedroom (The apartment has two bedrooms.)",
+        "answers": [
+          "la recámara, las recámaras"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.compartir",
+    "type": "word",
+    "level": "B1",
+    "rank": 1100,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "compartir",
+        "promptIsTarget": true,
+        "answers": [
+          "to share",
+          "share"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to share (I share the bathroom with my sister.)",
+        "answers": [
+          "compartir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.renta",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la renta, las rentas",
+        "promptIsTarget": true,
+        "answers": [
+          "rent",
+          "the rent",
+          "income"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "rent (The rent goes up every year.)",
+        "answers": [
+          "la renta, las rentas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.convivir",
+    "type": "word",
+    "level": "B1",
+    "rank": 3300,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "convivir",
+        "promptIsTarget": true,
+        "answers": [
+          "to live together",
+          "to live with others",
+          "to coexist",
+          "to get along",
+          "to live with"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to live together (It is not easy to live with a musician.)",
+        "answers": [
+          "convivir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.recibo",
+    "type": "word",
+    "level": "B1",
+    "rank": 3800,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el recibo, los recibos",
+        "promptIsTarget": true,
+        "answers": [
+          "bill",
+          "receipt",
+          "utility bill"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "bill (The electricity bill has arrived.)",
+        "answers": [
+          "el recibo, los recibos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.mascota",
+    "type": "word",
+    "level": "B1",
+    "rank": 3000,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la mascota, las mascotas",
+        "promptIsTarget": true,
+        "answers": [
+          "pet",
+          "mascot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "pet (Do you accept pets in the apartment?)",
+        "answers": [
+          "la mascota, las mascotas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.ruido",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el ruido, los ruidos",
+        "promptIsTarget": true,
+        "answers": [
+          "noise",
+          "sound",
+          "racket"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "noise (Do not make noise after eleven.)",
+        "answers": [
+          "el ruido, los ruidos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.mudarse",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mudarse",
+        "promptIsTarget": true,
+        "answers": [
+          "to move",
+          "to move house",
+          "to move out",
+          "to move in",
+          "move"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to move (I am moving on March first.)",
+        "answers": [
+          "mudarse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.lavar-los-trastes",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 5200,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lavar los trastes",
+        "promptIsTarget": true,
+        "answers": [
+          "to wash the dishes",
+          "to do the dishes",
+          "wash the dishes",
+          "do the dishes",
+          "to wash up"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to wash the dishes (Today it is your turn to wash the dishes.)",
+        "answers": [
+          "lavar los trastes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.sacar-la-basura",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2400,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sacar la basura",
+        "promptIsTarget": true,
+        "answers": [
+          "to take out the trash",
+          "to take out the garbage",
+          "to take out the rubbish",
+          "take out the trash",
+          "take out the garbage"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to take out the trash (Who takes out the trash on Tuesdays?)",
+        "answers": [
+          "sacar la basura"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.barrer",
+    "type": "word",
+    "level": "B1",
+    "rank": 5400,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "barrer",
+        "promptIsTarget": true,
+        "answers": [
+          "to sweep",
+          "sweep"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to sweep (I sweep the kitchen every night.)",
+        "answers": [
+          "barrer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.trapear",
+    "type": "word",
+    "level": "B1",
+    "rank": 9800,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trapear",
+        "promptIsTarget": true,
+        "answers": [
+          "to mop",
+          "to mop the floor",
+          "mop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to mop (Do not step there, I have just mopped.)",
+        "answers": [
+          "trapear"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.tender-la-cama",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 6100,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tender la cama",
+        "promptIsTarget": true,
+        "answers": [
+          "to make the bed",
+          "make the bed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to make the bed (My mom wants me to make the bed every day.)",
+        "answers": [
+          "tender la cama"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.lavadora",
+    "type": "word",
+    "level": "B1",
+    "rank": 6500,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la lavadora, las lavadoras",
+        "promptIsTarget": true,
+        "answers": [
+          "washing machine",
+          "washer",
+          "the washing machine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "washing machine (The washing machine makes a strange noise.)",
+        "answers": [
+          "la lavadora, las lavadoras"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.refrigerador",
+    "type": "word",
+    "level": "B1",
+    "rank": 7000,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el refrigerador, los refrigeradores",
+        "promptIsTarget": true,
+        "answers": [
+          "refrigerator",
+          "fridge",
+          "the fridge",
+          "the refrigerator"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "refrigerator (Do not leave the milk out of the refrigerator.)",
+        "answers": [
+          "el refrigerador, los refrigeradores"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.ordenar",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ordenar",
+        "promptIsTarget": true,
+        "answers": [
+          "to tidy",
+          "to tidy up",
+          "to put in order",
+          "to organize",
+          "to arrange",
+          "to order",
+          "tidy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to tidy (Tidy your bedroom before you go out.)",
+        "answers": [
+          "ordenar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.turnarse",
+    "type": "word",
+    "level": "B1",
+    "rank": 9000,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "turnarse",
+        "promptIsTarget": true,
+        "answers": [
+          "to take turns",
+          "to alternate",
+          "take turns"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to take turns (We take turns cooking.)",
+        "answers": [
+          "turnarse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.querer-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 60,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "querer que",
+        "promptIsTarget": true,
+        "answers": [
+          "to want (someone to do something)",
+          "to want someone to do something",
+          "to want someone to",
+          "to want that",
+          "to want"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to want (someone to do something) (I want you to tell me the truth.)",
+        "answers": [
+          "querer que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.pedir-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 300,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pedir que",
+        "promptIsTarget": true,
+        "answers": [
+          "to ask (someone to do something)",
+          "to ask someone to do something",
+          "to ask someone to",
+          "to ask that",
+          "to request that",
+          "to ask"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to ask (someone to do something) (I ask you not to smoke in the house.)",
+        "answers": [
+          "pedir que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.es-importante-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 700,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "es importante que",
+        "promptIsTarget": true,
+        "answers": [
+          "it is important that",
+          "it's important that",
+          "it is important"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "it is important that (It is important that you pay on time.)",
+        "answers": [
+          "es importante que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.ojala",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ojalá",
+        "promptIsTarget": true,
+        "answers": [
+          "I hope",
+          "let's hope",
+          "hopefully",
+          "if only",
+          "I wish",
+          "I hope, let's hope"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I hope, let's hope (I hope it does not rain.)",
+        "answers": [
+          "ojalá",
+          "ojala"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.me-alegra-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2100,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me alegra que",
+        "promptIsTarget": true,
+        "answers": [
+          "I am glad that",
+          "I'm glad that",
+          "I am happy that",
+          "I'm happy that",
+          "I am glad",
+          "I'm glad",
+          "it makes me happy that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I am glad that (I am glad that you are here.)",
+        "answers": [
+          "me alegra que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.me-preocupa-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2300,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me preocupa que",
+        "promptIsTarget": true,
+        "answers": [
+          "it worries me that",
+          "I am worried that",
+          "I'm worried that",
+          "it worries me",
+          "I worry that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "it worries me that (It worries me that you do not sleep well.)",
+        "answers": [
+          "me preocupa que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.dudar-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1600,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dudar que",
+        "promptIsTarget": true,
+        "answers": [
+          "to doubt that",
+          "to doubt",
+          "doubt that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to doubt that (I doubt that the cat wants a bath.)",
+        "answers": [
+          "dudar que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.tener-miedo-de-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1400,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tener miedo de que",
+        "promptIsTarget": true,
+        "answers": [
+          "to be afraid that",
+          "to fear that",
+          "to be afraid",
+          "to be scared that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to be afraid that (I am afraid that the washing machine will break down.)",
+        "answers": [
+          "tener miedo de que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.me-choca-que",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 8000,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "me choca que",
+        "promptIsTarget": true,
+        "answers": [
+          "I can't stand it that",
+          "I can't stand it when",
+          "I hate it that",
+          "I hate it when",
+          "I hate that",
+          "it annoys me that",
+          "it bugs me that",
+          "I can't stand that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I can't stand it that (I can't stand it when you leave your socks in the living room.)",
+        "answers": [
+          "me choca que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.avisar",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "avisar",
+        "promptIsTarget": true,
+        "answers": [
+          "to let know",
+          "to let someone know",
+          "to inform",
+          "to warn",
+          "to notify",
+          "to tell",
+          "to give notice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "to let know (Let me know if you are going to be late.)",
+        "answers": [
+          "avisar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.present-subjunctive-from-yo",
+    "type": "construction",
+    "level": "B1",
+    "rank": 310,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Quiero que tú ___ (hacer) la cena.",
+        "answers": [
+          "hagas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.present-subjunctive-irregular",
+    "type": "construction",
+    "level": "B1",
+    "rank": 311,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Es importante que ustedes ___ (estar) aquí a las ocho.",
+        "answers": [
+          "estén"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.present-subjunctive-doubt",
+    "type": "construction",
+    "level": "B1",
+    "rank": 312,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Dudo que Lucía ___ (saber) cocinar.",
+        "answers": [
+          "sepa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.present-subjunctive-one-subject",
+    "type": "construction",
+    "level": "B1",
+    "rank": 313,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Yo quiero ___ (lavar) los trastes, pero quiero que tú ___ (barrer).",
+        "answers": [
+          "lavar, barras"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.rule.ojala",
+    "type": "construction",
+    "level": "B1",
+    "rank": 314,
+    "section": "present-subjunctive-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap.",
+        "prompt": "Ojalá que no ___ (llover) mañana.",
+        "answers": [
+          "llueva"
         ]
       }
     }

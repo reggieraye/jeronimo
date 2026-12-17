@@ -61,6 +61,21 @@ The logotype is a drawing and sits outside the system.
 
 ## Space
 
+Every distance on a page is one of ten, and each is named for the relation between the two things it separates. `styles.css` uses no others, and a test holds it to that.
+
+| Name | Pixels | Between |
+| --- | --- | --- |
+| line | 4 | The lines of one thing: a word and its sentence |
+| label | 8 | A thing and what names or belongs to it: a label and its field, a picture and its caption |
+| edge | 12 | Text and the rule or box around it |
+| text | 20 | The paragraphs and parts of one block |
+| beside | 24 | Controls side by side |
+| item | 32 | One item of a list and the next |
+| column | 40 | Two columns of text |
+| group | 48 | One group and the next |
+| margin | 56 | The page and the edge of the window |
+| block | 72 | One block of a page and the next |
+
 - Blocks on a page are 72 pixels apart; lines inside a block are 20 apart.
 - The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. One measure separates the unit from the name of the section. Two separate the heading as a whole from what is above it and below it.
 - A source stands 48 pixels clear of the text it credits.

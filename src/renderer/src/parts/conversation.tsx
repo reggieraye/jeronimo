@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState } f
 import type { Block, Conversation, ConversationError, ConversationTurn, LoadedPack, PartnerTurn } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { useMicrophone, usePlayer } from '../sound';
-import { Prose, Target } from '../text';
+import { InstructionContext, Prose, Target } from '../text';
 import { Character } from './Character';
 
 // The conversation part of a section and the feedback that follows it.
@@ -160,7 +160,7 @@ export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; 
       {over && (
         <>
           <p className="t-body">
-            {latest!.persona} has said goodbye. {test ? 'Press Continue to finish the test.' : 'Continue to see your feedback.'}
+            {latest!.persona} has said goodbye. {test ? 'Press Continue to finish the test.' : 'Press Continue to go on.'}
           </p>
           {!test && (
             <button type="button" className="quiet" disabled={thinking} onClick={() => void begin()}>
@@ -343,6 +343,7 @@ function DrillLine({ sentence, turn }: { sentence: string; turn: number }) {
 
 /** The corrected conversation. Coming to this page ends the conversation and has it corrected. */
 export function Debrief() {
+  const instruction = useContext(InstructionContext);
   const { latest, finish, finishing } = useTalk();
   const { play, stop, playing } = usePlayer();
   const asked = useRef(false);
@@ -392,7 +393,7 @@ export function Debrief() {
       <List heading="Added to your reviews" items={latest.reviews} />
       {sentences.length > 0 && (
         <div className="block">
-          <p className="t-instruction">Say each corrected sentence aloud.</p>
+          <p className="t-instruction">{instruction('Say each corrected sentence aloud.')}</p>
           <div className="prompts">
             {sentences.map((sentence, i) => (
               <DrillLine key={sentence} sentence={sentence} turn={i} />
@@ -406,9 +407,9 @@ export function Debrief() {
 }
 
 /** The learner's own errors against one grammar rule, shown where the rule is explained. */
-export function RuleErrors({ heading }: { heading: string }) {
+export function RuleErrors({ rule }: { rule: string }) {
   const { latest } = useTalk();
-  const errors = latest?.turns.flatMap((t) => t.errors).filter((e) => e.rule === heading) ?? [];
+  const errors = latest?.turns.flatMap((t) => t.errors).filter((e) => e.rule === rule) ?? [];
   if (errors.length === 0) return null;
   return (
     <div className="correction">

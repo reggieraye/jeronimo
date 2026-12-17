@@ -6,6 +6,9 @@ import { bridge } from './bridge';
 /** The pack whose text is on screen. Glosses and the dictionary link come from it. */
 export const PackContext = createContext<LoadedPack | null>(null);
 
+/** Gives an instruction the app repeats in the language of the course text. It stays in English outside a section. */
+export const InstructionContext = createContext<(english: string) => string>((english) => english);
+
 /**
  * Text in the language being learned. A word with a gloss in the pack shows it
  * on hover, with no service call, and opens the outside dictionary on a click.

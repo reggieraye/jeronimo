@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { locate, placeName } from '../../../shared/course';
 import type { LoadedPack, Position, Profile, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
-import { PackContext } from '../text';
+import { instructionIn } from '../../../shared/coursetext';
+import { InstructionContext, PackContext } from '../text';
 import { AnswersProvider, useSectionAnswers } from '../parts/answers';
 import { TalkProvider, useSectionTalk } from '../parts/conversation';
 import { usePreparedRecordings } from '../parts/Listening';
@@ -20,6 +21,7 @@ export function SectionScreen({
   section,
   start = { part: 0, page: 0 },
   onPosition,
+  elsewhere,
   onBeginHere,
   onContents,
   onHome,
@@ -31,6 +33,8 @@ export function SectionScreen({
   start?: Position;
   /** Called with the furthest place reached, and with `finished` true when the last page is passed. */
   onPosition?: (position: Position, finished: boolean) => void | Promise<void>;
+  /** Where the learner's place is, when it is in another section: "Level B2, Unit 1". Missing when it is here, or not yet set. */
+  elsewhere?: string;
   /** Moves the learner's place to this section. Missing when the place is here already. */
   onBeginHere?: () => Promise<void>;
   /** Returns to the contents of the course. */
@@ -70,7 +74,12 @@ export function SectionScreen({
   // A test not yet taken, or not passed, is taken before the section can be finished. One that cannot be graded yet does not hold the learner back.
   const mustTake = atEnd && !answers.busy && (answers.taking || answers.saved.test?.passed === false);
 
-  const forward = () => {
+  const forward = async () => {
+    // With no place in the course yet, going on from the first page is how one is chosen.
+    if (onBeginHere && !elsewhere && !moved) {
+      await onBeginHere();
+      setMoved(true);
+    }
     if (mustTake) {
       answers.retakeTest();
       go({ part: at.part, page: 0 });
@@ -92,13 +101,17 @@ export function SectionScreen({
     else onContents();
   };
 
-  const beginHere = moved ? (
-    <p className="t-gloss">Your place in the course is now here.</p>
-  ) : onBeginHere ? (
-    <button className="quiet" onClick={() => void onBeginHere().then(() => setMoved(true))}>
-      Begin here
-    </button>
-  ) : null;
+  // Reading a section elsewhere in the course leaves the place where it is, unless the learner moves it.
+  const beginHere = elsewhere && onBeginHere && (
+    <div>
+      <p className="t-gloss">{moved ? 'Your place in the course is now here.' : `Your place in the course is ${elsewhere}.`}</p>
+      {!moved && (
+        <button className="quiet" onClick={() => void onBeginHere().then(() => setMoved(true))}>
+          Move my place here
+        </button>
+      )}
+    </div>
+  );
 
   // Progress is a bar, never a count of parts.
   const total = section.parts.reduce((sum, p) => sum + p.pages.length, 0);
@@ -106,6 +119,7 @@ export function SectionScreen({
 
   return (
     <PackContext.Provider value={pack}>
+      <InstructionContext.Provider value={(english) => instructionIn(pack.phrases, english, place?.level ?? 'A1', profile.courseText)}>
       <div className="theme section" style={paletteVars(pack.manifest.palette)}>
         <nav className="rail" aria-label="Section">
           <button className="mark" onClick={onHome}>
@@ -165,12 +179,13 @@ export function SectionScreen({
             <button className="quiet" onClick={back}>
               Back
             </button>
-            <button className="action" onClick={forward} disabled={atEnd && answers.busy}>
+            <button className="action" onClick={() => void forward()} disabled={atEnd && answers.busy}>
               {mustTake ? (answers.saved.test ? 'Take the test again' : 'Take the test') : atEnd ? 'Finish' : 'Continue'}
             </button>
           </div>
         </div>
       </div>
+      </InstructionContext.Provider>
     </PackContext.Provider>
   );
 }

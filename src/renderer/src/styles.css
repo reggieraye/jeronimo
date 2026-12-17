@@ -81,6 +81,24 @@ a {
   --weight-strong: 600;
 }
 
+/* ---------- Space. See docs/type-system.md. ----------
+   Every margin, padding, and gap is one of these. Each is named for the
+   relation between the two things it separates, so the choice follows from what
+   they are. */
+
+:root {
+  --space-line: 4px; /* the lines of one thing: a word and its sentence */
+  --space-label: 8px; /* a thing and what names or belongs to it */
+  --space-edge: 12px; /* text and the rule or box around it */
+  --space-text: 20px; /* the paragraphs and parts of one block */
+  --space-beside: 24px; /* controls side by side */
+  --space-item: 32px; /* one item of a list and the next */
+  --space-column: 40px; /* two columns of text */
+  --space-group: 48px; /* one group and the next */
+  --space-margin: 56px; /* the page and the edge of the window */
+  --space-block: 72px; /* one block of a page and the next */
+}
+
 /* The mark. Outside the system: it is a drawing, and the ink of the page fills its shape. */
 .mark {
   margin: 0;
@@ -170,6 +188,11 @@ a {
   color: var(--text);
 }
 
+/* Verse keeps its lines. */
+.verse {
+  white-space: pre-line;
+}
+
 /* TEXT: ITS ENGLISH. The translation beside the language. Same face and size, the quiet color. */
 .t-translation {
   margin: 0;
@@ -196,7 +219,7 @@ a {
 }
 /* A source stands well clear of the text it credits. */
 .t-gloss.source {
-  margin-top: 28px;
+  margin-top: calc(var(--space-group) - var(--space-text));
 }
 
 /* SMALL: LABEL. Names a column or a field. The sans, strong weight. */
@@ -210,7 +233,7 @@ a {
 }
 .t-label.ruled {
   border-bottom: 1px solid var(--rule);
-  padding-bottom: 6px;
+  padding-bottom: var(--space-label);
 }
 
 /* OUTLINE. The section's name at text size, its parts at small size. */
@@ -241,7 +264,7 @@ a {
   height: 44px;
   background: var(--ink);
   color: var(--on-ink);
-  padding: 0 28px;
+  padding: 0 var(--space-beside);
   border-radius: 2px;
   font-family: var(--font-sans);
   font-size: var(--size-small);
@@ -261,7 +284,7 @@ a {
   font-weight: var(--weight-strong);
   line-height: 1.4;
   color: var(--ink);
-  padding: 12px 0;
+  padding: var(--space-edge) 0;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -280,7 +303,7 @@ a {
   border: 0;
   border-bottom: 1px solid var(--text);
   border-radius: 0;
-  padding: 4px 0;
+  padding: var(--space-line) 0;
 }
 .field::placeholder {
   color: var(--muted);
@@ -289,18 +312,18 @@ a {
 .field:focus {
   outline: 0;
   border-bottom: 2px solid var(--ink);
-  padding-bottom: 3px;
+  padding-bottom: calc(var(--space-line) - 1px);
 }
 textarea.field {
   border: 1px solid var(--rule);
-  padding: 12px 14px;
+  padding: var(--space-edge);
   resize: vertical;
   min-height: 180px;
   background: color-mix(in srgb, var(--paper) 60%, white);
 }
 textarea.field:focus {
   border: 1px solid var(--ink);
-  padding: 12px 14px;
+  padding: var(--space-edge);
 }
 
 .bar {
@@ -342,13 +365,13 @@ textarea.field:focus {
   position: absolute;
   left: 0;
   top: 100%;
-  margin-top: 6px;
+  margin-top: var(--space-label);
   z-index: 5;
   white-space: nowrap;
   background: color-mix(in srgb, var(--paper) 55%, white);
   border: 1px solid var(--contrast);
   border-left-width: 3px;
-  padding: 6px 12px;
+  padding: var(--space-label) var(--space-edge);
   font-family: var(--font-gloss);
   font-size: var(--size-small);
   font-weight: 400;
@@ -369,7 +392,7 @@ textarea.field:focus {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  padding: 28px 56px 56px;
+  padding: var(--space-item) var(--space-margin) var(--space-margin);
 }
 .page-top {
   display: flex;
@@ -383,19 +406,24 @@ textarea.field:focus {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 48px;
-  padding: 16px 0;
+  gap: var(--space-group);
+  padding: var(--space-text) 0;
+}
+
+/* A long page begins at the top of the window. */
+.page-center.from-top {
+  justify-content: flex-start;
 }
 
 /* More than one row of tiles fills the window, so the rows keep clear of the logotype. */
 .tiles.rows {
-  margin-top: 48px;
+  margin-top: var(--space-group);
 }
 .tiles {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 32px;
+  gap: var(--space-item);
   max-width: 1000px;
 }
 .tile {
@@ -438,15 +466,15 @@ textarea.field:focus {
   max-width: 560px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: var(--space-item);
 }
 .steps {
   display: flex;
-  gap: 28px;
+  gap: var(--space-item);
   justify-content: center;
 }
 .steps .step {
-  padding: 8px 0;
+  padding: var(--space-label) 0;
   font-weight: var(--weight-strong);
   color: color-mix(in srgb, var(--muted) 45%, var(--paper));
   border-bottom: 2px solid transparent;
@@ -468,19 +496,19 @@ textarea.field:focus {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: var(--space-beside);
 }
 .footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: var(--space-beside);
 }
 .choice {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 14px 0;
+  gap: var(--space-edge);
+  padding: var(--space-edge) 0;
   border-bottom: 1px solid var(--rule);
   cursor: pointer;
 }
@@ -507,20 +535,29 @@ textarea.field:focus {
   border: 0;
   border-bottom: 1px solid var(--text);
   border-radius: 0;
-  padding: 4px 2px;
+  padding: var(--space-line) 0;
   max-width: 100%;
   cursor: pointer;
 }
+/* Every name takes the width of the longest, so that the accents after it begin on one line. */
+.language-name {
+  flex: none;
+  width: calc(4.5em + var(--space-margin));
+}
+.removal {
+  margin-left: auto;
+}
+
 /* The accent a language is heard and spoken with: its name, then the choice. */
 .accent {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: var(--space-edge);
 }
 .with-unit {
   display: flex;
   align-items: baseline;
-  gap: 8px;
+  gap: var(--space-label);
 }
 /* A number of a few digits takes a field its own width, with the unit right beside it. */
 .field.short {
@@ -529,48 +566,48 @@ textarea.field:focus {
 .labeled {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--space-label);
 }
 /* Settings: groups stand well apart, and so do the settings inside a group. */
 .column.settings {
-  gap: 72px;
-  padding-bottom: 72px;
+  gap: var(--space-block);
+  padding-bottom: var(--space-block);
 }
 .settings-group {
   display: flex;
   flex-direction: column;
-  gap: 36px;
+  gap: var(--space-item);
 }
 .settings-group > h2 {
-  margin-bottom: -12px;
+  margin-bottom: calc(var(--space-edge) * -1);
 }
 /* One setting: its label, its control, and the note that explains it. */
 .setting {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: var(--space-label);
 }
 
 /* ---------- The contents of a course ---------- */
 
 .column.contents {
-  gap: 72px;
-  padding-bottom: 96px;
+  gap: var(--space-block);
+  padding-bottom: var(--space-block);
 }
 .contents-head {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: var(--space-text);
 }
 .contents-level {
   display: flex;
   flex-direction: column;
-  gap: 44px;
+  gap: var(--space-group);
 }
 .contents-unit {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--space-label);
 }
 .contents-sections {
   list-style: none;
@@ -582,7 +619,7 @@ textarea.field:focus {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: var(--space-beside);
   min-height: 52px;
   border-bottom: 1px solid var(--rule);
 }
@@ -605,13 +642,13 @@ textarea.field:focus {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: var(--space-beside);
 }
 .contents-due {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: var(--space-beside);
 }
 
 /* ---------- The placement test ---------- */
@@ -623,18 +660,18 @@ textarea.field:focus {
   align-items: flex-start;
 }
 .question {
-  margin: 12px 0 0;
+  margin: var(--space-edge) 0 0;
   padding: 0;
   border: 0;
 }
 .question legend {
-  padding: 0 0 8px;
+  padding: 0 0 var(--space-label);
 }
 .option {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 4px 0;
+  gap: var(--space-edge);
+  padding: var(--space-line) 0;
   cursor: pointer;
 }
 .option input {
@@ -648,12 +685,12 @@ textarea.field:focus {
   align-self: stretch;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 24px;
+  column-gap: var(--space-beside);
 }
 .test-text {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: var(--space-edge);
 }
 
 /* ---------- The section screen ---------- */
@@ -671,7 +708,7 @@ textarea.field:focus {
   display: flex;
   flex-direction: column;
   /* The foot is set so the progress bar shares a center line with Back and Continue. */
-  padding: 28px 28px 48px 32px;
+  padding: var(--space-item) var(--space-beside) calc(var(--space-beside) + 20px) var(--space-item);
   border-right: 1px solid var(--rule);
   overflow-y: auto;
 }
@@ -742,7 +779,7 @@ button.rail-item:hover {
 .main {
   display: flex;
   flex-direction: column;
-  padding: 36px 56px;
+  padding: var(--space-item) var(--space-margin);
   overflow-y: auto;
 }
 /* A page is a column of blocks. A short page sits in the middle; a long one scrolls. */
@@ -754,14 +791,14 @@ button.rail-item:hover {
   display: flex;
   flex-direction: column;
   justify-content: safe center;
-  gap: 72px;
-  padding: 40px 0 56px;
+  gap: var(--space-block);
+  padding: var(--space-group) 0;
 }
 .block {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 20px;
+  gap: var(--space-text);
 }
 /* Only the plate that opens a section is centered. Everything else keeps one left edge. */
 .block.centered {
@@ -778,9 +815,9 @@ button.rail-item:hover {
 .main > .footer {
   flex: none;
   position: sticky;
-  bottom: -36px;
-  margin: 0 -56px -36px;
-  padding: 16px 56px 28px;
+  bottom: calc(var(--space-item) * -1);
+  margin: 0 calc(var(--space-margin) * -1) calc(var(--space-item) * -1);
+  padding: var(--space-text) var(--space-margin) var(--space-beside);
   align-items: center;
   background: var(--paper);
 }
@@ -796,7 +833,7 @@ button.rail-item:hover {
 }
 /* The caption stands under the plate, as a note. */
 .plate-caption {
-  margin-top: 12px;
+  margin-top: var(--space-edge);
   text-align: center;
 }
 .plate img {
@@ -811,16 +848,16 @@ button.rail-item:hover {
   border-collapse: separate;
   border-spacing: 0;
   text-align: left;
-  margin-top: 4px;
+  margin-top: var(--space-line);
 }
 .paradigm th {
-  padding: 6px 40px 6px 0;
+  padding: var(--space-label) var(--space-column) var(--space-label) 0;
   border-bottom: 1px solid var(--text);
   white-space: nowrap;
 }
 .paradigm td,
 .paradigm th[scope='row'] {
-  padding: 8px 40px 8px 0;
+  padding: var(--space-label) var(--space-column) var(--space-label) 0;
   border-bottom: 1px solid var(--rule);
   white-space: nowrap;
 }
@@ -837,15 +874,15 @@ button.rail-item:hover {
 .pairs {
   display: grid;
   grid-template-columns: auto auto;
-  column-gap: 40px;
-  row-gap: 6px;
+  column-gap: var(--space-column);
+  row-gap: var(--space-label);
   align-items: baseline;
 }
 
 .prompts {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: var(--space-item);
 }
 
 /* A vocabulary list: each word with its English, then a sentence with its English. */
@@ -856,9 +893,9 @@ button.rail-item:hover {
 .entry {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  column-gap: 40px;
-  row-gap: 2px;
-  padding: 14px 0;
+  column-gap: var(--space-column);
+  row-gap: var(--space-line);
+  padding: var(--space-edge) 0;
   border-bottom: 1px solid var(--rule);
 }
 .entry:last-child {
@@ -871,8 +908,8 @@ button.rail-item:hover {
 .transcript {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
-  column-gap: 24px;
-  row-gap: 16px;
+  column-gap: var(--space-beside);
+  row-gap: var(--space-text);
   align-items: baseline;
 }
 .wrong {
@@ -883,7 +920,7 @@ button.rail-item:hover {
 }
 .correction {
   border-left: 3px solid var(--contrast);
-  padding-left: 14px;
+  padding-left: var(--space-edge);
 }
 .correction .t-label {
   color: var(--contrast);
@@ -895,7 +932,7 @@ button.rail-item:hover {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--space-label);
 }
 
 /* A sentence to write down: its Play button, then its field. */
@@ -903,11 +940,11 @@ button.rail-item:hover {
   display: grid;
   grid-template-columns: 84px minmax(0, 1fr);
   align-items: center;
-  column-gap: 16px;
+  column-gap: var(--space-beside);
 }
 /* What belongs to the sentence stands under its field. */
 .dictation ~ * {
-  margin-left: 100px;
+  margin-left: calc(84px + var(--space-beside));
 }
 
 /* A service key. The field dims while the key is checked, then carries a check once it is stored. */
@@ -931,7 +968,7 @@ button.rail-item:hover {
   margin: 0;
 }
 .character-figure figcaption {
-  margin-top: 8px;
+  margin-top: var(--space-label);
 }
 /* An old print in one tone on the paper of the page, fading out at its edges. */
 .character {
@@ -1008,12 +1045,12 @@ button.rail-item:hover {
 .talk-tools {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: var(--space-beside);
 }
 .corrections {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--space-text);
 }
 
 /* A correction, marked as an editor marks a manuscript: the wrong words struck out, the right ones written in. */
@@ -1026,6 +1063,14 @@ button.rail-item:hover {
   color: var(--contrast);
   font-weight: var(--weight-strong);
   text-decoration: none;
+}
+
+/* One telling of the story: its length, how much of it has passed, and its controls. */
+.telling {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-label);
 }
 
 /* A button whose recording is on its way. */
@@ -1046,14 +1091,14 @@ button.rail-item:hover {
 }
 .scores th,
 .scores td {
-  padding: 10px 0;
+  padding: var(--space-label) 0;
   border-bottom: 1px solid var(--rule);
   font-weight: var(--weight-plain);
   text-align: left;
   vertical-align: baseline;
 }
 .scores td {
-  padding-left: 24px;
+  padding-left: var(--space-beside);
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
@@ -1101,7 +1146,7 @@ button.rail-item:hover {
 .graph-tip {
   position: absolute;
   transform: translate(-50%, calc(-100% - 12px));
-  padding: 4px 10px;
+  padding: var(--space-line) var(--space-edge);
   white-space: nowrap;
   pointer-events: none;
   color: var(--text);

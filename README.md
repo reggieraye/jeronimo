@@ -32,7 +32,9 @@ Your profile and progress are stored in your user data folder, outside this repo
 
 ## Status
 
-Phase 5 of 9: placement. A learner opening Spanish or German for the first time takes a test of about 20 minutes in reading, listening, writing, and speaking, or begins at A1, or chooses a section. Each learner has one place in a course. The checks, the Continue button, and the bar on the tile all follow from it, and "Begin here" in any written section moves it. The rules of the test are in `src/shared/placement.ts`, and the tests themselves are in the language packs.
+Phase 6 of 9: a start at every level. The first section of Spanish B2 is written, as the model for the rest, and the course text passes gradually into the language being learned.
+
+The phase before it was placement. A learner opening Spanish or German for the first time takes a test of about 20 minutes in reading, listening, writing, and speaking, or begins at A1, or chooses a section. Each learner has one place in a course. The checks, the Continue button, and the bar on the tile all follow from it, and "Move my place here" in any written section moves it. The rules of the test are in `src/shared/placement.ts`, and the tests themselves are in the language packs.
 
 Behind it are the services. Language model, text to speech, speech to text, and pronunciation scoring, each behind an interface in `src/main/services/`; the spend meter; recordings made once and kept; and the grading of exercises, dictation, and tests.
 

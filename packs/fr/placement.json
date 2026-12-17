@@ -1,0 +1,479 @@
+{
+  "words": {
+    "A1": [
+      "fromage",
+      "demain",
+      "oiseau",
+      "boire",
+      "semaine",
+      "poisson",
+      "argent",
+      "cheval"
+    ],
+    "A2": [
+      "couteau",
+      "oreille",
+      "lourd",
+      "poubelle",
+      "trottoir",
+      "rêver",
+      "vaisselle",
+      "jouet"
+    ],
+    "B1": [
+      "épaule",
+      "éviter",
+      "chômage",
+      "foule",
+      "déçu",
+      "améliorer",
+      "emprunter",
+      "mensonge"
+    ],
+    "B2": [
+      "enjeu",
+      "gaspiller",
+      "méfiance",
+      "bouleverser",
+      "aveu",
+      "dépourvu",
+      "étouffer",
+      "jaillir"
+    ],
+    "C1": [
+      "étayer",
+      "galvauder",
+      "opiniâtre",
+      "atermoiement",
+      "louvoyer",
+      "mièvre",
+      "fustiger",
+      "ressasser"
+    ]
+  },
+  "invented": [
+    "caltrineau",
+    "mourpeler",
+    "flantoise",
+    "dégrulir",
+    "serpouille",
+    "vantorel",
+    "écharvin",
+    "bolâtrer",
+    "cravignon",
+    "pélandrie",
+    "gourmiche",
+    "affruchir",
+    "tourniasse",
+    "charpinet"
+  ],
+  "passages": {
+    "A1": {
+      "text": [
+        "Salut Hugo, je suis au marché avec ta sœur. Nous achetons des fruits pour le dessert. Il y a de la soupe dans le frigo. Ton bus est à midi. Prends ton manteau, parce qu'il fait très froid. À ce soir, Papa"
+      ],
+      "questions": [
+        {
+          "question": "Where is Hugo’s father?",
+          "options": [
+            "At home",
+            "At work",
+            "On the bus",
+            "At the market"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What should Hugo take with him?",
+          "options": [
+            "Some soup",
+            "His coat",
+            "Some fruit",
+            "His bus ticket"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Samedi dernier, nous sommes allés à Saint-Malo, en Bretagne. Le matin, la mer était basse, et nous avons marché jusqu'à une petite île. Chateaubriand, un écrivain célèbre, y est enterré. Nous voulions pique-niquer là-bas, mais il y avait trop de vent. Alors, nous avons mangé des crêpes dans la vieille ville. Elles étaient délicieuses."
+      ],
+      "questions": [
+        {
+          "question": "How did they get to the island?",
+          "options": [
+            "On foot",
+            "By boat",
+            "By bus",
+            "By bicycle"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Why did they not have a picnic there?",
+          "options": [
+            "The sea was rising.",
+            "They had forgotten the food.",
+            "It was too windy.",
+            "It was not allowed."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Chers lecteurs,",
+        "La bibliothèque sera fermée du 3 au 15 mars, car nous allons repeindre la grande salle. Si vous passez avant le 3 mars, vous pourrez emprunter dix livres au lieu de cinq. Si vous devez rendre un livre pendant les travaux, ne le laissez surtout pas devant la porte. Déposez-le à la mairie, où une boîte sera installée à l'entrée. Nous ne demanderons rien à ceux qui rendront leurs livres en retard, à condition qu'ils les rapportent avant la fin du mois. Nous espérons que la nouvelle salle vous plaira."
+      ],
+      "questions": [
+        {
+          "question": "What can readers do before the library closes?",
+          "options": [
+            "Help to paint the main room",
+            "Borrow twice as many books as usual",
+            "Buy old books",
+            "Reserve a seat in the new room"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Where should books be returned during the work?",
+          "options": [
+            "In front of the library door",
+            "At the library desk",
+            "At the town hall",
+            "At another library"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Ferdinand Cheval était facteur dans un village de la Drôme. En 1879, pendant sa tournée, il buta sur une pierre dont la forme lui parut si étrange qu'il la rapporta chez lui. Pendant trente-trois ans, il ramassa des pierres le long de son chemin et construisit dans son jardin un palais inspiré, entre autres, des cartes postales qu'il distribuait. Ses voisins le prenaient pour un fou. Il aurait voulu être enterré dans son palais, mais comme la loi ne le permettait pas, il bâtit lui-même son tombeau au cimetière, ce qui lui demanda encore huit ans. En 1969, grâce au soutien d'André Malraux, le palais fut classé monument historique, bien que des fonctionnaires du ministère l'aient jugé hideux."
+      ],
+      "questions": [
+        {
+          "question": "Why did Cheval build a tomb in the cemetery?",
+          "options": [
+            "His neighbors asked him to.",
+            "His palace was not finished.",
+            "He was not allowed to be buried in his palace.",
+            "The village paid him to do it."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What did some officials think of the palace?",
+          "options": [
+            "They found it ugly.",
+            "They thought it was unsafe.",
+            "They believed it was a copy.",
+            "They wanted to move it to a museum."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Il paraît que le vouvoiement se meurt et que nul ne devrait le pleurer. Dans mon entreprise, on a décrété que tout le monde se dirait tu, du stagiaire au directeur, comme si la hiérarchie tenait à un pronom. J'y ai d'abord vu un progrès. Force m'est pourtant de constater qu'un refus n'a rien perdu de sa rudesse en changeant de grammaire, et qu'on ose moins protester contre quelqu'un qui vous appelle par votre prénom. Le vous avait au moins le mérite de la franchise, puisqu'il rappelait à chacun la distance qui le séparait des autres. Quant au passage de l'un à l'autre, ce petit cérémonial un peu gauche par lequel on devenait amis, personne ne songe à nous dire ce qui le remplacera."
+      ],
+      "questions": [
+        {
+          "question": "What does the writer now think of the rule at work?",
+          "options": [
+            "It has made the company friendlier.",
+            "It should apply only to interns.",
+            "It is too hard to remember.",
+            "It hides differences in rank that still exist."
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What, according to the writer, has nothing to take its place?",
+          "options": [
+            "The respect once shown to directors",
+            "The moment when people began to say “tu” and became friends",
+            "The habit of using first names",
+            "The right to protest against a decision"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  "recordings": {
+    "A1": {
+      "text": [
+        "Bonjour. J'habite à Lyon avec mon frère. Le matin, je travaille dans une boulangerie. L'après-midi, je vais à l'université. Le soir, nous préparons le dîner et nous regardons un film."
+      ],
+      "questions": [
+        {
+          "question": "Whom does the speaker live with?",
+          "options": [
+            "A brother",
+            "A sister",
+            "A friend",
+            "The speaker’s parents"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Where does the speaker work?",
+          "options": [
+            "At a university",
+            "In a movie theater",
+            "In a bakery",
+            "In a restaurant"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Salut, c'est moi. J'ai réservé une table pour ce soir. Nous n'allons pas au restaurant italien, parce qu'il est fermé le lundi. Nous allons au restaurant chinois, en face de la poste. On se retrouve là-bas à huit heures et quart. Si tu arrives avant moi, demande la table près de la fenêtre."
+      ],
+      "questions": [
+        {
+          "question": "Why are they not going to the Italian restaurant?",
+          "options": [
+            "It is too expensive.",
+            "It is closed on Mondays.",
+            "It has no free tables.",
+            "It is too far away."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "When are they meeting?",
+          "options": [
+            "At a quarter to eight",
+            "At eight",
+            "At half past eight",
+            "At a quarter past eight"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Bonjour à tous. Le concert prévu ce soir sur la place de la mairie aura lieu dans la salle des sports, car on annonce de l'orage. Les portes ouvriront à dix-neuf heures, pour que tout le monde ait le temps de s'installer. Si vous venez en voiture, ne vous garez pas devant l'école. Un parking gratuit vous attend derrière le stade. Quant au feu d'artifice, il aura lieu samedi, à condition que le vent ne soit pas trop fort."
+      ],
+      "questions": [
+        {
+          "question": "Why has the concert been moved?",
+          "options": [
+            "The square is being repaired.",
+            "More seats are needed.",
+            "The musicians asked for it.",
+            "A storm is expected."
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What will take place on Saturday if the wind allows it?",
+          "options": [
+            "The fireworks",
+            "The concert",
+            "A soccer game",
+            "The opening of the sports hall"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "J'ai appris à nager à cinquante-huit ans. Ma famille croyait que j'avais peur de l'eau, alors que je craignais surtout le regard des autres. Je trouvais toujours une excuse, un rhume ou un maillot oublié. Le jour où ma petite-fille m'a demandé de l'accompagner dans le grand bassin, je n'ai pas eu le cœur de lui mentir. J'ai pris des leçons en cachette pendant tout l'hiver. Depuis, je traverse le lac chaque été, et si quelque chose m'étonne encore, c'est d'avoir attendu si longtemps."
+      ],
+      "questions": [
+        {
+          "question": "What had kept the speaker from learning to swim?",
+          "options": [
+            "Fear of the water",
+            "Poor health",
+            "Fear of being watched by others",
+            "Lack of time"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What still surprises the speaker?",
+          "options": [
+            "Being able to cross the lake",
+            "Having waited so long",
+            "How fast the granddaughter learned",
+            "How cold the lake is"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "On nous annonce, à grand renfort d'affiches, la réouverture de la gare, et il faudrait avoir bien mauvais esprit pour ne pas s'en réjouir. Encore convient-il de regarder les horaires de près. Deux trains par jour, l'un à l'aube, l'autre à la nuit tombée, et rien le dimanche. Quant au guichet, il a cédé la place à un automate qui, de l'aveu même de la direction, supporte mal le gel. Qu'on ne vienne pas nous expliquer, d'ici un an, que la ligne ferme faute de voyageurs."
+      ],
+      "questions": [
+        {
+          "question": "What does the speaker think of the reopening of the station?",
+          "options": [
+            "It is welcome, but the service is poor.",
+            "It is a waste of money.",
+            "It has come too late.",
+            "It has not been advertised enough."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does the speaker fear?",
+          "options": [
+            "That the station will be too crowded",
+            "That tickets will become more expensive",
+            "That the trains will break down in winter",
+            "That a lack of passengers will be used as a reason to close the line"
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  },
+  "dictation": {
+    "A1": "Mon père boit du café le matin.",
+    "A2": "Dimanche, nous avons mangé une tarte aux pommes.",
+    "B1": "Il faut que je finisse ce travail avant de partir en vacances.",
+    "B2": "Les fleurs que tu m'as offertes ont fané plus vite que prévu.",
+    "C1": "Quoi qu'en disent les journaux, elle s'est toujours efforcée de tenir parole."
+  },
+  "translations": {
+    "A1": [
+      {
+        "prompt": "We have a dog.",
+        "answers": [
+          "Nous avons un chien.",
+          "On a un chien."
+        ]
+      },
+      {
+        "prompt": "The water is cold.",
+        "answers": [
+          "L'eau est froide."
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "prompt": "Last night I watched a movie with my parents.",
+        "answers": [
+          "Hier soir, j'ai regardé un film avec mes parents.",
+          "Hier soir, j'ai vu un film avec mes parents.",
+          "J'ai regardé un film avec mes parents hier soir.",
+          "J'ai vu un film avec mes parents hier soir."
+        ]
+      },
+      {
+        "prompt": "I cannot come because I have to help my father.",
+        "answers": [
+          "Je ne peux pas venir parce que je dois aider mon père.",
+          "Je ne peux pas venir, car je dois aider mon père.",
+          "Je ne peux pas venir parce qu'il faut que j'aide mon père."
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "prompt": "I have been learning French for two years.",
+        "answers": [
+          "J'apprends le français depuis deux ans.",
+          "Cela fait deux ans que j'apprends le français.",
+          "Ça fait deux ans que j'apprends le français.",
+          "Il y a deux ans que j'apprends le français."
+        ]
+      },
+      {
+        "prompt": "The book that I need is very expensive.",
+        "answers": [
+          "Le livre dont j'ai besoin est très cher.",
+          "Le livre dont j'ai besoin coûte très cher.",
+          "Le livre qu'il me faut est très cher."
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "prompt": "If you had told me the truth, I would have helped you.",
+        "answers": [
+          "Si tu m'avais dit la vérité, je t'aurais aidé.",
+          "Si tu m'avais dit la vérité, je t'aurais aidée.",
+          "Si vous m'aviez dit la vérité, je vous aurais aidé.",
+          "Si vous m'aviez dit la vérité, je vous aurais aidée.",
+          "Si vous m'aviez dit la vérité, je vous aurais aidés.",
+          "Si vous m'aviez dit la vérité, je vous aurais aidées."
+        ]
+      },
+      {
+        "prompt": "She left before I could thank her.",
+        "answers": [
+          "Elle est partie avant que je puisse la remercier.",
+          "Elle est partie avant que je ne puisse la remercier.",
+          "Elle est partie avant que j'aie pu la remercier.",
+          "Elle est partie avant que je n'aie pu la remercier."
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "prompt": "However rich he may be, he is never satisfied.",
+        "answers": [
+          "Si riche qu'il soit, il n'est jamais satisfait.",
+          "Aussi riche qu'il soit, il n'est jamais satisfait.",
+          "Aussi riche soit-il, il n'est jamais satisfait.",
+          "Si riche soit-il, il n'est jamais satisfait.",
+          "Aussi riche soit-il, il n'est jamais content."
+        ]
+      },
+      {
+        "prompt": "She pretended not to recognize us.",
+        "answers": [
+          "Elle a fait semblant de ne pas nous reconnaître.",
+          "Elle a feint de ne pas nous reconnaître.",
+          "Elle faisait semblant de ne pas nous reconnaître.",
+          "Elle fit semblant de ne pas nous reconnaître.",
+          "Elle feignit de ne pas nous reconnaître."
+        ]
+      }
+    ]
+  },
+  "message": "Write four or five sentences to a classmate. Say that you missed class yesterday and explain why, ask what you should prepare, and suggest something the two of you could do this weekend.",
+  "repeats": {
+    "A1": [
+      "J'aime beaucoup le chocolat.",
+      "Mes cousins habitent à Bruxelles."
+    ],
+    "A2": [
+      "Hier, nous avons pris le train.",
+      "Je reste ici parce qu'il fait froid."
+    ],
+    "B1": [
+      "Il faisait nuit quand le bus est arrivé.",
+      "Il faut que tu viennes avec nous demain."
+    ],
+    "B2": [
+      "Si j'avais su, je t'aurais attendu à la gare.",
+      "Elle regrette que personne ne lui ait répondu."
+    ],
+    "C1": [
+      "Encore faudrait-il que quelqu'un s'en soit aperçu.",
+      "Quoi qu'il arrive, nous ne reviendrons pas sur notre décision."
+    ]
+  },
+  "conversation": {
+    "persona": "Camille",
+    "scenario": "Talk with Camille about your life, and about something that has happened to you recently. Say as much as you can.",
+    "brief": "You and the learner have just met at a friend's house. You are curious about them: where they live, what they do, what they did last weekend, and, if their French allows it, what they hope to do, what they would change about the place where they live, and why."
+  }
+}

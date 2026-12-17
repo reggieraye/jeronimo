@@ -1,0 +1,32 @@
+# The trial build. `npm run dist:trial` after the folder trial/ has been prepared.
+appId: org.jeronimo.app
+productName: Jeronimo
+copyright: Originated by Reggie Raye
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**
+  - packs/**
+  - package.json
+  - LICENSE
+  - NOTICE
+  - '!**/*.map'
+# Packs are plain files, and are read as such.
+asar: false
+extraResources:
+  - from: trial
+    to: trial
+npmRebuild: false
+mac:
+  category: public.app-category.education
+  target:
+    - target: zip
+      arch: [arm64]
+  artifactName: Jeronimo-mac.zip
+  # Signed for this computer only. macOS asks the first time whether to open it.
+  identity: '-'
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  extendInfo:
+    NSMicrophoneUsageDescription: Jeronimo listens while you hold the button to speak.

@@ -75,6 +75,8 @@ export interface CourseUnit {
 export interface CourseSectionRef {
   title: string;
   file?: string;
+  /** Written, but not yet approved. */
+  draft?: boolean;
 }
 
 export const PART_KINDS = [
@@ -107,7 +109,8 @@ export interface ExercisePrompt {
 /** One element of a page. Text fields marked "prose" may cite a form of the language as *form* and mention a word as _word_. */
 export type Block =
   | { type: 'art'; art: string }
-  | { type: 'rule'; heading: string; body: string[]; table?: TableData; examples?: { target: string; gloss: string }[] }
+  /** `id` is the heading in the language, by which an error is tied to the rule whichever version is read. */
+  | { type: 'rule'; id?: string; heading: string; body: string[]; table?: TableData; examples?: { target: string; gloss: string }[] }
   | {
       type: 'exercise';
       instruction: string;
@@ -117,7 +120,9 @@ export type Block =
       /** Nothing but the listed answers is right, so the exercise is checked without a language model. */
       fixed?: boolean;
     }
-  | { type: 'items'; entries: { headword: string; gloss: string; example: string; exampleGloss: string }[] }
+  /** From B1 the gloss is a definition in the language, and the English is shown on hover. */
+  | { type: 'items'; heading?: string; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
+  /** An authentic text with no paragraphs is a short passage to learn by heart, given whole in its title. */
   | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; paragraphs: string[]; translation?: string; source: string }
   /** `text` is read aloud whole. Each sentence of `dictation` is then read for the learner to write down. */
   | { type: 'listening'; title: string; instruction: string; text: string[]; dictation: string[] }
@@ -132,6 +137,8 @@ export type Block =
       /** Items the conversation is built to call for. */
       items: string[];
     }
+  /** The learner tells a story more than once, in less time each time, to gain fluency. `minutes` gives the length of each telling, two at most. */
+  | { type: 'retelling'; instruction: string; minutes: number[] }
   /** The learner's latest conversation in this section, corrected. */
   | { type: 'debrief' }
   /** The end of the test, where the learner's own errors are listed. */
@@ -258,7 +265,11 @@ export interface LoadedPack {
   items: Item[];
   art: ArtRecord[];
   glosses: Record<string, GlossEntry>;
+  /** Short instructions the app repeats, in English and in the language. */
+  phrases: Record<string, string>;
   sections: Section[];
+  /** The same sections, in the same order, with all of their course text in English. */
+  sectionsInEnglish: Section[];
 }
 
 export interface Enrollment {
@@ -269,13 +280,25 @@ export interface Enrollment {
 export const STRICTNESS = ['lenient', 'standard', 'strict'] as const;
 export type Strictness = (typeof STRICTNESS)[number];
 
-/** Break: full sessions with new material. Term: a short review-only session that protects what is known. */
+/** Break: full sessions, with reviews first and then new material. Term: short review sessions, which protect what is known and add nothing. */
 export const STUDY_MODES = ['break', 'term'] as const;
 export type StudyMode = (typeof STUDY_MODES)[number];
 
+/** gradual: the course text passes into the language being learned, level by level. english: it stays in English. */
+export const COURSE_TEXTS = ['gradual', 'english'] as const;
+export type CourseText = (typeof COURSE_TEXTS)[number];
+
+/** The shortest and the longest of each kind of session, in minutes. A shorter full session leaves no time for new material, and a longer one adds more than can be reviewed. */
+export const FULL_MINUTES = [20, 120] as const;
+export const REVIEW_MINUTES = [5, 20] as const;
+
 export interface Preferences {
+  courseText: CourseText;
   studyMode: StudyMode;
+  /** The length of a full session. */
   dailyMinutes: number;
+  /** The length of a review session. */
+  reviewMinutes: number;
   /** In US dollars. */
   monthlyLimit: number;
   /** The share of a test that must be right to pass, as a whole percentage. */
@@ -587,6 +610,11 @@ export interface Bridge {
   restoreData(): Promise<Profile | null>;
   keyStatus(id: number): Promise<KeyStatus>;
   saveKeys(id: number, keys: KeyEntry): Promise<KeyStatus>;
+  /** True in an app made for a trial, which carries locked keys. */
+  trialOffered(): Promise<boolean>;
+  tryTrial(code: string): Promise<boolean>;
+  /** Unlocks the trial's keys for a learner, and lowers the spending limit. */
+  useTrial(id: number, code: string): Promise<Profile>;
   /** Asks the provider whether it accepts a key. Nothing is stored. */
   tryKey(service: Service, choice: KeyChoice): Promise<KeyTrial>;
   /** Scores by language, leaving out languages that have none. */

@@ -18,7 +18,7 @@ vi.spyOn(console, 'error').mockImplementation(() => {});
 
 const packs = loadPacks(join(__dirname, '..', 'packs'));
 const spanish = packs.find((p) => p.manifest.code === 'es')!;
-const SECTION = spanish.sections[0]!.id;
+const SECTION = spanish.sections.find((s) => s.id === 'object-pronouns')!.id;
 const NOW = new Date('2027-06-15T12:00:00Z');
 const azure = { provider: 'azure', key: 'k', region: 'eastus' };
 const KEYS: Record<Service, KeyChoice> = { languageModel: { provider: 'anthropic', key: 'k' }, textToSpeech: azure, speechToText: azure, pronunciation: azure };
@@ -190,7 +190,7 @@ describe('the feedback', () => {
     await s.talk.end(s.id, c, NOW);
     const { cards } = s.engine.reviewSession(s.id, 'es', NOW);
     expect(cards).toHaveLength(1);
-    expect(cards[0]).toMatchObject({ instruction: 'Fill in the gap.', prompt: '___ presté mi coche a Juan. (I lent my car to Juan.)' });
+    expect(cards[0]).toMatchObject({ instruction: 'Completa la oración.', prompt: '___ presté mi coche a Juan. (I lent my car to Juan.)' });
     expect(s.engine.answer(s.id, 'es', cards[0]!.itemId, 'production', 'Lo', 3000, true, NOW)).toEqual({ correct: false, expected: 'Le' });
     const later = new Date(NOW.getTime() + 3 * 864e5);
     expect(s.engine.reviewSession(s.id, 'es', later).cards).toHaveLength(1);

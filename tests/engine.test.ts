@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadPacks } from '../src/main/packs';
 import { Store } from '../src/main/store';
-import { Engine, MAINTENANCE_MINUTES } from '../src/main/engine';
+import { Engine } from '../src/main/engine';
 import { backupProfile, BACKUPS_KEPT, exportProfile, restoreProfile, TABLES } from '../src/main/export';
 import { scores } from '../src/main/scores';
 import { matches } from '../src/shared/answers';
@@ -144,11 +144,16 @@ describe('sixty days of reviews', () => {
 });
 
 describe('sessions', () => {
-  it('gives a term session ten minutes and orders it by frequency and risk', () => {
-    const { engine, id } = setUp('term');
+  it('gives a review session its own length and orders it by frequency and risk', () => {
+    const { store, engine, id } = setUp('term');
     engine.introduce(id, 'de', SECTION, START);
     const session = engine.reviewSession(id, 'de', START);
-    expect(session.minutes).toBe(MAINTENANCE_MINUTES);
+    expect(session.minutes).toBe(10);
+    // A shorter one holds fewer.
+    store.updatePreferences(id, { reviewMinutes: 5 });
+    expect(engine.study(id, 'de', START).reviewMinutes).toBeLessThanOrEqual(5);
+    expect(() => store.updatePreferences(id, { reviewMinutes: 45 })).toThrow('review session');
+    expect(() => store.updatePreferences(id, { dailyMinutes: 10 })).toThrow('full session');
     // Nothing has been reviewed, so every item is equally at risk and the most frequent comes first.
     const ranks = session.cards.map((c) => german.items.find((i) => i.id === c.itemId)!.rank);
     const firstPass = ranks.slice(0, german.items.length);

@@ -1,5 +1,6 @@
 import { matches } from '../shared/answers';
 import { locate } from '../shared/course';
+import { explanationsIn } from '../shared/coursetext';
 import { answerPlaces, type AnswerPlace } from '../shared/places';
 import type { AnswerError, Attempt, LoadedPack, Section, SectionAnswers, TestResult } from '../shared/types';
 import type { Engine } from './engine';
@@ -114,6 +115,8 @@ export class Assessor {
       else open.push(entry);
     }
 
+    const level = locate(pack, sectionId)?.level ?? 'A1';
+    const { strictness, courseText } = this.store.profile(profileId);
     let problem: string | undefined;
     // Compositions have their own rubric, so each kind is one call.
     for (const group of [open.filter((e) => !e.asked.long), open.filter((e) => e.asked.long)]) {
@@ -123,7 +126,7 @@ export class Assessor {
           readAnswers(
             model,
             pack.manifest.name,
-            locate(pack, sectionId)?.level ?? 'A1',
+            level,
             group.map(({ row, asked }) => ({
               instruction: asked.instruction,
               prompt: asked.prompt,
@@ -131,9 +134,9 @@ export class Assessor {
               samples: asked.answers,
               long: asked.long,
             })),
+            explanationsIn(pack.manifest.name, level, courseText),
           ),
         );
-        const { strictness } = this.store.profile(profileId);
         group.forEach(({ row, asked }, i) => this.keep(profileId, code, row, asked, settle(readings[i]!, strictness), now));
       } catch (error) {
         if (!(error instanceof ServiceError)) throw error;

@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { SERVICES, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type NewProfile, type Profile } from '../../../shared/types';
+import { FULL_MINUTES, SERVICES, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type NewProfile, type Profile } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
+import { TrialCode } from './TrialCode';
 import { LanguageEditor } from './LanguageEditor';
 import { Logotype } from '../parts/Logotype';
 
@@ -17,7 +18,8 @@ export function FirstRun({
   onCancel,
 }: {
   packs: LoadedPack[];
-  onDone: (profile: NewProfile, keys: KeyEntry) => Promise<void>;
+  /** `code` is a class code that was accepted, which stands in for the keys. */
+  onDone: (profile: NewProfile, keys: KeyEntry, code?: string) => Promise<void>;
   /** Called when the learner restores an export or a backup in place of creating a profile. */
   onRestored: (profile: Profile) => void;
   onCancel?: () => void;
@@ -31,6 +33,7 @@ export function FirstRun({
   const [passMark, setPassMark] = useState('85');
   const [backupFolder, setBackupFolder] = useState<string | null>(null);
   const [keys, setKeys] = useState<KeyEntry>({});
+  const [code, setCode] = useState<string>();
   const [busy, setBusy] = useState(false);
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState('');
@@ -42,8 +45,8 @@ export function FirstRun({
     name.trim().length > 0,
     enrollments.length > 0,
     Number.isFinite(minutes) &&
-      minutes >= 5 &&
-      minutes <= 600 &&
+      minutes >= FULL_MINUTES[0] &&
+      minutes <= FULL_MINUTES[1] &&
       monthlyLimit.trim() !== '' &&
       Number.isFinite(limit) &&
       limit >= 0 &&
@@ -75,7 +78,7 @@ export function FirstRun({
     if (step < STEPS.length - 1) return goTo(step + 1);
     setBusy(true);
     try {
-      await onDone({ name: name.trim(), enrollments, dailyMinutes: minutes, monthlyLimit: limit, passMark: pass, backupFolder }, keys);
+      await onDone({ name: name.trim(), enrollments, dailyMinutes: minutes, monthlyLimit: limit, passMark: pass, backupFolder }, keys, code);
     } catch (error) {
       setProblem(error instanceof Error ? error.message : String(error));
       setBusy(false);
@@ -142,7 +145,7 @@ export function FirstRun({
               <>
                 <h1 className="t-section-title">Global Preferences</h1>
                 <label className="labeled">
-                  <span className="t-label">Minutes a day</span>
+                  <span className="t-label">Minutes a day, from {FULL_MINUTES.join(' to ')}</span>
                   <input className="field" inputMode="numeric" value={dailyMinutes} onChange={(e) => setDailyMinutes(e.target.value)} />
                 </label>
                 <label className="labeled">
@@ -166,6 +169,9 @@ export function FirstRun({
             {step === 3 && (
               <>
                 <h1 className="t-section-title">Service Keys</h1>
+                <TrialCode accepted={code !== undefined} onAccept={setCode} />
+                {code === undefined && (
+                  <>
                 <p className="t-body">
                   Jeronimo needs outside services to run, and each has its own service key. The good news is that this keeps Jeronimo
                   free, with its source public, and means your data is never stored anywhere but this computer. The “bad” news is that
@@ -180,6 +186,8 @@ export function FirstRun({
                   onAccept={async (service, choice) => setKeys((now) => ({ ...now, [service]: choice }))}
                   onBusy={setChecking}
                 />
+                  </>
+                )}
                 <p className="t-gloss">{LATER}</p>
               </>
             )}

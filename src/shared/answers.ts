@@ -5,6 +5,7 @@
 function tidy(text: string): string {
   return text
     .normalize('NFC')
+    .replace(/[‘’]/g, "'")
     .replace(/[.!?;,]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();

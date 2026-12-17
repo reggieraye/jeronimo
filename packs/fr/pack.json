@@ -1,7 +1,7 @@
 {
   "code": "fr",
   "name": "French",
-  "status": "planned",
+  "status": "active",
   "script": "Latin",
   "explanationLanguage": "en",
   "license": "CC BY-SA 4.0",
@@ -27,7 +27,6 @@
     "name": "WordReference",
     "urlTemplate": "https://www.wordreference.com/fren/{word}"
   },
-  "note": "The French course has not been written yet.",
   "variants": [
     {
       "id": "fr",
@@ -38,5 +37,87 @@
       "name": "Quebec"
     }
   ],
-  "course": []
+  "course": [
+    {
+      "level": "A2",
+      "units": [
+        {
+          "title": "Telling What Happened",
+          "sections": [
+            {
+              "title": "The Passé Composé",
+              "file": "sections/passe-compose.json",
+              "draft": true
+            },
+            {
+              "title": "The Imperfect"
+            },
+            {
+              "title": "The Imperfect and the Passé Composé"
+            },
+            {
+              "title": "Object Pronouns"
+            },
+            {
+              "title": "Comparisons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "units": [
+        {
+          "title": "Wishes, Feelings, and Doubts",
+          "sections": [
+            {
+              "title": "The Present Subjunctive",
+              "file": "sections/present-subjunctive-fr.json",
+              "draft": true
+            },
+            {
+              "title": "The Future and the Conditional"
+            },
+            {
+              "title": "Relative Pronouns"
+            },
+            {
+              "title": "The Pronouns Y and En"
+            },
+            {
+              "title": "Reported Speech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "units": [
+        {
+          "title": "Conditions and Consequences",
+          "sections": [
+            {
+              "title": "Unreal Conditions",
+              "file": "sections/unreal-conditions-fr.json",
+              "draft": true
+            },
+            {
+              "title": "The Past Conditional"
+            },
+            {
+              "title": "The Past Subjunctive"
+            },
+            {
+              "title": "Concession"
+            },
+            {
+              "title": "Cause and Consequence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

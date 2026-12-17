@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { STRICTNESS, STUDY_MODES, type Enrollment, type KeyStatus, type LoadedPack, type Preferences, type Profile, type Strictness, type StudyMode } from '../../../shared/types';
+import { COURSE_TEXTS, FULL_MINUTES, REVIEW_MINUTES, STRICTNESS, STUDY_MODES, type CourseText, type Enrollment, type KeyStatus, type LoadedPack, type Preferences, type Profile, type Strictness, type StudyMode } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
@@ -14,8 +14,13 @@ const STRICTNESS_MEANS: Record<Strictness, string> = {
 };
 
 const STUDY_MODE_NAMES: Record<StudyMode, string> = {
-  break: 'Full sessions, with new material',
-  term: 'Review only, 10 minutes',
+  break: 'Full sessions',
+  term: 'Review sessions',
+};
+
+const COURSE_TEXT_NAMES: Record<CourseText, string> = {
+  gradual: 'Gradually the language I am learning',
+  english: 'English throughout',
 };
 
 /** A number that is saved when the learner leaves the field, if it is within range. */
@@ -58,12 +63,6 @@ function NumberSetting({
       </span>
     </label>
   );
-}
-
-/** How a session of the given length is divided, in the proportions the spec sets for the core stage. */
-function split(minutes: number): string {
-  const share = (part: number) => Math.round((minutes * part) / 60);
-  return `At ${minutes} minutes, about ${share(15)} go to reviews, ${share(20)} to grammar and new items, ${share(12)} to reading and listening, and ${share(13)} to speaking.`;
 }
 
 export function Settings({
@@ -118,7 +117,7 @@ export function Settings({
             {profile.name}
           </button>
         </div>
-        <div className="page-center" style={{ justifyContent: 'flex-start', paddingTop: 24 }}>
+        <div className="page-center from-top">
           <div className="column settings">
             <h1 className="t-section-title">Settings</h1>
 
@@ -130,6 +129,23 @@ export function Settings({
                 onChange={(e) => void setEnrollments(e)}
                 confirmRemoval
               />
+              <div className="setting">
+                <label className="labeled">
+                  <span className="t-label">Language of the course text</span>
+                  <select className="select" value={profile.courseText} onChange={(e) => void update({ courseText: e.target.value as CourseText })}>
+                    {COURSE_TEXTS.map((text) => (
+                      <option key={text} value={text}>
+                        {COURSE_TEXT_NAMES[text]}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <p className="t-gloss">
+                  {profile.courseText === 'gradual'
+                    ? 'Everything is explained in English at A1. Short instructions change at A2, all instructions and definitions at B1, and grammar and corrections at B2.'
+                    : 'Instructions, definitions, grammar, and corrections are in English at every level.'}
+                </p>
+              </div>
             </section>
 
             {tested.length > 0 && (
@@ -161,25 +177,36 @@ export function Settings({
                   ))}
                 </select>
               </label>
-              {profile.studyMode === 'term' && (
-                <p className="t-gloss">
-                  Review-only sessions are meant for times when you cannot study regularly. They add no new material, and reviews
-                  come due less often.
-                </p>
-              )}
+              <p className="t-gloss">
+                {profile.studyMode === 'term'
+                  ? 'A review session brings back what you are closest to forgetting, and adds nothing new. It is meant for times when you cannot study regularly.'
+                  : 'A full session begins with reviews, for about a quarter of its length, and then goes on to new material.'}
+              </p>
               </div>
               <div className="setting">
-              <NumberSetting
-                label="Minutes a day"
-                unit="minutes"
-                value={profile.dailyMinutes}
-                min={5}
-                max={600}
-                onCommit={(dailyMinutes) => void update({ dailyMinutes })}
-              />
+              {profile.studyMode === 'term' ? (
+                <NumberSetting
+                  key="review"
+                  label="Minutes a day"
+                  unit="minutes"
+                  value={profile.reviewMinutes}
+                  min={REVIEW_MINUTES[0]}
+                  max={REVIEW_MINUTES[1]}
+                  onCommit={(reviewMinutes) => void update({ reviewMinutes })}
+                />
+              ) : (
+                <NumberSetting
+                  key="full"
+                  label="Minutes a day"
+                  unit="minutes"
+                  value={profile.dailyMinutes}
+                  min={FULL_MINUTES[0]}
+                  max={FULL_MINUTES[1]}
+                  onCommit={(dailyMinutes) => void update({ dailyMinutes })}
+                />
+              )}
               <p className="t-gloss">
-                Each part of a session is scaled to this length. {split(profile.dailyMinutes)} A shorter session covers the same
-                course over more days. Reviews always come first.
+                From {(profile.studyMode === 'term' ? REVIEW_MINUTES : FULL_MINUTES).join(' to ')} minutes.
               </p>
               </div>
             </section>
@@ -251,6 +278,10 @@ export function Settings({
 
             <section className="settings-group">
               <h2 className="t-rule-heading">Your data</h2>
+              <p className="t-gloss">
+                Because of the way Jeronimo is built, all of your data lives on your computer, and only you have access to it. If you lose your computer without having set up a backup, no one will
+                have your data, not even you. Note, however, that what you write and say is sent to the services whose keys are entered above.
+              </p>
               <div className="row">
                 <p className="t-body">Scores for each course</p>
                 <button className="quiet" onClick={onScores}>
@@ -271,10 +302,6 @@ export function Settings({
                 {exported || 'The download can be restored on another computer from the first screen of a new installation.'}
               </p>
               </div>
-              <p className="t-body">
-                Because of the way Jeronimo is built, all of your data lives on your computer, and only you have access to it. If you lose the computer and have no backup, no one will have your
-                data, not even you. What you write and say is sent to the services whose keys you entered, so that they can grade it and answer you.
-              </p>
             </section>
           </div>
         </div>

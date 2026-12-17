@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { locate, placeName } from '../../../shared/course';
 import type { LoadedPack, Position, Profile, ReviewSession, StudyState } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
@@ -15,13 +16,19 @@ type Stage =
   | { name: 'placement'; placed: boolean }
   | { name: 'review'; session: ReviewSession }
   | { name: 'contents'; state: StudyState }
-  | { name: 'section'; id: string; position: Position; next: string | null };
+  | { name: 'section'; id: string; position: Position; state: StudyState };
+
+/** Where the learner stands, as it is written wherever the app says so. */
+function placeOfLearner(pack: LoadedPack, state: StudyState): string {
+  const at = state.next === null ? null : locate(pack, state.next);
+  return at ? placeName(at) : `Level ${state.level}`;
+}
 
 /** A remark at the head of the contents, where there is something to say. */
 function remark(pack: LoadedPack, state: StudyState, term: boolean): string | undefined {
   if (term) return state.due > 0 ? `${REVIEW_ONLY} ${HOW_TO_CHANGE}` : `${REVIEW_ONLY} Nothing more is due for review today. ${HOW_TO_CHANGE}`;
   if (pack.sections.length === 0) return pack.manifest.note ?? 'This course has not been written yet.';
-  if (!state.placed) return 'Open the section where you want to begin, and press “Begin here” under its title.';
+  if (!state.placed) return 'Open the section where you want to begin.';
   if (state.complete) return 'You have finished this course.';
   if (state.next === null) return `Your place is in Level ${state.level}. The next section there has not been written yet.`;
   return undefined;
@@ -93,14 +100,15 @@ export function Study({
           reviewMinutes={state.reviewMinutes}
           explainReviews={!state.reviewed}
           onReview={() => void startReview()}
-          onOpen={(id) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, next: state.next })}
+          onOpen={(id) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, state })}
           onHome={onHome}
         />
       );
     }
 
     case 'section': {
-      const section = pack.sections.find((s) => s.id === stage.id)!;
+      const sections = profile.courseText === 'english' ? pack.sectionsInEnglish : pack.sections;
+      const section = sections.find((s) => s.id === stage.id)!;
       return (
         <SectionScreen
           key={section.id}
@@ -109,7 +117,8 @@ export function Study({
           section={section}
           start={stage.position}
           onPosition={(position, finished) => bridge().saveProgress(profile.id, code, section.id, position, finished)}
-          onBeginHere={section.id === stage.next ? undefined : () => bridge().beginAtSection(profile.id, code, section.id)}
+          elsewhere={stage.state.placed && section.id !== stage.state.next ? placeOfLearner(pack, stage.state) : undefined}
+          onBeginHere={section.id === stage.state.next ? undefined : () => bridge().beginAtSection(profile.id, code, section.id)}
           onContents={() => void showContents()}
           onHome={onHome}
         />

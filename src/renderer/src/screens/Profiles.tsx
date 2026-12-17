@@ -26,7 +26,7 @@ export function Profiles({
                 {profile.name}
               </button>
             ))}
-            <div className="footer" style={{ marginTop: 16 }}>
+            <div className="footer" style={{ marginTop: 'var(--space-text)' }}>
               {onBack ? (
                 <button className="quiet" onClick={onBack}>
                   Back

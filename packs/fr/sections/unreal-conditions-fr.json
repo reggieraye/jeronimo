@@ -1,0 +1,1342 @@
+{
+  "id": "unreal-conditions-fr",
+  "title": "Unreal Conditions",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: the Eiffel Tower",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "seurat-tour-eiffel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: forms and uses",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Si avec l'imparfait, puis le conditionnel",
+                "english": "Si with the imperfect, then the conditional"
+              },
+              "body": [
+                {
+                  "target": "Pour parler d'une situation imaginée, qui n'est pas vraie aujourd'hui ou qui est peu probable, on met le verbe qui suit *si* à l'imparfait. L'autre verbe se met au conditionnel présent.",
+                  "english": "To speak of an imagined situation, one that is not true today or is unlikely, put the verb after *si* in the imperfect. The other verb goes in the present conditional."
+                },
+                {
+                  "target": "Pour former le conditionnel, on prend le radical du futur et on ajoute les terminaisons de l'imparfait *‑ais, ‑ais, ‑ait, ‑ions, ‑iez, ‑aient*. Un verbe irrégulier au futur l'est aussi au conditionnel, et de la même manière.",
+                  "english": "To form the conditional, take the stem of the future and add the endings of the imperfect *‑ais, ‑ais, ‑ait, ‑ions, ‑iez, ‑aient*. A verb that is irregular in the future is irregular in the conditional too, and in the same way."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "parler",
+                  "finir",
+                  "avoir",
+                  "être",
+                  "aller"
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Futur, je",
+                      "english": "Future, je"
+                    },
+                    "cells": [
+                      "parler*ai*",
+                      "finir*ai*",
+                      "aur*ai*",
+                      "ser*ai*",
+                      "ir*ai*"
+                    ]
+                  },
+                  {
+                    "label": "je",
+                    "cells": [
+                      "parler*ais*",
+                      "finir*ais*",
+                      "aur*ais*",
+                      "ser*ais*",
+                      "ir*ais*"
+                    ]
+                  },
+                  {
+                    "label": "tu",
+                    "cells": [
+                      "parler*ais*",
+                      "finir*ais*",
+                      "aur*ais*",
+                      "ser*ais*",
+                      "ir*ais*"
+                    ]
+                  },
+                  {
+                    "label": "il, elle, on",
+                    "cells": [
+                      "parler*ait*",
+                      "finir*ait*",
+                      "aur*ait*",
+                      "ser*ait*",
+                      "ir*ait*"
+                    ]
+                  },
+                  {
+                    "label": "nous",
+                    "cells": [
+                      "parler*ions*",
+                      "finir*ions*",
+                      "aur*ions*",
+                      "ser*ions*",
+                      "ir*ions*"
+                    ]
+                  },
+                  {
+                    "label": "vous",
+                    "cells": [
+                      "parler*iez*",
+                      "finir*iez*",
+                      "aur*iez*",
+                      "ser*iez*",
+                      "ir*iez*"
+                    ]
+                  },
+                  {
+                    "label": "ils, elles",
+                    "cells": [
+                      "parler*aient*",
+                      "finir*aient*",
+                      "aur*aient*",
+                      "ser*aient*",
+                      "ir*aient*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Si j'*avais* le temps, j'*irais* à Paris.",
+                  "gloss": "If I had the time, I would go to Paris."
+                },
+                {
+                  "target": "Si la tour *était* à vendre, qui l'*achèterait* ?",
+                  "gloss": "If the tower were for sale, who would buy it?"
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Le possible et l'imaginé",
+                "english": "The possible and the imagined"
+              },
+              "body": [
+                {
+                  "target": "Avec *si* et le présent, on parle d'une chose possible, qu'on croit réelle. L'autre verbe est alors au présent, au futur ou à l'impératif.",
+                  "english": "With *si* and the present, you speak of something possible that you believe is real. The other verb is then in the present, the future, or the imperative."
+                },
+                {
+                  "target": "Avec *si* et l'imparfait, on imagine. On ne croit pas que la chose arrive, ou on sait qu'elle n'est pas vraie.",
+                  "english": "With *si* and the imperfect, you imagine. You do not believe that the thing will happen, or you know that it is not true."
+                },
+                {
+                  "target": "*Si j'étais vous* et *si j'étais toi* servent à donner un conseil.",
+                  "english": "*Si j'étais vous* and *si j'étais toi* are used to give advice."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Possible",
+                    "english": "Possible"
+                  },
+                  {
+                    "target": "Imaginé",
+                    "english": "Imagined"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Le temps",
+                      "english": "Time"
+                    },
+                    "cells": [
+                      "Si j'*ai* le temps, j'*irai*.",
+                      "Si j'*avais* le temps, j'*irais*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "L'argent",
+                      "english": "Money"
+                    },
+                    "cells": [
+                      "Si nous *gagnons*, nous *achèterons* une maison.",
+                      "Si nous *gagnions*, nous *achèterions* une maison."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "La pluie",
+                      "english": "Rain"
+                    },
+                    "cells": [
+                      "S'il *pleut*, on *reste* à la maison.",
+                      "S'il *pleuvait*, on *resterait* à la maison."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Une offre",
+                      "english": "An offer"
+                    },
+                    "cells": [
+                      "Si vous *voulez* la tour, *signez* ici.",
+                      "Si vous *vouliez* la tour, vous *signeriez* ici."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Si j'étais vous*, je ne signerais rien.",
+                  "gloss": "If I were you, I would not sign anything."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Si avec le plus-que-parfait, puis le conditionnel passé",
+                "english": "Si with the pluperfect, then the past conditional"
+              },
+              "body": [
+                {
+                  "target": "Pour imaginer un passé différent, on met le verbe qui suit *si* au plus-que-parfait, et l'autre verbe au conditionnel passé. Ce qu'on imagine n'est pas arrivé, et on ne peut plus le changer. On emploie souvent cette phrase pour exprimer un regret.",
+                  "english": "To imagine a different past, put the verb after *si* in the pluperfect and the other verb in the past conditional. What you imagine did not happen, and it can no longer be changed. This sentence is often used to express a regret."
+                },
+                {
+                  "target": "Les deux temps se forment avec *avoir* ou *être*, comme le passé composé. Le plus-que-parfait met l'auxiliaire à l'imparfait, et le conditionnel passé le met au conditionnel. Le participe s'accorde comme au passé composé.",
+                  "english": "Both tenses are formed with *avoir* or *être*, as in the passé composé. The pluperfect puts the auxiliary in the imperfect, and the past conditional puts it in the conditional. The participle agrees as it does in the passé composé."
+                },
+                {
+                  "target": "Dans les textes anciens, on trouve parfois le plus-que-parfait du subjonctif à la place de l'un ou l'autre temps, comme dans *s'il eût été* chez Pascal. Le sens est le même que *s'il avait été*.",
+                  "english": "In older texts you sometimes find the pluperfect subjunctive in place of either tense, as in Pascal's *s'il eût été*. It means the same as *s'il avait été*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Plus-que-parfait",
+                    "english": "Pluperfect"
+                  },
+                  {
+                    "target": "Conditionnel passé",
+                    "english": "Past conditional"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "savoir, je",
+                    "cells": [
+                      "j'*avais* su",
+                      "j'*aurais* su"
+                    ]
+                  },
+                  {
+                    "label": "venir, je",
+                    "cells": [
+                      "j'*étais* venu",
+                      "je *serais* venu"
+                    ]
+                  },
+                  {
+                    "label": "être, il",
+                    "cells": [
+                      "il *avait* été",
+                      "il *aurait* été"
+                    ]
+                  },
+                  {
+                    "label": "partir, elle",
+                    "cells": [
+                      "elle *était* partie",
+                      "elle *serait* partie"
+                    ]
+                  },
+                  {
+                    "label": "faire, nous",
+                    "cells": [
+                      "nous *avions* fait",
+                      "nous *aurions* fait"
+                    ]
+                  },
+                  {
+                    "label": "rester, ils",
+                    "cells": [
+                      "ils *étaient* restés",
+                      "ils *seraient* restés"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Si j'*avais su*, je ne *serais* pas *venu*.",
+                  "gloss": "If I had known, I would not have come."
+                },
+                {
+                  "target": "Si Eiffel n'*avait* pas *trouvé* d'usage à sa tour, on l'*aurait* peut-être *démolie*.",
+                  "gloss": "If Eiffel had not found a use for his tower, it might have been torn down."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Les conditions mixtes et le temps après si",
+                "english": "Mixed conditions and the tense after si"
+              },
+              "body": [
+                {
+                  "target": "On peut mêler les deux sortes de phrases. Une condition dans le passé peut avoir une conséquence dans le présent. Une condition qui est toujours vraie peut expliquer un fait passé.",
+                  "english": "The two kinds of sentence can be mixed. A condition in the past can have a consequence in the present. A condition that is still true can explain a past event."
+                },
+                {
+                  "target": "Après *si* qui exprime une condition, on ne met jamais le conditionnel ni le futur. Le conditionnel exprime ce qui dépend de la condition. Il appartient donc à l'autre partie de la phrase. On dit *si j'avais*, et jamais *si j'aurais*.",
+                  "english": "After *si* that expresses a condition, never use the conditional or the future. The conditional expresses what depends on the condition. It therefore belongs in the other part of the sentence. Say *si j'avais*, and never *si j'aurais*."
+                },
+                {
+                  "target": "Quand *si* veut dire « est-ce que », dans une question indirecte, tous les temps sont possibles, comme dans *je me demande s'il viendrait*.",
+                  "english": "When *si* means “whether”, in an indirect question, any tense is possible, as in *je me demande s'il viendrait*."
+                },
+                {
+                  "target": "Le conditionnel sert aussi à rapporter une information qu'on n'a pas vérifiée. Un journal écrira *il se serait fait passer pour un ministre*.",
+                  "english": "The conditional is also used to report information that has not been checked. A newspaper will write *il se serait fait passer pour un ministre*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Après si",
+                    "english": "After si"
+                  },
+                  {
+                    "target": "Dans l'autre partie",
+                    "english": "In the other part"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Possible",
+                      "english": "Possible"
+                    },
+                    "cells": [
+                      "Si tu *viens*,",
+                      "je *serai* content."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Imaginé au présent",
+                      "english": "Imagined in the present"
+                    },
+                    "cells": [
+                      "Si tu *venais*,",
+                      "je *serais* content."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Imaginé au passé",
+                      "english": "Imagined in the past"
+                    },
+                    "cells": [
+                      "Si tu *étais venu*,",
+                      "j'*aurais été* content."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Passé, puis présent",
+                      "english": "Past, then present"
+                    },
+                    "cells": [
+                      "Si tu *étais venu*,",
+                      "je *serais* content aujourd'hui."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Présent, puis passé",
+                      "english": "Present, then past"
+                    },
+                    "cells": [
+                      "Si tu *étais* plus aimable,",
+                      "je t'*aurais invité*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Si j'*avais pris* ce train, je *serais* à Paris maintenant.",
+                  "gloss": "If I had taken that train, I would be in Paris now."
+                },
+                {
+                  "target": "S'il *était* moins naïf, il ne lui *aurait* pas *donné* son argent.",
+                  "gloss": "If he were less naive, he would not have given him his money."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Mettez le verbe entre parenthèses à la forme qui convient.",
+                "english": "Put the verb in parentheses into the right form."
+              },
+              "prompts": [
+                {
+                  "prompt": "Si j'avais une tour, je la ___ (vendre).",
+                  "answers": [
+                    "vendrais"
+                  ]
+                },
+                {
+                  "prompt": "Si vous ___ (être) à ma place, que feriez-vous ?",
+                  "answers": [
+                    "étiez"
+                  ]
+                },
+                {
+                  "prompt": "Si le prix baisse, nous ___ (acheter) la maison.",
+                  "answers": [
+                    "achèterons",
+                    "achetons"
+                  ]
+                },
+                {
+                  "prompt": "S'il avait été plus méfiant, il ___ (garder) son argent.",
+                  "answers": [
+                    "aurait gardé"
+                  ]
+                },
+                {
+                  "prompt": "Si nous ___ (savoir), nous ne serions pas venus.",
+                  "answers": [
+                    "avions su"
+                  ]
+                },
+                {
+                  "prompt": "Si tu avais pris le train de huit heures, tu ___ (être) déjà à Paris.",
+                  "answers": [
+                    "serais"
+                  ]
+                },
+                {
+                  "prompt": "Je vous aiderais si je ___ (pouvoir).",
+                  "answers": [
+                    "pouvais"
+                  ]
+                },
+                {
+                  "prompt": "Si elle ___ (partir) plus tôt, elle n'aurait pas raté l'avion.",
+                  "answers": [
+                    "était partie"
+                  ]
+                },
+                {
+                  "prompt": "Si on ___ (démolir) la tour en 1909, Paris serait différent aujourd'hui.",
+                  "answers": [
+                    "avait démoli"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez chaque phrase pour parler d'une situation imaginée.",
+                "english": "Rewrite each sentence so that it speaks of an imagined situation."
+              },
+              "prompts": [
+                {
+                  "prompt": "Si j'ai le temps, j'irai au musée.",
+                  "answers": [
+                    "Si j'avais le temps, j'irais au musée."
+                  ]
+                },
+                {
+                  "prompt": "S'il pleut, nous resterons à l'hôtel.",
+                  "answers": [
+                    "S'il pleuvait, nous resterions à l'hôtel."
+                  ]
+                },
+                {
+                  "prompt": "Si vous lui faites confiance, vous perdrez votre argent.",
+                  "answers": [
+                    "Si vous lui faisiez confiance, vous perdriez votre argent."
+                  ]
+                },
+                {
+                  "prompt": "Si l'ascenseur tombe en panne, on prendra l'escalier.",
+                  "answers": [
+                    "Si l'ascenseur tombait en panne, on prendrait l'escalier."
+                  ]
+                },
+                {
+                  "prompt": "Si tu veux, je t'accompagne.",
+                  "answers": [
+                    "Si tu voulais, je t'accompagnerais."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "If I had known, I would not have come.",
+                  "answers": [
+                    "Si j'avais su, je ne serais pas venu.",
+                    "Si j'avais su, je ne serais pas venue."
+                  ]
+                },
+                {
+                  "prompt": "If he were more careful, he would not trust strangers.",
+                  "answers": [
+                    "S'il était plus prudent, il ne ferait pas confiance aux inconnus.",
+                    "S'il était plus prudent, il ne ferait pas confiance à des inconnus."
+                  ]
+                },
+                {
+                  "prompt": "If they had not saved the tower, it would no longer exist.",
+                  "answers": [
+                    "S'ils n'avaient pas sauvé la tour, elle n'existerait plus.",
+                    "Si on n'avait pas sauvé la tour, elle n'existerait plus."
+                  ]
+                },
+                {
+                  "prompt": "What would you do if you won the lottery?",
+                  "answers": [
+                    "Que feriez-vous si vous gagniez au loto ?",
+                    "Qu'est-ce que vous feriez si vous gagniez au loto ?",
+                    "Que ferais-tu si tu gagnais au loto ?",
+                    "Qu'est-ce que tu ferais si tu gagnais au loto ?",
+                    "Que feriez-vous si vous gagniez à la loterie ?",
+                    "Que ferais-tu si tu gagnais à la loterie ?"
+                  ]
+                },
+                {
+                  "prompt": "I would have called you if I had had your number.",
+                  "answers": [
+                    "Je t'aurais appelé si j'avais eu ton numéro.",
+                    "Je t'aurais appelée si j'avais eu ton numéro.",
+                    "Je vous aurais appelé si j'avais eu votre numéro.",
+                    "Je vous aurais appelée si j'avais eu votre numéro."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: buildings, fraud, and consequences",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Les bâtiments et les machines",
+                "english": "Buildings and machines"
+              },
+              "entries": [
+                {
+                  "headword": "la tour, les tours",
+                  "gloss": {
+                    "target": "un bâtiment très haut et étroit",
+                    "english": "tower"
+                  },
+                  "english": {
+                    "target": "tower",
+                    "english": ""
+                  },
+                  "example": "On voit la tour de partout dans le quartier.",
+                  "exampleGloss": "You can see the tower from everywhere in the neighborhood."
+                },
+                {
+                  "headword": "le fer",
+                  "gloss": {
+                    "target": "un métal gris et solide, qui rouille",
+                    "english": "iron"
+                  },
+                  "english": {
+                    "target": "iron",
+                    "english": ""
+                  },
+                  "example": "La tour Eiffel est en fer, et non en acier.",
+                  "exampleGloss": "The Eiffel Tower is made of iron, not steel."
+                },
+                {
+                  "headword": "la poutre, les poutres",
+                  "gloss": {
+                    "target": "une longue pièce de bois ou de métal qui soutient une construction",
+                    "english": "beam"
+                  },
+                  "english": {
+                    "target": "beam",
+                    "english": ""
+                  },
+                  "example": "Les poutres du toit sont en chêne.",
+                  "exampleGloss": "The beams of the roof are made of oak."
+                },
+                {
+                  "headword": "le rivet, les rivets",
+                  "gloss": {
+                    "target": "une petite pièce de métal qui assemble deux plaques",
+                    "english": "rivet"
+                  },
+                  "english": {
+                    "target": "rivet",
+                    "english": ""
+                  },
+                  "example": "Il a fallu plus de deux millions de rivets.",
+                  "exampleGloss": "More than two million rivets were needed."
+                },
+                {
+                  "headword": "l'ascenseur, les ascenseurs",
+                  "gloss": {
+                    "target": "une cabine qui monte et descend d'un étage à l'autre",
+                    "english": "elevator"
+                  },
+                  "english": {
+                    "target": "elevator",
+                    "english": ""
+                  },
+                  "example": "Si l'ascenseur était en panne, nous prendrions l'escalier.",
+                  "exampleGloss": "If the elevator were out of order, we would take the stairs."
+                },
+                {
+                  "headword": "l'antenne, les antennes",
+                  "gloss": {
+                    "target": "une tige de métal qui envoie ou reçoit des ondes",
+                    "english": "antenna"
+                  },
+                  "english": {
+                    "target": "antenna",
+                    "english": ""
+                  },
+                  "example": "On a fixé une antenne au sommet.",
+                  "exampleGloss": "An antenna was fixed to the top."
+                },
+                {
+                  "headword": "démolir",
+                  "gloss": {
+                    "target": "détruire un bâtiment",
+                    "english": "to demolish"
+                  },
+                  "english": {
+                    "target": "to demolish",
+                    "english": ""
+                  },
+                  "example": "La ville voulait démolir le vieux marché.",
+                  "exampleGloss": "The city wanted to tear down the old market."
+                },
+                {
+                  "headword": "entretenir",
+                  "gloss": {
+                    "target": "garder un bâtiment ou une machine en bon état",
+                    "english": "to maintain"
+                  },
+                  "english": {
+                    "target": "to maintain",
+                    "english": ""
+                  },
+                  "example": "Entretenir une tour en fer coûte très cher.",
+                  "exampleGloss": "Maintaining an iron tower costs a great deal."
+                },
+                {
+                  "headword": "la ferraille",
+                  "gloss": {
+                    "target": "les vieux morceaux de métal qu'on revend",
+                    "english": "scrap metal"
+                  },
+                  "english": {
+                    "target": "scrap metal",
+                    "english": ""
+                  },
+                  "example": "Le vieux pont a fini à la ferraille.",
+                  "exampleGloss": "The old bridge ended up as scrap."
+                },
+                {
+                  "headword": "le ferrailleur, les ferrailleurs",
+                  "gloss": {
+                    "target": "une personne qui achète et revend de la ferraille",
+                    "english": "scrap dealer"
+                  },
+                  "english": {
+                    "target": "scrap dealer",
+                    "english": ""
+                  },
+                  "example": "Le ferrailleur a pesé le métal avant de payer.",
+                  "exampleGloss": "The scrap dealer weighed the metal before paying."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "La fraude et la persuasion",
+                "english": "Fraud and persuasion"
+              },
+              "entries": [
+                {
+                  "headword": "l'escroc, les escrocs",
+                  "gloss": {
+                    "target": "une personne qui trompe les autres pour prendre leur argent",
+                    "english": "swindler"
+                  },
+                  "english": {
+                    "target": "swindler",
+                    "english": ""
+                  },
+                  "example": "L'escroc avait l'air parfaitement honnête.",
+                  "exampleGloss": "The swindler looked perfectly honest."
+                },
+                {
+                  "headword": "l'escroquerie, les escroqueries",
+                  "gloss": {
+                    "target": "le fait de tromper quelqu'un pour prendre son argent",
+                    "english": "swindle"
+                  },
+                  "english": {
+                    "target": "swindle",
+                    "english": ""
+                  },
+                  "example": "Cette offre est une escroquerie.",
+                  "exampleGloss": "This offer is a scam."
+                },
+                {
+                  "headword": "se faire passer pour",
+                  "gloss": {
+                    "target": "faire croire qu'on est quelqu'un d'autre",
+                    "english": "to pass oneself off as"
+                  },
+                  "english": {
+                    "target": "to pass oneself off as",
+                    "english": ""
+                  },
+                  "example": "Il se faisait passer pour un médecin.",
+                  "exampleGloss": "He passed himself off as a doctor."
+                },
+                {
+                  "headword": "tromper",
+                  "gloss": {
+                    "target": "faire croire à quelqu'un une chose fausse",
+                    "english": "to deceive"
+                  },
+                  "english": {
+                    "target": "to deceive",
+                    "english": ""
+                  },
+                  "example": "Ne vous laissez pas tromper par son sourire.",
+                  "exampleGloss": "Do not let yourself be fooled by his smile."
+                },
+                {
+                  "headword": "le pot-de-vin, les pots-de-vin",
+                  "gloss": {
+                    "target": "de l'argent donné en secret pour obtenir une faveur",
+                    "english": "bribe"
+                  },
+                  "english": {
+                    "target": "bribe",
+                    "english": ""
+                  },
+                  "example": "Le fonctionnaire a refusé le pot-de-vin.",
+                  "exampleGloss": "The official refused the bribe."
+                },
+                {
+                  "headword": "méfiant, méfiante",
+                  "gloss": {
+                    "target": "qui ne fait pas facilement confiance",
+                    "english": "wary"
+                  },
+                  "english": {
+                    "target": "wary",
+                    "english": ""
+                  },
+                  "example": "Les ferrailleurs n'étaient pas assez méfiants.",
+                  "exampleGloss": "The scrap dealers were not wary enough."
+                },
+                {
+                  "headword": "faire confiance à",
+                  "gloss": {
+                    "target": "croire qu'une personne est honnête",
+                    "english": "to trust"
+                  },
+                  "english": {
+                    "target": "to trust",
+                    "english": ""
+                  },
+                  "example": "Je ne ferais jamais confiance à un inconnu.",
+                  "exampleGloss": "I would never trust a stranger."
+                },
+                {
+                  "headword": "une bonne affaire",
+                  "gloss": {
+                    "target": "un achat avantageux",
+                    "english": "a good deal"
+                  },
+                  "english": {
+                    "target": "a good deal",
+                    "english": ""
+                  },
+                  "example": "Si c'était une si bonne affaire, il l'achèterait lui-même.",
+                  "exampleGloss": "If it were such a good deal, he would buy it himself."
+                },
+                {
+                  "headword": "avoir honte",
+                  "gloss": {
+                    "target": "se sentir coupable ou ridicule",
+                    "english": "to be ashamed"
+                  },
+                  "english": {
+                    "target": "to be ashamed",
+                    "english": ""
+                  },
+                  "example": "Il avait trop honte pour en parler.",
+                  "exampleGloss": "He was too ashamed to talk about it."
+                },
+                {
+                  "headword": "porter plainte",
+                  "gloss": {
+                    "target": "dire à la police ou à la justice qu'on a été victime",
+                    "english": "to file a complaint"
+                  },
+                  "english": {
+                    "target": "to file a complaint",
+                    "english": ""
+                  },
+                  "example": "Si on vous volait, porteriez-vous plainte ?",
+                  "exampleGloss": "If someone robbed you, would you file a complaint?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "La cause et la conséquence",
+                "english": "Cause and consequence"
+              },
+              "entries": [
+                {
+                  "headword": "à cause de",
+                  "gloss": {
+                    "target": "par la faute de",
+                    "english": "because of"
+                  },
+                  "english": {
+                    "target": "because of",
+                    "english": ""
+                  },
+                  "example": "Le chantier a pris du retard à cause de la pluie.",
+                  "exampleGloss": "The construction work fell behind because of the rain."
+                },
+                {
+                  "headword": "grâce à",
+                  "gloss": {
+                    "target": "avec l'aide de quelque chose de positif",
+                    "english": "thanks to"
+                  },
+                  "english": {
+                    "target": "thanks to",
+                    "english": ""
+                  },
+                  "example": "La tour a été sauvée grâce à la radio.",
+                  "exampleGloss": "The tower was saved thanks to radio."
+                },
+                {
+                  "headword": "sinon",
+                  "gloss": {
+                    "target": "si ce n'est pas le cas",
+                    "english": "otherwise"
+                  },
+                  "english": {
+                    "target": "otherwise",
+                    "english": ""
+                  },
+                  "example": "Payez aujourd'hui, sinon l'offre disparaîtra.",
+                  "exampleGloss": "Pay today, otherwise the offer will disappear."
+                },
+                {
+                  "headword": "au cas où",
+                  "gloss": {
+                    "target": "pour se préparer à une chose qui pourrait arriver ; suivi du conditionnel",
+                    "english": "in case"
+                  },
+                  "english": {
+                    "target": "in case",
+                    "english": ""
+                  },
+                  "example": "Prenez un parapluie, au cas où il pleuvrait.",
+                  "exampleGloss": "Take an umbrella in case it rains."
+                },
+                {
+                  "headword": "entraîner",
+                  "gloss": {
+                    "target": "avoir pour conséquence",
+                    "english": "to lead to"
+                  },
+                  "english": {
+                    "target": "to lead to",
+                    "english": ""
+                  },
+                  "example": "Une seule erreur peut entraîner la ruine.",
+                  "exampleGloss": "A single mistake can lead to ruin."
+                },
+                {
+                  "headword": "par conséquent",
+                  "gloss": {
+                    "target": "pour cette raison",
+                    "english": "consequently"
+                  },
+                  "english": {
+                    "target": "consequently",
+                    "english": ""
+                  },
+                  "example": "Il a menti. Par conséquent, plus personne ne le croit.",
+                  "exampleGloss": "He lied. Consequently, nobody believes him anymore."
+                },
+                {
+                  "headword": "sauver",
+                  "gloss": {
+                    "target": "empêcher qu'une chose disparaisse ou qu'une personne meure",
+                    "english": "to save"
+                  },
+                  "english": {
+                    "target": "to save",
+                    "english": ""
+                  },
+                  "example": "La radio a sauvé la tour.",
+                  "exampleGloss": "Radio saved the tower."
+                },
+                {
+                  "headword": "regretter",
+                  "gloss": {
+                    "target": "être triste de ce qu'on a fait ou de ce qu'on n'a pas fait",
+                    "english": "to regret"
+                  },
+                  "english": {
+                    "target": "to regret",
+                    "english": ""
+                  },
+                  "example": "Je regrette de ne pas avoir appris le piano.",
+                  "exampleGloss": "I regret not having learned the piano."
+                },
+                {
+                  "headword": "si seulement",
+                  "gloss": {
+                    "target": "exprime un souhait ou un regret",
+                    "english": "if only"
+                  },
+                  "english": {
+                    "target": "if only",
+                    "english": ""
+                  },
+                  "example": "Si seulement j'avais su !",
+                  "exampleGloss": "If only I had known!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: The Tower That Was to Disappear",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "La tour qui devait disparaître",
+              "paragraphs": [
+                "La tour Eiffel a été construite pour l'Exposition universelle de 1889, qui célébrait le centenaire de la Révolution française. Deux cent cinquante ouvriers l'ont montée en deux ans, deux mois et cinq jours, avec environ deux millions et demi de rivets. Avec ses 300 mètres, elle était alors la construction la plus haute du monde. Avant même le début des travaux, une cinquantaine d'artistes, parmi lesquels l'écrivain Guy de Maupassant et le compositeur Charles Gounod, avaient protesté dans le journal Le Temps contre cette tour, qu'ils trouvaient inutile et monstrueuse.",
+                "Elle n'était pourtant pas faite pour durer. Gustave Eiffel avait le droit de l'exploiter pendant vingt ans, jusqu'au 31 décembre 1909. Ensuite, elle appartiendrait à la Ville de Paris, qui pourrait la démolir. Eiffel a donc voulu prouver qu'elle était utile à la science. En 1903, comme l'armée refusait de payer, il a financé lui-même les essais de télégraphie sans fil du capitaine Gustave Ferrié, et une antenne a été fixée au sommet. En 1910, son droit a été prolongé de soixante-dix ans. Pendant la Première Guerre mondiale, la station de la tour a intercepté des messages ennemis. Sans la radio, la tour aurait peut-être disparu.",
+                "Selon un livre publié en 1961, un escroc né en Bohême, Victor Lustig, se serait fait passer en 1925 pour un haut fonctionnaire du ministère des Postes et Télégraphes. Il aurait réuni des ferrailleurs dans un grand hôtel et leur aurait expliqué que l'entretien de la tour coûtait trop cher et que l'État allait la vendre comme ferraille. L'un d'eux aurait payé, en ajoutant un pot-de-vin, et Lustig serait parti pour l'Autriche avec l'argent. La victime aurait eu trop honte pour porter plainte. Certains doutent aujourd'hui que cette histoire soit vraie.",
+                "Si Eiffel n'avait pas défendu sa tour, Paris n'aurait pas aujourd'hui son monument le plus célèbre."
+              ],
+              "source": "Written for this course. The facts about the tower are from the French Wikipedia article “Tour Eiffel”; the story of the sale is told in James F. Johnson and Floyd Miller, The Man Who Sold the Eiffel Tower (1961), as summarized in the Wikipedia articles “Tour Eiffel” and “Victor Lustig”"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Le nez de Cléopâtre",
+              "paragraphs": [
+                "Qui voudra connaître à plein la vanité de l'homme n'a qu'à considérer les causes et les effets de l'amour. La cause en est un je ne sais quoi (Corneille), et les effets en sont effroyables. Ce je ne sais quoi, si peu de chose qu'on ne peut le reconnaître, remue toute la terre, les princes, les armées, le monde entier.",
+                "Le nez de Cléopâtre : s'il eût été plus court, toute la face de la terre aurait changé."
+              ],
+              "source": "Blaise Pascal, Pensées, fragment 162 in the edition of Léon Brunschvicg, from Wikisource"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Répondez en français, par des phrases complètes.",
+                "english": "Answer in French, in complete sentences."
+              },
+              "prompts": [
+                {
+                  "prompt": "Jusqu'à quand Gustave Eiffel avait-il le droit d'exploiter la tour ?",
+                  "answers": [
+                    "Il avait le droit de l'exploiter jusqu'au 31 décembre 1909.",
+                    "Il l'avait jusqu'au 31 décembre 1909.",
+                    "Jusqu'au 31 décembre 1909."
+                  ]
+                },
+                {
+                  "prompt": "Que serait-il peut-être arrivé à la tour sans la radio ?",
+                  "answers": [
+                    "Sans la radio, la tour aurait peut-être disparu.",
+                    "Elle aurait peut-être disparu.",
+                    "Elle aurait peut-être été démolie.",
+                    "Sans la radio, elle aurait peut-être été démolie."
+                  ]
+                },
+                {
+                  "prompt": "Selon le livre de 1961, pour qui Victor Lustig se serait-il fait passer ?",
+                  "answers": [
+                    "Il se serait fait passer pour un haut fonctionnaire du ministère des Postes et Télégraphes.",
+                    "Il se serait fait passer pour un haut fonctionnaire.",
+                    "Pour un haut fonctionnaire du ministère des Postes et Télégraphes."
+                  ]
+                },
+                {
+                  "prompt": "Selon Pascal, que se serait-il passé si le nez de Cléopâtre avait été plus court ?",
+                  "answers": [
+                    "Toute la face de la terre aurait changé.",
+                    "Si le nez de Cléopâtre avait été plus court, toute la face de la terre aurait changé.",
+                    "Le monde aurait changé."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Le vendeur de billets",
+              "instruction": {
+                "target": "Écoutez le récit une fois sans le lire. Ensuite, écrivez les quatre phrases qu'on vous lit.",
+                "english": "Listen to the story once without reading it. Then write down the four sentences that are read to you."
+              },
+              "text": [
+                "L'été dernier, je faisais la queue au pied de la tour Eiffel. Un homme très bien habillé s'est approché de moi. Il m'a dit que, si je lui donnais vingt euros, il me ferait monter tout de suite, sans attendre. Ça me semblait une bonne affaire, et j'ai sorti mon portefeuille.",
+                "Heureusement, une dame qui attendait derrière moi m'a retenu le bras. « Si j'étais vous, je garderais mon argent », m'a-t-elle dit. L'homme est parti très vite. La dame m'a expliqué qu'elle l'avait vu la veille avec un autre touriste, et que ses billets étaient faux.",
+                "Si elle n'avait pas été là, j'aurais perdu vingt euros. Si j'avais eu un peu plus de patience, je n'aurais jamais parlé à cet homme. Aujourd'hui, quand on me propose une affaire trop belle pour être vraie, je me méfie."
+              ],
+              "dictation": [
+                "Ça me semblait une bonne affaire.",
+                "Si j'étais vous, je garderais mon argent.",
+                "Si elle n'avait pas été là, j'aurais perdu vingt euros.",
+                "Si j'avais eu un peu plus de patience, je n'aurais jamais parlé à cet homme."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: buying the Eiffel Tower",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Julien",
+              "scenario": {
+                "target": "Dans un café près du Champ-de-Mars, un inconnu nommé Julien veut vous vendre la tour Eiffel. Soulevez toutes les objections possibles. Demandez-lui ce que vous en feriez, et ce qui se passerait si les choses tournaient mal.",
+                "english": "In a café near the Champ-de-Mars, a stranger named Julien wants to sell you the Eiffel Tower. Raise every objection you can think of. Ask him what you would do with it, and what would happen if things went wrong."
+              },
+              "brief": "You are Julien, an invented swindler, at a café table near the Champ-de-Mars in Paris today, and you use vous with the learner. Play it completely straight, with the calm dignity of a senior civil servant. You claim to be discreetly authorized to sell the Eiffel Tower for scrap, for reasons of budget, and you have a briefcase of impressive papers and stamps. The learner will raise objections. Answer every one with confident hypotheses, using si with the imperfect and the conditional, si with the pluperfect and the past conditional, and mixed conditions (\"Si vous aviez lu les journaux ce matin, vous sauriez que...\"). Turn questions back on the learner: what they would do with the tower, where they would put it, what they would do if the police came, what they would say to their family. Offer \"une bonne affaire\" and press, gently, for a small deposit today. Never admit to being a swindler. If the learner catches you out decisively, pay for the coffees and leave with dignity. If Victor Lustig comes up, call him a regrettable amateur. Keep it funny and harmless; never give real advice on fraud.",
+              "items": [
+                "fr.chunk.se-faire-passer-pour",
+                "fr.word.escroquerie",
+                "fr.word.pot-de-vin",
+                "fr.word.mefiant",
+                "fr.chunk.faire-confiance-a",
+                "fr.chunk.une-bonne-affaire",
+                "fr.word.demolir",
+                "fr.word.entretenir",
+                "fr.word.ferraille",
+                "fr.chunk.au-cas-ou",
+                "fr.word.sinon",
+                "fr.rule.si-imparfait-conditionnel",
+                "fr.rule.si-plus-que-parfait",
+                "fr.rule.condition-mixte",
+                "fr.rule.pas-de-conditionnel-apres-si"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": {
+                "target": "Racontez une décision qui a changé votre vie, et dites comment vous vivriez aujourd'hui si vous aviez choisi autrement. Vous avez trois minutes. Ensuite, racontez la même chose en une minute.",
+                "english": "Tell about a decision that changed your life, and say how you would be living today if you had chosen otherwise. You have three minutes. Then tell the same story in one minute."
+              },
+              "minutes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: unreal conditions",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "If I were you, I would not sign anything.",
+                  "answers": [
+                    "Si j'étais vous, je ne signerais rien.",
+                    "Si j'étais toi, je ne signerais rien.",
+                    "À votre place, je ne signerais rien.",
+                    "À ta place, je ne signerais rien."
+                  ],
+                  "items": [
+                    "fr.rule.si-imparfait-conditionnel"
+                  ]
+                },
+                {
+                  "prompt": "If the tower is for sale, I will buy it.",
+                  "answers": [
+                    "Si la tour est à vendre, je l'achèterai."
+                  ],
+                  "items": [
+                    "fr.rule.si-present-futur",
+                    "fr.word.tour-batiment"
+                  ]
+                },
+                {
+                  "prompt": "If he had been more wary, he would not have paid the bribe.",
+                  "answers": [
+                    "S'il avait été plus méfiant, il n'aurait pas payé le pot-de-vin."
+                  ],
+                  "items": [
+                    "fr.rule.si-plus-que-parfait",
+                    "fr.word.mefiant",
+                    "fr.word.pot-de-vin"
+                  ]
+                },
+                {
+                  "prompt": "If you had listened to me, you would not be in prison today.",
+                  "answers": [
+                    "Si vous m'aviez écouté, vous ne seriez pas en prison aujourd'hui.",
+                    "Si vous m'aviez écoutée, vous ne seriez pas en prison aujourd'hui.",
+                    "Si tu m'avais écouté, tu ne serais pas en prison aujourd'hui.",
+                    "Si tu m'avais écoutée, tu ne serais pas en prison aujourd'hui."
+                  ],
+                  "items": [
+                    "fr.rule.condition-mixte"
+                  ]
+                },
+                {
+                  "prompt": "He passed himself off as a minister.",
+                  "answers": [
+                    "Il s'est fait passer pour un ministre.",
+                    "Il se faisait passer pour un ministre."
+                  ],
+                  "items": [
+                    "fr.chunk.se-faire-passer-pour"
+                  ]
+                },
+                {
+                  "prompt": "The tower was saved thanks to radio.",
+                  "answers": [
+                    "La tour a été sauvée grâce à la radio.",
+                    "La tour fut sauvée grâce à la radio."
+                  ],
+                  "items": [
+                    "fr.word.sauver",
+                    "fr.chunk.grace-a"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "S'il avait eu honte, il n'aurait pas porté plainte.",
+                  "target": true,
+                  "answers": [
+                    "If he had been ashamed, he would not have filed a complaint.",
+                    "If he had been ashamed, he wouldn't have filed a complaint.",
+                    "If he had been ashamed, he would not have pressed charges.",
+                    "If he had felt ashamed, he would not have filed a complaint."
+                  ],
+                  "items": [
+                    "fr.chunk.avoir-honte",
+                    "fr.chunk.porter-plainte",
+                    "fr.rule.si-plus-que-parfait"
+                  ]
+                },
+                {
+                  "prompt": "Si c'était une bonne affaire, vous l'achèteriez vous-même.",
+                  "target": true,
+                  "answers": [
+                    "If it were a good deal, you would buy it yourself.",
+                    "If it was a good deal, you would buy it yourself.",
+                    "If it were a bargain, you would buy it yourself.",
+                    "If it was a bargain, you would buy it yourself."
+                  ],
+                  "items": [
+                    "fr.chunk.une-bonne-affaire",
+                    "fr.rule.si-imparfait-conditionnel"
+                  ]
+                },
+                {
+                  "prompt": "Ne faites confiance à personne, sinon on vous trompera.",
+                  "target": true,
+                  "answers": [
+                    "Do not trust anyone, otherwise you will be deceived.",
+                    "Don't trust anyone, otherwise you will be deceived.",
+                    "Do not trust anyone, or else you will be fooled.",
+                    "Don't trust anyone, or you will be deceived.",
+                    "Trust no one, otherwise you will be deceived."
+                  ],
+                  "items": [
+                    "fr.chunk.faire-confiance-a",
+                    "fr.word.sinon",
+                    "fr.word.tromper"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Écrivez entre huit et dix phrases sur ce que vous feriez si vous aviez une tour de 300 mètres à vous. Dites aussi ce qui se serait passé si on l'avait démolie. Employez au moins cinq phrases avec *si*.",
+                "english": "Write eight to ten sentences about what you would do if you had a 300-meter tower of your own. Say also what would have happened if it had been torn down. Use at least five sentences with *si*."
+              },
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Réponses à revoir",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

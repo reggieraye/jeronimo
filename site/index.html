@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Jeronimo</title>
+    <style>
+      @font-face { font-family: 'Source Serif'; src: url(assets/serif.woff2); font-weight: 200 900; }
+      @font-face { font-family: 'Plex Sans'; src: url(assets/sans.woff2); font-weight: 600; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #f5ecd3; color: #2a2110; font: 20px/30px 'Source Serif', Georgia, serif; }
+      main { max-width: 680px; margin: 0 auto; padding: 72px 24px; }
+      .mark { width: 320px; max-width: 100%; aspect-ratio: 1400 / 445; background: #8a5f00; -webkit-mask: url(assets/jeronimo.png) 0 0 / 100% 100% no-repeat; mask: url(assets/jeronimo.png) 0 0 / 100% 100% no-repeat; }
+      h1 { margin: 0 0 48px; }
+      h2 { font-size: 26px; line-height: 1.25; font-weight: 600; margin: 72px 0 20px; }
+      p { margin: 0 0 20px; }
+      ol { margin: 0; padding-left: 28px; }
+      li { margin-bottom: 12px; }
+      .action { display: inline-block; background: #8a5f00; color: #fbf5e4; padding: 12px 24px; border-radius: 2px; font: 600 15px/20px 'Plex Sans', sans-serif; text-decoration: none; }
+      .action:focus-visible { outline: 2px solid #8a5f00; outline-offset: 3px; }
+      .note { font-size: 15px; line-height: 1.5; color: #5a4a2e; margin-top: 12px; }
+      img { display: block; width: 100%; margin-top: 48px; border: 1px solid #d9bf73; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1><div class="mark" role="img" aria-label="Jeronimo"></div></h1>
+      <p>Jeronimo is a desktop app for learning a language to conversational fluency. This is an early version, with a placement test and the first sections of Spanish and French.</p>
+      <p><a class="action" href="https://github.com/reggieraye/jeronimo/releases/download/trial-1/Jeronimo-mac.zip">Download for Mac</a></p>
+      <p class="note">For a Mac with Apple silicon (M1 or later). 150 MB.</p>
+      <img src="assets/app.png" alt="The first page of a section in Jeronimo" />
+
+      <h2>Install it</h2>
+      <ol>
+        <li>Open the downloaded file, and drag Jeronimo into your Applications folder.</li>
+        <li>Open Jeronimo. Your Mac will say that it could not verify the app. Click Done.</li>
+        <li>Open System Settings, and choose Privacy &amp; Security. Scroll down to the line about Jeronimo, and click Open Anyway.</li>
+        <li>Enter your Mac password, and click Open Anyway once more.</li>
+      </ol>
+      <p class="note">The Mac asks because this early version has not been registered with Apple. It asks only once.</p>
+
+      <h2>Begin</h2>
+      <ol>
+        <li>Create a profile, and add Spanish, French, or both.</li>
+        <li>On the last page of the setup, enter your class code.</li>
+        <li>Click a language. Take the placement test, which lasts about 20 minutes, or choose where to begin.</li>
+        <li>Allow the microphone when you are asked. You speak by holding down a button.</li>
+      </ol>
+
+      <h2>What happens to what you write and say</h2>
+      <p>Your work is stored on your own computer. To grade and answer you, the app sends what you write and say to Anthropic, ElevenLabs, and Microsoft. Leave out anything you would not want to share.</p>
+      <p>The sections marked as drafts are new, and may contain errors.</p>
+    </main>
+  </body>
+</html>

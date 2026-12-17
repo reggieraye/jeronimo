@@ -1,0 +1,1100 @@
+{
+  "id": "passe-compose",
+  "title": "The Passé Composé",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: the Salon Carré",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "castiglione-salon-carre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: forms and negation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The passé composé with avoir",
+              "body": [
+                "The passé composé tells what happened in the past. It is made of two words, the present of *avoir* and the past participle of the verb. *J'ai visité* means both “I visited” and “I have visited”.",
+                "Verbs in *‑er* have a past participle in *‑é*. Regular verbs in *‑ir* have one in *‑i*, and regular verbs in *‑re* have one in *‑u*. The participle does not change with the subject."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "visiter",
+                  "finir",
+                  "attendre"
+                ],
+                "rows": [
+                  {
+                    "label": "je",
+                    "cells": [
+                      "j'*ai* visit*é*",
+                      "j'*ai* fin*i*",
+                      "j'*ai* attend*u*"
+                    ]
+                  },
+                  {
+                    "label": "tu",
+                    "cells": [
+                      "tu *as* visit*é*",
+                      "tu *as* fin*i*",
+                      "tu *as* attend*u*"
+                    ]
+                  },
+                  {
+                    "label": "il, elle, on",
+                    "cells": [
+                      "il *a* visit*é*",
+                      "il *a* fin*i*",
+                      "il *a* attend*u*"
+                    ]
+                  },
+                  {
+                    "label": "nous",
+                    "cells": [
+                      "nous *avons* visit*é*",
+                      "nous *avons* fin*i*",
+                      "nous *avons* attend*u*"
+                    ]
+                  },
+                  {
+                    "label": "vous",
+                    "cells": [
+                      "vous *avez* visit*é*",
+                      "vous *avez* fin*i*",
+                      "vous *avez* attend*u*"
+                    ]
+                  },
+                  {
+                    "label": "ils, elles",
+                    "cells": [
+                      "ils *ont* visit*é*",
+                      "ils *ont* fin*i*",
+                      "ils *ont* attend*u*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Samedi, nous *avons visité* le Louvre.",
+                  "gloss": "On Saturday, we visited the Louvre."
+                },
+                {
+                  "target": "Elle *a attendu* le bus.",
+                  "gloss": "She waited for the bus."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": "Irregular past participles",
+              "body": [
+                "Many common verbs have an irregular past participle. Learn it together with the verb. All the verbs in this table take *avoir*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Past participle",
+                  "Passé composé"
+                ],
+                "rows": [
+                  {
+                    "label": "avoir",
+                    "cells": [
+                      "*eu*",
+                      "j'ai eu"
+                    ]
+                  },
+                  {
+                    "label": "être",
+                    "cells": [
+                      "*été*",
+                      "j'ai été"
+                    ]
+                  },
+                  {
+                    "label": "faire",
+                    "cells": [
+                      "*fait*",
+                      "j'ai fait"
+                    ]
+                  },
+                  {
+                    "label": "prendre",
+                    "cells": [
+                      "*pris*",
+                      "j'ai pris"
+                    ]
+                  },
+                  {
+                    "label": "mettre",
+                    "cells": [
+                      "*mis*",
+                      "j'ai mis"
+                    ]
+                  },
+                  {
+                    "label": "dire",
+                    "cells": [
+                      "*dit*",
+                      "j'ai dit"
+                    ]
+                  },
+                  {
+                    "label": "écrire",
+                    "cells": [
+                      "*écrit*",
+                      "j'ai écrit"
+                    ]
+                  },
+                  {
+                    "label": "ouvrir",
+                    "cells": [
+                      "*ouvert*",
+                      "j'ai ouvert"
+                    ]
+                  },
+                  {
+                    "label": "découvrir",
+                    "cells": [
+                      "*découvert*",
+                      "j'ai découvert"
+                    ]
+                  },
+                  {
+                    "label": "voir",
+                    "cells": [
+                      "*vu*",
+                      "j'ai vu"
+                    ]
+                  },
+                  {
+                    "label": "lire",
+                    "cells": [
+                      "*lu*",
+                      "j'ai lu"
+                    ]
+                  },
+                  {
+                    "label": "boire",
+                    "cells": [
+                      "*bu*",
+                      "j'ai bu"
+                    ]
+                  },
+                  {
+                    "label": "pouvoir",
+                    "cells": [
+                      "*pu*",
+                      "j'ai pu"
+                    ]
+                  },
+                  {
+                    "label": "vouloir",
+                    "cells": [
+                      "*voulu*",
+                      "j'ai voulu"
+                    ]
+                  },
+                  {
+                    "label": "devoir",
+                    "cells": [
+                      "*dû*",
+                      "j'ai dû"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Il *a pris* le métro.",
+                  "gloss": "He took the subway."
+                },
+                {
+                  "target": "J'*ai vu* un film hier soir.",
+                  "gloss": "I saw a movie last night."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The passé composé with être",
+              "body": [
+                "A small group of verbs takes *être*. Most of them say that someone moves from one place to another, stays, or changes state. They are *aller*, *venir*, *arriver*, *partir*, *entrer*, *sortir*, *monter*, *descendre*, *tomber*, *rester*, *retourner*, *naître*, and *mourir*. *Revenir* and *rentrer* belong to the group too, and so do all reflexive verbs. Three of the participles are irregular: *venu*, *né*, and *mort*.",
+                "After *être*, the participle agrees with the subject, as an adjective does. Add *‑e* for the feminine, *‑s* for the plural, and *‑es* for the feminine plural. A group of men and women takes the masculine plural.",
+                "*Sortir*, *monter*, and *descendre* take *avoir* when they have a direct object."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Masculine",
+                  "Feminine"
+                ],
+                "rows": [
+                  {
+                    "label": "je",
+                    "cells": [
+                      "je *suis* parti",
+                      "je *suis* parti*e*"
+                    ]
+                  },
+                  {
+                    "label": "tu",
+                    "cells": [
+                      "tu *es* parti",
+                      "tu *es* parti*e*"
+                    ]
+                  },
+                  {
+                    "label": "il, elle",
+                    "cells": [
+                      "il *est* parti",
+                      "elle *est* parti*e*"
+                    ]
+                  },
+                  {
+                    "label": "nous",
+                    "cells": [
+                      "nous *sommes* parti*s*",
+                      "nous *sommes* parti*es*"
+                    ]
+                  },
+                  {
+                    "label": "vous, one person",
+                    "cells": [
+                      "vous *êtes* parti",
+                      "vous *êtes* parti*e*"
+                    ]
+                  },
+                  {
+                    "label": "vous, several people",
+                    "cells": [
+                      "vous *êtes* parti*s*",
+                      "vous *êtes* parti*es*"
+                    ]
+                  },
+                  {
+                    "label": "ils, elles",
+                    "cells": [
+                      "ils *sont* parti*s*",
+                      "elles *sont* parti*es*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Ma sœur *est allée* au musée.",
+                  "gloss": "My sister went to the museum."
+                },
+                {
+                  "target": "Mes parents *sont nés* à Lyon.",
+                  "gloss": "My parents were born in Lyon."
+                },
+                {
+                  "target": "Elle *a sorti* son portable.",
+                  "gloss": "She took out her cell phone."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": "Negation",
+              "body": [
+                "*Ne* stands before *avoir* or *être*, and *pas* stands after it. The past participle comes last. *Ne* becomes *n'* before a vowel.",
+                "*Jamais* and *rien* take the same place as *pas*. *Personne* comes after the participle. When *personne* is the subject, it begins the sentence."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Affirmative",
+                  "Negative"
+                ],
+                "rows": [
+                  {
+                    "label": "not",
+                    "cells": [
+                      "Il a trouvé la clé.",
+                      "Il *n'*a *pas* trouvé la clé."
+                    ]
+                  },
+                  {
+                    "label": "not",
+                    "cells": [
+                      "Elle est restée.",
+                      "Elle *n'*est *pas* restée."
+                    ]
+                  },
+                  {
+                    "label": "never",
+                    "cells": [
+                      "J'ai visité Rome.",
+                      "Je *n'*ai *jamais* visité Rome."
+                    ]
+                  },
+                  {
+                    "label": "nothing",
+                    "cells": [
+                      "Tu as perdu ton sac.",
+                      "Tu *n'*as *rien* perdu."
+                    ]
+                  },
+                  {
+                    "label": "nobody",
+                    "cells": [
+                      "Nous avons vu le gardien.",
+                      "Nous *n'*avons vu *personne*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Personne n'*a remarqué le vol.",
+                  "gloss": "Nobody noticed the theft."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Mettez le verbe entre parenthèses au passé composé.",
+                "english": "Put the verb in parentheses into the passé composé."
+              },
+              "prompts": [
+                {
+                  "prompt": "Nous ___ (visiter) le musée.",
+                  "answers": [
+                    "avons visité",
+                    "Nous avons visité le musée."
+                  ]
+                },
+                {
+                  "prompt": "Le film ___ (finir) à dix heures.",
+                  "answers": [
+                    "a fini",
+                    "Le film a fini à dix heures."
+                  ]
+                },
+                {
+                  "prompt": "J'___ (attendre) le métro.",
+                  "answers": [
+                    "ai attendu",
+                    "J'ai attendu le métro."
+                  ]
+                },
+                {
+                  "prompt": "Tu ___ (prendre) l'escalier.",
+                  "answers": [
+                    "as pris",
+                    "Tu as pris l'escalier."
+                  ]
+                },
+                {
+                  "prompt": "Les voleurs ___ (partir) à midi.",
+                  "answers": [
+                    "sont partis",
+                    "Les voleurs sont partis à midi."
+                  ]
+                },
+                {
+                  "prompt": "Ma mère ___ (aller) à la gare.",
+                  "answers": [
+                    "est allée",
+                    "Ma mère est allée à la gare."
+                  ]
+                },
+                {
+                  "prompt": "Vous ___ (voir) la Joconde.",
+                  "answers": [
+                    "avez vu",
+                    "Vous avez vu la Joconde."
+                  ]
+                },
+                {
+                  "prompt": "Mes sœurs ___ (rester) à la maison.",
+                  "answers": [
+                    "sont restées",
+                    "Mes sœurs sont restées à la maison.",
+                    "Mes soeurs sont restées à la maison."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez chaque phrase au passé composé.",
+                "english": "Rewrite each sentence in the passé composé."
+              },
+              "prompts": [
+                {
+                  "prompt": "Le gardien ouvre la porte.",
+                  "answers": [
+                    "Le gardien a ouvert la porte."
+                  ]
+                },
+                {
+                  "prompt": "Elle sort du musée à midi.",
+                  "answers": [
+                    "Elle est sortie du musée à midi."
+                  ]
+                },
+                {
+                  "prompt": "Ils mettent le tableau dans une malle.",
+                  "answers": [
+                    "Ils ont mis le tableau dans une malle."
+                  ]
+                },
+                {
+                  "prompt": "Nous revenons en train.",
+                  "answers": [
+                    "Nous sommes revenus en train.",
+                    "Nous sommes revenues en train."
+                  ]
+                },
+                {
+                  "prompt": "La police arrête le voleur.",
+                  "answers": [
+                    "La police a arrêté le voleur."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Mettez chaque phrase à la forme négative avec les mots entre parenthèses.",
+                "english": "Make each sentence negative with the words in parentheses."
+              },
+              "prompts": [
+                {
+                  "prompt": "Il a trouvé la clé. (ne... pas)",
+                  "answers": [
+                    "Il n'a pas trouvé la clé."
+                  ]
+                },
+                {
+                  "prompt": "Nous sommes restés longtemps. (ne... pas)",
+                  "answers": [
+                    "Nous ne sommes pas restés longtemps."
+                  ]
+                },
+                {
+                  "prompt": "J'ai vu le voleur. (ne... jamais)",
+                  "answers": [
+                    "Je n'ai jamais vu le voleur."
+                  ]
+                },
+                {
+                  "prompt": "Elle est allée à Rome. (ne... jamais)",
+                  "answers": [
+                    "Elle n'est jamais allée à Rome."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "We visited the museum on Saturday.",
+                  "answers": [
+                    "Nous avons visité le musée samedi.",
+                    "Samedi, nous avons visité le musée.",
+                    "On a visité le musée samedi.",
+                    "Samedi, on a visité le musée.",
+                    "Nous avons visité le musée samedi dernier."
+                  ]
+                },
+                {
+                  "prompt": "My sister left at eight o'clock.",
+                  "answers": [
+                    "Ma sœur est partie à huit heures.",
+                    "À huit heures, ma sœur est partie.",
+                    "Ma soeur est partie à huit heures.",
+                    "À huit heures, ma soeur est partie."
+                  ]
+                },
+                {
+                  "prompt": "The thief hid the painting in his room.",
+                  "answers": [
+                    "Le voleur a caché le tableau dans sa chambre.",
+                    "Le voleur a caché la peinture dans sa chambre."
+                  ]
+                },
+                {
+                  "prompt": "I did not see the guard.",
+                  "answers": [
+                    "Je n'ai pas vu le gardien.",
+                    "Je n'ai pas vu la gardienne."
+                  ]
+                },
+                {
+                  "prompt": "They stayed in Paris for two days.",
+                  "answers": [
+                    "Ils sont restés à Paris pendant deux jours.",
+                    "Elles sont restées à Paris pendant deux jours.",
+                    "Ils sont restés deux jours à Paris.",
+                    "Elles sont restées deux jours à Paris.",
+                    "Ils sont restés à Paris deux jours.",
+                    "Elles sont restées à Paris deux jours.",
+                    "Ils sont restés pendant deux jours à Paris.",
+                    "Elles sont restées pendant deux jours à Paris."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: the city and a theft",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "At the museum and in the city",
+              "entries": [
+                {
+                  "headword": "le musée, les musées",
+                  "gloss": "museum",
+                  "example": "Samedi, nous avons visité un musée.",
+                  "exampleGloss": "On Saturday, we visited a museum."
+                },
+                {
+                  "headword": "la salle, les salles",
+                  "gloss": "room (of a museum or another public building)",
+                  "example": "Les visiteurs sont entrés dans la salle.",
+                  "exampleGloss": "The visitors went into the room."
+                },
+                {
+                  "headword": "le tableau, les tableaux",
+                  "gloss": "painting",
+                  "example": "J'ai pris une photo du tableau.",
+                  "exampleGloss": "I took a photo of the painting."
+                },
+                {
+                  "headword": "le gardien, les gardiens",
+                  "gloss": "guard",
+                  "example": "Le gardien a fermé la porte à six heures.",
+                  "exampleGloss": "The guard closed the door at six o'clock."
+                },
+                {
+                  "headword": "la foule, les foules",
+                  "gloss": "crowd",
+                  "example": "La foule est restée devant le musée.",
+                  "exampleGloss": "The crowd stayed in front of the museum."
+                },
+                {
+                  "headword": "l'escalier, les escaliers",
+                  "gloss": "staircase (masculine)",
+                  "example": "Nous avons pris l'escalier.",
+                  "exampleGloss": "We took the stairs."
+                },
+                {
+                  "headword": "le portable, les portables",
+                  "gloss": "cell phone",
+                  "example": "Julien a perdu son portable.",
+                  "exampleGloss": "Julien lost his cell phone."
+                },
+                {
+                  "headword": "le rendez-vous, les rendez-vous",
+                  "gloss": "appointment, arranged meeting",
+                  "example": "J'ai eu un rendez-vous à midi.",
+                  "exampleGloss": "I had an appointment at noon."
+                },
+                {
+                  "headword": "la gare, les gares",
+                  "gloss": "train station",
+                  "example": "Elle est arrivée à la gare à huit heures.",
+                  "exampleGloss": "She arrived at the train station at eight o'clock."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "A theft",
+              "entries": [
+                {
+                  "headword": "le vol, les vols",
+                  "gloss": "theft",
+                  "example": "Un peintre a découvert le vol.",
+                  "exampleGloss": "A painter discovered the theft."
+                },
+                {
+                  "headword": "le voleur, les voleurs",
+                  "gloss": "thief",
+                  "example": "La police a trouvé le voleur.",
+                  "exampleGloss": "The police found the thief."
+                },
+                {
+                  "headword": "voler",
+                  "gloss": "to steal",
+                  "example": "On a volé mon vélo hier.",
+                  "exampleGloss": "Someone stole my bicycle yesterday."
+                },
+                {
+                  "headword": "cacher",
+                  "gloss": "to hide",
+                  "example": "Elle a caché la clé sous une pierre.",
+                  "exampleGloss": "She hid the key under a stone."
+                },
+                {
+                  "headword": "décrocher",
+                  "gloss": "to take down (from a wall)",
+                  "example": "J'ai décroché le miroir du mur.",
+                  "exampleGloss": "I took the mirror down from the wall."
+                },
+                {
+                  "headword": "emporter",
+                  "gloss": "to take away, to take with one",
+                  "example": "Il a emporté deux livres.",
+                  "exampleGloss": "He took two books with him."
+                },
+                {
+                  "headword": "prévenir",
+                  "gloss": "to notify, to warn",
+                  "example": "Nous avons prévenu la police.",
+                  "exampleGloss": "We notified the police."
+                },
+                {
+                  "headword": "arrêter",
+                  "gloss": "to arrest, to stop",
+                  "example": "La police a arrêté deux hommes.",
+                  "exampleGloss": "The police arrested two men."
+                },
+                {
+                  "headword": "rendre",
+                  "gloss": "to give back",
+                  "example": "Paul a rendu le livre à sa sœur.",
+                  "exampleGloss": "Paul gave the book back to his sister."
+                },
+                {
+                  "headword": "la malle, les malles",
+                  "gloss": "trunk (for storage or travel)",
+                  "example": "Nous avons mis les vêtements dans la malle.",
+                  "exampleGloss": "We put the clothes in the trunk."
+                },
+                {
+                  "headword": "vide",
+                  "gloss": "empty",
+                  "example": "Le gardien a trouvé la salle vide.",
+                  "exampleGloss": "The guard found the room empty."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "Telling what happened",
+              "entries": [
+                {
+                  "headword": "entrer dans",
+                  "gloss": "to go into, to enter",
+                  "example": "Elle est entrée dans le café.",
+                  "exampleGloss": "She went into the café."
+                },
+                {
+                  "headword": "sortir",
+                  "gloss": "to go out",
+                  "example": "Ma sœur est sortie à dix heures.",
+                  "exampleGloss": "My sister went out at ten o'clock."
+                },
+                {
+                  "headword": "partir",
+                  "gloss": "to leave",
+                  "example": "Ils sont partis en train.",
+                  "exampleGloss": "They left by train."
+                },
+                {
+                  "headword": "revenir",
+                  "gloss": "to come back",
+                  "example": "Mon frère est revenu lundi.",
+                  "exampleGloss": "My brother came back on Monday."
+                },
+                {
+                  "headword": "rester",
+                  "gloss": "to stay",
+                  "example": "Nous sommes restés une heure au café.",
+                  "exampleGloss": "We stayed at the café for an hour."
+                },
+                {
+                  "headword": "perdre",
+                  "gloss": "to lose",
+                  "example": "J'ai perdu mes clés dans le métro.",
+                  "exampleGloss": "I lost my keys in the subway."
+                },
+                {
+                  "headword": "remarquer",
+                  "gloss": "to notice",
+                  "example": "Personne n'a remarqué mon erreur.",
+                  "exampleGloss": "Nobody noticed my mistake."
+                },
+                {
+                  "headword": "d'abord",
+                  "gloss": "first, at first",
+                  "example": "D'abord, nous avons mangé une glace.",
+                  "exampleGloss": "First, we ate ice cream."
+                },
+                {
+                  "headword": "ensuite",
+                  "gloss": "then, next",
+                  "example": "Ensuite, ils sont allés au cinéma.",
+                  "exampleGloss": "Then they went to the movies."
+                },
+                {
+                  "headword": "pendant",
+                  "gloss": "for (a length of time), during",
+                  "example": "J'ai attendu pendant vingt minutes.",
+                  "exampleGloss": "I waited for twenty minutes."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: The Theft of the Mona Lisa",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "Le vol de la Joconde",
+              "paragraphs": [
+                "Vincenzo Peruggia était un ouvrier italien. À Paris, il a travaillé au musée du Louvre, où il a mis des tableaux sous verre.",
+                "Le lundi 21 août 1911, le musée était fermé au public. Ce matin-là, Peruggia est entré dans le Salon carré en blouse blanche. Il a attendu. Quand la salle a été vide, il a décroché la Joconde et il est allé dans un petit escalier. Là, il a enlevé le cadre et le verre. Ensuite, il a voulu sortir, mais il n'a pas pu ouvrir la porte. Un plombier est arrivé. Il a pris Peruggia pour un collègue et il a ouvert la porte. Peruggia est parti avec le tableau.",
+                "Ce jour-là, personne n'a remarqué le vol. Le mardi, un peintre est venu au musée pour travailler devant la Joconde, mais il a trouvé une place vide sur le mur. Un gardien a cherché le tableau. Il n'a rien trouvé. Le Louvre a prévenu la police, et le musée est resté fermé pendant une semaine. Ensuite, la foule est venue voir la place vide.",
+                "Un policier est allé chez Peruggia, mais il n'a pas découvert la Joconde. Le voleur a caché le tableau dans une malle pendant deux ans. Enfin, il est parti en train pour l'Italie. À Florence, il a montré le tableau à un marchand d'art, Alfredo Geri. Geri a prévenu la police, et la police a arrêté Peruggia à son hôtel. Il est resté sept mois en prison. La Joconde est revenue au Louvre en janvier 1914."
+              ],
+              "source": "Written for this course. The facts are from “The Heist That Made the Mona Lisa Famous” (History.com) and the French Wikipedia article on Vincenzo Peruggia"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Rien ne sert de courir ; il faut partir à point :\nLe lièvre et la tortue en sont un témoignage.",
+              "paragraphs": [],
+              "translation": "There is no use in running; you must leave on time. The hare and the tortoise are proof of it.",
+              "source": "Jean de La Fontaine, “Le Lièvre et la Tortue”, Fables, book VI (1668), from the edition of 1874"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Répondez aux questions en français.",
+                "english": "Answer the questions in French."
+              },
+              "prompts": [
+                {
+                  "prompt": "Où est-ce que Peruggia a enlevé le cadre ?",
+                  "answers": [
+                    "Il a enlevé le cadre dans un petit escalier.",
+                    "Il a enlevé le cadre dans l'escalier.",
+                    "Il a enlevé le cadre dans un escalier.",
+                    "Peruggia a enlevé le cadre dans un petit escalier.",
+                    "Dans un petit escalier.",
+                    "Dans l'escalier.",
+                    "Dans un escalier."
+                  ]
+                },
+                {
+                  "prompt": "Qui a ouvert la porte ?",
+                  "answers": [
+                    "Un plombier a ouvert la porte.",
+                    "C'est un plombier qui a ouvert la porte.",
+                    "Le plombier a ouvert la porte.",
+                    "Un plombier."
+                  ]
+                },
+                {
+                  "prompt": "Où est-ce que le voleur a caché le tableau ?",
+                  "answers": [
+                    "Il a caché le tableau dans une malle.",
+                    "Il l'a caché dans une malle.",
+                    "Le voleur a caché le tableau dans une malle.",
+                    "Dans une malle."
+                  ]
+                },
+                {
+                  "prompt": "Quand est-ce que la Joconde est revenue au Louvre ?",
+                  "answers": [
+                    "Elle est revenue au Louvre en janvier 1914.",
+                    "Elle est revenue en janvier 1914.",
+                    "La Joconde est revenue au Louvre en janvier 1914.",
+                    "En janvier 1914."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Un samedi à Paris",
+              "instruction": {
+                "target": "Écoutez l'histoire une fois. Ensuite, écrivez les quatre phrases que vous entendez.",
+                "english": "Listen to the story once. Then write down the four sentences that are read to you."
+              },
+              "text": [
+                "Samedi dernier, mon frère et moi, nous avons passé la journée à Paris. Le matin, nous sommes allés au musée d'Orsay. Nous avons attendu dehors pendant une heure, sous la pluie. Ensuite, nous avons visité toutes les salles. Mon frère a pris des photos de tous les tableaux, et il a acheté un gros livre sur Monet.",
+                "À midi, nous avons mangé des sandwichs au bord de la Seine. Un oiseau est arrivé. Il a volé la moitié de mon sandwich, et il est parti sans dire merci.",
+                "À cinq heures, nous sommes allés à la gare. Mon frère a cherché les billets de train. Il n'a rien trouvé dans son sac. D'abord, nous avons eu peur. Ensuite, j'ai ouvert le livre sur Monet, et les billets sont tombés par terre. Nous sommes rentrés à huit heures."
+              ],
+              "dictation": [
+                "Nous avons attendu dehors pendant une heure.",
+                "Il a volé la moitié de mon sandwich.",
+                "Il n'a rien trouvé dans son sac.",
+                "Nous sommes rentrés à huit heures."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: a lost phone",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Julien",
+              "scenario": "Julien lost his phone on Saturday, when you spent the day together in Paris. Help him go over the day hour by hour. Tell him where you went, what each of you did, and when you last saw the phone.",
+              "brief": "You are a friend of the learner's in Paris, and you use tu with each other. It is Sunday morning, and you are sitting in a café. Yesterday the two of you spent the whole day out together, and somewhere along the way you lost your phone. You want to reconstruct the day hour by hour: where you met, what you visited, where you ate, how you traveled, who paid, and what each of you did. You remember a museum, a long staircase, and a sandwich beside the Seine, but the order is confused in your mind, and you accept whatever the learner says happened. Ask one short question at a time, mostly in the passé composé, such as what you did next, whether you took the métro, or whether the learner saw the phone. Speak slowly and simply, in short sentences suited to level A2. At first you are sure that someone stole it. Near the end you remember that you put it in the pocket of the coat that you lent to your sister last night. You are cheerful, a little dramatic, and absent-minded. You do not know whether the learner is a man or a woman, so let the learner's own words tell you.",
+              "items": [
+                "fr.word.portable",
+                "fr.word.musee",
+                "fr.word.perdre",
+                "fr.word.voler",
+                "fr.chunk.entrer-dans",
+                "fr.word.sortir",
+                "fr.word.partir",
+                "fr.word.rester",
+                "fr.chunk.dabord",
+                "fr.word.ensuite",
+                "fr.rule.passe-compose-avoir",
+                "fr.rule.passe-compose-etre",
+                "fr.rule.passe-compose-negation"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": "Tell the story of your own last Saturday, from the morning to the evening. You have two minutes. Then tell the same story in one minute.",
+              "minutes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: the passé composé",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "The police found the painting in a trunk.",
+                  "answers": [
+                    "La police a trouvé le tableau dans une malle.",
+                    "La police a trouvé la peinture dans une malle.",
+                    "La police a découvert le tableau dans une malle."
+                  ],
+                  "items": [
+                    "fr.word.tableau",
+                    "fr.word.malle",
+                    "fr.rule.passe-compose-avoir"
+                  ]
+                },
+                {
+                  "prompt": "The guard opened the door.",
+                  "answers": [
+                    "Le gardien a ouvert la porte.",
+                    "La gardienne a ouvert la porte."
+                  ],
+                  "items": [
+                    "fr.word.gardien",
+                    "fr.rule.passe-compose-irregular-participle"
+                  ]
+                },
+                {
+                  "prompt": "My mother came back on Monday.",
+                  "answers": [
+                    "Ma mère est revenue lundi.",
+                    "Lundi, ma mère est revenue.",
+                    "Ma mère est rentrée lundi."
+                  ],
+                  "items": [
+                    "fr.word.revenir",
+                    "fr.rule.passe-compose-etre",
+                    "fr.rule.passe-compose-agreement"
+                  ]
+                },
+                {
+                  "prompt": "I did not lose my keys.",
+                  "answers": [
+                    "Je n'ai pas perdu mes clés.",
+                    "Je n'ai pas perdu mes clefs."
+                  ],
+                  "items": [
+                    "fr.word.perdre",
+                    "fr.rule.passe-compose-negation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Personne n'a remarqué le vol.",
+                  "target": true,
+                  "answers": [
+                    "Nobody noticed the theft.",
+                    "No one noticed the theft.",
+                    "Nobody noticed the robbery.",
+                    "No one noticed the robbery.",
+                    "Nobody has noticed the theft.",
+                    "No one has noticed the theft."
+                  ],
+                  "items": [
+                    "fr.word.remarquer",
+                    "fr.word.vol"
+                  ]
+                },
+                {
+                  "prompt": "Ils sont restés dans la salle pendant une heure.",
+                  "target": true,
+                  "answers": [
+                    "They stayed in the room for an hour.",
+                    "They stayed in the room for one hour.",
+                    "They remained in the room for an hour.",
+                    "They stayed in the hall for an hour."
+                  ],
+                  "items": [
+                    "fr.word.rester",
+                    "fr.word.salle",
+                    "fr.word.pendant"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": "Write six sentences in French about a day that you spent in a city. Tell where you went, what you saw, and when you came home. Use the passé composé, with at least two verbs that take être and one negative sentence.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

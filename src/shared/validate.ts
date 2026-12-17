@@ -123,11 +123,19 @@ export function validatePack(pack: LoadedPack): string[] {
     }
   }
 
+  const countOf = (value: unknown): number => (typeof value === 'object' && value !== null ? Object.values(value).reduce((n: number, v) => n + countOf(v), 1) : 1);
+  pack.sections.forEach((section, i) => {
+    // One version may say nothing the other leaves out. A rule has an id only in so far as it has two headings.
+    if (countOf(section) !== countOf(pack.sectionsInEnglish[i])) problems.push(`${where}, section ${section.id}: the two versions of its course text do not match`);
+  });
   for (const section of pack.sections) {
     const at = `${where}, section ${section.id}`;
     if (!section.title) problems.push(`${at}: title is missing`);
     const kinds = section.parts.map((p) => p.kind).join(',');
     if (kinds !== PART_KINDS.join(',')) problems.push(`${at}: parts must be exactly ${PART_KINDS.join(', ')}, in that order`);
+    // Reaching the last page of the test is what hands it in.
+    const last = section.parts.at(-1)?.pages.at(-1)?.blocks.map((b) => b.type).join();
+    if (last !== 'fixlist') problems.push(`${at}: the last page of the test must hold its result and nothing else`);
     for (const part of section.parts) {
       if (!part.title) problems.push(`${at}, ${part.kind}: title is missing`);
       if (!part.pages?.length) problems.push(`${at}, ${part.kind}: needs at least one page`);
@@ -150,6 +158,9 @@ export function validatePack(pack: LoadedPack): string[] {
             if (!pack.voices.some((v) => v.name === block.persona)) problems.push(`${at}, ${part.kind}: "${block.persona}" is not among the voices`);
             if (!block.items?.length) problems.push(`${at}, ${part.kind}: needs the items the conversation calls for`);
             for (const id of block.items ?? []) if (!itemIds.has(id)) problems.push(`${at}, ${part.kind}: item "${id}" is not in the pack`);
+          }
+          if (block.type === 'retelling' && (!block.instruction || !block.minutes?.length || block.minutes.length > 2 || block.minutes.some((m, i, all) => !(m > 0) || (i > 0 && m >= all[i - 1]!)))) {
+            problems.push(`${at}, ${part.kind}: a story is retold at most twice, in less time the second time`);
           }
           if (block.type === 'listening' && (!block.text?.length || !block.dictation?.length)) {
             problems.push(`${at}, ${part.kind}: needs a text to read aloud and sentences for dictation`);

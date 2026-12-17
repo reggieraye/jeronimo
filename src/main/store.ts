@@ -1,7 +1,11 @@
 import { DatabaseSync } from 'node:sqlite';
 import {
+  COURSE_TEXTS,
+  FULL_MINUTES,
+  REVIEW_MINUTES,
   STRICTNESS,
   STUDY_MODES,
+  type CourseText,
   type Enrollment,
   type NewProfile,
   type Position,
@@ -17,8 +21,10 @@ import {
 // Service keys are never stored here, because this file is exported and backed up.
 
 const DEFAULTS: Preferences = {
+  courseText: 'gradual',
   studyMode: 'break',
   dailyMinutes: 60,
+  reviewMinutes: 10,
   monthlyLimit: 25,
   passMark: 85,
   strictness: 'standard',
@@ -45,6 +51,8 @@ interface ProfileRow {
   strictness: string;
   backup_folder: string | null;
   study_mode: string;
+  course_text: string;
+  review_minutes: number;
 }
 
 /** One item in one skill, as the scheduler last left it. */
@@ -159,9 +167,12 @@ function checked(p: Preferences): Preferences {
   if (!Number.isFinite(p.monthlyLimit) || p.monthlyLimit < 0) throw new Error('The spending limit cannot be negative');
   if (!STRICTNESS.includes(p.strictness)) throw new Error('Unknown grading strictness');
   if (!STUDY_MODES.includes(p.studyMode)) throw new Error('Unknown study pattern');
+  if (!COURSE_TEXTS.includes(p.courseText)) throw new Error('Unknown language of the course text');
   return {
+    courseText: p.courseText,
     studyMode: p.studyMode,
-    dailyMinutes: whole(p.dailyMinutes, 5, 600, 'Minutes a day'),
+    dailyMinutes: whole(p.dailyMinutes, ...FULL_MINUTES, 'The length of a full session'),
+    reviewMinutes: whole(p.reviewMinutes, ...REVIEW_MINUTES, 'The length of a review session'),
     monthlyLimit: p.monthlyLimit,
     passMark: whole(p.passMark, 50, 100, 'The passing threshold'),
     strictness: p.strictness,
@@ -399,6 +410,20 @@ export class Store {
         PRAGMA user_version = 6;
       `);
     }
+
+    if (version < 7) {
+      this.db.exec(`
+        ALTER TABLE profile ADD COLUMN course_text TEXT NOT NULL DEFAULT 'gradual';
+        PRAGMA user_version = 7;
+      `);
+    }
+
+    if (version < 8) {
+      this.db.exec(`
+        ALTER TABLE profile ADD COLUMN review_minutes INTEGER NOT NULL DEFAULT 10;
+        PRAGMA user_version = 8;
+      `);
+    }
   }
 
   /** The open database, for the export and restore code, which reads and writes whole tables. */
@@ -419,13 +444,16 @@ export class Store {
 
   profiles(): Profile[] {
     const rows = this.db
-      .prepare('SELECT id, name, daily_minutes, monthly_limit, pass_mark, strictness, backup_folder, study_mode FROM profile ORDER BY id')
+      .prepare('SELECT id, name, daily_minutes, monthly_limit, pass_mark, strictness, backup_folder, study_mode, course_text, review_minutes FROM profile ORDER BY id')
       .all() as unknown as ProfileRow[];
     return rows.map((r) => ({
       id: r.id,
       name: r.name,
+      courseText: r.course_text as CourseText,
       studyMode: r.study_mode as StudyMode,
-      dailyMinutes: r.daily_minutes,
+      // A length chosen before the limits were set is brought within them.
+      dailyMinutes: Math.min(FULL_MINUTES[1], Math.max(FULL_MINUTES[0], r.daily_minutes)),
+      reviewMinutes: r.review_minutes,
       monthlyLimit: r.monthly_limit,
       passMark: r.pass_mark,
       strictness: r.strictness as Strictness,
@@ -444,8 +472,10 @@ export class Store {
     const name = input.name.trim();
     if (!name) throw new Error('A profile needs a name');
     const p = checked({
+      courseText: input.courseText ?? DEFAULTS.courseText,
       studyMode: input.studyMode ?? DEFAULTS.studyMode,
       dailyMinutes: input.dailyMinutes ?? DEFAULTS.dailyMinutes,
+      reviewMinutes: input.reviewMinutes ?? DEFAULTS.reviewMinutes,
       monthlyLimit: input.monthlyLimit ?? DEFAULTS.monthlyLimit,
       passMark: input.passMark ?? DEFAULTS.passMark,
       strictness: input.strictness ?? DEFAULTS.strictness,
@@ -453,9 +483,9 @@ export class Store {
     });
     const result = this.db
       .prepare(
-        'INSERT INTO profile (name, daily_minutes, monthly_limit, pass_mark, strictness, backup_folder, study_mode, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        'INSERT INTO profile (name, daily_minutes, monthly_limit, pass_mark, strictness, backup_folder, study_mode, course_text, review_minutes, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
       )
-      .run(name, p.dailyMinutes, p.monthlyLimit, p.passMark, p.strictness, p.backupFolder, p.studyMode, new Date().toISOString());
+      .run(name, p.dailyMinutes, p.monthlyLimit, p.passMark, p.strictness, p.backupFolder, p.studyMode, p.courseText, p.reviewMinutes, new Date().toISOString());
     const id = Number(result.lastInsertRowid);
     this.setEnrollments(id, input.enrollments);
     this.setCurrent(id);
@@ -465,8 +495,10 @@ export class Store {
   updatePreferences(id: number, changes: Partial<Preferences>): Profile {
     const now = this.profile(id);
     const p = checked({
+      courseText: changes.courseText ?? now.courseText,
       studyMode: changes.studyMode ?? now.studyMode,
       dailyMinutes: changes.dailyMinutes ?? now.dailyMinutes,
+      reviewMinutes: changes.reviewMinutes ?? now.reviewMinutes,
       monthlyLimit: changes.monthlyLimit ?? now.monthlyLimit,
       passMark: changes.passMark ?? now.passMark,
       strictness: changes.strictness ?? now.strictness,
@@ -474,9 +506,9 @@ export class Store {
     });
     this.db
       .prepare(
-        'UPDATE profile SET daily_minutes = ?, monthly_limit = ?, pass_mark = ?, strictness = ?, backup_folder = ?, study_mode = ? WHERE id = ?',
+        'UPDATE profile SET daily_minutes = ?, monthly_limit = ?, pass_mark = ?, strictness = ?, backup_folder = ?, study_mode = ?, course_text = ?, review_minutes = ? WHERE id = ?',
       )
-      .run(p.dailyMinutes, p.monthlyLimit, p.passMark, p.strictness, p.backupFolder, p.studyMode, id);
+      .run(p.dailyMinutes, p.monthlyLimit, p.passMark, p.strictness, p.backupFolder, p.studyMode, p.courseText, p.reviewMinutes, id);
     return this.profile(id);
   }
 

@@ -43,10 +43,11 @@ export function App() {
     if (route.name === 'landing' && profileId !== null) void bridge().progress(profileId).then(setProgress);
   }, [route.name, profileId, profile?.enrollments]);
 
-  const finishSetup = async (input: NewProfile, keys: KeyEntry) => {
-    const created = await bridge().createProfile(input);
+  const finishSetup = async (input: NewProfile, keys: KeyEntry, code?: string) => {
+    let created = await bridge().createProfile(input);
     const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.key.trim())) as KeyEntry;
     if (Object.keys(entered).length > 0) await bridge().saveKeys(created.id, entered);
+    if (code) created = await bridge().useTrial(created.id, code);
     setProfiles((all) => [...all, created]);
     setProfileId(created.id);
     setRoute({ name: 'landing' });

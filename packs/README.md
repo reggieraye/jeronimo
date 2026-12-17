@@ -7,6 +7,7 @@ Each folder here is one language. The app reads these files as they are; adding 
 | `pack.json` | Name, script, status, colors, the tile painting, the accents a learner can choose among (eight at most, and none where one standard is used everywhere), the outside dictionary address, and the course |
 | `items.json` | Every learnable item: its type, level, frequency rank, the section that introduces it, the items it depends on, and a card for each skill reviewed |
 | `voices.json` | The speakers: a name, a regional variant, where the accent is from, the voice used with each text-to-speech provider, and, for a speaker with a picture, the art record and where its eyes and mouth are, in percentages |
+| `phrases.json` | Short instructions that the app repeats, such as "Fill in the gap.", each with its translation into the language. They change to the language at A2 |
 | `placement.json` | The placement test: the same kinds of task at each level from A1 to C1. A language without this file has no placement test |
 | `grading.json` | Fifty answers graded by hand, used by `npm run check:grading` to test the grading of open answers. `verifiedBy` names the person who checked the grades |
 | `glosses.json` | The gloss shown when a word is hovered, keyed by the lowercase word |
@@ -34,6 +35,10 @@ Each folder here is one language. The app reads these files as they are; adding 
 ]
 ```
 
+## The language of the course text
+
+A section above A1 gives two versions of its course text wherever its level calls for it. Any text can be written as `{ "target": "Traduce al español.", "english": "Translate into Spanish." }`, and the learner's setting chooses between them. Instructions and the definitions in the vocabulary change at B1, and explanations of grammar at B2. Both versions must have the same questions in the same order. Prompts and answers are never given in two versions. A vocabulary entry with a definition in the language has its English in `english`, which is shown on hover.
+
 ## Exercises
 
 A prompt may list `answers` that are known to be right. They are accepted at once, with no call to a language model, and any other answer is sent to be graded. An exercise marked `fixed` accepts the listed answers and no others, so it is checked without a connection. A prompt in a test may list `items`, which return to the learner's reviews when the answer is wrong.
@@ -43,6 +48,8 @@ A prompt may list `answers` that are known to be right. They are accepted at onc
 Each of the five levels has eight `words`, a passage and a recording with two questions each, one sentence for `dictation`, two `translations` from English with answers known to be right, and two sentences to repeat. These grow harder in grammar more than in length, and none has more than ten words, so that they do not become a test of memory. `invented` lists words that look real and do not exist, so check each one against a dictionary. A question has four `options`, and `answer` is the number of the right one, counted from 0. Recordings are read by speakers of either sex, so they should not say which the speaker is. `message` tells the learner what to write, and `conversation` names the partner and tells the language model what to talk about.
 
 ## Conversations
+
+A `retelling` block follows the conversation on a page of its own. Its `instruction` asks for the same story again, and `minutes` gives the length of each telling, two at most and the second shorter.
 
 A `speaking` block names its `persona`, tells the learner what to do in `scenario`, and tells the language model who the partner is and what happens in `brief`. Its `items` are the forms the conversation is built to call for. The grammar rules of the section are offered to the model when it corrects, so an error can be shown beside the rule it breaks.
 

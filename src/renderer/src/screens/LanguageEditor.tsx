@@ -46,7 +46,7 @@ export function LanguageEditor({
         return (
           <div key={enrollment.code} className="choice">
             <span className="swatch" style={{ background: manifest?.palette.ink ?? 'var(--rule)' }} />
-            <span className="t-body" style={{ flex: 1 }}>
+            <span className="t-body language-name">
               {nameFor(enrollment.code)}
             </span>
             {manifest?.variants && (
@@ -66,7 +66,7 @@ export function LanguageEditor({
               </select>
               </label>
             )}
-            <button type="button" className="quiet" onClick={() => remove(enrollment.code)} onBlur={() => setRemoving(null)}>
+            <button type="button" className="quiet removal" onClick={() => remove(enrollment.code)} onBlur={() => setRemoving(null)}>
               {removing === enrollment.code ? 'Confirm removal' : 'Remove'}
             </button>
           </div>

@@ -16,13 +16,20 @@ export class Speech {
   constructor(
     private folder: string,
     private services: Services,
+    /** Recordings that came with the app. */
+    private shipped?: string,
   ) {}
+
+  /** Where a recording is kept, or null if it has not been made. */
+  private find(name: string): string | null {
+    return [this.folder, this.shipped].flatMap((folder) => (folder ? [join(folder, name)] : [])).find((path) => existsSync(path)) ?? null;
+  }
 
   /** The file for a name this class gave out, or null. Names are hashes, so no other file can be asked for. */
   file(name: string): Buffer | null {
     if (!/^[0-9a-f]{64}\.mp3$/.test(name)) return null;
-    const path = join(this.folder, name);
-    return existsSync(path) ? readFileSync(path) : null;
+    const path = this.find(name);
+    return path ? readFileSync(path) : null;
   }
 
   /** Reads `text` in a voice and returns the name of the file. */
@@ -34,7 +41,7 @@ export class Speech {
       const identity = [p, voice.ids[p] ?? `${voice.locale} ${voice.gender}`, voice.locale, text];
       return `${createHash('sha256').update(JSON.stringify(identity)).digest('hex')}.mp3`;
     };
-    for (const p of candidates) if (existsSync(join(this.folder, nameFor(p)))) return nameFor(p);
+    for (const p of candidates) if (this.find(nameFor(p))) return nameFor(p);
     if (!provider) throw new ServiceError('noKey', 'The recording will be available when a text to speech key has been entered in Settings.');
 
     const name = nameFor(provider);

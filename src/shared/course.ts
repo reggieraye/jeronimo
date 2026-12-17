@@ -13,6 +13,7 @@ export interface OutlineSection {
   title: string;
   /** The id of the section, or null while it is still to be written. */
   id: string | null;
+  draft: boolean;
 }
 export interface OutlineUnit {
   /** Counted from 1 within the level. */
@@ -35,7 +36,7 @@ export function outline(pack: LoadedPack): OutlineLevel[] {
       title: unit.title,
       sections: unit.sections.map((ref) => {
         const section = ref.file ? pack.sections[next++] : undefined;
-        return { title: section?.title ?? ref.title, id: section?.id ?? null };
+        return { title: section?.title ?? ref.title, id: section?.id ?? null, draft: ref.draft ?? false };
       }),
     })),
   }));

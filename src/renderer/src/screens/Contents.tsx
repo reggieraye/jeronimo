@@ -66,7 +66,7 @@ export function Contents({
             <Logotype />
           </button>
         </div>
-        <div className="page-center" style={{ justifyContent: 'flex-start', paddingTop: 24 }}>
+        <div className="page-center from-top">
           <div className="column contents">
             <div className="contents-head">
               <h1 className="t-section-title">{pack.manifest.name}</h1>
@@ -104,7 +104,10 @@ export function Contents({
                           const id = section.id;
                           return (
                             <li key={section.title} ref={here} className="contents-row">
-                              <span className="t-body">{section.title}</span>
+                              <span className="t-body">
+                                {section.title}
+                                {section.draft && <span className="t-gloss"> Draft</span>}
+                              </span>
                               <button className="action" onClick={() => onOpen(id)}>
                                 Continue
                               </button>
@@ -118,6 +121,7 @@ export function Contents({
                             <li key={section.title} className="contents-row">
                               <button className={`t-body contents-link${passed || !placed ? '' : ' ahead'}`} onClick={() => onOpen(id)}>
                                 {section.title}
+                                {section.draft && <span className="t-gloss"> Draft</span>}
                               </button>
                               {passed && <Check label="Completed" />}
                             </li>

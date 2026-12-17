@@ -6,6 +6,7 @@ import { Feedback, useAnswers } from './answers';
 import { Corrected } from './Corrected';
 import { Debrief, RuleErrors, Speaking } from './conversation';
 import { Listening } from './Listening';
+import { Retelling } from './Retelling';
 import { artUrl } from '../screens/Landing';
 
 // One renderer per kind of block. A page stacks the blocks that belong together.
@@ -39,6 +40,17 @@ function Paradigm({ table }: { table: TableData }) {
         ))}
       </tbody>
     </table>
+  );
+}
+
+/** A headword. Where its meaning is given in the language, the English is seen on hover. */
+function Glossed({ children, english }: { children: string; english?: string }) {
+  if (!english) return <Target plain>{children}</Target>;
+  return (
+    <span className="w" tabIndex={0}>
+      {children}
+      <span className="tip">{english}</span>
+    </span>
   );
 }
 
@@ -192,7 +204,7 @@ function BlockView({
               ))}
             </div>
           )}
-          <RuleErrors heading={block.heading} />
+          <RuleErrors rule={block.id ?? block.heading} />
         </div>
       );
 
@@ -202,13 +214,15 @@ function BlockView({
     case 'items':
       return (
         <div className="block">
+          {block.heading && <h2 className="t-rule-heading">{block.heading}</h2>}
           <div className="entries">
             {block.entries.map((entry, i) => (
               <div key={i} className="entry">
                 <p className="t-target headword">
-                  <Target plain>{entry.headword}</Target>
+                  <Glossed english={entry.english}>{entry.headword}</Glossed>
                 </p>
-                <p className="t-translation">{entry.gloss}</p>
+                {/* A definition in the language is the language. Its English takes the quiet color. */}
+                <p className={entry.english ? 't-target' : 't-translation'}>{entry.gloss}</p>
                 <p className="t-target">
                   <Target>{entry.example}</Target>
                 </p>
@@ -220,13 +234,13 @@ function BlockView({
       );
 
     case 'reading':
-      return block.channel === 'graded' ? (
+      return block.channel === 'graded' || block.paragraphs.length > 0 ? (
         <div className="block">
           <h2 className="t-rule-heading">
             <Target plain>{block.title}</Target>
           </h2>
           {block.paragraphs.map((paragraph, i) => (
-            <p key={i} className="t-target">
+            <p key={i} className="t-target verse">
               <Target>{paragraph}</Target>
             </p>
           ))}
@@ -234,7 +248,7 @@ function BlockView({
         </div>
       ) : (
         <div className="block">
-          <p className="t-passage">
+          <p className="t-passage verse">
             <Target>{block.title}</Target>
           </p>
           {block.translation && <p className="t-translation">{block.translation}</p>}
@@ -247,6 +261,9 @@ function BlockView({
 
     case 'speaking':
       return <Speaking block={block} pack={pack} />;
+
+    case 'retelling':
+      return <Retelling block={block} />;
 
     case 'debrief':
       return <Debrief />;

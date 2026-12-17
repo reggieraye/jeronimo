@@ -50,7 +50,7 @@ const line = {
 export async function checkConversation({ store: own, vault, fetcher, packs, folder }: Context): Promise<string> {
   const profile = currentProfile(own);
   const pack: LoadedPack = packs.find((p) => p.manifest.code === 'es')!;
-  const section = pack.sections[0]!;
+  const section = pack.sections.find((s) => s.id === 'object-pronouns')!;
   const place = mkdtempSync(join(tmpdir(), 'jeronimo-rehearsal-'));
   const store = new Store(':memory:');
   const { id } = store.createProfile({ name: 'Rehearsal', enrollments: [{ code: 'es', variant: 'mx' }], monthlyLimit: 5 });

@@ -12,6 +12,7 @@ import { speakers, Speech } from './audio';
 import { Assessor } from './assess';
 import { Conversations } from './conversation';
 import { Placements } from './placement';
+import { prepareTrial, Trial, TRIAL_LIMIT } from './trial';
 import { scores } from './scores';
 import { Recordings } from './recordings';
 import { checkGrading, checkVoices } from './checks';
@@ -60,6 +61,10 @@ function createWindow(): void {
   else void window.loadFile(join(__dirname, '../renderer/index.html'));
 }
 
+// The trial keeps its data apart, so that it never touches the files of an app run from source.
+if (app.isPackaged) app.setPath('userData', join(app.getPath('appData'), 'Jeronimo Trial'));
+const trialFolder = join(process.resourcesPath, 'trial');
+
 void app.whenReady().then(() => {
   protocol.handle('pack', (request) => {
     const url = new URL(request.url);
@@ -79,7 +84,8 @@ void app.whenReady().then(() => {
   const packs = loadPacks(packsRoot);
   const engine = new Engine(store, () => packs);
   const services = new Services(store, vault, fetch);
-  const speech = new Speech(join(app.getPath('userData'), 'audio'), services);
+  const trial = new Trial(join(trialFolder, 'trial.bin'));
+  const speech = new Speech(join(app.getPath('userData'), 'audio'), services, join(trialFolder, 'audio'));
   const recordings = new Recordings(join(app.getPath('userData'), 'recordings'));
   const conversations = new Conversations(store, () => packs, services, speech, recordings, engine);
   const placements = new Placements(store, () => packs, services, conversations);
@@ -88,6 +94,14 @@ void app.whenReady().then(() => {
   if (check) {
     void (async () => {
       try {
+        if (check === 'trial') {
+          const code = process.argv.find((a) => a.startsWith('--code='))?.slice('--code='.length) ?? '';
+          const owner = store.current();
+          if (!code || owner === null) throw new Error('A trial needs --code=... and a profile with keys');
+          console.log(await prepareTrial(join(app.getAppPath(), 'trial'), code, owner, vault, services, packs.filter((p) => ['es', 'fr'].includes(p.manifest.code))));
+          store.close();
+          return app.exit(0);
+        }
         const context = { store, services, vault, fetcher: fetch, packs, packsRoot, folder: join(app.getPath('userData'), 'checks') };
         const report = await (check === 'voices' ? checkVoices(context) : check === 'conversation' ? checkConversation(context) : checkGrading(context));
         console.log(`Report: ${report}`);
@@ -180,6 +194,14 @@ void app.whenReady().then(() => {
   ipcMain.handle('chooseFolder', (event) => chooseFolder(event.sender, 'Choose a folder'));
   ipcMain.handle('keyStatus', (_e, id: number) => vault.status(id));
   ipcMain.handle('saveKeys', (_e, id: number, keys: KeyEntry) => vault.save(id, keys));
+  ipcMain.handle('trialOffered', () => trial.offered());
+  ipcMain.handle('tryTrial', (_e, code: string) => trial.open(code) !== null);
+  ipcMain.handle('useTrial', async (_e, id: number, code: string) => {
+    const keys = trial.open(code);
+    if (!keys) throw new Error('That code is not right.');
+    await vault.save(id, keys);
+    return store.updatePreferences(id, { monthlyLimit: TRIAL_LIMIT });
+  });
   ipcMain.handle('tryKey', (_e, service: Service, choice: KeyChoice) => services.tryKey(service, choice));
   ipcMain.handle('scores', (_e, id: number) => scores(store, packs, id));
   ipcMain.handle('spending', (_e, id: number) => services.spent(id));

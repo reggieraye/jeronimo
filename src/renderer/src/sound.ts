@@ -28,14 +28,14 @@ async function toWav(recorded: Blob): Promise<Uint8Array> {
   return bytes;
 }
 
-/** A turn longer than this is cut off, because the speech services accept no more at a time. */
+/** A turn in conversation longer than this is cut off, because the speech services accept no more at a time. */
 const LONGEST_MS = 55_000;
 
 /**
  * Push to talk. `open` asks for the microphone, which stays ready until the
  * page is left. `press` begins a recording, and `release` ends it and hands it on.
  */
-export function useMicrophone(onRecorded: (wav: Uint8Array) => void) {
+export function useMicrophone(onRecorded: (wav: Uint8Array) => void, longest = LONGEST_MS) {
   const stream = useRef<MediaStream | null>(null);
   const recorder = useRef<MediaRecorder | null>(null);
   const held = useRef(false);
@@ -67,7 +67,7 @@ export function useMicrophone(onRecorded: (wav: Uint8Array) => void) {
     const pieces: Blob[] = [];
     const current = new MediaRecorder(stream.current);
     recorder.current = current;
-    const limit = setTimeout(release, LONGEST_MS);
+    const limit = setTimeout(release, longest);
     current.ondataavailable = (event) => pieces.push(event.data);
     current.onstop = () => {
       clearTimeout(limit);
@@ -77,7 +77,7 @@ export function useMicrophone(onRecorded: (wav: Uint8Array) => void) {
     held.current = true;
     current.start();
     setRecording(true);
-  }, [release]);
+  }, [release, longest]);
 
   useEffect(() => {
     left.current = false;
@@ -109,18 +109,23 @@ export function usePlayer(onLoudness?: (loudness: number) => void) {
     setPlaying(null);
   }, []);
 
-  /** Resolves when the recording has ended or been stopped. Rejects if it cannot be played. */
+  /** Resolves when the recording has ended or been stopped. Rejects if it cannot be played. `held` is a recording that has no address, only a name. */
   const play = useCallback(
-    async (url: string): Promise<void> => {
+    async (url: string, held?: Uint8Array): Promise<void> => {
       stop();
       const request = asked.current;
       setPlaying(url);
       try {
         const audio = (context.current ??= new AudioContext());
         await audio.resume();
-        const response = await fetch(url);
-        if (!response.ok) throw new Error('The recording is missing');
-        const sound = await audio.decodeAudioData(await response.arrayBuffer());
+        let bytes: ArrayBuffer;
+        if (held) bytes = new Uint8Array(held).buffer;
+        else {
+          const response = await fetch(url);
+          if (!response.ok) throw new Error('The recording is missing');
+          bytes = await response.arrayBuffer();
+        }
+        const sound = await audio.decodeAudioData(bytes);
         if (request !== asked.current) return;
         const node = audio.createBufferSource();
         const meter = audio.createAnalyser();

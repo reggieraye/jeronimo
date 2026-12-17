@@ -26,7 +26,7 @@ export function Scores({ packs, profile, onBack, onHome }: { packs: LoadedPack[]
             Back
           </button>
         </div>
-        <div className="page-center" style={{ justifyContent: 'flex-start', paddingTop: 24 }}>
+        <div className="page-center from-top">
           <div className="column settings">
             <h1 className="t-section-title">Scores</h1>
             {languages?.length === 0 && <p className="t-body">Scores will appear here after your first test or conversation.</p>}

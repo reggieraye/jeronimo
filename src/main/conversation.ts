@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { locate } from '../shared/course';
+import { explanationsIn } from '../shared/coursetext';
 import { levelFrom, repeatScores } from '../shared/placement';
 import type { Conversation, ConversationError, LoadedPack, Outcome, PartnerTurn, PlacementEvidence, Section, SpokenAttempt, Voice } from '../shared/types';
 import { partnerVoice, type Speech } from './audio';
@@ -71,12 +72,15 @@ export class Conversations {
     const section = pack?.sections.find((s) => s.id === sectionId);
     const scenario = section?.parts.flatMap((p) => p.pages.flatMap((page) => page.blocks)).find((b) => b.type === 'speaking');
     if (!pack || !section || !scenario) throw new Error(`No conversation in "${sectionId}"`);
-    const variant = this.store.profile(profileId).enrollments.find((e) => e.code === code)?.variant ?? null;
+    const { enrollments, courseText } = this.store.profile(profileId);
+    const variant = enrollments.find((e) => e.code === code)?.variant ?? null;
     const voice = partnerVoice(pack, variant, scenario.persona);
     if (!voice) throw new Error(`No voice for "${scenario.persona}"`);
+    const level = locate(pack, sectionId)?.level ?? 'A1';
     return {
       language: pack.manifest.name,
-      level: locate(pack, sectionId)?.level ?? 'A1',
+      level,
+      explainIn: explanationsIn(pack.manifest.name, level, courseText),
       persona: voice.name,
       accent: voice.accent,
       scenario,
