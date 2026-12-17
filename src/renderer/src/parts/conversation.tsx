@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
-import type { Block, Conversation, ConversationError, ConversationTurn, LoadedPack, PartnerTurn, Section } from '../../../shared/types';
+import type { Block, Conversation, ConversationError, ConversationTurn, LoadedPack, PartnerTurn } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { useMicrophone, usePlayer } from '../sound';
 import { Prose, Target } from '../text';
@@ -31,10 +31,10 @@ function useTalk(): Talk {
 
 export const hasSpoken = (c: Conversation | null): boolean => c?.turns.some((t) => t.speaker === 'learner') ?? false;
 
-export function useSectionTalk(profileId: number, code: string, section: Section): Talk {
+/** The conversation of a section, or of a placement test, by the name it is kept under. */
+export function useSectionTalk(profileId: number, code: string, sectionId: string): Talk {
   const [latest, setLatest] = useState<Conversation | null>(null);
   const [finishing, setFinishing] = useState(false);
-  const sectionId = section.id;
 
   const refresh = useCallback(async () => setLatest(await bridge().conversation(profileId, code, sectionId)), [profileId, code, sectionId]);
   useEffect(() => void refresh(), [refresh]);
@@ -56,7 +56,7 @@ export function useSectionTalk(profileId: number, code: string, section: Section
 type SpeakingBlock = Extract<Block, { type: 'speaking' }>;
 
 /** A button held down while speaking. The space bar does the same. */
-function HoldButton({ ready, recording, onPress, onRelease, label, quiet }: { ready: boolean; recording: boolean; onPress: () => void; onRelease: () => void; label: string; quiet?: boolean }) {
+export function HoldButton({ ready, recording, onPress, onRelease, label, quiet }: { ready: boolean; recording: boolean; onPress: () => void; onRelease: () => void; label: string; quiet?: boolean }) {
   return (
     <button
       type="button"
@@ -83,7 +83,8 @@ function HoldButton({ ready, recording, onPress, onRelease, label, quiet }: { re
   );
 }
 
-export function Speaking({ block, pack }: { block: SpeakingBlock; pack: LoadedPack }) {
+export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; pack: LoadedPack; /** In a placement test the conversation is short and is held once. */ test?: boolean }) {
+  const minutes = test ? 'three' : 'ten';
   const talk = useTalk();
   const { profileId, code, sectionId, latest, refresh } = talk;
   const face = useRef<HTMLDivElement>(null);
@@ -158,10 +159,14 @@ export function Speaking({ block, pack }: { block: SpeakingBlock; pack: LoadedPa
       <p className="t-instruction">{block.scenario}</p>
       {over && (
         <>
-          <p className="t-body">{latest!.persona} has said goodbye. Continue to see your feedback.</p>
-          <button type="button" className="quiet" disabled={thinking} onClick={() => void begin()}>
-            Begin a new conversation
-          </button>
+          <p className="t-body">
+            {latest!.persona} has said goodbye. {test ? 'Press Continue to finish the test.' : 'Continue to see your feedback.'}
+          </p>
+          {!test && (
+            <button type="button" className="quiet" disabled={thinking} onClick={() => void begin()}>
+              Begin a new conversation
+            </button>
+          )}
         </>
       )}
       {!open && !over && (
@@ -169,7 +174,7 @@ export function Speaking({ block, pack }: { block: SpeakingBlock; pack: LoadedPa
           <button type="button" className={`action${thinking ? ' loading' : ''}`} disabled={thinking} onClick={() => void begin()}>
             {thinking ? 'One moment' : hasSpoken(latest) ? 'Begin a new conversation' : 'Begin'}
           </button>
-          <p className="t-gloss">Allow about ten minutes. Nothing is corrected until the conversation is over.</p>
+          <p className="t-gloss">Allow about {minutes} minutes.{!test && ' Nothing is corrected until the conversation is over.'}</p>
         </>
       )}
       {open && !canHear && (
@@ -186,7 +191,7 @@ export function Speaking({ block, pack }: { block: SpeakingBlock; pack: LoadedPa
             onPress={press}
             onRelease={microphone.release}
           />
-          <p className="t-gloss">{persona} will bring the conversation to a close after about ten minutes. To stop sooner, press Continue.</p>
+          <p className="t-gloss">{persona} will bring the conversation to a close after about {minutes} minutes. To stop sooner, press Continue.</p>
         </>
       )}
       {problem && <p className="t-gloss">{problem}</p>}

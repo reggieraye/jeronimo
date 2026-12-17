@@ -1,4 +1,5 @@
 import { useEffect, useState, type CSSProperties } from 'react';
+import { PLACEMENT_PARTS } from '../../../shared/placement';
 import type { LanguageScores, LoadedPack, Profile } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { Logotype } from '../parts/Logotype';
@@ -34,6 +35,23 @@ export function Scores({ packs, profile, onBack, onHome }: { packs: LoadedPack[]
               return (
                 <section key={language.code} className="settings-group" style={{ '--ink': pack.manifest.palette.ink } as CSSProperties}>
                   <h2 className="t-rule-heading">{pack.manifest.name}</h2>
+                  {language.placement && (
+                    <div className="setting">
+                      <p className="t-label">Placement test, {new Date(language.placement.at).toLocaleDateString('en-US', { dateStyle: 'long' })}</p>
+                      <table className="scores">
+                        <tbody>
+                          {PLACEMENT_PARTS.map((part) => (
+                            <tr key={part}>
+                              <th scope="row" className="t-body">
+                                {part[0]!.toUpperCase() + part.slice(1)}
+                              </th>
+                              <td className="t-body">Level {language.placement!.levels[part]}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                   {language.units.length > 0 && (
                     <div className="setting">
                       <table className="scores">

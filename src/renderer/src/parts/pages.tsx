@@ -141,6 +141,7 @@ function BlockView({
   kind,
   page,
   index,
+  underTitle,
 }: {
   block: Block;
   pack: LoadedPack;
@@ -148,6 +149,7 @@ function BlockView({
   kind: PartKind;
   page: number;
   index: number;
+  underTitle?: ReactNode;
 }) {
   switch (block.type) {
     case 'art': {
@@ -163,6 +165,7 @@ function BlockView({
             </figure>
           )}
           <h1 className="t-section-title">{section.title}</h1>
+          {underTitle}
         </div>
       );
     }
@@ -253,11 +256,26 @@ function BlockView({
   }
 }
 
-export function PageView({ page, at, kind, pack, section }: { page: Page; at: number; kind: PartKind; pack: LoadedPack; section: Section }) {
+export function PageView({
+  page,
+  at,
+  kind,
+  pack,
+  section,
+  underTitle,
+}: {
+  page: Page;
+  at: number;
+  kind: PartKind;
+  pack: LoadedPack;
+  section: Section;
+  /** Stands under the title on the page that opens the section. */
+  underTitle?: ReactNode;
+}) {
   return (
     <>
       {page.blocks.map((block, index) => (
-        <BlockView key={index} block={block} pack={pack} section={section} kind={kind} page={at} index={index} />
+        <BlockView key={index} block={block} pack={pack} section={section} kind={kind} page={at} index={index} underTitle={underTitle} />
       ))}
     </>
   );

@@ -412,28 +412,6 @@ textarea.field:focus {
   transform: scale(1.03);
   z-index: 1;
 }
-.tile-levels {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  padding-top: 4px;
-  text-align: center;
-  opacity: 0;
-  transition: opacity 160ms ease-out;
-  pointer-events: none;
-}
-.tile:hover .tile-levels,
-.tile:focus-visible .tile-levels {
-  opacity: 1;
-}
-/* The level the learner is in. */
-.tile-levels .now {
-  font-weight: var(--weight-strong);
-  color: var(--text);
-}
 .tile-band {
   height: 64px;
   background: var(--ink);
@@ -533,6 +511,12 @@ textarea.field:focus {
   max-width: 100%;
   cursor: pointer;
 }
+/* The accent a language is heard and spoken with: its name, then the choice. */
+.accent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
 .with-unit {
   display: flex;
   align-items: baseline;
@@ -602,11 +586,12 @@ textarea.field:focus {
   min-height: 52px;
   border-bottom: 1px solid var(--rule);
 }
-.contents-link:hover {
-  color: var(--ink);
-}
 .contents .ahead {
   color: color-mix(in srgb, var(--muted) 55%, var(--paper));
+}
+/* A written section answers to the pointer, even one still ahead. */
+.contents .contents-link:hover {
+  color: var(--ink);
 }
 
 /* A section behind the learner, finished or placed out of, carries a check in the language's ink. */
@@ -627,6 +612,48 @@ textarea.field:focus {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+}
+
+/* ---------- The placement test ---------- */
+
+/* The two other ways into a course, under the button that begins the test. */
+.other-ways {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.question {
+  margin: 12px 0 0;
+  padding: 0;
+  border: 0;
+}
+.question legend {
+  padding: 0 0 8px;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+  cursor: pointer;
+}
+.option input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.word-grid {
+  align-self: stretch;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+}
+.test-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 /* ---------- The section screen ---------- */

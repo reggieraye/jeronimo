@@ -1,7 +1,8 @@
-import { barPosition } from '../shared/levels';
+import { placeAfter, placeAt, standing, startOf, type Standing } from '../shared/course';
+import type { LevelName } from '../shared/levels';
 import { matches } from '../shared/answers';
-import type { Item, LoadedPack, Position, ReviewCard, ReviewResult, ReviewSession, Skill, StudyState, TrackedSkill } from '../shared/types';
-import { MASTERED_STABILITY_DAYS, Rating, retrievability, review, TARGET_RETENTION, type Grade } from './schedule';
+import type { Item, LoadedPack, Position, ReviewCard, ReviewResult, ReviewSession, Section, Skill, StudyState, TrackedSkill } from '../shared/types';
+import { Rating, retrievability, review, TARGET_RETENTION, type Grade } from './schedule';
 import type { ItemStateRow, Store } from './store';
 
 // The engine decides what the learner sees next: which items are released,
@@ -13,6 +14,8 @@ import type { ItemStateRow, Store } from './store';
 export const MAINTENANCE_MINUTES = 10;
 /** About 75 reviews fit in ten minutes at eight seconds each. */
 export const MAINTENANCE_REVIEWS = 75;
+/** How long one review takes, for telling the learner how long today's will be. */
+const SECONDS_A_REVIEW = 8;
 /** In a full session a quarter of the time goes to reviews: 15 minutes of 60. */
 export const REVIEW_SHARE = 0.25;
 /** The response time, in milliseconds, against which an answer counts as slow or quick. */
@@ -26,6 +29,10 @@ interface Due {
   state: ItemStateRow;
   retrievability: number;
 }
+
+const fullReviewMinutes = (dailyMinutes: number) => Math.max(5, Math.round(dailyMinutes * REVIEW_SHARE));
+
+const vocabularyPart = (section: Section) => section.parts.findIndex((p) => p.kind === 'items');
 
 export class Engine {
   constructor(
@@ -43,13 +50,53 @@ export class Engine {
     return this.store.parameter<number[] | undefined>(profileId, 'schedulerWeights', undefined);
   }
 
+  /** Where the learner stands in a course, or null before a place has been set. */
+  private standing(profileId: number, code: string): Standing | null {
+    const place = this.store.place(profileId, code);
+    return place === null ? null : standing(this.pack(code), place);
+  }
+
+  /** The section at the learner's place. It is the only one that adds to the reviews or moves the place. */
+  here(profileId: number, code: string): string | null {
+    return this.standing(profileId, code)?.next ?? null;
+  }
+
+  beginAtLevel(profileId: number, code: string, level: LevelName): void {
+    this.store.setPlace(profileId, code, startOf(level));
+  }
+
+  /** Moves the place to a section, earlier or later. Nothing is deleted. A section finished before is opened from its beginning. */
+  beginAtSection(profileId: number, code: string, sectionId: string, now: Date): void {
+    const section = this.section(code, sectionId);
+    const row = this.store.sectionProgress(profileId, code).find((r) => r.section_id === sectionId);
+    this.store.setPlace(profileId, code, placeAt(sectionId));
+    if (row?.completed_at) this.store.reopenSection(profileId, code, sectionId);
+    // Items already met, while the section was only being looked at, are released now.
+    else if (row && row.part > vocabularyPart(section)) this.introduce(profileId, code, sectionId, now);
+  }
+
+  /** Moves the place on when the section at it has been passed. Passing any other section moves nothing. */
+  passed(profileId: number, code: string, sectionId: string): void {
+    if (this.here(profileId, code) === sectionId) this.store.setPlace(profileId, code, placeAfter(sectionId));
+  }
+
+  private section(code: string, sectionId: string): Section {
+    const found = this.pack(code).sections.find((s) => s.id === sectionId);
+    if (!found) throw new Error(`No section "${sectionId}"`);
+    return found;
+  }
+
   /**
    * Releases a section's items into the learner's reviews. An item waits until
-   * every item it depends on has been released.
+   * every item it depends on has been released. Anything taught before the
+   * learner's place counts as known, though it is not itself added.
    */
   introduce(profileId: number, code: string, sectionId: string, now: Date): number {
     const pack = this.pack(code);
-    const known = new Set(this.store.itemStates(profileId, code).map((s) => s.item_id));
+    const behind = this.standing(profileId, code)?.behind ?? [];
+    // Use in conversation is recorded under a skill of its own and does not mean that an item has been released.
+    const released = this.store.itemStates(profileId, code).filter((s) => s.skill !== 'spontaneous');
+    const known = new Set([...released.map((s) => s.item_id), ...pack.items.filter((i) => i.section !== sectionId && behind.includes(i.section)).map((i) => i.id)]);
     let added = 0;
     let progressed = true;
     while (progressed) {
@@ -126,7 +173,7 @@ export class Engine {
       minutes = MAINTENANCE_MINUTES;
     } else {
       chosen = due.sort((a, b) => a.retrievability - b.retrievability || a.item.rank - b.item.rank);
-      minutes = Math.max(5, Math.round(profile.dailyMinutes * REVIEW_SHARE));
+      minutes = fullReviewMinutes(profile.dailyMinutes);
     }
     // Keep the two skills of one item apart, so the first does not give away the second.
     const first = chosen.filter((d, i) => chosen.findIndex((o) => o.item.id === d.item.id) === i);
@@ -216,44 +263,54 @@ export class Engine {
     });
   }
 
-  /** Records the furthest place reached in a section, and releases its items once the vocabulary part is passed. */
+  /**
+   * Records how far the learner has read in a section. In the section at the
+   * learner's place, the items are released once the vocabulary part is passed,
+   * and finishing moves the place on. Any other section can be read freely.
+   */
   saveProgress(profileId: number, code: string, sectionId: string, position: Position, finished: boolean, now: Date): void {
-    const section = this.pack(code).sections.find((s) => s.id === sectionId);
-    if (!section) throw new Error(`No section "${sectionId}"`);
+    const section = this.section(code, sectionId);
     this.store.saveSectionProgress(profileId, code, sectionId, position, finished ? now.toISOString() : null);
-    const vocabulary = section.parts.findIndex((p) => p.kind === 'items');
-    if (finished || position.part > vocabulary) this.introduce(profileId, code, sectionId, now);
+    if (this.here(profileId, code) !== sectionId) return;
+    if (finished || position.part > vocabularyPart(section)) this.introduce(profileId, code, sectionId, now);
+    if (finished) this.passed(profileId, code, sectionId);
   }
 
   /** What opening a language should lead to. */
   study(profileId: number, code: string, now: Date): StudyState {
-    const pack = this.pack(code);
     const rows = this.store.sectionProgress(profileId, code);
-    const sectionIndex = pack.sections.findIndex((s) => !rows.find((r) => r.section_id === s.id)?.completed_at);
-    const row = sectionIndex >= 0 ? rows.find((r) => r.section_id === pack.sections[sectionIndex]!.id) : undefined;
+    const at = this.standing(profileId, code);
+    const row = rows.find((r) => r.section_id === at?.next);
+    const { studyMode, dailyMinutes } = this.store.profile(profileId);
+    // Someone who has just spent twenty minutes on a test goes straight on to the course.
+    const testedToday = this.store.placements(profileId, code).some((t) => t.finished_at && new Date(t.finished_at).toDateString() === now.toDateString());
+    const due = testedToday ? 0 : this.due(profileId, code, now).length;
+    const longest = studyMode === 'term' ? MAINTENANCE_MINUTES : fullReviewMinutes(dailyMinutes);
     return {
-      mode: this.store.profile(profileId).studyMode,
-      due: this.due(profileId, code, now).length,
-      sectionIndex: sectionIndex >= 0 ? sectionIndex : null,
+      mode: studyMode,
+      due,
+      reviewMinutes: Math.min(longest, Math.ceil((due * SECONDS_A_REVIEW) / 60)),
+      reviewed: this.store.itemStates(profileId, code).some((s) => s.skill !== 'spontaneous' && s.last_review !== null),
+      placed: at !== null,
+      level: at?.level ?? 'A1',
+      next: at?.next ?? null,
       position: { part: row?.part ?? 0, page: row?.page ?? 0 },
-      finished: rows.filter((r) => r.completed_at).map((r) => r.section_id),
+      behind: at?.behind ?? [],
+      complete: at?.complete ?? false,
+      begun: rows.some((r) => r.completed_at),
     };
   }
 
   /**
-   * The position of a language's progress bar, from 0 to 1. An item counts once
-   * its cued production would last 30 days (or its recognition, for an item
-   * with no production card). The pack says how many items each level holds.
+   * The position of a language's progress bar, from 0 to 1. It is the learner's
+   * place in the course, and moves on page by page through the section there.
    */
   progress(profileId: number, code: string): number {
-    const pack = this.pack(code);
-    const states = this.store.itemStates(profileId, code);
-    let mastered = 0;
-    for (const item of pack.items) {
-      const skill: Skill = item.cards.production ? 'production' : 'recognition';
-      const state = states.find((s) => s.item_id === item.id && s.skill === skill);
-      if (state && state.stability >= MASTERED_STABILITY_DAYS) mastered += 1;
-    }
-    return barPosition(mastered, pack.manifest.levels ?? []);
+    const at = this.standing(profileId, code);
+    const row = this.store.sectionProgress(profileId, code).find((r) => r.section_id === at?.next);
+    if (!at?.next || !row) return at?.bar ?? 0;
+    const { parts } = this.section(code, at.next);
+    const pages = (list: typeof parts) => list.reduce((sum, p) => sum + p.pages.length, 0);
+    return at.bar + (at.share * (pages(parts.slice(0, row.part)) + row.page)) / pages(parts);
   }
 }

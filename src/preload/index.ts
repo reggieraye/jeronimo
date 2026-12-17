@@ -12,6 +12,13 @@ const bridge: Bridge = {
   study: (id, code) => ipcRenderer.invoke('study', id, code),
   progress: (id) => ipcRenderer.invoke('progress', id),
   saveProgress: (id, code, sectionId, position, finished) => ipcRenderer.invoke('saveProgress', id, code, sectionId, position, finished),
+  beginAtLevel: (id, code, level) => ipcRenderer.invoke('beginAtLevel', id, code, level),
+  beginAtSection: (id, code, sectionId) => ipcRenderer.invoke('beginAtSection', id, code, sectionId),
+  placementStart: (id, code) => ipcRenderer.invoke('placementStart', id, code),
+  openPlacement: (id, code) => ipcRenderer.invoke('openPlacement', id, code),
+  answerPlacement: (id, test, answer) => ipcRenderer.invoke('answerPlacement', id, test, answer),
+  repeatPlacement: (id, test, level, index, audio) => ipcRenderer.invoke('repeatPlacement', id, test, level, index, audio),
+  finishPlacement: (id, test) => ipcRenderer.invoke('finishPlacement', id, test),
   reviewSession: (id, code) => ipcRenderer.invoke('reviewSession', id, code),
   answerReview: (id, code, itemId, skill, answer, responseMs, record) =>
     ipcRenderer.invoke('answerReview', id, code, itemId, skill, answer, responseMs, record),

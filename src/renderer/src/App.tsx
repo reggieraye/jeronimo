@@ -15,7 +15,7 @@ type Route =
   | { name: 'landing' }
   | { name: 'settings' }
   | { name: 'scores' }
-  | { name: 'language'; code: string };
+  | { name: 'language'; code: string; placement?: boolean };
 
 export function App() {
   const [route, setRoute] = useState<Route>({ name: 'loading' });
@@ -118,6 +118,7 @@ export function App() {
           onProfile={(updated) => setProfiles((all) => all.map((p) => (p.id === updated.id ? updated : p)))}
           onHome={home}
           onSwitchProfile={() => setRoute({ name: 'profiles' })}
+          onPlacement={(code) => setRoute({ name: 'language', code, placement: true })}
           onScores={() => setRoute({ name: 'scores' })}
         />
       );
@@ -128,7 +129,7 @@ export function App() {
     case 'language': {
       const pack = packs.find((p) => p.manifest.code === route.code);
       if (!pack) return <div className="theme" />;
-      return <Study key={pack.manifest.code} pack={pack} profile={profile} onHome={endSession} />;
+      return <Study key={pack.manifest.code} pack={pack} profile={profile} placement={route.placement} onHome={endSession} />;
     }
   }
 }

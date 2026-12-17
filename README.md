@@ -32,7 +32,7 @@ Your profile and progress are stored in your user data folder, outside this repo
 
 ## Status
 
-Phase 4 of 7: conversation. The learner holds a button to speak, an illustrated partner answers aloud, and the whole conversation is corrected once it is over. Every error becomes a review and is marked at the grammar rule it breaks.
+Phase 5 of 9: placement. A learner opening Spanish or German for the first time takes a test of about 20 minutes in reading, listening, writing, and speaking, or begins at A1, or chooses a section. Each learner has one place in a course. The checks, the Continue button, and the bar on the tile all follow from it, and "Begin here" in any written section moves it. The rules of the test are in `src/shared/placement.ts`, and the tests themselves are in the language packs.
 
 Behind it are the services. Language model, text to speech, speech to text, and pronunciation scoring, each behind an interface in `src/main/services/`; the spend meter; recordings made once and kept; and the grading of exercises, dictation, and tests.
 

@@ -146,6 +146,8 @@ export class Assessor {
 
     const { test } = this.answers(profileId, code, sectionId);
     if (test) this.store.saveTestScore(profileId, code, sectionId, test.score);
+    // Only a test graded just now moves the learner on. One passed long ago does not, when its section is being studied again.
+    if (test?.passed && waiting.some(({ asked }) => asked.test)) this.engine.passed(profileId, code, sectionId);
     return problem;
   }
 
@@ -165,6 +167,8 @@ export class Assessor {
     this.store.disputeAttempt(profileId, attemptId);
     const answers = this.answers(profileId, code, sectionId);
     if (answers.test) this.store.saveTestScore(profileId, code, sectionId, answers.test.score);
+    const disputed = answers.attempts.find((a) => a.id === attemptId);
+    if (answers.test?.passed && disputed && this.find(code, sectionId).places.get(disputed.place)!.test) this.engine.passed(profileId, code, sectionId);
     return answers;
   }
 }

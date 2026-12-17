@@ -62,6 +62,7 @@ function setUp(fetcher: Fetch, keys: Partial<Record<Service, KeyChoice>> = { lan
   const { id } = store.createProfile({ name: 'Learner', enrollments: [{ code: 'de', variant: 'de' }] });
   const services = new Services(store, { key: async (_id, service) => keys[service] ?? null }, fetcher, () => NOW);
   const engine = new Engine(store, () => packs);
+  engine.beginAtLevel(id, 'de', 'A1');
   return { store, id, services, engine, keys, assessor: new Assessor(store, () => packs, services, engine) };
 }
 
@@ -348,6 +349,26 @@ describe('answers in a section', () => {
     const after = s.store.itemStates(s.id, 'de');
     expect(state(after, 'de.noun.tür').stability).toBeLessThan(state(before, 'de.noun.tür').stability);
     expect(state(after, 'de.noun.bild')).toEqual(state(before, 'de.noun.bild'));
+  });
+
+  it('moves the learner on when the test is passed, but not for a test passed long ago', async () => {
+    const net = network(() => claudeSays(composition({ task: 4, grammar: 4, vocabulary: 4 })));
+    const s = setUp(net.fetcher);
+    await submit(s, rightAnswers());
+    expect(s.store.place(s.id, 'de')).toBe(`after:${section.id}`);
+    // The learner goes back to study the section again, and checks one exercise in it.
+    s.engine.beginAtSection(s.id, 'de', section.id, NOW);
+    const noun = places.find((p) => p.fixed && p.prompt === 'lamp')!;
+    await submit(s, { [noun.place]: noun.answers[0]! });
+    expect(s.store.place(s.id, 'de')).toBe(`section:${section.id}`);
+  });
+
+  it('leaves the place alone when the section is elsewhere in the course', async () => {
+    const net = network(() => claudeSays(composition({ task: 4, grammar: 4, vocabulary: 4 })));
+    const s = setUp(net.fetcher);
+    s.engine.beginAtLevel(s.id, 'de', 'B2');
+    expect((await submit(s, rightAnswers())).test!.passed).toBe(true);
+    expect(s.store.place(s.id, 'de')).toBe('level:B2');
   });
 
   it('leaves a disputed answer out of the score and keeps the dispute', async () => {

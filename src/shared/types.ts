@@ -1,6 +1,8 @@
 // Types shared by the main process, the preload bridge, and the interface.
 // A language pack is a folder of plain files; these types describe those files.
 
+import type { LevelName } from './levels';
+
 /** The colors of one language. One ink predominates; `contrast` is the
  *  complementary color, used only where contrast is needed. */
 export interface Palette {
@@ -51,8 +53,6 @@ export interface PackManifest {
   dictionary?: { name: string; urlTemplate: string };
   /** Regional variants a learner can prefer. The first is the default. */
   variants?: { id: string; name: string }[];
-  /** How many items the finished course holds by the end of each level, used to place the progress bar. */
-  levels?: { name: string; items: number }[];
   /** One sentence shown when the pack has no sections to open. */
   note?: string;
   /** The whole course in order: levels, their units, and each unit's sections. */
@@ -219,8 +219,41 @@ export interface Figure {
   mouth: Spot;
 }
 
+/** A question in English with four answers to choose from. `answer` counts from 0. */
+export interface ChoiceQuestion {
+  question: string;
+  options: string[];
+  answer: number;
+}
+
+/** A text to read or to hear, and what is asked about it. */
+export interface PlacementText {
+  text: string[];
+  questions: ChoiceQuestion[];
+}
+
+/** The placement test of a language: the same kinds of task at each of the five levels. */
+export interface PackPlacement {
+  words: Record<LevelName, string[]>;
+  /** Words that do not exist, mixed in with the real ones. */
+  invented: string[];
+  passages: Record<LevelName, PlacementText>;
+  recordings: Record<LevelName, PlacementText>;
+  /** One sentence to write down. */
+  dictation: Record<LevelName, string>;
+  /** Sentences to translate from English. */
+  translations: Record<LevelName, { prompt: string; answers: string[] }[]>;
+  /** Tells the learner what short message to write. */
+  message: string;
+  /** Sentences to hear once and repeat, longer at each level. */
+  repeats: Record<LevelName, string[]>;
+  conversation: { persona: string; scenario: string; brief: string };
+}
+
 export interface LoadedPack {
   manifest: PackManifest;
+  /** Missing while the language has no placement test. */
+  placement?: PackPlacement;
   voices: Voice[];
   items: Item[];
   art: ArtRecord[];
@@ -271,13 +304,92 @@ export interface Position {
 /** What opening a language should lead to. */
 export interface StudyState {
   mode: StudyMode;
-  /** Reviews waiting now. */
+  /** Reviews waiting now. None are offered on the day of a placement test. */
   due: number;
-  /** The section to continue, or null when every section written so far is finished. */
-  sectionIndex: number | null;
+  /** About how long today's reviews take. */
+  reviewMinutes: number;
+  /** True once the learner has answered a review in this language, and so knows what one is. */
+  reviewed: boolean;
+  /** False until the learner has been placed, has begun at A1, or has chosen a section. */
+  placed: boolean;
+  /** The level the learner's place is in. */
+  level: LevelName;
+  /** The section at the learner's place, or null when there is none to study. */
+  next: string | null;
+  /** Where the learner left off in that section. */
   position: Position;
-  /** The ids of the sections the learner has finished. */
-  finished: string[];
+  /** The ids of the written sections before the place, finished or skipped. */
+  behind: string[];
+  /** True once the place is past the end of the course. */
+  complete: boolean;
+  /** True once the learner has finished any section, so that a review-only session has something to review. */
+  begun: boolean;
+}
+
+export type PlacementPart = 'reading' | 'listening' | 'writing' | 'speaking';
+export type PlacementLevels = Record<PlacementPart, LevelName>;
+
+export type PlacementStep =
+  | { kind: 'words' }
+  | { kind: 'passage' | 'recording' | 'dictation' | 'translation'; level: LevelName }
+  | { kind: 'message' }
+  | { kind: 'repeat'; level: LevelName; index: number }
+  | { kind: 'talk' }
+  | { kind: 'result' };
+
+/** A sentence the learner repeated, as it was heard. */
+export interface Repeated {
+  heard: string;
+  /** From 0 to 100, or null where it could not be scored. */
+  pronunciation: number | null;
+  weak: string[];
+}
+
+export type PlacementAnswer =
+  | { kind: 'words'; words: string[] }
+  | { kind: 'passage' | 'recording'; level: LevelName; chosen: (number | null)[] }
+  | { kind: 'dictation'; level: LevelName; text: string }
+  | { kind: 'translation'; level: LevelName; texts: string[] }
+  | { kind: 'message'; text: string }
+  | { kind: 'repeat'; level: LevelName; index: number; said: Repeated }
+  | { kind: 'talk' };
+
+/** Everything the learner has answered in one test. A level not reached is missing. */
+export interface PlacementEvidence {
+  words: string[] | null;
+  passages: Partial<Record<LevelName, (number | null)[]>>;
+  recordings: Partial<Record<LevelName, (number | null)[]>>;
+  dictation: Partial<Record<LevelName, string>>;
+  translations: Partial<Record<LevelName, string[]>>;
+  message: string | null;
+  repeats: Partial<Record<LevelName, Repeated[]>>;
+  talked: boolean;
+}
+
+export interface PlacementResult {
+  levels: PlacementLevels;
+  feedback: Record<PlacementPart, string>;
+  /** The level at which the learner begins. */
+  begins: LevelName;
+}
+
+export interface PlacementView {
+  id: number;
+  /** The name under which the conversation of this test is kept. */
+  conversation: string;
+  step: PlacementStep;
+  /** Null until the test is over and has been graded. */
+  result: PlacementResult | null;
+  /** Why the result is still to be made, in words for the learner. */
+  problem?: string;
+}
+
+/** What the first page of the test needs to know. */
+export interface PlacementStart {
+  /** False while any of the four service keys is missing. */
+  ready: boolean;
+  /** True when a test was left in the middle. */
+  unfinished: boolean;
 }
 
 export interface ReviewCard {
@@ -429,6 +541,8 @@ export interface LanguageScores {
   /** From 0 to 1, or null until enough sections have been tested. */
   course: number | null;
   units: { level: string; number: number; title: string; score: number }[];
+  /** From the latest placement test, or null where none has been taken. */
+  placement: { at: string; levels: PlacementLevels } | null;
   /** One entry for each conversation, oldest first, from 0 to 100. */
   pronunciation: { at: string; score: number }[];
 }
@@ -450,6 +564,18 @@ export interface Bridge {
   /** Tile positions, from 0 to 1, by language code. */
   progress(id: number): Promise<Record<string, number>>;
   saveProgress(id: number, code: string, sectionId: string, position: Position, finished: boolean): Promise<void>;
+  /** Moves the learner's place to the start of a level. */
+  beginAtLevel(id: number, code: string, level: LevelName): Promise<void>;
+  /** Moves the learner's place to a section. Nothing is deleted. */
+  beginAtSection(id: number, code: string, sectionId: string): Promise<void>;
+  placementStart(id: number, code: string): Promise<PlacementStart>;
+  /** Takes up the test that was left in the middle, or begins a new one. */
+  openPlacement(id: number, code: string): Promise<PlacementView>;
+  answerPlacement(id: number, test: number, answer: PlacementAnswer): Promise<PlacementView>;
+  /** Hears a repeated sentence, as wav at 16 kHz. */
+  repeatPlacement(id: number, test: number, level: LevelName, index: number, audio: Uint8Array): Promise<Outcome<PlacementView>>;
+  /** Grades a finished test and moves the learner's place. Asking again tries again if that failed. */
+  finishPlacement(id: number, test: number): Promise<PlacementView>;
   reviewSession(id: number, code: string): Promise<ReviewSession>;
   /** Checks an answer. With `record` false the answer is checked but the schedule is left alone. */
   answerReview(id: number, code: string, itemId: string, skill: Skill, answer: string, responseMs: number, record: boolean): Promise<ReviewResult>;

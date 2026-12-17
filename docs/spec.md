@@ -82,7 +82,7 @@ The mockups on the design canvas gesture toward this interface and its informati
 - There are no reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
 - Scores appear only on the Scores page, reached from Settings. A test ends by saying whether it was passed, with a list of what to fix.
 - Each user has a separate profile, private by default, with no comparison between users.
-- A tile's progress bar shows the learner's place in the course, so a long gap does not read as failure. The bar has five equal parts, one for each level, with a subtle tick between them, and the names of the levels appear under it while the pointer is on the tile. The levels differ in hours, but an even bar reads the same way for every learner, wherever placement puts them.
+- A tile's progress bar shows the learner's place in the course, so a long gap does not read as failure. The bar has five equal parts, one for each level, with a subtle tick between them. The levels differ in hours, but an even bar reads the same way for every learner, wherever placement puts them.
 
 ### Type hierarchy
 
@@ -248,15 +248,15 @@ Every learner takes the same test, about 20 minutes long. It covers four skills.
 | Reading | 5 | Marks which words are known, from samples of the frequency bands with invented words mixed in, then answers questions on short passages that grow harder |
 | Listening | 5 | Answers questions on recordings that grow harder, and writes down sentences |
 | Writing | 4 | Translates sentences that grow harder, and writes one short message |
-| Speaking | 6 | Repeats sentences of growing length, then holds a conversation of about three minutes |
+| Speaking | 6 | Repeats sentences of growing difficulty, none longer than about 18 syllables, each played up to twice, then holds a conversation of about three minutes |
 
-Each part begins easy and stops once the answers are clearly beyond the learner, so a beginner is finished sooner. The first page offers two other ways in, as quiet links under the button that begins the test. "I am new to this language" begins at A1. "Choose where to begin" opens the contents of the course.
+Each part begins easy and stops once two levels in a row are missed or a task is left blank, so a beginner is finished sooner. The first page offers two other ways in, as quiet links under the button that begins the test. "I am new to this language" begins at A1. "Choose where to begin" opens the contents of the course.
 
-Each skill gets a level from A1 to C1 and a few sentences of feedback that say what is sound and what to work on. These levels appear at the end of the test and afterward on the Scores page.
+Each skill gets a level from A1 to C1 and a few sentences of feedback that say what is sound and what to work on. The level is the one to study next, which is the first whose tasks the learner cannot yet do. A level counts as known when 70% of its tasks are right, and one level missed between two that are known is taken for a slip. In writing and speaking, the translated and repeated sentences give one level and the language model gives another to the message and the conversation, and the two are averaged. These levels appear at the end of the test and afterward on the Scores page.
 
 The learner begins at the first unit of the level of the weakest skill, but never more than one level below the next weakest. For example, a learner at C1 in reading and B2 in listening and writing, but A2 in speaking, begins at B1. The weakest skill decides because every section calls on all four. The limit is there because a learner with one weak skill would be bored by a course far below the others.
 
-The learner can begin elsewhere if the result seems wrong, and can take the test at any time from Settings, where each language has one line for it. Errors made in the test become review items.
+The learner can begin elsewhere if the result seems wrong, and can take the test at any time from Settings, where each language has one line for it. Errors made in the test become review items, which are first offered the day after.
 
 ### The language of the course text
 
@@ -291,7 +291,7 @@ A learner has one place in each course: the section to study next. Everything th
 
 - A section before the place carries a check, whether it was finished or skipped. A section after it carries none.
 - The Continue button stands at the place.
-- The bar on the tile is filled up to the place. A level is a fifth of the bar, and each of its sections is an equal share of that fifth.
+- The bar on the tile is filled up to the place. A level is a fifth of the bar, and each of its sections is an equal share of that fifth. The bar moves page by page through the section at the place.
 
 Four things move the place.
 
@@ -500,10 +500,11 @@ All learner data lives in one local SQLite database file and a plain-file export
 | --- | --- | --- |
 | Profile | User | Name, language of explanation, creation date |
 | Learner parameters | Shared parameter | Scheduler weights, grading strictness, pass mark, response-time baseline, error-tendency tags |
-| Enrollment | Language the user has added | The learner's place, level from placement for each skill, active or dormant, accent mix, speaking model, daily minutes, intensity, paper color |
+| Enrollment | Language the user has added | The learner's place, active or dormant, accent mix, speaking model, daily minutes, intensity, paper color |
 | Item state | Item and skill | Stability, difficulty, last review, due date, lapses |
 | Review log | Review | Time, item, skill, prompt, answer, grade, response time |
 | Section progress | Section | Parts completed, test score |
+| Placement | Placement test | Every answer, the graded writing, the level and feedback for each skill |
 | Attempt | Open or test answer | Prompt, answer, recording, grade, rubric scores, corrected version, dispute flag |
 | Conversation | Conversation | Scenario, persona, start, end, cost |
 | Turn | Conversation turn | Speaker, text, recording |

@@ -15,15 +15,19 @@ function Check({ label }: { label: string }) {
 
 /**
  * The contents of a course: its levels, their units, and each unit's sections.
- * A section behind the learner, finished or placed out of, carries a check and
- * can be opened again. The section to study next carries the Continue button. Sections further on are faint.
+ * A section behind the learner, finished or placed out of, carries a check. The
+ * section to study next carries the Continue button. Sections further on are
+ * faint, and any that is written can be opened.
  */
 export function Contents({
   pack,
   current,
-  finished,
+  behind,
+  placed,
   note,
   due,
+  reviewMinutes,
+  explainReviews,
   onReview,
   onOpen,
   onHome,
@@ -31,11 +35,17 @@ export function Contents({
   pack: LoadedPack;
   /** The id of the section to study next, or null when there is none. */
   current: string | null;
-  finished: string[];
+  /** The sections before the learner's place. */
+  behind: string[];
+  /** False before the learner has a place. Nothing is then ahead, and every written section is full color. */
+  placed: boolean;
   /** A remark about the course, shown under its name. */
   note?: string;
   /** Reviews still waiting today. */
   due: number;
+  reviewMinutes: number;
+  /** True until the learner has done a review and knows what one is. */
+  explainReviews: boolean;
   onReview: () => void;
   onOpen: (sectionId: string) => void;
   onHome: () => void;
@@ -63,7 +73,14 @@ export function Contents({
               {note && <p className="t-body">{note}</p>}
               {due > 0 && (
                 <div className="contents-due">
-                  <p className="t-body">{due === 1 ? 'One review is due today.' : `${due} reviews are due today.`}</p>
+                  <div>
+                    <p className="t-body">
+                      Today’s reviews take about {reviewMinutes} {reviewMinutes === 1 ? 'minute' : 'minutes'}.
+                    </p>
+                    {explainReviews && (
+                      <p className="t-gloss">Reviews bring back words from your sections, and sentences in which you made an error, shortly before you would forget them.</p>
+                    )}
+                  </div>
                   <button className="quiet" onClick={onReview}>
                     Review
                   </button>
@@ -79,7 +96,7 @@ export function Contents({
                       <h3 className="t-unit">
                         Unit {unit.number}: {unit.title}
                       </h3>
-                      {unit.sections.every((s) => s.id !== null && finished.includes(s.id)) && <Check label="Unit completed" />}
+                      {unit.sections.every((s) => s.id !== null && behind.includes(s.id)) && <Check label="Unit completed" />}
                     </div>
                     <ol className="contents-sections">
                       {unit.sections.map((section) => {
@@ -94,14 +111,15 @@ export function Contents({
                             </li>
                           );
                         }
-                        if (section.id !== null && finished.includes(section.id)) {
+                        if (section.id !== null) {
                           const id = section.id;
+                          const passed = behind.includes(id);
                           return (
                             <li key={section.title} className="contents-row">
-                              <button className="t-body contents-link" onClick={() => onOpen(id)}>
+                              <button className={`t-body contents-link${passed || !placed ? '' : ' ahead'}`} onClick={() => onOpen(id)}>
                                 {section.title}
                               </button>
-                              <Check label="Completed" />
+                              {passed && <Check label="Completed" />}
                             </li>
                           );
                         }

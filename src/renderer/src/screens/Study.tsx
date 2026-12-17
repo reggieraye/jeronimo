@@ -3,6 +3,7 @@ import type { LoadedPack, Position, Profile, ReviewSession, StudyState } from '.
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
 import { Contents } from './Contents';
+import { Placement } from './Placement';
 import { ReviewScreen } from './ReviewScreen';
 import { SectionScreen } from './SectionScreen';
 
@@ -11,16 +12,39 @@ const HOW_TO_CHANGE = 'To go on to new sections, change the study pattern in Set
 
 type Stage =
   | { name: 'loading' }
+  | { name: 'placement'; placed: boolean }
   | { name: 'review'; session: ReviewSession }
   | { name: 'contents'; state: StudyState }
-  | { name: 'section'; id: string; position: Position };
+  | { name: 'section'; id: string; position: Position; next: string | null };
+
+/** A remark at the head of the contents, where there is something to say. */
+function remark(pack: LoadedPack, state: StudyState, term: boolean): string | undefined {
+  if (term) return state.due > 0 ? `${REVIEW_ONLY} ${HOW_TO_CHANGE}` : `${REVIEW_ONLY} Nothing more is due for review today. ${HOW_TO_CHANGE}`;
+  if (pack.sections.length === 0) return pack.manifest.note ?? 'This course has not been written yet.';
+  if (!state.placed) return 'Open the section where you want to begin, and press “Begin here” under its title.';
+  if (state.complete) return 'You have finished this course.';
+  if (state.next === null) return `Your place is in Level ${state.level}. The next section there has not been written yet.`;
+  return undefined;
+}
 
 /**
- * One sitting with one language. Reviews come first. Then the contents of the
+ * One sitting with one language. A learner with no place in the course yet is
+ * offered the placement test. After that, reviews come first. Then the contents of the
  * course, where the learner continues with the next section. Finishing a
  * section returns to the contents.
  */
-export function Study({ pack, profile, onHome }: { pack: LoadedPack; profile: Profile; onHome: () => void }) {
+export function Study({
+  pack,
+  profile,
+  placement = false,
+  onHome,
+}: {
+  pack: LoadedPack;
+  profile: Profile;
+  /** True when the learner has asked for the placement test in Settings. */
+  placement?: boolean;
+  onHome: () => void;
+}) {
   const [stage, setStage] = useState<Stage>({ name: 'loading' });
   const code = pack.manifest.code;
 
@@ -35,14 +59,19 @@ export function Study({ pack, profile, onHome }: { pack: LoadedPack; profile: Pr
   useEffect(() => {
     void (async () => {
       const state = await bridge().study(profile.id, code);
-      if (state.due > 0) await startReview();
+      if (pack.placement && (placement || !state.placed)) setStage({ name: 'placement', placed: state.placed });
+      // The first reviews are explained in the contents before they are begun.
+      else if (state.due > 0 && state.reviewed) await startReview();
       else setStage({ name: 'contents', state });
     })();
-  }, [profile.id, code, startReview]);
+  }, [profile.id, code, pack.placement, placement, startReview]);
 
   switch (stage.name) {
     case 'loading':
       return <div className="theme" style={paletteVars(pack.manifest.palette)} />;
+
+    case 'placement':
+      return <Placement pack={pack} profile={profile} placed={stage.placed} onDone={() => void showContents()} onChoose={() => void showContents()} onLeave={onHome} />;
 
     case 'review':
       return <ReviewScreen pack={pack} profileId={profile.id} session={stage.session} onDone={() => void showContents()} onBack={() => void showContents()} onLeave={onHome} />;
@@ -51,26 +80,20 @@ export function Study({ pack, profile, onHome }: { pack: LoadedPack; profile: Pr
       const { state } = stage;
       // A review-only session offers no new section, though finished ones can still be reread. With no section
       // finished there is nothing to review, so the language can still be begun.
-      const term = state.mode === 'term' && state.finished.length > 0;
-      const next = term || state.sectionIndex === null ? null : pack.sections[state.sectionIndex]!;
-      const note = term
-        ? state.due > 0
-          ? `${REVIEW_ONLY} ${HOW_TO_CHANGE}`
-          : `${REVIEW_ONLY} Nothing more is due for review today. ${HOW_TO_CHANGE}`
-        : pack.sections.length === 0
-          ? (pack.manifest.note ?? 'This course has not been written yet.')
-          : next === null
-            ? 'You have finished every section written so far.'
-            : undefined;
+      const term = state.mode === 'term' && state.begun;
+      const next = term ? null : state.next;
       return (
         <Contents
           pack={pack}
-          current={next?.id ?? null}
-          finished={state.finished}
-          note={note}
+          current={next}
+          behind={state.behind}
+          placed={state.placed}
+          note={remark(pack, state, term)}
           due={state.due}
+          reviewMinutes={state.reviewMinutes}
+          explainReviews={!state.reviewed}
           onReview={() => void startReview()}
-          onOpen={(id) => setStage({ name: 'section', id, position: id === next?.id ? state.position : { part: 0, page: 0 } })}
+          onOpen={(id) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, next: state.next })}
           onHome={onHome}
         />
       );
@@ -86,6 +109,7 @@ export function Study({ pack, profile, onHome }: { pack: LoadedPack; profile: Pr
           section={section}
           start={stage.position}
           onPosition={(position, finished) => bridge().saveProgress(profile.id, code, section.id, position, finished)}
+          onBeginHere={section.id === stage.next ? undefined : () => bridge().beginAtSection(profile.id, code, section.id)}
           onContents={() => void showContents()}
           onHome={onHome}
         />

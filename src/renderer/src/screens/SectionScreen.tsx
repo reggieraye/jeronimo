@@ -20,6 +20,7 @@ export function SectionScreen({
   section,
   start = { part: 0, page: 0 },
   onPosition,
+  onBeginHere,
   onContents,
   onHome,
 }: {
@@ -30,6 +31,8 @@ export function SectionScreen({
   start?: Position;
   /** Called with the furthest place reached, and with `finished` true when the last page is passed. */
   onPosition?: (position: Position, finished: boolean) => void | Promise<void>;
+  /** Moves the learner's place to this section. Missing when the place is here already. */
+  onBeginHere?: () => Promise<void>;
   /** Returns to the contents of the course. */
   onContents: () => void;
   onHome: () => void;
@@ -39,9 +42,10 @@ export function SectionScreen({
   const safeStart = { part: part0, page: Math.min(Math.max(start.page, 0), section.parts[part0]!.pages.length - 1) };
   const [at, setAt] = useState<Position>(safeStart);
   const [furthest, setFurthest] = useState<Position>(safeStart);
+  const [moved, setMoved] = useState(false);
   const main = useRef<HTMLDivElement>(null);
   const answers = useSectionAnswers(profile.id, pack.manifest.code, section);
-  const talk = useSectionTalk(profile.id, pack.manifest.code, section);
+  const talk = useSectionTalk(profile.id, pack.manifest.code, section.id);
   usePreparedRecordings(section, at.part, answers.speak);
 
   useEffect(() => {
@@ -87,6 +91,14 @@ export function SectionScreen({
     else if (at.part > 0) go({ part: at.part - 1, page: section.parts[at.part - 1]!.pages.length - 1 });
     else onContents();
   };
+
+  const beginHere = moved ? (
+    <p className="t-gloss">Your place in the course is now here.</p>
+  ) : onBeginHere ? (
+    <button className="quiet" onClick={() => void onBeginHere().then(() => setMoved(true))}>
+      Begin here
+    </button>
+  ) : null;
 
   // Progress is a bar, never a count of parts.
   const total = section.parts.reduce((sum, p) => sum + p.pages.length, 0);
@@ -145,7 +157,7 @@ export function SectionScreen({
           <div className="stage" key={`${at.part}-${at.page}`}>
             <AnswersProvider value={answers}>
               <TalkProvider value={talk}>
-                <PageView page={page} at={at.page} kind={part.kind} pack={pack} section={section} />
+                <PageView page={page} at={at.page} kind={part.kind} pack={pack} section={section} underTitle={beginHere} />
               </TalkProvider>
             </AnswersProvider>
           </div>

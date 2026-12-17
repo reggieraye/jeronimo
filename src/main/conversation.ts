@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { locate } from '../shared/course';
-import type { Conversation, ConversationError, LoadedPack, Outcome, PartnerTurn, Section, SpokenAttempt, Voice } from '../shared/types';
+import { levelFrom, repeatScores } from '../shared/placement';
+import type { Conversation, ConversationError, LoadedPack, Outcome, PartnerTurn, PlacementEvidence, Section, SpokenAttempt, Voice } from '../shared/types';
 import { partnerVoice, type Speech } from './audio';
 import type { Engine } from './engine';
 import { correct, GAP, itemName, nextWords, type FoundError, type Said, type Setting, type Stage } from './partner';
@@ -28,6 +29,13 @@ const AT_ONCE = 4;
 const ENOUGH_SECONDS = 270;
 export const ENOUGH_TURNS = 16;
 const TURNS_TO_CLOSE = 2;
+/** The conversation in a placement test is about three minutes long. */
+const TEST_SECONDS = 90;
+export const TEST_TURNS = 6;
+
+const TEST = 'placement ';
+/** The name a placement test's conversation is kept under, where another has the id of its section. */
+export const testConversation = (startedAt: string): string => `${TEST}${startedAt}`;
 
 interface Feedback {
   used: string[];
@@ -57,8 +65,9 @@ export class Conversations {
     private engine: Engine,
   ) {}
 
-  private setting(profileId: number, code: string, sectionId: string): Setting & { voice: Voice; section: Section } {
+  private setting(profileId: number, code: string, sectionId: string): Setting & { voice: Voice; section?: Section } {
     const pack = this.packs().find((p) => p.manifest.code === code);
+    if (pack && sectionId.startsWith(TEST)) return this.testSetting(profileId, pack, sectionId);
     const section = pack?.sections.find((s) => s.id === sectionId);
     const scenario = section?.parts.flatMap((p) => p.pages.flatMap((page) => page.blocks)).find((b) => b.type === 'speaking');
     if (!pack || !section || !scenario) throw new Error(`No conversation in "${sectionId}"`);
@@ -77,6 +86,18 @@ export class Conversations {
     };
   }
 
+  private testSetting(profileId: number, pack: LoadedPack, name: string): Setting & { voice: Voice } {
+    const { code } = pack.manifest;
+    const test = this.store.placements(profileId, code).find((t) => testConversation(t.started_at) === name);
+    if (!pack.placement || !test) throw new Error(`No conversation in "${name}"`);
+    const scenario = pack.placement.conversation;
+    const variant = this.store.profile(profileId).enrollments.find((e) => e.code === code)?.variant ?? null;
+    const voice = partnerVoice(pack, variant, scenario.persona);
+    if (!voice) throw new Error(`No voice for "${scenario.persona}"`);
+    const level = levelFrom(repeatScores(pack.placement, JSON.parse(test.evidence) as PlacementEvidence));
+    return { language: pack.manifest.name, level, persona: voice.name, accent: voice.accent, scenario, items: [], voice, interview: true };
+  }
+
   /** Runs one step of a conversation and adds what it cost to the conversation's total. */
   private async counted<T>(profileId: number, id: number, step: () => Promise<T>): Promise<T> {
     const before = this.services.spent(profileId);
@@ -90,7 +111,7 @@ export class Conversations {
   /** The partner speaks. Words that cannot be voiced are still given as text. */
   private async partnerSpeaks(profileId: number, id: number, setting: Setting & { voice: Voice }, now: Date): Promise<PartnerTurn> {
     const said: Said[] = this.store.turns(id);
-    const { text, goodbye } = await this.services.call(profileId, 'languageModel', (model) => nextWords(model, setting, said, this.stage(id)));
+    const { text, goodbye } = await this.services.call(profileId, 'languageModel', (model) => nextWords(model, setting, said, this.stage(id, setting.interview)));
     let recording: string | null = null;
     try {
       const provider = await this.services.provider(profileId, 'textToSpeech');
@@ -104,7 +125,8 @@ export class Conversations {
     return { conversation: id, text, url: recording && ownAddress(recording) };
   }
 
-  private stage(id: number): Stage {
+  private stage(id: number, test = false): Stage {
+    const [enoughSeconds, enoughTurns] = test ? [TEST_SECONDS, TEST_TURNS] : [ENOUGH_SECONDS, ENOUGH_TURNS];
     let seconds = 0;
     let turns = 0;
     let since = -1;
@@ -113,9 +135,9 @@ export class Conversations {
       turns += 1;
       const audio = turn.recording && this.recordings.file(turn.recording);
       if (audio) seconds += wavSeconds(audio);
-      if (since >= 0 || seconds >= ENOUGH_SECONDS || turns >= ENOUGH_TURNS) since += 1;
+      if (since >= 0 || seconds >= enoughSeconds || turns >= enoughTurns) since += 1;
     }
-    return since < 0 ? 'open' : since < TURNS_TO_CLOSE ? 'closing' : 'last';
+    return since < 0 ? 'open' : since < (test ? 1 : TURNS_TO_CLOSE) ? 'closing' : 'last';
   }
 
   async start(profileId: number, code: string, sectionId: string, now: Date): Promise<Outcome<PartnerTurn>> {
@@ -169,7 +191,7 @@ export class Conversations {
     const turns = this.store.turns(id);
     if (row.feedback || !turns.some((t) => t.speaker === 'learner')) return undefined;
     const setting = this.setting(profileId, row.language, row.section_id);
-    const rules = setting.section.parts.flatMap((p) => p.pages.flatMap((page) => page.blocks.flatMap((b) => (b.type === 'rule' ? [b.heading] : []))));
+    const rules = (setting.section?.parts ?? []).flatMap((p) => p.pages.flatMap((page) => page.blocks.flatMap((b) => (b.type === 'rule' ? [b.heading] : []))));
     const result = await outcome(() =>
       this.counted(profileId, id, async () => {
         await this.scoreTurns(profileId, id, setting.voice.locale);
@@ -180,7 +202,9 @@ export class Conversations {
 
     const { errors, used } = result.ok;
     const named = (ids: string[]) => setting.items.filter((i) => ids.includes(i.id)).map(itemName);
-    const items = errors.map((e) => this.reviewItem(row, e, now));
+    // A section opened away from the learner's place adds nothing to the reviews. The test does, whatever the place.
+    const counts = setting.interview === true || this.engine.here(profileId, row.language) === row.section_id;
+    const items = counts ? errors.map((e) => this.reviewItem(row, e, now)) : [];
     const feedback: Feedback = {
       used: named(used),
       unused: named(setting.items.map((i) => i.id).filter((i) => !used.includes(i))),
@@ -195,7 +219,7 @@ export class Conversations {
       items.filter((item, i) => !known.has(item.prompt) && items.findIndex((other) => other.prompt === item.prompt) === i),
       now.toISOString(),
     );
-    this.engine.observe(profileId, row.language, used, turns.filter((t) => t.speaker === 'learner').map((t) => t.text).join(' '), now);
+    if (counts) this.engine.observe(profileId, row.language, used, turns.filter((t) => t.speaker === 'learner').map((t) => t.text).join(' '), now);
     return undefined;
   }
 
@@ -306,7 +330,7 @@ const toRow = (e: FoundError): ErrorRow => ({
 });
 
 /** The score of a turn and the words that fell short, each with the sound that was furthest off. */
-function summary(score: PronunciationScore): Pronunciation {
+export function summary(score: PronunciationScore): Pronunciation {
   const weak = score.words
     .filter((w) => w.error === 'omission' || (w.error !== 'insertion' && w.score < WEAK_WORD))
     .map((w) => {

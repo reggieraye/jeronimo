@@ -1,0 +1,465 @@
+{
+  "words": {
+    "A1": [
+      "Fenster",
+      "gestern",
+      "Stuhl",
+      "Schlüssel",
+      "kaufen",
+      "Mädchen",
+      "müde",
+      "Fleisch"
+    ],
+    "A2": [
+      "Löffel",
+      "Gepäck",
+      "Nachbar",
+      "schmutzig",
+      "billig",
+      "Geschenk",
+      "leihen",
+      "Rechnung"
+    ],
+    "B1": [
+      "Umzug",
+      "sparen",
+      "Entwicklung",
+      "stolz",
+      "erreichen",
+      "Abschied",
+      "Gewohnheit",
+      "überraschen"
+    ],
+    "B2": [
+      "knapp",
+      "Herausforderung",
+      "ablehnen",
+      "erschöpft",
+      "bereuen",
+      "Vorwurf",
+      "gründlich",
+      "Riss"
+    ],
+    "C1": [
+      "untergraben",
+      "Nachsicht",
+      "schmälern",
+      "unumwunden",
+      "stichhaltig",
+      "hadern",
+      "Zwiespalt",
+      "Versäumnis"
+    ]
+  },
+  "invented": [
+    "Brunkel",
+    "verdolgen",
+    "Kasterung",
+    "gelmisch",
+    "Trauschel",
+    "abschlenten",
+    "Zundrigkeit",
+    "Pfralle",
+    "mürstig",
+    "Ostrung",
+    "beklorben",
+    "Fleuse",
+    "strünkeln",
+    "Gewülse"
+  ],
+  "passages": {
+    "A1": {
+      "text": [
+        "Liebe Eva, das Frühstück steht auf dem Tisch. Der Kaffee ist noch heiß. Ich bin bis zwölf Uhr im Büro, und danach kaufe ich Brot und Käse. Bitte öffne das Fenster in der Küche. Bis später, Paul"
+      ],
+      "questions": [
+        {
+          "question": "Where is Paul this morning?",
+          "options": [
+            "At the bakery",
+            "At the office",
+            "In the kitchen",
+            "In bed"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does he ask Eva to do?",
+          "options": [
+            "Buy bread and cheese",
+            "Make coffee",
+            "Set the table",
+            "Open the kitchen window"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Letzten Sommer sind wir mit dem Zug nach Lübeck gefahren. Am ersten Tag haben wir die Altstadt besichtigt und Marzipan gekauft. Am zweiten Tag wollten wir ans Meer fahren, aber das Wetter war schlecht. Deshalb sind wir in ein Museum gegangen. Das hat mir am besten gefallen, obwohl ich Museen sonst langweilig finde."
+      ],
+      "questions": [
+        {
+          "question": "Why did they go to a museum?",
+          "options": [
+            "The weather was bad.",
+            "The old town was closed.",
+            "They had missed the train.",
+            "A friend had recommended it."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How does the writer usually feel about museums?",
+          "options": [
+            "They are the best part of a trip.",
+            "They are too expensive.",
+            "They are boring.",
+            "They are too crowded."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Sehr geehrte Frau Lehmann,",
+        "vielen Dank für Ihre Anmeldung zum Töpferkurs. Leider ist der Kurs am Dienstagabend schon voll. Wir können Ihnen aber einen Platz am Donnerstag anbieten, falls Ihnen dieser Tag auch passt. Sollten Sie lieber auf einen freien Platz am Dienstag warten, setzen wir Sie gern auf die Warteliste. Bitte geben Sie uns bis Freitag Bescheid, denn danach vergeben wir den Platz an jemand anderen. Das Material ist im Preis enthalten, nur eine alte Schürze müssen Sie selbst mitbringen."
+      ],
+      "questions": [
+        {
+          "question": "What happens if Ms. Lehmann does not answer by Friday?",
+          "options": [
+            "She is put on the waiting list.",
+            "She has to pay the full price.",
+            "The course is canceled.",
+            "The place on Thursday goes to someone else."
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What does she have to bring?",
+          "options": [
+            "Clay",
+            "An apron",
+            "The fee in cash",
+            "Her registration"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Im Sommer 1995 verhüllten Christo und Jeanne-Claude den Berliner Reichstag mit silbrigem Stoff. Die Idee stammte aus dem Jahr 1971, doch mehr als zwanzig Jahre lang stieß sie in der Politik auf Widerstand. Erst 1994 stimmte der Bundestag nach einer langen Debatte dafür, obwohl der Bundeskanzler dagegen war. Das Geld brachten die Künstler selbst auf, indem sie Zeichnungen und Modelle verkauften. Rund fünf Millionen Menschen kamen, um das Gebäude zu sehen, und viele wünschten sich, es bliebe länger verhüllt. Die Künstler lehnten eine Verlängerung jedoch ab, und nach vierzehn Tagen wurde der Stoff wieder entfernt."
+      ],
+      "questions": [
+        {
+          "question": "How was the project paid for?",
+          "options": [
+            "By the parliament",
+            "By entrance fees",
+            "By the sale of the artists’ own works",
+            "By the city of Berlin"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Why did the building not stay wrapped for longer?",
+          "options": [
+            "The artists did not want it to.",
+            "The chancellor forbade it.",
+            "The fabric was damaged.",
+            "Too few people came."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Wer einen Kleingarten pachtet, tut es angeblich der Ruhe wegen. Dass diese Ruhe in einer Satzung geregelt ist, die kaum dünner ausfällt als ein Telefonbuch, erfährt er meist erst, nachdem er unterschrieben hat. Fortan weiß er, wie hoch seine Hecke wachsen darf und zu welcher Stunde der Rasenmäher zu schweigen hat. Man könnte das kleinlich nennen, und ich habe es lange getan. Inzwischen neige ich zu der Ansicht, dass die Vorschriften den Frieden weniger stören als stiften. Worüber sollten sich Nachbarn, die sonst nichts verbindet, auch einigen, wenn nicht über eine Hecke?"
+      ],
+      "questions": [
+        {
+          "question": "How has the writer’s opinion of the rules changed?",
+          "options": [
+            "The writer once defended them and now finds them petty.",
+            "The writer now believes that they keep the peace.",
+            "The writer now thinks that they are too short.",
+            "It has not changed."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What do new tenants often learn too late?",
+          "options": [
+            "How noisy the neighbors are",
+            "How expensive the garden is",
+            "That they must plant a hedge",
+            "How detailed the rules are"
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  },
+  "recordings": {
+    "A1": {
+      "text": [
+        "Guten Tag. Ich wohne in Köln und arbeite in einem Krankenhaus. Ich stehe jeden Tag um fünf Uhr auf. Am Abend lerne ich Spanisch. Am Wochenende besuche ich meine Eltern."
+      ],
+      "questions": [
+        {
+          "question": "When does the speaker get up?",
+          "options": [
+            "At four",
+            "At five",
+            "At six",
+            "At nine"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does the speaker do in the evening?",
+          "options": [
+            "Work at the hospital",
+            "Visit family",
+            "Cook",
+            "Study Spanish"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Hallo, ich bin es. Ich habe meinen Schlüssel im Büro vergessen und stehe jetzt vor der Tür. Kannst du bitte etwas früher nach Hause kommen? Ich warte so lange im Café an der Ecke, denn es regnet. Und bring bitte noch Milch mit. Wir haben keine mehr."
+      ],
+      "questions": [
+        {
+          "question": "What is the problem?",
+          "options": [
+            "The key is at the office.",
+            "The key is broken.",
+            "The office is closed.",
+            "The car will not start."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Where will the speaker wait?",
+          "options": [
+            "At the door",
+            "At the office",
+            "In a café",
+            "In a store"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Meine Damen und Herren, wegen einer Baustelle hält dieser Zug heute nicht in Göttingen. Reisende nach Göttingen steigen bitte in Kassel aus und nehmen dort den Bus, der vor dem Bahnhof auf Sie wartet. Ihre Fahrkarte gilt auch im Bus. Das Restaurant im Wagen sieben schließt heute leider schon früher, weil die Kaffeemaschine kaputt ist. Getränke bekommen Sie aber weiterhin bei unserem Personal."
+      ],
+      "questions": [
+        {
+          "question": "What should passengers for Göttingen do?",
+          "options": [
+            "Stay on the train",
+            "Buy another ticket",
+            "Take a bus from Kassel",
+            "Wait for the next train"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Why is the restaurant closing early?",
+          "options": [
+            "The coffee machine is broken.",
+            "The staff are going home.",
+            "There is no food left.",
+            "The train is ending its journey early."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Ich habe zwanzig Jahre lang Häuser entworfen, bevor ich angefangen habe zu backen. Viele denken, ich sei vor dem Stress geflohen, aber das stimmt so nicht. Ich stehe heute früher auf und verdiene weniger als damals. Was mir gefehlt hat, war das Ergebnis. Bei einem Haus vergehen Jahre, bis jemand einzieht, und dann beschwert er sich über die Fenster. Ein Brot ist mittags verkauft, und am nächsten Tag kommen die Leute wieder."
+      ],
+      "questions": [
+        {
+          "question": "Why did the speaker change professions?",
+          "options": [
+            "To escape stress",
+            "To earn more",
+            "To sleep longer",
+            "To see results sooner"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What is said about the speaker’s life today?",
+          "options": [
+            "The days start later than before.",
+            "The pay is lower than before.",
+            "The customers complain more than before.",
+            "The work is dull."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Der neue Saal klingt vorzüglich, das sei vorweg gesagt, und wer gestern Abend dabei war, wird es nicht bestreiten. Nur drängt sich die Frage auf, für wen er eigentlich gebaut wurde. Die Karten für die erste Spielzeit waren vergriffen, ehe sie in den freien Verkauf gelangten, und was übrig blieb, kostet so viel wie ein Wochenende an der Ostsee. Von einem Haus für alle, wie es seinerzeit vollmundig versprochen wurde, kann unter diesen Umständen wohl kaum die Rede sein."
+      ],
+      "questions": [
+        {
+          "question": "What does the speaker criticize?",
+          "options": [
+            "Few people can get a ticket or afford one.",
+            "The sound of the hall is poor.",
+            "The hall was finished too late.",
+            "The first season is dull."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What had been promised?",
+          "options": [
+            "A hall by the sea",
+            "Free concerts",
+            "A hall for everyone",
+            "A longer season"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  },
+  "dictation": {
+    "A1": "Meine Mutter trinkt gern Tee.",
+    "A2": "Am Samstag haben wir ein neues Sofa gekauft.",
+    "B1": "Ich weiß nicht, ob der Arzt heute noch Zeit für mich hat.",
+    "B2": "Wenn du mich gefragt hättest, wäre ich sofort mitgekommen.",
+    "C1": "Angesichts der steigenden Kosten blieb dem Verein nichts anderes übrig, als das Fest abzusagen."
+  },
+  "translations": {
+    "A1": [
+      {
+        "prompt": "I have a brother.",
+        "answers": [
+          "Ich habe einen Bruder."
+        ]
+      },
+      {
+        "prompt": "The coffee is cold.",
+        "answers": [
+          "Der Kaffee ist kalt."
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "prompt": "Yesterday we went to the movies.",
+        "answers": [
+          "Gestern sind wir ins Kino gegangen.",
+          "Wir sind gestern ins Kino gegangen.",
+          "Gestern gingen wir ins Kino."
+        ]
+      },
+      {
+        "prompt": "I have to work tomorrow because my colleague is sick.",
+        "answers": [
+          "Ich muss morgen arbeiten, weil mein Kollege krank ist.",
+          "Ich muss morgen arbeiten, weil meine Kollegin krank ist.",
+          "Morgen muss ich arbeiten, weil mein Kollege krank ist.",
+          "Morgen muss ich arbeiten, weil meine Kollegin krank ist."
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "prompt": "The man who lives next door is very friendly.",
+        "answers": [
+          "Der Mann, der nebenan wohnt, ist sehr freundlich.",
+          "Der Mann, der nebenan wohnt, ist sehr nett."
+        ]
+      },
+      {
+        "prompt": "When I was young, I wanted to become a doctor.",
+        "answers": [
+          "Als ich jung war, wollte ich Arzt werden.",
+          "Als ich jung war, wollte ich Ärztin werden."
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "prompt": "If I had known that, I would have stayed at home.",
+        "answers": [
+          "Wenn ich das gewusst hätte, wäre ich zu Hause geblieben.",
+          "Hätte ich das gewusst, wäre ich zu Hause geblieben.",
+          "Wenn ich das gewusst hätte, wäre ich zuhause geblieben."
+        ]
+      },
+      {
+        "prompt": "The bridge is being repaired and will not open again until May.",
+        "answers": [
+          "Die Brücke wird repariert und erst im Mai wieder geöffnet.",
+          "Die Brücke wird gerade repariert und erst im Mai wieder geöffnet."
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "prompt": "He claims to have known nothing about it.",
+        "answers": [
+          "Er behauptet, nichts davon gewusst zu haben.",
+          "Er will nichts davon gewusst haben."
+        ]
+      },
+      {
+        "prompt": "The sooner we decide, the less it will cost us.",
+        "answers": [
+          "Je früher wir uns entscheiden, desto weniger wird es uns kosten.",
+          "Je früher wir uns entscheiden, umso weniger wird es uns kosten.",
+          "Je eher wir uns entscheiden, desto weniger wird es uns kosten."
+        ]
+      }
+    ]
+  },
+  "message": "Write four or five sentences to a neighbor. Say that you will be away next week, ask for a favor, and explain why you cannot ask anyone else.",
+  "repeats": {
+    "A1": [
+      "Ich trinke gern Kaffee.",
+      "Das Wetter ist heute schön."
+    ],
+    "A2": [
+      "Am Sonntag haben wir Oma besucht.",
+      "Ich komme nicht, weil ich arbeiten muss."
+    ],
+    "B1": [
+      "Als wir ankamen, war der Zug schon abgefahren.",
+      "Sie sagt, dass sie nächstes Jahr nach Wien zieht."
+    ],
+    "B2": [
+      "Hättest du angerufen, hätte ich dich abgeholt.",
+      "Der Brief ist an die falsche Adresse geschickt worden."
+    ],
+    "C1": [
+      "Er bestand darauf, das Haus selbst zu renovieren.",
+      "Je länger man wartet, desto schwieriger wird es."
+    ]
+  },
+  "conversation": {
+    "persona": "Anna",
+    "scenario": "Talk with Anna about your life, and about something that has happened to you recently. Say as much as you can.",
+    "brief": "You and the learner have just met at a friend's house. You are curious about them: where they live, what they do, what they did last weekend, and, if their German allows it, what they hope to do, what they would change about the place where they live, and why."
+  }
+}

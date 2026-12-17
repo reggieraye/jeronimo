@@ -1,6 +1,6 @@
 import type { LoadedPack } from '../../../shared/types';
 import { paletteVars } from '../theme';
-import { describeProgress, LEVEL_TICKS, levelAt, LEVELS } from '../../../shared/levels';
+import { describeProgress, LEVEL_TICKS } from '../../../shared/levels';
 import { Logotype } from '../parts/Logotype';
 
 export function artUrl(pack: LoadedPack, artId: string): string | undefined {
@@ -22,14 +22,6 @@ function Tile({ pack, progress, onOpen }: { pack: LoadedPack; progress: number; 
         <div style={{ width: `${progress * 100}%` }} />
         {LEVEL_TICKS.map((at) => (
           <span key={at} className="tick" style={{ left: `${at * 100}%` }} />
-        ))}
-      </div>
-      {/* Seen while the pointer is on the tile: each level named under its own part of the bar. */}
-      <div className="tile-levels" aria-hidden="true">
-        {LEVELS.map(({ name }) => (
-          <span key={name} className={`t-gloss${name === levelAt(progress) ? ' now' : ''}`}>
-            {name}
-          </span>
         ))}
       </div>
     </button>

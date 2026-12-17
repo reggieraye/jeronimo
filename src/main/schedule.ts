@@ -9,9 +9,6 @@ import type { ItemStateRow } from './store';
 /** The recall probability at which a review falls due. Lower in term, so the review load drops. */
 export const TARGET_RETENTION: Record<StudyMode, number> = { break: 0.9, term: 0.8 };
 
-/** An item counts toward the progress bar once it would be recalled for this many days. */
-export const MASTERED_STABILITY_DAYS = 30;
-
 export { Rating };
 export type { Grade };
 

@@ -25,6 +25,17 @@ const DEFAULTS: Preferences = {
   backupFolder: null,
 };
 
+/** One placement test. The answers are kept as they are given, so that a test left in the middle can be taken up again. */
+export interface PlacementRow {
+  id: number;
+  language: string;
+  started_at: string;
+  finished_at: string | null;
+  evidence: string;
+  grades: string | null;
+  result: string | null;
+}
+
 interface ProfileRow {
   id: number;
   name: string;
@@ -369,6 +380,25 @@ export class Store {
         PRAGMA user_version = 5;
       `);
     }
+
+    if (version < 6) {
+      // The learner's one place in each course, and the test that first sets it.
+      this.db.exec(`
+        ALTER TABLE enrollment ADD COLUMN place TEXT;
+        CREATE TABLE placement (
+          id INTEGER PRIMARY KEY,
+          profile_id INTEGER NOT NULL REFERENCES profile(id) ON DELETE CASCADE,
+          language TEXT NOT NULL,
+          started_at TEXT NOT NULL,
+          finished_at TEXT,
+          evidence TEXT NOT NULL,
+          grades TEXT,
+          result TEXT
+        );
+        CREATE INDEX placement_language ON placement (profile_id, language);
+        PRAGMA user_version = 6;
+      `);
+    }
   }
 
   /** The open database, for the export and restore code, which reads and writes whole tables. */
@@ -456,7 +486,7 @@ export class Store {
     const keep = new Set(enrollments.map((e) => e.code));
     for (const existing of this.enrollments(id)) {
       if (!keep.has(existing.code)) {
-        for (const table of ['enrollment', 'item_state', 'review_log', 'section_progress', 'attempt', 'personal_item', 'error', 'conversation']) {
+        for (const table of ['enrollment', 'item_state', 'review_log', 'section_progress', 'attempt', 'personal_item', 'error', 'conversation', 'placement']) {
           this.db.prepare(`DELETE FROM ${table} WHERE profile_id = ? AND language = ?`).run(id, existing.code);
         }
       }
@@ -548,6 +578,23 @@ export class Store {
          FROM review_log WHERE profile_id = ? AND language = ? ORDER BY id`,
       )
       .all(profileId, language) as unknown as ReviewLogRow[];
+  }
+
+  /** The learner's place in a course, in the form described in shared/course.ts, or null before it has been set. */
+  place(profileId: number, language: string): string | null {
+    const row = this.db.prepare('SELECT place FROM enrollment WHERE profile_id = ? AND language = ?').get(profileId, language);
+    return (row as { place: string | null } | undefined)?.place ?? null;
+  }
+
+  setPlace(profileId: number, language: string, place: string): void {
+    this.db.prepare('UPDATE enrollment SET place = ? WHERE profile_id = ? AND language = ?').run(place, profileId, language);
+  }
+
+  /** Opens a finished section at its beginning again. Its answers, its score, and the date it was finished all stay. */
+  reopenSection(profileId: number, language: string, sectionId: string): void {
+    this.db
+      .prepare('UPDATE section_progress SET part = 0, page = 0 WHERE profile_id = ? AND language = ? AND section_id = ? AND completed_at IS NOT NULL')
+      .run(profileId, language, sectionId);
   }
 
   sectionProgress(profileId: number, language: string): SectionProgressRow[] {
@@ -690,15 +737,58 @@ export class Store {
          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
       );
       for (const e of errors) addError.run(profileId, language, now, e.type, e.passage, e.correction, e.explanation, e.rule, e.turn_position, sectionId, id);
-      const addItem = this.db.prepare(
-        `INSERT INTO personal_item (profile_id, language, item_id, section_id, created_at, instruction, prompt, answer, sentence)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-      );
-      for (const i of items) {
-        addItem.run(profileId, language, i.item_id, i.section_id, i.created_at, i.instruction, i.prompt, i.answer, i.sentence);
-        this.introduceItem(profileId, language, i.item_id, 'production', now);
-      }
+      this.addPersonalItems(profileId, language, items, now);
       this.db.prepare('UPDATE conversation SET feedback = ? WHERE id = ?').run(feedback, id);
+      this.db.exec('COMMIT');
+    } catch (error) {
+      this.db.exec('ROLLBACK');
+      throw error;
+    }
+  }
+
+  private addPersonalItems(profileId: number, language: string, items: PersonalItemRow[], now: string): void {
+    const addItem = this.db.prepare(
+      `INSERT INTO personal_item (profile_id, language, item_id, section_id, created_at, instruction, prompt, answer, sentence)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
+    for (const i of items) {
+      addItem.run(profileId, language, i.item_id, i.section_id, i.created_at, i.instruction, i.prompt, i.answer, i.sentence);
+      this.introduceItem(profileId, language, i.item_id, 'production', now);
+    }
+  }
+
+  // ---------- The placement test ----------
+
+  addPlacement(profileId: number, language: string, startedAt: string, evidence: string): number {
+    const result = this.db
+      .prepare('INSERT INTO placement (profile_id, language, started_at, evidence) VALUES (?, ?, ?, ?)')
+      .run(profileId, language, startedAt, evidence);
+    return Number(result.lastInsertRowid);
+  }
+
+  /** A test of this learner's, and of nobody else's. */
+  placement(profileId: number, id: number): PlacementRow {
+    const row = this.db.prepare('SELECT * FROM placement WHERE id = ? AND profile_id = ?').get(id, profileId);
+    if (!row) throw new Error(`No placement test ${id}`);
+    return row as unknown as PlacementRow;
+  }
+
+  /** Every test taken in a language, oldest first. */
+  placements(profileId: number, language: string): PlacementRow[] {
+    return this.db.prepare('SELECT * FROM placement WHERE profile_id = ? AND language = ? ORDER BY id').all(profileId, language) as unknown as PlacementRow[];
+  }
+
+  savePlacement(id: number, column: 'evidence' | 'grades', value: string): void {
+    this.db.prepare(`UPDATE placement SET ${column} = ? WHERE id = ?`).run(value, id);
+  }
+
+  /** Writes the result of a test, the learner's new place, and the review items drawn from its errors, all together or not at all. */
+  finishPlacement(profileId: number, test: PlacementRow, result: string, place: string, items: PersonalItemRow[], now: string): void {
+    this.db.exec('BEGIN');
+    try {
+      this.db.prepare('UPDATE placement SET result = ?, finished_at = ? WHERE id = ?').run(result, now, test.id);
+      this.setPlace(profileId, test.language, place);
+      this.addPersonalItems(profileId, test.language, items, now);
       this.db.exec('COMMIT');
     } catch (error) {
       this.db.exec('ROLLBACK');

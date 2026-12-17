@@ -69,6 +69,7 @@ function setUp(options: { keys?: Partial<typeof KEYS>; errors?: object[]; heard?
   const folder = mkdtempSync(join(tmpdir(), 'jeronimo-talk-'));
   const recordings = new Recordings(join(folder, 'recordings'));
   const engine = new Engine(store, () => packs);
+  engine.beginAtSection(id, 'es', SECTION, NOW);
   const talk = new Conversations(store, () => packs, services, new Speech(join(folder, 'audio'), services), recordings, engine);
   const begin = async () => {
     const first = await talk.start(id, 'es', SECTION, NOW);
@@ -169,6 +170,17 @@ describe('the feedback', () => {
     expect(done.used).toEqual(['se lo pedí']);
     expect(done.unused).not.toContain('se lo pedí');
     expect(done.reviews).toEqual(['Le presté mi coche a Juan.']);
+  });
+
+  it('adds nothing to the reviews from a section away from the learner’s place', async () => {
+    const s = setUp();
+    s.engine.beginAtLevel(s.id, 'es', 'A1');
+    const c = await s.begin();
+    await s.talk.say(s.id, c, speech(2), NOW);
+    const done = await s.talk.end(s.id, c, NOW);
+    expect(done.turns[1]!.errors).not.toHaveLength(0);
+    expect(done.reviews).toEqual([]);
+    expect(s.store.itemStates(s.id, 'es')).toEqual([]);
   });
 
   it('turns an error into a review that can be answered, and that comes back when missed', async () => {

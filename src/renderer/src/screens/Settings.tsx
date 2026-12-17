@@ -72,6 +72,7 @@ export function Settings({
   onProfile,
   onHome,
   onSwitchProfile,
+  onPlacement,
   onScores,
 }: {
   packs: LoadedPack[];
@@ -79,6 +80,8 @@ export function Settings({
   onProfile: (profile: Profile) => void;
   onHome: () => void;
   onSwitchProfile: () => void;
+  /** Opens the placement test of a language. */
+  onPlacement: (code: string) => void;
   onScores: () => void;
 }) {
   const [status, setStatus] = useState<KeyStatus>();
@@ -101,6 +104,8 @@ export function Settings({
 
   const setEnrollments = async (enrollments: Enrollment[]) => onProfile(await bridge().setEnrollments(profile.id, enrollments));
   const update = async (changes: Partial<Preferences>) => onProfile(await bridge().updatePreferences(profile.id, changes));
+
+  const tested = profile.enrollments.flatMap((e) => packs.filter((p) => p.manifest.code === e.code && p.placement));
 
   return (
     <div className="theme">
@@ -126,6 +131,22 @@ export function Settings({
                 confirmRemoval
               />
             </section>
+
+            {tested.length > 0 && (
+              <section className="settings-group">
+                <h2 className="t-rule-heading">Placement tests</h2>
+                <div>
+                  {tested.map(({ manifest }) => (
+                    <div key={manifest.code} className="row">
+                      <p className="t-body">{manifest.name}</p>
+                      <button className="quiet" onClick={() => onPlacement(manifest.code)}>
+                        Take the test
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             <section className="settings-group">
               <h2 className="t-rule-heading">Sessions</h2>
@@ -250,6 +271,10 @@ export function Settings({
                 {exported || 'The download can be restored on another computer from the first screen of a new installation.'}
               </p>
               </div>
+              <p className="t-body">
+                Because of the way Jeronimo is built, all of your data lives on your computer, and only you have access to it. If you lose the computer and have no backup, no one will have your
+                data, not even you. What you write and say is sent to the services whose keys you entered, so that they can grade it and answer you.
+              </p>
             </section>
           </div>
         </div>

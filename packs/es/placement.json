@@ -1,0 +1,465 @@
+{
+  "words": {
+    "A1": [
+      "perro",
+      "leche",
+      "calle",
+      "ayer",
+      "hermano",
+      "ventana",
+      "lluvia",
+      "zapato"
+    ],
+    "A2": [
+      "cuchara",
+      "vecino",
+      "barato",
+      "maleta",
+      "regalo",
+      "pelo",
+      "sucio",
+      "prestar"
+    ],
+    "B1": [
+      "ahorrar",
+      "despedida",
+      "alcanzar",
+      "tamaño",
+      "orgulloso",
+      "rodilla",
+      "desarrollo",
+      "mudanza"
+    ],
+    "B2": [
+      "escaso",
+      "desafío",
+      "agotar",
+      "grieta",
+      "sembrar",
+      "ajeno",
+      "estorbar",
+      "rechazo"
+    ],
+    "C1": [
+      "menoscabar",
+      "ahínco",
+      "socavar",
+      "desidia",
+      "paulatino",
+      "acérrimo",
+      "enjundia",
+      "soslayar"
+    ]
+  },
+  "invented": [
+    "mestorpar",
+    "calindro",
+    "fugaleta",
+    "aldorque",
+    "ruspitar",
+    "lamprido",
+    "trescuna",
+    "vistorno",
+    "desmurcio",
+    "garbuela",
+    "afolinar",
+    "chumarzo",
+    "sondrego",
+    "alperciar"
+  ],
+  "passages": {
+    "A1": {
+      "text": [
+        "Hola, Ana. Hoy no puedo ir al cine contigo. Mi hermana está enferma y tengo que ir a la farmacia. ¿Quieres ir mañana a las siete? Un abrazo, Luis"
+      ],
+      "questions": [
+        {
+          "question": "Why can Luis not go to the movies today?",
+          "options": [
+            "He is sick.",
+            "He has to work.",
+            "His sister is sick.",
+            "The theater is closed."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does he suggest?",
+          "options": [
+            "Going tomorrow",
+            "Going to a different theater",
+            "Meeting at the pharmacy",
+            "Staying at home"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "El domingo pasado fuimos al mercado de Tlacolula, un pueblo cerca de la ciudad de Oaxaca. Salimos temprano, porque a mediodía hay mucha gente. Compramos pan, queso y una blusa para mi madre. Yo quería comprar también una alfombra, pero era demasiado cara. Cuando volvimos al autobús, empezó a llover."
+      ],
+      "questions": [
+        {
+          "question": "Why did they leave early?",
+          "options": [
+            "The bus leaves only once a day.",
+            "The market is crowded at midday.",
+            "Rain was expected.",
+            "The bread sells out."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What did the writer want but not buy?",
+          "options": [
+            "A blouse",
+            "Cheese",
+            "A bag",
+            "A rug"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Estimados vecinos:",
+        "Les recordamos que el ascensor estará fuera de servicio desde el lunes hasta el jueves, ya que hay que cambiar una pieza. Si alguien necesita ayuda para subir la compra, puede dejar un recado en la portería antes de las diez. Aunque el técnico nos ha asegurado que el trabajo terminará a tiempo, es posible que se retrase un día si la pieza no llega el martes. Les pedimos que tengan paciencia y que no usen el ascensor hasta que quitemos el aviso de la puerta."
+      ],
+      "questions": [
+        {
+          "question": "What should residents do if they need help with their shopping?",
+          "options": [
+            "Leave a message before ten o’clock",
+            "Call the technician",
+            "Wait until Thursday",
+            "Ask a neighbor"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "When may residents use the elevator again?",
+          "options": [
+            "On Thursday evening",
+            "On Tuesday, if the part arrives",
+            "When the notice has been taken down",
+            "When the technician calls them"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Durante mucho tiempo, el Museo del Prado tuvo expuesta una copia de la Gioconda a la que casi nadie prestaba atención. Tenía el fondo negro, y se daba por hecho que la había pintado, años después, alguien que ni siquiera había conocido a Leonardo. Cuando los restauradores retiraron la pintura negra, apareció un paisaje muy parecido al del original. Además, el examen con luz infrarroja mostró que el autor de la copia había hecho las mismas correcciones que el maestro. Si hubiera copiado la obra ya terminada, no habría podido conocerlas. Desde 2012, el museo sostiene que la pintó un discípulo en el taller de Leonardo, mientras este trabajaba en la suya."
+      ],
+      "questions": [
+        {
+          "question": "What had been assumed about the copy?",
+          "options": [
+            "That Leonardo had painted it himself",
+            "That it was the work of someone who never knew Leonardo",
+            "That its background had been repainted",
+            "That it had been stolen"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Why do the corrections matter?",
+          "options": [
+            "They prove that the painter was careless.",
+            "They show where the black paint was added.",
+            "They led the museum to restore the original.",
+            "They show that the copy was made while the original was being painted."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "De la sobremesa se dice que es una costumbre en retroceso, víctima de los horarios de oficina y de esa prisa que confundimos con la eficacia. No seré yo quien lo niegue, pero sospecho que quienes redactan su necrológica llevan años comiendo solos. Basta con que alguien se resista a pedir la cuenta para que la conversación, que durante el segundo plato apenas se sostenía, cobre de pronto un vuelo inesperado. Nadie se queda por el café, que suele estar frío; se queda uno por no ser el primero en levantarse, y en esa cortesía un tanto cobarde cabe, a veces, lo mejor del día."
+      ],
+      "questions": [
+        {
+          "question": "What does the writer suggest about those who say the custom is dying?",
+          "options": [
+            "They are right to regret it.",
+            "They work too many hours.",
+            "They have no experience of it themselves.",
+            "They confuse it with a meal."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "According to the writer, why do people stay at the table?",
+          "options": [
+            "Nobody wants to be the first to leave.",
+            "The coffee takes a long time to arrive.",
+            "Nobody wants to pay the bill.",
+            "They have nothing else to do."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  "recordings": {
+    "A1": {
+      "text": [
+        "Buenos días. Vivo en Puebla con mis padres y mis dos hermanos. De lunes a viernes trabajo en una escuela. Los sábados trabajo en una librería. Los domingos descanso."
+      ],
+      "questions": [
+        {
+          "question": "How many brothers and sisters does the speaker live with?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Where does the speaker work on Saturdays?",
+          "options": [
+            "In a library",
+            "In a bookstore",
+            "In a school",
+            "In a restaurant"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Hola, te llamo desde el tren. Vamos con retraso. Íbamos a llegar a las cuatro, pero ahora dicen que llegamos a las cinco y media. No vengas a la estación. Vamos a tomar un taxi. Ah, y no prepares nada de cenar, porque traemos tamales."
+      ],
+      "questions": [
+        {
+          "question": "When will the train arrive?",
+          "options": [
+            "At half past four",
+            "At five",
+            "At four",
+            "At half past five"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "How will the travelers get from the station?",
+          "options": [
+            "By taxi",
+            "On foot",
+            "By bus",
+            "A friend will pick them up."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Y ahora, una noticia para quienes piensan visitar el castillo este fin de semana. A causa del viento, que ayer derribó dos árboles, los jardines permanecerán cerrados hasta el lunes. El castillo sí estará abierto, y quienes ya hayan comprado la entrada completa podrán cambiarla por otra fecha o pedir que les devuelvan la diferencia. Para hacerlo no hace falta llamar. Basta con enseñar la entrada en la taquilla."
+      ],
+      "questions": [
+        {
+          "question": "What will be closed this weekend?",
+          "options": [
+            "The castle and the gardens",
+            "The castle",
+            "The ticket office",
+            "The gardens"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "How can visitors get money back?",
+          "options": [
+            "By calling the castle",
+            "By showing their ticket at the ticket office",
+            "By returning on Monday",
+            "By writing a letter"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Al principio, cuando me propusieron dirigir la orquesta juvenil, dije que no. No es que no me interesara, sino que temía no estar a la altura. Me convenció una de las violinistas, que tenía trece años y me dijo que, si esperaba a perder el miedo, no empezaría nunca. Llevo ya nueve años con ellos, y lo que más me cuesta no es la música, sino conseguir que los padres entiendan que un buen ensayo vale más que un aplauso."
+      ],
+      "questions": [
+        {
+          "question": "Why did the speaker first refuse?",
+          "options": [
+            "From fear of not being good enough",
+            "From lack of interest",
+            "From lack of time",
+            "Because the musicians were too young"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does the speaker find hardest now?",
+          "options": [
+            "Choosing the music",
+            "Keeping the musicians’ attention",
+            "Making the parents see the value of rehearsal",
+            "Performing in public"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Que la ciudad haya recuperado el río es, sin duda, motivo de celebración, pero convendría no echar las campanas al vuelo. Se han plantado árboles, se han tendido puentes y se ha llenado la orilla de terrazas. Lo que no se ha hecho, y el propio ayuntamiento lo admite con la boca pequeña, es depurar el agua. De modo que tenemos un paseo espléndido junto a un río en el que a nadie en su sano juicio se le ocurriría meter un pie."
+      ],
+      "questions": [
+        {
+          "question": "What does the speaker think of the work on the river?",
+          "options": [
+            "It was a waste of money.",
+            "It is good, but it is too soon to celebrate.",
+            "It should never have begun.",
+            "It is finished at last."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does the city admit reluctantly?",
+          "options": [
+            "That the bridges are unsafe",
+            "That there are too many cafés",
+            "That the work cost too much",
+            "That the water has not been cleaned"
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  },
+  "dictation": {
+    "A1": "Mi hermana tiene un perro negro.",
+    "A2": "Ayer compramos pan y fruta en el mercado.",
+    "B1": "Cuando era niño, pasaba los veranos en casa de mis abuelos.",
+    "B2": "Si me lo hubieras dicho antes, te habría guardado una entrada.",
+    "C1": "Por mucho que insistieran, nadie se atrevió a llevarle la contraria al director."
+  },
+  "translations": {
+    "A1": [
+      {
+        "prompt": "I have two sisters.",
+        "answers": [
+          "Tengo dos hermanas.",
+          "Yo tengo dos hermanas."
+        ]
+      },
+      {
+        "prompt": "The house is big.",
+        "answers": [
+          "La casa es grande."
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "prompt": "Yesterday I went to the beach with my friends.",
+        "answers": [
+          "Ayer fui a la playa con mis amigos.",
+          "Ayer fui a la playa con mis amigas."
+        ]
+      },
+      {
+        "prompt": "I like this book, but it is very long.",
+        "answers": [
+          "Me gusta este libro, pero es muy largo."
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "prompt": "When I was a child, we lived near the sea.",
+        "answers": [
+          "Cuando era niño, vivíamos cerca del mar.",
+          "Cuando era niña, vivíamos cerca del mar.",
+          "Cuando yo era niño, vivíamos cerca del mar.",
+          "Cuando yo era niña, vivíamos cerca del mar."
+        ]
+      },
+      {
+        "prompt": "I hope you can come on Saturday.",
+        "answers": [
+          "Espero que puedas venir el sábado.",
+          "Espero que pueda venir el sábado.",
+          "Espero que puedan venir el sábado.",
+          "Espero que podáis venir el sábado."
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "prompt": "If I had more time, I would learn to cook.",
+        "answers": [
+          "Si tuviera más tiempo, aprendería a cocinar.",
+          "Si tuviese más tiempo, aprendería a cocinar."
+        ]
+      },
+      {
+        "prompt": "She asked me for the book, but I had already lent it to my brother.",
+        "answers": [
+          "Me pidió el libro, pero ya se lo había prestado a mi hermano.",
+          "Ella me pidió el libro, pero ya se lo había prestado a mi hermano."
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "prompt": "He spoke to us as if nothing had happened.",
+        "answers": [
+          "Nos habló como si no hubiera pasado nada.",
+          "Nos habló como si nada hubiera pasado.",
+          "Nos habló como si no hubiera ocurrido nada."
+        ]
+      },
+      {
+        "prompt": "Whatever they say, I am not going to change my mind.",
+        "answers": [
+          "Digan lo que digan, no voy a cambiar de opinión.",
+          "Digan lo que digan, no pienso cambiar de opinión."
+        ]
+      }
+    ]
+  },
+  "message": "Write four or five sentences to a friend who lives abroad. Say that you would like to visit next month, ask for some advice, and describe something you remember from your last trip.",
+  "repeats": {
+    "A1": [
+      "Hoy hace mucho calor.",
+      "Mi hermano vive en Madrid."
+    ],
+    "A2": [
+      "El domingo comí con mis abuelos.",
+      "No puedo salir porque estoy enfermo."
+    ],
+    "B1": [
+      "Cuando llegué, mi vecina me esperaba.",
+      "No creo que lleguen antes de las ocho."
+    ],
+    "B2": [
+      "Me molesta que siempre me pidan ayuda.",
+      "Si hubiéramos salido antes, ya estaríamos en casa."
+    ],
+    "C1": [
+      "Por más que lo intente, no consigo que me escuchen.",
+      "De haberlo sabido, no se lo habría contado."
+    ]
+  },
+  "conversation": {
+    "persona": "Lucía",
+    "scenario": "Talk with Lucía about your life, and about something that has happened to you recently. Say as much as you can.",
+    "brief": "You and the learner have just met at a friend's house. You are curious about them: where they live, what they do, what they did last weekend, and, if their Spanish allows it, what they hope to do, what they would change about the place where they live, and why."
+  }
+}

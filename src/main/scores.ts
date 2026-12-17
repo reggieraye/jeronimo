@@ -1,5 +1,5 @@
 import { outline } from '../shared/course';
-import type { LanguageScores, LoadedPack } from '../shared/types';
+import type { LanguageScores, LoadedPack, PlacementResult } from '../shared/types';
 import type { Store } from './store';
 
 /** A course has a score once this many of its sections have been tested. Fewer say little about the whole. */
@@ -35,12 +35,16 @@ export function scores(store: Store, packs: LoadedPack[], profileId: number): La
     }
     const pronunciation = [...conversations.values()].map(({ at, turns }) => ({ at, score: Math.round(mean(turns)) }));
 
-    if (all.length === 0 && pronunciation.length === 0) return [];
+    const test = store.placements(profileId, code).findLast((t) => t.result !== null);
+    const placement = test ? { at: test.finished_at!, levels: (JSON.parse(test.result!) as PlacementResult).levels } : null;
+
+    if (all.length === 0 && pronunciation.length === 0 && !placement) return [];
     return [
       {
         code,
         course: all.length >= SECTIONS_FOR_COURSE_SCORE ? mean(all) : null,
         units: units.map(({ marks: _marks, ...unit }) => unit),
+        placement,
         pronunciation,
       },
     ];

@@ -1,4 +1,4 @@
-import { ITEM_TYPES, PART_KINDS, SKILLS, type LoadedPack } from './types';
+import { ITEM_TYPES, PART_KINDS, SKILLS, type LoadedPack, type PackPlacement, type Voice } from './types';
 import { LEVELS } from './levels';
 
 const HEX = /^#[0-9A-Fa-f]{6}$/;
@@ -62,13 +62,6 @@ export function validatePack(pack: LoadedPack): string[] {
   }
 
   const levelNames = LEVELS.map((l) => l.name as string);
-  let previous = 0;
-  for (const level of m.levels ?? []) {
-    if (!levelNames.includes(level.name)) problems.push(`${where}: unknown level "${level.name}"`);
-    if (!(level.items > previous)) problems.push(`${where}: level ${level.name} must hold more items than the level before it`);
-    previous = level.items;
-  }
-  if (pack.items.length > 0 && !m.levels?.length) problems.push(`${where}: a pack with items must say how many items each level holds`);
 
   let levelAt = -1;
   for (const level of m.course ?? []) {
@@ -101,6 +94,8 @@ export function validatePack(pack: LoadedPack): string[] {
       if (!eyes?.length || eyes.length > 2 || spots.some((s) => !s || ![s.x, s.y, s.rx, s.ry].every(inside))) problems.push(`${at}: a figure needs one or two eyes and a mouth, in percentages`);
     }
   }
+
+  if (pack.placement) problems.push(...validatePlacement(pack.placement, pack.voices).map((problem) => `${where}, placement test: ${problem}`));
 
   const itemIds = new Set<string>();
   const sectionIds = new Set(pack.sections.map((s) => s.id));
@@ -164,5 +159,40 @@ export function validatePack(pack: LoadedPack): string[] {
     }
   }
 
+  return problems;
+}
+
+/** In words. Tests of this kind keep to about 19 syllables, beyond which most learners cannot go whatever their level. */
+const LONGEST_REPEATED = 10;
+
+function validatePlacement(p: PackPlacement, voices: Voice[]): string[] {
+  const problems: string[] = [];
+  for (const { name: level } of LEVELS) {
+    if (!p.words?.[level]?.length) problems.push(`level ${level} needs words`);
+    if (!p.dictation?.[level]) problems.push(`level ${level} needs a sentence for dictation`);
+    if (!p.repeats?.[level]?.length) problems.push(`level ${level} needs sentences to repeat`);
+    for (const sentence of p.repeats?.[level] ?? []) {
+      if (sentence.split(/\s+/).length > LONGEST_REPEATED) problems.push(`"${sentence}" is too long to repeat, and would test memory more than the language`);
+    }
+    if (!p.translations?.[level]?.length || p.translations[level].some((t) => !t.prompt || !t.answers?.length)) {
+      problems.push(`level ${level} needs sentences to translate, each with an answer`);
+    }
+    for (const kind of ['passages', 'recordings'] as const) {
+      const text = p[kind]?.[level];
+      if (!text?.text?.length || !text.questions?.length) {
+        problems.push(`level ${level} needs a text and questions in ${kind}`);
+        continue;
+      }
+      for (const q of text.questions) {
+        if (!q.question || new Set(q.options).size !== 4 || !(q.answer in q.options)) problems.push(`"${q.question}" needs four different answers, one of them marked as right`);
+      }
+    }
+  }
+  const words = [...Object.values(p.words ?? {}).flat(), ...(p.invented ?? [])];
+  if (new Set(words).size !== words.length) problems.push('a word is listed twice');
+  if (!p.invented?.length) problems.push('needs invented words');
+  if (!p.message) problems.push('needs the instruction for the message');
+  if (!p.conversation?.scenario || !p.conversation.brief) problems.push('needs a scenario and a brief for the conversation');
+  if (!voices.some((v) => v.name === p.conversation?.persona)) problems.push(`"${p.conversation?.persona}" is not among the voices`);
   return problems;
 }

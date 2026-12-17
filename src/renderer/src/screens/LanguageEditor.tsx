@@ -50,9 +50,11 @@ export function LanguageEditor({
               {nameFor(enrollment.code)}
             </span>
             {manifest?.variants && (
+              <label className="accent">
+              <span className="t-label">Accent</span>
               <select
                 className="select"
-                aria-label={`${manifest.name} variant`}
+                aria-label={`Accent for ${manifest.name}`}
                 value={enrollment.variant ?? manifest.variants[0]?.id}
                 onChange={(event) => setVariant(enrollment.code, event.target.value)}
               >
@@ -62,6 +64,7 @@ export function LanguageEditor({
                   </option>
                 ))}
               </select>
+              </label>
             )}
             <button type="button" className="quiet" onClick={() => remove(enrollment.code)} onBlur={() => setRemoving(null)}>
               {removing === enrollment.code ? 'Confirm removal' : 'Remove'}

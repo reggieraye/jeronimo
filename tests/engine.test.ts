@@ -8,7 +8,7 @@ import { Engine, MAINTENANCE_MINUTES } from '../src/main/engine';
 import { backupProfile, BACKUPS_KEPT, exportProfile, restoreProfile, TABLES } from '../src/main/export';
 import { scores } from '../src/main/scores';
 import { matches } from '../src/shared/answers';
-import { barPosition, describeProgress, LEVEL_TICKS, levelAt } from '../src/shared/levels';
+import { describeProgress, LEVEL_TICKS, levelAt } from '../src/shared/levels';
 import type { StudyMode } from '../src/shared/types';
 
 const packs = loadPacks(join(__dirname, '..', 'packs'));
@@ -22,6 +22,7 @@ function setUp(mode: StudyMode = 'break') {
   const store = new Store(':memory:');
   const engine = new Engine(store, () => packs);
   const profile = store.createProfile({ name: 'Learner', enrollments: [{ code: 'de', variant: 'de' }], studyMode: mode });
+  engine.beginAtLevel(profile.id, 'de', 'A1');
   return { store, engine, id: profile.id };
 }
 
@@ -64,10 +65,9 @@ describe('releasing items', () => {
 
   it('moves to the next section when one is finished', () => {
     const { engine, id } = setUp();
-    expect(engine.study(id, 'de', START).sectionIndex).toBe(0);
+    expect(engine.study(id, 'de', START)).toMatchObject({ next: SECTION, behind: [], begun: false });
     engine.saveProgress(id, 'de', SECTION, { part: 7, page: 2 }, true, START);
-    expect(engine.study(id, 'de', START).sectionIndex).toBeNull();
-    expect(engine.study(id, 'de', START).finished).toEqual([SECTION]);
+    expect(engine.study(id, 'de', START)).toMatchObject({ next: null, behind: [SECTION], level: 'A1', begun: true });
   });
 });
 
@@ -170,36 +170,126 @@ describe('sessions', () => {
 });
 
 describe('progress', () => {
-  it('counts an item once its production would last thirty days', () => {
-    const { engine, id } = setUp();
-    engine.introduce(id, 'de', SECTION, START);
-    expect(engine.progress(id, 'de')).toBe(0);
-    study(engine, id, 20);
-    // After reviews on days 0, 3, and 17 every item's stability is about 57 days.
-    const expected = barPosition(german.items.length, german.manifest.levels!);
-    expect(engine.progress(id, 'de')).toBeCloseTo(expected, 10);
-    expect(expected).toBeGreaterThan(0);
-    expect(expected).toBeLessThan(0.01);
-  });
-
-  it('places item counts on the bar by level', () => {
-    const levels = [
-      { name: 'A1', items: 1000 },
-      { name: 'A2', items: 2000 },
-    ];
-    expect(barPosition(0, levels)).toBe(0);
-    expect(barPosition(500, levels)).toBeCloseTo(0.1, 10);
-    expect(barPosition(1000, levels)).toBeCloseTo(0.2, 10);
-    expect(barPosition(1500, levels)).toBeCloseTo(0.3, 10);
-    expect(barPosition(5000, levels)).toBeCloseTo(0.4, 10);
-    expect(barPosition(10, [])).toBe(0);
-  });
-
   it('gives each level an equal part of the bar, and names the one the learner is in', () => {
     expect(LEVEL_TICKS).toEqual([0.2, 0.4, 0.6, 0.8]);
     expect([0, 0.01, 0.2, 0.59, 0.6, 1].map(levelAt)).toEqual([null, 'A1', 'A2', 'B1', 'B2', 'C1']);
     expect(describeProgress(0)).toBe('Not yet started');
     expect(describeProgress(1)).toBe('Level C1, completed');
+  });
+});
+
+/** German with a second section written in the same unit, and one in a unit of B1. */
+function longerCourse() {
+  const pack = structuredClone(german);
+  const add = (id: string) => {
+    pack.sections.push({ ...structuredClone(german.sections[0]!), id, title: id });
+    return { title: id, file: `sections/${id}.json` };
+  };
+  pack.manifest.course[0]!.units[1]!.sections[1] = add('second');
+  pack.manifest.course.push({ level: 'B1', units: [{ title: 'Later', sections: [add('third')] }] });
+  pack.items.push({ ...structuredClone(german.items[0]!), id: 'de.third', section: 'third', requires: [german.items[0]!.id] });
+  return pack;
+}
+
+describe('the learner’s place', () => {
+  const pack = longerCourse();
+  const open = () => {
+    const store = new Store(':memory:');
+    const engine = new Engine(store, () => [pack]);
+    const { id } = store.createProfile({ name: 'Learner', enrollments: [{ code: 'de', variant: 'de' }] });
+    return { store, engine, id, at: () => engine.study(id, 'de', START) };
+  };
+  const end = { part: 7, page: 2 };
+
+  it('is not set until the learner has chosen a way in', () => {
+    const s = open();
+    expect(s.at()).toMatchObject({ placed: false, next: null, behind: [] });
+    expect(s.engine.progress(s.id, 'de')).toBe(0);
+    s.engine.beginAtLevel(s.id, 'de', 'A1');
+    expect(s.at()).toMatchObject({ placed: true, next: SECTION, behind: [] });
+  });
+
+  it('puts everything before it behind the learner, and fills the bar up to it', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'B1');
+    expect(s.at()).toMatchObject({ level: 'B1', next: 'third', behind: [SECTION, 'second'] });
+    expect(s.engine.progress(s.id, 'de')).toBeCloseTo(0.4);
+    // The fourth of fourteen sections of A1.
+    s.engine.beginAtSection(s.id, 'de', SECTION, START);
+    expect(s.at()).toMatchObject({ level: 'A1', next: SECTION, behind: [] });
+    expect(s.engine.progress(s.id, 'de')).toBeCloseTo((3 / 14) * 0.2);
+  });
+
+  it('fills the bar page by page through the section at the place', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'B1');
+    const seen = [0, 2, 4, 7].map((part) => {
+      s.engine.saveProgress(s.id, 'de', 'third', { part, page: 0 }, false, START);
+      return s.engine.progress(s.id, 'de');
+    });
+    expect(seen[0]).toBeCloseTo(0.4);
+    expect(seen).toEqual([...new Set(seen)].sort((a, b) => a - b));
+    // Reading a section elsewhere in the course does not move it.
+    s.engine.saveProgress(s.id, 'de', SECTION, { part: 5, page: 0 }, false, START);
+    expect(s.engine.progress(s.id, 'de')).toBe(seen[3]);
+  });
+
+  it('never passes over a level that is still to be written', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'A2');
+    expect(s.at()).toMatchObject({ level: 'A2', next: null, behind: [SECTION, 'second'], complete: false });
+  });
+
+  it('moves on when the section at it is finished, and when no other is', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'A1');
+    s.engine.saveProgress(s.id, 'de', 'third', end, true, START);
+    expect(s.at().next).toBe(SECTION);
+    expect(s.store.itemStates(s.id, 'de')).toEqual([]);
+    s.engine.saveProgress(s.id, 'de', SECTION, end, true, START);
+    expect(s.at()).toMatchObject({ next: 'second', behind: [SECTION] });
+  });
+
+  it('moves back and forth with nothing lost', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'A1');
+    s.engine.saveProgress(s.id, 'de', SECTION, end, true, START);
+    s.store.saveTestScore(s.id, 'de', SECTION, 0.9);
+    s.store.addAttempt(s.id, 'de', SECTION, { place: 'test.0.0.0', prompt: 'x', answer: 'y', attempted_at: START.toISOString() });
+    const items = s.store.itemStates(s.id, 'de');
+    expect(items.length).toBeGreaterThan(0);
+    for (const target of ['third', SECTION, 'second', SECTION]) s.engine.beginAtSection(s.id, 'de', target, START);
+    expect(s.store.itemStates(s.id, 'de')).toEqual(items);
+    expect(s.store.attempts(s.id, 'de', SECTION)).toHaveLength(1);
+    expect(s.store.sectionProgress(s.id, 'de')).toMatchObject([{ section_id: SECTION, test_score: 0.9, completed_at: START.toISOString() }]);
+    // A section taken up again begins at its first page.
+    expect(s.at()).toMatchObject({ next: SECTION, position: { part: 0, page: 0 }, behind: [] });
+  });
+
+  it('counts what was skipped as known, without adding it to the reviews', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'B1');
+    s.engine.saveProgress(s.id, 'de', 'third', { part: 3, page: 0 }, false, START);
+    expect(new Set(s.store.itemStates(s.id, 'de').map((i) => i.item_id))).toEqual(new Set(['de.third']));
+  });
+
+  it('releases the items of a section already read when the learner decides to begin there', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'B1');
+    s.engine.saveProgress(s.id, 'de', SECTION, { part: 4, page: 0 }, false, START);
+    expect(s.store.itemStates(s.id, 'de')).toEqual([]);
+    s.engine.beginAtSection(s.id, 'de', SECTION, START);
+    expect(s.store.itemStates(s.id, 'de').length).toBeGreaterThan(0);
+  });
+
+  it('is kept when the languages are put in another order, and forgotten when the language is removed', () => {
+    const s = open();
+    s.engine.beginAtLevel(s.id, 'de', 'B1');
+    s.store.setEnrollments(s.id, [{ code: 'es', variant: null }, { code: 'de', variant: 'at' }]);
+    expect(s.at().level).toBe('B1');
+    s.store.setEnrollments(s.id, []);
+    s.store.setEnrollments(s.id, [{ code: 'de', variant: 'de' }]);
+    expect(s.at().placed).toBe(false);
   });
 });
 

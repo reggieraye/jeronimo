@@ -11,11 +11,13 @@ import { ServiceError } from './services/types';
 import { speakers, Speech } from './audio';
 import { Assessor } from './assess';
 import { Conversations } from './conversation';
+import { Placements } from './placement';
 import { scores } from './scores';
 import { Recordings } from './recordings';
 import { checkGrading, checkVoices } from './checks';
 import { checkConversation } from './rehearsal';
-import type { Enrollment, KeyChoice, KeyEntry, NewProfile, Position, Preferences, Service, Skill, Spoken } from '../shared/types';
+import type { LevelName } from '../shared/levels';
+import type { Enrollment, KeyChoice, KeyEntry, NewProfile, PlacementAnswer, Position, Preferences, Service, Skill, Spoken } from '../shared/types';
 
 const devUrl = process.env['ELECTRON_RENDERER_URL'];
 /** `electron . --check=grading`, `--check=voices` or `--check=conversation` writes a report, opens it, and quits. */
@@ -80,6 +82,7 @@ void app.whenReady().then(() => {
   const speech = new Speech(join(app.getPath('userData'), 'audio'), services);
   const recordings = new Recordings(join(app.getPath('userData'), 'recordings'));
   const conversations = new Conversations(store, () => packs, services, speech, recordings, engine);
+  const placements = new Placements(store, () => packs, services, conversations);
   const assessor = new Assessor(store, () => packs, services, engine);
 
   if (check) {
@@ -134,6 +137,15 @@ void app.whenReady().then(() => {
   ipcMain.handle('saveProgress', (_e, id: number, code: string, sectionId: string, position: Position, finished: boolean) =>
     engine.saveProgress(id, code, sectionId, position, finished, new Date()),
   );
+  ipcMain.handle('beginAtLevel', (_e, id: number, code: string, level: LevelName) => engine.beginAtLevel(id, code, level));
+  ipcMain.handle('beginAtSection', (_e, id: number, code: string, sectionId: string) => engine.beginAtSection(id, code, sectionId, new Date()));
+  ipcMain.handle('placementStart', (_e, id: number, code: string) => placements.start(id, code));
+  ipcMain.handle('openPlacement', (_e, id: number, code: string) => placements.open(id, code, new Date()));
+  ipcMain.handle('answerPlacement', (_e, id: number, test: number, answer: PlacementAnswer) => placements.answer(id, test, answer));
+  ipcMain.handle('repeatPlacement', (_e, id: number, test: number, level: LevelName, index: number, audio: Uint8Array) =>
+    placements.repeat(id, test, level, index, Buffer.from(audio)),
+  );
+  ipcMain.handle('finishPlacement', (_e, id: number, test: number) => placements.finish(id, test, new Date()));
   ipcMain.handle('reviewSession', (_e, id: number, code: string) => engine.reviewSession(id, code, new Date()));
   ipcMain.handle(
     'answerReview',
