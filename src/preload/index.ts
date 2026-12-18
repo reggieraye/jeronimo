@@ -48,3 +48,8 @@ const bridge: Bridge = {
 };
 
 contextBridge.exposeInMainWorld('jeronimo', bridge);
+
+// The page leaves room for the window's own buttons where they stand on it, as on a Mac.
+window.addEventListener('DOMContentLoaded', () => {
+  document.documentElement.dataset['platform'] = process.platform;
+});

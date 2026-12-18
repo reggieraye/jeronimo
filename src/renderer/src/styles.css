@@ -48,6 +48,51 @@ body {
   color: var(--text);
 }
 
+/* Room at the head of a page for the window's own buttons, where they stand on the page. */
+:root {
+  --window-top: 0px;
+}
+:root[data-platform='darwin'] {
+  --window-top: 20px;
+}
+/* The window is moved by the strip along its top. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 32px;
+  z-index: 20;
+  -webkit-app-region: drag;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--ink) 22%, transparent);
+}
+/* Controls and pictures are pressed, and are not picked up like text. */
+button,
+label,
+select,
+.rail,
+.tile {
+  user-select: none;
+}
+img {
+  -webkit-user-drag: none;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 30%, transparent);
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--muted) 55%, transparent);
+}
+
 button {
   font: inherit;
   color: inherit;
@@ -67,7 +112,7 @@ a {
   outline-offset: 3px;
 }
 
-/* ---------- The type system. See docs/type-system.md. ----------
+/* ---------- The type system. See docs/design.md. ----------
    Four sizes, two weights, two faces. Every piece of text takes one role
    below, and a role always looks the same wherever it appears. */
 
@@ -81,7 +126,7 @@ a {
   --weight-strong: 600;
 }
 
-/* ---------- Space. See docs/type-system.md. ----------
+/* ---------- Space. See docs/design.md. ----------
    Every margin, padding, and gap is one of these. Each is named for the
    relation between the two things it separates, so the choice follows from what
    they are. */
@@ -272,6 +317,14 @@ a {
   line-height: 1.4;
   text-decoration: none;
   white-space: nowrap;
+  transition: background-color 120ms ease-out;
+}
+/* A button answers the pointer, and answers again when it is pressed. */
+.action:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ink) 88%, black);
+}
+.action:active:not(:disabled) {
+  background: color-mix(in srgb, var(--ink) 76%, black);
 }
 .action:disabled {
   background: var(--track);
@@ -288,8 +341,16 @@ a {
   text-decoration: none;
   white-space: nowrap;
 }
+.quiet:hover:not(:disabled) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.quiet:active:not(:disabled) {
+  color: color-mix(in srgb, var(--ink) 76%, black);
+}
 .quiet:disabled {
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted) 55%, var(--paper));
   cursor: default;
 }
 
@@ -304,6 +365,10 @@ a {
   border-bottom: 1px solid var(--text);
   border-radius: 0;
   padding: var(--space-line) 0;
+  transition: border-color 120ms ease-out;
+}
+.field:hover:not(:focus):not(:read-only) {
+  border-bottom-color: var(--ink);
 }
 .field::placeholder {
   color: var(--muted);
@@ -392,7 +457,7 @@ textarea.field:focus {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  padding: var(--space-item) var(--space-margin) var(--space-margin);
+  padding: calc(var(--space-item) + var(--window-top)) var(--space-margin) var(--space-margin);
 }
 .page-top {
   display: flex;
@@ -516,10 +581,18 @@ textarea.field:focus {
   border-bottom: 0;
 }
 .choice input {
+  appearance: none;
+  flex: none;
   width: 18px;
   height: 18px;
-  accent-color: var(--ink);
   margin: 0;
+  border: 1.5px solid var(--text);
+  border-radius: 2px;
+  background: transparent center / 14px 14px no-repeat;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease-out,
+    border-color 120ms ease-out;
 }
 .swatch {
   width: 28px;
@@ -527,17 +600,30 @@ textarea.field:focus {
   flex: none;
 }
 .select {
+  appearance: none;
   font-family: var(--font-serif);
   font-size: 20px;
   line-height: 30px;
   color: var(--text);
-  background: transparent;
+  /* The mark that says there is a list to open, drawn in the color of the text. */
+  background:
+    linear-gradient(45deg, transparent 50%, var(--text) 50%) right 7px center / 6px 6px no-repeat,
+    linear-gradient(135deg, var(--text) 50%, transparent 50%) right 1px center / 6px 6px no-repeat;
   border: 0;
   border-bottom: 1px solid var(--text);
   border-radius: 0;
-  padding: var(--space-line) 0;
+  padding: var(--space-line) var(--space-beside) var(--space-line) 0;
   max-width: 100%;
   cursor: pointer;
+  transition: border-color 120ms ease-out;
+}
+.select:hover {
+  border-bottom-color: var(--ink);
+}
+.select:focus-visible {
+  outline: 0;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: calc(var(--space-line) - 1px);
 }
 /* Every name takes the width of the longest, so that the accents after it begin on one line. */
 .language-name {
@@ -627,6 +713,9 @@ textarea.field:focus {
   color: color-mix(in srgb, var(--muted) 55%, var(--paper));
 }
 /* A written section answers to the pointer, even one still ahead. */
+.contents-link {
+  transition: color 120ms ease-out;
+}
 .contents .contents-link:hover {
   color: var(--ink);
 }
@@ -675,12 +764,38 @@ textarea.field:focus {
   cursor: pointer;
 }
 .option input {
+  appearance: none;
   flex: none;
   width: 18px;
   height: 18px;
   margin: 0;
-  accent-color: var(--ink);
+  border: 1.5px solid var(--text);
+  border-radius: 2px;
+  background: transparent center / 14px 14px no-repeat;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease-out,
+    border-color 120ms ease-out;
 }
+/* A box that is marked fills with the ink, and one of several to choose from is round. */
+input[type='radio'] {
+  border-radius: 50%;
+}
+input[type='checkbox']:hover,
+input[type='radio']:hover {
+  border-color: var(--ink);
+}
+input[type='checkbox']:checked {
+  border-color: var(--ink);
+  background-color: var(--ink);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E");
+}
+input[type='radio']:checked {
+  border-color: var(--ink);
+  background-color: var(--ink);
+  box-shadow: inset 0 0 0 3px var(--paper);
+}
+
 .word-grid {
   align-self: stretch;
   display: grid;
@@ -708,7 +823,7 @@ textarea.field:focus {
   display: flex;
   flex-direction: column;
   /* The foot is set so the progress bar shares a center line with Back and Continue. */
-  padding: var(--space-item) var(--space-beside) calc(var(--space-beside) + 20px) var(--space-item);
+  padding: calc(var(--space-item) + var(--window-top)) var(--space-beside) calc(var(--space-beside) + 20px) var(--space-item);
   border-right: 1px solid var(--rule);
   overflow-y: auto;
 }
@@ -793,6 +908,23 @@ button.rail-item:hover {
   justify-content: safe center;
   gap: var(--space-block);
   padding: var(--space-group) 0;
+  animation: arrive 180ms ease-out;
+}
+/* A page arrives. It does not snap into place. */
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.page-center > * {
+  animation: arrive 180ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage,
+  .page-center > * {
+    animation: none;
+  }
 }
 .block {
   display: flex;

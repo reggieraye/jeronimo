@@ -1,4 +1,4 @@
-import { app, BrowserWindow, dialog, ipcMain, net, protocol, safeStorage, session, shell, systemPreferences } from 'electron';
+import { app, BrowserWindow, dialog, ipcMain, Menu, net, protocol, safeStorage, session, shell, systemPreferences } from 'electron';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadPacks, resolvePackFile } from './packs';
@@ -39,6 +39,8 @@ function createWindow(): void {
     minHeight: 640,
     backgroundColor: '#F5ECD3',
     title: 'Jeronimo',
+    // On a Mac the page runs to the top of the window, and the window's buttons stand on it.
+    ...(process.platform === 'darwin' ? { titleBarStyle: 'hiddenInset' as const, trafficLightPosition: { x: 20, y: 20 } } : {}),
     webPreferences: {
       preload: join(__dirname, '../preload/index.js'),
       contextIsolation: true,
@@ -243,6 +245,11 @@ void app.whenReady().then(() => {
   ipcMain.handle('openExternal', async (_e, url: string) => {
     if (typeof url === 'string' && url.startsWith('https://')) await shell.openExternal(url);
   });
+
+  // Only the commands that mean something here. Reloading and the developer tools are for a run from source.
+  const edit: Electron.MenuItemConstructorOptions = { role: 'editMenu' };
+  const view: Electron.MenuItemConstructorOptions = { label: 'View', submenu: [{ role: 'togglefullscreen' }, ...(app.isPackaged ? [] : ([{ role: 'reload' }, { role: 'toggleDevTools' }] as const))] };
+  Menu.setApplicationMenu(Menu.buildFromTemplate([...(process.platform === 'darwin' ? [{ role: 'appMenu' as const }] : []), edit, view, { role: 'windowMenu' }]));
 
   createWindow();
   app.on('activate', () => {
