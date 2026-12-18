@@ -1,25 +1,25 @@
 # Jeronimo build brief
 
-Consolidated on December 14, 2026. This is the short form of the spec; `docs/spec.md` holds the detail (learning sequence, data model, sourcing, costs).
+Last revised on December 17, 2026. This says what is being built and where the build stands. `docs/design.md` holds the look, `docs/course.md` the courses, and `docs/decisions.md` the decisions in the order they were made.
 
 ## What it is
 
-A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license; each user downloads it, supplies their own service keys, and pays their own usage. Named after St Jerome, the influential polyglot.
+A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license. Each user downloads it. Until February 1, 2027, Reggie pays for everyone's use of the outside services. After that, each user supplies their own service keys and pays their own usage. Named after St Jerome, the influential polyglot.
 
 - Users at launch: Reggie and hopefully his girlfriend, each with a separate private profile. No comparison between profiles.
 - Languages offered: Spanish, German, Russian, French, Italian, Polish, Ukrainian, Mandarin, and Arabic. A learner can add others at the end of the build. Spanish and German are built thoroughly, for immediate use. Each is written as a whole course from the start of A1, so that the app can take up any learner wherever placement puts them, including a learner who knows nothing. Reggie takes the placement test in both, like any other learner. The first few sections of Russian are built to the same standard. The other six are stubs, with just enough content to make their tiles open. Every one of the nine gets a thorough placement exam, so that none has to be retrofitted later.
 - Platforms: Mac first, then Windows.
-- Study pattern: about 60 minutes a day on breaks, one language per session; a 10-minute review-only maintenance session three days a week in term.
+- Study pattern: two kinds of session, one language at a time. A full session begins with reviews and goes on to new material, and lasts 20 to 120 minutes, 60 by default. A review session only protects what is known, and lasts 5 to 20 minutes, 10 by default.
 - Service budget: about $25 a month per user, monitored by a spend meter. 
 
 - Audience: any intelligent adult. The courses share one structure and approach, and none is shaped around Reggie's own gaps. Those belong to his placement, and not to the course.
 
 - The language of the course text. At A1 everything is explained in English. Short, repeated instructions change to the target language at A2, all instructions and simple definitions at B1, grammar explanations and corrections at B2, and everything in the course at C1. One setting keeps all course text in English. The app's own pages stay in English.
-- One sequence for everyone. A learner chooses the regional variant, the minutes a day, the strictness of grading, and the passing threshold, and cannot change what a course teaches or in what order. The reasons are in `docs/spec.md`, under "Why the sequence is fixed".
+- One sequence for everyone. A learner chooses the regional variant, the minutes a day, the strictness of grading, and the passing threshold, and cannot change what a course teaches or in what order. The reasons are in `docs/course.md`, under "Why the sequence is fixed".
 
 ## Editorial vision
 
-The content teaches the culture along with the language. Most of it is traditional: the greatest writers, and the events, places, and works that educated people in that culture know. At least a quarter belongs to the twenty-first century, much of it as emails and text messages. About 15% is long-tail: unexpected, funny, and not found in standard textbooks. Nothing is overtly sexual, partisan, or occult. The rules are in `CLAUDE.md`, and the detail and examples are in `docs/spec.md`.
+The content teaches the culture along with the language. Most of it is traditional: the greatest writers, and the events, places, and works that educated people in that culture know. At least a quarter belongs to the twenty-first century, much of it as emails and text messages. About 15% is long-tail: unexpected, funny, and not found in standard textbooks. Nothing is overtly sexual, partisan, or occult. The rules and examples are in `docs/course.md`.
 
 ## Learning design
 
@@ -50,10 +50,35 @@ The content teaches the culture along with the language. Most of it is tradition
 
 - A 1950s pamphlet crossed with a mid-1990s DK book. Elegant, harmonious, never barren, never overstimulating.
 - The logotype is a quill-style cursive in an eighteenth-century document hand. Reggie's drawing is the final mark. It takes the ink of the page it stands on.
-- Palette rules are in `CLAUDE.md`; type rules are in `docs/type-system.md`.
+- The palette, the type, and the spacing are in `docs/design.md`.
 - Gender is not color-coded: the largest study (283 learners, 2015) found color alone no better than the plain article.
 - No reward sounds at launch. One optional completion sound, recorded from something real, is the limit.
-- Conversation characters come from public-domain books of national types and costume; an image model derives small per-section variants, generated once and cached. Candidate sources are tabled in the spec.
+- Conversation characters come from public-domain books of national types and costume; an image model derives small per-section variants, generated once and cached. Candidate sources are tabled in the archived specification.
+
+## Services and the relay
+
+The app uses four outside services: a language model, text to speech, speech to text, and pronunciation scoring. Each sits behind an interface, so a provider can be changed without touching a course.
+
+- A learner who enters their own keys talks to the providers directly. Nothing passes through anyone else, and this never changes.
+- A learner with no keys uses Reggie's, through a relay. The relay is a small server that Reggie runs. It holds his keys, so that they are never inside the app, where anyone could take them out.
+- The relay passes each request on and keeps nothing a learner writes or says. It counts what each installation spends, and it refuses once an installation or the whole trial reaches its limit.
+- The relay answers until February 1, 2027. After that the app tells the learner what Reggie has paid for them, and what to do to carry on, which is to enter keys of their own.
+- With the relay, the app needs one outside address allowed on a school network, where it needed seven.
+
+This replaces two earlier rules: that every user supplies their own keys, and that nothing runs on a server the project operates.
+
+## Release
+
+- The app is signed with an Apple Developer ID and notarized, so that a Mac opens it without a warning. It is not offered in the Mac App Store.
+- Adults download it from a page of its own, with a few paragraphs by Reggie about the app.
+- Students at SLS get it from the school's Self Service.
+- Mac comes first, for Apple silicon. Windows follows.
+
+## Where the build stands
+
+- Phases 1 to 5 are done.
+- Phase 6 is under way. Spanish has one approved section at B2 and one at C1. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are marked as drafts until Reggie approves them. German has one section at A1.
+- The order of work from here: Reggie's own courses first (the rest of Spanish B2, Unit 1, and the first unit of German A1), then the polish of the interface, then the release, then Russian, and then French.
 
 ## Not settled
 
@@ -70,6 +95,6 @@ Each phase ends with something Reggie can open. He approves before the next begi
 4. Conversation. Push-to-talk, character, debrief, errors marked on finished parts. Done when a 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost.
 5. Placement. The placement test for Spanish and German, with its feedback, the two other ways in, and the learner's place, which any written section can be made with "Move my place here". Done when Reggie has taken both tests and agrees with where each one puts him, and has moved his place back and forth with nothing lost.
 6. A start at every level. One complete unit at each of the five levels, in Spanish and in German, so that a learner placed anywhere can begin at once. Done when Reggie has finished a section at the level where he was placed in each language.
-7. Release. Installers (Mac, then Windows), a read-me, a guide to writing language packs, the first few Russian sections, stubs for the other six languages, and placement tests for the other seven. Trial invitations, so that people who have never used a service key can try the app for three weeks. Reggie sends the first ones after he has tested Spanish and German thoroughly.
+7. Release. A signed Mac app, the relay, the download page, and the school's Self Service, as described under "Release". Then Windows, a guide to writing language packs, the first Russian sections, and placement tests for the languages that lack one.
 8. The whole courses. The remaining units of Spanish and German, a level at a time, beginning with the levels at which people are studying.
 9. Any language. From the language menu and the first run, a learner can ask for a language that is not offered. Claude writes the course with the learner's own key, on the model of the finished ones, and the app marks it as experimental.

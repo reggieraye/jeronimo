@@ -4,7 +4,7 @@ A local desktop app for learning languages to conversational fluency, named afte
 
 Originated by Reggie Raye. Source available for noncommercial use under the PolyForm Noncommercial License 1.0.0 (see `LICENSE` and `NOTICE`). Language packs under `packs/` carry their own share-alike license.
 
-See `docs/brief.md` for what is being built, `docs/spec.md` for the detail, and `CLAUDE.md` for the standing rules.
+See `docs/brief.md` for what is being built, `docs/design.md` for the look, `docs/course.md` for the courses, `docs/decisions.md` for what has been decided, and `CLAUDE.md` for the standing rules.
 
 ## Running it
 
@@ -26,7 +26,8 @@ npm run dev
 | `src/renderer/` | The interface |
 | `src/shared/` | Types and checks used by both |
 | `tests/` | Automated tests |
-| `docs/` | The brief, the spec, the type system, and the early mockups |
+| `docs/` | The brief, the design, the courses, the decisions, the archived specification, and the early mockups |
+| `site/` | The page the app is downloaded from |
 
 Your profile and progress are stored in your user data folder, outside this repository. Service keys are encrypted there by the operating system and are never exported, backed up, or committed.
 

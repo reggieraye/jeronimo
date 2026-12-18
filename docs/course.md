@@ -1,0 +1,311 @@
+# Jeronimo courses
+
+How a course is built, what it is about, and how a section is written. Read this before writing or changing any content in `packs/`. The format of the files is in `packs/README.md`.
+
+## The rules in brief
+
+The detail and examples are below, under "Editorial vision". These rules cover readings, proverbs, conversations, listening, vocabulary examples, and exercises.
+
+- The app is for any intelligent adult. No course is shaped around Reggie's own gaps. Every course has the same structure and approach, so that a learner placed anywhere in any language has a comparable experience. The sequence of a course is fixed, for the reasons given below.
+- The content teaches the culture along with the language, from its historical high points to the present day.
+- Most of it is traditional and serious: the greatest writers, and the events, places, and works that educated people in that culture know.
+- At least a quarter of it belongs to the twenty-first century. Everyday written forms, such as emails and text messages, carry much of this share and are part of every course.
+- About 15% is long-tail: unexpected, funny, and not found in standard textbooks. It is still anchored in the language's own culture wherever it can be, and it still calls for the section's grammar and vocabulary.
+- Nothing is overtly sexual, partisan, or occult. Politics and dictators are fair subjects as history and as satire. A course does not campaign.
+- Facts are real and can be checked. Folklore is the actual folklore of a named people or place, with its source. Invented scenes are plainly invented, and no invented words are presented as a real quotation.
+- A figure from the past may be played in conversation. A living person may be discussed and is not played.
+- A writer still in copyright, such as Borges, is discussed, and linked where the text is online. The text itself is not copied in.
+
+## Writing a section
+
+The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approved on December 17, 2026. A new section matches its structure, size, and tone.
+
+- A section has about 40 vocabulary entries at B2 and above, and 24 to 30 below, on pages of at most 12 under a heading each.
+- Grammar is three or four rules with full tables, then a page of fixed exercises and a page of open ones.
+- The graded reading rests on real events, checked, with the source named under it. The authentic passage is copied exactly from a public-domain edition that was opened, never from memory.
+- The conversation is followed by a retelling, told in three minutes and then in one.
+- The last page of the test holds its result and nothing else.
+- Every answer listed is flawless, and the natural variants are listed too, because an unlisted right answer costs a call to a model.
+- A recording is read by a voice of either sex, so its speaker never says which they are.
+- A new section is marked `draft` in the course until Reggie has approved it, and its artwork is marked unapproved until he has chosen it.
+- Sections can be written in parallel by several authors, each in a folder of their own, and merged afterward. Every one is proofread before it is merged.
+
+## How a course is built
+
+The course is a graph of items, a memory estimate for each item, and a scheduler. The sequence is the order in which the scheduler releases items, so a beginner and a polisher run the same program from different starting points.
+
+### Items
+
+An item is one learnable unit. Every item carries a frequency rank, a level (A1 to C1), and the items it depends on.
+
+| Item type | Example | Notes |
+| --- | --- | --- |
+| Sound contrast | German u versus ü | Trained by telling pairs apart, then producing them |
+| Script unit | A Cyrillic letter | Characters and tones reserved as further types for Mandarin |
+| Word | der Tisch, die Tische | Nouns are always one item with article and plural |
+| Chunk or routine | Spanish greetings and leave-takings | Learned whole, analyzed later |
+| Construction | Dative after mit | One grammar rule with its paradigm |
+
+Each item is tracked in three skills: recognition, cued production (typed or spoken on a prompt), and spontaneous production (used unprompted in conversation). Conversational fluency is the third.
+
+### Memory model
+
+```latex
+p_i(t) = 0.9^{\,t / S_i}
+```
+
+p\_i(t) is the probability of recalling item i. t is days since it was last retrieved. S\_i is the item's stability: the days it takes recall to fall to 90%. A success lengthens S\_i and a failure shortens it. The scheduler is FSRS, the open-source algorithm used in Anki, whose curve has a slightly heavier tail than this approximation.
+
+```latex
+t^{*} = S_i \, \frac{\ln r}{\ln 0.9}
+```
+
+t\* is the wait before the next review. r is the target retention: the recall probability at which a review is due. On breaks r is 0.9, so the wait equals S\_i. During the school year r is 0.8, so the wait is about 2.1 times S\_i and the review load roughly halves.
+
+### Levels, units, and sections
+
+A course is divided three ways, as a textbook series is. The level says how far the learner has come. The unit and the section say what is being studied now.
+
+| Division | What it is | Size |
+| --- | --- | --- |
+| Level | One of the five levels A1, A2, B1, B2, and C1. These are the levels on the tile's progress bar | Several months of daily study |
+| Unit | A run of about five sections on related grammar, closed by a review test | About 25 hours, so about a month at 60 minutes a day |
+| Section | One grammar topic, described below | About 5 hours, so 5 days at 60 minutes |
+
+The number of units in a level follows from its vocabulary. The figures are estimates until the packs are written.
+
+| Level | New items | Sections | Units | Test at the end of the level |
+| --- | --- | --- | --- | --- |
+| A1 | 1,000 | 25 | 5 | Dictation and a 10-minute conversation on prepared topics |
+| A2 | 1,000 | 25 | 5 | 15-minute conversation on prepared topics |
+| B1 | 1,500 | 38 | 8 | 20-minute unprepared conversation |
+| B2 | 1,500 | 38 | 8 | 30-minute unprepared conversation |
+| C1 | 3,000 | 75 | 15 | Oral exam against C1 descriptors |
+
+The method changes with the level. In A1 and A2 the 2,000 most frequent word families and all core morphology are taught outright with paradigm tables. In B1 and B2 the course reaches 5,000 families and complex syntax, and authentic text becomes the default. C1 is error-driven repair, long-tail and academic vocabulary, register, and speed.
+
+Each course opens with an introduction to sounds and spelling, which is the first unit of A1. It trains the sound contrasts with many voices and teaches the script, about 300 words, and survival chunks. It takes about 20 hours and ends with a dictation of simple sentences at 90%. It is a unit like any other, and is not a level of its own.
+
+### Section
+
+A section is the unit of the course: one grammar topic, about 40 new items, two readings, one listening piece, one conversation scenario, and one test. It is about 5 hours of work, so 5 days at 60 minutes.
+
+1. Header art.
+2. Grammar. The rule is stated outright with full paradigm tables, then drilled with open-ended exercises: translate into the language, transform sentences, write paradigms from memory.
+3. New items. Each is met in a sentence and enters the review queue.
+4. Reading. One graded text, then one short authentic passage with marginal glosses, which can be set to learn by heart.
+5. Listening. The audio of a reading, followed by dictation.
+6. Speaking. A conversation scenario built to force the section's items, then a retelling of the same story twice, in 3 minutes and in 1. The retelling is recorded for the learner to hear, and is not corrected, sent, or kept.
+7. Debrief. The transcript with errors tagged; every error becomes a review item.
+8. Test. Translation both ways, dictation, a short composition, and spoken answers, graded against a rubric. The pass mark is 85%, and failed items return to the queue.
+
+Graded texts are held to a coverage floor.
+
+```latex
+c = \frac{k}{n} \ge 0.95
+```
+
+c is coverage. n is the number of running words in the text. k is how many of those are items the learner currently recalls with probability 0.9 or better.
+
+### Daily session
+
+Reviews open every session. Minutes for a 60-minute day:
+
+| Part | A1 and A2 | C1 |
+| --- | --- | --- |
+| Reviews | 15 | 10 |
+| Grammar and new items | 20 | 8 |
+| Reading and listening | 12 | 17 |
+| Conversation and debrief | 8 | 15 |
+| Fluency retelling | 4 | 4 |
+
+The intensity setting scales every part in proportion; reviews are capped by what is due.
+
+### Maintenance review
+
+A full session is from 20 to 120 minutes, 60 by default, and a review session is from 5 to 20, 10 by default. Each keeps its own length. Maintenance review is 10 minutes, 3 days a week, reviews only, ordered by how frequent the item is and how close it is to being lost. A session fits about 75 reviews at 8 seconds each, so 225 a week.
+
+```latex
+N \approx \frac{R \, \bar{t}}{7}
+```
+
+N is the number of items maintenance review can keep alive. R is reviews per week (225). t-bar is the average wait between reviews in days. At an average wait of 60 days, N is about 1,900 items, roughly two levels of the course. Beyond that, the least valuable items lapse and are relearned at the next break.
+
+### Placement
+
+Every learner takes the same test, about 20 minutes long. It covers four skills.
+
+| Skill | Minutes | What the learner does |
+| --- | --- | --- |
+| Reading | 5 | Marks which words are known, from samples of the frequency bands with invented words mixed in, then answers questions on short passages that grow harder |
+| Listening | 5 | Answers questions on recordings that grow harder, and writes down sentences |
+| Writing | 4 | Translates sentences that grow harder, and writes one short message |
+| Speaking | 6 | Repeats sentences of growing difficulty, none longer than about 18 syllables, each played up to twice, then holds a conversation of about three minutes |
+
+Each part begins easy and stops once two levels in a row are missed or a task is left blank, so a beginner is finished sooner. The first page offers two other ways in, as quiet links under the button that begins the test. "I am new to this language" begins at A1. "Choose where to begin" opens the contents of the course.
+
+Each skill gets a level from A1 to C1 and a few sentences of feedback that say what is sound and what to work on. The level is the one to study next, which is the first whose tasks the learner cannot yet do. A level counts as known when 70% of its tasks are right, and one level missed between two that are known is taken for a slip. In writing and speaking, the translated and repeated sentences give one level and the language model gives another to the message and the conversation, and the two are averaged. These levels appear at the end of the test and afterward on the Scores page.
+
+The learner begins at the first unit of the level of the weakest skill, but never more than one level below the next weakest. For example, a learner at C1 in reading and B2 in listening and writing, but A2 in speaking, begins at B1. The weakest skill decides because every section calls on all four. The limit is there because a learner with one weak skill would be bored by a course far below the others.
+
+The learner can begin elsewhere if the result seems wrong, and can take the test at any time from Settings, where each language has one line for it. Errors made in the test become review items, which are first offered the day after.
+
+### The language of the course text
+
+The course passes gradually from English into the language being learned. Adults learn grammar faster when it is explained in a language they know, so the change begins with the text that is easiest to follow.
+
+| Level | What changes to the target language |
+| --- | --- |
+| A1 | Nothing |
+| A2 | Short instructions that are repeated often, such as "Translate" and "Listen" |
+| B1 | All instructions, and simple definitions of vocabulary |
+| B2 | Explanations of grammar, and the explanations given with corrections |
+| C1 | Everything in the course |
+
+Settings holds one choice, "Language of the course text". It offers the gradual change, which is the default, or English throughout. There is no control for this on the pages of a section. Glosses on hover stay in English at every level. The pages outside a course stay in English.
+
+The packs therefore carry both versions of this text wherever a level calls for it. The setting is added in milestone 6, with the first units that need it.
+
+### Why the sequence is fixed
+
+A learner cannot shift a course toward vocabulary, conversation, or any other part of it. Sliders that would do this were considered on December 15, 2026, and left out for now.
+
+- The parts of a section depend on one another. The reading uses the section's vocabulary, the conversation calls for its grammar, and the test covers all of it. With less of one part, the others stop working.
+- Placement means the same thing for everyone only if everyone at a level has covered the same ground.
+- Learners tend to turn down the skill they are weakest in, which is the one that holds them back.
+- The app already adapts to each learner in ways that rest on evidence. Placement sets the starting point, the scheduler spaces reviews by what is being forgotten, and every error in conversation becomes a review.
+
+The choices that remain are the regional variant, the minutes a day, the strictness of grading, and the passing threshold. The question is worth reopening once the courses hold more practice than one learner needs. An emphasis could then choose among extra practice without touching the sequence.
+
+### The learner's place
+
+A learner has one place in each course: the section to study next. Everything the app shows about progress follows from it, so there is nothing else to keep in step.
+
+- A section before the place carries a check, whether it was finished or skipped. A section after it carries none.
+- The Continue button stands at the place.
+- The bar on the tile is filled up to the place. A level is a fifth of the bar, and each of its sections is an equal share of that fifth. The bar moves page by page through the section at the place.
+
+Four things move the place.
+
+| What happens | Where the place goes |
+| --- | --- |
+| The placement test is taken | The first section of the level where the learner begins |
+| The learner is new to the language | The first section of A1 |
+| A learner with no place yet goes on from the first page of a section | That section |
+| The learner presses "Move my place here" in a section | That section, whether it is earlier or later |
+| The learner passes the test of the section at the place | The next section |
+
+Moving the place earlier removes the checks after it. It deletes nothing. Answers, scores, conversations, and reviews are all kept.
+
+Any written section can be opened from the contents, wherever the place is, and everything in it works. Opening one does not move the place, and neither does passing its test. This lets a teacher or a curious learner look around freely.
+
+Only the section at the place adds to the reviews. What is already in the reviews stays there when the place moves, because it can still be forgotten. Anything before the place counts as known when the app decides whether an item is ready to be taught, so a learner who begins at B1 is not left waiting for items from A1. Skipped items are not themselves added to the reviews.
+
+A learner who has begun too far ahead fails the test and does not advance. The app says nothing about it beyond the usual result. The contents are always open, and an earlier section is two clicks away.
+
+This replaces an earlier measure of progress, which counted the items the learner would remember for 30 days. The bar can now go down, but only when the learner moves back on purpose.
+
+### Parameters shared across languages
+
+The fitted scheduler weights, target retention, grading strictness, test pass mark, response-time baseline, and tagged error tendencies carry from one language to the next as starting values. Sensory learning styles are not modeled; the evidence does not support them (Pashler and colleagues, 2008).
+
+## Editorial vision
+
+The content teaches the culture along with the language. A learner who finishes a course should know what an educated person in that culture knows, from its historical high points to the present day. This applies to readings, proverbs, conversations, listening, and the sentences in exercises.
+
+| Share | What it is | Examples |
+| --- | --- | --- |
+| Most | Traditional and serious. The greatest writers, and the events, places, and works that everyone in the culture knows | Cervantes and Borges in Spanish; the fall of the Berlin Wall in German; the language of the Stalin years in Russian |
+| At least a quarter | The twenty-first century. This share overlaps the other two | Emails, text messages, and everyday arrangements; the language of Russian politics under Putin |
+| About 15% | Long-tail. Unexpected, funny, and not found in standard textbooks | See below |
+
+Emails and text messages are part of every course, because people write them every day. They are taught as forms, with their openings, closings, abbreviations, and levels of formality.
+
+The long tail gives a course its flavor. These examples set the tone and are not a list to work through:
+
+- Plotting a bank robbery with an accomplice.
+- Negotiating with an incompetent blackmailer.
+- A text exchange on Zinder, a dating app, with someone who teases you and asks about yourself.
+- Explaining why you want to live long to a man who is 108 and extremely bored.
+- A naturalist describing the place in Mexico where the monarch butterflies come down each year, and what the people who live there say about them.
+- Famous UFO sightings, and haunted houses and gravestones that tourists visit.
+- Fidel Castro asking you to justify your lack of motivation.
+- The joke that Bielefeld does not exist.
+- The ghost of Konrad Adenauer boasting of his legislation and begging for your approval.
+
+A long-tail scene is played straight and does its work. It calls for the section's grammar and vocabulary as any other scene does, it is anchored in the culture wherever it can be, and the learner never has to find it funny in order to complete it.
+
+Limits:
+
+- Nothing is overtly sexual, partisan, or occult. A flirtation stays light. A ghost is a comic or literary figure.
+- Politics is treated as history, as language, and as satire. The course takes no side in a current contest.
+- A crime in a comic scene is a plot, and gives no instruction that would be useful in committing one.
+- Facts are real and carry a source. Folklore is the actual folklore of a named people or place.
+- Invented scenes are plainly invented. No invented words are presented as a real quotation.
+- A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
+- A writer still in copyright is discussed, and linked where the text is online. Borges, who died in 1986, is one. The text is not copied in.
+
+The shares are counted over a level and not within each section. When the packs are written, each reading, conversation, and listening piece records its period and whether it is long-tail, so that a test can report the shares.
+
+### Readings by level
+
+| Level | Graded channel | Authentic channel |
+| --- | --- | --- |
+| A1 and A2 | Retellings of famous children's stories | Proverbs, rhymes, single lines of famous poems, glossed and learned by heart |
+| B1 and B2 | Graded culture and history pieces | Children's classics in the original, short stories, passages from out-of-copyright textbooks |
+| C1 | Off by default | Essays, literature, linked journalism. Model-written text only when nothing of the right length exists |
+
+Conversation scenarios and listening use contemporary speech (interviews, film dialogue, broadcasts) at every level, because literary register is the wrong model for speaking.
+
+### Artwork
+
+No image ships without Reggie's approval. For each section Claude proposes five candidates from named sources and Reggie picks one. Every image has a record: first caption line (what it is), second caption line (book or collection), maker, year, source address, and the basis for its public-domain status.
+
+| Language | Starting sources |
+| --- | --- |
+| Spanish | Gustave Doré's Don Quixote illustrations (1863); the Ibarra Quixote of 1780; Goya's Caprichos (1799) |
+| German | Ludwig Richter's woodcuts; Wilhelm Busch's drawings; Dürer's prints |
+| Russian | Ivan Bilibin's fairy-tale illustrations, public-domain status to confirm |
+
+## Voice, conversation, and feedback
+
+Conversation is turn-based voice: the learner holds a key to speak, the partner answers aloud in character, and every correction waits for the debrief.
+
+### One conversation
+
+1. The scheduler picks the items due for spontaneous production and writes a scenario brief: a role, a setting, and goals that cannot be met without those items.
+2. The learner holds a key and speaks. The audio is saved locally.
+3. A speech-to-text service transcribes the turn.
+4. A language model replies in persona, inside the learner's known vocabulary, and never corrects.
+5. A text-to-speech service speaks the reply in the persona's voice while the character animates.
+6. When the learner ends the conversation, the debrief opens.
+
+### Debrief
+
+- The full transcript, with each error tagged as grammar, word choice, pronunciation, or register, and the corrected sentence beside it.
+- Pronunciation scored sound by sound by a dedicated assessment service, with the learner's own recording playable next to the model.
+- Which target items were used unprompted and which were avoided. Unprompted use is what raises spontaneous-production stability.
+- Every error becomes a review item. Repeats raise the matching error-tendency tag.
+- A closing drill: the learner says each corrected sentence aloud.
+
+### When feedback arrives
+
+| Activity | Feedback |
+| --- | --- |
+| Grammar exercise or review | Immediately |
+| Pronunciation drill | Immediately, per sound |
+| Conversation | After it ends |
+| Section test | After submission, against the rubric |
+
+### Grading open answers
+
+A language model grades each open answer against a rubric and returns a verdict, error tags, and a corrected version. The learner can dispute any grade, and disputes are kept. Before a language's grading is trusted, it is checked against 50 hand-verified answers; reliability is likely lower for Russian than for Spanish.
+
+### Voices and accents
+
+- Each language's settings hold an accent mix as weights (Spanish: 80 Latin American, 20 Spain), a speaking model (Spanish: Mexican; German: the standard of Germany, Austria, or Switzerland), and a level at which listening in the other varieties unlocks (German: B1).
+- Several speakers of the chosen standard are used from the first day, since variety of voices trains the ear without confusing the learner's own accent.
+- A persona shows where the accent is from. A recording does so only where speakers from different countries are heard together.
+- Audio for readings, example sentences, and drills is generated once with the user's own key and cached, so it plays offline afterward.
+
+Whether the chosen voice service offers convincing Mexican, Colombian, Rioplatense, and Castilian voices is checked in the second milestone. [Microsoft's pronunciation assessment](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) covers Spanish and German; Russian coverage is checked when Russian is activated.

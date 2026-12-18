@@ -1,8 +1,52 @@
-# Jeronimo type system
+# Jeronimo design
 
-A draft, for Reggie to judge by eye in the app. Where this and the type table in `docs/spec.md` disagree, this is newer and wins.
+How the app looks and reads: the settled rules, then the type system, then space. Everything a learner sees follows this document, and so does the prose of the project's own documents.
+
+The look is a 1950s pamphlet crossed with a mid-1990s DK book. It is elegant and harmonious, never barren, and never overstimulating.
+
+## Settled rules
+
+- Less is more: close to one element per screen, easy wayfinding, never a black background.
+- The files in `docs/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
+- Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates; a complementary color appears only where contrast is needed. The inks are Spanish orange-leaning red, German Prussian blue, Russian russet brown, French purple, Italian olive, Polish crimson, Ukrainian sky blue, Mandarin emerald green, and Arabic goldenrod. An ink need not be a national color. What matters most is that the nine look good side by side on the landing page.
+- Type follows the system below: four sizes (40, 26, 20, 15), two weights, Source Serif 4 for reading and IBM Plex Sans for labels and buttons. Every piece of text takes one role from that document and looks the same wherever it appears. Do not introduce a size, weight, or style outside it; if a screen seems to need one, raise it with Reggie.
+- Text in the language being learned is set at the same size as the English that explains it, tables included. A form is picked out by weight, never by color, and its English companion differs only by a quieter color. In an exercise the instruction is full color and every prompt is the quieter color, whichever language the prompt is in.
+- Italics only for a word that is mentioned and not used; never for headings. No small capitals.
+- A heading is never smaller than the text under it. The groups on the Settings page take the heading role.
+- Strong weight is for headings, labels, and cited forms of the language. Instructions and attributions are never bold. Every attribution (a source, a speaker, a persona and accent, a caption) is set the same way, as a note.
+- A course is divided into levels (A1 to C1), units, and sections, and the app always shows where the learner is among them. Name them the same way everywhere: "Level A1", "Unit 2: Nouns and Verbs", and "Level A1, Unit 2" for a section's place. In the contents of a course a level takes the heading role, a unit is text size and strong, and a section is text size and plain. The next section is marked by the Continue button on its row. A section behind the learner, finished or placed out of, carries a check in the language's ink and stays open for reference.
+- The names of units are titles, in title case, like the names of sections.
+- Section and page titles are in title case ("The Gender of Nouns"). Headings inside a part, outline entries, and labels are in sentence case.
+- One text column, flush left. Only the plate that opens a section is centered.
+- A page may scroll when its content belongs together in one piece; do not break a chunk up to fit the window. Use the window's empty space generously.
+- Write like a mainstream, well-loved language textbook, and avoid the mannerisms of machine-written text. This applies to everything a learner reads and to the project's documents.
+  - Name a thing literally. "Feedback: the corrected conversation", not "Debrief: the conversation, corrected". "The plural of nouns", not "Plurals are learned, not derived".
+  - No appositive flourishes ("A, B"), no "X, not Y" contrasts, no aphorisms, no puffery, no coy or clever titles.
+  - Use the ordinary textbook word: vocabulary, exercise, feedback, sample. Not items, debrief, specimen.
+  - Prefer two plain sentences to one joined by a colon, semicolon, or dash.
+- Instructions to the learner are imperative sentences ("Translate into German."), never fragments. Give no instruction where the part's name already says what to do.
+- Spanish ink is `#C6361C` for now.
+- Outside the lessons the app says as little as possible. It gives no advice, encouragement, reminders, or suggestions about how the learner is doing. It speaks up only when the learner must do something before going on, such as entering a key.
+- No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores appear only on the Scores page, which is reached from "Your data" in Settings. No other page shows a number for how well the learner did, the end of a test included. Learning a language means being comfortable making mistakes, so the app corrects them without keeping a visible tally.
+- Artwork is human-made and public domain, approved by Reggie one image at a time, each with a one-line caption that says what it is. The book or collection is kept in the image's record, for the credits in the library.
+- The caption stands below the artwork, set as a note. It does not appear on hover.
+- A recording does not name its speaker, unless speakers from different countries are heard together.
+- A correction is marked in the learner's own answer: the wrong words struck out in the quiet color, and the right ones written in after them, strong and in the complementary color.
+- The logotype is Reggie's own drawing, `src/renderer/src/assets/jeronimo.png`. It holds only a shape, which the ink of the page fills.
+- Choosing the artwork that opens a section:
+  - Prefer a work that matches the subject of the section, even allusively or metaphorically.
+  - Prefer a work made in the region of the language, or by someone from it.
+  - Prefer a horizontal work, which fits the window better.
+  - Draw on the master works that museums and Wikimedia Commons have released openly.
+- Choosing the painting on a language's tile: it should be evocative and romantic in the old sense, in the academic oil style, by a painter who traveled to or lived in the country, and cropped to a level of detail similar to the other tiles.
+- Gender is not color-coded. The largest study of the method (283 learners, 2015) found color alone no better than the plain article.
+- No reward sounds. One optional completion sound, recorded from something real, is the limit.
+- Small engravings from old books may stand at the head of a reading or a vocabulary page, printed in the language's ink. They are approved in batches from a contact sheet.
+
+## Type
 
 The aim is that the look of a piece of text tells the reader what kind of text it is, the way it does in a well-set language textbook of the mid twentieth century. That takes few styles, used the same way every time.
+
 
 ## The whole system
 

@@ -1,0 +1,42 @@
+# Decisions
+
+What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
+
+## December 17, 2026
+
+- Reggie pays for every user's services until February 1, 2027, through a relay that he runs. This ends the rule that nothing runs on a server the project operates. `docs/brief.md`, "Services and the relay".
+- The app is signed and notarized with an Apple Developer ID, and is not offered in the Mac App Store. `docs/brief.md`, "Release".
+- Students at SLS get the app from the school's Self Service, and adults from a page of its own.
+- A phone version and shorter lessons, which students asked for, are out of scope.
+- The interface is polished on a branch, a few pages at a time, and Reggie says whether to go on or go back.
+- Small engravings from old books may head readings and vocabulary pages. No generated images. `docs/design.md`.
+- The planning documents are four: `CLAUDE.md`, `docs/brief.md`, `docs/design.md`, and `docs/course.md`. The original specification is archived.
+- Order of work: Spanish and German for Reggie's own study, then Russian and French.
+- A full session lasts 20 to 120 minutes and a review session 5 to 20, and each keeps its own length. `docs/brief.md`.
+- A story is retold twice after a conversation, in 3 minutes and in 1. The retellings are not corrected, sent, or kept. `docs/course.md`.
+- "Begin here" is gone. A learner with no place begins by pressing Continue, and one reading elsewhere can press "Move my place here".
+- Every distance on a page is one of ten named spaces. `docs/design.md`, "Space".
+- The first section of Spanish B2 is the model for every section. `docs/course.md`, "Writing a section".
+- Si clauses are taught at B2. The C1 section in their place covers finer points.
+- A section at B2 has about 40 vocabulary entries.
+- From B2 the grammar is explained in the language, with one setting to keep everything in English. `docs/course.md`, "The language of the course text".
+
+## December 16, 2026
+
+- The names of the levels no longer appear under a tile's bar.
+- Sentences to repeat in the placement test have at most ten words, and can be played twice.
+- No reviews are offered on the day of a placement test, and the first reviews are explained before they begin.
+- The accent dropdown is labeled, and French, Arabic, and Mandarin have accents to choose from.
+- Each learner has one place in a course. The checks, the Continue button, and the tile's bar all follow from it. `docs/course.md`, "The learner's place".
+- A skill's level in the placement test is the level to study next.
+
+## December 15, 2026
+
+- The sequence of a course is fixed. A learner cannot shift it toward one skill. `docs/course.md`, "Why the sequence is fixed".
+- Scores appear only on the Scores page.
+- A correction is marked in the learner's own answer, as an editor marks a manuscript.
+
+## December 14, 2026
+
+- The app is named Jeronimo. The code is under PolyForm Noncommercial 1.0.0, and the packs under a share-alike Creative Commons license.
+- One part of a section to a screen. Mac first, then Windows.
