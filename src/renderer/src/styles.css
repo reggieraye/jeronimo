@@ -370,6 +370,38 @@ a {
   cursor: default;
 }
 
+/* A tool: a small bordered button for something done inside a page, such as playing a recording or checking answers. */
+.tool {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 32px;
+  padding: 0 var(--space-edge);
+  border: 1px solid color-mix(in srgb, var(--ink) 45%, transparent);
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  font-size: var(--size-small);
+  font-weight: var(--weight-strong);
+  line-height: 1.4;
+  color: var(--ink);
+  white-space: nowrap;
+  transition:
+    background-color 120ms ease-out,
+    border-color 120ms ease-out;
+}
+.tool:hover:not(:disabled) {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+.tool:active:not(:disabled) {
+  background: color-mix(in srgb, var(--ink) 16%, transparent);
+}
+.tool:disabled {
+  color: color-mix(in srgb, var(--muted) 55%, var(--paper));
+  border-color: var(--rule);
+  cursor: default;
+}
+
 .field {
   width: 100%;
   font-family: var(--font-serif);
@@ -469,25 +501,32 @@ textarea.field:focus {
 
 /* ---------- Pages outside a language ---------- */
 
+/* A page scrolls inside itself, and keeps room for the scrollbar, so nothing moves sideways when one appears. */
 .page {
-  min-height: 100vh;
+  height: 100vh;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
   display: flex;
   flex-direction: column;
-  padding: calc(var(--space-item) + var(--window-top)) var(--space-margin) var(--space-margin);
+  padding: 0 var(--space-item) var(--space-margin);
 }
+/* The page of profiles has no frame, so it keeps its own distance from the top of the window. */
+.page:not(:has(> .page-top)) {
+  padding-top: calc(var(--space-item) + var(--window-top));
+}
+/* The frame. On every page the logotype stands at the same place and size as in the left menu of a lesson,
+   with one link opposite it. Both stay at the top of the window when the page scrolls, on a band of the page's paper. */
 .page-top {
   display: flex;
+  flex: none;
   justify-content: space-between;
   align-items: center;
-  min-height: 56px;
-}
-/* On a long page the logotype and the Settings link stay at the top of the window, on a band of the page's paper. */
-.page-top.stays {
+  min-height: 55px;
   position: sticky;
   top: 0;
   z-index: 2;
-  margin: calc(-1 * (var(--space-item) + var(--window-top))) calc(-1 * var(--space-margin)) 0;
-  padding: calc(var(--space-item) + var(--window-top)) var(--space-margin) var(--space-edge);
+  margin: 0 calc(-1 * var(--space-item));
+  padding: calc(var(--space-item) + var(--window-top)) var(--space-item) var(--space-edge);
   background: var(--paper);
 }
 .page-center {
@@ -990,7 +1029,9 @@ button.rail-item:hover {
 .rail-item .check {
   width: 16px;
   height: 16px;
-  margin-top: 2px;
+  /* Centered on the first line of the name. */
+  position: relative;
+  top: 2px;
 }
 .rail .bar {
   margin-top: auto;
@@ -1003,6 +1044,7 @@ button.rail-item:hover {
 }
 
 .main {
+  scrollbar-gutter: stable;
   display: flex;
   flex-direction: column;
   padding: var(--space-item) var(--space-margin);
@@ -1016,7 +1058,7 @@ button.rail-item:hover {
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  justify-content: safe center;
+  justify-content: flex-start;
   gap: var(--space-block);
   padding: var(--space-group) 0;
   animation: arrive 180ms ease-out;
@@ -1288,7 +1330,7 @@ button.rail-item:hover {
 .talk-tools {
   display: flex;
   align-items: center;
-  gap: var(--space-beside);
+  gap: var(--space-label);
 }
 .corrections {
   display: flex;
@@ -1320,7 +1362,11 @@ button.rail-item:hover {
 .sound-pair {
   display: flex;
   align-items: center;
-  gap: var(--space-item);
+  gap: var(--space-beside);
+}
+/* Short rows of one kind stand close, as the lines of a list do. */
+.prompts.close {
+  gap: var(--space-edge);
 }
 
 /* A button whose recording is on its way. */

@@ -47,12 +47,12 @@ function Telling({ minutes, waiting, onBusy }: { minutes: number; waiting: boole
             Finish
           </button>
         ) : (
-          <button type="button" className={recording ? 'quiet' : 'action'} disabled={waiting} onClick={() => void begin()}>
+          <button type="button" className={recording ? 'tool' : 'action'} disabled={waiting} onClick={() => void begin()}>
             {recording ? 'Tell it again' : 'Begin'}
           </button>
         )}
         {recording && began === null && (
-          <button type="button" className="quiet" disabled={waiting} onClick={() => (playing ? stop() : void play('telling', recording).catch(() => setProblem('The recording could not be played.')))}>
+          <button type="button" className="tool" disabled={waiting} onClick={() => (playing ? stop() : void play('telling', recording).catch(() => setProblem('The recording could not be played.')))}>
             {playing ? 'Stop' : 'Listen'}
           </button>
         )}

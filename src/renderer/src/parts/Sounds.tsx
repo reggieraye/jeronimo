@@ -27,7 +27,7 @@ function Pair({ options, says, turn }: { options: [string, string]; says: number
   return (
     <div className="labeled">
       <div className="sound-pair">
-        <button type="button" className={`quiet${loading ? ' loading' : ''}`} disabled={loading || playing !== null} onClick={() => void hear()}>
+        <button type="button" className={`tool${loading ? ' loading' : ''}`} disabled={loading || playing !== null} onClick={() => void hear()}>
           {loading ? 'Loading' : 'Play'}
         </button>
         {options.map((word, i) => (
@@ -53,7 +53,7 @@ export function Sounds({ block }: { block: SoundsBlock }) {
   return (
     <div className="block">
       <p className="t-instruction">{block.instruction}</p>
-      <div className="prompts">
+      <div className="prompts close">
         {block.pairs.map((pair, i) => (
           <Pair key={i} options={pair.options} says={pair.says} turn={i} />
         ))}

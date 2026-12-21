@@ -63,7 +63,7 @@ export function Contents({
   return (
     <div className="theme" style={paletteVars(pack.manifest.palette)}>
       <div className="page">
-        <div className="page-top stays">
+        <div className="page-top">
           <button className="mark" onClick={onHome}>
             <Logotype />
           </button>
@@ -86,7 +86,7 @@ export function Contents({
                       <p className="t-gloss">Reviews bring back words from your sections, and sentences in which you made an error, shortly before you would forget them.</p>
                     )}
                   </div>
-                  <button className="quiet" onClick={onReview}>
+                  <button className="tool" onClick={onReview}>
                     Review
                   </button>
                 </div>

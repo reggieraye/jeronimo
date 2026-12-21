@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- The look was refined by four rules: one frame on every screen, nothing shifts, near and far, and three kinds of control. `docs/design.md`, "The frame", "Controls", and "Space".
+- The logotype has one size on every screen but the page of profiles. The large logotype on the landing page is gone.
+- The left menu shows a check beside each part the learner has gone past. Its three lines of place carry no colons, and the lesson's name is at the size of the text.
+
 - The left menu of a section can be closed and opened, with a button beside the logotype. It begins with three lines (Level, Unit of how many, Lesson of how many), then the rule, then the name of the lesson at the size of the parts. `docs/brief.md`, `docs/design.md`.
 - Any part of a section can be opened from the left menu, including parts not yet reached. Opening one does not count as progress, and the parts between stay faint.
 - A word or sentence is said with one press. "Hold to speak" is there from the start, and "Say it" is gone.

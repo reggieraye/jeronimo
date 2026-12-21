@@ -60,7 +60,7 @@ export function HoldButton({ ready, recording, onPress, onRelease, label, quiet 
   return (
     <button
       type="button"
-      className={`${quiet ? 'quiet' : 'action'}${ready || recording ? '' : ' loading'}`}
+      className={`${quiet ? 'tool' : 'action'}${ready || recording ? '' : ' loading'}`}
       disabled={!ready && !recording}
       onPointerDown={(event) => {
         event.currentTarget.setPointerCapture(event.pointerId);
@@ -160,7 +160,7 @@ export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; 
             {latest!.persona} has said goodbye. {test ? 'Press Continue to finish the test.' : 'Press Continue to go on.'}
           </p>
           {!test && (
-            <button type="button" className="quiet" disabled={thinking} onClick={() => void begin()}>
+            <button type="button" className="tool" disabled={thinking} onClick={() => void begin()}>
               Begin a new conversation
             </button>
           )}
@@ -196,11 +196,11 @@ export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; 
         <>
           <div className="talk-tools">
             {said.url && (
-              <button type="button" className="quiet" disabled={thinking} onClick={() => (playing ? stop() : void play(said.url!).catch(() => setWritten(true)))}>
+              <button type="button" className="tool" disabled={thinking} onClick={() => (playing ? stop() : void play(said.url!).catch(() => setWritten(true)))}>
                 {playing ? 'Stop' : 'Hear it again'}
               </button>
             )}
-            <button type="button" className="quiet" onClick={() => setWritten(!written)}>
+            <button type="button" className="tool" onClick={() => setWritten(!written)}>
               {written ? 'Hide the words' : 'Show the words'}
             </button>
           </div>
@@ -328,7 +328,7 @@ export function DrillLine({ sentence, turn, gloss }: { sentence: string; turn: n
         {gloss !== undefined && <span className="t-translation"> {gloss}</span>}
       </p>
       <div className="talk-tools">
-        <button type="button" className={`quiet${loading ? ' loading' : ''}`} aria-busy={loading} disabled={loading} onClick={() => void hear()}>
+        <button type="button" className={`tool${loading ? ' loading' : ''}`} aria-busy={loading} disabled={loading} onClick={() => void hear()}>
           {loading ? 'Loading' : playing ? 'Stop' : 'Hear it'}
         </button>
         <HoldButton quiet ready={!busy} recording={microphone.recording} label={busy ? 'One moment' : 'Hold to speak'} onPress={() => void press()} onRelease={release} />
@@ -369,7 +369,7 @@ export function Debrief() {
                 {turn.speaker === 'learner' && (
                   <div className="talk-tools">
                     {turn.url && (
-                      <button type="button" className="quiet" onClick={() => (playing === turn.url ? stop() : void play(turn.url!).catch(() => {}))}>
+                      <button type="button" className="tool" onClick={() => (playing === turn.url ? stop() : void play(turn.url!).catch(() => {}))}>
                         {playing === turn.url ? 'Stop' : 'Play'}
                       </button>
                     )}

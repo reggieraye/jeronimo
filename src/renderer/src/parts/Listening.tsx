@@ -97,7 +97,7 @@ export function Listening({ block, page, index }: { block: ListeningBlock; page:
           return (
             <div key={i} className="labeled">
               <div className="dictation">
-                <button type="button" className={`quiet${loading(i + 1)}`} aria-busy={loading(i + 1) !== ''} aria-label={`${label(i + 1)} sentence ${i + 1}`} onClick={() => void play(sentence, i + 1)}>
+                <button type="button" className={`tool${loading(i + 1)}`} aria-busy={loading(i + 1) !== ''} aria-label={`${label(i + 1)} sentence ${i + 1}`} onClick={() => void play(sentence, i + 1)}>
                   {label(i + 1)}
                 </button>
                 <input
@@ -114,7 +114,7 @@ export function Listening({ block, page, index }: { block: ListeningBlock; page:
           );
         })}
       </div>
-      <button type="button" className="quiet" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
+      <button type="button" className="tool" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
         Check answers
       </button>
     </div>

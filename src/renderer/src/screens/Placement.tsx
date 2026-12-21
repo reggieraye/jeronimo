@@ -71,7 +71,7 @@ function Recording({ profileId, code, text, turn, plays, quiet = false, before, 
 
   return (
     <>
-      <button type="button" className={`${quiet ? 'quiet' : 'action'}${state === 'loading' ? ' loading' : ''}`} aria-busy={state === 'loading'} disabled={state !== 'still' || left === 0} onClick={() => void start()}>
+      <button type="button" className={`${quiet ? 'tool' : 'action'}${state === 'loading' ? ' loading' : ''}`} aria-busy={state === 'loading'} disabled={state !== 'still' || left === 0} onClick={() => void start()}>
         {state === 'loading' ? 'Loading' : state === 'playing' ? 'Playing' : left === plays ? 'Play' : left > 0 ? 'Play again' : 'Played'}
       </button>
       {problem && <p className="t-gloss">{problem}</p>}

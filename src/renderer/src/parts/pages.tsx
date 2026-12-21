@@ -99,7 +99,7 @@ function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: Pa
         })}
       </div>
       {!test && (
-        <button type="button" className="quiet" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
+        <button type="button" className="tool" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
           {answers.busy ? 'Checking' : 'Check answers'}
         </button>
       )}

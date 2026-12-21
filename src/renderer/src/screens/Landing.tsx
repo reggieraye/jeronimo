@@ -46,7 +46,7 @@ export function Landing({
       <div className="page">
         <div className="page-top">
           <h1 className="mark">
-            <Logotype size="large" />
+            <Logotype />
           </h1>
           <button className="quiet" onClick={onSettings}>
             Settings
