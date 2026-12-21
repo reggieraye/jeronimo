@@ -8,6 +8,7 @@ import type { GradingSet } from '../src/main/checks';
 import { Engine } from '../src/main/engine';
 import { readAnswers, settle, type Reading } from '../src/main/grading';
 import { loadPacks } from '../src/main/packs';
+import { withOneGermanSection } from './fixture';
 import { ADAPTERS, Services } from '../src/main/services';
 import { Claude } from '../src/main/services/anthropic';
 import { AzurePronunciation, AzureSpeech } from '../src/main/services/azure';
@@ -25,7 +26,7 @@ import { SERVICES, type ErrorKind, type KeyChoice, type Service } from '../src/s
 vi.spyOn(console, 'error').mockImplementation(() => {});
 
 const root = join(__dirname, '..', 'packs');
-const packs = loadPacks(root);
+const packs = withOneGermanSection(loadPacks(root));
 const german = packs.find((p) => p.manifest.code === 'de')!;
 const section = german.sections[0]!;
 const places = answerPlaces(section);

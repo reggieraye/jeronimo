@@ -348,5 +348,2417 @@
         ]
       }
     }
+  },
+  {
+    "id": "de.chunk.hallo",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Hallo!",
+        "promptIsTarget": true,
+        "answers": [
+          "hello, hi",
+          "hello",
+          "hi"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "hello, hi",
+        "answers": [
+          "Hallo!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.guten-morgen",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Guten Morgen!",
+        "promptIsTarget": true,
+        "answers": [
+          "good morning",
+          "morning"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "good morning",
+        "answers": [
+          "Guten Morgen!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.guten-tag",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1200,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Guten Tag!",
+        "promptIsTarget": true,
+        "answers": [
+          "hello, good day",
+          "good day",
+          "hello",
+          "good afternoon"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "hello, good day (polite, said during the day)",
+        "answers": [
+          "Guten Tag!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.tschuess",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 2000,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tschüss!",
+        "promptIsTarget": true,
+        "answers": [
+          "bye",
+          "goodbye",
+          "bye-bye",
+          "see you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "bye (among friends)",
+        "answers": [
+          "Tschüss!",
+          "Tschüs!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.auf-wiedersehen",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 2500,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Auf Wiedersehen!",
+        "promptIsTarget": true,
+        "answers": [
+          "goodbye",
+          "good-bye",
+          "bye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "goodbye (polite)",
+        "answers": [
+          "Auf Wiedersehen!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.bis-spaeter",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1800,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Bis später!",
+        "promptIsTarget": true,
+        "answers": [
+          "see you later",
+          "until later",
+          "later"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "see you later",
+        "answers": [
+          "Bis später!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.gleich-da",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1700,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ich bin gleich da.",
+        "promptIsTarget": true,
+        "answers": [
+          "I will be there in a minute.",
+          "I'll be there in a minute",
+          "I'll be right there",
+          "I will be right there",
+          "I will be there in a minute",
+          "I'm almost there",
+          "be right there"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "I will be there in a minute.",
+        "answers": [
+          "Ich bin gleich da.",
+          "Bin gleich da."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.ich-heisse",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ich heiße ...",
+        "promptIsTarget": true,
+        "answers": [
+          "my name is ...",
+          "my name is",
+          "I'm called",
+          "I am called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "my name is ...",
+        "answers": [
+          "Ich heiße ...",
+          "Ich heiße",
+          "Ich heisse ...",
+          "Ich heisse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.wie-heisst-du",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Wie heißt du?",
+        "promptIsTarget": true,
+        "answers": [
+          "What's your name?",
+          "what's your name",
+          "what is your name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "What's your name?",
+        "answers": [
+          "Wie heißt du?",
+          "Wie heisst du?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.ich-komme-aus",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ich komme aus ...",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm from ...",
+          "I'm from",
+          "I am from",
+          "I come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "I'm from ...",
+        "answers": [
+          "Ich komme aus ...",
+          "Ich komme aus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.woher-kommst-du",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1100,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Woher kommst du?",
+        "promptIsTarget": true,
+        "answers": [
+          "Where are you from?",
+          "where are you from",
+          "where do you come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "Where are you from?",
+        "answers": [
+          "Woher kommst du?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.und-du",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Und du?",
+        "promptIsTarget": true,
+        "answers": [
+          "And you?",
+          "and you",
+          "what about you",
+          "how about you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "And you?",
+        "answers": [
+          "Und du?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.ja",
+    "type": "word",
+    "level": "A1",
+    "rank": 30,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ja",
+        "promptIsTarget": true,
+        "answers": [
+          "yes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "yes",
+        "answers": [
+          "ja",
+          "Ja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.nein",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nein",
+        "promptIsTarget": true,
+        "answers": [
+          "no"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "no",
+        "answers": [
+          "nein",
+          "Nein"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.auch",
+    "type": "word",
+    "level": "A1",
+    "rank": 15,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "auch",
+        "promptIsTarget": true,
+        "answers": [
+          "also, too",
+          "also",
+          "too",
+          "as well"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "also, too",
+        "answers": [
+          "auch",
+          "Auch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.stadt",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Stadt",
+        "promptIsTarget": true,
+        "answers": [
+          "city, town",
+          "city",
+          "town"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "city, town",
+        "answers": [
+          "die Stadt, die Städte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.zug",
+    "type": "word",
+    "level": "A1",
+    "rank": 1000,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Zug",
+        "promptIsTarget": true,
+        "answers": [
+          "train"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "train",
+        "answers": [
+          "der Zug, die Züge"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.null",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "null",
+        "promptIsTarget": true,
+        "answers": [
+          "zero"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "zero",
+        "answers": [
+          "null",
+          "Null"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.eins",
+    "type": "word",
+    "level": "A1",
+    "rank": 100,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "eins",
+        "promptIsTarget": true,
+        "answers": [
+          "one"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "one",
+        "answers": [
+          "eins",
+          "Eins"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.zwei",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zwei",
+        "promptIsTarget": true,
+        "answers": [
+          "two"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "two",
+        "answers": [
+          "zwei",
+          "Zwei",
+          "zwo",
+          "Zwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.drei",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "drei",
+        "promptIsTarget": true,
+        "answers": [
+          "three"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "three",
+        "answers": [
+          "drei",
+          "Drei"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.vier",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vier",
+        "promptIsTarget": true,
+        "answers": [
+          "four"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "four",
+        "answers": [
+          "vier",
+          "Vier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.fuenf",
+    "type": "word",
+    "level": "A1",
+    "rank": 180,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "fünf",
+        "promptIsTarget": true,
+        "answers": [
+          "five"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "five",
+        "answers": [
+          "fünf",
+          "Fünf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.sechs",
+    "type": "word",
+    "level": "A1",
+    "rank": 260,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sechs",
+        "promptIsTarget": true,
+        "answers": [
+          "six"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "six",
+        "answers": [
+          "sechs",
+          "Sechs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.sieben",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sieben",
+        "promptIsTarget": true,
+        "answers": [
+          "seven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "seven",
+        "answers": [
+          "sieben",
+          "Sieben"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.acht",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "acht",
+        "promptIsTarget": true,
+        "answers": [
+          "eight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "eight",
+        "answers": [
+          "acht",
+          "Acht"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.neun",
+    "type": "word",
+    "level": "A1",
+    "rank": 420,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "neun",
+        "promptIsTarget": true,
+        "answers": [
+          "nine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "nine",
+        "answers": [
+          "neun",
+          "Neun"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.zehn",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zehn",
+        "promptIsTarget": true,
+        "answers": [
+          "ten"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "ten",
+        "answers": [
+          "zehn",
+          "Zehn"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.elf",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "elf",
+        "promptIsTarget": true,
+        "answers": [
+          "eleven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "eleven",
+        "answers": [
+          "elf",
+          "Elf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.zwoelf",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zwölf",
+        "promptIsTarget": true,
+        "answers": [
+          "twelve"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "twelve",
+        "answers": [
+          "zwölf",
+          "Zwölf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.vowel-length",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Say whether the vowel is long or short.",
+        "prompt": "Bett",
+        "promptIsTarget": true,
+        "answers": [
+          "short",
+          "it is short",
+          "it's short"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing letters, and write the whole word.",
+        "prompt": "Sta_t (state, with a long a)",
+        "answers": [
+          "Staat"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.umlauts",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letter, and write the whole word.",
+        "prompt": "M_nchen (Munich)",
+        "answers": [
+          "München"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.ei-ie",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which English word has the same vowel, see or eye.",
+        "prompt": "drei",
+        "promptIsTarget": true,
+        "answers": [
+          "eye"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in ei or ie, and write the whole word.",
+        "prompt": "W_n (Vienna)",
+        "answers": [
+          "Wien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.eu-aeu",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-umlauts",
+    "cards": {
+      "production": {
+        "instruction": "Fill in eu or äu, and write the whole word.",
+        "prompt": "H_ser (houses, from Haus)",
+        "answers": [
+          "Häuser"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.brot",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Brot",
+        "promptIsTarget": true,
+        "answers": [
+          "bread",
+          "a loaf",
+          "loaf",
+          "the bread"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "bread",
+        "answers": [
+          "das Brot, die Brote",
+          "das Brot"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.broetchen",
+    "type": "word",
+    "level": "A1",
+    "rank": 6000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Brötchen",
+        "promptIsTarget": true,
+        "answers": [
+          "roll",
+          "bread roll",
+          "the roll",
+          "a roll"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "roll (a small bread)",
+        "answers": [
+          "das Brötchen, die Brötchen",
+          "das Brötchen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.brezel",
+    "type": "word",
+    "level": "A1",
+    "rank": 15000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Brezel",
+        "promptIsTarget": true,
+        "answers": [
+          "pretzel",
+          "the pretzel",
+          "a pretzel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "pretzel",
+        "answers": [
+          "die Brezel, die Brezeln",
+          "die Brezel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.kuchen",
+    "type": "word",
+    "level": "A1",
+    "rank": 4000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Kuchen",
+        "promptIsTarget": true,
+        "answers": [
+          "cake",
+          "the cake",
+          "a cake"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "cake",
+        "answers": [
+          "der Kuchen, die Kuchen",
+          "der Kuchen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.stueck",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Stück",
+        "promptIsTarget": true,
+        "answers": [
+          "piece",
+          "a piece",
+          "the piece",
+          "slice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "piece",
+        "answers": [
+          "das Stück, die Stücke",
+          "das Stück"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.kaffee",
+    "type": "word",
+    "level": "A1",
+    "rank": 2000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Kaffee",
+        "promptIsTarget": true,
+        "answers": [
+          "coffee",
+          "the coffee",
+          "a coffee"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "coffee",
+        "answers": [
+          "der Kaffee, die Kaffees",
+          "der Kaffee"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.milch",
+    "type": "word",
+    "level": "A1",
+    "rank": 2500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Milch",
+        "promptIsTarget": true,
+        "answers": [
+          "milk",
+          "the milk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article.",
+        "prompt": "milk",
+        "answers": [
+          "die Milch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.zucker",
+    "type": "word",
+    "level": "A1",
+    "rank": 4500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Zucker",
+        "promptIsTarget": true,
+        "answers": [
+          "sugar",
+          "the sugar"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article.",
+        "prompt": "sugar",
+        "answers": [
+          "der Zucker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.baecker",
+    "type": "word",
+    "level": "A1",
+    "rank": 6000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Bäcker",
+        "promptIsTarget": true,
+        "answers": [
+          "baker",
+          "the baker",
+          "a baker"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "baker",
+        "answers": [
+          "der Bäcker, die Bäcker",
+          "der Bäcker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.bitte",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bitte",
+        "promptIsTarget": true,
+        "answers": [
+          "please",
+          "here you are",
+          "you’re welcome",
+          "you're welcome"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "please",
+        "answers": [
+          "bitte",
+          "Bitte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.danke",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "danke",
+        "promptIsTarget": true,
+        "answers": [
+          "thank you",
+          "thanks"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "thank you",
+        "answers": [
+          "danke",
+          "Danke"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.entschuldigung",
+    "type": "word",
+    "level": "A1",
+    "rank": 3000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Entschuldigung",
+        "promptIsTarget": true,
+        "answers": [
+          "excuse me",
+          "sorry",
+          "pardon",
+          "pardon me",
+          "I’m sorry",
+          "I'm sorry"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "excuse me",
+        "answers": [
+          "Entschuldigung",
+          "Entschuldigung!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.ich-moechte",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 200,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ich möchte …",
+        "promptIsTarget": true,
+        "answers": [
+          "I would like",
+          "I'd like",
+          "I’d like",
+          "I want"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "I would like …",
+        "answers": [
+          "Ich möchte …",
+          "Ich möchte ...",
+          "Ich möchte",
+          "ich möchte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.was-kostet",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Was kostet …?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much is",
+          "How much does it cost",
+          "What does it cost",
+          "How much does … cost?",
+          "How much is …?",
+          "what does … cost"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "How much is …?",
+        "answers": [
+          "Was kostet …?",
+          "Was kostet ...?",
+          "Was kostet?",
+          "Was kostet",
+          "was kostet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.sonst-noch-etwas",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Sonst noch etwas?",
+        "promptIsTarget": true,
+        "answers": [
+          "Anything else?",
+          "Anything else",
+          "Something else?",
+          "Is there anything else?",
+          "Would you like anything else?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "Anything else? (asked by the person serving)",
+        "answers": [
+          "Sonst noch etwas?",
+          "Sonst noch etwas",
+          "sonst noch etwas?",
+          "Noch etwas?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.das-macht",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1200,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Das macht …",
+        "promptIsTarget": true,
+        "answers": [
+          "That comes to",
+          "That's",
+          "That makes",
+          "That will be",
+          "That comes to …"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "That comes to … (a total)",
+        "answers": [
+          "Das macht …",
+          "Das macht ...",
+          "Das macht",
+          "das macht"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.euro",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Euro",
+        "promptIsTarget": true,
+        "answers": [
+          "euro",
+          "the euro",
+          "a euro"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "euro",
+        "answers": [
+          "der Euro, die Euro",
+          "der Euro, die Euros",
+          "der Euro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.cent",
+    "type": "word",
+    "level": "A1",
+    "rank": 3000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Cent",
+        "promptIsTarget": true,
+        "answers": [
+          "cent",
+          "the cent",
+          "a cent"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "cent",
+        "answers": [
+          "der Cent, die Cent",
+          "der Cent, die Cents",
+          "der Cent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.dreizehn",
+    "type": "word",
+    "level": "A1",
+    "rank": 3000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dreizehn",
+        "promptIsTarget": true,
+        "answers": [
+          "thirteen",
+          "13"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "thirteen",
+        "answers": [
+          "dreizehn"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.sechzehn",
+    "type": "word",
+    "level": "A1",
+    "rank": 3500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sechzehn",
+        "promptIsTarget": true,
+        "answers": [
+          "sixteen",
+          "16"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "sixteen",
+        "answers": [
+          "sechzehn"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.siebzehn",
+    "type": "word",
+    "level": "A1",
+    "rank": 4000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "siebzehn",
+        "promptIsTarget": true,
+        "answers": [
+          "seventeen",
+          "17"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "seventeen",
+        "answers": [
+          "siebzehn"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.zwanzig",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zwanzig",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty",
+          "20"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "twenty",
+        "answers": [
+          "zwanzig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.einundzwanzig",
+    "type": "word",
+    "level": "A1",
+    "rank": 5000,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "einundzwanzig",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty-one",
+          "twenty one",
+          "21"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "twenty-one",
+        "answers": [
+          "einundzwanzig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.dreissig",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dreißig",
+        "promptIsTarget": true,
+        "answers": [
+          "thirty",
+          "30"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "thirty",
+        "answers": [
+          "dreißig",
+          "dreissig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.sechzig",
+    "type": "word",
+    "level": "A1",
+    "rank": 2500,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sechzig",
+        "promptIsTarget": true,
+        "answers": [
+          "sixty",
+          "60"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "sixty",
+        "answers": [
+          "sechzig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.siebzig",
+    "type": "word",
+    "level": "A1",
+    "rank": 2800,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "siebzig",
+        "promptIsTarget": true,
+        "answers": [
+          "seventy",
+          "70"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "seventy",
+        "answers": [
+          "siebzig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.hundert",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hundert",
+        "promptIsTarget": true,
+        "answers": [
+          "a hundred",
+          "one hundred",
+          "hundred",
+          "100"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "a hundred",
+        "answers": [
+          "hundert",
+          "einhundert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.ach-ich",
+    "type": "sound",
+    "level": "A1",
+    "rank": 100,
+    "section": "consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters, and write the whole word.",
+        "prompt": "Bü_er (books, with the ich-sound)",
+        "answers": [
+          "Bücher"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.ig",
+    "type": "sound",
+    "level": "A1",
+    "rank": 110,
+    "section": "consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters, and write the whole word.",
+        "prompt": "zwanz_ (twenty, ending in the ich-sound)",
+        "answers": [
+          "zwanzig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.z",
+    "type": "sound",
+    "level": "A1",
+    "rank": 120,
+    "section": "consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters, and write the whole word.",
+        "prompt": "_ucker (sugar, beginning with the sound ts)",
+        "answers": [
+          "Zucker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.script.eszett",
+    "type": "script",
+    "level": "A1",
+    "rank": 130,
+    "section": "consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters, and write the whole word.",
+        "prompt": "hei_ (hot, a sharp s after ei)",
+        "answers": [
+          "heiß"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.familie",
+    "type": "word",
+    "level": "A1",
+    "rank": 420,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Familie",
+        "promptIsTarget": true,
+        "answers": [
+          "family"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "family",
+        "answers": [
+          "die Familie, die Familien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.mutter",
+    "type": "word",
+    "level": "A1",
+    "rank": 380,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Mutter",
+        "promptIsTarget": true,
+        "answers": [
+          "mother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "mother",
+        "answers": [
+          "die Mutter, die Mütter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.vater",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Vater",
+        "promptIsTarget": true,
+        "answers": [
+          "father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "father",
+        "answers": [
+          "der Vater, die Väter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.eltern",
+    "type": "word",
+    "level": "A1",
+    "rank": 560,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Eltern",
+        "promptIsTarget": true,
+        "answers": [
+          "parents"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article.",
+        "prompt": "parents",
+        "answers": [
+          "die Eltern"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.bruder",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Bruder",
+        "promptIsTarget": true,
+        "answers": [
+          "brother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "brother",
+        "answers": [
+          "der Bruder, die Brüder"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.schwester",
+    "type": "word",
+    "level": "A1",
+    "rank": 1000,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Schwester",
+        "promptIsTarget": true,
+        "answers": [
+          "sister"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "sister",
+        "answers": [
+          "die Schwester, die Schwestern"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.geschwister",
+    "type": "word",
+    "level": "A1",
+    "rank": 2600,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Geschwister",
+        "promptIsTarget": true,
+        "answers": [
+          "brothers and sisters",
+          "siblings",
+          "brothers and sisters, siblings"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article.",
+        "prompt": "brothers and sisters",
+        "answers": [
+          "die Geschwister"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.kind",
+    "type": "word",
+    "level": "A1",
+    "rank": 240,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Kind",
+        "promptIsTarget": true,
+        "answers": [
+          "child",
+          "kid"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "child",
+        "answers": [
+          "das Kind, die Kinder"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.sohn",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Sohn",
+        "promptIsTarget": true,
+        "answers": [
+          "son"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "son",
+        "answers": [
+          "der Sohn, die Söhne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.tochter",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Tochter",
+        "promptIsTarget": true,
+        "answers": [
+          "daughter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "daughter",
+        "answers": [
+          "die Tochter, die Töchter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.montag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Montag",
+        "promptIsTarget": true,
+        "answers": [
+          "Monday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Monday",
+        "answers": [
+          "der Montag, die Montage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.dienstag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Dienstag",
+        "promptIsTarget": true,
+        "answers": [
+          "Tuesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Tuesday",
+        "answers": [
+          "der Dienstag, die Dienstage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.mittwoch",
+    "type": "word",
+    "level": "A1",
+    "rank": 1600,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Mittwoch",
+        "promptIsTarget": true,
+        "answers": [
+          "Wednesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Wednesday",
+        "answers": [
+          "der Mittwoch, die Mittwoche"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.donnerstag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1550,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Donnerstag",
+        "promptIsTarget": true,
+        "answers": [
+          "Thursday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Thursday",
+        "answers": [
+          "der Donnerstag, die Donnerstage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.freitag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Freitag",
+        "promptIsTarget": true,
+        "answers": [
+          "Friday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Friday",
+        "answers": [
+          "der Freitag, die Freitage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.samstag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1300,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Samstag",
+        "promptIsTarget": true,
+        "answers": [
+          "Saturday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Saturday",
+        "answers": [
+          "der Samstag, die Samstage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.sonntag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1150,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Sonntag",
+        "promptIsTarget": true,
+        "answers": [
+          "Sunday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "Sunday",
+        "answers": [
+          "der Sonntag, die Sonntage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.woche",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Woche",
+        "promptIsTarget": true,
+        "answers": [
+          "week"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "week",
+        "answers": [
+          "die Woche, die Wochen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.am-montag",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1100,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "am Montag",
+        "promptIsTarget": true,
+        "answers": [
+          "on Monday",
+          "Monday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "on Monday",
+        "answers": [
+          "am Montag"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.name",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Name",
+        "promptIsTarget": true,
+        "answers": [
+          "name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "name",
+        "answers": [
+          "der Name, die Namen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.nummer",
+    "type": "word",
+    "level": "A1",
+    "rank": 1400,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Nummer",
+        "promptIsTarget": true,
+        "answers": [
+          "number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "number",
+        "answers": [
+          "die Nummer, die Nummern"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.telefon",
+    "type": "word",
+    "level": "A1",
+    "rank": 1300,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Telefon",
+        "promptIsTarget": true,
+        "answers": [
+          "telephone",
+          "phone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "telephone",
+        "answers": [
+          "das Telefon, die Telefone"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.buchstabieren",
+    "type": "word",
+    "level": "A1",
+    "rank": 9000,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "buchstabieren",
+        "promptIsTarget": true,
+        "answers": [
+          "to spell",
+          "spell",
+          "to spell aloud",
+          "to spell out",
+          "spell out",
+          "spell aloud"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to spell (aloud)",
+        "answers": [
+          "buchstabieren"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.wie-schreibt-man-das",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 3000,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Wie schreibt man das?",
+        "promptIsTarget": true,
+        "answers": [
+          "How do you spell that?",
+          "How do you spell that",
+          "How is that spelled?",
+          "How is that spelled",
+          "How do you write that?",
+          "How do you write that",
+          "How is that written?",
+          "How is that written",
+          "How does one spell that?",
+          "How does one write that?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "How do you spell that?",
+        "answers": [
+          "Wie schreibt man das?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.reservieren",
+    "type": "word",
+    "level": "A1",
+    "rank": 6000,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "reservieren",
+        "promptIsTarget": true,
+        "answers": [
+          "to reserve",
+          "reserve",
+          "to book",
+          "book",
+          "to make a reservation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to reserve, to book",
+        "answers": [
+          "reservieren"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.person",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Person",
+        "promptIsTarget": true,
+        "answers": [
+          "person"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "person",
+        "answers": [
+          "die Person, die Personen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.auf-wiederhören",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 5000,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Auf Wiederhören!",
+        "promptIsTarget": true,
+        "answers": [
+          "Goodbye",
+          "Goodbye!",
+          "Bye",
+          "Bye!",
+          "Goodbye on the telephone",
+          "Goodbye on the phone",
+          "Talk to you later"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "Goodbye! (on the telephone)",
+        "answers": [
+          "Auf Wiederhören!",
+          "Auf Wiederhören"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.final-devoicing",
+    "type": "sound",
+    "level": "A1",
+    "rank": 50,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letter: b, d, or g.",
+        "prompt": "Aben_ (evening; the last sound is a t)",
+        "answers": [
+          "d",
+          "Abend"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.ig-ending",
+    "type": "sound",
+    "level": "A1",
+    "rank": 60,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letter.",
+        "prompt": "zwanzi_ (twenty; it ends in the ich-sound)",
+        "answers": [
+          "g",
+          "zwanzig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.sound.unstressed-prefix",
+    "type": "sound",
+    "level": "A1",
+    "rank": 70,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "production": {
+        "instruction": "Is the first syllable stressed? Answer yes or no.",
+        "prompt": "verstehen",
+        "answers": [
+          "no",
+          "No",
+          "nein",
+          "Nein"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.script.letter-names",
+    "type": "script",
+    "level": "A1",
+    "rank": 40,
+    "section": "devoicing-and-stress",
+    "cards": {
+      "production": {
+        "instruction": "Write the word that is spelled out.",
+        "prompt": "en, a, em, e",
+        "answers": [
+          "Name"
+        ]
+      }
+    }
   }
 ]

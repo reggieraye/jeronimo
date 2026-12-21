@@ -1045,6 +1045,7 @@ button.rail-item:hover {
   border-spacing: 0;
   text-align: left;
   margin-top: var(--space-line);
+  max-width: 100%;
 }
 .paradigm th {
   padding: var(--space-label) var(--space-column) var(--space-label) 0;
@@ -1055,9 +1056,11 @@ button.rail-item:hover {
 .paradigm th[scope='row'] {
   padding: var(--space-label) var(--space-column) var(--space-label) 0;
   border-bottom: 1px solid var(--rule);
-  white-space: nowrap;
+  vertical-align: baseline;
 }
+/* A cell wraps only when the table would be wider than the column. */
 .paradigm th[scope='row'] {
+  white-space: nowrap;
   font-weight: 400;
   color: var(--muted);
 }

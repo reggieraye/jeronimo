@@ -1,0 +1,1349 @@
+{
+  "id": "vowels-and-umlauts",
+  "title": "The Vowels and the Umlauts",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: The Stages of Life",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "friedrich-stages-of-life"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Sounds: long and short vowels, and the umlauts",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "Long and short vowels",
+              "body": [
+                "German has five vowel letters, *a*, *e*, *i*, *o*, and *u*. Each can be long or short, and the difference can change the meaning of a word. *Staat* means \"state\", and *Stadt* means \"city\".",
+                "A long vowel is held longer than a short one, and it stays the same from start to finish. The English vowels of _say_ and _go_ end with a glide toward another sound. A German long *e* or *o* has no glide. It sounds as if you stopped the English vowel halfway.",
+                "A short vowel is quick and a little more open. Short *e*, *i*, and *u* are close to the vowels of English _bet_, _bit_, and _put_."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Long",
+                  "Short"
+                ],
+                "rows": [
+                  {
+                    "label": "a",
+                    "cells": [
+                      "*Staat* (state), like the a of father",
+                      "*Stadt* (city), the same sound said quickly"
+                    ]
+                  },
+                  {
+                    "label": "e",
+                    "cells": [
+                      "*Beet* (flower bed), like the a of say with no glide",
+                      "*Bett* (bed), like the e of bet"
+                    ]
+                  },
+                  {
+                    "label": "i",
+                    "cells": [
+                      "*Miete* (rent), like the ee of see",
+                      "*Mitte* (middle), like the i of bit"
+                    ]
+                  },
+                  {
+                    "label": "o",
+                    "cells": [
+                      "*Ofen* (oven), like the o of go with no glide",
+                      "*offen* (open), close to the o of British English hot"
+                    ]
+                  },
+                  {
+                    "label": "u",
+                    "cells": [
+                      "*Mus* (fruit purée), like the oo of food",
+                      "*muss* (must), like the u of put"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "How the spelling shows the length",
+              "body": [
+                "The spelling usually tells you whether a vowel is long. A vowel is long when it is doubled, as in *Staat*, *Beet*, and *Boot*. It is also long when an *h* follows it, as in *zehn* and *Sohn*. That *h* is not pronounced, and only shows the length. The letters *ie* stand for a long *i*, as in *vier* and *sieben*.",
+                "A vowel is short when a doubled consonant follows it, as in *Bett*, *Mitte*, *offen*, and *null*. The letters *ck* and *tz* count as doubled. A vowel is usually short before two or more consonants as well, as in *Stadt*, *acht*, and *elf*.",
+                "A vowel before a single consonant is usually long, as in *Tag*, *gut*, and *Ofen*. Some short, common words are exceptions, such as *in*, *mit*, and *das*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Spelling",
+                  "Examples"
+                ],
+                "rows": [
+                  {
+                    "label": "Long",
+                    "cells": [
+                      "a doubled vowel",
+                      "*Staat*, *Beet*, *Boot* (boat)"
+                    ]
+                  },
+                  {
+                    "label": "Long",
+                    "cells": [
+                      "a vowel and h",
+                      "*zehn* (ten), *Sohn* (son)"
+                    ]
+                  },
+                  {
+                    "label": "Long",
+                    "cells": [
+                      "ie",
+                      "*vier* (four), *sieben* (seven)"
+                    ]
+                  },
+                  {
+                    "label": "Short",
+                    "cells": [
+                      "a doubled consonant after the vowel",
+                      "*Bett*, *offen*, *null* (zero)"
+                    ]
+                  },
+                  {
+                    "label": "Short",
+                    "cells": [
+                      "two consonants after the vowel",
+                      "*Stadt*, *acht* (eight), *elf* (eleven)"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "sounds",
+              "instruction": "Listen, and choose the word you hear.",
+              "pairs": [
+                {
+                  "options": [
+                    "Staat",
+                    "Stadt"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Beet",
+                    "Bett"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Miete",
+                    "Mitte"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Ofen",
+                    "offen"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "ihn",
+                    "in"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "den",
+                    "denn"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "bieten",
+                    "bitten"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Mus",
+                    "muss"
+                  ],
+                  "says": 0
+                }
+              ]
+            },
+            {
+              "type": "say",
+              "instruction": "Listen to each word, and say it after the recording.",
+              "words": [
+                {
+                  "word": "Tag",
+                  "gloss": "day"
+                },
+                {
+                  "word": "acht",
+                  "gloss": "eight"
+                },
+                {
+                  "word": "zehn",
+                  "gloss": "ten"
+                },
+                {
+                  "word": "elf",
+                  "gloss": "eleven"
+                },
+                {
+                  "word": "vier",
+                  "gloss": "four"
+                },
+                {
+                  "word": "null",
+                  "gloss": "zero"
+                },
+                {
+                  "word": "Boot",
+                  "gloss": "boat"
+                },
+                {
+                  "word": "gut",
+                  "gloss": "good"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The umlauts ä, ö, and ü",
+              "body": [
+                "The two dots over *ä*, *ö*, and *ü* are called the umlaut. Each of these letters is a vowel of its own. Each can be long or short, and the spelling shows which by the same rules as for the other vowels.",
+                "*ä* sounds like a German *e*. Long *ä* is like the e of English _bed_, held long, as in *später*. Short *ä* is the same sound as a short *e*, as in *Männer*.",
+                "English has no sound like *ö* or *ü*, but both are easy to make. For a long *ü*, say the ee of English _see_ and hold it. Keep your tongue where it is, and round your lips as if to say oo. That is the vowel of *Übung*. For a long *ö*, say the a of English _say_ with no glide, and round your lips in the same way. That is the vowel of *schön*.",
+                "Short *ü* and short *ö* are made in the same way from short vowels. Round your lips on the i of *bit* for the *ü* of *fünf*. Round them on the e of *bet* for the *ö* of *zwölf* and *Köln*.",
+                "When a keyboard has no umlauts, Germans write *ae*, *oe*, and *ue*, so that *München* becomes *Muenchen*. The umlaut is never simply left off, because *Mutter* (mother) and *Mütter* (mothers) are different words.",
+                "In the standard of Germany, a long *ä* is a little more open than a long *e*. In Austria, and in the speech of many Germans, the two are the same, so that *Sägen* (saws) and *Segen* (blessing) sound alike. In Switzerland *ß* is written *ss*, as in *heisst* for *heißt*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Long",
+                  "Short"
+                ],
+                "rows": [
+                  {
+                    "label": "ä",
+                    "cells": [
+                      "*später* (later)",
+                      "*Männer* (men)"
+                    ]
+                  },
+                  {
+                    "label": "ö",
+                    "cells": [
+                      "*schön* (beautiful)",
+                      "*zwölf* (twelve), *Köln* (Cologne)"
+                    ]
+                  },
+                  {
+                    "label": "ü",
+                    "cells": [
+                      "*Übung* (practice)",
+                      "*fünf* (five), *München* (Munich)"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "sounds",
+              "instruction": "Listen, and choose the word you hear.",
+              "pairs": [
+                {
+                  "options": [
+                    "Mutter",
+                    "Mütter"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Bruder",
+                    "Brüder"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "schon",
+                    "schön"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Ofen",
+                    "Öfen"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Tier",
+                    "Tür"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "kennen",
+                    "können"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "lesen",
+                    "lösen"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Kiste",
+                    "Küste"
+                  ],
+                  "says": 1
+                }
+              ]
+            },
+            {
+              "type": "say",
+              "instruction": "Listen to each word, and say it after the recording.",
+              "words": [
+                {
+                  "word": "fünf",
+                  "gloss": "five"
+                },
+                {
+                  "word": "zwölf",
+                  "gloss": "twelve"
+                },
+                {
+                  "word": "Köln",
+                  "gloss": "Cologne"
+                },
+                {
+                  "word": "München",
+                  "gloss": "Munich"
+                },
+                {
+                  "word": "später",
+                  "gloss": "later"
+                },
+                {
+                  "word": "Übung",
+                  "gloss": "practice"
+                },
+                {
+                  "word": "schön",
+                  "gloss": "beautiful"
+                },
+                {
+                  "word": "Tschüss",
+                  "gloss": "bye"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "ei and ie",
+              "body": [
+                "*ei* sounds like the English word _eye_, as in *drei*, *zwei*, and *Leipzig*. The spelling *ai*, as in *Mai* (May), has the same sound.",
+                "*ie* is a long *i*, like the ee of English _see_, as in *vier*, *sieben*, and *Wien*.",
+                "The two are easy to mix up in reading. Say the English name of the second letter. In *ei* the second letter is i, whose name sounds like eye. In *ie* it is e, whose name sounds like ee."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Sounds like",
+                  "Examples"
+                ],
+                "rows": [
+                  {
+                    "label": "ei",
+                    "cells": [
+                      "eye",
+                      "*drei* (three), *heißen* (to be called), *Leipzig*"
+                    ]
+                  },
+                  {
+                    "label": "ie",
+                    "cells": [
+                      "the ee of see",
+                      "*vier* (four), *Wien* (Vienna), *Wiedersehen*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "au, eu, and äu",
+              "body": [
+                "*au* sounds like the ow of English _how_, as in *auch*, *aus*, and *Auf Wiedersehen*.",
+                "*eu* and *äu* are one sound, close to the oy of English _boy_, as in *neun* and *Häuser*. The spelling *äu* is used when a related word has *au*. *Häuser* (houses) is the plural of *Haus* (house)."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Sounds like",
+                  "Examples"
+                ],
+                "rows": [
+                  {
+                    "label": "au",
+                    "cells": [
+                      "the ow of how",
+                      "*auch* (also), *aus* (from), *Frau* (woman)"
+                    ]
+                  },
+                  {
+                    "label": "eu",
+                    "cells": [
+                      "the oy of boy",
+                      "*neun* (nine), *heute* (today), *Deutschland* (Germany)"
+                    ]
+                  },
+                  {
+                    "label": "äu",
+                    "cells": [
+                      "the oy of boy",
+                      "*Häuser* (houses), *Bäume* (trees)"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "sounds",
+              "instruction": "Listen, and choose the word you hear.",
+              "pairs": [
+                {
+                  "options": [
+                    "Wien",
+                    "Wein"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Lied",
+                    "Leid"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Riese",
+                    "Reise"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Biene",
+                    "Beine"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "auch",
+                    "euch"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Rauch",
+                    "reich"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Maus",
+                    "Mais"
+                  ],
+                  "says": 1
+                }
+              ]
+            },
+            {
+              "type": "say",
+              "instruction": "Listen to each word, and say it after the recording.",
+              "words": [
+                {
+                  "word": "drei",
+                  "gloss": "three"
+                },
+                {
+                  "word": "zwei",
+                  "gloss": "two"
+                },
+                {
+                  "word": "vier",
+                  "gloss": "four"
+                },
+                {
+                  "word": "sieben",
+                  "gloss": "seven"
+                },
+                {
+                  "word": "neun",
+                  "gloss": "nine"
+                },
+                {
+                  "word": "auch",
+                  "gloss": "also"
+                },
+                {
+                  "word": "Leipzig",
+                  "gloss": "Leipzig"
+                },
+                {
+                  "word": "Auf Wiedersehen",
+                  "gloss": "goodbye"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": "Fill in the missing letters, and write the whole word. A gap may stand for one letter or for two.",
+              "prompts": [
+                {
+                  "prompt": "Sta_t (city)",
+                  "answers": [
+                    "Stadt"
+                  ]
+                },
+                {
+                  "prompt": "Sta_t (state)",
+                  "answers": [
+                    "Staat"
+                  ]
+                },
+                {
+                  "prompt": "z_n (ten)",
+                  "answers": [
+                    "zehn"
+                  ]
+                },
+                {
+                  "prompt": "o_en (open)",
+                  "answers": [
+                    "offen"
+                  ]
+                },
+                {
+                  "prompt": "M_nchen (Munich)",
+                  "answers": [
+                    "München"
+                  ]
+                },
+                {
+                  "prompt": "K_ln (Cologne)",
+                  "answers": [
+                    "Köln"
+                  ]
+                },
+                {
+                  "prompt": "W_n (Vienna)",
+                  "answers": [
+                    "Wien"
+                  ]
+                },
+                {
+                  "prompt": "L_pzig",
+                  "answers": [
+                    "Leipzig"
+                  ]
+                },
+                {
+                  "prompt": "n_n (nine)",
+                  "answers": [
+                    "neun"
+                  ]
+                },
+                {
+                  "prompt": "H_ser (houses)",
+                  "answers": [
+                    "Häuser"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: greetings, names, and the numbers 0 to 12",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "Greetings and leave-takings",
+              "entries": [
+                {
+                  "headword": "Hallo!",
+                  "gloss": "hello, hi",
+                  "example": "Hallo, Paul!",
+                  "exampleGloss": "Hi, Paul!"
+                },
+                {
+                  "headword": "Guten Morgen!",
+                  "gloss": "good morning",
+                  "example": "Guten Morgen, Anna!",
+                  "exampleGloss": "Good morning, Anna!"
+                },
+                {
+                  "headword": "Guten Tag!",
+                  "gloss": "hello, good day (polite, said during the day)",
+                  "example": "Guten Tag! Ich heiße Lea.",
+                  "exampleGloss": "Hello! My name is Lea."
+                },
+                {
+                  "headword": "Tschüss!",
+                  "gloss": "bye (among friends)",
+                  "example": "Tschüss, Lea!",
+                  "exampleGloss": "Bye, Lea!"
+                },
+                {
+                  "headword": "Auf Wiedersehen!",
+                  "gloss": "goodbye (polite)",
+                  "example": "Auf Wiedersehen, Anna!",
+                  "exampleGloss": "Goodbye, Anna!"
+                },
+                {
+                  "headword": "Bis später!",
+                  "gloss": "see you later",
+                  "example": "Tschüss! Bis später!",
+                  "exampleGloss": "Bye! See you later!"
+                },
+                {
+                  "headword": "Ich bin gleich da.",
+                  "gloss": "I will be there in a minute.",
+                  "example": "Bin gleich da. Bis später!",
+                  "exampleGloss": "Be there in a minute. See you later! (In a text message, ich is often left out.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "Your name and where you are from",
+              "entries": [
+                {
+                  "headword": "Ich heiße ...",
+                  "gloss": "my name is ...",
+                  "example": "Ich heiße Lea.",
+                  "exampleGloss": "My name is Lea."
+                },
+                {
+                  "headword": "Wie heißt du?",
+                  "gloss": "What's your name?",
+                  "example": "Hallo! Wie heißt du?",
+                  "exampleGloss": "Hi! What's your name?"
+                },
+                {
+                  "headword": "Ich komme aus ...",
+                  "gloss": "I'm from ...",
+                  "example": "Ich komme aus Köln.",
+                  "exampleGloss": "I'm from Cologne."
+                },
+                {
+                  "headword": "Woher kommst du?",
+                  "gloss": "Where are you from?",
+                  "example": "Woher kommst du, Paul?",
+                  "exampleGloss": "Where are you from, Paul?"
+                },
+                {
+                  "headword": "Und du?",
+                  "gloss": "And you?",
+                  "example": "Ich komme aus Wien. Und du?",
+                  "exampleGloss": "I'm from Vienna. And you?"
+                },
+                {
+                  "headword": "ja",
+                  "gloss": "yes",
+                  "example": "Ja, ich komme aus Leipzig.",
+                  "exampleGloss": "Yes, I'm from Leipzig."
+                },
+                {
+                  "headword": "nein",
+                  "gloss": "no",
+                  "example": "Nein, ich komme aus Wien.",
+                  "exampleGloss": "No, I'm from Vienna."
+                },
+                {
+                  "headword": "auch",
+                  "gloss": "also, too",
+                  "example": "Ich komme auch aus Köln.",
+                  "exampleGloss": "I'm from Cologne too."
+                },
+                {
+                  "headword": "die Stadt, die Städte",
+                  "gloss": "city, town",
+                  "example": "Wien ist eine Stadt.",
+                  "exampleGloss": "Vienna is a city."
+                },
+                {
+                  "headword": "der Zug, die Züge",
+                  "gloss": "train",
+                  "example": "Der Zug kommt aus Wien.",
+                  "exampleGloss": "The train is coming from Vienna."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "The numbers 0 to 6",
+              "entries": [
+                {
+                  "headword": "null",
+                  "gloss": "zero",
+                  "example": "Zwei minus zwei ist null.",
+                  "exampleGloss": "Two minus two is zero."
+                },
+                {
+                  "headword": "eins",
+                  "gloss": "one",
+                  "example": "Eins und eins ist zwei.",
+                  "exampleGloss": "One and one is two."
+                },
+                {
+                  "headword": "zwei",
+                  "gloss": "two (on the telephone also zwo)",
+                  "example": "Zwei und zwei ist vier.",
+                  "exampleGloss": "Two and two is four."
+                },
+                {
+                  "headword": "drei",
+                  "gloss": "three",
+                  "example": "Drei und drei ist sechs.",
+                  "exampleGloss": "Three and three is six."
+                },
+                {
+                  "headword": "vier",
+                  "gloss": "four",
+                  "example": "Vier und vier ist acht.",
+                  "exampleGloss": "Four and four is eight."
+                },
+                {
+                  "headword": "fünf",
+                  "gloss": "five",
+                  "example": "Fünf und fünf ist zehn.",
+                  "exampleGloss": "Five and five is ten."
+                },
+                {
+                  "headword": "sechs",
+                  "gloss": "six",
+                  "example": "Sechs und sechs ist zwölf.",
+                  "exampleGloss": "Six and six is twelve."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "The numbers 7 to 12",
+              "entries": [
+                {
+                  "headword": "sieben",
+                  "gloss": "seven",
+                  "example": "Sieben und eins ist acht.",
+                  "exampleGloss": "Seven and one is eight."
+                },
+                {
+                  "headword": "acht",
+                  "gloss": "eight",
+                  "example": "Acht und drei ist elf.",
+                  "exampleGloss": "Eight and three is eleven."
+                },
+                {
+                  "headword": "neun",
+                  "gloss": "nine",
+                  "example": "Neun und eins ist zehn.",
+                  "exampleGloss": "Nine and one is ten."
+                },
+                {
+                  "headword": "zehn",
+                  "gloss": "ten",
+                  "example": "Zehn und zwei ist zwölf.",
+                  "exampleGloss": "Ten and two is twelve."
+                },
+                {
+                  "headword": "elf",
+                  "gloss": "eleven",
+                  "example": "Elf und eins ist zwölf.",
+                  "exampleGloss": "Eleven and one is twelve."
+                },
+                {
+                  "headword": "zwölf",
+                  "gloss": "twelve",
+                  "example": "Es ist zwölf Uhr.",
+                  "exampleGloss": "It is twelve o'clock."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: On the Train to Munich",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "Im Zug nach München",
+              "paragraphs": [
+                "Ein Zug nach München. Paul und Lea sind im Zug.",
+                "Paul: Guten Tag! Ist hier frei?\nLea: Ja. Hallo!\nPaul: Ich heiße Paul. Und du? Wie heißt du?\nLea: Ich heiße Lea. Woher kommst du, Paul?\nPaul: Ich komme aus Wien. Und du?\nLea: Ich komme aus Köln.\nPaul: Aus Köln? Mein Vater kommt auch aus Köln!",
+                "Es ist zwölf Uhr. Lea hat eine Nachricht von Mia.\nMia: Hallo, Lea! Wo bist du?\nLea: Bin gleich da. Bis später!",
+                "Der Zug ist in München.\nLea: Tschüss, Paul!\nPaul: Auf Wiedersehen, Lea!"
+              ],
+              "translation": "A train to Munich. Paul and Lea are on the train.\nPaul: Hello! Is this seat free?\nLea: Yes. Hi!\nPaul: My name is Paul. And you? What's your name?\nLea: My name is Lea. Where are you from, Paul?\nPaul: I'm from Vienna. And you?\nLea: I'm from Cologne.\nPaul: From Cologne? My father is from Cologne too!\nIt is twelve o'clock. Lea has a message from Mia.\nMia: Hi, Lea! Where are you?\nLea: Be there in a minute. See you later!\nThe train is in Munich.\nLea: Bye, Paul!\nPaul: Goodbye, Lea!",
+              "source": "Written for this course. Paul, Lea, and Mia are invented."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Übung macht den Meister.",
+              "paragraphs": [],
+              "translation": "Practice makes the master. In English, practice makes perfect.",
+              "source": "German proverb, found in this form in Die Gartenlaube (1889), where it is spelled Uebung"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Answer in English.",
+              "prompts": [
+                {
+                  "prompt": "Where is Paul from?",
+                  "answers": [
+                    "Vienna",
+                    "From Vienna.",
+                    "He is from Vienna.",
+                    "He's from Vienna.",
+                    "He comes from Vienna.",
+                    "Paul is from Vienna.",
+                    "Wien"
+                  ]
+                },
+                {
+                  "prompt": "Who in Paul's family is from Cologne, like Lea?",
+                  "answers": [
+                    "His father",
+                    "Paul's father",
+                    "His father is from Cologne.",
+                    "Paul's father is from Cologne.",
+                    "His dad",
+                    "Paul's dad",
+                    "His father comes from Cologne."
+                  ]
+                },
+                {
+                  "prompt": "What does Lea write to Mia?",
+                  "answers": [
+                    "Be there in a minute. See you later!",
+                    "I'll be there in a minute. See you later!",
+                    "I'll be right there. See you later!",
+                    "Be right there. See you later!",
+                    "That she'll be there in a minute, and she'll see her later.",
+                    "That she will be there in a minute and will see her later.",
+                    "She writes that she'll be right there and see her later."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Städte in Deutschland, in Österreich und in der Schweiz",
+              "instruction": "Listen to the text once without reading it. Then write down the five names of cities that are read to you.",
+              "text": [
+                "Hallo und guten Tag! Hier sind sechs Städte.",
+                "München ist die Hauptstadt von Bayern. Köln und Düsseldorf liegen am Rhein. Leipzig ist in Sachsen. Wien ist die Hauptstadt von Österreich. Und Zürich ist in der Schweiz.",
+                "Und du? Woher kommst du? Aus München, aus Köln oder aus Wien?"
+              ],
+              "dictation": [
+                "München",
+                "Köln",
+                "Düsseldorf",
+                "Leipzig",
+                "Wien"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: meeting Anna on a train",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Anna",
+              "scenario": "Greet Anna on the train. Tell her your name and where you are from, and ask her the same.",
+              "brief": "You are Anna, a passenger on a train from Cologne to Munich. The learner has just taken the seat beside yours, and you use du with each other. The learner is an absolute beginner in the first week of German. Speak very slowly, in sentences of three to six words. Use only greetings and leave-takings (Hallo, Guten Tag, Tschüss, Auf Wiedersehen, Bis später), Ich heiße, Wie heißt du?, Ich komme aus, Woher kommst du?, Und du?, ja, nein, und, auch, the numbers from 0 to 12, and the names of cities. When the learner does not understand, repeat what you said more slowly, or say it again in other words from this list. Never switch to English. Begin with Hallo or Guten Tag, and wait. Ask the learner's name, then where they are from, and answer the same questions about yourself when asked: you are from Leipzig. When the learner names a city, repeat it as a question, such as \"Aus Boston? Ja?\", and say whether you come from there too. At the end the train reaches Munich, and you say goodbye with Tschüss and Bis später.",
+              "items": [
+                "de.chunk.hallo",
+                "de.chunk.guten-tag",
+                "de.chunk.tschuess",
+                "de.chunk.auf-wiedersehen",
+                "de.chunk.bis-spaeter",
+                "de.chunk.ich-heisse",
+                "de.chunk.wie-heisst-du",
+                "de.chunk.ich-komme-aus",
+                "de.chunk.woher-kommst-du",
+                "de.chunk.und-du",
+                "de.word.ja",
+                "de.word.nein",
+                "de.word.auch",
+                "de.noun.zug"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": "Introduce yourself again, as you did to Anna. Greet her, say your name and where you are from, count to twelve, and say goodbye. Say everything you can in two minutes. Then say it again in one minute.",
+              "minutes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: vowels, umlauts, and greetings",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": "Write each word with its umlaut.",
+              "prompts": [
+                {
+                  "prompt": "Muenchen",
+                  "answers": [
+                    "München"
+                  ],
+                  "items": [
+                    "de.sound.umlauts"
+                  ]
+                },
+                {
+                  "prompt": "Koeln",
+                  "answers": [
+                    "Köln"
+                  ],
+                  "items": [
+                    "de.sound.umlauts"
+                  ]
+                },
+                {
+                  "prompt": "Duesseldorf",
+                  "answers": [
+                    "Düsseldorf"
+                  ],
+                  "items": [
+                    "de.sound.umlauts"
+                  ]
+                },
+                {
+                  "prompt": "Tschuess",
+                  "answers": [
+                    "Tschüss"
+                  ],
+                  "items": [
+                    "de.sound.umlauts",
+                    "de.chunk.tschuess"
+                  ]
+                },
+                {
+                  "prompt": "zwoelf",
+                  "answers": [
+                    "zwölf"
+                  ],
+                  "items": [
+                    "de.sound.umlauts",
+                    "de.word.zwoelf"
+                  ]
+                },
+                {
+                  "prompt": "fuenf",
+                  "answers": [
+                    "fünf"
+                  ],
+                  "items": [
+                    "de.sound.umlauts",
+                    "de.word.fuenf"
+                  ]
+                },
+                {
+                  "prompt": "spaeter",
+                  "answers": [
+                    "später"
+                  ],
+                  "items": [
+                    "de.sound.umlauts",
+                    "de.chunk.bis-spaeter"
+                  ]
+                },
+                {
+                  "prompt": "Zuege",
+                  "answers": [
+                    "Züge"
+                  ],
+                  "items": [
+                    "de.sound.umlauts",
+                    "de.noun.zug"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": "Fill in ei, ie, eu, or au, and write the whole word.",
+              "prompts": [
+                {
+                  "prompt": "dr_ (three)",
+                  "answers": [
+                    "drei"
+                  ],
+                  "items": [
+                    "de.sound.ei-ie",
+                    "de.word.drei"
+                  ]
+                },
+                {
+                  "prompt": "v_r (four)",
+                  "answers": [
+                    "vier"
+                  ],
+                  "items": [
+                    "de.sound.ei-ie",
+                    "de.word.vier"
+                  ]
+                },
+                {
+                  "prompt": "s_ben (seven)",
+                  "answers": [
+                    "sieben"
+                  ],
+                  "items": [
+                    "de.sound.ei-ie",
+                    "de.word.sieben"
+                  ]
+                },
+                {
+                  "prompt": "zw_ (two)",
+                  "answers": [
+                    "zwei"
+                  ],
+                  "items": [
+                    "de.sound.ei-ie",
+                    "de.word.zwei"
+                  ]
+                },
+                {
+                  "prompt": "n_n (nine)",
+                  "answers": [
+                    "neun"
+                  ],
+                  "items": [
+                    "de.sound.eu-aeu",
+                    "de.word.neun"
+                  ]
+                },
+                {
+                  "prompt": "_ch (also)",
+                  "answers": [
+                    "auch"
+                  ],
+                  "items": [
+                    "de.word.auch"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into German.",
+              "prompts": [
+                {
+                  "prompt": "Hello! (polite, during the day)",
+                  "answers": [
+                    "Guten Tag!"
+                  ],
+                  "items": [
+                    "de.chunk.guten-tag"
+                  ]
+                },
+                {
+                  "prompt": "What's your name?",
+                  "answers": [
+                    "Wie heißt du?",
+                    "Wie heisst du?"
+                  ],
+                  "items": [
+                    "de.chunk.wie-heisst-du"
+                  ]
+                },
+                {
+                  "prompt": "My name is Lea.",
+                  "answers": [
+                    "Ich heiße Lea.",
+                    "Ich heisse Lea."
+                  ],
+                  "items": [
+                    "de.chunk.ich-heisse"
+                  ]
+                },
+                {
+                  "prompt": "Where are you from?",
+                  "answers": [
+                    "Woher kommst du?"
+                  ],
+                  "items": [
+                    "de.chunk.woher-kommst-du"
+                  ]
+                },
+                {
+                  "prompt": "I'm from Vienna. And you?",
+                  "answers": [
+                    "Ich komme aus Wien. Und du?"
+                  ],
+                  "items": [
+                    "de.chunk.ich-komme-aus",
+                    "de.chunk.und-du"
+                  ]
+                },
+                {
+                  "prompt": "Me too.",
+                  "answers": [
+                    "Ich auch."
+                  ],
+                  "items": [
+                    "de.word.auch"
+                  ]
+                },
+                {
+                  "prompt": "Bye! See you later!",
+                  "answers": [
+                    "Tschüss! Bis später!",
+                    "Tschüs! Bis später!",
+                    "Tschüss, bis später!",
+                    "Tschüs, bis später!"
+                  ],
+                  "items": [
+                    "de.chunk.tschuess",
+                    "de.chunk.bis-spaeter"
+                  ]
+                },
+                {
+                  "prompt": "nine, ten, eleven, twelve",
+                  "answers": [
+                    "neun, zehn, elf, zwölf",
+                    "Neun, zehn, elf, zwölf"
+                  ],
+                  "items": [
+                    "de.word.neun",
+                    "de.word.zehn",
+                    "de.word.elf",
+                    "de.word.zwoelf"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Ich komme aus Köln.",
+                  "target": true,
+                  "answers": [
+                    "I'm from Cologne.",
+                    "I am from Cologne.",
+                    "I come from Cologne.",
+                    "I'm from Köln.",
+                    "I am from Köln.",
+                    "I come from Köln."
+                  ],
+                  "items": [
+                    "de.chunk.ich-komme-aus"
+                  ]
+                },
+                {
+                  "prompt": "Nein, ich komme aus Leipzig.",
+                  "target": true,
+                  "answers": [
+                    "No, I'm from Leipzig.",
+                    "No, I am from Leipzig.",
+                    "No, I come from Leipzig."
+                  ],
+                  "items": [
+                    "de.word.nein",
+                    "de.chunk.ich-komme-aus"
+                  ]
+                },
+                {
+                  "prompt": "Bin gleich da. Bis später!",
+                  "target": true,
+                  "answers": [
+                    "Be there in a minute. See you later!",
+                    "I'll be there in a minute. See you later!",
+                    "I'll be right there. See you later!",
+                    "Be right there. See you later!",
+                    "I will be right there. See you later!",
+                    "I will be there in a minute. See you later!",
+                    "I'm almost there. See you later!"
+                  ],
+                  "items": [
+                    "de.chunk.gleich-da",
+                    "de.chunk.bis-spaeter"
+                  ]
+                },
+                {
+                  "prompt": "Auf Wiedersehen, Anna!",
+                  "target": true,
+                  "answers": [
+                    "Goodbye, Anna!",
+                    "Good-bye, Anna!",
+                    "Bye, Anna!"
+                  ],
+                  "items": [
+                    "de.chunk.auf-wiedersehen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": "Write three or four sentences in German to someone you meet on a train. Greet them, give your name and where you are from, ask where they are from, and say goodbye.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

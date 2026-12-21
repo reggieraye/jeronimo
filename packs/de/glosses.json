@@ -1,69 +1,874 @@
 {
-  "tisch": { "gloss": "table", "lemma": "Tisch" },
-  "tische": { "gloss": "tables", "lemma": "Tisch" },
-  "stuhl": { "gloss": "chair", "lemma": "Stuhl" },
-  "stühle": { "gloss": "chairs", "lemma": "Stuhl" },
-  "schrank": { "gloss": "cupboard, wardrobe", "lemma": "Schrank" },
-  "schränke": { "gloss": "cupboards, wardrobes", "lemma": "Schrank" },
-  "teppich": { "gloss": "carpet, rug", "lemma": "Teppich" },
-  "teppiche": { "gloss": "carpets, rugs", "lemma": "Teppich" },
-  "lampe": { "gloss": "lamp", "lemma": "Lampe" },
-  "lampen": { "gloss": "lamps", "lemma": "Lampe" },
-  "tür": { "gloss": "door", "lemma": "Tür" },
-  "türen": { "gloss": "doors", "lemma": "Tür" },
-  "uhr": { "gloss": "clock, watch", "lemma": "Uhr" },
-  "uhren": { "gloss": "clocks, watches", "lemma": "Uhr" },
-  "wand": { "gloss": "wall", "lemma": "Wand" },
-  "wände": { "gloss": "walls", "lemma": "Wand" },
-  "buch": { "gloss": "book", "lemma": "Buch" },
-  "bücher": { "gloss": "books", "lemma": "Buch" },
-  "fenster": { "gloss": "window, windows", "lemma": "Fenster" },
-  "bett": { "gloss": "bed", "lemma": "Bett" },
-  "betten": { "gloss": "beds", "lemma": "Bett" },
-  "bild": { "gloss": "picture", "lemma": "Bild" },
-  "bilder": { "gloss": "pictures", "lemma": "Bild" },
-  "sofa": { "gloss": "sofa", "lemma": "Sofa" },
-  "sofas": { "gloss": "sofas", "lemma": "Sofa" },
-  "haus": { "gloss": "house", "lemma": "Haus" },
-  "mutter": { "gloss": "mother", "lemma": "Mutter" },
-  "kinder": { "gloss": "children", "lemma": "Kind" },
-  "ziege": { "gloss": "goat", "lemma": "Ziege" },
-  "geißlein": { "gloss": "little kid, young goat", "lemma": "Geißlein" },
-  "wolf": { "gloss": "wolf", "lemma": "Wolf" },
-  "ist": { "gloss": "is", "lemma": "sein" },
-  "sind": { "gloss": "are", "lemma": "sein" },
-  "groß": { "gloss": "big", "lemma": "groß" },
-  "klein": { "gloss": "small", "lemma": "klein" },
-  "alt": { "gloss": "old", "lemma": "alt" },
-  "neu": { "gloss": "new", "lemma": "neu" },
-  "leer": { "gloss": "empty", "lemma": "leer" },
-  "rot": { "gloss": "red", "lemma": "rot" },
-  "offen": { "gloss": "open", "lemma": "offen" },
-  "weiß": { "gloss": "white", "lemma": "weiß" },
-  "dick": { "gloss": "thick", "lemma": "dick" },
-  "weich": { "gloss": "soft", "lemma": "weich" },
-  "schön": { "gloss": "beautiful", "lemma": "schön" },
-  "böse": { "gloss": "wicked", "lemma": "böse" },
-  "satt": { "gloss": "full, no longer hungry", "lemma": "satt" },
-  "müde": { "gloss": "tired", "lemma": "müde" },
-  "weg": { "gloss": "gone", "lemma": "weg" },
-  "klug": { "gloss": "clever", "lemma": "klug" },
-  "hier": { "gloss": "here", "lemma": "hier" },
-  "dort": { "gloss": "there", "lemma": "dort" },
-  "da": { "gloss": "there, present", "lemma": "da" },
-  "wo": { "gloss": "where", "lemma": "wo" },
-  "wer": { "gloss": "who", "lemma": "wer" },
-  "aber": { "gloss": "but", "lemma": "aber" },
-  "und": { "gloss": "and", "lemma": "und" },
-  "nicht": { "gloss": "not", "lemma": "nicht" },
-  "sieben": { "gloss": "seven", "lemma": "sieben" },
-  "sechs": { "gloss": "six", "lemma": "sechs" },
-  "jüngste": { "gloss": "youngest", "lemma": "jung" },
-  "an": { "gloss": "at", "lemma": "an" },
-  "eigener": { "gloss": "one's own", "lemma": "eigen" },
-  "herd": { "gloss": "hearth, stove", "lemma": "Herd" },
-  "goldes": { "gloss": "of gold", "lemma": "Gold" },
-  "wert": { "gloss": "worth", "lemma": "wert" },
-  "was": { "gloss": "what", "lemma": "was" },
-  "ja": { "gloss": "yes", "lemma": "ja" }
+  "tisch": {
+    "gloss": "table",
+    "lemma": "Tisch"
+  },
+  "tische": {
+    "gloss": "tables",
+    "lemma": "Tisch"
+  },
+  "stuhl": {
+    "gloss": "chair",
+    "lemma": "Stuhl"
+  },
+  "stühle": {
+    "gloss": "chairs",
+    "lemma": "Stuhl"
+  },
+  "schrank": {
+    "gloss": "cupboard, wardrobe",
+    "lemma": "Schrank"
+  },
+  "schränke": {
+    "gloss": "cupboards, wardrobes",
+    "lemma": "Schrank"
+  },
+  "teppich": {
+    "gloss": "carpet, rug",
+    "lemma": "Teppich"
+  },
+  "teppiche": {
+    "gloss": "carpets, rugs",
+    "lemma": "Teppich"
+  },
+  "lampe": {
+    "gloss": "lamp",
+    "lemma": "Lampe"
+  },
+  "lampen": {
+    "gloss": "lamps",
+    "lemma": "Lampe"
+  },
+  "tür": {
+    "gloss": "door",
+    "lemma": "Tür"
+  },
+  "türen": {
+    "gloss": "doors",
+    "lemma": "Tür"
+  },
+  "uhr": {
+    "gloss": "clock, watch; o'clock",
+    "lemma": "Uhr"
+  },
+  "uhren": {
+    "gloss": "clocks, watches",
+    "lemma": "Uhr"
+  },
+  "wand": {
+    "gloss": "wall",
+    "lemma": "Wand"
+  },
+  "wände": {
+    "gloss": "walls",
+    "lemma": "Wand"
+  },
+  "buch": {
+    "gloss": "book",
+    "lemma": "Buch"
+  },
+  "bücher": {
+    "gloss": "books",
+    "lemma": "Buch"
+  },
+  "fenster": {
+    "gloss": "window, windows",
+    "lemma": "Fenster"
+  },
+  "bett": {
+    "gloss": "bed",
+    "lemma": "Bett"
+  },
+  "betten": {
+    "gloss": "beds",
+    "lemma": "Bett"
+  },
+  "bild": {
+    "gloss": "picture",
+    "lemma": "Bild"
+  },
+  "bilder": {
+    "gloss": "pictures",
+    "lemma": "Bild"
+  },
+  "sofa": {
+    "gloss": "sofa",
+    "lemma": "Sofa"
+  },
+  "sofas": {
+    "gloss": "sofas",
+    "lemma": "Sofa"
+  },
+  "haus": {
+    "gloss": "house",
+    "lemma": "Haus"
+  },
+  "mutter": {
+    "gloss": "mother",
+    "lemma": "Mutter"
+  },
+  "kinder": {
+    "gloss": "children",
+    "lemma": "Kind"
+  },
+  "ziege": {
+    "gloss": "goat",
+    "lemma": "Ziege"
+  },
+  "geißlein": {
+    "gloss": "little kid, young goat",
+    "lemma": "Geißlein"
+  },
+  "wolf": {
+    "gloss": "wolf",
+    "lemma": "Wolf"
+  },
+  "ist": {
+    "gloss": "is",
+    "lemma": "sein"
+  },
+  "sind": {
+    "gloss": "are",
+    "lemma": "sein"
+  },
+  "groß": {
+    "gloss": "big",
+    "lemma": "groß"
+  },
+  "klein": {
+    "gloss": "small",
+    "lemma": "klein"
+  },
+  "alt": {
+    "gloss": "old",
+    "lemma": "alt"
+  },
+  "neu": {
+    "gloss": "new",
+    "lemma": "neu"
+  },
+  "leer": {
+    "gloss": "empty",
+    "lemma": "leer"
+  },
+  "rot": {
+    "gloss": "red",
+    "lemma": "rot"
+  },
+  "offen": {
+    "gloss": "open",
+    "lemma": "offen"
+  },
+  "weiß": {
+    "gloss": "white",
+    "lemma": "weiß"
+  },
+  "dick": {
+    "gloss": "thick",
+    "lemma": "dick"
+  },
+  "weich": {
+    "gloss": "soft",
+    "lemma": "weich"
+  },
+  "schön": {
+    "gloss": "beautiful",
+    "lemma": "schön"
+  },
+  "böse": {
+    "gloss": "wicked",
+    "lemma": "böse"
+  },
+  "satt": {
+    "gloss": "full, no longer hungry",
+    "lemma": "satt"
+  },
+  "müde": {
+    "gloss": "tired",
+    "lemma": "müde"
+  },
+  "weg": {
+    "gloss": "gone",
+    "lemma": "weg"
+  },
+  "klug": {
+    "gloss": "clever",
+    "lemma": "klug"
+  },
+  "hier": {
+    "gloss": "here",
+    "lemma": "hier"
+  },
+  "dort": {
+    "gloss": "there",
+    "lemma": "dort"
+  },
+  "da": {
+    "gloss": "there, present; there, here",
+    "lemma": "da"
+  },
+  "wo": {
+    "gloss": "where",
+    "lemma": "wo"
+  },
+  "wer": {
+    "gloss": "who",
+    "lemma": "wer"
+  },
+  "aber": {
+    "gloss": "but",
+    "lemma": "aber"
+  },
+  "und": {
+    "gloss": "and",
+    "lemma": "und"
+  },
+  "nicht": {
+    "gloss": "not",
+    "lemma": "nicht"
+  },
+  "sieben": {
+    "gloss": "seven",
+    "lemma": "sieben"
+  },
+  "sechs": {
+    "gloss": "six",
+    "lemma": "sechs"
+  },
+  "jüngste": {
+    "gloss": "youngest",
+    "lemma": "jung"
+  },
+  "an": {
+    "gloss": "at",
+    "lemma": "an"
+  },
+  "eigener": {
+    "gloss": "one's own",
+    "lemma": "eigen"
+  },
+  "herd": {
+    "gloss": "hearth, stove",
+    "lemma": "Herd"
+  },
+  "goldes": {
+    "gloss": "of gold",
+    "lemma": "Gold"
+  },
+  "wert": {
+    "gloss": "worth",
+    "lemma": "wert"
+  },
+  "was": {
+    "gloss": "what",
+    "lemma": "was"
+  },
+  "ja": {
+    "gloss": "yes",
+    "lemma": "ja"
+  },
+  "im": {
+    "gloss": "in the, on the",
+    "lemma": "in"
+  },
+  "zug": {
+    "gloss": "train",
+    "lemma": "Zug"
+  },
+  "nach": {
+    "gloss": "to (a city)",
+    "lemma": "nach"
+  },
+  "münchen": {
+    "gloss": "Munich",
+    "lemma": "München"
+  },
+  "paul": {
+    "gloss": "Paul (a name)",
+    "lemma": "Paul"
+  },
+  "lea": {
+    "gloss": "Lea (a name)",
+    "lemma": "Lea"
+  },
+  "mia": {
+    "gloss": "Mia (a name)",
+    "lemma": "Mia"
+  },
+  "ein": {
+    "gloss": "a",
+    "lemma": "ein"
+  },
+  "eine": {
+    "gloss": "a",
+    "lemma": "ein"
+  },
+  "guten": {
+    "gloss": "good",
+    "lemma": "gut"
+  },
+  "tag": {
+    "gloss": "day",
+    "lemma": "Tag"
+  },
+  "frei": {
+    "gloss": "free",
+    "lemma": "frei"
+  },
+  "hallo": {
+    "gloss": "hello, hi",
+    "lemma": "hallo"
+  },
+  "ich": {
+    "gloss": "I",
+    "lemma": "ich"
+  },
+  "heiße": {
+    "gloss": "am called",
+    "lemma": "heißen"
+  },
+  "du": {
+    "gloss": "you (to a friend)",
+    "lemma": "du"
+  },
+  "wie": {
+    "gloss": "how",
+    "lemma": "wie"
+  },
+  "heißt": {
+    "gloss": "are called",
+    "lemma": "heißen"
+  },
+  "woher": {
+    "gloss": "where from",
+    "lemma": "woher"
+  },
+  "kommst": {
+    "gloss": "come",
+    "lemma": "kommen"
+  },
+  "komme": {
+    "gloss": "come",
+    "lemma": "kommen"
+  },
+  "kommt": {
+    "gloss": "comes",
+    "lemma": "kommen"
+  },
+  "aus": {
+    "gloss": "from, out of",
+    "lemma": "aus"
+  },
+  "wien": {
+    "gloss": "Vienna",
+    "lemma": "Wien"
+  },
+  "köln": {
+    "gloss": "Cologne",
+    "lemma": "Köln"
+  },
+  "mein": {
+    "gloss": "my",
+    "lemma": "mein"
+  },
+  "vater": {
+    "gloss": "father",
+    "lemma": "Vater"
+  },
+  "auch": {
+    "gloss": "also, too",
+    "lemma": "auch"
+  },
+  "es": {
+    "gloss": "it",
+    "lemma": "es"
+  },
+  "zwölf": {
+    "gloss": "twelve",
+    "lemma": "zwölf"
+  },
+  "hat": {
+    "gloss": "has",
+    "lemma": "haben"
+  },
+  "nachricht": {
+    "gloss": "message",
+    "lemma": "Nachricht"
+  },
+  "von": {
+    "gloss": "from",
+    "lemma": "von"
+  },
+  "bist": {
+    "gloss": "are",
+    "lemma": "sein"
+  },
+  "bin": {
+    "gloss": "am",
+    "lemma": "sein"
+  },
+  "gleich": {
+    "gloss": "in a moment",
+    "lemma": "gleich"
+  },
+  "bis": {
+    "gloss": "until",
+    "lemma": "bis"
+  },
+  "später": {
+    "gloss": "later",
+    "lemma": "später"
+  },
+  "der": {
+    "gloss": "the",
+    "lemma": "der"
+  },
+  "in": {
+    "gloss": "in",
+    "lemma": "in"
+  },
+  "tschüss": {
+    "gloss": "bye",
+    "lemma": "tschüss"
+  },
+  "auf": {
+    "gloss": "on; in auf Wiedersehen, until",
+    "lemma": "auf"
+  },
+  "wiedersehen": {
+    "gloss": "seeing again",
+    "lemma": "Wiedersehen"
+  },
+  "übung": {
+    "gloss": "practice",
+    "lemma": "Übung"
+  },
+  "macht": {
+    "gloss": "makes",
+    "lemma": "machen"
+  },
+  "den": {
+    "gloss": "the",
+    "lemma": "der"
+  },
+  "meister": {
+    "gloss": "master",
+    "lemma": "Meister"
+  },
+  "das": {
+    "gloss": "the (neuter); that; the",
+    "lemma": "das"
+  },
+  "deutsche": {
+    "gloss": "German",
+    "lemma": "deutsch"
+  },
+  "brot": {
+    "gloss": "bread",
+    "lemma": "Brot"
+  },
+  "deutschland": {
+    "gloss": "Germany",
+    "lemma": "Deutschland"
+  },
+  "gibt": {
+    "gloss": "gives; es gibt means there is, there are",
+    "lemma": "geben"
+  },
+  "sehr": {
+    "gloss": "very",
+    "lemma": "sehr"
+  },
+  "viel": {
+    "gloss": "much, a lot of",
+    "lemma": "viel"
+  },
+  "helles": {
+    "gloss": "light, pale",
+    "lemma": "hell"
+  },
+  "dunkles": {
+    "gloss": "dark",
+    "lemma": "dunkel"
+  },
+  "große": {
+    "gloss": "big, large",
+    "lemma": "groß"
+  },
+  "brote": {
+    "gloss": "loaves of bread",
+    "lemma": "Brot"
+  },
+  "kleine": {
+    "gloss": "small, little",
+    "lemma": "klein"
+  },
+  "brötchen": {
+    "gloss": "rolls, bread rolls",
+    "lemma": "Brötchen"
+  },
+  "verband": {
+    "gloss": "association",
+    "lemma": "Verband"
+  },
+  "bäcker": {
+    "gloss": "bakers; baker",
+    "lemma": "Bäcker"
+  },
+  "register": {
+    "gloss": "register, official list",
+    "lemma": "Register"
+  },
+  "für": {
+    "gloss": "for",
+    "lemma": "für"
+  },
+  "stehen": {
+    "gloss": "stand; here, are listed",
+    "lemma": "stehen"
+  },
+  "mehr": {
+    "gloss": "more",
+    "lemma": "mehr"
+  },
+  "als": {
+    "gloss": "than",
+    "lemma": "als"
+  },
+  "sorten": {
+    "gloss": "kinds, varieties",
+    "lemma": "Sorte"
+  },
+  "seit": {
+    "gloss": "since",
+    "lemma": "seit"
+  },
+  "die": {
+    "gloss": "the (feminine, and all plurals)",
+    "lemma": "die"
+  },
+  "brotkultur": {
+    "gloss": "bread culture",
+    "lemma": "Brotkultur"
+  },
+  "kulturerbe": {
+    "gloss": "cultural heritage",
+    "lemma": "Kulturerbe"
+  },
+  "sie": {
+    "gloss": "it, she; here it means the bread culture; she, it; they",
+    "lemma": "sie"
+  },
+  "steht": {
+    "gloss": "stands; here, is listed; stands; here, is written",
+    "lemma": "stehen"
+  },
+  "einer": {
+    "gloss": "a, an (feminine, after auf)",
+    "lemma": "ein"
+  },
+  "liste": {
+    "gloss": "list",
+    "lemma": "Liste"
+  },
+  "deutschen": {
+    "gloss": "German",
+    "lemma": "deutsch"
+  },
+  "unesco-kommission": {
+    "gloss": "commission for UNESCO",
+    "lemma": "UNESCO-Kommission"
+  },
+  "beginnt": {
+    "gloss": "begins",
+    "lemma": "beginnen"
+  },
+  "oft": {
+    "gloss": "often",
+    "lemma": "oft"
+  },
+  "beim": {
+    "gloss": "at the; beim Bäcker means at the bakery",
+    "lemma": "bei"
+  },
+  "man": {
+    "gloss": "one, people, you; one, you, people",
+    "lemma": "man"
+  },
+  "kauft": {
+    "gloss": "buys",
+    "lemma": "kaufen"
+  },
+  "oder": {
+    "gloss": "or",
+    "lemma": "oder"
+  },
+  "brezel": {
+    "gloss": "pretzel",
+    "lemma": "Brezel"
+  },
+  "trinkt": {
+    "gloss": "drinks",
+    "lemma": "trinken"
+  },
+  "einen": {
+    "gloss": "a, an (masculine, as the object)",
+    "lemma": "ein"
+  },
+  "kaffee": {
+    "gloss": "coffee",
+    "lemma": "Kaffee"
+  },
+  "mit": {
+    "gloss": "with",
+    "lemma": "mit"
+  },
+  "milch": {
+    "gloss": "milk",
+    "lemma": "Milch"
+  },
+  "am": {
+    "gloss": "in the, on the; on the, at the",
+    "lemma": "an"
+  },
+  "nachmittag": {
+    "gloss": "afternoon",
+    "lemma": "Nachmittag"
+  },
+  "isst": {
+    "gloss": "eats",
+    "lemma": "essen"
+  },
+  "gern": {
+    "gloss": "gladly; isst gern means likes to eat",
+    "lemma": "gern"
+  },
+  "stück": {
+    "gloss": "piece",
+    "lemma": "Stück"
+  },
+  "kuchen": {
+    "gloss": "cake",
+    "lemma": "Kuchen"
+  },
+  "fischers": {
+    "gloss": "Fischer’s; of the fisherman, or of the Fischer family",
+    "lemma": "Fischer"
+  },
+  "fritz": {
+    "gloss": "Fritz, a boy’s name",
+    "lemma": "Fritz"
+  },
+  "fischt": {
+    "gloss": "fishes, catches fish",
+    "lemma": "fischen"
+  },
+  "frische": {
+    "gloss": "fresh",
+    "lemma": "frisch"
+  },
+  "fische": {
+    "gloss": "fish (plural)",
+    "lemma": "Fisch"
+  },
+  "a": {
+    "gloss": "the letter a",
+    "lemma": "A"
+  },
+  "b": {
+    "gloss": "the letter b",
+    "lemma": "B"
+  },
+  "d": {
+    "gloss": "the letter d",
+    "lemma": "D"
+  },
+  "i": {
+    "gloss": "the letter i",
+    "lemma": "I"
+  },
+  "l": {
+    "gloss": "the letter l",
+    "lemma": "L"
+  },
+  "n": {
+    "gloss": "the letter n",
+    "lemma": "N"
+  },
+  "t": {
+    "gloss": "the letter t",
+    "lemma": "T"
+  },
+  "aachen": {
+    "gloss": "Aachen, a city in the west of Germany",
+    "lemma": "Aachen"
+  },
+  "berlin": {
+    "gloss": "Berlin, the capital of Germany",
+    "lemma": "Berlin"
+  },
+  "düsseldorf": {
+    "gloss": "Düsseldorf, a city on the Rhine",
+    "lemma": "Düsseldorf"
+  },
+  "ingelheim": {
+    "gloss": "Ingelheim, a town on the Rhine",
+    "lemma": "Ingelheim"
+  },
+  "leipzig": {
+    "gloss": "Leipzig, a city in Saxony",
+    "lemma": "Leipzig"
+  },
+  "nürnberg": {
+    "gloss": "Nuremberg, a city in Bavaria",
+    "lemma": "Nürnberg"
+  },
+  "anton": {
+    "gloss": "Anton, a man's name",
+    "lemma": "Anton"
+  },
+  "berta": {
+    "gloss": "Berta, a woman's name",
+    "lemma": "Berta"
+  },
+  "david": {
+    "gloss": "David, a man's name",
+    "lemma": "David"
+  },
+  "dora": {
+    "gloss": "Dora, a woman's name",
+    "lemma": "Dora"
+  },
+  "nathan": {
+    "gloss": "Nathan, a man's name",
+    "lemma": "Nathan"
+  },
+  "lind": {
+    "gloss": "Lind, a family name",
+    "lemma": "Lind"
+  },
+  "nordpol": {
+    "gloss": "North Pole",
+    "lemma": "Nordpol"
+  },
+  "allen": {
+    "gloss": "all",
+    "lemma": "all"
+  },
+  "alte": {
+    "gloss": "old",
+    "lemma": "alt"
+  },
+  "benutzen": {
+    "gloss": "to use",
+    "lemma": "benutzen"
+  },
+  "buchstabiert": {
+    "gloss": "spells (aloud)",
+    "lemma": "buchstabieren"
+  },
+  "din": {
+    "gloss": "DIN, the German Institute for Standardization",
+    "lemma": "DIN"
+  },
+  "ende": {
+    "gloss": "end",
+    "lemma": "Ende"
+  },
+  "frau": {
+    "gloss": "woman",
+    "lemma": "Frau"
+  },
+  "gipfeln": {
+    "gloss": "summits, hilltops",
+    "lemma": "Gipfel"
+  },
+  "hauch": {
+    "gloss": "breath, breeze",
+    "lemma": "Hauch"
+  },
+  "hört": {
+    "gloss": "hears",
+    "lemma": "hören"
+  },
+  "jüdischen": {
+    "gloss": "Jewish",
+    "lemma": "jüdisch"
+  },
+  "kaum": {
+    "gloss": "hardly",
+    "lemma": "kaum"
+  },
+  "keine": {
+    "gloss": "no, not any",
+    "lemma": "kein"
+  },
+  "muss": {
+    "gloss": "must, has to",
+    "lemma": "müssen"
+  },
+  "name": {
+    "gloss": "name",
+    "lemma": "Name"
+  },
+  "namen": {
+    "gloss": "names",
+    "lemma": "Name"
+  },
+  "nazis": {
+    "gloss": "Nazis",
+    "lemma": "Nazi"
+  },
+  "nehmen": {
+    "gloss": "take",
+    "lemma": "nehmen"
+  },
+  "neue": {
+    "gloss": "new",
+    "lemma": "neu"
+  },
+  "norm": {
+    "gloss": "standard (a technical rule)",
+    "lemma": "Norm"
+  },
+  "ruh’": {
+    "gloss": "rest, peace (an old form of Ruhe)",
+    "lemma": "Ruhe"
+  },
+  "sagt": {
+    "gloss": "says",
+    "lemma": "sagen"
+  },
+  "schreibt": {
+    "gloss": "writes; schreibt man, is spelled",
+    "lemma": "schreiben"
+  },
+  "spürest": {
+    "gloss": "feel (an old form of spürst)",
+    "lemma": "spüren"
+  },
+  "städte": {
+    "gloss": "cities",
+    "lemma": "Stadt"
+  },
+  "telefon": {
+    "gloss": "telephone",
+    "lemma": "Telefon"
+  },
+  "ueber": {
+    "gloss": "over, above (old spelling of über)",
+    "lemma": "über"
+  },
+  "vornamen": {
+    "gloss": "first names",
+    "lemma": "Vorname"
+  },
+  "wipfeln": {
+    "gloss": "treetops",
+    "lemma": "Wipfel"
+  },
+  "wird": {
+    "gloss": "becomes",
+    "lemma": "werden"
+  }
 }

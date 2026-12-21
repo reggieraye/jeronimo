@@ -77,7 +77,7 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 ## Where the build stands
 
 - Phases 1 to 5 are done.
-- Phase 6 is under way. Spanish has one approved section at B2 and one at C1. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are marked as drafts until Reggie approves them. German has one section at A1.
+- Phase 6 is under way. Spanish has one approved section at B2 and one at C1, and the other four sections of B2, Unit 1, are drafts. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are marked as drafts until Reggie approves them. German has one approved section at A1, and the three sections of A1, Unit 1 (the sounds), are drafts.
 - The order of work from here: Reggie's own courses first (the rest of Spanish B2, Unit 1, and the first unit of German A1), then the polish of the interface, then the release, then Russian, and then French.
 
 ## Not settled

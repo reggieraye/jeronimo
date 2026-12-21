@@ -1,0 +1,1368 @@
+{
+  "id": "devoicing-and-stress",
+  "title": "Final Devoicing and Stress",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: the poor poet",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "spitzweg-poor-poet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Sounds: final consonants, stress, and the alphabet",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "B, d, and g at the end of a word",
+              "body": [
+                "At the end of a word, German *b*, *d*, and *g* are said as *p*, *t*, and *k*. The spelling does not change. *Tag* (day) ends in a *k*, and *Hund* (dog) ends in a *t*.",
+                "When an ending follows, the letter begins the next syllable and keeps its own sound: *Tage* (days), *Hunde* (dogs). The plural therefore shows how a word is spelled.",
+                "The same happens at the end of a syllable inside a word. *Mädchen* (girl) is said *Mät‑chen*, and *Abendbrot* (supper) *Abent‑brot*.",
+                "English has no such rule. In English _bad_ and _bat_ end differently. In German *Rad* (wheel) and *Rat* (advice) sound the same, and so do *Bund* (federation) and *bunt* (colorful).",
+                "The pair *ng* is a single sound, as in English _singer_, and no *k* is added: *jung* (young), *lang* (long)."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Said as",
+                  "At the end",
+                  "Before an ending"
+                ],
+                "rows": [
+                  {
+                    "label": "b",
+                    "cells": [
+                      "p",
+                      "*lieb* (dear)",
+                      "*lieben* (to love)"
+                    ]
+                  },
+                  {
+                    "label": "d",
+                    "cells": [
+                      "t",
+                      "*Hund* (dog)",
+                      "*Hunde* (dogs)"
+                    ]
+                  },
+                  {
+                    "label": "g",
+                    "cells": [
+                      "k",
+                      "*Tag* (day)",
+                      "*Tage* (days)"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "sounds",
+              "instruction": "Listen, and choose the word you hear.",
+              "pairs": [
+                {
+                  "options": [
+                    "Tag",
+                    "Tage"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Hund",
+                    "Hunde"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Berg",
+                    "Berge"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Weg",
+                    "Wege"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Bild",
+                    "Bilder"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Kind",
+                    "Kinder"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Freund",
+                    "Freunde"
+                  ],
+                  "says": 0
+                }
+              ]
+            },
+            {
+              "type": "say",
+              "instruction": "Listen, and say each word.",
+              "words": [
+                {
+                  "word": "Tag",
+                  "gloss": "day"
+                },
+                {
+                  "word": "Hund",
+                  "gloss": "dog"
+                },
+                {
+                  "word": "lieb",
+                  "gloss": "dear"
+                },
+                {
+                  "word": "Abend",
+                  "gloss": "evening"
+                },
+                {
+                  "word": "Freitag",
+                  "gloss": "Friday"
+                },
+                {
+                  "word": "Mädchen",
+                  "gloss": "girl"
+                },
+                {
+                  "word": "zwanzig",
+                  "gloss": "twenty"
+                },
+                {
+                  "word": "jung",
+                  "gloss": "young"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "Stress",
+              "body": [
+                "Most German words are stressed on the first syllable: *Mutter* (mother), *Vater* (father), *Schwester* (sister), *Name* (name). A word made of two words is stressed on the first: *Montag* (Monday), *Freitag* (Friday).",
+                "The prefixes *be‑*, *ge‑*, *er‑*, *ver‑*, and *ent‑* are never stressed. The stress falls on the syllable after them.",
+                "Verbs that end in *‑ieren* are stressed on *ie*: *buchstabieren* (to spell), *reservieren* (to reserve).",
+                "Many words borrowed from other languages are stressed near the end: *Büro* (office), *Musik* (music), *Telefon* (telephone), *Person* (person). *Familie* (family) is stressed on its second syllable.",
+                "In Germany *Kaffee* (coffee) is stressed on the first syllable, and in Austria on the second."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Stressed syllable",
+                  "Examples"
+                ],
+                "rows": [
+                  {
+                    "label": "Most words",
+                    "cells": [
+                      "The first",
+                      "*Mutter*, *Vater*, *Schwester*, *Montag*"
+                    ]
+                  },
+                  {
+                    "label": "be‑, ge‑, er‑, ver‑, ent‑",
+                    "cells": [
+                      "The one after the prefix",
+                      "*bezahlen* (to pay), *Geschwister* (brothers and sisters), *erzählen* (to tell), *verstehen* (to understand), *Entschuldigung* (excuse me)"
+                    ]
+                  },
+                  {
+                    "label": "‑ieren",
+                    "cells": [
+                      "*ie*",
+                      "*buchstabieren*, *reservieren*, *telefonieren* (to telephone)"
+                    ]
+                  },
+                  {
+                    "label": "Many borrowed words",
+                    "cells": [
+                      "Often the last",
+                      "*Büro*, *Musik*, *Telefon*, *Person*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "The endings ‑e, ‑er, and ‑en",
+              "body": [
+                "These endings are never stressed, and they are said quickly. They must still be heard, because they tell words apart.",
+                "An *e* that is not stressed is short and weak, like the *a* in English _sofa_: *Name*, *bitte* (please), *Woche* (week).",
+                "The ending *‑er* is a short, dark *a*, close to the *u* in English _but_. No *r* is heard: *Mutter*, *Vater*, *Bruder* (brother).",
+                "In the ending *‑en* the *e* is often hardly heard, and the word ends almost in a plain *n*: *Namen* (names), *Wochen* (weeks), *lieben* (to love)."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Said as",
+                  "Examples"
+                ],
+                "rows": [
+                  {
+                    "label": "‑e",
+                    "cells": [
+                      "The *a* in *sofa*",
+                      "*Name*, *bitte*, *Tage*"
+                    ]
+                  },
+                  {
+                    "label": "‑er",
+                    "cells": [
+                      "A short, dark *a*",
+                      "*Mutter*, *Vater*, *bitter*"
+                    ]
+                  },
+                  {
+                    "label": "‑en",
+                    "cells": [
+                      "A weak *e* and *n*, often *n* alone",
+                      "*Namen*, *Wochen*, *lieben*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "sounds",
+              "instruction": "Listen, and choose the word you hear.",
+              "pairs": [
+                {
+                  "options": [
+                    "Kaffee",
+                    "Café"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Musik",
+                    "Musiker"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "bitte",
+                    "bitter"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Name",
+                    "Namen"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Schwester",
+                    "Schwestern"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "eine",
+                    "einen"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "Woche",
+                    "Wochen"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "lieber",
+                    "lieben"
+                  ],
+                  "says": 0
+                }
+              ]
+            },
+            {
+              "type": "say",
+              "instruction": "Listen, and say each word.",
+              "words": [
+                {
+                  "word": "Mutter",
+                  "gloss": "mother"
+                },
+                {
+                  "word": "Vater",
+                  "gloss": "father"
+                },
+                {
+                  "word": "Schwester",
+                  "gloss": "sister"
+                },
+                {
+                  "word": "Familie",
+                  "gloss": "family"
+                },
+                {
+                  "word": "Telefon",
+                  "gloss": "telephone"
+                },
+                {
+                  "word": "buchstabieren",
+                  "gloss": "to spell"
+                },
+                {
+                  "word": "Geschwister",
+                  "gloss": "brothers and sisters"
+                },
+                {
+                  "word": "Entschuldigung",
+                  "gloss": "excuse me"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The names of the letters",
+              "body": [
+                "To spell a word aloud, Germans say the names of its letters. Most names are a vowel with a consonant, as in English, but the vowels are German.",
+                "In Austria *j* is called *je*. Switzerland does not use *ß* and writes *ss* in its place."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Name",
+                  "Said like"
+                ],
+                "rows": [
+                  {
+                    "label": "A",
+                    "cells": [
+                      "*a*",
+                      "ah"
+                    ]
+                  },
+                  {
+                    "label": "B",
+                    "cells": [
+                      "*be*",
+                      "bay"
+                    ]
+                  },
+                  {
+                    "label": "C",
+                    "cells": [
+                      "*ce*",
+                      "tsay"
+                    ]
+                  },
+                  {
+                    "label": "D",
+                    "cells": [
+                      "*de*",
+                      "day"
+                    ]
+                  },
+                  {
+                    "label": "E",
+                    "cells": [
+                      "*e*",
+                      "ay"
+                    ]
+                  },
+                  {
+                    "label": "F",
+                    "cells": [
+                      "*ef*",
+                      "eff"
+                    ]
+                  },
+                  {
+                    "label": "G",
+                    "cells": [
+                      "*ge*",
+                      "gay"
+                    ]
+                  },
+                  {
+                    "label": "H",
+                    "cells": [
+                      "*ha*",
+                      "hah"
+                    ]
+                  },
+                  {
+                    "label": "I",
+                    "cells": [
+                      "*i*",
+                      "ee"
+                    ]
+                  },
+                  {
+                    "label": "J",
+                    "cells": [
+                      "*jot*",
+                      "yot"
+                    ]
+                  },
+                  {
+                    "label": "K",
+                    "cells": [
+                      "*ka*",
+                      "kah"
+                    ]
+                  },
+                  {
+                    "label": "L",
+                    "cells": [
+                      "*el*",
+                      "ell"
+                    ]
+                  },
+                  {
+                    "label": "M",
+                    "cells": [
+                      "*em*",
+                      "em"
+                    ]
+                  },
+                  {
+                    "label": "N",
+                    "cells": [
+                      "*en*",
+                      "en"
+                    ]
+                  },
+                  {
+                    "label": "O",
+                    "cells": [
+                      "*o*",
+                      "oh"
+                    ]
+                  },
+                  {
+                    "label": "P",
+                    "cells": [
+                      "*pe*",
+                      "pay"
+                    ]
+                  },
+                  {
+                    "label": "Q",
+                    "cells": [
+                      "*ku*",
+                      "koo"
+                    ]
+                  },
+                  {
+                    "label": "R",
+                    "cells": [
+                      "*er*",
+                      "air"
+                    ]
+                  },
+                  {
+                    "label": "S",
+                    "cells": [
+                      "*es*",
+                      "ess"
+                    ]
+                  },
+                  {
+                    "label": "T",
+                    "cells": [
+                      "*te*",
+                      "tay"
+                    ]
+                  },
+                  {
+                    "label": "U",
+                    "cells": [
+                      "*u*",
+                      "oo"
+                    ]
+                  },
+                  {
+                    "label": "V",
+                    "cells": [
+                      "*vau*",
+                      "fow, to rhyme with *how*"
+                    ]
+                  },
+                  {
+                    "label": "W",
+                    "cells": [
+                      "*we*",
+                      "vay"
+                    ]
+                  },
+                  {
+                    "label": "X",
+                    "cells": [
+                      "*ix*",
+                      "iks"
+                    ]
+                  },
+                  {
+                    "label": "Y",
+                    "cells": [
+                      "*ypsilon*",
+                      "*ü*psilon, stressed on the *ü*"
+                    ]
+                  },
+                  {
+                    "label": "Z",
+                    "cells": [
+                      "*zet*",
+                      "tset"
+                    ]
+                  },
+                  {
+                    "label": "Ä",
+                    "cells": [
+                      "*ä*",
+                      "the vowel of *Bär* (bear)"
+                    ]
+                  },
+                  {
+                    "label": "Ö",
+                    "cells": [
+                      "*ö*",
+                      "the vowel of *schön* (beautiful)"
+                    ]
+                  },
+                  {
+                    "label": "Ü",
+                    "cells": [
+                      "*ü*",
+                      "the vowel of *Tür* (door)"
+                    ]
+                  },
+                  {
+                    "label": "ß",
+                    "cells": [
+                      "*eszett*",
+                      "ess‑tset"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "Spelling aloud",
+              "body": [
+                "English speakers easily mix up a few letters. German *e* is said like English _ay_, and German *i* like English _ee_. The vowel of *e* is the long *e* of *wer* (who) and *leben* (to live), and the vowel of *i* is the long *i* of *wir* (we) and *lieben* (to love).",
+                "*J* is *jot*, *v* is *vau*, and *w* is *we*.",
+                "For a double letter, say *Doppel‑* before it. *Mutter* is spelled *em, u, Doppel‑te, e, er*.",
+                "On the telephone a word that begins with the letter makes it clear: *B wie Berlin*. Here *wie* means *as in*."
+              ],
+              "examples": [
+                {
+                  "target": "Mein Name ist Berg. *Be, e, er, ge.*",
+                  "gloss": "My name is Berg. B, E, R, G."
+                },
+                {
+                  "target": "Wie schreibt man das?",
+                  "gloss": "How do you spell that?"
+                },
+                {
+                  "target": "*B wie Berlin, e wie Essen.*",
+                  "gloss": "B as in Berlin, E as in Essen."
+                }
+              ]
+            },
+            {
+              "type": "sounds",
+              "instruction": "Listen, and choose the word you hear.",
+              "pairs": [
+                {
+                  "options": [
+                    "wer",
+                    "wir"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "leben",
+                    "lieben"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "mehr",
+                    "mir"
+                  ],
+                  "says": 0
+                },
+                {
+                  "options": [
+                    "fehlen",
+                    "fielen"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "Wagen",
+                    "wegen"
+                  ],
+                  "says": 1
+                },
+                {
+                  "options": [
+                    "haben",
+                    "heben"
+                  ],
+                  "says": 0
+                }
+              ]
+            },
+            {
+              "type": "say",
+              "instruction": "Listen, and say each letter with its city.",
+              "words": [
+                {
+                  "word": "A wie Aachen",
+                  "gloss": "A as in Aachen"
+                },
+                {
+                  "word": "B wie Berlin",
+                  "gloss": "B as in Berlin"
+                },
+                {
+                  "word": "E wie Essen",
+                  "gloss": "E as in Essen"
+                },
+                {
+                  "word": "I wie Ingelheim",
+                  "gloss": "I as in Ingelheim"
+                },
+                {
+                  "word": "J wie Jena",
+                  "gloss": "J as in Jena"
+                },
+                {
+                  "word": "V wie Völklingen",
+                  "gloss": "V as in Völklingen"
+                },
+                {
+                  "word": "W wie Wuppertal",
+                  "gloss": "W as in Wuppertal"
+                },
+                {
+                  "word": "Z wie Zwickau",
+                  "gloss": "Z as in Zwickau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": "Write the word that is spelled out. Nouns and names begin with a capital letter.",
+              "prompts": [
+                {
+                  "prompt": "te, a, ge",
+                  "answers": [
+                    "Tag"
+                  ]
+                },
+                {
+                  "prompt": "ha, u, en, de",
+                  "answers": [
+                    "Hund"
+                  ]
+                },
+                {
+                  "prompt": "em, u, Doppel‑te, e, er",
+                  "answers": [
+                    "Mutter"
+                  ]
+                },
+                {
+                  "prompt": "vau, a, te, e, er",
+                  "answers": [
+                    "Vater"
+                  ]
+                },
+                {
+                  "prompt": "we, o, ce, ha, e",
+                  "answers": [
+                    "Woche"
+                  ]
+                },
+                {
+                  "prompt": "ef, er, e, i, te, a, ge",
+                  "answers": [
+                    "Freitag"
+                  ]
+                },
+                {
+                  "prompt": "en, a, em, e",
+                  "answers": [
+                    "Name"
+                  ]
+                },
+                {
+                  "prompt": "jot, e, en, a",
+                  "answers": [
+                    "Jena"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: the family, the days of the week, and the telephone",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "The family",
+              "entries": [
+                {
+                  "headword": "die Familie, die Familien",
+                  "gloss": "family",
+                  "example": "Meine Familie ist in Köln.",
+                  "exampleGloss": "My family is in Cologne."
+                },
+                {
+                  "headword": "die Mutter, die Mütter",
+                  "gloss": "mother",
+                  "example": "Meine Mutter heißt Anna.",
+                  "exampleGloss": "My mother's name is Anna."
+                },
+                {
+                  "headword": "der Vater, die Väter",
+                  "gloss": "father",
+                  "example": "Mein Vater kommt aus Wien.",
+                  "exampleGloss": "My father is from Vienna."
+                },
+                {
+                  "headword": "die Eltern",
+                  "gloss": "parents",
+                  "example": "Meine Eltern sind in Berlin.",
+                  "exampleGloss": "My parents are in Berlin."
+                },
+                {
+                  "headword": "der Bruder, die Brüder",
+                  "gloss": "brother",
+                  "example": "Mein Bruder ist zwölf.",
+                  "exampleGloss": "My brother is twelve."
+                },
+                {
+                  "headword": "die Schwester, die Schwestern",
+                  "gloss": "sister",
+                  "example": "Das ist meine Schwester.",
+                  "exampleGloss": "This is my sister."
+                },
+                {
+                  "headword": "die Geschwister",
+                  "gloss": "brothers and sisters",
+                  "example": "Ich habe drei Geschwister.",
+                  "exampleGloss": "I have three brothers and sisters."
+                },
+                {
+                  "headword": "das Kind, die Kinder",
+                  "gloss": "child",
+                  "example": "Wir haben zwei Kinder.",
+                  "exampleGloss": "We have two children."
+                },
+                {
+                  "headword": "der Sohn, die Söhne",
+                  "gloss": "son",
+                  "example": "Mein Sohn ist acht.",
+                  "exampleGloss": "My son is eight."
+                },
+                {
+                  "headword": "die Tochter, die Töchter",
+                  "gloss": "daughter",
+                  "example": "Meine Tochter wohnt in Hamburg.",
+                  "exampleGloss": "My daughter lives in Hamburg."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "The days of the week",
+              "entries": [
+                {
+                  "headword": "der Montag, die Montage",
+                  "gloss": "Monday",
+                  "example": "Am Montag bin ich in Bonn.",
+                  "exampleGloss": "On Monday I am in Bonn."
+                },
+                {
+                  "headword": "der Dienstag, die Dienstage",
+                  "gloss": "Tuesday",
+                  "example": "Heute ist Dienstag.",
+                  "exampleGloss": "Today is Tuesday."
+                },
+                {
+                  "headword": "der Mittwoch, die Mittwoche",
+                  "gloss": "Wednesday",
+                  "example": "Am Mittwoch kommt meine Mutter.",
+                  "exampleGloss": "My mother is coming on Wednesday."
+                },
+                {
+                  "headword": "der Donnerstag, die Donnerstage",
+                  "gloss": "Thursday",
+                  "example": "Bis Donnerstag!",
+                  "exampleGloss": "See you on Thursday!"
+                },
+                {
+                  "headword": "der Freitag, die Freitage",
+                  "gloss": "Friday",
+                  "example": "Am Freitag kommen meine Eltern.",
+                  "exampleGloss": "My parents are coming on Friday."
+                },
+                {
+                  "headword": "der Samstag, die Samstage",
+                  "gloss": "Saturday (in the north and east also der Sonnabend)",
+                  "example": "Samstag oder Sonntag?",
+                  "exampleGloss": "Saturday or Sunday?"
+                },
+                {
+                  "headword": "der Sonntag, die Sonntage",
+                  "gloss": "Sunday",
+                  "example": "Am Sonntag schlafe ich lange.",
+                  "exampleGloss": "On Sunday I sleep late."
+                },
+                {
+                  "headword": "die Woche, die Wochen",
+                  "gloss": "week",
+                  "example": "Die Woche hat sieben Tage.",
+                  "exampleGloss": "The week has seven days."
+                },
+                {
+                  "headword": "am Montag",
+                  "gloss": "on Monday (also am Dienstag, am Mittwoch, and so on)",
+                  "example": "Ich komme am Montag.",
+                  "exampleGloss": "I am coming on Monday."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "On the telephone",
+              "entries": [
+                {
+                  "headword": "der Name, die Namen",
+                  "gloss": "name",
+                  "example": "Mein Name ist Berg.",
+                  "exampleGloss": "My name is Berg."
+                },
+                {
+                  "headword": "die Nummer, die Nummern",
+                  "gloss": "number",
+                  "example": "Wie ist deine Nummer?",
+                  "exampleGloss": "What is your number?"
+                },
+                {
+                  "headword": "das Telefon, die Telefone",
+                  "gloss": "telephone",
+                  "example": "Das Telefon klingelt.",
+                  "exampleGloss": "The telephone is ringing."
+                },
+                {
+                  "headword": "buchstabieren",
+                  "gloss": "to spell (aloud)",
+                  "example": "Kannst du das buchstabieren?",
+                  "exampleGloss": "Can you spell that?"
+                },
+                {
+                  "headword": "Wie schreibt man das?",
+                  "gloss": "How do you spell that?",
+                  "example": "Brandt? Wie schreibt man das?",
+                  "exampleGloss": "Brandt? How do you spell that?"
+                },
+                {
+                  "headword": "reservieren",
+                  "gloss": "to reserve, to book",
+                  "example": "Ich möchte einen Tisch reservieren.",
+                  "exampleGloss": "I would like to reserve a table."
+                },
+                {
+                  "headword": "die Person, die Personen",
+                  "gloss": "person",
+                  "example": "Wir sind vier Personen.",
+                  "exampleGloss": "There are four of us."
+                },
+                {
+                  "headword": "Auf Wiederhören!",
+                  "gloss": "Goodbye! (on the telephone)",
+                  "example": "Danke, auf Wiederhören!",
+                  "exampleGloss": "Thank you, goodbye!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: How Germans Spell a Name",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "Wie schreibt man das?",
+              "paragraphs": [
+                "Am Telefon sagt eine Frau: „Mein Name ist Lind.“ Aber wie schreibt man das? Mit t oder mit d? Am Ende hört man ein t. Die Frau buchstabiert: „L wie Leipzig, I wie Ingelheim, N wie Nürnberg, D wie Düsseldorf.“",
+                "Das ist die neue Liste von 2022. Sie hat Städte: A wie Aachen, B wie Berlin. Sie steht in der Norm DIN 5009.",
+                "Die alte Liste hat Vornamen: A wie Anton, B wie Berta. 1934 nehmen die Nazis die jüdischen Namen aus der Liste. D wie David wird D wie Dora. N wie Nathan wird N wie Nordpol. Die neue Liste hat keine Vornamen. Man muss sie nicht benutzen."
+              ],
+              "translation": "How do you spell that?\n\nOn the telephone a woman says, “My name is Lind.” But how do you spell that? With t or with d? At the end you hear a t. The woman spells it: “L as in Leipzig, I as in Ingelheim, N as in Nuremberg, D as in Düsseldorf.”\n\nThat is the new list from 2022. It has cities: A as in Aachen, B as in Berlin. It is part of the standard DIN 5009.\n\nThe old list has first names: A as in Anton, B as in Berta. In 1934 the Nazis take the Jewish names out of the list. D as in David becomes D as in Dora. N as in Nathan becomes N as in Nordpol (North Pole). The new list has no first names. You do not have to use it.",
+              "source": "Written for this course. The facts are from DIN, Fragen und Antworten: Überarbeitung der DIN 5009 (2021), and the German Wikipedia article Buchstabiertafel"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Ueber allen Gipfeln\nIst Ruh’,\nIn allen Wipfeln\nSpürest du\nKaum einen Hauch;",
+              "paragraphs": [],
+              "translation": "Over all the hilltops\nIs rest,\nIn all the treetops\nYou feel\nHardly a breath;",
+              "source": "Johann Wolfgang von Goethe, “Ein gleiches” (“Wandrers Nachtlied II”), written in 1780, in the spelling of the edition of 1827. Ueber is an old spelling of Über"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Answer in English.",
+              "prompts": [
+                {
+                  "prompt": "The name Lind ends in a d. What sound do you hear at the end?",
+                  "answers": [
+                    "A t.",
+                    "t",
+                    "A t sound.",
+                    "You hear a t.",
+                    "The sound t.",
+                    "A t, not a d."
+                  ]
+                },
+                {
+                  "prompt": "What does the new list of 2022 use for the letters?",
+                  "answers": [
+                    "Cities.",
+                    "Cities",
+                    "The names of cities.",
+                    "City names.",
+                    "Names of cities.",
+                    "German cities.",
+                    "It uses cities.",
+                    "It uses the names of cities.",
+                    "It uses city names."
+                  ]
+                },
+                {
+                  "prompt": "What happened to N as in Nathan in 1934?",
+                  "answers": [
+                    "It became N as in Nordpol.",
+                    "The Nazis replaced it with Nordpol.",
+                    "It was replaced by Nordpol.",
+                    "Nathan became Nordpol.",
+                    "It became Nordpol.",
+                    "The Nazis changed it to Nordpol.",
+                    "The Nazis took it out of the list.",
+                    "It was taken out of the list and replaced by Nordpol.",
+                    "The Nazis replaced Nathan with Nordpol."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Eine Nachricht auf der Mailbox",
+              "instruction": "Listen to the message once without the text. Then write down the five sentences that are read to you.",
+              "text": [
+                "Hallo, hier ist Brandt. Ich buchstabiere: B wie Berlin, R wie Rostock, A wie Aachen, N wie Nürnberg, D wie Düsseldorf, T wie Tübingen.",
+                "Ich möchte am Freitag einen Tisch reservieren. Am Samstag geht es nicht. Wir sind fünf Personen: meine Eltern, meine Schwester, mein Bruder und ich.",
+                "Meine Nummer ist null eins sieben neun, achtundzwanzig, dreiundvierzig. Danke und auf Wiederhören!"
+              ],
+              "dictation": [
+                "Hallo, hier ist Brandt.",
+                "Ich möchte am Freitag einen Tisch reservieren.",
+                "Am Samstag geht es nicht.",
+                "Wir sind fünf Personen.",
+                "Danke und auf Wiederhören!"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: booking a table by telephone",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Klara",
+              "scenario": "Call the restaurant and book a table. Give the day and the number of people, and spell your name.",
+              "brief": "You are Klara, and you take reservations by telephone at a small restaurant in Leipzig. The learner calls to book a table, and you use Sie with each other. The learner is an absolute beginner in the first week of German. Speak very slowly, in sentences of three to six words. Use only greetings, the numbers, and the words of this section: the days of the week, am Montag, die Woche, der Name, die Nummer, das Telefon, buchstabieren, Wie schreibt man das?, reservieren, die Person, Auf Wiederhören, and the words for the family. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Ask for the day first. If the learner asks for Saturday, say that Saturday is full and offer Friday or Sunday. Then ask how many people are coming, and ask whether they are family. Ask for the name, then ask Wie schreibt man das? and write it down letter by letter, repeating each letter with a city from the German spelling list, such as B wie Berlin. Once, mishear one letter, so that the learner must correct you. At the end, repeat the day, the number of people, and the name, ask for a telephone number, and say Auf Wiederhören.",
+              "items": [
+                "de.verb.reservieren",
+                "de.noun.person",
+                "de.chunk.am-montag",
+                "de.noun.freitag",
+                "de.noun.samstag",
+                "de.noun.sonntag",
+                "de.noun.name",
+                "de.chunk.wie-schreibt-man-das",
+                "de.verb.buchstabieren",
+                "de.noun.nummer",
+                "de.chunk.auf-wiederhören",
+                "de.noun.eltern",
+                "de.noun.familie",
+                "de.script.letter-names",
+                "de.sound.final-devoicing"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": "Say who is in your family and on what day you are coming to the restaurant. You have two minutes. Then say the same in one minute.",
+              "minutes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: final consonants, stress, and spelling",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": "Fill in the missing letter: b, d, or g.",
+              "prompts": [
+                {
+                  "prompt": "Hun_ (dog)",
+                  "answers": [
+                    "d",
+                    "Hund"
+                  ],
+                  "items": [
+                    "de.sound.final-devoicing"
+                  ]
+                },
+                {
+                  "prompt": "lie_ (dear)",
+                  "answers": [
+                    "b",
+                    "lieb"
+                  ],
+                  "items": [
+                    "de.sound.final-devoicing"
+                  ]
+                },
+                {
+                  "prompt": "Ta_ (day)",
+                  "answers": [
+                    "g",
+                    "Tag"
+                  ],
+                  "items": [
+                    "de.sound.final-devoicing"
+                  ]
+                },
+                {
+                  "prompt": "Aben_ (evening)",
+                  "answers": [
+                    "d",
+                    "Abend"
+                  ],
+                  "items": [
+                    "de.sound.final-devoicing"
+                  ]
+                },
+                {
+                  "prompt": "Freita_ (Friday)",
+                  "answers": [
+                    "g",
+                    "Freitag"
+                  ],
+                  "items": [
+                    "de.noun.freitag",
+                    "de.sound.final-devoicing"
+                  ]
+                },
+                {
+                  "prompt": "Kin_ (child)",
+                  "answers": [
+                    "d",
+                    "Kind"
+                  ],
+                  "items": [
+                    "de.noun.kind",
+                    "de.sound.final-devoicing"
+                  ]
+                },
+                {
+                  "prompt": "dreißi_ (thirty)",
+                  "answers": [
+                    "g",
+                    "dreißig"
+                  ],
+                  "items": [
+                    "de.sound.ig-ending"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into German.",
+              "prompts": [
+                {
+                  "prompt": "on Sunday",
+                  "answers": [
+                    "am Sonntag",
+                    "Am Sonntag"
+                  ],
+                  "items": [
+                    "de.chunk.am-montag",
+                    "de.noun.sonntag"
+                  ]
+                },
+                {
+                  "prompt": "the parents",
+                  "answers": [
+                    "die Eltern",
+                    "Die Eltern"
+                  ],
+                  "items": [
+                    "de.noun.eltern"
+                  ]
+                },
+                {
+                  "prompt": "the sister and the brother",
+                  "answers": [
+                    "die Schwester und der Bruder",
+                    "Die Schwester und der Bruder"
+                  ],
+                  "items": [
+                    "de.noun.schwester",
+                    "de.noun.bruder"
+                  ]
+                },
+                {
+                  "prompt": "How do you spell that?",
+                  "answers": [
+                    "Wie schreibt man das?"
+                  ],
+                  "items": [
+                    "de.chunk.wie-schreibt-man-das"
+                  ]
+                },
+                {
+                  "prompt": "four people",
+                  "answers": [
+                    "vier Personen",
+                    "Vier Personen"
+                  ],
+                  "items": [
+                    "de.noun.person"
+                  ]
+                },
+                {
+                  "prompt": "the children",
+                  "answers": [
+                    "die Kinder",
+                    "Die Kinder"
+                  ],
+                  "items": [
+                    "de.noun.kind"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "am Mittwoch",
+                  "target": true,
+                  "answers": [
+                    "on Wednesday",
+                    "Wednesday"
+                  ],
+                  "items": [
+                    "de.noun.mittwoch",
+                    "de.chunk.am-montag"
+                  ]
+                },
+                {
+                  "prompt": "die Töchter",
+                  "target": true,
+                  "answers": [
+                    "the daughters",
+                    "daughters"
+                  ],
+                  "items": [
+                    "de.noun.tochter"
+                  ]
+                },
+                {
+                  "prompt": "meine Geschwister",
+                  "target": true,
+                  "answers": [
+                    "my brothers and sisters",
+                    "my siblings"
+                  ],
+                  "items": [
+                    "de.noun.geschwister"
+                  ]
+                },
+                {
+                  "prompt": "Auf Wiederhören!",
+                  "target": true,
+                  "answers": [
+                    "Goodbye!",
+                    "Goodbye",
+                    "Bye!",
+                    "Bye"
+                  ],
+                  "items": [
+                    "de.chunk.auf-wiederhören"
+                  ]
+                },
+                {
+                  "prompt": "Wie ist die Nummer?",
+                  "target": true,
+                  "answers": [
+                    "What is the number?",
+                    "What's the number?"
+                  ],
+                  "items": [
+                    "de.noun.nummer"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": "Write three or four sentences about your family. Say who is in it and what each person is called.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

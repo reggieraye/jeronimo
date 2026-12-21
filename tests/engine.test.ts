@@ -3,6 +3,7 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadPacks } from '../src/main/packs';
+import { withOneGermanSection } from './fixture';
 import { Store } from '../src/main/store';
 import { Engine } from '../src/main/engine';
 import { backupProfile, BACKUPS_KEPT, exportProfile, restoreProfile, TABLES } from '../src/main/export';
@@ -11,7 +12,7 @@ import { matches } from '../src/shared/answers';
 import { describeProgress, LEVEL_TICKS, levelAt } from '../src/shared/levels';
 import type { StudyMode } from '../src/shared/types';
 
-const packs = loadPacks(join(__dirname, '..', 'packs'));
+const packs = withOneGermanSection(loadPacks(join(__dirname, '..', 'packs')));
 const german = packs.find((p) => p.manifest.code === 'de')!;
 const SECTION = german.sections[0]!.id;
 const DAY = 24 * 60 * 60 * 1000;
