@@ -84,7 +84,7 @@ export function HoldButton({ ready, recording, onPress, onRelease, label, quiet 
 }
 
 export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; pack: LoadedPack; /** In a placement test the conversation is short and is held once. */ test?: boolean }) {
-  const minutes = test ? 'three' : 'ten';
+  const minutes = test ? 'two' : 'ten';
   const talk = useTalk();
   const { profileId, code, sectionId, latest, refresh } = talk;
   const face = useRef<HTMLDivElement>(null);

@@ -58,11 +58,41 @@ export function kept(sentence: string, given: string, slips = false): number {
 const mean = (list: number[]) => (list.length === 0 ? 0 : list.reduce((a, b) => a + b, 0) / list.length);
 
 type Scores = (number | null | undefined)[];
+/** The score at each level that was tried. Null is a task left blank. */
+type Tried = Partial<Record<LevelName, number | null>>;
 
-/** A series of tasks goes on until one is left blank or two in a row are missed. */
-function over(scores: Scores): boolean {
-  if (scores.length >= NAMES.length || scores.at(-1) === null) return true;
-  return scores.slice(-2).filter((s) => (s ?? 0) < KNOWN).length === 2;
+/** How many sentences are translated at each level. */
+export const TRANSLATIONS_ASKED = 1;
+
+/**
+ * Where each part of the test begins: one level below the first whose words
+ * the learner does not know. A learner who knows the words of B2 is not asked
+ * to read a note at A1.
+ */
+export function startsAt(p: PackPlacement, e: PlacementEvidence): number {
+  return Math.max(0, NAMES.indexOf(levelFrom(wordScores(p, e.words ?? []))) - 1);
+}
+
+/**
+ * The next level to try in a series of tasks, or null when the series is over.
+ * It begins at `start`. If the lowest level tried was missed, it goes down. It
+ * then goes up, until a task is left blank or two levels in a row are missed.
+ */
+function nextLevel(tried: Tried, start: number): LevelName | null {
+  const levels = NAMES.flatMap((l, i) => (l in tried ? [i] : []));
+  if (levels.length === 0) return NAMES[start]!;
+  const known = (i: number) => (tried[NAMES[i]!] ?? 0) >= KNOWN;
+  const [low, high] = [levels[0]!, levels.at(-1)!];
+  if (!known(low) && low > 0) return NAMES[low - 1]!;
+  if (high === NAMES.length - 1 || tried[NAMES[high]!] === null) return null;
+  if (!known(high) && levels.includes(high - 1) && !known(high - 1)) return null;
+  return NAMES[high + 1]!;
+}
+
+/** A score for every level. One below the lowest that was tried counts as known, and one above the highest as not. */
+export function ladder(tried: Tried): number[] {
+  const low = NAMES.findIndex((l) => l in tried);
+  return NAMES.map((l, i) => (l in tried ? (tried[l] ?? 0) : low >= 0 && i < low ? 1 : 0));
 }
 
 /**
@@ -93,18 +123,17 @@ export function beginsAt(levels: PlacementLevels): LevelName {
 
 // ---------- Scores for each kind of task, easiest level first ----------
 
-const reached = <T>(given: Partial<Record<LevelName, T>>): [LevelName, T][] => NAMES.flatMap((l): [LevelName, T][] => (given[l] === undefined ? [] : [[l, given[l]!]]));
+const tried = <T>(given: Partial<Record<LevelName, T>>, score: (level: LevelName, answer: T) => number | null | undefined): Tried =>
+  Object.fromEntries(NAMES.flatMap((l) => (given[l] === undefined ? [] : [[l, score(l, given[l]!)]])).filter(([, s]) => s !== undefined));
 
-function choices(asked: PackPlacement['passages'], given: PlacementEvidence['passages']): Scores {
-  return reached(given).map(([level, chosen]) =>
-    chosen.every((c) => c === null) ? null : mean(asked[level].questions.map((q, i) => (chosen[i] === q.answer ? 1 : 0))),
-  );
-}
-const dictated = (p: PackPlacement, e: PlacementEvidence): Scores => reached(e.dictation).map(([level, text]) => (text.trim() ? kept(p.dictation[level], text, true) : null));
-const repeated = (p: PackPlacement, e: PlacementEvidence): Scores =>
-  reached(e.repeats)
-    .filter(([level, list]) => list.length === p.repeats[level].length)
-    .map(([level, list]) => mean(list.map((r, i) => kept(p.repeats[level][i]!, r.heard))));
+const choices = (asked: PackPlacement['passages'], given: PlacementEvidence['passages']): Tried =>
+  tried(given, (level, chosen) => (chosen.every((c) => c === null) ? null : mean(asked[level].questions.map((q, i) => (chosen[i] === q.answer ? 1 : 0)))));
+const dictated = (p: PackPlacement, e: PlacementEvidence): Tried => tried(e.dictation, (level, text) => (text.trim() ? kept(p.dictation[level], text, true) : null));
+/** A level counts once every sentence of it has been repeated. */
+const repeated = (p: PackPlacement, e: PlacementEvidence): Tried =>
+  tried(e.repeats, (level, list) => (list.length === p.repeats[level].length ? mean(list.map((r, i) => kept(p.repeats[level][i]!, r.heard))) : undefined));
+/** Translations are graded later, all together, so here one counts if anything was written. */
+const translated = (e: PlacementEvidence): Tried => tried(e.translations, (_level, texts) => (texts.some((t) => t.trim()) ? 1 : null));
 
 /** The share of each level's words that are known. Claiming invented words lowers it, since some of the claims are then guesses. */
 export function wordScores(p: PackPlacement, marked: string[]): number[] {
@@ -113,11 +142,11 @@ export function wordScores(p: PackPlacement, marked: string[]): number[] {
   return NAMES.map((l) => (guessed >= 1 ? 0 : Math.max(0, (share(p.words[l]) - guessed) / (1 - guessed))));
 }
 
-const both = (a: Scores, b: Scores): number[] => NAMES.map((_, i) => ((a[i] ?? 0) + (b[i] ?? 0)) / 2);
+const both = (a: number[], b: number[]): number[] => NAMES.map((_, i) => (a[i]! + b[i]!) / 2);
 
-export const readingScores = (p: PackPlacement, e: PlacementEvidence): number[] => both(wordScores(p, e.words ?? []), choices(p.passages, e.passages));
-export const listeningScores = (p: PackPlacement, e: PlacementEvidence): number[] => both(choices(p.recordings, e.recordings), dictated(p, e));
-export const repeatScores = (p: PackPlacement, e: PlacementEvidence): number[] => NAMES.map((_, i) => repeated(p, e)[i] ?? 0);
+export const readingScores = (p: PackPlacement, e: PlacementEvidence): number[] => both(wordScores(p, e.words ?? []), ladder(choices(p.passages, e.passages)));
+export const listeningScores = (p: PackPlacement, e: PlacementEvidence): number[] => both(ladder(choices(p.recordings, e.recordings)), ladder(dictated(p, e)));
+export const repeatScores = (p: PackPlacement, e: PlacementEvidence): number[] => ladder(repeated(p, e));
 
 // ---------- What comes next ----------
 
@@ -126,24 +155,25 @@ export const emptyEvidence = (): PlacementEvidence => ({ words: null, passages: 
 export function nextStep(p: PackPlacement, e: PlacementEvidence): PlacementStep {
   if (e.words === null) return { kind: 'words' };
 
+  const start = startsAt(p, e);
   const series = [
     ['passage', choices(p.passages, e.passages)],
     ['recording', choices(p.recordings, e.recordings)],
     ['dictation', dictated(p, e)],
-    // Translations are graded later, all together, so this series ends only where nothing is written.
-    ['translation', reached(e.translations).map(([, texts]) => (texts.some((t) => t.trim()) ? 1 : null))],
+    ['translation', translated(e)],
   ] as const;
-  for (const [kind, scores] of series) if (!over(scores)) return { kind, level: NAMES[scores.length]! };
+  for (const [kind, scores] of series) {
+    const level = nextLevel(scores, start);
+    if (level) return { kind, level };
+  }
 
   // Someone who could not write a sentence is not asked for five, nor someone who could not repeat one for a conversation.
-  const wrote = (e.translations.A1 ?? []).some((t) => t.trim());
+  const wrote = Object.values(e.translations).some((texts) => texts.some((t) => t.trim()));
   if (wrote && e.message === null) return { kind: 'message' };
   const spoken = repeated(p, e);
-  if (!over(spoken)) {
-    const level = NAMES[spoken.length]!;
-    return { kind: 'repeat', level, index: e.repeats[level]?.length ?? 0 };
-  }
-  if (spoken.some((s) => (s ?? 0) >= KNOWN) && !e.talked) return { kind: 'talk' };
+  const level = nextLevel(spoken, start);
+  if (level) return { kind: 'repeat', level, index: e.repeats[level]?.length ?? 0 };
+  if (Object.values(spoken).some((s) => (s ?? 0) >= KNOWN) && !e.talked) return { kind: 'talk' };
   return { kind: 'result' };
 }
 
@@ -187,20 +217,9 @@ const PART_OF: Record<PlacementStep['kind'], PlacementPart | null> = {
 };
 export const partOf = (step: PlacementStep): PlacementPart | null => PART_OF[step.kind];
 
-/** How far along the test is, from 0 to 1. A part that ends early moves the bar to the part's end. */
+/** How far along the test is, from 0 to 1. Each kind of task has its place on the bar, since a part may take few steps or several. */
 export function testProgress(step: PlacementStep): number {
-  const level = 'level' in step ? NAMES.indexOf(step.level) : 0;
-  const within: Record<PlacementStep['kind'], number> = {
-    words: 0,
-    passage: 0.35 + level * 0.13,
-    recording: level * 0.12,
-    dictation: 0.6 + level * 0.08,
-    translation: level * 0.12,
-    message: 0.6,
-    repeat: level * 0.1,
-    talk: 0.5,
-    result: 0,
-  };
+  const within: Record<PlacementStep['kind'], number> = { words: 0, passage: 0.5, recording: 0, dictation: 0.5, translation: 0, message: 0.6, repeat: 0, talk: 0.5, result: 0 };
   const part = partOf(step);
   return part === null ? 1 : (PLACEMENT_PARTS.indexOf(part) + within[step.kind]) / PLACEMENT_PARTS.length;
 }

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { LEVELS, type LevelName } from '../../../shared/levels';
-import { PLACEMENT_PARTS, partOf, testProgress, wordList } from '../../../shared/placement';
+import { PLACEMENT_PARTS, partOf, testProgress, TRANSLATIONS_ASKED, wordList } from '../../../shared/placement';
 import type { LoadedPack, PackPlacement, PlacementAnswer, PlacementPart, PlacementResult, PlacementStart, PlacementStep, PlacementText, PlacementView, Profile } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { HoldButton, hasSpoken, Speaking, TalkProvider, useSectionTalk } from '../parts/conversation';
@@ -171,7 +171,7 @@ function Dictation({ pack, placement, profileId, level, busy, onAnswer, onLeave 
 }
 
 function Translation({ pack, placement, level, busy, onAnswer, onLeave }: StepProps & { level: LevelName }) {
-  const asked = placement.translations[level];
+  const asked = placement.translations[level].slice(0, TRANSLATIONS_ASKED);
   const [texts, setTexts] = useState<string[]>(asked.map(() => ''));
   return (
     <Page busy={busy} onLeave={onLeave} onContinue={() => onAnswer({ kind: 'translation', level, texts })}>
@@ -470,7 +470,7 @@ export function Placement({
           {start && (
             <div className="column">
               <h1 className="t-section-title">{pack.manifest.name} Placement Test</h1>
-              <p className="t-body">The test covers reading, listening, writing, and speaking, and takes about 20 minutes. You will need to hear recordings and to speak aloud.</p>
+              <p className="t-body">The test covers reading, listening, writing, and speaking, and takes about 15 minutes. You will need to hear recordings and to speak aloud.</p>
               {placed && <p className="t-body">The result will move your place in the course. Your answers, scores, and reviews are all kept.</p>}
               {!start.ready && <p className="t-body">The test needs a key for each of the four services. Enter them in Settings.</p>}
               <div>

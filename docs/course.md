@@ -134,7 +134,7 @@ N is the number of items maintenance review can keep alive. R is reviews per wee
 
 ### Placement
 
-Every learner takes the same test, about 20 minutes long. It covers four skills.
+Every learner takes the same test, about 15 minutes long. Each part begins one level below the first whose words the learner does not know, goes down if that is too high, and then goes up. One sentence is translated at each level, and the conversation lasts about two minutes. It covers four skills.
 
 | Skill | Minutes | What the learner does |
 | --- | --- | --- |

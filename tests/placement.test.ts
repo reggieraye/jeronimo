@@ -15,7 +15,7 @@ import type { Fetch } from '../src/main/services/http';
 import { toWav } from '../src/main/services/wav';
 import { Store } from '../src/main/store';
 import { LEVELS, type LevelName } from '../src/shared/levels';
-import { beginsAt, emptyEvidence, kept, levelFrom, nextStep, testProgress, together, withAnswer, wordList, wordScores } from '../src/shared/placement';
+import { beginsAt, emptyEvidence, kept, ladder, levelFrom, listeningScores, nextStep, readingScores, repeatScores, testProgress, together, withAnswer, wordList, wordScores } from '../src/shared/placement';
 import type { KeyChoice, PackPlacement, PlacementAnswer, PlacementEvidence, PlacementStep, PlacementView, Service } from '../src/shared/types';
 import { validatePack } from '../src/shared/validate';
 
@@ -103,18 +103,36 @@ describe('the rules of the test', () => {
     expect(wordScores(test, test.words.A1)).toEqual([1, 0, 0, 0, 0]);
   });
 
-  it.each(['es', 'de'])('leads every learner through the %s test to an end, the beginner soonest', (code) => {
+  it.each(['es', 'de'])('leads every learner through the %s test to an end in few steps', (code) => {
     const p = packs.find((x) => x.manifest.code === code)!.placement!;
-    const lengths = (['A1', 'B1', 'all'] as const).map((l) => takeAs(p, l).steps.length);
-    expect(lengths[0]).toBeLessThan(lengths[1]!);
-    expect(lengths[1]).toBeLessThan(lengths[2]!);
-    const everything = takeAs(p, 'all').steps;
-    const along = everything.map(testProgress);
-    expect(along).toEqual([...along].sort((a, b) => a - b));
-    expect(new Set(everything.map((s) => s.kind)).size).toBe(8);
+    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'all'] as const) {
+      const { steps, evidence } = takeAs(p, level);
+      // Each part begins near the learner's level, so nobody climbs all five.
+      expect(steps.length, level).toBeLessThanOrEqual(22);
+      const along = steps.map(testProgress);
+      expect(along).toEqual([...along].sort((a, b) => a - b));
+      const expected = level === 'all' ? 'C1' : level;
+      expect(levelFrom(readingScores(p, evidence)), level).toBe(expected);
+      expect(levelFrom(listeningScores(p, evidence)), level).toBe(expected);
+      expect(levelFrom(repeatScores(p, evidence)), level).toBe(expected);
+    }
+    expect(new Set(takeAs(p, 'B2').steps.map((s) => s.kind)).size).toBe(8);
     // Someone who knows nothing is not asked for a message or a conversation.
     expect(takeAs(p, 'A1').steps.map((s) => s.kind)).not.toContain('message');
     expect(takeAs(p, 'A1').steps.map((s) => s.kind)).not.toContain('talk');
+  });
+
+  it('goes down when a part begins too high, and counts what was skipped as known', () => {
+    // The words of B2 are marked, but nothing can be read above A1.
+    let evidence = withAnswer(test, emptyEvidence(), { kind: 'words', words: [...test.words.A1, ...test.words.A2, ...test.words.B1, ...test.words.B2] });
+    const asked: string[] = [];
+    for (let step = nextStep(test, evidence); step.kind === 'passage'; step = nextStep(test, evidence)) {
+      asked.push(step.level);
+      const right = step.level === 'A1';
+      evidence = withAnswer(test, evidence, { kind: 'passage', level: step.level, chosen: test.passages[step.level].questions.map((q) => (right ? q.answer : (q.answer + 1) % 4)) });
+    }
+    expect(asked).toEqual(['B2', 'B1', 'A2', 'A1']);
+    expect(ladder({ B1: 1, B2: 0.5 })).toEqual([1, 1, 1, 0.5, 0]);
   });
 
   it('ignores an answer to a step that has passed', () => {
@@ -245,7 +263,7 @@ describe('taking the test', () => {
 
   it('holds a short conversation, places the learner, and returns the errors as reviews', async () => {
     const s = setUp();
-    const view = s.take('B2', (a) => (a.kind === 'translation' && a.level === 'A1' ? { ...a, texts: ['Tengo dos hermana.', a.texts[1]!] } : a));
+    const view = s.take('B2', (a) => (a.kind === 'translation' && a.level === 'B1' ? { ...a, texts: ['Cuando era niño, vivimos cerca del mar.'] } : a));
     expect(view.step.kind).toBe('talk');
     const first = await s.talk.start(s.id, 'es', view.conversation, NOW);
     if ('problem' in first) throw new Error(first.problem);
@@ -278,7 +296,7 @@ describe('taking the test', () => {
     });
     expect(s.store.personalItems(s.id, 'es').map((i) => [i.prompt, i.answer])).toEqual(
       expect.arrayContaining([
-        ['I have two sisters.', 'Tengo dos hermanas.'],
+        ['When I was a child, we lived near the sea.', 'Tengo dos hermanas.'],
         ['Yo recuerdo el mar muy bonito.', 'Recuerdo que el mar era muy bonito.'],
         ['Hoy ___ mucho calor. (It was hot today.)', 'hizo'],
       ]),

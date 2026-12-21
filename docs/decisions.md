@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- The placement test takes about 15 minutes. Each part begins near the learner's level, one sentence is translated at each level, and the conversation lasts two minutes. `docs/course.md`, "Placement".
+- The relay allows $15 a month for each installation and $300 in all.
+- The download page names all nine languages and the way to add another. Both will be true before the app is made public, and the page is not published until then.
 - The relay lives in the same Vercel project as the download page, in `site/api/`. It serves Claude and Azure Speech, counts what each installation uses, and stops on February 1, 2027. `docs/brief.md`, "Services and the relay".
 - A learner who relied on the free period is told once, when it ends, what Reggie paid for them and what to do. The class code and the keys locked inside the app are gone.
 - From B1, every section teaches a few fillers and interjections with its conversation, and the partner uses them. `docs/course.md`, "Writing a section".

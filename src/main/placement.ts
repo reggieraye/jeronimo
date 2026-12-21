@@ -2,7 +2,7 @@ import { randomUUID } from 'node:crypto';
 import { matches } from '../shared/answers';
 import { startOf } from '../shared/course';
 import { LEVELS, type LevelName } from '../shared/levels';
-import { beginsAt, emptyEvidence, KNOWN, levelFrom, listeningScores, nextStep, readingScores, repeatScores, together, withAnswer, wordScores } from '../shared/placement';
+import { beginsAt, emptyEvidence, KNOWN, ladder, levelFrom, listeningScores, nextStep, readingScores, repeatScores, together, withAnswer, wordScores } from '../shared/placement';
 import {
   SERVICES,
   type Conversation,
@@ -147,7 +147,8 @@ export class Placements {
       if (talk?.problem) return talk.problem;
 
       const sentences = {
-        writing: levelFrom(NAMES.map((l) => average(writing.translations.filter((t) => t.level === l).map((t) => t.grade.grade)))),
+        // One sentence is asked at each level, so one error that leaves the meaning clear does not sink the level.
+        writing: levelFrom(ladder(Object.fromEntries(writing.translations.map((t) => [t.level, t.grade.grade >= 0.5 ? 1 : 0])))),
         speaking: levelFrom(repeatScores(pack.placement, evidence)),
       };
       const reading = levelFrom(readingScores(pack.placement, evidence));
@@ -220,8 +221,6 @@ export class Placements {
     return writing;
   }
 }
-
-const average = (list: number[]): number => (list.length === 0 ? 0 : list.reduce((a, b) => a + b, 0) / list.length);
 
 const inSentences = (text: string): string[] => text.split(/(?<=[.!?])\s+|\n+/).filter((s) => s.trim());
 

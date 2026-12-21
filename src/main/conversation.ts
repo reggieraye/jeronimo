@@ -30,9 +30,9 @@ const AT_ONCE = 4;
 const ENOUGH_SECONDS = 270;
 export const ENOUGH_TURNS = 16;
 const TURNS_TO_CLOSE = 2;
-/** The conversation in a placement test is about three minutes long. */
-const TEST_SECONDS = 90;
-export const TEST_TURNS = 6;
+/** The conversation in a placement test is about two minutes long. */
+const TEST_SECONDS = 60;
+export const TEST_TURNS = 4;
 
 const TEST = 'placement ';
 /** The name a placement test's conversation is kept under, where another has the id of its section. */
