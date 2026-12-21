@@ -95,7 +95,7 @@ The logotype is a drawing and sits outside the system.
 - **In the contents, the next section is marked by the Continue button on its row,** not by weight or color. Sections behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Sections ahead are faint.
 - **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
 - **The outline says where you are.** The part being read is strong, parts already met are plain, and parts ahead are faint. Every part is a link. The body carries no second copy of the part's name.
-- **Nothing is centered for effect.** The plate that opens a section is centered, with the section's title under it. Everything else keeps one left edge.
+- **Nothing is centered for effect.** The plate that opens a section is centered, with the section's title under it, and so is the portrait of a conversation partner. Everything else keeps one left edge.
 
 ## Writing rules that go with it
 
@@ -119,7 +119,7 @@ There are three kinds, and each has one look.
 | --- | --- | --- |
 | Action | Moving the learner on: Continue, Begin, Finish. One to a page, apart from the footer | Filled with the language's ink, 44 high |
 | Tool | Doing something inside the page: Play, Hear it, Hold to speak, Check answers, Review | A border in the language's ink, 32 high |
-| Link | Going somewhere else, or a minor choice in a row: Back, Settings, Remove, Take the test | Plain words in the language's ink, underlined under the pointer |
+| Link | Going somewhere else, or a minor choice in a row: Back, Settings, Remove, Take the test | Plain words in the language's ink, underlined under the pointer. In the left menu a part takes the ink instead, and nothing is underlined |
 
 Every control answers the pointer, answers again when pressed, turns faint when it cannot be used, and pulses while a recording is on its way.
 
@@ -141,7 +141,7 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 | block | 72 | One block of a page and the next |
 
 - Blocks on a page are 72 pixels apart; lines inside a block are 20 apart.
-- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the section, a measure and a quarter from each. Two measures separate the place from the logotype.
+- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the section, a measure and a half from each, and the parts begin the same distance below the name. Two measures separate the place from the logotype.
 - A source stands 48 pixels clear of the text it credits.
 - Every page begins at the same height, whether it is short or long. A long page scrolls; content that belongs together is not broken up to fit.
 - **Near and far.** Things that belong together stand at most half as far apart as the groups they form. A word and its buttons are a label apart, and one word stands an item from the next. Short rows of one kind, such as pairs of words to tell apart, stand an edge apart.

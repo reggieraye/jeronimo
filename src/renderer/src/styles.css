@@ -322,6 +322,7 @@ a {
 .action {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   height: 44px;
   background: var(--ink);
   color: var(--on-ink);
@@ -374,6 +375,8 @@ a {
 .tool {
   display: inline-flex;
   align-items: center;
+  /* The words stand in the middle of a button, whatever its width. */
+  justify-content: center;
   flex: none;
   height: 32px;
   padding: 0 var(--space-edge);
@@ -388,6 +391,10 @@ a {
   transition:
     background-color 120ms ease-out,
     border-color 120ms ease-out;
+}
+/* A button that checks a list of answers stands clear of the last of them. */
+.prompts + .tool {
+  margin-top: var(--space-edge);
 }
 .tool:hover:not(:disabled) {
   border-color: var(--ink);
@@ -994,12 +1001,12 @@ input[type='radio']:checked {
 .rail-rule {
   flex: none;
   height: 1px;
-  margin: calc(var(--line) * 1.25) 0;
+  margin: calc(var(--line) * 1.5) 0;
   background: var(--rule);
 }
 /* The name of the lesson, at the size of the text, and a line below it the parts. */
 .rail .t-rail-title.rail-title {
-  margin: 0 0 calc(var(--line) / 2);
+  margin: 0 0 var(--line);
 }
 .rail-item {
   display: flex;
@@ -1013,10 +1020,12 @@ input[type='radio']:checked {
   text-align: left;
   text-decoration: none;
 }
+/* Under the pointer a part takes the language's ink. Nothing in the menu is underlined. */
+button.rail-item {
+  transition: color 120ms ease-out;
+}
 button.rail-item:hover {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
+  color: var(--ink);
 }
 /* The part being read. */
 .rail-item.here {
@@ -1252,8 +1261,10 @@ button.rail-item:hover {
 
 /* ---------- The conversation partner ---------- */
 
+/* The portrait stands in the middle of the column, as the plate does. */
 .character-figure {
   margin: 0;
+  align-self: center;
 }
 /* An old print in one tone on the paper of the page, fading out at its edges. */
 .character {
