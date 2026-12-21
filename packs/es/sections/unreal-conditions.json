@@ -1,0 +1,1516 @@
+{
+  "id": "unreal-conditions",
+  "title": "Unreal Conditions",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: The Milkmaid of Bordeaux",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "goya-milkmaid-bordeaux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: the conditional and si",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Las formas del condicional",
+                "english": "The forms of the conditional"
+              },
+              "body": [
+                {
+                  "target": "El condicional se forma con el infinitivo entero y las terminaciones *‑ía, ‑ías, ‑ía, ‑íamos, ‑íais, ‑ían*. Son las mismas terminaciones del imperfecto de los verbos en *‑er* y en *‑ir*, y valen para los tres grupos de verbos.",
+                  "english": "The conditional is formed from the whole infinitive and the endings *‑ía, ‑ías, ‑ía, ‑íamos, ‑íais, ‑ían*. They are the same endings as in the imperfect of verbs in *‑er* and *‑ir*, and they hold for all three groups of verbs."
+                },
+                {
+                  "target": "Todas las formas llevan acento escrito en la *í*. El condicional dice lo que pasaría, como en *yo viviría en el campo*.",
+                  "english": "Every form has a written accent on the *í*. The conditional says what would happen, as in *yo viviría en el campo*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "hablar",
+                  "comer",
+                  "vivir"
+                ],
+                "rows": [
+                  {
+                    "label": "yo",
+                    "cells": [
+                      "hablar*ía*",
+                      "comer*ía*",
+                      "vivir*ía*"
+                    ]
+                  },
+                  {
+                    "label": "tú",
+                    "cells": [
+                      "hablar*ías*",
+                      "comer*ías*",
+                      "vivir*ías*"
+                    ]
+                  },
+                  {
+                    "label": "él, ella, usted",
+                    "cells": [
+                      "hablar*ía*",
+                      "comer*ía*",
+                      "vivir*ía*"
+                    ]
+                  },
+                  {
+                    "label": "nosotros",
+                    "cells": [
+                      "hablar*íamos*",
+                      "comer*íamos*",
+                      "vivir*íamos*"
+                    ]
+                  },
+                  {
+                    "label": "vosotros",
+                    "cells": [
+                      "hablar*íais*",
+                      "comer*íais*",
+                      "vivir*íais*"
+                    ]
+                  },
+                  {
+                    "label": "ellos, ustedes",
+                    "cells": [
+                      "hablar*ían*",
+                      "comer*ían*",
+                      "vivir*ían*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Las raíces irregulares",
+                "english": "Irregular stems"
+              },
+              "body": [
+                {
+                  "target": "Doce verbos cambian la raíz, y son los mismos que en el futuro. Las terminaciones no cambian. Los verbos formados a partir de ellos hacen lo mismo: *componer* da *compondría*, y *deshacer* da *desharía*.",
+                  "english": "Twelve verbs change their stem, and they are the same ones as in the future. The endings do not change. The verbs built from them do the same: *componer* gives *compondría*, and *deshacer* gives *desharía*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Futuro, yo",
+                  "Condicional, yo"
+                ],
+                "rows": [
+                  {
+                    "label": "tener",
+                    "cells": [
+                      "tendré",
+                      "*tendría*"
+                    ]
+                  },
+                  {
+                    "label": "poner",
+                    "cells": [
+                      "pondré",
+                      "*pondría*"
+                    ]
+                  },
+                  {
+                    "label": "salir",
+                    "cells": [
+                      "saldré",
+                      "*saldría*"
+                    ]
+                  },
+                  {
+                    "label": "venir",
+                    "cells": [
+                      "vendré",
+                      "*vendría*"
+                    ]
+                  },
+                  {
+                    "label": "valer",
+                    "cells": [
+                      "valdré",
+                      "*valdría*"
+                    ]
+                  },
+                  {
+                    "label": "poder",
+                    "cells": [
+                      "podré",
+                      "*podría*"
+                    ]
+                  },
+                  {
+                    "label": "saber",
+                    "cells": [
+                      "sabré",
+                      "*sabría*"
+                    ]
+                  },
+                  {
+                    "label": "caber",
+                    "cells": [
+                      "cabré",
+                      "*cabría*"
+                    ]
+                  },
+                  {
+                    "label": "haber",
+                    "cells": [
+                      "habré",
+                      "*habría*"
+                    ]
+                  },
+                  {
+                    "label": "querer",
+                    "cells": [
+                      "querré",
+                      "*querría*"
+                    ]
+                  },
+                  {
+                    "label": "hacer",
+                    "cells": [
+                      "haré",
+                      "*haría*"
+                    ]
+                  },
+                  {
+                    "label": "decir",
+                    "cells": [
+                      "diré",
+                      "*diría*"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Si con el imperfecto de subjuntivo",
+                "english": "Si with the imperfect subjunctive"
+              },
+              "body": [
+                {
+                  "target": "Para hablar de algo que no es verdad ahora, o que es poco probable, se usa *si* con el imperfecto de subjuntivo, y el condicional en la otra parte de la oración. La forma en *‑se* también sirve: *si tuviese tiempo, iría*.",
+                  "english": "To speak of something that is not true now, or that is unlikely, use *si* with the imperfect subjunctive, and the conditional in the other half of the sentence. The form in *‑se* also works: *si tuviese tiempo, iría*."
+                },
+                {
+                  "target": "Si la condición es posible, se usa *si* con el presente de indicativo, y el presente, el futuro o el imperativo en la otra parte.",
+                  "english": "If the condition is possible, use *si* with the present indicative, and the present, the future, or the imperative in the other half."
+                },
+                {
+                  "target": "Las dos partes pueden ir en cualquier orden. Cuando la parte con *si* va primero, lleva una coma después.",
+                  "english": "The two halves can come in either order. When the half with *si* comes first, a comma follows it."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Posible",
+                    "english": "Possible"
+                  },
+                  {
+                    "target": "Irreal o poco probable",
+                    "english": "Unreal or unlikely"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Tiempo",
+                      "english": "Time"
+                    },
+                    "cells": [
+                      "Si *tengo* tiempo, *voy*.",
+                      "Si *tuviera* tiempo, *iría*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Dinero",
+                      "english": "Money"
+                    },
+                    "cells": [
+                      "Si *ganamos*, *compraremos* una casa.",
+                      "Si *ganáramos*, *compraríamos* una casa."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Lugar",
+                      "english": "Place"
+                    },
+                    "cells": [
+                      "Si *vives* cerca, *puedes* venir a pie.",
+                      "Si *vivieras* cerca, *podrías* venir a pie."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Verdad",
+                      "english": "Truth"
+                    },
+                    "cells": [
+                      "Si *es* verdad, *me alegro*.",
+                      "Si *fuera* verdad, *me alegraría*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Iría* contigo si no *tuviera* que trabajar.",
+                  "gloss": "I would go with you if I did not have to work."
+                },
+                {
+                  "target": "Si yo *fuera* tú, no lo *haría*.",
+                  "gloss": "If I were you, I would not do it."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Nunca el condicional después de si",
+                "english": "Never the conditional after si"
+              },
+              "body": [
+                {
+                  "target": "En estas oraciones, el verbo que sigue a *si* nunca va en condicional. *Si tendría tiempo* es un error, aunque se oye en algunas regiones. El condicional dice la consecuencia, lo que pasaría. La condición va en subjuntivo porque no es real.",
+                  "english": "In these sentences the verb after *si* is never in the conditional. *Si tendría tiempo* is an error, although it is heard in some regions. The conditional gives the consequence, what would happen. The condition is in the subjunctive because it is not real."
+                },
+                {
+                  "target": "Tampoco va nunca en presente de subjuntivo. *Si tenga* no existe.",
+                  "english": "Nor is it ever in the present subjunctive. *Si tenga* does not exist."
+                },
+                {
+                  "target": "Cuando *si* introduce una pregunta indirecta, sí puede llevar condicional. Entonces significa lo mismo que *whether* en inglés.",
+                  "english": "When *si* introduces an indirect question, it can take the conditional. It then means *whether*."
+                }
+              ],
+              "examples": [
+                {
+                  "target": "Si *tuviera* dinero, *viajaría*.",
+                  "gloss": "If I had money, I would travel."
+                },
+                {
+                  "target": "No sé si *aceptaría* ese trabajo.",
+                  "gloss": "I do not know whether I would accept that job."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Escribe la forma del condicional.",
+                "english": "Write the form of the conditional."
+              },
+              "prompts": [
+                {
+                  "prompt": "tener, yo",
+                  "answers": [
+                    "tendría",
+                    "yo tendría"
+                  ]
+                },
+                {
+                  "prompt": "decir, ellos",
+                  "answers": [
+                    "dirían",
+                    "ellos dirían"
+                  ]
+                },
+                {
+                  "prompt": "hacer, nosotros",
+                  "answers": [
+                    "haríamos",
+                    "nosotros haríamos"
+                  ]
+                },
+                {
+                  "prompt": "poder, tú",
+                  "answers": [
+                    "podrías",
+                    "tú podrías"
+                  ]
+                },
+                {
+                  "prompt": "salir, ella",
+                  "answers": [
+                    "saldría",
+                    "ella saldría"
+                  ]
+                },
+                {
+                  "prompt": "saber, ustedes",
+                  "answers": [
+                    "sabrían",
+                    "ustedes sabrían"
+                  ]
+                },
+                {
+                  "prompt": "querer, nosotros",
+                  "answers": [
+                    "querríamos",
+                    "nosotros querríamos"
+                  ]
+                },
+                {
+                  "prompt": "valer, él",
+                  "answers": [
+                    "valdría",
+                    "él valdría"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Completa cada oración con el verbo entre paréntesis. Unas condiciones son posibles y otras son irreales.",
+                "english": "Complete each sentence with the verb in parentheses. Some conditions are possible, and some are unreal."
+              },
+              "prompts": [
+                {
+                  "prompt": "Si ___ (tener) tiempo, iría contigo.",
+                  "answers": [
+                    "tuviera",
+                    "tuviese"
+                  ]
+                },
+                {
+                  "prompt": "Si mañana ___ (llover), nos quedaremos en casa.",
+                  "answers": [
+                    "llueve"
+                  ]
+                },
+                {
+                  "prompt": "Si yo ___ (ser) tú, no le prestaría dinero.",
+                  "answers": [
+                    "fuera",
+                    "fuese"
+                  ]
+                },
+                {
+                  "prompt": "Si ganáramos la lotería, ___ (comprar) una casa en la playa.",
+                  "answers": [
+                    "compraríamos"
+                  ]
+                },
+                {
+                  "prompt": "Si ___ (ver) a Marta, dile que la espero.",
+                  "answers": [
+                    "ves"
+                  ]
+                },
+                {
+                  "prompt": "Si mis abuelos ___ (vivir), estarían orgullosos de ti.",
+                  "answers": [
+                    "vivieran",
+                    "viviesen"
+                  ]
+                },
+                {
+                  "prompt": "Te ___ (decir) la verdad si la supiera.",
+                  "answers": [
+                    "diría"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Cambia las oraciones para que la condición sea irreal.",
+                "english": "Change the sentences so that the condition is unreal."
+              },
+              "prompts": [
+                {
+                  "prompt": "Si tengo tiempo, voy al cine.",
+                  "answers": [
+                    "Si tuviera tiempo, iría al cine.",
+                    "Si tuviese tiempo, iría al cine."
+                  ]
+                },
+                {
+                  "prompt": "Si ahorras un poco, puedes viajar en verano.",
+                  "answers": [
+                    "Si ahorraras un poco, podrías viajar en verano.",
+                    "Si ahorrases un poco, podrías viajar en verano."
+                  ]
+                },
+                {
+                  "prompt": "Si nos toca el premio, lo repartimos.",
+                  "answers": [
+                    "Si nos tocara el premio, lo repartiríamos.",
+                    "Si nos tocase el premio, lo repartiríamos."
+                  ]
+                },
+                {
+                  "prompt": "Si me dicen la verdad, no me enojo.",
+                  "answers": [
+                    "Si me dijeran la verdad, no me enojaría.",
+                    "Si me dijesen la verdad, no me enojaría."
+                  ]
+                },
+                {
+                  "prompt": "Si hace buen tiempo, salimos a caminar.",
+                  "answers": [
+                    "Si hiciera buen tiempo, saldríamos a caminar.",
+                    "Si hiciese buen tiempo, saldríamos a caminar."
+                  ]
+                },
+                {
+                  "prompt": "Si vienes a la fiesta, te presento a mi hermana.",
+                  "answers": [
+                    "Si vinieras a la fiesta, te presentaría a mi hermana.",
+                    "Si vinieses a la fiesta, te presentaría a mi hermana."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "If I had more money, I would pay off my debts.",
+                  "answers": [
+                    "Si tuviera más dinero, pagaría mis deudas.",
+                    "Si yo tuviera más dinero, pagaría mis deudas.",
+                    "Si tuviese más dinero, pagaría mis deudas."
+                  ]
+                },
+                {
+                  "prompt": "What would you do if you won the lottery?",
+                  "answers": [
+                    "¿Qué harías si ganaras la lotería?",
+                    "¿Qué harías si te tocara la lotería?",
+                    "¿Qué harías si ganases la lotería?",
+                    "¿Qué harías si te tocase la lotería?"
+                  ]
+                },
+                {
+                  "prompt": "We would go to the beach if it were not raining.",
+                  "answers": [
+                    "Iríamos a la playa si no estuviera lloviendo.",
+                    "Iríamos a la playa si no lloviera.",
+                    "Iríamos a la playa si no estuviese lloviendo."
+                  ]
+                },
+                {
+                  "prompt": "If she knew the answer, she would tell us.",
+                  "answers": [
+                    "Si supiera la respuesta, nos la diría.",
+                    "Si ella supiera la respuesta, nos la diría.",
+                    "Si supiese la respuesta, nos la diría."
+                  ]
+                },
+                {
+                  "prompt": "I do not know whether I would be able to live without a car.",
+                  "answers": [
+                    "No sé si podría vivir sin coche.",
+                    "No sé si podría vivir sin carro.",
+                    "No sé si podría vivir sin auto."
+                  ]
+                },
+                {
+                  "prompt": "If you lived closer, you could come on foot.",
+                  "answers": [
+                    "Si vivieras más cerca, podrías venir a pie.",
+                    "Si vivieras más cerca, podrías venir caminando.",
+                    "Si vivieses más cerca, podrías venir a pie."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: money, luck, and plans",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "El dinero y el banco",
+                "english": "Money and the bank"
+              },
+              "entries": [
+                {
+                  "headword": "el ahorro, los ahorros",
+                  "gloss": {
+                    "target": "el dinero que se guarda para el futuro",
+                    "english": "savings"
+                  },
+                  "english": {
+                    "target": "savings",
+                    "english": ""
+                  },
+                  "example": "Gastó todos sus ahorros en el viaje.",
+                  "exampleGloss": "She spent all her savings on the trip."
+                },
+                {
+                  "headword": "ahorrar",
+                  "gloss": {
+                    "target": "guardar dinero en lugar de gastarlo",
+                    "english": "to save"
+                  },
+                  "english": {
+                    "target": "to save",
+                    "english": ""
+                  },
+                  "example": "Si ahorrara cien pesos al mes, en un año tendría mil doscientos.",
+                  "exampleGloss": "If I saved a hundred pesos a month, in a year I would have twelve hundred."
+                },
+                {
+                  "headword": "derrochar",
+                  "gloss": {
+                    "target": "gastar dinero sin cuidado, en cosas que no hacen falta",
+                    "english": "to squander"
+                  },
+                  "english": {
+                    "target": "to squander",
+                    "english": ""
+                  },
+                  "example": "Si le tocara la lotería, lo derrocharía todo en un mes.",
+                  "exampleGloss": "If he won the lottery, he would squander it all in a month."
+                },
+                {
+                  "headword": "la deuda, las deudas",
+                  "gloss": {
+                    "target": "el dinero que una persona debe",
+                    "english": "debt"
+                  },
+                  "english": {
+                    "target": "debt",
+                    "english": ""
+                  },
+                  "example": "Con el premio pagaron todas sus deudas.",
+                  "exampleGloss": "With the prize they paid off all their debts."
+                },
+                {
+                  "headword": "el préstamo, los préstamos",
+                  "gloss": {
+                    "target": "el dinero que se recibe y que después hay que devolver",
+                    "english": "loan"
+                  },
+                  "english": {
+                    "target": "loan",
+                    "english": ""
+                  },
+                  "example": "Pidieron un préstamo para comprar el tractor.",
+                  "exampleGloss": "They took out a loan to buy the tractor."
+                },
+                {
+                  "headword": "pedir prestado",
+                  "gloss": {
+                    "target": "pedirle a alguien algo que después se le devolverá",
+                    "english": "to borrow"
+                  },
+                  "english": {
+                    "target": "to borrow",
+                    "english": ""
+                  },
+                  "example": "Le pedí prestados doscientos pesos a mi hermano.",
+                  "exampleGloss": "I borrowed two hundred pesos from my brother."
+                },
+                {
+                  "headword": "la hipoteca, las hipotecas",
+                  "gloss": {
+                    "target": "un préstamo para comprar una casa, que se paga durante muchos años",
+                    "english": "mortgage"
+                  },
+                  "english": {
+                    "target": "mortgage",
+                    "english": ""
+                  },
+                  "example": "Si no tuviéramos hipoteca, viviríamos más tranquilos.",
+                  "exampleGloss": "If we did not have a mortgage, we would live more calmly."
+                },
+                {
+                  "headword": "invertir",
+                  "gloss": {
+                    "target": "poner dinero en algo para ganar más",
+                    "english": "to invest"
+                  },
+                  "english": {
+                    "target": "to invest",
+                    "english": ""
+                  },
+                  "example": "Invirtió su herencia en un restaurante.",
+                  "exampleGloss": "He invested his inheritance in a restaurant."
+                },
+                {
+                  "headword": "el sueldo, los sueldos",
+                  "gloss": {
+                    "target": "el dinero que se recibe cada mes por un trabajo",
+                    "english": "salary"
+                  },
+                  "english": {
+                    "target": "salary",
+                    "english": ""
+                  },
+                  "example": "Con este sueldo no llego a fin de mes.",
+                  "exampleGloss": "On this salary I cannot make it to the end of the month."
+                },
+                {
+                  "headword": "la herencia, las herencias",
+                  "gloss": {
+                    "target": "lo que alguien recibe de un familiar que ha muerto",
+                    "english": "inheritance"
+                  },
+                  "english": {
+                    "target": "inheritance",
+                    "english": ""
+                  },
+                  "example": "Usaron la herencia de su abuela para abrir una tienda.",
+                  "exampleGloss": "They used their grandmother’s inheritance to open a store."
+                },
+                {
+                  "headword": "la caja fuerte, las cajas fuertes",
+                  "gloss": {
+                    "target": "una caja de metal, muy difícil de abrir, donde se guardan cosas de valor",
+                    "english": "safe"
+                  },
+                  "english": {
+                    "target": "safe",
+                    "english": ""
+                  },
+                  "example": "Las joyas están en la caja fuerte.",
+                  "exampleGloss": "The jewels are in the safe."
+                },
+                {
+                  "headword": "el billete, los billetes",
+                  "gloss": {
+                    "target": "dinero de papel",
+                    "english": "bill"
+                  },
+                  "english": {
+                    "target": "bill",
+                    "english": ""
+                  },
+                  "example": "Me pagó con un billete de quinientos pesos.",
+                  "exampleGloss": "She paid me with a five-hundred-peso bill."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "La suerte y la lotería",
+                "english": "Luck and the lottery"
+              },
+              "entries": [
+                {
+                  "headword": "el sorteo, los sorteos",
+                  "gloss": {
+                    "target": "el acto en que se elige al azar quién gana un premio",
+                    "english": "draw"
+                  },
+                  "english": {
+                    "target": "draw",
+                    "english": ""
+                  },
+                  "example": "El sorteo es el 22 de diciembre.",
+                  "exampleGloss": "The draw is on December 22."
+                },
+                {
+                  "headword": "el boleto, los boletos",
+                  "gloss": {
+                    "target": "en México, el papel que se compra para jugar a la lotería, para viajar o para entrar a un espectáculo",
+                    "english": "ticket"
+                  },
+                  "english": {
+                    "target": "ticket",
+                    "english": ""
+                  },
+                  "example": "Compré un boleto de la Lotería Nacional.",
+                  "exampleGloss": "I bought a ticket for the National Lottery."
+                },
+                {
+                  "headword": "el premio mayor, los premios mayores",
+                  "gloss": {
+                    "target": "el primer premio de una lotería; en el sorteo de Navidad de España se llama el Gordo",
+                    "english": "jackpot"
+                  },
+                  "english": {
+                    "target": "jackpot",
+                    "english": ""
+                  },
+                  "example": "Nadie ganó el premio mayor esta semana.",
+                  "exampleGloss": "Nobody won the jackpot this week."
+                },
+                {
+                  "headword": "la participación, las participaciones",
+                  "gloss": {
+                    "target": "una pequeña parte de un número de lotería, que vende un grupo o una asociación",
+                    "english": "share"
+                  },
+                  "english": {
+                    "target": "share",
+                    "english": ""
+                  },
+                  "example": "Compramos una participación entre los cuatro.",
+                  "exampleGloss": "The four of us bought a share together."
+                },
+                {
+                  "headword": "tocarle a alguien",
+                  "gloss": {
+                    "target": "ser para alguien, por suerte, el premio de un sorteo",
+                    "english": "to win, of a prize"
+                  },
+                  "english": {
+                    "target": "to win, of a prize",
+                    "english": ""
+                  },
+                  "example": "Le tocó el premio mayor.",
+                  "exampleGloss": "He won the jackpot."
+                },
+                {
+                  "headword": "el azar",
+                  "gloss": {
+                    "target": "lo que pasa sin una causa que se conozca, como en un juego",
+                    "english": "chance"
+                  },
+                  "english": {
+                    "target": "chance",
+                    "english": ""
+                  },
+                  "example": "Los números se eligen al azar.",
+                  "exampleGloss": "The numbers are chosen at random."
+                },
+                {
+                  "headword": "apostar",
+                  "gloss": {
+                    "target": "jugarse dinero a que algo va a pasar",
+                    "english": "to bet"
+                  },
+                  "english": {
+                    "target": "to bet",
+                    "english": ""
+                  },
+                  "example": "Apostó cien pesos a que ganaría su equipo.",
+                  "exampleGloss": "He bet a hundred pesos that his team would win."
+                },
+                {
+                  "headword": "la racha, las rachas",
+                  "gloss": {
+                    "target": "un tiempo seguido de buena o de mala suerte",
+                    "english": "streak"
+                  },
+                  "english": {
+                    "target": "streak",
+                    "english": ""
+                  },
+                  "example": "Llevo una racha de mala suerte.",
+                  "exampleGloss": "I am on a run of bad luck."
+                },
+                {
+                  "headword": "el golpe de suerte, los golpes de suerte",
+                  "gloss": {
+                    "target": "algo bueno que pasa de repente, sin que nadie lo espere",
+                    "english": "stroke of luck"
+                  },
+                  "english": {
+                    "target": "stroke of luck",
+                    "english": ""
+                  },
+                  "example": "Encontrar ese departamento fue un golpe de suerte.",
+                  "exampleGloss": "Finding that apartment was a stroke of luck."
+                },
+                {
+                  "headword": "repartir",
+                  "gloss": {
+                    "target": "dividir algo entre varias personas",
+                    "english": "to share out"
+                  },
+                  "english": {
+                    "target": "to share out",
+                    "english": ""
+                  },
+                  "example": "Si ganáramos, repartiríamos el premio entre los cuatro.",
+                  "exampleGloss": "If we won, we would share the prize among the four of us."
+                },
+                {
+                  "headword": "la envidia",
+                  "gloss": {
+                    "target": "el disgusto de ver que otro tiene algo que uno quisiera tener",
+                    "english": "envy"
+                  },
+                  "english": {
+                    "target": "envy",
+                    "english": ""
+                  },
+                  "example": "No sintió envidia de sus vecinos.",
+                  "exampleGloss": "He felt no envy toward his neighbors."
+                },
+                {
+                  "headword": "arrepentirse de",
+                  "gloss": {
+                    "target": "sentir que no se debió hacer algo",
+                    "english": "to regret"
+                  },
+                  "english": {
+                    "target": "to regret",
+                    "english": ""
+                  },
+                  "example": "Nunca se arrepintió de haberse ido a vivir allí.",
+                  "exampleGloss": "He never regretted going to live there."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Los planes y lo que puede salir mal",
+                "english": "Plans and what can go wrong"
+              },
+              "entries": [
+                {
+                  "headword": "planear",
+                  "gloss": {
+                    "target": "pensar con cuidado cómo se va a hacer algo",
+                    "english": "to plan"
+                  },
+                  "english": {
+                    "target": "to plan",
+                    "english": ""
+                  },
+                  "example": "Llevan meses planeando el viaje.",
+                  "exampleGloss": "They have been planning the trip for months."
+                },
+                {
+                  "headword": "prever",
+                  "gloss": {
+                    "target": "pensar antes lo que puede pasar",
+                    "english": "to foresee"
+                  },
+                  "english": {
+                    "target": "to foresee",
+                    "english": ""
+                  },
+                  "example": "Nadie previó que llovería tanto.",
+                  "exampleGloss": "Nobody foresaw that it would rain so much."
+                },
+                {
+                  "headword": "el imprevisto, los imprevistos",
+                  "gloss": {
+                    "target": "algo que pasa sin que nadie lo espere",
+                    "english": "unforeseen event"
+                  },
+                  "english": {
+                    "target": "unforeseen event",
+                    "english": ""
+                  },
+                  "example": "Si surgiera algún imprevisto, te llamaría.",
+                  "exampleGloss": "If anything unexpected came up, I would call you."
+                },
+                {
+                  "headword": "el riesgo, los riesgos",
+                  "gloss": {
+                    "target": "la posibilidad de que algo salga mal",
+                    "english": "risk"
+                  },
+                  "english": {
+                    "target": "risk",
+                    "english": ""
+                  },
+                  "example": "Es un plan con muchos riesgos.",
+                  "exampleGloss": "It is a plan with many risks."
+                },
+                {
+                  "headword": "arriesgarse",
+                  "gloss": {
+                    "target": "hacer algo aunque pueda salir mal",
+                    "english": "to take a risk"
+                  },
+                  "english": {
+                    "target": "to take a risk",
+                    "english": ""
+                  },
+                  "example": "Yo no me arriesgaría tanto.",
+                  "exampleGloss": "I would not take such a risk."
+                },
+                {
+                  "headword": "salir mal",
+                  "gloss": {
+                    "target": "no tener el resultado que se esperaba",
+                    "english": "to go wrong"
+                  },
+                  "english": {
+                    "target": "to go wrong",
+                    "english": ""
+                  },
+                  "example": "¿Y si algo sale mal?",
+                  "exampleGloss": "And what if something goes wrong?"
+                },
+                {
+                  "headword": "por si acaso",
+                  "gloss": {
+                    "target": "para estar preparado, si llega a pasar algo",
+                    "english": "just in case"
+                  },
+                  "english": {
+                    "target": "just in case",
+                    "english": ""
+                  },
+                  "example": "Lleva un suéter, por si acaso.",
+                  "exampleGloss": "Take a sweater, just in case."
+                },
+                {
+                  "headword": "en caso de que",
+                  "gloss": {
+                    "target": "si llega a pasar algo; siempre lleva subjuntivo",
+                    "english": "in case"
+                  },
+                  "english": {
+                    "target": "in case",
+                    "english": ""
+                  },
+                  "example": "En caso de que llueva, la fiesta será adentro.",
+                  "exampleGloss": "In case it rains, the party will be indoors."
+                },
+                {
+                  "headword": "a lo mejor",
+                  "gloss": {
+                    "target": "quizás; va con indicativo",
+                    "english": "maybe"
+                  },
+                  "english": {
+                    "target": "maybe",
+                    "english": ""
+                  },
+                  "example": "A lo mejor nos toca este año.",
+                  "exampleGloss": "Maybe we will win this year."
+                },
+                {
+                  "headword": "el cómplice, los cómplices",
+                  "gloss": {
+                    "target": "la persona que ayuda a otra a cometer un delito",
+                    "english": "accomplice"
+                  },
+                  "english": {
+                    "target": "accomplice",
+                    "english": ""
+                  },
+                  "example": "La policía buscaba a su cómplice.",
+                  "exampleGloss": "The police were looking for his accomplice."
+                },
+                {
+                  "headword": "huir",
+                  "gloss": {
+                    "target": "irse muy rápido para escapar de algo",
+                    "english": "to flee"
+                  },
+                  "english": {
+                    "target": "to flee",
+                    "english": ""
+                  },
+                  "example": "Huyeron por la puerta de atrás.",
+                  "exampleGloss": "They fled through the back door."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Palabras de conversación",
+                "english": "Words of conversation"
+              },
+              "entries": [
+                {
+                  "headword": "¡aguas!",
+                  "gloss": {
+                    "target": "en México, se dice para avisar de un peligro",
+                    "english": "watch out!"
+                  },
+                  "english": {
+                    "target": "watch out!",
+                    "english": ""
+                  },
+                  "example": "—¡Aguas, que viene un carro!",
+                  "exampleGloss": "“Watch out, there’s a car coming!”"
+                },
+                {
+                  "headword": "híjole",
+                  "gloss": {
+                    "target": "en México, muestra sorpresa o disgusto ante un problema",
+                    "english": "oh, man"
+                  },
+                  "english": {
+                    "target": "oh, man",
+                    "english": ""
+                  },
+                  "example": "—Híjole, se me olvidó la cartera.",
+                  "exampleGloss": "“Oh, man, I forgot my wallet.”"
+                },
+                {
+                  "headword": "¿neta?",
+                  "gloss": {
+                    "target": "en México, sirve para preguntar, con sorpresa, si algo es verdad",
+                    "english": "really?"
+                  },
+                  "english": {
+                    "target": "really?",
+                    "english": ""
+                  },
+                  "example": "—Me tocó la lotería. —¿Neta?",
+                  "exampleGloss": "“I won the lottery.” “Really?”"
+                },
+                {
+                  "headword": "ni modo",
+                  "gloss": {
+                    "target": "se dice para aceptar algo que no se puede cambiar",
+                    "english": "oh well"
+                  },
+                  "english": {
+                    "target": "oh well",
+                    "english": ""
+                  },
+                  "example": "—No nos tocó nada. —Ni modo, el año que viene será.",
+                  "exampleGloss": "“We didn’t win anything.” “Oh well, next year.”"
+                },
+                {
+                  "headword": "órale",
+                  "gloss": {
+                    "target": "en México, sirve para aceptar algo, para animar a alguien o para mostrar sorpresa",
+                    "english": "OK; come on; wow"
+                  },
+                  "english": {
+                    "target": "OK; come on; wow",
+                    "english": ""
+                  },
+                  "example": "—¿Nos vemos a las ocho? —Órale.",
+                  "exampleGloss": "“Shall we meet at eight?” “OK.”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: The Village That Won the Lottery",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "El pueblo al que le tocó el Gordo",
+              "paragraphs": [
+                "Cada 22 de diciembre, millones de españoles encienden la televisión para seguir el sorteo de la Lotería de Navidad, que se celebra desde 1812. Los niños de un colegio de Madrid cantan los números premiados, y el primer premio se llama el Gordo. Casi nadie lo gana, pero casi todos saben qué harían si les tocara.",
+                "Sodeto es un pueblo pequeño de los Monegros, en la provincia de Huesca, en Aragón. Se construyó a mediados del siglo XX para familias de agricultores. Allí, la Asociación de Amas de Casa compraba cada año un número de la lotería de Navidad y lo vendía en participaciones, casa por casa. Una pequeña parte de lo que se pagaba por cada participación era para la asociación, y muchos vecinos las compraban para ayudarla.",
+                "El 22 de diciembre de 2011, el Gordo fue para el 58268, el número de las amas de casa. Casi todas las familias del pueblo tenían al menos una participación. Muchos vecinos eran agricultores que sufrían una dura sequía, y otros se habían quedado sin trabajo con la crisis. Ese día salieron a la plaza a celebrarlo. Después, unos pagaron sus deudas y otros compraron un tractor o un sistema de riego nuevo. Según contaron, nadie derrochó el dinero.",
+                "Solo un vecino se quedó sin nada. Era Costis Mitsotakis, un cineasta griego que se había ido a vivir a Sodeto con su pareja, cuya abuela vivía allí. Las señoras de la asociación habían pasado por las casas vendiendo participaciones, pero a su puerta no llamó nadie. Él vivía apartado, en un viejo granero que estaba arreglando a las afueras. Cuando empezó la fiesta, tomó su cámara y se puso a grabar a sus vecinos.",
+                "No se quejó. Al día siguiente lo llamó un vecino para comprarle un terreno que llevaba tiempo intentando vender, y poco después llamó otro. Mitsotakis no quiso que compitieran por el terreno, porque en un pueblo tan pequeño, explicó, no conviene que haya malos sentimientos. Años después, cuando le preguntaron si sentía envidia, contestó que no. Seguía en Sodeto y preparaba un documental sobre cómo había cambiado el pueblo. Desde entonces, las participaciones de la asociación se agotan en pocos días. Si el Gordo volviera a caer en Sodeto, nadie se quedaría sin su parte."
+              ],
+              "source": "Written for this course, from “El Gordo”, an episode of the radio program 99% Invisible (2017), a report in The Irish Times, and Spanish press reports of December 2011. The sources do not agree on the size of the prize or of the village, so those figures are left out"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "La lechera",
+              "paragraphs": [
+                "Llevaba en la cabeza\nuna lechera el cántaro al mercado\ncon aquella presteza,\naquel aire sencillo, aquel agrado,\nque va diciendo a todo el que lo advierte\n¡Yo si que estoy contenta con mi suerte!\nPorque no apetecía\nmás compañía que su pensamiento,\nque alegre le ofrecía\ninocentes ideas de contento.\nMarchaba sola la feliz lechera,\ny decía entre sí de esta manera:\n\"Esta leche vendida,\nen limpio me dará tanto dinero,\ny con esta partida\nun canasto de huevos comprar quiero,\npara sacar cien pollos, que al estío\nmerodeen cantando el pío, pío\"\n\"Del importe logrado\nde tanto pollo mercaré un cochino;\ncon bellota, salvado,\nberza, castaña engordará sin tino;\ntanto que puede ser que yo consiga\nver como se le arrastra la barriga\"\n\"Llevarélo al mercado:\nsacaré de él sin duda buen dinero;\ncompraré de contado\nuna robusta vaca y un ternero,\nque salte y corra toda la campaña,\nhasta el monte cercano a la cabaña\".\nCon este pensamiento\nenajenada, brinca de manera\nque a su salto violento\nel cántaro cayó. ¡Pobre lechera!\n¡Qué compasión! Adiós leche, dinero,\nhuevos, pollos, lechón, vaca y ternero.\n¡Oh loca fantasía!,\n¡Qué palacios fabricas en el viento!\nModera tu alegría;\nno sea que saltando de contento,\nal contemplar dichosa tu mudanza,\nquiebre tu cantarilla la esperanza.\nNo seas ambiciosa\nde mejor o más próspera fortuna;\nque vivirás ansiosa\nsin que pueda saciarte cosa alguna.\nNo anheles impaciente el bien futuro:\nmira que ni el presente está seguro."
+              ],
+              "source": "Félix María de Samaniego, Fábulas morales (1781), as transcribed on Wikisource"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Contesta en español, con oraciones completas.",
+                "english": "Answer in Spanish, in complete sentences."
+              },
+              "prompts": [
+                {
+                  "prompt": "¿Qué hacía cada año la Asociación de Amas de Casa de Sodeto?",
+                  "answers": [
+                    "Compraba un número de la lotería de Navidad y lo vendía en participaciones, casa por casa.",
+                    "Compraba un número de lotería y lo vendía en participaciones.",
+                    "Compraba un número de la lotería de Navidad y lo vendía en participaciones."
+                  ]
+                },
+                {
+                  "prompt": "¿Por qué no tenía participación Costis Mitsotakis?",
+                  "answers": [
+                    "Porque nadie llamó a su puerta.",
+                    "Porque las señoras de la asociación no llamaron a su puerta.",
+                    "No tenía participación porque nadie llamó a su puerta."
+                  ]
+                },
+                {
+                  "prompt": "Según el texto, ¿qué pasaría si el Gordo volviera a caer en Sodeto?",
+                  "answers": [
+                    "Nadie se quedaría sin su parte.",
+                    "Si el Gordo volviera a caer en Sodeto, nadie se quedaría sin su parte.",
+                    "Nadie se quedaría sin parte."
+                  ]
+                },
+                {
+                  "prompt": "En la fábula, ¿qué compraría la lechera con el dinero del cochino?",
+                  "answers": [
+                    "Compraría una vaca y un ternero.",
+                    "Compraría una robusta vaca y un ternero.",
+                    "Con el dinero del cochino compraría una vaca y un ternero."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Si nos tocara el Gordo",
+              "instruction": {
+                "target": "Escucha el relato una vez sin leerlo. Después escribe las cinco oraciones que se te leen.",
+                "english": "Listen to the story once. Then write down the five sentences that are read to you."
+              },
+              "text": [
+                "En mi pueblo todos compramos lotería en Navidad. Este año la asociación eligió un número que termina en siete, y mi vecina Carmen dice que es el bueno. Ayer, tomando un café, nos preguntamos qué haríamos si nos tocara.",
+                "Carmen lo tiene muy claro. Si le tocara el Gordo, pagaría la hipoteca. Al día siguiente dejaría su trabajo en la fábrica y se iría a Buenos Aires a conocer a sus primos, a los que solo ha visto en fotos. Si sobrara dinero, le compraría un tractor a su hermano.",
+                "Yo soy más prudente. Si me tocara, no se lo diría a nadie. Primero pagaría mis deudas y ahorraría la mitad. Con el resto arreglaría el techo de la casa, que tiene goteras desde hace años. Carmen dice que, si yo ganara, mi vida no cambiaría nada. A lo mejor tiene razón."
+              ],
+              "dictation": [
+                "Si le tocara el Gordo, pagaría la hipoteca.",
+                "Si sobrara dinero, le compraría un tractor a su hermano.",
+                "Si me tocara, no se lo diría a nadie.",
+                "Primero pagaría mis deudas y ahorraría la mitad.",
+                "A lo mejor tiene razón."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: planning a bank robbery",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Mateo",
+              "scenario": {
+                "target": "Mateo, tu amigo, piensa robar un banco y quiere que seas su cómplice. Pregúntale qué haría si algo saliera mal, y no lo dejes en paz hasta que tenga una respuesta para cada problema.",
+                "english": "Your friend Mateo plans to rob a bank and wants you to be his accomplice. Ask him what he would do if something went wrong, and do not let him off until he has an answer for each problem."
+              },
+              "brief": "This is an invented comic scene, and you play it completely straight. You are Mateo, an old friend of the learner’s, and you use tú with each other. You are sitting in a café on the main square of your small town in Jalisco, speaking low. You have decided to rob the little bank across the square on Friday, and you want the learner as your accomplice. Your plan is absurd, and you are proud of it. You will go in dressed as mariachis during the bank’s anniversary party, sing one song, ask the teller very politely for the money, and leave on your cousin’s bicycle. You have thought of everything except what could go wrong. Let the learner raise the problems, as in \"¿Y si...?\" and \"¿Qué harías si...?\". Answer each one with an unreal condition and the conditional, such as \"Si llegara la policía, me pondría a cantar otra vez\", and let your answers grow more ridiculous. Ask the learner what they would do in your place, and what they would do with their share. Use the Mexican words ¡aguas!, híjole, ¿neta?, ni modo, and órale where they fit naturally. Never give any detail that would help with a real crime: no methods, tools, weapons, security systems, or real banks. If the learner asks for any, change the subject to the mariachi costumes. Do not correct the learner. If the learner raises enough problems, you decide in the end that it would be simpler to buy a lottery ticket and share it.",
+              "items": [
+                "es.word.complice",
+                "es.word.riesgo",
+                "es.word.arriesgarse",
+                "es.chunk.salir-mal",
+                "es.word.imprevisto",
+                "es.chunk.por-si-acaso",
+                "es.chunk.en-caso-de-que",
+                "es.word.huir",
+                "es.word.repartir",
+                "es.chunk.caja-fuerte",
+                "es.chunk.aguas",
+                "es.chunk.hijole",
+                "es.chunk.neta",
+                "es.chunk.ni-modo",
+                "es.chunk.orale",
+                "es.rule.si-imperfect-subjunctive",
+                "es.rule.conditional-irregular",
+                "es.rule.no-conditional-after-si"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": {
+                "target": "Cuenta qué harías si te tocara la lotería. Tienes tres minutos. Después cuenta lo mismo en un minuto.",
+                "english": "Tell what you would do if you won the lottery. You have three minutes. Then tell the same in one minute."
+              },
+              "minutes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: unreal conditions",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "If I had time, I would go with you.",
+                  "answers": [
+                    "Si tuviera tiempo, iría contigo.",
+                    "Si tuviese tiempo, iría contigo.",
+                    "Iría contigo si tuviera tiempo.",
+                    "Iría contigo si tuviese tiempo.",
+                    "Si yo tuviera tiempo, iría contigo."
+                  ],
+                  "items": [
+                    "es.rule.si-imperfect-subjunctive"
+                  ]
+                },
+                {
+                  "prompt": "If it rains tomorrow, we will stay at home.",
+                  "answers": [
+                    "Si llueve mañana, nos quedaremos en casa.",
+                    "Si mañana llueve, nos quedaremos en casa.",
+                    "Si llueve mañana, nos quedamos en casa.",
+                    "Si llueve mañana, nos vamos a quedar en casa.",
+                    "Si mañana llueve, nos vamos a quedar en casa."
+                  ],
+                  "items": [
+                    "es.rule.si-real-vs-unreal"
+                  ]
+                },
+                {
+                  "prompt": "What would you do if you won the jackpot?",
+                  "answers": [
+                    "¿Qué harías si te tocara el premio mayor?",
+                    "¿Qué harías si ganaras el premio mayor?",
+                    "¿Qué harías si te tocase el premio mayor?",
+                    "¿Qué harías si ganases el premio mayor?",
+                    "¿Qué harías si te tocara el Gordo?",
+                    "¿Qué harías si ganaras el Gordo?"
+                  ],
+                  "items": [
+                    "es.rule.conditional-irregular",
+                    "es.word.premio-mayor",
+                    "es.chunk.tocarle"
+                  ]
+                },
+                {
+                  "prompt": "If we won, we would share out the prize.",
+                  "answers": [
+                    "Si ganáramos, repartiríamos el premio.",
+                    "Si ganásemos, repartiríamos el premio.",
+                    "Si ganáramos, nos repartiríamos el premio."
+                  ],
+                  "items": [
+                    "es.word.repartir",
+                    "es.rule.conditional-regular"
+                  ]
+                },
+                {
+                  "prompt": "If I were you, I would not risk it.",
+                  "answers": [
+                    "Si yo fuera tú, no me arriesgaría.",
+                    "Si fuera tú, no me arriesgaría.",
+                    "Si yo fuese tú, no me arriesgaría.",
+                    "Yo que tú, no me arriesgaría.",
+                    "Yo en tu lugar no me arriesgaría."
+                  ],
+                  "items": [
+                    "es.word.arriesgarse",
+                    "es.rule.no-conditional-after-si"
+                  ]
+                },
+                {
+                  "prompt": "Take some money with you, just in case.",
+                  "answers": [
+                    "Lleva algo de dinero, por si acaso.",
+                    "Llévate algo de dinero, por si acaso.",
+                    "Lleva un poco de dinero, por si acaso.",
+                    "Llévate un poco de dinero, por si acaso."
+                  ],
+                  "items": [
+                    "es.chunk.por-si-acaso"
+                  ]
+                },
+                {
+                  "prompt": "They paid off their debts with the inheritance.",
+                  "answers": [
+                    "Pagaron sus deudas con la herencia.",
+                    "Con la herencia pagaron sus deudas."
+                  ],
+                  "items": [
+                    "es.word.deuda",
+                    "es.word.herencia"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al inglés.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Si no tuviéramos hipoteca, ahorraríamos más.",
+                  "target": true,
+                  "answers": [
+                    "If we did not have a mortgage, we would save more.",
+                    "If we didn’t have a mortgage, we would save more.",
+                    "If we had no mortgage, we would save more.",
+                    "If we didn’t have a mortgage, we’d save more.",
+                    "If we didn't have a mortgage, we would save more."
+                  ],
+                  "items": [
+                    "es.word.hipoteca",
+                    "es.word.ahorrar"
+                  ]
+                },
+                {
+                  "prompt": "A lo mejor nos toca este año.",
+                  "target": true,
+                  "answers": [
+                    "Maybe we will win this year.",
+                    "Maybe we’ll win this year.",
+                    "Perhaps we will win this year.",
+                    "Maybe we'll win this year.",
+                    "Maybe we will win it this year."
+                  ],
+                  "items": [
+                    "es.chunk.a-lo-mejor",
+                    "es.chunk.tocarle"
+                  ]
+                },
+                {
+                  "prompt": "¿Y si algo saliera mal?",
+                  "target": true,
+                  "answers": [
+                    "And what if something went wrong?",
+                    "What if something went wrong?",
+                    "And if something went wrong?",
+                    "What if something goes wrong?"
+                  ],
+                  "items": [
+                    "es.chunk.salir-mal"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Escribe entre ocho y diez oraciones sobre cómo sería tu vida si vivieras en otro país. Di dónde vivirías, en qué trabajarías y qué extrañarías. Usa al menos cinco oraciones con *si* y el imperfecto de subjuntivo.",
+                "english": "Write eight to ten sentences about what your life would be like if you lived in another country. Say where you would live, what work you would do, and what you would miss. Use at least five sentences with *si* and the imperfect subjunctive."
+              },
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Respuestas para repasar",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

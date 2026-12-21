@@ -1,0 +1,1641 @@
+{
+  "id": "reported-speech",
+  "title": "Reported Speech",
+  "parts": [
+    {
+      "kind": "art",
+      "title": "Plate: two women at a window",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "murillo-two-women-window"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: reported speech",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Dice que viene, dijo que venía",
+                "english": "Dice que viene and dijo que venía"
+              },
+              "body": [
+                {
+                  "target": "Cuando el verbo de decir está en presente (*dice*, *cuenta*, *pregunta*), el verbo de lo que se dijo no cambia de tiempo. Solo cambian la persona y, a veces, los pronombres.",
+                  "english": "When the verb of saying is in the present (*dice*, *cuenta*, *pregunta*), the verb of what was said keeps its tense. Only the person changes, and sometimes the pronouns."
+                },
+                {
+                  "target": "Cuando el verbo de decir está en pasado (*dijo*, *contó*, *explicó*), el otro verbo da un paso hacia atrás. El presente pasa a imperfecto, el pretérito y el perfecto pasan a pluscuamperfecto, y el futuro pasa a condicional. El imperfecto, el condicional y el pluscuamperfecto no cambian.",
+                  "english": "When the verb of saying is in the past (*dijo*, *contó*, *explicó*), the other verb takes a step back. The present becomes the imperfect, the preterite and the present perfect become the pluperfect, and the future becomes the conditional. The imperfect, the conditional, and the pluperfect do not change."
+                },
+                {
+                  "target": "En la conversación, si lo que se dijo sigue siendo verdad, a menudo se deja el presente: *Me dijo que viene mañana.* También se oye el pretérito en lugar del pluscuamperfecto: *Dijo que llegó ayer.*",
+                  "english": "In conversation, if what was said is still true, the present is often kept: *Me dijo que viene mañana.* The preterite is also heard in place of the pluperfect: *Dijo que llegó ayer.*"
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Lo que se dijo",
+                    "english": "What was said"
+                  },
+                  {
+                    "target": "Lo que se cuenta después",
+                    "english": "What is reported later"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Presente",
+                      "english": "Present"
+                    },
+                    "cells": [
+                      "«*Vivo* en Quito.»",
+                      "Dijo que *vivía* en Quito."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pretérito",
+                      "english": "Preterite"
+                    },
+                    "cells": [
+                      "«*Perdí* las llaves.»",
+                      "Dijo que *había perdido* las llaves."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pretérito perfecto",
+                      "english": "Present perfect"
+                    },
+                    "cells": [
+                      "«*He terminado*.»",
+                      "Dijo que *había terminado*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Futuro",
+                      "english": "Future"
+                    },
+                    "cells": [
+                      "«Lo *haré* yo.»",
+                      "Dijo que lo *haría* él."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Ir a + infinitivo",
+                      "english": "Ir a + infinitive"
+                    },
+                    "cells": [
+                      "«*Voy a llamar* a la policía.»",
+                      "Dijo que *iba a llamar* a la policía."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Imperfecto",
+                      "english": "Imperfect"
+                    },
+                    "cells": [
+                      "«Antes *trabajaba* aquí.»",
+                      "Dijo que antes *trabajaba* allí."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Condicional",
+                      "english": "Conditional"
+                    },
+                    "cells": [
+                      "«Yo no lo *haría*.»",
+                      "Dijo que él no lo *haría*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pluscuamperfecto",
+                      "english": "Pluperfect"
+                    },
+                    "cells": [
+                      "«Ya *había salido*.»",
+                      "Dijo que ya *había salido*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Presente de subjuntivo",
+                      "english": "Present subjunctive"
+                    },
+                    "cells": [
+                      "«Quiero que me *ayudes*.»",
+                      "Dijo que quería que lo *ayudara*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Ana *dice* que no *puede* venir.",
+                  "gloss": "Ana says that she cannot come."
+                },
+                {
+                  "target": "Ana *dijo* que no *podía* venir.",
+                  "gloss": "Ana said that she could not come."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Las órdenes y los ruegos",
+                "english": "Commands and requests"
+              },
+              "body": [
+                {
+                  "target": "Una orden o un ruego en imperativo se cuenta con *que* y el subjuntivo. Después de *dice* o *pide* va el presente de subjuntivo. Después de *dijo* o *pidió* va el imperfecto de subjuntivo.",
+                  "english": "A command or a request in the imperative is reported with *que* and the subjunctive. After *dice* or *pide* comes the present subjunctive. After *dijo* or *pidió* comes the imperfect subjunctive."
+                },
+                {
+                  "target": "Con *decir*, el modo cambia el sentido. *Me dijo que venía* da una información: él venía. *Me dijo que viniera* da una orden: yo tenía que ir. Lo mismo pasa con *advertir*, *escribir* y *gritar*.",
+                  "english": "With *decir*, the mood changes the meaning. *Me dijo que venía* gives information: he was coming. *Me dijo que viniera* gives an order: I had to go. The same holds for *advertir*, *escribir*, and *gritar*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Lo que se dijo",
+                    "english": "What was said"
+                  },
+                  {
+                    "target": "Me dice que...",
+                    "english": "Me dice que..."
+                  },
+                  {
+                    "target": "Me dijo que...",
+                    "english": "Me dijo que..."
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Afirmativo",
+                      "english": "Affirmative"
+                    },
+                    "cells": [
+                      "«*Llámame*.»",
+                      "Me pide que lo *llame*.",
+                      "Me pidió que lo *llamara*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Negativo",
+                      "english": "Negative"
+                    },
+                    "cells": [
+                      "«No *toquen* nada.»",
+                      "Nos dice que no *toquemos* nada.",
+                      "Nos dijo que no *tocáramos* nada."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Con ir y venir",
+                      "english": "With ir and venir"
+                    },
+                    "cells": [
+                      "«*Ven* temprano.»",
+                      "Me dice que *vaya* temprano.",
+                      "Me dijo que *fuera* temprano."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Con llevar y traer",
+                      "english": "With llevar and traer"
+                    },
+                    "cells": [
+                      "«*Tráeme* el libro.»",
+                      "Me pide que le *lleve* el libro.",
+                      "Me pidió que le *llevara* el libro."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Me *dijo* que *venía*.",
+                  "gloss": "He told me that he was coming."
+                },
+                {
+                  "target": "Me *dijo* que *viniera*.",
+                  "gloss": "He told me to come."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Las preguntas",
+                "english": "Questions"
+              },
+              "body": [
+                {
+                  "target": "Una pregunta de sí o no se cuenta con *si*. Una pregunta con *qué*, *quién*, *dónde*, *cuándo*, *cómo* o *por qué* conserva esa palabra, con su acento. El verbo cambia de tiempo como en las demás oraciones.",
+                  "english": "A yes-or-no question is reported with *si*. A question with *qué*, *quién*, *dónde*, *cuándo*, *cómo*, or *por qué* keeps that word, with its accent. The verb changes tense as in other sentences."
+                },
+                {
+                  "target": "En la conversación se oye a menudo *que* delante: *Me preguntó que si iba.* Por escrito se pone solo *si*.",
+                  "english": "In conversation *que* is often heard in front: *Me preguntó que si iba.* In writing only *si* is used."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Lo que se dijo",
+                    "english": "What was said"
+                  },
+                  {
+                    "target": "Lo que se cuenta después",
+                    "english": "What is reported later"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Sí o no",
+                      "english": "Yes or no"
+                    },
+                    "cells": [
+                      "«¿*Vas* a la junta?»",
+                      "Me preguntó *si iba* a la junta."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Dónde",
+                      "english": "Where"
+                    },
+                    "cells": [
+                      "«¿Dónde *vives*?»",
+                      "Me preguntó *dónde vivía*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Quién",
+                      "english": "Who"
+                    },
+                    "cells": [
+                      "«¿Quién lo *dijo*?»",
+                      "Quería saber *quién* lo *había dicho*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Qué",
+                      "english": "What"
+                    },
+                    "cells": [
+                      "«¿Qué *piensas* hacer?»",
+                      "Me preguntó *qué pensaba* hacer."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Cuándo",
+                      "english": "When"
+                    },
+                    "cells": [
+                      "«¿Cuándo *vas a pagar*?»",
+                      "Le preguntaron *cuándo iba a pagar*."
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Hoy, aquí y este",
+                "english": "Hoy, aquí, and este"
+              },
+              "body": [
+                {
+                  "target": "Cuando se cuenta lo que alguien dijo en otro día o en otro lugar, cambian también las palabras de tiempo y de lugar. Si el día y el lugar son los mismos, no cambian.",
+                  "english": "When you report what someone said on another day or in another place, the words of time and place change too. If the day and the place are the same, they do not change."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Lo que se dijo",
+                    "english": "What was said"
+                  },
+                  {
+                    "target": "Lo que se cuenta después",
+                    "english": "What is reported later"
+                  }
+                ],
+                "rows": [
+                  {
+                    "cells": [
+                      "hoy",
+                      "ese día, aquel día"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "ayer",
+                      "el día anterior"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "mañana",
+                      "al día siguiente"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "ahora",
+                      "entonces, en ese momento"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "la semana que viene",
+                      "la semana siguiente"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "aquí",
+                      "allí, allá"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "este, esta",
+                      "ese, esa, aquel, aquella"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "venir, traer",
+                      "ir, llevar"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "«*Hoy* no puedo, pero *mañana* vengo.» → Dijo que *ese día* no podía, pero que *al día siguiente* iba.",
+                  "gloss": "“I can’t today, but I’ll come tomorrow.” → He said that he could not that day, but that he would go the next day."
+                },
+                {
+                  "target": "«*Esta* casa es de mi abuela.» → Dijo que *esa* casa era de su abuela.",
+                  "gloss": "“This house belongs to my grandmother.” → She said that that house belonged to her grandmother."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Un correo sobre una junta",
+                "english": "An email about a meeting"
+              },
+              "body": [
+                {
+                  "target": "Un correo que cuenta lo que se decidió en una junta empieza con un saludo y una oración que dice de qué se trata. Después cuenta lo que se dijo, con verbos de decir en pasado, y lo que se acordó. Termina con una despedida y el nombre.",
+                  "english": "An email that reports what was decided at a meeting begins with a greeting and a sentence that says what it is about. Then it reports what was said, with verbs of saying in the past, and what was agreed. It ends with a closing and the name."
+                },
+                {
+                  "target": "A los vecinos o a los compañeros de trabajo se les escribe *Estimados vecinos:* o *Estimada señora Ruiz:*, y a los amigos *Hola a todos:*. Después del saludo van dos puntos. Las despedidas más comunes son *Saludos cordiales* y *Atentamente*, y entre amigos *Un abrazo*.",
+                  "english": "To neighbors or colleagues you write *Estimados vecinos:* or *Estimada señora Ruiz:*, and to friends *Hola a todos:*. A colon follows the greeting. The most common closings are *Saludos cordiales* and *Atentamente*, and between friends *Un abrazo*."
+                }
+              ],
+              "examples": [
+                {
+                  "target": "Estimados vecinos:",
+                  "gloss": "Dear neighbors,"
+                },
+                {
+                  "target": "Les escribo para informarles de lo que se acordó en la junta del martes.",
+                  "gloss": "I am writing to tell you what was agreed at Tuesday’s meeting."
+                },
+                {
+                  "target": "La administradora explicó que el elevador estaría descompuesto hasta el día 15.",
+                  "gloss": "The manager explained that the elevator would be out of order until the 15th."
+                },
+                {
+                  "target": "Varios vecinos se quejaron de que la puerta de la entrada se quedaba abierta de noche.",
+                  "gloss": "Several neighbors complained that the front door was left open at night."
+                },
+                {
+                  "target": "La señora Ruiz preguntó si se podían tener perros, y se acordó que sí.",
+                  "gloss": "Mrs. Ruiz asked whether dogs were allowed, and it was agreed that they were."
+                },
+                {
+                  "target": "También se decidió que cada departamento pagaría doscientos pesos más al mes.",
+                  "gloss": "It was also decided that each apartment would pay two hundred pesos more a month."
+                },
+                {
+                  "target": "Quedo a sus órdenes para cualquier duda.",
+                  "gloss": "Please let me know if you have any questions."
+                },
+                {
+                  "target": "Saludos cordiales,",
+                  "gloss": "Kind regards,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Completa lo que se cuenta después con el verbo entre paréntesis.",
+                "english": "Complete the report with the verb in parentheses."
+              },
+              "prompts": [
+                {
+                  "prompt": "«Vivo en Quito.» Dijo que ___ (vivir) en Quito.",
+                  "answers": [
+                    "vivía"
+                  ]
+                },
+                {
+                  "prompt": "«He perdido las llaves.» Dijo que ___ (perder) las llaves.",
+                  "answers": [
+                    "había perdido"
+                  ]
+                },
+                {
+                  "prompt": "«Volveré el lunes.» Dijo que ___ (volver) el lunes.",
+                  "answers": [
+                    "volvería"
+                  ]
+                },
+                {
+                  "prompt": "«Ya lo sabía.» Dijo que ya lo ___ (saber).",
+                  "answers": [
+                    "sabía"
+                  ]
+                },
+                {
+                  "prompt": "«Vengo mañana.» Dice que ___ (venir) mañana.",
+                  "answers": [
+                    "viene"
+                  ]
+                },
+                {
+                  "prompt": "«Llámame.» Me pidió que lo ___ (llamar).",
+                  "answers": [
+                    "llamara",
+                    "llamase"
+                  ]
+                },
+                {
+                  "prompt": "«No hagan ruido.» Nos pidió que no ___ (hacer) ruido.",
+                  "answers": [
+                    "hiciéramos",
+                    "hiciésemos"
+                  ]
+                },
+                {
+                  "prompt": "«¿Tienes hambre?» Me preguntó si ___ (tener) hambre.",
+                  "answers": [
+                    "tenía"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Cuenta lo que te dijeron. Empieza con «Me dijo que...», «Me pidió que...» o «Me preguntó...». Fue otro día y en otro lugar.",
+                "english": "Report what you were told. Begin with «Me dijo que...», «Me pidió que...», or «Me preguntó...». It was on another day and in another place."
+              },
+              "prompts": [
+                {
+                  "prompt": "«Mañana no puedo venir.»",
+                  "answers": [
+                    "Me dijo que al día siguiente no podía venir.",
+                    "Me dijo que al día siguiente no podía ir.",
+                    "Me dijo que no podía venir al día siguiente.",
+                    "Me dijo que no podía ir al día siguiente."
+                  ]
+                },
+                {
+                  "prompt": "«¿Dónde dejaste el coche?»",
+                  "answers": [
+                    "Me preguntó dónde había dejado el coche.",
+                    "Me preguntó dónde había dejado el carro."
+                  ]
+                },
+                {
+                  "prompt": "«Cierra la ventana, por favor.»",
+                  "answers": [
+                    "Me pidió que cerrara la ventana.",
+                    "Me pidió por favor que cerrara la ventana.",
+                    "Me dijo que cerrara la ventana.",
+                    "Me pidió que cerrase la ventana."
+                  ]
+                },
+                {
+                  "prompt": "«Esta casa es de mi abuela.»",
+                  "answers": [
+                    "Me dijo que esa casa era de su abuela.",
+                    "Me dijo que aquella casa era de su abuela."
+                  ]
+                },
+                {
+                  "prompt": "«He visto a tu hermano aquí.»",
+                  "answers": [
+                    "Me dijo que había visto a mi hermano allí.",
+                    "Me dijo que había visto a mi hermano allá.",
+                    "Me dijo que había visto allí a mi hermano.",
+                    "Me dijo que había visto allá a mi hermano."
+                  ]
+                },
+                {
+                  "prompt": "«¿Vas a ir a la fiesta?»",
+                  "answers": [
+                    "Me preguntó si iba a ir a la fiesta."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Completa cada oración con el verbo entre paréntesis, en indicativo o en subjuntivo.",
+                "english": "Complete each sentence with the verb in parentheses, in the indicative or the subjunctive."
+              },
+              "prompts": [
+                {
+                  "prompt": "El guía nos advirtió que el sendero ___ (estar) cerrado.",
+                  "answers": [
+                    "estaba"
+                  ]
+                },
+                {
+                  "prompt": "El guía nos advirtió que no ___ (salir) del sendero.",
+                  "answers": [
+                    "saliéramos",
+                    "saliésemos"
+                  ]
+                },
+                {
+                  "prompt": "Mi hermana me dijo que yo ___ (llegar) temprano, pero no le hice caso.",
+                  "answers": [
+                    "llegara",
+                    "llegase"
+                  ]
+                },
+                {
+                  "prompt": "Le pregunté si ___ (querer) venir con nosotros.",
+                  "answers": [
+                    "quería"
+                  ]
+                },
+                {
+                  "prompt": "Les pedimos que nos ___ (decir) la verdad.",
+                  "answers": [
+                    "dijeran",
+                    "dijesen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "She told me that she was tired.",
+                  "answers": [
+                    "Me dijo que estaba cansada.",
+                    "Ella me dijo que estaba cansada."
+                  ]
+                },
+                {
+                  "prompt": "He asked me where I lived.",
+                  "answers": [
+                    "Me preguntó dónde vivía.",
+                    "Me preguntó dónde vivía yo."
+                  ]
+                },
+                {
+                  "prompt": "They asked us to call them the next day.",
+                  "answers": [
+                    "Nos pidieron que los llamáramos al día siguiente.",
+                    "Nos pidieron que las llamáramos al día siguiente.",
+                    "Nos pidieron que los llamáramos el día siguiente."
+                  ]
+                },
+                {
+                  "prompt": "My neighbor denied that he had seen anything.",
+                  "answers": [
+                    "Mi vecino negó que hubiera visto algo.",
+                    "Mi vecino negó que hubiera visto nada.",
+                    "Mi vecino negó haber visto algo.",
+                    "Mi vecino negó haber visto nada."
+                  ]
+                },
+                {
+                  "prompt": "She said that she would come the next day.",
+                  "answers": [
+                    "Dijo que vendría al día siguiente.",
+                    "Ella dijo que vendría al día siguiente.",
+                    "Dijo que iría al día siguiente.",
+                    "Dijo que vendría el día siguiente."
+                  ]
+                },
+                {
+                  "prompt": "I asked him if he knew the truth.",
+                  "answers": [
+                    "Le pregunté si sabía la verdad.",
+                    "Le pregunté si él sabía la verdad."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": "Vocabulary: saying, news, and rumor",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Los verbos de decir",
+                "english": "Verbs of saying"
+              },
+              "entries": [
+                {
+                  "headword": "negar",
+                  "gloss": {
+                    "target": "decir que algo no es verdad",
+                    "english": "to deny"
+                  },
+                  "english": {
+                    "target": "to deny",
+                    "english": ""
+                  },
+                  "example": "Negó que hubiera estado en la junta.",
+                  "exampleGloss": "He denied that he had been at the meeting."
+                },
+                {
+                  "headword": "advertir",
+                  "gloss": {
+                    "target": "avisar a alguien de un peligro o de un problema",
+                    "english": "to warn"
+                  },
+                  "english": {
+                    "target": "to warn",
+                    "english": ""
+                  },
+                  "example": "Nos advirtió que el puente estaba roto.",
+                  "exampleGloss": "She warned us that the bridge was broken."
+                },
+                {
+                  "headword": "asegurar",
+                  "gloss": {
+                    "target": "decir algo con mucha seguridad, para que otro lo crea",
+                    "english": "to assure"
+                  },
+                  "english": {
+                    "target": "to assure",
+                    "english": ""
+                  },
+                  "example": "Me aseguró que lo había visto con sus propios ojos.",
+                  "exampleGloss": "He assured me that he had seen it with his own eyes."
+                },
+                {
+                  "headword": "quejarse de",
+                  "gloss": {
+                    "target": "decir que algo molesta o no está bien",
+                    "english": "to complain about"
+                  },
+                  "english": {
+                    "target": "to complain about",
+                    "english": ""
+                  },
+                  "example": "Se quejó de que nadie limpiaba la escalera.",
+                  "exampleGloss": "She complained that nobody cleaned the stairs."
+                },
+                {
+                  "headword": "afirmar",
+                  "gloss": {
+                    "target": "decir que algo es verdad",
+                    "english": "to state"
+                  },
+                  "english": {
+                    "target": "to state",
+                    "english": ""
+                  },
+                  "example": "El locutor afirmó que la ciudad estaba en peligro.",
+                  "exampleGloss": "The announcer stated that the city was in danger."
+                },
+                {
+                  "headword": "admitir",
+                  "gloss": {
+                    "target": "reconocer que algo es verdad, aunque cueste",
+                    "english": "to admit"
+                  },
+                  "english": {
+                    "target": "to admit",
+                    "english": ""
+                  },
+                  "example": "Al final admitió que se había equivocado.",
+                  "exampleGloss": "In the end he admitted that he had been wrong."
+                },
+                {
+                  "headword": "confesar",
+                  "gloss": {
+                    "target": "decir algo que se tenía escondido",
+                    "english": "to confess"
+                  },
+                  "english": {
+                    "target": "to confess",
+                    "english": ""
+                  },
+                  "example": "Me confesó que nunca había leído el libro.",
+                  "exampleGloss": "She confessed to me that she had never read the book."
+                },
+                {
+                  "headword": "comentar",
+                  "gloss": {
+                    "target": "decir algo de paso, sin darle mucha importancia",
+                    "english": "to mention"
+                  },
+                  "english": {
+                    "target": "to mention",
+                    "english": ""
+                  },
+                  "example": "Me comentó que se mudaba en marzo.",
+                  "exampleGloss": "He mentioned to me that he was moving in March."
+                },
+                {
+                  "headword": "aclarar",
+                  "gloss": {
+                    "target": "explicar algo para que no haya confusión",
+                    "english": "to clarify"
+                  },
+                  "english": {
+                    "target": "to clarify",
+                    "english": ""
+                  },
+                  "example": "Aclaró que la junta era solo para los dueños.",
+                  "exampleGloss": "She made it clear that the meeting was only for the owners."
+                },
+                {
+                  "headword": "insinuar",
+                  "gloss": {
+                    "target": "dar a entender algo sin decirlo claramente",
+                    "english": "to hint"
+                  },
+                  "english": {
+                    "target": "to hint",
+                    "english": ""
+                  },
+                  "example": "Insinuó que el administrador se quedaba con el dinero.",
+                  "exampleGloss": "He hinted that the manager was keeping the money."
+                },
+                {
+                  "headword": "anunciar",
+                  "gloss": {
+                    "target": "dar a conocer una noticia en público",
+                    "english": "to announce"
+                  },
+                  "english": {
+                    "target": "to announce",
+                    "english": ""
+                  },
+                  "example": "La emisora anunció que todo había sido una obra de teatro.",
+                  "exampleGloss": "The station announced that it had all been a play."
+                },
+                {
+                  "headword": "jurar",
+                  "gloss": {
+                    "target": "asegurar algo con mucha fuerza, poniendo por testigo algo sagrado o querido",
+                    "english": "to swear"
+                  },
+                  "english": {
+                    "target": "to swear",
+                    "english": ""
+                  },
+                  "example": "Juró que no le había dicho nada a nadie.",
+                  "exampleGloss": "She swore that she had not told anyone anything."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Preguntar, enterarse y callar",
+                "english": "Asking, finding out, and keeping quiet"
+              },
+              "entries": [
+                {
+                  "headword": "preguntarse",
+                  "gloss": {
+                    "target": "pensar en algo que uno no sabe",
+                    "english": "to wonder"
+                  },
+                  "english": {
+                    "target": "to wonder",
+                    "english": ""
+                  },
+                  "example": "Todos se preguntaban quién lo había dicho.",
+                  "exampleGloss": "Everyone wondered who had said it."
+                },
+                {
+                  "headword": "averiguar",
+                  "gloss": {
+                    "target": "buscar hasta saber algo",
+                    "english": "to find out"
+                  },
+                  "english": {
+                    "target": "to find out",
+                    "english": ""
+                  },
+                  "example": "Quiero averiguar quién empezó el rumor.",
+                  "exampleGloss": "I want to find out who started the rumor."
+                },
+                {
+                  "headword": "enterarse de",
+                  "gloss": {
+                    "target": "llegar a saber algo, a menudo por otra persona",
+                    "english": "to hear about"
+                  },
+                  "english": {
+                    "target": "to hear about",
+                    "english": ""
+                  },
+                  "example": "Me enteré de la noticia por la radio.",
+                  "exampleGloss": "I heard the news on the radio."
+                },
+                {
+                  "headword": "callarse",
+                  "gloss": {
+                    "target": "dejar de hablar, o no decir algo",
+                    "english": "to go quiet"
+                  },
+                  "english": {
+                    "target": "to go quiet",
+                    "english": ""
+                  },
+                  "example": "Cuando entré, todos se callaron.",
+                  "exampleGloss": "When I came in, everyone went quiet."
+                },
+                {
+                  "headword": "susurrar",
+                  "gloss": {
+                    "target": "hablar en voz muy baja",
+                    "english": "to whisper"
+                  },
+                  "english": {
+                    "target": "to whisper",
+                    "english": ""
+                  },
+                  "example": "Me susurró que no dijera nada.",
+                  "exampleGloss": "He whispered to me not to say anything."
+                },
+                {
+                  "headword": "murmurar",
+                  "gloss": {
+                    "target": "hablar mal de alguien cuando no está presente; también, hablar en voz baja",
+                    "english": "to gossip"
+                  },
+                  "english": {
+                    "target": "to gossip",
+                    "english": ""
+                  },
+                  "example": "Los vecinos murmuraban de ella en el pasillo.",
+                  "exampleGloss": "The neighbors gossiped about her in the hallway."
+                },
+                {
+                  "headword": "guardar un secreto",
+                  "gloss": {
+                    "target": "no contarle a nadie algo que se sabe",
+                    "english": "to keep a secret"
+                  },
+                  "english": {
+                    "target": "to keep a secret",
+                    "english": ""
+                  },
+                  "example": "Me pidió que le guardara el secreto.",
+                  "exampleGloss": "She asked me to keep her secret."
+                },
+                {
+                  "headword": "echarle la culpa a",
+                  "gloss": {
+                    "target": "decir que alguien es responsable de algo malo",
+                    "english": "to blame"
+                  },
+                  "english": {
+                    "target": "to blame",
+                    "english": ""
+                  },
+                  "example": "Le echaron la culpa al portero.",
+                  "exampleGloss": "They blamed the doorman."
+                },
+                {
+                  "headword": "dar la razón",
+                  "gloss": {
+                    "target": "decirle a alguien que tiene razón",
+                    "english": "to agree that someone is right"
+                  },
+                  "english": {
+                    "target": "to agree that someone is right",
+                    "english": ""
+                  },
+                  "example": "Al final todos le dieron la razón.",
+                  "exampleGloss": "In the end everyone agreed that she was right."
+                },
+                {
+                  "headword": "interrumpir",
+                  "gloss": {
+                    "target": "hablar cuando otro está hablando, y cortarlo",
+                    "english": "to interrupt"
+                  },
+                  "english": {
+                    "target": "to interrupt",
+                    "english": ""
+                  },
+                  "example": "Le pidió que no la interrumpiera.",
+                  "exampleGloss": "She asked him not to interrupt her."
+                },
+                {
+                  "headword": "por lo visto",
+                  "gloss": {
+                    "target": "según parece",
+                    "english": "apparently"
+                  },
+                  "english": {
+                    "target": "apparently",
+                    "english": ""
+                  },
+                  "example": "Por lo visto, nadie pagó la cuota.",
+                  "exampleGloss": "Apparently, nobody paid the fee."
+                },
+                {
+                  "headword": "según",
+                  "gloss": {
+                    "target": "de acuerdo con lo que dice una persona o un texto",
+                    "english": "according to"
+                  },
+                  "english": {
+                    "target": "according to",
+                    "english": ""
+                  },
+                  "example": "Según ella, el elevador lleva un mes descompuesto.",
+                  "exampleGloss": "According to her, the elevator has been out of order for a month."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Noticias y rumores",
+                "english": "News and rumor"
+              },
+              "entries": [
+                {
+                  "headword": "el rumor, los rumores",
+                  "gloss": {
+                    "target": "una noticia que corre de boca en boca y que no se sabe si es verdad",
+                    "english": "rumor"
+                  },
+                  "english": {
+                    "target": "rumor",
+                    "english": ""
+                  },
+                  "example": "Corre el rumor de que van a subir la renta.",
+                  "exampleGloss": "There is a rumor going around that they are going to raise the rent."
+                },
+                {
+                  "headword": "el chisme, los chismes",
+                  "gloss": {
+                    "target": "lo que se cuenta de la vida de otros, a menudo sin saber si es verdad",
+                    "english": "piece of gossip"
+                  },
+                  "english": {
+                    "target": "piece of gossip",
+                    "english": ""
+                  },
+                  "example": "Me contó un chisme sobre el vecino del cuarto piso.",
+                  "exampleGloss": "She told me a piece of gossip about the neighbor on the fourth floor."
+                },
+                {
+                  "headword": "el noticiero, los noticieros",
+                  "gloss": {
+                    "target": "el programa de noticias de la radio o de la televisión",
+                    "english": "news program"
+                  },
+                  "english": {
+                    "target": "news program",
+                    "english": ""
+                  },
+                  "example": "Lo dijeron en el noticiero de la noche.",
+                  "exampleGloss": "They said it on the evening news."
+                },
+                {
+                  "headword": "el locutor, los locutores",
+                  "gloss": {
+                    "target": "la persona que habla por la radio y da las noticias",
+                    "english": "announcer"
+                  },
+                  "english": {
+                    "target": "announcer",
+                    "english": ""
+                  },
+                  "example": "El locutor interrumpió la música.",
+                  "exampleGloss": "The announcer interrupted the music."
+                },
+                {
+                  "headword": "la emisora, las emisoras",
+                  "gloss": {
+                    "target": "una estación de radio",
+                    "english": "radio station"
+                  },
+                  "english": {
+                    "target": "radio station",
+                    "english": ""
+                  },
+                  "example": "La emisora estaba en el mismo edificio que el periódico.",
+                  "exampleGloss": "The station was in the same building as the newspaper."
+                },
+                {
+                  "headword": "el oyente, los oyentes",
+                  "gloss": {
+                    "target": "la persona que escucha la radio",
+                    "english": "listener"
+                  },
+                  "english": {
+                    "target": "listener",
+                    "english": ""
+                  },
+                  "example": "Muchos oyentes creyeron que era verdad.",
+                  "exampleGloss": "Many listeners believed that it was true."
+                },
+                {
+                  "headword": "transmitir",
+                  "gloss": {
+                    "target": "enviar un programa por la radio o la televisión",
+                    "english": "to broadcast"
+                  },
+                  "english": {
+                    "target": "to broadcast",
+                    "english": ""
+                  },
+                  "example": "Transmitieron el partido en vivo.",
+                  "exampleGloss": "They broadcast the game live."
+                },
+                {
+                  "headword": "el pánico",
+                  "gloss": {
+                    "target": "un miedo muy grande que se extiende entre mucha gente",
+                    "english": "panic"
+                  },
+                  "english": {
+                    "target": "panic",
+                    "english": ""
+                  },
+                  "example": "El rumor causó pánico en el barrio.",
+                  "exampleGloss": "The rumor caused panic in the neighborhood."
+                },
+                {
+                  "headword": "desmentir",
+                  "gloss": {
+                    "target": "decir públicamente que una noticia no es verdad",
+                    "english": "to deny"
+                  },
+                  "english": {
+                    "target": "to deny",
+                    "english": ""
+                  },
+                  "example": "El gobierno desmintió la noticia al día siguiente.",
+                  "exampleGloss": "The government denied the news the next day."
+                },
+                {
+                  "headword": "la fuente, las fuentes",
+                  "gloss": {
+                    "target": "la persona o el texto de donde viene una información; también, una construcción de donde sale agua",
+                    "english": "source"
+                  },
+                  "english": {
+                    "target": "source",
+                    "english": ""
+                  },
+                  "example": "El periodista no quiso decir cuál era su fuente.",
+                  "exampleGloss": "The journalist would not say what his source was."
+                },
+                {
+                  "headword": "difundir",
+                  "gloss": {
+                    "target": "hacer que una noticia llegue a mucha gente",
+                    "english": "to spread"
+                  },
+                  "english": {
+                    "target": "to spread",
+                    "english": ""
+                  },
+                  "example": "Alguien difundió el rumor por todo el edificio.",
+                  "exampleGloss": "Someone spread the rumor through the whole building."
+                },
+                {
+                  "headword": "correr la voz",
+                  "gloss": {
+                    "target": "pasar una noticia de una persona a otra",
+                    "english": "to spread the word"
+                  },
+                  "english": {
+                    "target": "to spread the word",
+                    "english": ""
+                  },
+                  "example": "Corrió la voz de que el dueño iba a vender el edificio.",
+                  "exampleGloss": "Word got around that the owner was going to sell the building."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Palabras de conversación",
+                "english": "Words of conversation"
+              },
+              "entries": [
+                {
+                  "headword": "dizque",
+                  "gloss": {
+                    "target": "se pone delante de algo que otros dicen, para mostrar que uno no se lo cree del todo",
+                    "english": "used to show doubt about what others say: supposedly"
+                  },
+                  "english": {
+                    "target": "used to show doubt about what others say: supposedly",
+                    "english": ""
+                  },
+                  "example": "—Dizque ya arreglaron el elevador. —Pues yo subí a pie.",
+                  "exampleGloss": "“They supposedly fixed the elevator.” “Well, I walked up.”"
+                },
+                {
+                  "headword": "¿a poco?",
+                  "gloss": {
+                    "target": "se pregunta, con sorpresa o con duda, al oír algo difícil de creer",
+                    "english": "used to show surprise or doubt at what one hears: really?"
+                  },
+                  "english": {
+                    "target": "used to show surprise or doubt at what one hears: really?",
+                    "english": ""
+                  },
+                  "example": "—Dice que el administrador ya renunció. —¿A poco? Si apenas llegó.",
+                  "exampleGloss": "“She says the manager has already quit.” “Really? He only just got here.”"
+                },
+                {
+                  "headword": "¡no manches!",
+                  "gloss": {
+                    "target": "expresa sorpresa o incredulidad; es muy informal",
+                    "english": "used to show surprise or disbelief: no way!"
+                  },
+                  "english": {
+                    "target": "used to show surprise or disbelief: no way!",
+                    "english": ""
+                  },
+                  "example": "—Le echaron la culpa a la señora del 4. —¡No manches! Si ella ni estaba.",
+                  "exampleGloss": "“They blamed the lady in number 4.” “No way! She wasn’t even there.”"
+                },
+                {
+                  "headword": "¿cómo crees?",
+                  "gloss": {
+                    "target": "se dice para rechazar una idea que parece absurda",
+                    "english": "used to reject an idea as absurd: of course not!"
+                  },
+                  "english": {
+                    "target": "used to reject an idea as absurd: of course not!",
+                    "english": ""
+                  },
+                  "example": "—¿Tú le dijiste algo al administrador? —¿Cómo crees? Yo no dije nada.",
+                  "exampleGloss": "“Did you say something to the manager?” “Of course not! I didn’t say a thing.”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading: The Martians of Radio Quito",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "graded",
+              "title": "Los marcianos de Radio Quito",
+              "paragraphs": [
+                "La noche del sábado 12 de febrero de 1949, los oyentes de Radio Quito escuchaban un programa de música en vivo. De pronto, un locutor interrumpió la canción. Anunció que unos seres de otro planeta habían llegado a Latacunga, al sur de la capital. Poco después aseguró que avanzaban hacia Quito y que ya estaban en Cotocollao, en las afueras de la ciudad. Se oían órdenes militares y advertencias sobre una nube de gas.",
+                "Era una adaptación de La guerra de los mundos, la novela de H. G. Wells que Orson Welles había llevado a la radio en Estados Unidos en 1938. La habían preparado el director artístico de la emisora, Leonardo Páez, y el actor Eduardo Alcaraz. Unos días antes, el periódico El Comercio, dueño de la emisora, había publicado notas breves sobre cosas extrañas que se habían visto en el cielo.",
+                "Muchos lo creyeron. Las iglesias se llenaron de gente que rezaba, y la policía y los bomberos salieron de la ciudad para enfrentarse a los invasores. Unos quince minutos después, los locutores desmintieron la noticia. Dijeron que no había ninguna invasión y que todo era una obra de teatro.",
+                "Eso no calmó a nadie. Los oyentes se sintieron engañados, y esa misma noche una multitud llegó al edificio de El Comercio, donde estaba la emisora. Tiraron piedras contra las ventanas y le prendieron fuego. Algunos empleados se salvaron saltando al techo de un edificio vecino. Otros quedaron atrapados. La multitud amenazó a los bomberos, que solo pudieron apagar el fuego cuando llegaron la policía y el ejército.",
+                "Las fuentes no están de acuerdo sobre cuántas personas murieron. Unas hablan de cinco muertos, otras de siete u ocho, y otras afirman que fueron unos veinte. Radio Quito no volvió a transmitir hasta 1951. Durante años, muchos se preguntaron quién había tenido la culpa. Páez pasó meses escondido. Cuando lo juzgaron, aseguró que había seguido órdenes de sus jefes, y lo declararon inocente. Aun así, se fue a vivir a Venezuela y nunca volvió a Ecuador."
+              ],
+              "source": "Written for this course. The facts are from Radio Ambulante, “Los extraterrestres” (2020), and from the articles on the 1938 broadcast of The War of the Worlds in the Spanish and English Wikipedia. The sources give different numbers of dead"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Los ratones de fray Martín",
+              "paragraphs": [
+                "Aburridos los frailes con la invasión de roedores, inventaron diversas trampas para cazarlos, lo que rarísima vez lograban. Fray Martín puso también en la enfermería una ratonera, y un ratonzuelo bisoño, atraído por el tufillo del queso, se dejó atrapar en ella. Libertolo el lego y colocándolo en la palma de la mano, le dijo:",
+                "-Váyase, hermanito, y diga a sus compañeros que no sean molestos ni nocivos en las celdas; que se vayan a vivir en la huerta, y que yo cuidaré de llevarles alimento cada día.",
+                "El embajador cumplió con la embajada, y desde ese momento la ratonil muchitanga abandonó claustros y se trasladó a la huerta. Por supuesto que fray Martín los visitó todas las mañanas, llevando un cesto de desperdicios o provisiones, y que los pericotes acudían como llamados con campanilla."
+              ],
+              "source": "Ricardo Palma, “Los ratones de fray Martín”, Tradiciones peruanas, eighth series, in the edition of 1896 (volume IV), as transcribed on Wikisource"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Contesta en español, con oraciones completas.",
+                "english": "Answer in Spanish, in complete sentences."
+              },
+              "prompts": [
+                {
+                  "prompt": "¿Qué anunció el locutor cuando interrumpió la música?",
+                  "answers": [
+                    "Anunció que unos seres de otro planeta habían llegado a Latacunga.",
+                    "Anunció que habían llegado unos seres de otro planeta a Latacunga.",
+                    "Anunció que unos marcianos habían llegado a Latacunga."
+                  ]
+                },
+                {
+                  "prompt": "¿Qué dijeron los locutores unos quince minutos después?",
+                  "answers": [
+                    "Dijeron que no había ninguna invasión y que todo era una obra de teatro.",
+                    "Dijeron que no había ninguna invasión y que era una obra de teatro."
+                  ]
+                },
+                {
+                  "prompt": "¿Qué aseguró Páez cuando lo juzgaron?",
+                  "answers": [
+                    "Aseguró que había seguido órdenes de sus jefes.",
+                    "Aseguró que había seguido órdenes."
+                  ]
+                },
+                {
+                  "prompt": "En la tradición de Palma, ¿qué le pidió fray Martín al ratón?",
+                  "answers": [
+                    "Le pidió que les dijera a sus compañeros que no fueran molestos ni nocivos en las celdas y que se fueran a vivir a la huerta.",
+                    "Le pidió que dijera a sus compañeros que no fueran molestos ni nocivos en las celdas y que se fueran a vivir a la huerta.",
+                    "Le pidió que les dijera a sus compañeros que se fueran a vivir a la huerta."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": "Listening and dictation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Lo que contaba don Aurelio",
+              "instruction": {
+                "target": "Escucha el relato una vez sin leerlo. Después escribe las cinco oraciones que se te leen.",
+                "english": "Listen to the story once. Then write down the five sentences that are read to you."
+              },
+              "text": [
+                "Mi vecino, don Aurelio, tenía diez años la noche de los marcianos, y siempre la contaba igual. Decía que su padre había oído la radio y que había cerrado la puerta con llave. Juraba que desde la ventana se veían luces en el cielo, por el lado de Cotocollao. Contaba que su madre le había pedido que rezara y que no hiciera ruido. Y aseguraba que al día siguiente toda la ciudad olía a humo.",
+                "Yo nunca me lo creí todo. Mi abuela vivía en la misma calle. Ella me dijo que nadie había visto ninguna luz, y que la gente tenía miedo solo porque la radio lo decía. Una vez le pregunté a don Aurelio si de verdad había visto esas luces. Se quedó callado un momento. Me contestó que ya no estaba seguro, y me pidió que no se lo contara a mi abuela."
+              ],
+              "dictation": [
+                "Decía que su padre había oído la radio.",
+                "Ella me dijo que nadie había visto ninguna luz.",
+                "Le pregunté a don Aurelio si de verdad había visto esas luces.",
+                "Me contestó que ya no estaba seguro.",
+                "Me pidió que no se lo contara a mi abuela."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": "Conversation: the residents' meeting",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Lucía",
+              "scenario": {
+                "target": "Anoche fuiste a la junta de vecinos de tu edificio, y Lucía no pudo ir. Cuéntale quién dijo qué, quién se quejó y de quién, qué se preguntó y qué se acordó al final.",
+                "english": "Last night you went to the meeting of the residents of your building, and Lucía could not go. Tell her who said what, who complained and about whom, what was asked, and what was agreed in the end."
+              },
+              "brief": "You are Lucía, the learner's neighbor in a six-story apartment building in the Narvarte neighborhood of Mexico City, and you use tú with each other. Last night there was a residents' meeting, la junta de vecinos, and you missed it because you worked late. You run into the learner by the mailboxes the next morning and want to hear everything: what the building manager said about the broken elevator and what it will cost, who complained and about whom, whether anyone mentioned the dog on the third floor or the music from your own apartment, who asked what, and what was decided. Ask follow-up questions that make the learner report exactly what was said, such as \"¿Y qué le contestó?\", \"¿Te preguntó si...?\", and \"¿Qué les pidió?\". You have heard rumors of your own, for instance that the manager keeps part of the fees, and you test them against what the learner tells you. React with surprise and doubt, and use fíjate que, dizque, ¿a poco?, ¡no manches!, and ¿cómo crees? naturally. Keep the gossip light and friendly.",
+              "items": [
+                "es.word.negar",
+                "es.word.advertir",
+                "es.word.asegurar",
+                "es.chunk.quejarse-de",
+                "es.word.insinuar",
+                "es.chunk.echarle-la-culpa",
+                "es.chunk.dar-la-razon",
+                "es.chunk.por-lo-visto",
+                "es.word.rumor",
+                "es.chunk.fijate-que",
+                "es.word.dizque",
+                "es.chunk.a-poco",
+                "es.chunk.no-manches",
+                "es.chunk.como-crees",
+                "es.rule.reported-present-to-imperfect",
+                "es.rule.reported-command",
+                "es.rule.reported-question"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": {
+                "target": "Cuenta una conversación que oíste sin querer, o una noticia que alguien te contó. Di quién habló, qué dijo, qué preguntó y qué pidió. Tienes tres minutos. Después cuenta lo mismo en un minuto.",
+                "english": "Tell about a conversation you overheard, or a piece of news someone told you. Say who spoke, what they said, what they asked, and what they asked for. You have three minutes. Then tell the same story in one minute."
+              },
+              "minutes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": "Feedback: the corrected conversation",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Test: reported speech",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "She told me that she lived in Quito.",
+                  "answers": [
+                    "Me dijo que vivía en Quito.",
+                    "Ella me dijo que vivía en Quito."
+                  ],
+                  "items": [
+                    "es.rule.reported-present-to-imperfect"
+                  ]
+                },
+                {
+                  "prompt": "He assured me that he would come.",
+                  "answers": [
+                    "Me aseguró que vendría.",
+                    "Él me aseguró que vendría.",
+                    "Me aseguró que venía."
+                  ],
+                  "items": [
+                    "es.word.asegurar",
+                    "es.rule.reported-future-to-conditional"
+                  ]
+                },
+                {
+                  "prompt": "The neighbors asked us to turn down the music.",
+                  "answers": [
+                    "Los vecinos nos pidieron que bajáramos la música.",
+                    "Los vecinos nos pidieron que le bajáramos a la música.",
+                    "Los vecinos nos pidieron que bajáramos el volumen de la música.",
+                    "Los vecinos nos pidieron que bajáramos el volumen."
+                  ],
+                  "items": [
+                    "es.rule.reported-command"
+                  ]
+                },
+                {
+                  "prompt": "She asked me whether I had heard the news.",
+                  "answers": [
+                    "Me preguntó si había oído la noticia.",
+                    "Me preguntó si había escuchado la noticia.",
+                    "Me preguntó si me había enterado de la noticia.",
+                    "Me preguntó si había oído las noticias."
+                  ],
+                  "items": [
+                    "es.rule.reported-question",
+                    "es.chunk.enterarse-de"
+                  ]
+                },
+                {
+                  "prompt": "He denied that he had spread the rumor.",
+                  "answers": [
+                    "Negó que hubiera difundido el rumor.",
+                    "Negó haber difundido el rumor.",
+                    "Negó que hubiese difundido el rumor."
+                  ],
+                  "items": [
+                    "es.word.negar",
+                    "es.word.difundir",
+                    "es.word.rumor"
+                  ]
+                },
+                {
+                  "prompt": "The announcer said that the Martians were already there.",
+                  "answers": [
+                    "El locutor dijo que los marcianos ya estaban allí.",
+                    "El locutor dijo que los marcianos ya estaban allá.",
+                    "El locutor dijo que los marcianos ya estaban ahí."
+                  ],
+                  "items": [
+                    "es.word.locutor",
+                    "es.rule.reported-time-words"
+                  ]
+                },
+                {
+                  "prompt": "She complained that nobody had told her anything.",
+                  "answers": [
+                    "Se quejó de que nadie le había dicho nada.",
+                    "Se quejó de que nadie le hubiera dicho nada.",
+                    "Ella se quejó de que nadie le había dicho nada."
+                  ],
+                  "items": [
+                    "es.chunk.quejarse-de"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al inglés.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Por lo visto, la emisora desmintió la noticia.",
+                  "target": true,
+                  "answers": [
+                    "Apparently, the station denied the news.",
+                    "Apparently the station denied the news.",
+                    "Apparently, the radio station denied the news.",
+                    "Apparently, the station denied the report.",
+                    "Apparently, the station denied the story."
+                  ],
+                  "items": [
+                    "es.chunk.por-lo-visto",
+                    "es.word.emisora",
+                    "es.word.desmentir"
+                  ]
+                },
+                {
+                  "prompt": "Me advirtió que no se lo contara a nadie.",
+                  "target": true,
+                  "answers": [
+                    "He warned me not to tell anyone.",
+                    "She warned me not to tell anyone.",
+                    "He warned me not to tell anybody.",
+                    "She warned me not to tell anybody."
+                  ],
+                  "items": [
+                    "es.word.advertir",
+                    "es.rule.reported-command"
+                  ]
+                },
+                {
+                  "prompt": "Le echaron la culpa al administrador.",
+                  "target": true,
+                  "answers": [
+                    "They blamed the manager.",
+                    "They blamed the administrator.",
+                    "They put the blame on the manager.",
+                    "They blamed the building manager."
+                  ],
+                  "items": [
+                    "es.chunk.echarle-la-culpa"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Escribe un correo de ocho a diez oraciones a tus vecinos o a tus compañeros de trabajo, para contarles lo que se decidió en una junta. Empieza con un saludo y termina con una despedida. Cuenta quién propuso algo, quién se quejó, qué se preguntó y qué se acordó. Usa al menos cinco verbos de decir distintos.",
+                "english": "Write an email of eight to ten sentences to your neighbors or your colleagues, telling them what was decided at a meeting. Begin with a greeting and end with a closing. Tell who proposed something, who complained, what was asked, and what was agreed. Use at least five different verbs of saying."
+              },
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Respuestas para repasar",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
