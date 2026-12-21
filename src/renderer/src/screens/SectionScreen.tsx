@@ -120,9 +120,16 @@ export function SectionScreen({
     </div>
   );
 
+  // A part the learner has gone past carries a check at the right edge of the menu.
+  const done = (
+    <svg className="check" viewBox="0 0 20 20" role="img" aria-label="Completed">
+      <path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" strokeWidth="2" />
+    </svg>
+  );
+
   // Progress is a bar, never a count of parts.
   const total = section.parts.reduce((sum, p) => sum + p.pages.length, 0);
-  const done = section.parts.slice(0, furthest.part).reduce((sum, p) => sum + p.pages.length, 0) + furthest.page;
+  const pagesDone = section.parts.slice(0, furthest.part).reduce((sum, p) => sum + p.pages.length, 0) + furthest.page;
 
   return (
     <PackContext.Provider value={pack}>
@@ -147,12 +154,12 @@ export function SectionScreen({
           <button className="t-rail rail-place" onClick={onContents}>
             {place ? (
               <>
-                <span>Level: {place.level}</span>
+                <span>Level {place.level}</span>
                 <span>
-                  Unit: {place.unit} of {place.units}
+                  Unit {place.unit} of {place.units}
                 </span>
                 <span>
-                  Lesson: {place.lesson} of {place.lessons}
+                  Lesson {place.lesson} of {place.lessons}
                 </span>
               </>
             ) : (
@@ -160,13 +167,14 @@ export function SectionScreen({
             )}
           </button>
           <div className="rail-rule" />
-          <p className="t-rail rail-title">{kept(section.title)}</p>
+          <p className="t-rail-title rail-title">{kept(section.title)}</p>
           {section.parts.map((p, index) => {
             // The part being read carries weight; parts already met are plain; parts ahead are faint, and can be opened all the same.
             if (index === at.part) {
               return (
                 <div key={p.kind} className="rail-item t-rail here" aria-current="step">
                   {kept(p.title)}
+                  {index < furthest.part && done}
                 </div>
               );
             }
@@ -174,6 +182,7 @@ export function SectionScreen({
               return (
                 <button key={p.kind} className="rail-item t-rail" onClick={() => go({ part: index, page: 0 })}>
                   {kept(p.title)}
+                  {index < furthest.part && done}
                 </button>
               );
             }
@@ -186,7 +195,7 @@ export function SectionScreen({
 
           <div className="rail-spacer" />
           <div className="bar" role="img" aria-label="Section progress">
-            <div style={{ width: `${(done / total) * 100}%` }} />
+            <div style={{ width: `${(pagesDone / total) * 100}%` }} />
           </div>
           </>
           )}

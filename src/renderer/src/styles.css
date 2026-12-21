@@ -888,9 +888,15 @@ input[type='radio']:checked {
   grid-template-columns: 292px minmax(0, 1fr);
   height: 100vh;
 }
-/* With the menu closed, the left column is only as wide as the button that opens it. */
+/* With the menu closed, the left column is only as wide as the button that opens it, and no line is drawn: it would run into the window's own buttons. */
 .section.menu-closed {
   grid-template-columns: calc(var(--space-item) + 20px + var(--space-beside)) minmax(0, 1fr);
+}
+.section.menu-closed .rail {
+  border-right: 0;
+}
+.section.menu-closed .rail-toggle {
+  margin-right: 0;
 }
 /* The left column keeps to one measure, --line, the height of a line of its text.
    Space between things is a half, one, or two of them, and grows with the
@@ -912,9 +918,11 @@ input[type='radio']:checked {
   flex: none;
   min-height: 55px;
 }
+/* The button stands a little above the center line and out toward the edge, where it balances the logotype. */
 .rail-toggle {
   flex: none;
   line-height: 0;
+  margin: 0 calc(-1 * var(--space-edge)) var(--space-label) 0;
   color: var(--muted);
   transition: color 120ms ease-out;
 }
@@ -950,13 +958,15 @@ input[type='radio']:checked {
   margin: calc(var(--line) * 1.25) 0;
   background: var(--rule);
 }
-/* The name of the lesson, and a line below it the parts. */
-.rail-title {
+/* The name of the lesson, at the size of the text, and a line below it the parts. */
+.rail .t-rail-title.rail-title {
   margin: 0 0 calc(var(--line) / 2);
-  text-wrap: balance;
 }
 .rail-item {
-  display: block;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-edge);
   flex: none;
   /* Half a line above and below: two names stand a full line apart, and the lines of one name stay together. */
   padding: calc(var(--line) / 2) 0;
@@ -976,6 +986,11 @@ button.rail-item:hover {
 /* Parts not yet reached. */
 .rail-item.ahead {
   color: color-mix(in srgb, var(--muted) 55%, var(--paper));
+}
+.rail-item .check {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
 }
 .rail .bar {
   margin-top: auto;
