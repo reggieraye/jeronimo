@@ -162,6 +162,12 @@ export function validatePack(pack: LoadedPack): string[] {
           if (block.type === 'retelling' && (!block.instruction || !block.minutes?.length || block.minutes.length > 2 || block.minutes.some((m, i, all) => !(m > 0) || (i > 0 && m >= all[i - 1]!)))) {
             problems.push(`${at}, ${part.kind}: a story is retold at most twice, in less time the second time`);
           }
+          if (block.type === 'sounds' && (!block.instruction || !block.pairs?.length || block.pairs.some((pair) => pair.options?.length !== 2 || pair.options[0] === pair.options[1] || !(pair.says in pair.options)))) {
+            problems.push(`${at}, ${part.kind}: each pair of sounds needs two different words, one of them marked as the one said`);
+          }
+          if (block.type === 'say' && (!block.instruction || !block.words?.length || block.words.some((w) => !w.word || !w.gloss))) {
+            problems.push(`${at}, ${part.kind}: each word to say needs its meaning`);
+          }
           if (block.type === 'listening' && (!block.text?.length || !block.dictation?.length)) {
             problems.push(`${at}, ${part.kind}: needs a text to read aloud and sentences for dictation`);
           }

@@ -7,6 +7,7 @@ import { Corrected } from './Corrected';
 import { Debrief, RuleErrors, Speaking } from './conversation';
 import { Listening } from './Listening';
 import { Retelling } from './Retelling';
+import { Say, Sounds } from './Sounds';
 import { artUrl } from '../screens/Landing';
 
 // One renderer per kind of block. A page stacks the blocks that belong together.
@@ -261,6 +262,12 @@ function BlockView({
 
     case 'speaking':
       return <Speaking block={block} pack={pack} />;
+
+    case 'sounds':
+      return <Sounds block={block} />;
+
+    case 'say':
+      return <Say block={block} />;
 
     case 'retelling':
       return <Retelling block={block} />;

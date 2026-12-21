@@ -47,6 +47,10 @@ A prompt may list `answers` that are known to be right. They are accepted at onc
 
 Each of the five levels has eight `words`, a passage and a recording with two questions each, one sentence for `dictation`, two `translations` from English with answers known to be right, and two sentences to repeat. These grow harder in grammar more than in length, and none has more than ten words, so that they do not become a test of memory. `invented` lists words that look real and do not exist, so check each one against a dictionary. A question has four `options`, and `answer` is the number of the right one, counted from 0. Recordings are read by speakers of either sex, so they should not say which the speaker is. `message` tells the learner what to write, and `conversation` names the partner and tells the language model what to talk about.
 
+## Sounds
+
+Two blocks teach the sounds of a language, in the grammar part of a section. A `sounds` block has `pairs`, each with two `options` that differ in one sound and `says`, the number of the one that is played, counted from 0. A `say` block has `words`, each with its `gloss`, which the learner hears, says, and has judged. Neither is graded.
+
 ## Conversations
 
 A `retelling` block follows the conversation on a page of its own. Its `instruction` asks for the same story again, and `minutes` gives the length of each telling, two at most and the second shorter.

@@ -285,7 +285,7 @@ function List({ heading, items }: { heading: string; items: string[] }) {
 }
 
 /** One corrected sentence, to hear and to say. */
-function DrillLine({ sentence, turn }: { sentence: string; turn: number }) {
+export function DrillLine({ sentence, turn, gloss }: { sentence: string; turn: number; /** The meaning of a single word, which is then judged as one. */ gloss?: string }) {
   const { profileId, code } = useTalk();
   const { play, stop, playing } = usePlayer();
   const [result, setResult] = useState('');
@@ -296,6 +296,7 @@ function DrillLine({ sentence, turn }: { sentence: string; turn: number }) {
       .trySentence(profileId, code, sentence, wav)
       .then((r) => {
         if ('problem' in r) setResult(r.problem);
+        else if (gloss !== undefined) setResult(r.ok.weak.length > 0 ? 'That was not clear yet. Hear it again, and say it once more.' : 'That was clear.');
         else setResult(r.ok.weak.length > 0 ? `Work on: ${r.ok.weak.join(', ')}.` : 'Every word was clear.');
       })
       .catch(() => setResult('The sentence could not be scored.'))
@@ -322,7 +323,8 @@ function DrillLine({ sentence, turn }: { sentence: string; turn: number }) {
   return (
     <div className="labeled">
       <p className="t-target">
-        <Target plain>{sentence}</Target>
+        {gloss === undefined ? <Target plain>{sentence}</Target> : <span className="strong">{sentence}</span>}
+        {gloss !== undefined && <span className="t-translation"> {gloss}</span>}
       </p>
       <div className="talk-tools">
         <button type="button" className={`quiet${loading ? ' loading' : ''}`} aria-busy={loading} disabled={loading} onClick={() => void hear()}>

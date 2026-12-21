@@ -138,6 +138,10 @@ export type Block =
       /** Items the conversation is built to call for. */
       items: string[];
     }
+  /** Telling sounds apart. The learner hears one word of each pair and chooses which it was. `says` counts from 0. */
+  | { type: 'sounds'; instruction: string; pairs: { options: [string, string]; says: number }[] }
+  /** Saying words. The learner sees and hears each word, says it, and is told whether it was clear. */
+  | { type: 'say'; instruction: string; words: { word: string; gloss: string }[] }
   /** The learner tells a story more than once, in less time each time, to gain fluency. `minutes` gives the length of each telling, two at most. */
   | { type: 'retelling'; instruction: string; minutes: number[] }
   /** The learner's latest conversation in this section, corrected. */

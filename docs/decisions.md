@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- The first German unit, Sounds and Spelling, is approved as outlined, with about 25 words a section. `docs/outlines/german-a1-unit-1.md`.
+- Two kinds of page teach sounds: telling two words apart, and saying a word and having it judged. Every language's first unit uses them.
+- "The Gender of Nouns" is brought up to the model after the first German unit.
+
 - The placement test takes about 15 minutes. Each part begins near the learner's level, one sentence is translated at each level, and the conversation lasts two minutes. `docs/course.md`, "Placement".
 - The relay allows $15 a month for each installation and $300 in all.
 - The download page names all nine languages and the way to add another. Both will be true before the app is made public, and the page is not published until then.
