@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- Phase 6 ends with Reggie's own two units, Spanish B2, Unit 1, and German A1, Unit 1. The first unit at each of the other eight levels moves to phase 8, and is outlined now. `docs/brief.md`, "Build phases", and `docs/outlines/`.
+
 - A unit's review test is a section with a test and nothing else, listed last in its unit. Reading aloud in it is practice and does not count. `docs/course.md`, "The review test of a unit".
 - The German review test on sounds is passed at 90%, as outlined. Any test may ask for more than the learner's threshold.
 

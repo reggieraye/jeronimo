@@ -1,6 +1,6 @@
 # Jeronimo build brief
 
-Last revised on December 17, 2026. This says what is being built and where the build stands. `docs/design.md` holds the look, `docs/course.md` the courses, and `docs/decisions.md` the decisions in the order they were made.
+Last revised on December 21, 2026. This says what is being built and where the build stands. `docs/design.md` holds the look, `docs/course.md` the courses, and `docs/decisions.md` the decisions in the order they were made.
 
 ## What it is
 
@@ -77,8 +77,9 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 ## Where the build stands
 
 - Phases 1 to 5 are done.
-- Phase 6 is under way. Spanish has one approved section at B2 and one at C1, and the other four sections of B2, Unit 1, are drafts. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are marked as drafts until Reggie approves them. German has one approved section at A1, and the three sections of A1, Unit 1 (the sounds), are drafts. Spanish B2, Unit 1, and German A1, Unit 1, each close with a review test, also a draft.
+- Phase 6 is under way, and it now covers Reggie's own two units. Spanish has one approved section at B2 and one at C1, and the other four sections of B2, Unit 1, are drafts. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are marked as drafts until Reggie approves them. German has one approved section at A1, and the three sections of A1, Unit 1 (the sounds), are drafts. Spanish B2, Unit 1, and German A1, Unit 1, each close with a review test, also a draft.
 - The order of work from here: Reggie's own courses first (the rest of Spanish B2, Unit 1, and the first unit of German A1), then the polish of the interface, then the release, then Russian, and then French.
+- The first unit at each of the other levels of Spanish and German is outlined in `docs/outlines/`, for Reggie to approve. These eight units are written in phase 8.
 
 ## Not settled
 
@@ -94,7 +95,7 @@ Each phase ends with something Reggie can open. He approves before the next begi
 3. Services. The four service interfaces, key entry, spend meter, cached audio, grading. Done when model grades agree with hand grades on at least 45 of 50 answers per language and the voices pass by ear.
 4. Conversation. Push-to-talk, character, debrief, errors marked on finished parts. Done when a 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost.
 5. Placement. The placement test for Spanish and German, with its feedback, the two other ways in, and the learner's place, which any written section can be made with "Move my place here". Done when Reggie has taken both tests and agrees with where each one puts him, and has moved his place back and forth with nothing lost.
-6. A start at every level. One complete unit at each of the five levels, in Spanish and in German, so that a learner placed anywhere can begin at once. Done when Reggie has finished a section at the level where he was placed in each language.
+6. Reggie's own units. Spanish B2, Unit 1, and German A1, Unit 1, each complete with its review test. Done when Reggie has approved every section of both units and has finished a section in each.
 7. Release. A signed Mac app, the relay, the download page, and the school's Self Service, as described under "Release". Then Windows, a guide to writing language packs, the first Russian sections, and placement tests for the languages that lack one.
-8. The whole courses. The remaining units of Spanish and German, a level at a time, beginning with the levels at which people are studying.
+8. The whole courses. First a start at every level: the first unit at each of the other four levels of Spanish and of German, from the outlines Reggie has approved, so that a learner placed anywhere can begin at once. Then the remaining units, a level at a time, beginning with the levels at which people are studying.
 9. Any language. From the language menu and the first run, a learner can ask for a language that is not offered. Claude writes the course with the learner's own key, on the model of the finished ones, and the app marks it as experimental.
