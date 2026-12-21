@@ -4,6 +4,12 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- The left menu of a section can be closed and opened, with a button beside the logotype. It begins with three lines (Level, Unit of how many, Lesson of how many), then the rule, then the name of the lesson at the size of the parts. `docs/brief.md`, `docs/design.md`.
+- Any part of a section can be opened from the left menu, including parts not yet reached. Opening one does not count as progress, and the parts between stay faint.
+- A word or sentence is said with one press. "Hold to speak" is there from the start, and "Say it" is gone.
+- The conversation partner has no caption and no line naming the persona and accent.
+- On a language's contents page the logotype stays at the top while the page scrolls, with the Settings link at the top right.
+
 - The first German unit, Sounds and Spelling, is approved as outlined, with about 25 words a section. `docs/outlines/german-a1-unit-1.md`.
 - Two kinds of page teach sounds: telling two words apart, and saying a word and having it judged. Every language's first unit uses them.
 - "The Gender of Nouns" is brought up to the model after the first German unit.

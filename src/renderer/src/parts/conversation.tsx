@@ -153,9 +153,6 @@ export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; 
   return (
     <div className="block">
       {figure ? <Character pack={pack} figure={figure} element={face} /> : null}
-      <p className="t-gloss">
-        {persona}, {voice?.accent}
-      </p>
       <p className="t-instruction">{block.scenario}</p>
       {over && (
         <>
@@ -302,8 +299,7 @@ export function DrillLine({ sentence, turn, gloss }: { sentence: string; turn: n
       .catch(() => setResult('The sentence could not be scored.'))
       .finally(() => setBusy(false));
   });
-  const [open, setOpen] = useState(false);
-
+  const holding = useRef(false);
   const [loading, setLoading] = useState(false);
 
   const hear = async () => {
@@ -314,10 +310,15 @@ export function DrillLine({ sentence, turn, gloss }: { sentence: string; turn: n
     if ('problem' in spoken) setResult(spoken.problem);
     else await play(spoken.url).catch(() => setResult('The recording could not be played.'));
   };
-  const ready = async () => {
-    const granted = await microphone.open();
-    setOpen(granted);
-    if (!granted) setResult('Jeronimo cannot use the microphone.');
+  // The first press also asks for the microphone. If the button is let go while the computer asks, nothing is recorded.
+  const press = async () => {
+    holding.current = true;
+    if (!(await microphone.open())) setResult('Jeronimo cannot use the microphone.');
+    else if (holding.current) microphone.press();
+  };
+  const release = () => {
+    holding.current = false;
+    microphone.release();
   };
 
   return (
@@ -330,13 +331,7 @@ export function DrillLine({ sentence, turn, gloss }: { sentence: string; turn: n
         <button type="button" className={`quiet${loading ? ' loading' : ''}`} aria-busy={loading} disabled={loading} onClick={() => void hear()}>
           {loading ? 'Loading' : playing ? 'Stop' : 'Hear it'}
         </button>
-        {open ? (
-          <HoldButton quiet ready={!busy} recording={microphone.recording} label={busy ? 'One moment' : 'Hold to speak'} onPress={microphone.press} onRelease={microphone.release} />
-        ) : (
-          <button type="button" className="quiet" onClick={() => void ready()}>
-            Say it
-          </button>
-        )}
+        <HoldButton quiet ready={!busy} recording={microphone.recording} label={busy ? 'One moment' : 'Hold to speak'} onPress={() => void press()} onRelease={release} />
       </div>
       {result && <p className="t-gloss">{result}</p>}
     </div>

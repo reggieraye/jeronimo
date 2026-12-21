@@ -31,6 +31,7 @@ export function Contents({
   onReview,
   onOpen,
   onHome,
+  onSettings,
 }: {
   pack: LoadedPack;
   /** The id of the section to study next, or null when there is none. */
@@ -49,6 +50,7 @@ export function Contents({
   onReview: () => void;
   onOpen: (sectionId: string) => void;
   onHome: () => void;
+  onSettings: () => void;
 }) {
   const levels = outline(pack);
   const here = useRef<HTMLLIElement>(null);
@@ -61,9 +63,12 @@ export function Contents({
   return (
     <div className="theme" style={paletteVars(pack.manifest.palette)}>
       <div className="page">
-        <div className="page-top">
+        <div className="page-top stays">
           <button className="mark" onClick={onHome}>
             <Logotype />
+          </button>
+          <button className="quiet" onClick={onSettings}>
+            Settings
           </button>
         </div>
         <div className="page-center from-top">
@@ -73,7 +78,7 @@ export function Contents({
               {note && <p className="t-body">{note}</p>}
               {due > 0 && (
                 <div className="contents-due">
-                  <div>
+                  <div className="labeled">
                     <p className="t-body">
                       Today’s reviews take about {reviewMinutes} {reviewMinutes === 1 ? 'minute' : 'minutes'}.
                     </p>

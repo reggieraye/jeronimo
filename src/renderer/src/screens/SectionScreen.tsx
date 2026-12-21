@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { locate, placeName } from '../../../shared/course';
+import { locate } from '../../../shared/course';
 import type { LoadedPack, Position, Profile, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { instructionIn } from '../../../shared/coursetext';
@@ -47,6 +47,11 @@ export function SectionScreen({
   const [at, setAt] = useState<Position>(safeStart);
   const [furthest, setFurthest] = useState<Position>(safeStart);
   const [moved, setMoved] = useState(false);
+  const [menu, setMenu] = useState(() => localStorage.getItem('menu') !== 'closed');
+  const toggleMenu = () => {
+    localStorage.setItem('menu', menu ? 'closed' : 'open');
+    setMenu(!menu);
+  };
   const main = useRef<HTMLDivElement>(null);
   const answers = useSectionAnswers(profile.id, pack.manifest.code, section);
   const talk = useSectionTalk(profile.id, pack.manifest.code, section.id);
@@ -56,9 +61,11 @@ export function SectionScreen({
     main.current?.scrollTo({ top: 0 });
   }, [at]);
 
-  const go = (next: Position) => {
+  // Only going on from the furthest page counts as progress. A part opened from the menu is read without being reached.
+  const go = (next: Position, onward = false) => {
+    const counts = onward && at.part === furthest.part && at.page === furthest.page;
     setAt(next);
-    const reached = later(furthest, next);
+    const reached = counts ? later(furthest, next) : furthest;
     if (reached !== furthest) {
       setFurthest(reached);
       onPosition?.(reached, false);
@@ -84,10 +91,10 @@ export function SectionScreen({
       answers.retakeTest();
       go({ part: at.part, page: 0 });
     } else if (!lastPage) {
-      go({ part: at.part, page: at.page + 1 });
+      go({ part: at.part, page: at.page + 1 }, true);
       // The last page of the test shows the result, so reaching it hands the test in.
       if (lastPart && at.page + 1 === part.pages.length - 1 && answers.taking) void answers.submitTest();
-    } else if (!lastPart) go({ part: at.part + 1, page: 0 });
+    } else if (!lastPart) go({ part: at.part + 1, page: 0 }, true);
     else {
       // The contents are read afresh once the section is recorded as finished.
       void Promise.resolve(onPosition?.(at, true)).then(onContents);
@@ -120,26 +127,42 @@ export function SectionScreen({
   return (
     <PackContext.Provider value={pack}>
       <InstructionContext.Provider value={(english) => instructionIn(pack.phrases, english, place?.level ?? 'A1', profile.courseText)}>
-      <div className="theme section" style={paletteVars(pack.manifest.palette)}>
+      <div className={`theme section${menu ? '' : ' menu-closed'}`} style={paletteVars(pack.manifest.palette)}>
         <nav className="rail" aria-label="Section">
-          <button className="mark" onClick={onHome}>
-            <Logotype />
-          </button>
-
+          <div className="rail-top">
+            {menu && (
+              <button className="mark" onClick={onHome}>
+                <Logotype />
+              </button>
+            )}
+            <button className="rail-toggle" onClick={toggleMenu} aria-label={menu ? 'Close the menu' : 'Open the menu'} aria-expanded={menu}>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="2.5" y="3.5" width="15" height="13" rx="2" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                <path d="M8 3.5v13" fill="none" stroke="currentColor" strokeWidth="1.5" />
+              </svg>
+            </button>
+          </div>
+          {menu && (
+          <>
           <button className="t-rail rail-place" onClick={onContents}>
             {place ? (
               <>
-                {placeName(place)}
-                <span className="rail-unit">{kept(place.unitTitle)}</span>
+                <span>Level: {place.level}</span>
+                <span>
+                  Unit: {place.unit} of {place.units}
+                </span>
+                <span>
+                  Lesson: {place.lesson} of {place.lessons}
+                </span>
               </>
             ) : (
               'Contents'
             )}
           </button>
-          <p className="t-rail-title">{section.title}</p>
           <div className="rail-rule" />
+          <p className="t-rail rail-title">{kept(section.title)}</p>
           {section.parts.map((p, index) => {
-            // The part being read carries weight; parts already met are links; parts ahead are faint.
+            // The part being read carries weight; parts already met are plain; parts ahead are faint, and can be opened all the same.
             if (index === at.part) {
               return (
                 <div key={p.kind} className="rail-item t-rail here" aria-current="step">
@@ -155,9 +178,9 @@ export function SectionScreen({
               );
             }
             return (
-              <div key={p.kind} className="rail-item t-rail ahead">
+              <button key={p.kind} className="rail-item t-rail ahead" onClick={() => go({ part: index, page: 0 })}>
                 {kept(p.title)}
-              </div>
+              </button>
             );
           })}
 
@@ -165,6 +188,8 @@ export function SectionScreen({
           <div className="bar" role="img" aria-label="Section progress">
             <div style={{ width: `${(done / total) * 100}%` }} />
           </div>
+          </>
+          )}
         </nav>
 
         <div className="main" ref={main}>

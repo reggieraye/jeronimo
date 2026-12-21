@@ -481,6 +481,15 @@ textarea.field:focus {
   align-items: center;
   min-height: 56px;
 }
+/* On a long page the logotype and the Settings link stay at the top of the window, on a band of the page's paper. */
+.page-top.stays {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: calc(-1 * (var(--space-item) + var(--window-top))) calc(-1 * var(--space-margin)) 0;
+  padding: calc(var(--space-item) + var(--window-top)) var(--space-margin) var(--space-edge);
+  background: var(--paper);
+}
 .page-center {
   flex: 1;
   display: flex;
@@ -741,7 +750,7 @@ textarea.field:focus {
 /* ---------- The contents of a course ---------- */
 
 .column.contents {
-  gap: var(--space-block);
+  gap: var(--space-margin);
   padding-bottom: var(--space-block);
 }
 .contents-head {
@@ -752,7 +761,7 @@ textarea.field:focus {
 .contents-level {
   display: flex;
   flex-direction: column;
-  gap: var(--space-group);
+  gap: var(--space-item);
 }
 .contents-unit {
   display: flex;
@@ -764,13 +773,13 @@ textarea.field:focus {
   margin: 0;
   padding: 0;
 }
-/* Every row is as tall as the Continue button, so the list keeps an even rhythm. */
+/* Every row is tall enough for the Continue button, so the list keeps an even rhythm. */
 .contents-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-beside);
-  min-height: 52px;
+  min-height: 48px;
   border-bottom: 1px solid var(--rule);
 }
 .contents .ahead {
@@ -879,6 +888,10 @@ input[type='radio']:checked {
   grid-template-columns: 292px minmax(0, 1fr);
   height: 100vh;
 }
+/* With the menu closed, the left column is only as wide as the button that opens it. */
+.section.menu-closed {
+  grid-template-columns: calc(var(--space-item) + 20px + var(--space-beside)) minmax(0, 1fr);
+}
 /* The left column keeps to one measure, --line, the height of a line of its text.
    Space between things is a half, one, or two of them, and grows with the
    distance in meaning: least inside a name, most where the subject changes. */
@@ -891,8 +904,26 @@ input[type='radio']:checked {
   border-right: 1px solid var(--rule);
   overflow-y: auto;
 }
-.rail .mark {
-  align-self: flex-start;
+/* The logotype, and beside it the button that closes and opens the menu, on one center line. */
+.rail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+  min-height: 55px;
+}
+.rail-toggle {
+  flex: none;
+  line-height: 0;
+  color: var(--muted);
+  transition: color 120ms ease-out;
+}
+.rail-toggle:hover {
+  color: var(--ink);
+}
+.rail-toggle svg {
+  width: 20px;
+  height: 20px;
 }
 /* Where the section sits in the course. It leads back to the contents. */
 .rail-place {
@@ -903,25 +934,26 @@ input[type='radio']:checked {
 .rail-place:hover {
   color: var(--ink);
 }
-.rail-unit {
+.rail-place span {
   display: block;
-  text-wrap: balance;
 }
+/* The review and the placement test have a name in place of a lesson. */
 .rail .t-rail-title {
   margin-top: calc(var(--line) * 2);
   line-height: 26px;
   text-wrap: balance;
 }
-/* Where the place comes first, the name of the section follows a line below it. */
-.rail .rail-place + .t-rail-title {
-  margin-top: var(--line);
-}
-/* The rule closes the heading, and the outline begins well clear of it. */
+/* The rule stands midway between the place and the name of the lesson. */
 .rail-rule {
   flex: none;
   height: 1px;
-  margin: calc(var(--line) * 1.25) 0 calc(var(--line) * 1.5);
+  margin: calc(var(--line) * 1.25) 0;
   background: var(--rule);
+}
+/* The name of the lesson, and a line below it the parts. */
+.rail-title {
+  margin: 0 0 calc(var(--line) / 2);
+  text-wrap: balance;
 }
 .rail-item {
   display: block;
@@ -1165,9 +1197,6 @@ button.rail-item:hover {
 
 .character-figure {
   margin: 0;
-}
-.character-figure figcaption {
-  margin-top: var(--space-label);
 }
 /* An old print in one tone on the paper of the page, fading out at its edges. */
 .character {

@@ -76,6 +76,11 @@ export function App() {
     home();
   };
 
+  const settingsFromCourse = () => {
+    if (profileId !== null) void bridge().endSession(profileId);
+    setRoute({ name: 'settings' });
+  };
+
   const restored = (restoredProfile: Profile) => {
     setProfiles((all) => [...all, restoredProfile]);
     setProfileId(restoredProfile.id);
@@ -147,7 +152,7 @@ export function App() {
     case 'language': {
       const pack = packs.find((p) => p.manifest.code === route.code);
       if (!pack) return <div className="theme" />;
-      return <Study key={pack.manifest.code} pack={pack} profile={profile} placement={route.placement} onHome={endSession} />;
+      return <Study key={pack.manifest.code} pack={pack} profile={profile} placement={route.placement} onHome={endSession} onSettings={settingsFromCourse} />;
     }
   }
 }

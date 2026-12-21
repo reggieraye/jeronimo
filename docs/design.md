@@ -28,7 +28,7 @@ The look is a 1950s pamphlet crossed with a mid-1990s DK book. It is elegant and
 - Spanish ink is `#C6361C` for now.
 - Outside the lessons the app says as little as possible. It gives no advice, encouragement, reminders, or suggestions about how the learner is doing. It speaks up only when the learner must do something before going on, such as entering a key.
 - No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores appear only on the Scores page, which is reached from "Your data" in Settings. No other page shows a number for how well the learner did, the end of a test included. Learning a language means being comfortable making mistakes, so the app corrects them without keeping a visible tally.
-- Artwork is human-made and public domain, approved by Reggie one image at a time, each with a one-line caption that says what it is. The book or collection is kept in the image's record, for the credits in the library.
+- Artwork is human-made and public domain, approved by Reggie one image at a time, each with a one-line caption that says what it is. The portrait of a conversation partner is the exception, and carries no caption. The book or collection is kept in the image's record, for the credits in the library.
 - The caption stands below the artwork, set as a note. It does not appear on hover.
 - A recording does not name its speaker, unless speakers from different countries are heard together.
 - A correction is marked in the learner's own answer: the wrong words struck out in the quiet color, and the right ones written in after them, strong and in the complementary color.
@@ -75,7 +75,7 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 | Note | Any attribution (a source, a speaker, a persona and accent, a caption), or a remark about the app itself | Serif, 15, plain, quiet color |
 | Field name | Names a setting or a field of a form | Serif, 20, strong. Beside its value, plain and quiet |
 | Label | Names a column of a table; also the text of a button | Sans, 15, strong |
-| Outline | In the left column: the section's level and unit, the section's name, then its eight parts | Serif, 20 for the name, 15 for the rest |
+| Outline | In the left column: the section's level, unit, and lesson, the section's name, then its eight parts | Serif, 15 |
 | Contents entry | The name of a section in the contents of a course | Serif, 20, plain. Faint when the section is still ahead |
 
 The logotype is a drawing and sits outside the system.
@@ -94,7 +94,7 @@ The logotype is a drawing and sits outside the system.
 - **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A section's place is "Level A1, Unit 2". The names of units and sections are titles, in title case.
 - **In the contents, the next section is marked by the Continue button on its row,** not by weight or color. Sections behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Sections ahead are faint.
 - **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
-- **The outline says where you are.** The part being read is strong, parts already met are plain links, and parts ahead are faint. The body carries no second copy of the part's name.
+- **The outline says where you are.** The part being read is strong, parts already met are plain, and parts ahead are faint. Every part is a link. The body carries no second copy of the part's name.
 - **Nothing is centered for effect.** The plate that opens a section is centered, with the section's title under it. Everything else keeps one left edge.
 
 ## Writing rules that go with it
@@ -123,7 +123,7 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 | block | 72 | One block of a page and the next |
 
 - Blocks on a page are 72 pixels apart; lines inside a block are 20 apart.
-- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. One measure separates the unit from the name of the section. Two separate the heading as a whole from what is above it and below it.
+- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the section, a measure and a quarter from each. Two measures separate the place from the logotype.
 - A source stands 48 pixels clear of the text it credits.
 - A short page sits in the middle of the window, with the room around it left empty. A long page scrolls; content that belongs together is not broken up to fit.
 

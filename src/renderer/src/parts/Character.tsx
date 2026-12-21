@@ -55,9 +55,6 @@ export function Character({ pack, figure, element }: { pack: LoadedPack; figure:
           ))}
         </div>
       </div>
-      <figcaption>
-        <p className="t-gloss">{record.caption[0]}</p>
-      </figcaption>
     </figure>
   );
 }

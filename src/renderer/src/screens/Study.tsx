@@ -45,12 +45,14 @@ export function Study({
   profile,
   placement = false,
   onHome,
+  onSettings,
 }: {
   pack: LoadedPack;
   profile: Profile;
   /** True when the learner has asked for the placement test in Settings. */
   placement?: boolean;
   onHome: () => void;
+  onSettings: () => void;
 }) {
   const [stage, setStage] = useState<Stage>({ name: 'loading' });
   const code = pack.manifest.code;
@@ -102,6 +104,7 @@ export function Study({
           onReview={() => void startReview()}
           onOpen={(id) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, state })}
           onHome={onHome}
+          onSettings={onSettings}
         />
       );
     }

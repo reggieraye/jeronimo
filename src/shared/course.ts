@@ -46,13 +46,21 @@ export interface Place {
   level: string;
   unit: number;
   unitTitle: string;
+  /** How many units the level has. */
+  units: number;
+  /** Where the section stands in its unit, from 1, and how many sections the unit has. */
+  lesson: number;
+  lessons: number;
 }
 
 /** The level and unit a section belongs to. */
 export function locate(pack: LoadedPack, sectionId: string): Place | null {
   for (const level of outline(pack)) {
     for (const unit of level.units) {
-      if (unit.sections.some((s) => s.id === sectionId)) return { level: level.level, unit: unit.number, unitTitle: unit.title };
+      const index = unit.sections.findIndex((s) => s.id === sectionId);
+      if (index >= 0) {
+        return { level: level.level, unit: unit.number, unitTitle: unit.title, units: level.units.length, lesson: index + 1, lessons: unit.sections.length };
+      }
     }
   }
   return null;
