@@ -1,4 +1,4 @@
-import { fromEnvironment, status } from './_relay';
+import { fromEnvironment, status } from './_relay.js';
 
 export async function GET(): Promise<Response> {
   const ready = fromEnvironment(process.env);

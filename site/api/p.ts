@@ -1,4 +1,4 @@
-import { fromEnvironment, relay } from './_relay';
+import { fromEnvironment, relay } from './_relay.js';
 
 // One address for everything the app asks of the outside services.
 
