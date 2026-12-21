@@ -852,9 +852,10 @@ textarea.field:focus {
   justify-content: space-between;
   gap: var(--space-beside);
 }
+/* The Review button stands on the line that says how long the reviews take, at the right edge, where Continue stands in the rows below. */
 .contents-due {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-beside);
 }
