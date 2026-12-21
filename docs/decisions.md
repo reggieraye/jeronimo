@@ -2,6 +2,16 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 21, 2026
+
+- The relay lives in the same Vercel project as the download page, in `site/api/`. It serves Claude and Azure Speech, counts what each installation uses, and stops on February 1, 2027. `docs/brief.md`, "Services and the relay".
+- A learner who relied on the free period is told once, when it ends, what Reggie paid for them and what to do. The class code and the keys locked inside the app are gone.
+- From B1, every section teaches a few fillers and interjections with its conversation, and the partner uses them. `docs/course.md`, "Writing a section".
+- No photographs. Pictures are artwork only. Small drawings of everyday things may be shared by every course. `docs/design.md`.
+- Dropdowns are drawn by the app in the type of the page.
+- Size follows importance. The name of a field is set at text size, strong, and is never smaller than its value. `docs/design.md`.
+- The app's icon is Reggie's J.
+
 ## December 17, 2026
 
 - Reggie pays for every user's services until February 1, 2027, through a relay that he runs. This ends the rule that nothing runs on a server the project operates. `docs/brief.md`, "Services and the relay".

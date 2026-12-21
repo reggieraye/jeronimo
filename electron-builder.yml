@@ -1,4 +1,4 @@
-# The trial build. `npm run dist:trial` after the folder trial/ has been prepared.
+# `npm run dist`, after `npm run recordings` has made the folder trial/.
 appId: org.jeronimo.app
 productName: Jeronimo
 copyright: Originated by Reggie Raye
@@ -9,6 +9,7 @@ files:
   - out/**
   - packs/**
   - package.json
+  - relay.json
   - LICENSE
   - NOTICE
   - '!**/*.map'

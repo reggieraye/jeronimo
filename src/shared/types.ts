@@ -2,6 +2,7 @@
 // A language pack is a folder of plain files; these types describe those files.
 
 import type { LevelName } from './levels';
+import type { Sponsorship } from './sponsorship';
 
 /** The colors of one language. One ink predominates; `contrast` is the
  *  complementary color, used only where contrast is needed. */
@@ -610,11 +611,10 @@ export interface Bridge {
   restoreData(): Promise<Profile | null>;
   keyStatus(id: number): Promise<KeyStatus>;
   saveKeys(id: number, keys: KeyEntry): Promise<KeyStatus>;
-  /** True in an app made for a trial, which carries locked keys. */
-  trialOffered(): Promise<boolean>;
-  tryTrial(code: string): Promise<boolean>;
-  /** Unlocks the trial's keys for a learner, and lowers the spending limit. */
-  useTrial(id: number, code: string): Promise<Profile>;
+  /** Where a learner without keys stands, or null in a copy of the app with no relay. With no learner yet, says only whether the free period is running. */
+  sponsorship(id: number | null): Promise<Sponsorship | null>;
+  /** Records that the learner has read that the free period is over. */
+  sponsorshipTold(id: number): Promise<void>;
   /** Asks the provider whether it accepts a key. Nothing is stored. */
   tryKey(service: Service, choice: KeyChoice): Promise<KeyTrial>;
   /** Scores by language, leaving out languages that have none. */

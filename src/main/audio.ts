@@ -36,7 +36,7 @@ export class Speech {
   async speak(profileId: number, voice: Voice, text: string): Promise<string> {
     const provider = await this.services.provider(profileId, 'textToSpeech');
     // Audio already made plays even after the key is gone, whichever provider made it.
-    const candidates = provider ? [provider] : ['elevenlabs', 'azure'];
+    const candidates = [...new Set([...(provider ? [provider] : []), 'elevenlabs', 'azure'])];
     const nameFor = (p: string) => {
       const identity = [p, voice.ids[p] ?? `${voice.locale} ${voice.gender}`, voice.locale, text];
       return `${createHash('sha256').update(JSON.stringify(identity)).digest('hex')}.mp3`;

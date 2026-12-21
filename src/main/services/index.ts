@@ -7,7 +7,9 @@ import { AzureListening, AzurePronunciation, AzureSpeech } from './azure';
 import { ElevenLabsListening, ElevenLabsSpeech } from './elevenlabs';
 import { Gemini } from './gemini';
 import { LingolixPronunciation } from './lingolix';
+import { SPONSORSHIP_ENDS } from '../../shared/sponsorship';
 import type { Fetch } from './http';
+import { RELAYED, relayFetch, type Relay } from './relay';
 import { ServiceError, type Answer, type LanguageModel, type PronunciationScoring, type SpeechToText, type TextToSpeech, type Use } from './types';
 
 interface Kinds {
@@ -62,21 +64,40 @@ export class Services {
     private vault: Pick<KeyVault, 'key'>,
     private fetcher: Fetch,
     private now: () => Date = () => new Date(),
+    /** Serves a learner who has no keys, until the free period ends. Missing in a copy of the app that has no relay. */
+    private relay?: Relay,
   ) {}
 
-  /** The provider chosen for a service, or null where no key is stored. */
+  /** True while the relay answers for learners without keys. */
+  sponsoring(): boolean {
+    return this.relay !== undefined && this.now() < SPONSORSHIP_ENDS;
+  }
+
+  /** The learner's own key for a service, or failing that the relay's. `own` says which. */
+  private async choice(profileId: number, service: Service): Promise<{ key: KeyChoice; own: boolean } | null> {
+    const own = await this.vault.key(profileId, service);
+    if (own) return { key: own, own: true };
+    return this.sponsoring() ? { key: RELAYED[service], own: false } : null;
+  }
+
+  /** True if the learner has no key of their own for a service, and so depends on the relay. */
+  async relies(profileId: number, service: Service): Promise<boolean> {
+    return (await this.vault.key(profileId, service)) === null;
+  }
+
+  /** The provider that answers for a service, or null where there is no key and no relay. */
   async provider(profileId: number, service: Service): Promise<string | null> {
-    return (await this.vault.key(profileId, service))?.provider ?? null;
+    return (await this.choice(profileId, service))?.key.provider ?? null;
   }
 
   private async open<K extends Service>(profileId: number, service: K): Promise<Kinds[K]> {
-    const choice = await this.vault.key(profileId, service);
-    if (!choice) throw new ServiceError('noKey', `A ${SERVICE_WORDS[service]} key has not been entered in Settings.`);
-    const make = ADAPTERS[service][choice.provider];
+    const found = await this.choice(profileId, service);
+    if (!found) throw new ServiceError('noKey', `A ${SERVICE_WORDS[service]} key has not been entered in Settings.`);
+    const make = ADAPTERS[service][found.key.provider];
     if (!make) {
-      throw new ServiceError('noKey', `${providerName(service, choice.provider)} cannot be used yet. Choose another provider in Settings.`);
+      throw new ServiceError('noKey', `${providerName(service, found.key.provider)} cannot be used yet. Choose another provider in Settings.`);
     }
-    return make(choice, this.fetcher, this.now);
+    return make(found.key, found.own ? this.fetcher : relayFetch(this.relay!, this.fetcher), this.now);
   }
 
   /** Dollars spent this calendar month. */
@@ -84,8 +105,8 @@ export class Services {
     return this.store.spentSince(profileId, monthStart(this.now()).toISOString());
   }
 
-  private record(profileId: number, service: Service, provider: string, use: Use[]): void {
-    for (const entry of use) this.store.logSpending(profileId, { service, provider, spent_at: this.now().toISOString(), ...entry });
+  private record(profileId: number, service: Service, provider: string, relayed: boolean, use: Use[]): void {
+    for (const entry of use) this.store.logSpending(profileId, { service, provider, paid_by: relayed ? 'relay' : null, spent_at: this.now().toISOString(), ...entry });
   }
 
   /** Makes one paid call, within the limit and on the meter. */
@@ -95,13 +116,14 @@ export class Services {
       throw new ServiceError('limit', 'Your monthly spending limit has been reached. You can raise it in Settings.');
     }
     const provider = (await this.provider(profileId, service))!;
+    const relayed = await this.relies(profileId, service);
     try {
       const { value, use } = await make(opened);
-      this.record(profileId, service, provider, use);
+      this.record(profileId, service, provider, relayed, use);
       return value;
     } catch (error) {
       // A call that failed may still have been charged for.
-      if (error instanceof ServiceError) this.record(profileId, service, provider, error.use);
+      if (error instanceof ServiceError) this.record(profileId, service, provider, relayed, error.use);
       throw error;
     }
   }

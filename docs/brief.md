@@ -61,7 +61,7 @@ The app uses four outside services: a language model, text to speech, speech to 
 
 - A learner who enters their own keys talks to the providers directly. Nothing passes through anyone else, and this never changes.
 - A learner with no keys uses Reggie's, through a relay. The relay is a small server that Reggie runs. It holds his keys, so that they are never inside the app, where anyone could take them out.
-- The relay passes each request on and keeps nothing a learner writes or says. It counts what each installation spends, and it refuses once an installation or the whole trial reaches its limit.
+- The relay passes each request on and keeps nothing a learner writes or says. It counts what each installation spends, and it refuses once an installation or the whole trial reaches its limit. It lives with the download page in `site/`, and holds keys for Claude and for Azure Speech, which does the speaking, the listening, and the pronunciation scoring for learners without keys.
 - The relay answers until February 1, 2027. After that the app tells the learner what Reggie has paid for them, and what to do to carry on, which is to enter keys of their own.
 - With the relay, the app needs one outside address allowed on a school network, where it needed seven.
 

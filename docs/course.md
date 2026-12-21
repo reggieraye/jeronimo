@@ -24,6 +24,7 @@ The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approv
 - Grammar is three or four rules with full tables, then a page of fixed exercises and a page of open ones.
 - The graded reading rests on real events, checked, with the source named under it. The authentic passage is copied exactly from a public-domain edition that was opened, never from memory.
 - The conversation is followed by a retelling, told in three minutes and then in one.
+- From B1, the vocabulary of a section ends with four to six words of conversation: fillers, interjections, and stock replies, such as _pues_, _o sea_, _órale_, and _¿a poco?_ in Mexican Spanish. Each is defined by what it does, since none is literal, and each has an example. They are items like any other, the partner uses them, and the feedback says which the learner used. They belong to the accent the learner chose.
 - The last page of the test holds its result and nothing else.
 - Every answer listed is flawless, and the natural variants are listed too, because an unlisted right answer costs a call to a model.
 - A recording is read by a voice of either sex, so its speaker never says which they are.

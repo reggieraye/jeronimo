@@ -296,6 +296,22 @@ a {
   color: var(--text);
 }
 
+/* FIELD NAME. Names a setting or a field of a form. It is never smaller than the value under it, so it takes the text size, strong. */
+.setting > .t-label,
+.labeled > .t-label {
+  font-family: var(--font-serif);
+  font-size: var(--size-text);
+  line-height: var(--line-text);
+}
+/* A name that stands beside its value takes the quiet color in place of weight. */
+.accent > .t-label {
+  font-family: var(--font-serif);
+  font-size: var(--size-text);
+  font-weight: var(--weight-plain);
+  line-height: var(--line-text);
+  color: var(--muted);
+}
+
 /* A form of the language picked out by weight. Never by color. */
 .strong {
   font-weight: var(--weight-strong);
@@ -625,10 +641,58 @@ textarea.field:focus {
   border-bottom: 2px solid var(--ink);
   padding-bottom: calc(var(--space-line) - 1px);
 }
+/* A choice that opens into a list. The list is set like the page, and lies over what is under it. */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+.dropdown.stretch {
+  display: block;
+  flex: 1;
+}
+.dropdown.stretch > .select {
+  width: 100%;
+}
+.dropdown > .select {
+  text-align: left;
+  white-space: nowrap;
+}
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 100%;
+  margin: var(--space-line) 0 0;
+  padding: var(--space-line) 0;
+  list-style: none;
+  background: color-mix(in srgb, var(--paper) 55%, white);
+  border: 1px solid var(--rule);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--text) 12%, transparent);
+  animation: arrive 120ms ease-out;
+}
+.dropdown-list li {
+  padding: var(--space-label) var(--space-beside) var(--space-label) var(--space-edge);
+  font-size: var(--size-text);
+  line-height: var(--line-text);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.dropdown-list .marked {
+  background: var(--tint);
+}
+.dropdown-list [aria-selected='true'] {
+  font-weight: var(--weight-strong);
+}
+.dropdown-list .unavailable {
+  color: color-mix(in srgb, var(--muted) 55%, var(--paper));
+  cursor: default;
+}
 /* Every name takes the width of the longest, so that the accents after it begin on one line. */
 .language-name {
   flex: none;
-  width: calc(4.5em + var(--space-margin));
+  width: calc(4em + var(--space-group));
 }
 .removal {
   margin-left: auto;

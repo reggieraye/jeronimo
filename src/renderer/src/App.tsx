@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { KeyEntry, LoadedPack, NewProfile, Profile } from '../../shared/types';
 import { bridge } from './bridge';
+import { FreePeriodOver } from './screens/FreePeriodOver';
 import { Landing } from './screens/Landing';
 import { FirstRun } from './screens/FirstRun';
 import { Profiles } from './screens/Profiles';
@@ -13,6 +14,7 @@ type Route =
   | { name: 'firstRun' }
   | { name: 'profiles' }
   | { name: 'landing' }
+  | { name: 'freePeriodOver'; spent: number }
   | { name: 'settings' }
   | { name: 'scores' }
   | { name: 'language'; code: string; placement?: boolean };
@@ -43,11 +45,10 @@ export function App() {
     if (route.name === 'landing' && profileId !== null) void bridge().progress(profileId).then(setProgress);
   }, [route.name, profileId, profile?.enrollments]);
 
-  const finishSetup = async (input: NewProfile, keys: KeyEntry, code?: string) => {
-    let created = await bridge().createProfile(input);
+  const finishSetup = async (input: NewProfile, keys: KeyEntry) => {
+    const created = await bridge().createProfile(input);
     const entered = Object.fromEntries(Object.entries(keys).filter(([, value]) => value?.key.trim())) as KeyEntry;
     if (Object.keys(entered).length > 0) await bridge().saveKeys(created.id, entered);
-    if (code) created = await bridge().useTrial(created.id, code);
     setProfiles((all) => [...all, created]);
     setProfileId(created.id);
     setRoute({ name: 'landing' });
@@ -60,6 +61,14 @@ export function App() {
   };
 
   const home = () => setRoute({ name: 'landing' });
+
+  // A learner who has relied on the free period is told once, when it is over, what it cost and what to do.
+  useEffect(() => {
+    if (route.name !== 'landing' || profileId === null) return;
+    void bridge()
+      .sponsorship(profileId)
+      .then((s) => s && s.ended && s.relying && !s.told && s.spent > 0 && setRoute({ name: 'freePeriodOver', spent: s.spent }));
+  }, [route.name, profileId]);
 
   /** Leaving a language ends the session, which is when the backup is written. */
   const endSession = () => {
@@ -110,6 +119,14 @@ export function App() {
           onSettings={() => setRoute({ name: 'settings' })}
         />
       );
+
+    case 'freePeriodOver': {
+      const read = (next: Route) => {
+        void bridge().sponsorshipTold(profile.id);
+        setRoute(next);
+      };
+      return <FreePeriodOver spent={route.spent} onSettings={() => read({ name: 'settings' })} onLater={() => read({ name: 'landing' })} />;
+    }
 
     case 'settings':
       return (

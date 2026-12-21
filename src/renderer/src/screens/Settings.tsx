@@ -4,6 +4,7 @@ import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
 import { LanguageEditor } from './LanguageEditor';
+import { Dropdown } from '../parts/Dropdown';
 import { Logotype } from '../parts/Logotype';
 
 const STRICTNESS_NAMES: Record<Strictness, string> = { lenient: 'Lenient', standard: 'Standard', strict: 'Strict' };
@@ -130,16 +131,10 @@ export function Settings({
                 confirmRemoval
               />
               <div className="setting">
-                <label className="labeled">
+                <div className="labeled">
                   <span className="t-label">Language of the course text</span>
-                  <select className="select" value={profile.courseText} onChange={(e) => void update({ courseText: e.target.value as CourseText })}>
-                    {COURSE_TEXTS.map((text) => (
-                      <option key={text} value={text}>
-                        {COURSE_TEXT_NAMES[text]}
-                      </option>
-                    ))}
-                  </select>
-                </label>
+                  <Dropdown label="Language of the course text" value={profile.courseText} options={COURSE_TEXTS.map((text) => ({ value: text, label: COURSE_TEXT_NAMES[text] }))} onChange={(courseText) => void update({ courseText })} stretch />
+                </div>
                 <p className="t-gloss">
                   {profile.courseText === 'gradual'
                     ? 'Everything is explained in English at A1. Short instructions change at A2, all instructions and definitions at B1, and grammar and corrections at B2.'
@@ -167,16 +162,10 @@ export function Settings({
             <section className="settings-group">
               <h2 className="t-rule-heading">Sessions</h2>
               <div className="setting">
-              <label className="labeled">
+              <div className="labeled">
                 <span className="t-label">Study pattern</span>
-                <select className="select" value={profile.studyMode} onChange={(e) => void update({ studyMode: e.target.value as StudyMode })}>
-                  {STUDY_MODES.map((mode) => (
-                    <option key={mode} value={mode}>
-                      {STUDY_MODE_NAMES[mode]}
-                    </option>
-                  ))}
-                </select>
-              </label>
+                <Dropdown label="Study pattern" value={profile.studyMode} options={STUDY_MODES.map((mode) => ({ value: mode, label: STUDY_MODE_NAMES[mode] }))} onChange={(studyMode) => void update({ studyMode })} stretch />
+              </div>
               <p className="t-gloss">
                 {profile.studyMode === 'term'
                   ? 'A review session brings back what you are closest to forgetting, and adds nothing new. It is meant for times when you cannot study regularly.'
@@ -224,20 +213,10 @@ export function Settings({
               />
               </div>
               <div className="setting">
-              <label className="labeled">
+              <div className="labeled">
                 <span className="t-label">Grading</span>
-                <select
-                  className="select"
-                  value={profile.strictness}
-                  onChange={(e) => void update({ strictness: e.target.value as Strictness })}
-                >
-                  {STRICTNESS.map((level) => (
-                    <option key={level} value={level}>
-                      {STRICTNESS_NAMES[level]}
-                    </option>
-                  ))}
-                </select>
-              </label>
+                <Dropdown label="Grading" value={profile.strictness} options={STRICTNESS.map((level) => ({ value: level, label: STRICTNESS_NAMES[level] }))} onChange={(strictness) => void update({ strictness })} stretch />
+              </div>
               <p className="t-gloss">
                 {STRICTNESS_MEANS[profile.strictness]}
               </p>

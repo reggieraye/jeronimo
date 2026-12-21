@@ -216,6 +216,7 @@ export const TABLES: Record<string, TableDescription> = {
       units: 'How much was used.',
       unit: 'What the units are, for example characters or seconds.',
       cost: 'Cost in US dollars at the provider’s list price.',
+      paid_by: '"relay" when the app’s originator paid for the call during the free period. Null when the learner’s own key was used.',
     },
   },
 };

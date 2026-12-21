@@ -1,9 +1,9 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { SPONSOR, SPONSORSHIP_LAST_DAY } from '../../../shared/sponsorship';
 import { FULL_MINUTES, SERVICES, type Enrollment, type KeyEntry, type KeyStatus, type LoadedPack, type NewProfile, type Profile } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { BackupFolder } from './BackupFolder';
 import { KeyFields } from './KeyFields';
-import { TrialCode } from './TrialCode';
 import { LanguageEditor } from './LanguageEditor';
 import { Logotype } from '../parts/Logotype';
 
@@ -18,8 +18,7 @@ export function FirstRun({
   onCancel,
 }: {
   packs: LoadedPack[];
-  /** `code` is a class code that was accepted, which stands in for the keys. */
-  onDone: (profile: NewProfile, keys: KeyEntry, code?: string) => Promise<void>;
+  onDone: (profile: NewProfile, keys: KeyEntry) => Promise<void>;
   /** Called when the learner restores an export or a backup in place of creating a profile. */
   onRestored: (profile: Profile) => void;
   onCancel?: () => void;
@@ -33,7 +32,9 @@ export function FirstRun({
   const [passMark, setPassMark] = useState('85');
   const [backupFolder, setBackupFolder] = useState<string | null>(null);
   const [keys, setKeys] = useState<KeyEntry>({});
-  const [code, setCode] = useState<string>();
+  /** True while the free period runs, when a learner needs no keys. */
+  const [free, setFree] = useState(false);
+  useEffect(() => void bridge().sponsorship(null).then((s) => setFree(s !== null && !s.ended)), []);
   const [busy, setBusy] = useState(false);
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState('');
@@ -78,7 +79,7 @@ export function FirstRun({
     if (step < STEPS.length - 1) return goTo(step + 1);
     setBusy(true);
     try {
-      await onDone({ name: name.trim(), enrollments, dailyMinutes: minutes, monthlyLimit: limit, passMark: pass, backupFolder }, keys, code);
+      await onDone({ name: name.trim(), enrollments, dailyMinutes: minutes, monthlyLimit: limit, passMark: pass, backupFolder }, keys);
     } catch (error) {
       setProblem(error instanceof Error ? error.message : String(error));
       setBusy(false);
@@ -169,8 +170,12 @@ export function FirstRun({
             {step === 3 && (
               <>
                 <h1 className="t-section-title">Service Keys</h1>
-                <TrialCode accepted={code !== undefined} onAccept={setCode} />
-                {code === undefined && (
+                {free && (
+                  <p className="t-body">
+                    You need no keys until {SPONSORSHIP_LAST_DAY}. Until then {SPONSOR} pays for your use of these services. What you write and say passes through his server on its way to
+                    them, and the server keeps none of it. To keep it from passing through, enter keys of your own, here or later.
+                  </p>
+                )}
                   <>
                 <p className="t-body">
                   Jeronimo needs outside services to run, and each has its own service key. The good news is that this keeps Jeronimo
@@ -187,7 +192,6 @@ export function FirstRun({
                   onBusy={setChecking}
                 />
                   </>
-                )}
                 <p className="t-gloss">{LATER}</p>
               </>
             )}

@@ -12,7 +12,11 @@ import { speakers, Speech } from './audio';
 import { Assessor } from './assess';
 import { Conversations } from './conversation';
 import { Placements } from './placement';
-import { prepareTrial, Trial, TRIAL_LIMIT } from './trial';
+import { prepareRecordings } from './trial';
+import { randomUUID } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
+import { SPONSORSHIP_ENDS, type Sponsorship } from '../shared/sponsorship';
+import { SERVICES } from '../shared/types';
 import { scores } from './scores';
 import { Recordings } from './recordings';
 import { checkGrading, checkVoices } from './checks';
@@ -63,8 +67,6 @@ function createWindow(): void {
   else void window.loadFile(join(__dirname, '../renderer/index.html'));
 }
 
-// The trial keeps its data apart, so that it never touches the files of an app run from source.
-if (app.isPackaged) app.setPath('userData', join(app.getPath('appData'), 'Jeronimo Trial'));
 const trialFolder = join(process.resourcesPath, 'trial');
 
 void app.whenReady().then(() => {
@@ -85,8 +87,12 @@ void app.whenReady().then(() => {
   // Packs are read once at launch. They are plain files, so a restart picks up any change.
   const packs = loadPacks(packsRoot);
   const engine = new Engine(store, () => packs);
-  const services = new Services(store, vault, fetch);
-  const trial = new Trial(join(trialFolder, 'trial.bin'));
+  // This copy of the app has a name made at random, by which the relay counts what it uses.
+  const installation = store.appState('installation') ?? randomUUID();
+  store.setAppState('installation', installation);
+  const relayFile = join(app.getAppPath(), 'relay.json');
+  const relayUrl = (process.env['JERONIMO_RELAY'] ?? (existsSync(relayFile) ? (JSON.parse(readFileSync(relayFile, 'utf8')) as { url?: string }).url : '') ?? '').replace(/\/+$/, '');
+  const services = new Services(store, vault, fetch, () => new Date(), relayUrl ? { url: relayUrl, installation } : undefined);
   const speech = new Speech(join(app.getPath('userData'), 'audio'), services, join(trialFolder, 'audio'));
   const recordings = new Recordings(join(app.getPath('userData'), 'recordings'));
   const conversations = new Conversations(store, () => packs, services, speech, recordings, engine);
@@ -96,11 +102,10 @@ void app.whenReady().then(() => {
   if (check) {
     void (async () => {
       try {
-        if (check === 'trial') {
-          const code = process.argv.find((a) => a.startsWith('--code='))?.slice('--code='.length) ?? '';
+        if (check === 'recordings') {
           const owner = store.current();
-          if (!code || owner === null) throw new Error('A trial needs --code=... and a profile with keys');
-          console.log(await prepareTrial(join(app.getAppPath(), 'trial'), code, owner, vault, services, packs.filter((p) => ['es', 'fr'].includes(p.manifest.code))));
+          if (owner === null) throw new Error('Recordings are made with the keys of a profile, and there is none');
+          console.log(await prepareRecordings(join(app.getAppPath(), 'trial'), owner, services, packs.filter((p) => p.sections.length > 0)));
           store.close();
           return app.exit(0);
         }
@@ -196,14 +201,17 @@ void app.whenReady().then(() => {
   ipcMain.handle('chooseFolder', (event) => chooseFolder(event.sender, 'Choose a folder'));
   ipcMain.handle('keyStatus', (_e, id: number) => vault.status(id));
   ipcMain.handle('saveKeys', (_e, id: number, keys: KeyEntry) => vault.save(id, keys));
-  ipcMain.handle('trialOffered', () => trial.offered());
-  ipcMain.handle('tryTrial', (_e, code: string) => trial.open(code) !== null);
-  ipcMain.handle('useTrial', async (_e, id: number, code: string) => {
-    const keys = trial.open(code);
-    if (!keys) throw new Error('That code is not right.');
-    await vault.save(id, keys);
-    return store.updatePreferences(id, { monthlyLimit: TRIAL_LIMIT });
+  ipcMain.handle('sponsorship', async (_e, id: number | null): Promise<Sponsorship | null> => {
+    if (!relayUrl) return null;
+    const relying = id === null ? true : (await Promise.all(SERVICES.map((service) => services.relies(id, service)))).some(Boolean);
+    return {
+      relying,
+      ended: new Date() >= SPONSORSHIP_ENDS,
+      spent: id === null ? 0 : store.spentByRelay(id),
+      told: id !== null && store.parameter(id, 'sponsorshipEndTold', false),
+    };
   });
+  ipcMain.handle('sponsorshipTold', (_e, id: number) => store.setParameter(id, 'sponsorshipEndTold', true));
   ipcMain.handle('tryKey', (_e, service: Service, choice: KeyChoice) => services.tryKey(service, choice));
   ipcMain.handle('scores', (_e, id: number) => scores(store, packs, id));
   ipcMain.handle('spending', (_e, id: number) => services.spent(id));

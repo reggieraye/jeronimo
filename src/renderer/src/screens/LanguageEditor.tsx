@@ -1,3 +1,4 @@
+import { Dropdown } from '../parts/Dropdown';
 import { useState } from 'react';
 import type { Enrollment, LoadedPack } from '../../../shared/types';
 
@@ -50,21 +51,15 @@ export function LanguageEditor({
               {nameFor(enrollment.code)}
             </span>
             {manifest?.variants && (
-              <label className="accent">
+              <div className="accent">
               <span className="t-label">Accent</span>
-              <select
-                className="select"
-                aria-label={`Accent for ${manifest.name}`}
-                value={enrollment.variant ?? manifest.variants[0]?.id}
-                onChange={(event) => setVariant(enrollment.code, event.target.value)}
-              >
-                {manifest.variants.map((variant) => (
-                  <option key={variant.id} value={variant.id}>
-                    {variant.name}
-                  </option>
-                ))}
-              </select>
-              </label>
+              <Dropdown
+                label={`Accent for ${manifest.name}`}
+                value={enrollment.variant ?? manifest.variants[0]?.id ?? null}
+                options={manifest.variants.map((variant) => ({ value: variant.id, label: variant.name }))}
+                onChange={(variant) => setVariant(enrollment.code, variant)}
+              />
+              </div>
             )}
             <button type="button" className="quiet removal" onClick={() => remove(enrollment.code)} onBlur={() => setRemoving(null)}>
               {removing === enrollment.code ? 'Confirm removal' : 'Remove'}
@@ -74,20 +69,7 @@ export function LanguageEditor({
       })}
       {available.length > 0 && (
         <div className="choice">
-          <select
-            className="select"
-            style={{ flex: 1 }}
-            aria-label="Add a language"
-            value=""
-            onChange={(event) => event.target.value && add(event.target.value)}
-          >
-            <option value="">Add a language</option>
-            {available.map((manifest) => (
-              <option key={manifest.code} value={manifest.code}>
-                {manifest.name}
-              </option>
-            ))}
-          </select>
+          <Dropdown label="Add a language" value={null} placeholder="Add a language" options={available.map((manifest) => ({ value: manifest.code, label: manifest.name }))} onChange={add} stretch />
         </div>
       )}
     </div>

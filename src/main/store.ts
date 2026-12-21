@@ -116,6 +116,8 @@ export interface SpendRow {
   units: number;
   unit: string;
   cost: number;
+  /** 'relay' when the app's originator paid, and null when the learner did. */
+  paid_by?: string | null;
 }
 
 export interface ConversationRow {
@@ -424,6 +426,13 @@ export class Store {
         PRAGMA user_version = 8;
       `);
     }
+
+    if (version < 9) {
+      this.db.exec(`
+        ALTER TABLE spend_log ADD COLUMN paid_by TEXT;
+        PRAGMA user_version = 9;
+      `);
+    }
   }
 
   /** The open database, for the export and restore code, which reads and writes whole tables. */
@@ -690,13 +699,29 @@ export class Store {
 
   logSpending(profileId: number, s: SpendRow): void {
     this.db
-      .prepare('INSERT INTO spend_log (profile_id, spent_at, service, provider, units, unit, cost) VALUES (?, ?, ?, ?, ?, ?, ?)')
-      .run(profileId, s.spent_at, s.service, s.provider, s.units, s.unit, s.cost);
+      .prepare('INSERT INTO spend_log (profile_id, spent_at, service, provider, units, unit, cost, paid_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+      .run(profileId, s.spent_at, s.service, s.provider, s.units, s.unit, s.cost, s.paid_by ?? null);
   }
 
   spentSince(profileId: number, since: string): number {
     const row = this.db.prepare('SELECT COALESCE(SUM(cost), 0) AS total FROM spend_log WHERE profile_id = ? AND spent_at >= ?').get(profileId, since);
     return (row as { total: number }).total;
+  }
+
+  /** Everything the relay has paid for this learner. */
+  spentByRelay(profileId: number): number {
+    const row = this.db.prepare("SELECT COALESCE(SUM(cost), 0) AS total FROM spend_log WHERE profile_id = ? AND paid_by = 'relay'").get(profileId);
+    return (row as { total: number }).total;
+  }
+
+  /** A fact about this copy of the app, and not about any learner. */
+  appState(key: string): string | null {
+    const row = this.db.prepare('SELECT value FROM app_state WHERE key = ?').get(key) as { value: string } | undefined;
+    return row?.value ?? null;
+  }
+
+  setAppState(key: string, value: string): void {
+    this.db.prepare('INSERT INTO app_state (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value').run(key, value);
   }
 
   // ---------- Conversation ----------

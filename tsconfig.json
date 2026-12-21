@@ -16,5 +16,5 @@
     "noEmit": true,
     "types": ["node", "vite/client"]
   },
-  "include": ["src", "tests", "electron.vite.config.ts", "vitest.config.mts"]
+  "include": ["src", "tests", "site/api", "electron.vite.config.ts", "vitest.config.mts"]
 }

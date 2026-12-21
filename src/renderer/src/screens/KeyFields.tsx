@@ -1,3 +1,4 @@
+import { Dropdown } from '../parts/Dropdown';
 import { useEffect, useRef, useState } from 'react';
 import { PROVIDERS, defaultProvider, providerLabel, type Provider } from '../../../shared/providers';
 import { SERVICES, type KeyChoice, type KeyStatus, type Service } from '../../../shared/types';
@@ -155,18 +156,12 @@ export function KeyFields({
           <div key={service} className="setting">
             <span className="t-label">{SERVICE_NAMES[service]}</span>
             <div className="row">
-              <select
-                className="select"
-                aria-label={`${SERVICE_NAMES[service]} provider`}
+              <Dropdown
+                label={`${SERVICE_NAMES[service]} provider`}
                 value={provider.id}
-                onChange={(event) => setPicked({ ...picked, [service]: event.target.value })}
-              >
-                {providers.map((p) => (
-                  <option key={p.id} value={p.id} disabled={!p.available}>
-                    {providerLabel(p)}
-                  </option>
-                ))}
-              </select>
+                options={providers.map((p) => ({ value: p.id, label: providerLabel(p), disabled: !p.available }))}
+                onChange={(id) => setPicked({ ...picked, [service]: id })}
+              />
               <button type="button" className="quiet" onClick={() => void bridge().openExternal(provider.url)}>
                 Get a key from {provider.name}
               </button>
