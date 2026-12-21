@@ -35,6 +35,10 @@ Each folder here is one language. The app reads these files as they are; adding 
 ]
 ```
 
+## The review test of a unit
+
+The last entry of a finished unit is its review test: a section file whose only part is a `test`. Give it the title "Review Test" and a file name that ends in `-review.json`. In a test, a `listening` block may leave `text` empty, and is then a dictation alone. A `say` block may hold whole sentences, which need no gloss. An optional `passMark`, from 50 to 100, asks for more than the learner's own threshold.
+
 ## The language of the course text
 
 A section above A1 gives two versions of its course text wherever its level calls for it. Any text can be written as `{ "target": "Traduce al español.", "english": "Translate into Spanish." }`, and the learner's setting chooses between them. Instructions and the definitions in the vocabulary change at B1, and explanations of grammar at B2. Both versions must have the same questions in the same order. Prompts and answers are never given in two versions. A vocabulary entry with a definition in the language has its English in `english`, which is shown on hover.

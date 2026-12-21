@@ -24,7 +24,7 @@ export function readAloud(pack: LoadedPack): [string, number][] {
       if (block.type === 'sounds') block.pairs.forEach((pair, i) => lines.push([pair.options[pair.says]!, i]));
       if (block.type === 'say') block.words.forEach(({ word }, i) => lines.push([word, i]));
       if (block.type !== 'listening') continue;
-      lines.push([block.text.join('\n\n'), 0]);
+      if (block.text.length > 0) lines.push([block.text.join('\n\n'), 0]);
       block.dictation.forEach((s, i) => lines.push([s, i + 1]));
     }
   }

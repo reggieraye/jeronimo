@@ -1,0 +1,209 @@
+{
+  "id": "unit-b2-1-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the past subjunctive",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Escribe la forma correcta del verbo.",
+                "english": "Write the correct form of the verb."
+              },
+              "prompts": [
+                {
+                  "prompt": "Mis padres querían que yo ___ (estudiar) medicina.",
+                  "answers": [
+                    "estudiara",
+                    "estudiase"
+                  ]
+                },
+                {
+                  "prompt": "Si yo ___ (tener) más tiempo, aprendería náhuatl.",
+                  "answers": [
+                    "tuviera",
+                    "tuviese"
+                  ]
+                },
+                {
+                  "prompt": "Si me hubieras avisado, yo ___ (ir) por ti al aeropuerto.",
+                  "answers": [
+                    "habría ido",
+                    "hubiera ido"
+                  ]
+                },
+                {
+                  "prompt": "Ojalá Lucía ___ (estar) aquí ahora, pero sigue en Lima.",
+                  "answers": [
+                    "estuviera",
+                    "estuviese"
+                  ]
+                },
+                {
+                  "prompt": "Ojalá yo no le ___ (decir) eso ayer.",
+                  "answers": [
+                    "hubiera dicho",
+                    "hubiese dicho"
+                  ]
+                },
+                {
+                  "prompt": "Habla como si lo ___ (saber) todo.",
+                  "answers": [
+                    "supiera",
+                    "supiese"
+                  ]
+                },
+                {
+                  "prompt": "Nos pidió que no ___ (hacer) ruido.",
+                  "answers": [
+                    "hiciéramos",
+                    "hiciésemos"
+                  ]
+                },
+                {
+                  "prompt": "Me preguntó si yo ya ___ (comer).",
+                  "answers": [
+                    "había comido"
+                  ]
+                },
+                {
+                  "prompt": "Si no hubiera llovido tanto anoche, ahora no ___ (haber) lodo en el camino.",
+                  "answers": [
+                    "habría"
+                  ]
+                },
+                {
+                  "prompt": "Deberías ___ (llamar) ayer, antes de venir.",
+                  "answers": [
+                    "haber llamado"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "If I were you, I would talk to her.",
+                  "answers": [
+                    "Yo que tú, hablaría con ella.",
+                    "Si yo fuera tú, hablaría con ella.",
+                    "Si fuera tú, hablaría con ella.",
+                    "Yo en tu lugar hablaría con ella.",
+                    "Yo en tu lugar, hablaría con ella."
+                  ]
+                },
+                {
+                  "prompt": "If we had left earlier, we would not have missed the train.",
+                  "answers": [
+                    "Si hubiéramos salido antes, no habríamos perdido el tren.",
+                    "Si hubiéramos salido más temprano, no habríamos perdido el tren.",
+                    "Si hubiéramos salido antes, no hubiéramos perdido el tren.",
+                    "Si hubiésemos salido antes, no habríamos perdido el tren."
+                  ]
+                },
+                {
+                  "prompt": "I wish I had studied more.",
+                  "answers": [
+                    "Ojalá hubiera estudiado más.",
+                    "Ojalá hubiese estudiado más."
+                  ]
+                },
+                {
+                  "prompt": "They told us not to wait.",
+                  "answers": [
+                    "Nos dijeron que no esperáramos.",
+                    "Nos dijeron que no esperásemos."
+                  ]
+                },
+                {
+                  "prompt": "He said that he would come back the next day.",
+                  "answers": [
+                    "Dijo que volvería al día siguiente.",
+                    "Dijo que regresaría al día siguiente.",
+                    "Él dijo que volvería al día siguiente."
+                  ]
+                },
+                {
+                  "prompt": "She treats me as if I were a child.",
+                  "answers": [
+                    "Me trata como si fuera un niño.",
+                    "Me trata como si fuera una niña.",
+                    "Me trata como si yo fuera un niño.",
+                    "Me trata como si yo fuera una niña.",
+                    "Me trata como si fuese un niño.",
+                    "Me trata como si fuese una niña."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dictado",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Escucha cada oración y escríbela. Puedes oírla las veces que quieras.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Si tuviera coche, te llevaría a la estación.",
+                "Ojalá hubiéramos llegado a tiempo.",
+                "Me pidió que le prestara el libro.",
+                "Dijo que volvería al día siguiente.",
+                "Si hubieras venido, te habrías divertido."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Escribe de seis a ocho oraciones sobre una decisión importante que tomaste. Di qué habría pasado si hubieras decidido otra cosa, qué te dijeron los demás y si hoy te arrepientes de algo.",
+                "english": "Write six to eight sentences in Spanish about an important decision you made. Say what would have happened if you had decided otherwise, what other people told you, and whether you regret anything today."
+              },
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Respuestas para repasar",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

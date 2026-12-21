@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- A unit's review test is a section with a test and nothing else, listed last in its unit. Reading aloud in it is practice and does not count. `docs/course.md`, "The review test of a unit".
+- The German review test on sounds is passed at 90%, as outlined. Any test may ask for more than the learner's threshold.
+
 - The look was refined by four rules: one frame on every screen, nothing shifts, near and far, and three kinds of control. `docs/design.md`, "The frame", "Controls", and "Space".
 - The logotype has one size on every screen but the page of profiles. The large logotype on the landing page is gone.
 - The left menu shows a check beside each part the learner has gone past. Its three lines of place carry no colons, and the lesson's name is at the size of the text.

@@ -1,5 +1,5 @@
 import { LEVELS, type LevelName } from './levels';
-import type { LoadedPack, PackManifest } from './types';
+import { isReviewTest, type LoadedPack, type PackManifest } from './types';
 
 // A course is divided into levels, each level into units, and each unit into
 // sections. The pack's manifest lists them in order; these helpers read that list.
@@ -14,6 +14,8 @@ export interface OutlineSection {
   /** The id of the section, or null while it is still to be written. */
   id: string | null;
   draft: boolean;
+  /** True for the review test that closes a unit. */
+  review: boolean;
 }
 export interface OutlineUnit {
   /** Counted from 1 within the level. */
@@ -36,7 +38,7 @@ export function outline(pack: LoadedPack): OutlineLevel[] {
       title: unit.title,
       sections: unit.sections.map((ref) => {
         const section = ref.file ? pack.sections[next++] : undefined;
-        return { title: section?.title ?? ref.title, id: section?.id ?? null, draft: ref.draft ?? false };
+        return { title: section?.title ?? ref.title, id: section?.id ?? null, draft: ref.draft ?? false, review: section ? isReviewTest(section) : false };
       }),
     })),
   }));
@@ -48,7 +50,7 @@ export interface Place {
   unitTitle: string;
   /** How many units the level has. */
   units: number;
-  /** Where the section stands in its unit, from 1, and how many sections the unit has. */
+  /** Where the lesson stands in its unit, from 1, and how many lessons the unit has. The review test is not a lesson, and stands at 0. */
   lesson: number;
   lessons: number;
 }
@@ -59,7 +61,9 @@ export function locate(pack: LoadedPack, sectionId: string): Place | null {
     for (const unit of level.units) {
       const index = unit.sections.findIndex((s) => s.id === sectionId);
       if (index >= 0) {
-        return { level: level.level, unit: unit.number, unitTitle: unit.title, units: level.units.length, lesson: index + 1, lessons: unit.sections.length };
+        const lessons = unit.sections.filter((s) => !s.review);
+        const lesson = lessons.findIndex((s) => s.id === sectionId) + 1;
+        return { level: level.level, unit: unit.number, unitTitle: unit.title, units: level.units.length, lesson, lessons: lessons.length };
       }
     }
   }

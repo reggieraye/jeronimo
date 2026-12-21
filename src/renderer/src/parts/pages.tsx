@@ -258,7 +258,7 @@ function BlockView({
       );
 
     case 'listening':
-      return <Listening block={block} page={page} index={index} />;
+      return <Listening block={block} kind={kind} page={page} index={index} />;
 
     case 'speaking':
       return <Speaking block={block} pack={pack} />;

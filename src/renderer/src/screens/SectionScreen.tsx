@@ -158,9 +158,7 @@ export function SectionScreen({
                 <span>
                   Unit {place.unit} of {place.units}
                 </span>
-                <span>
-                  Lesson {place.lesson} of {place.lessons}
-                </span>
+                <span>{place.lesson > 0 ? `Lesson ${place.lesson} of ${place.lessons}` : 'Review test'}</span>
               </>
             ) : (
               'Contents'

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { placeOf } from '../../../shared/places';
-import type { Block, Section } from '../../../shared/types';
+import type { Block, PartKind, Section } from '../../../shared/types';
 import { Target } from '../text';
 import { Feedback, useAnswers, type Answers } from './answers';
 
@@ -30,8 +30,10 @@ export function usePreparedRecordings(section: Section, part: number, speak: Ans
 }
 
 /** A text read aloud, then sentences to write down. Each recording is made once and afterward plays without a connection. */
-export function Listening({ block, page, index }: { block: ListeningBlock; page: number; index: number }) {
+export function Listening({ block, kind, page, index }: { block: ListeningBlock; kind: PartKind; page: number; index: number }) {
   const answers = useAnswers();
+  // In a test the sentences are graded with the rest, at its end.
+  const test = kind === 'test';
   const { speak } = answers;
   const audio = useRef<HTMLAudioElement | null>(null);
   /** Counts the recordings asked for, so that one which arrives late is not played over another. */
@@ -76,7 +78,7 @@ export function Listening({ block, page, index }: { block: ListeningBlock; page:
 
   const label = (turn: number) => (playing?.turn !== turn ? 'Play' : playing.ready ? 'Stop' : 'Loading');
   const loading = (turn: number) => (playing?.turn === turn && !playing.ready ? ' loading' : '');
-  const places = block.dictation.map((_, i) => placeOf('listening', page, index, i));
+  const places = block.dictation.map((_, i) => placeOf(kind, page, index, i));
   const toCheck = places.filter((place) => answers.value(place).trim() && !answers.attempt(place));
 
   return (
@@ -85,11 +87,13 @@ export function Listening({ block, page, index }: { block: ListeningBlock; page:
         <Target plain>{block.title}</Target>
       </h2>
       <p className="t-instruction">{block.instruction}</p>
+      {block.text.length > 0 && (
       <div>
         <button type="button" className={`action${loading(0)}`} aria-busy={loading(0) !== ''} onClick={() => void play(block.text.join('\n\n'), 0)}>
           {label(0)}
         </button>
       </div>
+      )}
       {problem && <p className="t-gloss">{problem}</p>}
       <div className="prompts">
         {block.dictation.map((sentence, i) => {
@@ -105,6 +109,7 @@ export function Listening({ block, page, index }: { block: ListeningBlock; page:
                   aria-label={`Sentence ${i + 1}`}
                   spellCheck={false}
                   autoComplete="off"
+                  readOnly={test && !answers.taking}
                   value={answers.value(place)}
                   onChange={(e) => answers.write(place, e.target.value)}
                 />
@@ -114,9 +119,11 @@ export function Listening({ block, page, index }: { block: ListeningBlock; page:
           );
         })}
       </div>
-      <button type="button" className="tool" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
-        Check answers
-      </button>
+      {!test && (
+        <button type="button" className="tool" disabled={answers.busy || toCheck.length === 0} onClick={() => void answers.submit(toCheck)}>
+          Check answers
+        </button>
+      )}
     </div>
   );
 }

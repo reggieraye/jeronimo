@@ -125,7 +125,7 @@ export type Block =
   | { type: 'items'; heading?: string; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
   /** An authentic text with no paragraphs is a short passage to learn by heart, given whole in its title. */
   | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; paragraphs: string[]; translation?: string; source: string }
-  /** `text` is read aloud whole. Each sentence of `dictation` is then read for the learner to write down. */
+  /** `text` is read aloud whole. Each sentence of `dictation` is then read for the learner to write down. In a test `text` may be empty, and the block is a dictation alone. */
   | { type: 'listening'; title: string; instruction: string; text: string[]; dictation: string[] }
   | {
       type: 'speaking';
@@ -140,8 +140,8 @@ export type Block =
     }
   /** Telling sounds apart. The learner hears one word of each pair and chooses which it was. `says` counts from 0. */
   | { type: 'sounds'; instruction: string; pairs: { options: [string, string]; says: number }[] }
-  /** Saying words. The learner sees and hears each word, says it, and is told whether it was clear. */
-  | { type: 'say'; instruction: string; words: { word: string; gloss: string }[] }
+  /** Saying words, or whole sentences. The learner sees and hears each one, says it, and is told whether it was clear. A sentence has no gloss. */
+  | { type: 'say'; instruction: string; words: { word: string; gloss?: string }[] }
   /** The learner tells a story more than once, in less time each time, to gain fluency. `minutes` gives the length of each telling, two at most. */
   | { type: 'retelling'; instruction: string; minutes: number[] }
   /** The learner's latest conversation in this section, corrected. */
@@ -164,8 +164,14 @@ export interface Part {
 export interface Section {
   id: string;
   title: string;
+  /** The eight parts of a lesson, or the one part, a test, of the review test that closes a unit. */
   parts: Part[];
+  /** The least percentage that passes this section's test, when it is stricter than the learner's own threshold. */
+  passMark?: number;
 }
+
+/** True for the review test that closes a unit: a section with a test and nothing else. */
+export const isReviewTest = (section: Section): boolean => section.parts.length === 1 && section.parts[0]!.kind === 'test';
 
 /** The two skills reviewed on screen. */
 export const SKILLS = ['recognition', 'production'] as const;

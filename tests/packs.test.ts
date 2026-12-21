@@ -52,8 +52,12 @@ describe('language packs', () => {
     expect(levels[0]!.units.map((u) => u.number)).toEqual([1, 2, 3, 4, 5]);
     // A written section is listed under the title in its own file; one still to be written has no id.
     const nouns = german.sections.find((s) => s.id === 'nouns-and-gender')!;
-    expect(levels[0]!.units[1]!.sections[0]).toEqual({ title: nouns.title, id: nouns.id, draft: false });
-    expect(levels[0]!.units[0]!.sections.map((s) => s.id)).toEqual(['vowels-and-umlauts', 'consonants', 'devoicing-and-stress']);
+    expect(levels[0]!.units[1]!.sections[0]).toEqual({ title: nouns.title, id: nouns.id, draft: false, review: false });
+    expect(levels[0]!.units[0]!.sections.map((s) => s.id)).toEqual(['vowels-and-umlauts', 'consonants', 'devoicing-and-stress', 'unit-a1-1-review']);
+    // The review test closes the unit and is not counted among its lessons.
+    expect(levels[0]!.units[0]!.sections.at(-1)).toMatchObject({ title: 'Review Test', review: true });
+    expect(locate(german, 'consonants')).toMatchObject({ unit: 1, units: 5, lesson: 2, lessons: 3 });
+    expect(locate(german, 'unit-a1-1-review')).toMatchObject({ unit: 1, lesson: 0, lessons: 3 });
     expect(levels[0]!.units[1]!.sections[1]!.id).toBeNull();
     const place = locate(german, nouns.id)!;
     expect(placeName(place)).toBe('Level A1, Unit 2');

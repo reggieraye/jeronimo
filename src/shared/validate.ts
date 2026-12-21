@@ -1,4 +1,4 @@
-import { ITEM_TYPES, PART_KINDS, SKILLS, type LoadedPack, type PackPlacement, type Voice } from './types';
+import { isReviewTest, ITEM_TYPES, PART_KINDS, SKILLS, type LoadedPack, type PackPlacement, type Voice } from './types';
 import { LEVELS } from './levels';
 
 const HEX = /^#[0-9A-Fa-f]{6}$/;
@@ -132,7 +132,8 @@ export function validatePack(pack: LoadedPack): string[] {
     const at = `${where}, section ${section.id}`;
     if (!section.title) problems.push(`${at}: title is missing`);
     const kinds = section.parts.map((p) => p.kind).join(',');
-    if (kinds !== PART_KINDS.join(',')) problems.push(`${at}: parts must be exactly ${PART_KINDS.join(', ')}, in that order`);
+    if (kinds !== PART_KINDS.join(',') && !isReviewTest(section)) problems.push(`${at}: parts must be exactly ${PART_KINDS.join(', ')}, in that order, or a test alone`);
+    if (section.passMark !== undefined && !(section.passMark >= 50 && section.passMark <= 100)) problems.push(`${at}: the passing mark must be from 50 to 100`);
     // Reaching the last page of the test is what hands it in.
     const last = section.parts.at(-1)?.pages.at(-1)?.blocks.map((b) => b.type).join();
     if (last !== 'fixlist') problems.push(`${at}: the last page of the test must hold its result and nothing else`);
@@ -165,10 +166,10 @@ export function validatePack(pack: LoadedPack): string[] {
           if (block.type === 'sounds' && (!block.instruction || !block.pairs?.length || block.pairs.some((pair) => pair.options?.length !== 2 || pair.options[0] === pair.options[1] || !(pair.says in pair.options)))) {
             problems.push(`${at}, ${part.kind}: each pair of sounds needs two different words, one of them marked as the one said`);
           }
-          if (block.type === 'say' && (!block.instruction || !block.words?.length || block.words.some((w) => !w.word || !w.gloss))) {
+          if (block.type === 'say' && (!block.instruction || !block.words?.length || block.words.some((w) => !w.word || (!w.gloss && !w.word.includes(' '))))) {
             problems.push(`${at}, ${part.kind}: each word to say needs its meaning`);
           }
-          if (block.type === 'listening' && (!block.text?.length || !block.dictation?.length)) {
+          if (block.type === 'listening' && ((!block.text?.length && part.kind !== 'test') || !block.dictation?.length)) {
             problems.push(`${at}, ${part.kind}: needs a text to read aloud and sentences for dictation`);
           }
         }

@@ -1,0 +1,83 @@
+{
+  "id": "unit-a1-1-review",
+  "title": "Review Test",
+  "passMark": 90,
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: sounds and spelling",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the umlauts and ß, and begin every noun with a capital letter.",
+              "text": [],
+              "dictation": [
+                "Guten Tag, ich heiße Anna.",
+                "Woher kommst du?",
+                "Ich komme aus München.",
+                "Meine Mutter kommt aus Köln.",
+                "Ich möchte zwei Brötchen, bitte.",
+                "Was kostet der Kuchen?",
+                "Das macht vier Euro zwanzig.",
+                "Am Freitag kommen meine Eltern.",
+                "Wir sind fünf Personen.",
+                "Wie schreibt man das?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "say",
+              "instruction": "Read each sentence aloud. You may hear it first. This page is practice, and it does not count toward the result of the test.",
+              "words": [
+                {
+                  "word": "Ich heiße Paul und komme aus Wien."
+                },
+                {
+                  "word": "Tschüss, bis später!"
+                },
+                {
+                  "word": "Ich möchte ein Stück Kuchen und einen Kaffee mit Milch."
+                },
+                {
+                  "word": "Die Brezel kostet achtzig Cent."
+                },
+                {
+                  "word": "Zwölf Brötchen kosten fünf Euro vierzig."
+                },
+                {
+                  "word": "Mein Bruder und meine Schwester wohnen in Zürich."
+                },
+                {
+                  "word": "Am Mittwoch und am Donnerstag bin ich in Leipzig."
+                },
+                {
+                  "word": "Mein Name ist Brandt, B wie Berlin."
+                },
+                {
+                  "word": "Ich möchte am Sonntag einen Tisch reservieren."
+                },
+                {
+                  "word": "Entschuldigung, wie ist deine Nummer?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

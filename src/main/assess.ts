@@ -35,7 +35,7 @@ export class Assessor {
   }
 
   answers(profileId: number, code: string, sectionId: string): SectionAnswers {
-    const { places } = this.find(code, sectionId);
+    const { places, section } = this.find(code, sectionId);
     // An answer to a prompt that has since left the pack is kept in the database and not shown.
     const rows = this.store.attempts(profileId, code, sectionId).filter((r) => places.get(r.place)?.prompt === r.prompt);
     const attempts = rows.map(
@@ -49,11 +49,11 @@ export class Assessor {
         disputed: r.disputed === 1,
       }),
     );
-    return { attempts, test: this.test(profileId, attempts, places) };
+    return { attempts, test: this.test(profileId, attempts, places, section.passMark ?? 0) };
   }
 
   /** The score is the share of the test that is right, leaving out disputed answers. */
-  private test(profileId: number, attempts: Attempt[], places: Map<string, AnswerPlace>): TestResult | null {
+  private test(profileId: number, attempts: Attempt[], places: Map<string, AnswerPlace>, least: number): TestResult | null {
     const taken = attempts.filter((a) => places.get(a.place)!.test);
     if (taken.length === 0) return null;
     const counted = taken.filter((a) => !a.disputed);
@@ -66,8 +66,8 @@ export class Assessor {
       possible += weight;
     }
     const score = possible === 0 ? 1 : earned / possible;
-    // Compared as the whole percentage the learner is shown.
-    return { score, passed: Math.round(score * 100) >= this.store.profile(profileId).passMark };
+    // Compared as the whole percentage the learner is shown. A section may ask for more than the learner's own threshold, never for less.
+    return { score, passed: Math.round(score * 100) >= Math.max(least, this.store.profile(profileId).passMark) };
   }
 
   /** Stores the answers given, by place, and then grades whatever is waiting. */

@@ -108,6 +108,15 @@ c = \frac{k}{n} \ge 0.95
 
 c is coverage. n is the number of running words in the text. k is how many of those are items the learner currently recalls with probability 0.9 or better.
 
+### The review test of a unit
+
+A unit closes with a review test, which stands as the last line of the unit in the contents. It is a test and nothing else: it has no plate, no grammar, and no new words. It draws on every section of the unit, and it is taken, graded, and taken again like the test of a section. Passing it moves the learner on to the next unit.
+
+- It is passed at the learner's own threshold. A test may ask for more, and never for less. The test of the German unit on sounds asks for 90%.
+- It may hold a dictation, whose sentences count like any other answer.
+- It may hold sentences to read aloud. These are practice. They are judged on the spot and do not count toward the result.
+- It is not counted among the lessons of its unit. The left menu calls it "Review test".
+
 ### Daily session
 
 Reviews open every session. Minutes for a 60-minute day:

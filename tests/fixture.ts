@@ -10,7 +10,10 @@ export function withOneGermanSection(packs: LoadedPack[], id = 'nouns-and-gender
     const small = structuredClone(pack);
     const file = `sections/${id}.json`;
     for (const level of small.manifest.course ?? []) {
-      for (const unit of level.units) unit.sections = unit.sections.map((s) => (s.file && s.file !== file ? { title: s.title } : s));
+      // A review test is left out altogether, so that the course keeps the length the tests count on.
+      for (const unit of level.units) {
+        unit.sections = unit.sections.filter((s) => !s.file?.endsWith('-review.json')).map((s) => (s.file && s.file !== file ? { title: s.title } : s));
+      }
     }
     small.sections = small.sections.filter((s) => s.id === id);
     small.sectionsInEnglish = small.sectionsInEnglish.filter((s) => s.id === id);
