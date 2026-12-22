@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { placeOf } from '../../../shared/places';
 import type { Block, PartKind, Section } from '../../../shared/types';
-import { Target } from '../text';
+import { Target, Prose } from '../text';
 import { Feedback, useAnswers, type Answers } from './answers';
 import { TypingNote } from './TypingNote';
 
@@ -87,7 +87,9 @@ export function Listening({ block, kind, page, index }: { block: ListeningBlock;
       <h2 className="t-rule-heading">
         <Target plain>{block.title}</Target>
       </h2>
-      <p className="t-instruction">{block.instruction}</p>
+      <p className="t-instruction">
+        <Prose>{block.instruction}</Prose>
+      </p>
       <TypingNote answers={block.dictation} />
       {block.text.length > 0 && (
       <div>

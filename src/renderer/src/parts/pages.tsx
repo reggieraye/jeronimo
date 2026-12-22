@@ -84,7 +84,9 @@ function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: Pa
   const readOnly = test && !answers.taking;
   return (
     <div className="block">
-      <p className="t-instruction">{block.instruction}</p>
+      <p className="t-instruction">
+        <Prose>{block.instruction}</Prose>
+      </p>
       <TypingNote answers={block.prompts.flatMap((prompt) => (prompt.target ? [] : (prompt.answers ?? [])))} />
       <div className="prompts">
         {block.prompts.map((prompt, i) => {

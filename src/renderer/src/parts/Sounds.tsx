@@ -3,6 +3,7 @@ import type { Block } from '../../../shared/types';
 import { usePlayer } from '../sound';
 import { useAnswers } from './answers';
 import { DrillLine } from './conversation';
+import { Prose } from '../text';
 
 export { Heard } from './Heard';
 
@@ -66,7 +67,9 @@ function Pair({ options, says, turn }: { options: [string, string]; says: number
 export function Sounds({ block }: { block: SoundsBlock }) {
   return (
     <div className="block">
-      <p className="t-instruction">{block.instruction}</p>
+      <p className="t-instruction">
+        <Prose>{block.instruction}</Prose>
+      </p>
       <div className="prompts close">
         {block.pairs.map((pair, i) => (
           <Pair key={i} options={pair.options} says={pair.says} turn={i} />
@@ -80,7 +83,9 @@ export function Sounds({ block }: { block: SoundsBlock }) {
 export function Say({ block }: { block: SayBlock }) {
   return (
     <div className="block">
-      <p className="t-instruction">{block.instruction}</p>
+      <p className="t-instruction">
+        <Prose>{block.instruction}</Prose>
+      </p>
       <div className="prompts">
         {block.words.map(({ word, gloss }, i) => (
           <DrillLine key={word} sentence={word} gloss={gloss} turn={i} />

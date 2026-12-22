@@ -889,12 +889,13 @@
               "title": "Berge, Flüsse und Seen",
               "paragraphs": [
                 "Deutschland, Österreich und die Schweiz haben hohe Berge. Die Zugspitze ist mit 2962 Metern der höchste Berg in Deutschland. Der Großglockner in Österreich ist mit 3798 Metern höher. Am höchsten ist die Dufourspitze in der Schweiz mit 4634 Metern.",
-                "Bei den Flüssen muss man fragen, was man misst. Die Donau ist 2857 Kilometer lang. Kein Fluss in Deutschland oder Österreich ist länger. Aber bis Österreich fließt sie nur 618 Kilometer. Der Rhein ist kürzer als die Donau, aber in Deutschland und an der Grenze zu Frankreich fließt er 695 Kilometer. Mit der Grenze zur Schweiz sind es 865. Auch in der Schweiz fließt kein Fluss länger als der Rhein. Mit der Grenze sind es dort 376 Kilometer.",
-                "Bei den Seen ist es genauso. Der Bodensee ist 536 Quadratkilometer groß, aber er liegt in drei Ländern. Die Müritz ist viel kleiner, aber sie liegt ganz in Deutschland. Der größte See in der Schweiz ist der Genfersee. Er ist größer als der Bodensee, aber ein Teil liegt in Frankreich. Vom Neusiedler See in Österreich liegt ein Teil in Ungarn.",
-                "Welches Land hat also den längsten Fluss und den größten See? Sag zuerst, wie du misst!"
+                "Der längste Fluss in Deutschland ist der Rhein. Er fließt dort 865 Kilometer. Die Donau ist 2857 Kilometer lang und damit viel länger als der Rhein, aber in Deutschland fließt sie nur 618 Kilometer. In Österreich ist die Donau der längste Fluss. Dort fließt sie 349 Kilometer. Der längste Fluss in der Schweiz ist wieder der Rhein. Dort ist er mit 376 Kilometern aber kürzer als in Deutschland.",
+                "Der größte See in Deutschland ist der Bodensee. Er ist 536 Quadratkilometer groß. Die Müritz im Norden ist viel kleiner. Der größte See in Österreich ist der Neusiedler See. Er ist 320 Quadratkilometer groß und damit nicht so groß wie der Bodensee. Der größte See in der Schweiz ist der Genfersee. Er ist 580 Quadratkilometer groß. Von den drei Seen ist er am größten.",
+                "Die Schweiz hat also den höchsten Berg und den größten See. Aber am längsten fließt der Rhein in Deutschland."
               ],
-              "translation": "Mountains, Rivers, and Lakes\n\nGermany, Austria, and Switzerland have high mountains. At 2,962 meters, the Zugspitze is the highest mountain in Germany. The Großglockner in Austria is higher, at 3,798 meters. The highest is the Dufourspitze in Switzerland, at 4,634 meters.\n\nWith the rivers, you have to ask what is being measured. The Danube is 2,857 kilometers long. No river in Germany or Austria is longer. But it flows only 618 kilometers before it reaches Austria. The Rhine is shorter than the Danube, but it flows 695 kilometers in Germany and along the border with France. With the stretch along the Swiss border it is 865. In Switzerland too, no river flows farther than the Rhine. With the border, it is 376 kilometers there.\n\nIt is just the same with the lakes. Lake Constance has an area of 536 square kilometers, but it lies in three countries. The Müritz is much smaller, but it lies wholly in Germany. The largest lake in Switzerland is Lake Geneva. It is larger than Lake Constance, but part of it lies in France. Part of the Neusiedler See in Austria lies in Hungary.\n\nSo which country has the longest river and the largest lake? First say how you measure!",
-              "source": "Written for this course. The figures are from the German Wikipedia articles Zugspitze, Großglockner, Dufourspitze, Donau, Rhein, Aare, Bodensee, Müritz, Genfersee, and Neusiedler See, as they stood on December 22, 2026. The Danube is measured from the source of the Breg. The article on the Rhine counts 695.5 kilometers in Germany, of which 182 are the border with France, and 865.5 with the stretch where the river is the border with Switzerland. It counts 376 kilometers in Switzerland, most of them on that border."
+              "translation": "Mountains, Rivers, and Lakes\n\nGermany, Austria, and Switzerland have high mountains. At 2,962 meters, the Zugspitze is the highest mountain in Germany. The Großglockner in Austria is higher, at 3,798 meters. The highest is the Dufourspitze in Switzerland, at 4,634 meters.\n\nThe longest river in Germany is the Rhine. It flows 865 kilometers there. The Danube is 2,857 kilometers long, which makes it much longer than the Rhine, but it flows only 618 kilometers in Germany. In Austria the Danube is the longest river. It flows 349 kilometers there. The longest river in Switzerland is the Rhine again. At 376 kilometers, though, it is shorter there than in Germany.\n\nThe largest lake in Germany is Lake Constance. It has an area of 536 square kilometers. The Müritz in the north is much smaller. The largest lake in Austria is the Neusiedler See. It has an area of 320 square kilometers, so it is not as large as Lake Constance. The largest lake in Switzerland is Lake Geneva. It has an area of 580 square kilometers. Of the three lakes it is the largest.\n\nSo Switzerland has the highest mountain and the largest lake. But the Rhine flows farthest in Germany.",
+              "source": "Written for this course, based on the Wikipedia articles [Rhein](https://de.wikipedia.org/wiki/Rhein) and [Bodensee](https://de.wikipedia.org/wiki/Bodensee).",
+              "provenance": "Written for this course. The figures are from the German Wikipedia articles Zugspitze, Großglockner, Dufourspitze, Donau, Rhein, Aare, Bodensee, Müritz, Genfersee, and Neusiedler See, as they stood on December 22, 2026. The Danube is measured from the source of the Breg. The article on the Rhine counts 695.5 kilometers in Germany, of which 182 are the border with France, and 865.5 with the stretch where the river is the border with Switzerland. It counts 376 kilometers in Switzerland, most of them on that border."
             }
           ]
         },
@@ -906,7 +907,8 @@
               "title": "Spieglein, Spieglein an der Wand, wer ist die schönste im ganzen Land?",
               "paragraphs": [],
               "translation": "Little mirror, little mirror on the wall, who is the fairest in all the land?",
-              "source": "Brothers Grimm, “Sneewittchen,” in Kinder- und Hausmärchen, seventh edition, Göttingen, 1857"
+              "source": "Brothers Grimm, Sneewittchen, 1857.",
+              "provenance": "Brothers Grimm, “Sneewittchen,” in Kinder- und Hausmärchen, seventh edition, Göttingen, 1857"
             }
           ]
         },
@@ -954,24 +956,24 @@
                   ]
                 },
                 {
-                  "prompt": "Which lake is smaller than Lake Constance but lies wholly in Germany?",
+                  "prompt": "Which lake is the largest in Austria?",
                   "answers": [
-                    "The Müritz.",
-                    "The Müritz",
-                    "Müritz",
-                    "The Muritz",
-                    "Muritz",
-                    "The Mueritz",
-                    "Mueritz",
-                    "The Müritz does.",
-                    "The Müritz is.",
-                    "Lake Müritz",
-                    "Lake Müritz.",
-                    "Die Müritz"
+                    "The Neusiedler See.",
+                    "The Neusiedler See",
+                    "Neusiedler See",
+                    "Der Neusiedler See",
+                    "Lake Neusiedl",
+                    "Lake Neusiedl.",
+                    "The Neusiedlersee",
+                    "Neusiedlersee",
+                    "The Neusiedler See is.",
+                    "The Neusiedler See is the largest.",
+                    "The Neusiedler See, at 320 square kilometers.",
+                    "Neusiedl"
                   ]
                 },
                 {
-                  "prompt": "Which lake lies partly in France?",
+                  "prompt": "Which lake is the largest in Switzerland?",
                   "answers": [
                     "Lake Geneva.",
                     "Lake Geneva",
@@ -980,10 +982,11 @@
                     "Genfersee",
                     "Der Genfersee",
                     "Geneva",
-                    "Lake Geneva does.",
                     "Lake Geneva, the largest lake in Switzerland.",
                     "Lake Geneva in Switzerland.",
-                    "The Lake of Geneva"
+                    "The Lake of Geneva",
+                    "Lake Geneva is.",
+                    "Lake Geneva, at 580 square kilometers."
                   ]
                 }
               ]
@@ -1106,7 +1109,8 @@
                 "Die zweite Wohnung ist größer und ruhiger. Sie hat drei Zimmer und einen Garten! Aber sie ist auch teurer, und sie ist nicht so nah am Bahnhof wie die erste. Welche Wohnung findest du besser? Ich glaube, der Garten gefällt mir am besten. Liebe Grüße, Mia"
               ],
               "translation": "Two Apartments\n\nAdvertisement 1: Two-room apartment, 48 square meters, three floors above the ground floor, balcony, fitted kitchen, near the main station. Rent without the further costs 620 euros, further costs 140 euros, rent with the further costs 760 euros. Available at once.\n\nAdvertisement 2: Three-room apartment, about 75 square meters, ground floor, garden, quiet. Rent without the further costs 780 euros, further costs 190 euros, rent with the further costs 970 euros. Available from March 1.\n\nHello Jonas! I read two advertisements today. The first apartment is smaller and cheaper than the second, and it is nearer to the station. It has a balcony, but it is three floors up.\n\nThe second apartment is bigger and quieter. It has three rooms and a garden! But it is also more expensive, and it is not as near to the station as the first. Which apartment do you think is better? I think I like the garden best of all. Best wishes, Mia",
-              "source": "Written for this course. The two advertisements and the message are invented."
+              "source": "Written for this course.",
+              "provenance": "Written for this course. The two advertisements and the message are invented."
             }
           ]
         }
@@ -1151,7 +1155,7 @@
             {
               "type": "speaking",
               "persona": "Lukas",
-              "scenario": "You are having a coffee with Lukas. He comes from Hamburg, and he is sure that Hamburg is better than your city or town in every way. Defend yours. Compare the two. Say which is bigger, older, more beautiful, cheaper, and quieter, and where the weather and the coffee are better. Say what you like best about your city. When Lukas is wrong, say \"Das stimmt nicht\", which means \"That is not true.\" When he is right, say \"Du hast recht\", which means \"You are right.\"",
+              "scenario": "You are having a coffee with Lukas. He comes from Hamburg, and he is sure that Hamburg is better than your city or town in every way. Defend yours. Compare the two. Say which is bigger, older, more beautiful, cheaper, and quieter, and where the weather and the coffee are better. Say what you like best about your city. When Lukas is wrong, say *Das stimmt nicht*, which means _That is not true._ When he is right, say *Du hast recht*, which means _You are right._",
               "brief": "You are Lukas, a friend of the learner’s, and you use du with each other. You come from Hamburg, and you are sure that Hamburg is better in every way than the city or town the learner comes from. The two of you are having a coffee. The learner is at the start of A2, the second level of German, and has just met the comparative and the superlative. Speak slowly, in sentences of four to ten words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Use the present tense, the modal verbs, the perfect of common verbs, and war and hatte. Do not use the simple past of any other verb, and do not use würde, wäre, hätte, or relative clauses. Compare in the four ways the learner has met: the comparative with als (\"Hamburg ist größer als deine Stadt\"), so … wie and nicht so … wie, the superlative with am (\"In Hamburg ist das Bier am besten\"), and the superlative before a noun (\"die schönste Stadt\"). Keep to these adjectives and adverbs: groß, klein, alt, neu, schön, gut, schlecht, teuer, billig, laut, ruhig, langweilig, interessant, berühmt, gemütlich, kalt, warm, freundlich, nett, hoch, lang, weit, nah, schnell, viel, and gern, with besser, am besten, mehr, am meisten, lieber, and am liebsten. Keep to everyday nouns, above all Stadt, Dorf, Hauptstadt, Einwohner, Norden, Süden, Fluss, See, Meer, Berg, Schiff, Verkehr, Miete, Wohnung, Wetter, Regen, Park, Museum, Kirche, Café, Bier, and Kaffee. Use only round numbers, made with hundert, tausend, and Million. What is true of Hamburg: it is in the north of Germany, on the river Elbe, it has almost two million inhabitants, and only Berlin is bigger in Germany. State no other figure about Hamburg or about the learner’s city. Start by asking \"Woher kommst du?\" When the learner has answered, say \"Hamburg ist viel schöner!\" Then make one claim at a time, each as a comparison, and ask what the learner thinks, with questions such as \"Welche Stadt ist größer?\", \"Wo ist das Wetter besser?\", \"Wo ist die Miete höher?\", and \"Was gefällt dir in deiner Stadt am besten?\" When the learner disagrees, say \"Das stimmt nicht!\" and ask for a reason. Give way on two points, the weather and the rent, with \"Du hast recht. In Hamburg regnet es viel\" and \"Du hast recht. Hamburg ist teurer.\" At the end, say that the learner’s city is \"fast so schön wie Hamburg\", and that you want to visit it. Do not correct the learner. You are proud of Hamburg, cheerful, and teasing, and you are never unkind.",
               "items": [
                 "de.word.schlecht",

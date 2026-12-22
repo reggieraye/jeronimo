@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Block } from '../../../shared/types';
 import { useMicrophone, usePlayer } from '../sound';
+import { Prose } from '../text';
 
 type RetellingBlock = Extract<Block, { type: 'retelling' }>;
 
@@ -67,7 +68,9 @@ export function Retelling({ block }: { block: RetellingBlock }) {
   const [busy, setBusy] = useState<number | null>(null);
   return (
     <div className="block">
-      <p className="t-instruction">{block.instruction}</p>
+      <p className="t-instruction">
+        <Prose>{block.instruction}</Prose>
+      </p>
       {block.minutes.map((minutes, i) => (
         <Telling key={i} minutes={minutes} waiting={busy !== null && busy !== i} onBusy={(now) => setBusy(now ? i : null)} />
       ))}
