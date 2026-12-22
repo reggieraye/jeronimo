@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadPacks } from '../src/main/packs';
 import { Landing } from '../src/renderer/src/screens/Landing';
+import { LanguageEditor, RemovalNote } from '../src/renderer/src/screens/LanguageEditor';
 
 describe('landing page', () => {
   // Deliberately not alphabetical: tiles follow the order the learner added the languages.
@@ -28,5 +29,21 @@ describe('landing page', () => {
   it('shows no score, count, or percentage', () => {
     const text = html.replace(/<[^>]+>/g, ' ');
     expect(text).not.toMatch(/\d+\s*%|\bscore\b|\bstreak\b/i);
+  });
+});
+
+describe('removing a language', () => {
+  const loaded = loadPacks(join(__dirname, '..', 'packs'));
+
+  it('says what will be lost, and offers the download', () => {
+    const html = renderToStaticMarkup(<RemovalNote name="Polish" onDownload={() => {}} />);
+    expect(html).toContain('Removing Polish deletes your progress in it. Download your data first if you want to keep it.');
+    expect(html).toContain('>Download</button>');
+  });
+
+  it('says nothing until the learner asks to remove a language', () => {
+    const html = renderToStaticMarkup(<LanguageEditor packs={loaded} enrollments={[{ code: 'pl', variant: 'pl' }]} onChange={() => {}} confirmRemoval withWork={['pl']} onDownload={() => {}} />);
+    expect(html).toContain('>Remove</button>');
+    expect(html).not.toContain('deletes your progress');
   });
 });

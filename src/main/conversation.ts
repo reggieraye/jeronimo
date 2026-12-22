@@ -195,7 +195,7 @@ export class Conversations {
     const turns = this.store.turns(id);
     if (row.feedback || !turns.some((t) => t.speaker === 'learner')) return undefined;
     const setting = this.setting(profileId, row.language, row.section_id);
-    const rules = (setting.section?.parts ?? []).flatMap((p) => p.pages.flatMap((page) => page.blocks.flatMap((b) => (b.type === 'rule' ? [b.heading] : []))));
+    const rules = (setting.section?.parts ?? []).flatMap((p) => p.pages.flatMap((page) => page.blocks.flatMap((b) => (b.type === 'rule' && !b.aside ? [b.heading] : []))));
     const result = await outcome(() =>
       this.counted(profileId, id, async () => {
         await this.scoreTurns(profileId, id, setting.voice.locale);

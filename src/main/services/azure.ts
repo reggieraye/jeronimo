@@ -92,7 +92,7 @@ export class AzureSpeech extends Azure implements TextToSpeech {
     const voices = (await response.json()) as { ShortName: string; LocalName: string; Gender: string; Locale: string; LocaleName: string }[];
     return voices
       .filter((v) => v.Locale === locale)
-      .map((v) => ({ voice: v.ShortName, name: v.LocalName, gender: v.Gender.toLowerCase(), accent: v.LocaleName, previewUrl: null }));
+      .map((v) => ({ voice: v.ShortName, name: v.LocalName, gender: v.Gender.toLowerCase(), accent: v.LocaleName, locale: v.Locale, previewUrl: null }));
   }
 
   async speak({ text, voice, locale, format }: SpeechRequest): Promise<Answer<Buffer>> {

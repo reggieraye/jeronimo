@@ -38,6 +38,20 @@ describe('profile store', () => {
     store.close();
   });
 
+  it('says which languages hold progress, and removing one deletes it', () => {
+    const store = new Store(':memory:');
+    const profile = store.createProfile({ name: 'Work', enrollments: [es, de] });
+    expect(store.languagesWithWork(profile.id)).toEqual([]);
+
+    store.saveSectionProgress(profile.id, 'de', 'a-section', { part: 1, page: 0 }, null);
+    expect(store.languagesWithWork(profile.id)).toEqual(['de']);
+
+    store.setEnrollments(profile.id, [es]);
+    expect(store.languagesWithWork(profile.id)).toEqual([]);
+    expect(store.sectionProgress(profile.id, 'de')).toEqual([]);
+    store.close();
+  });
+
   it('saves preferences and refuses values out of range', () => {
     const store = new Store(':memory:');
     const profile = store.createProfile({ name: 'Prefs', enrollments: [es] });

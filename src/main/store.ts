@@ -182,6 +182,9 @@ function checked(p: Preferences): Preferences {
   };
 }
 
+/** The tables that hold a learner's work in one language. Removing the language empties them of it. */
+const WORK_TABLES = ['item_state', 'review_log', 'section_progress', 'attempt', 'personal_item', 'error', 'conversation', 'placement'];
+
 export class Store {
   private db: DatabaseSync;
 
@@ -521,13 +524,23 @@ export class Store {
     return this.profile(id);
   }
 
+  /** The languages in which the learner has done anything that removing the language would delete. */
+  languagesWithWork(id: number): string[] {
+    const found = new Set<string>();
+    for (const table of WORK_TABLES) {
+      const rows = this.db.prepare(`SELECT DISTINCT language FROM ${table} WHERE profile_id = ?`).all(id) as { language: string }[];
+      for (const row of rows) found.add(row.language);
+    }
+    return [...found].sort();
+  }
+
   /** Replaces a profile's languages. The order given is the order they are shown in. */
   setEnrollments(id: number, enrollments: Enrollment[]): Profile {
     const now = new Date().toISOString();
     const keep = new Set(enrollments.map((e) => e.code));
     for (const existing of this.enrollments(id)) {
       if (!keep.has(existing.code)) {
-        for (const table of ['enrollment', 'item_state', 'review_log', 'section_progress', 'attempt', 'personal_item', 'error', 'conversation', 'placement']) {
+        for (const table of ['enrollment', ...WORK_TABLES]) {
           this.db.prepare(`DELETE FROM ${table} WHERE profile_id = ? AND language = ?`).run(id, existing.code);
         }
       }

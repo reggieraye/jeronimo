@@ -5,7 +5,7 @@ import { useAnswers } from './answers';
 import { DrillLine } from './conversation';
 import { Prose } from '../text';
 
-export { Heard } from './Heard';
+export { Heard, HeardAhead } from './Heard';
 
 type SoundsBlock = Extract<Block, { type: 'sounds' }>;
 type SayBlock = Extract<Block, { type: 'say' }>;

@@ -5,6 +5,9 @@ const HEX = /^#[0-9A-Fa-f]{6}$/;
 const PALETTE_KEYS = ['ink', 'paper', 'rule', 'tint', 'track', 'text', 'muted', 'onInk', 'contrast'] as const;
 
 /** Checks a loaded pack and returns every problem found. An empty list means the pack is sound. */
+/** The most characters the first line of a caption may have. It is shown under the picture, on one line. */
+export const CAPTION_LENGTH = 89;
+
 export function validatePack(pack: LoadedPack): string[] {
   const problems: string[] = [];
   const m = pack.manifest;
@@ -29,6 +32,10 @@ export function validatePack(pack: LoadedPack): string[] {
     artIds.add(art.id);
     if (!Array.isArray(art.caption) || art.caption.length !== 2 || !art.caption[0] || !art.caption[1]) {
       problems.push(`${at}: caption must have two lines`);
+    }
+    // Measured in the caption's own type: 89 characters is the most that always fits one line of the text column.
+    if (art.caption?.[0] && art.caption[0].length > CAPTION_LENGTH) {
+      problems.push(`${at}: the first line of the caption has more than ${CAPTION_LENGTH} characters, and would take two lines`);
     }
     for (const field of ['file', 'maker', 'year', 'source', 'publicDomainBasis'] as const) {
       if (!art[field]) problems.push(`${at}: ${field} is missing`);

@@ -66,9 +66,9 @@ describe('releasing items', () => {
 
   it('moves to the next section when one is finished', () => {
     const { engine, id } = setUp();
-    expect(engine.study(id, 'de', START)).toMatchObject({ next: SECTION, behind: [], begun: false });
+    expect(engine.study(id, 'de', START)).toMatchObject({ next: SECTION, behind: [], begun: false, opened: false });
     engine.saveProgress(id, 'de', SECTION, { part: 7, page: 2 }, true, START);
-    expect(engine.study(id, 'de', START)).toMatchObject({ next: null, behind: [SECTION], level: 'A1', begun: true });
+    expect(engine.study(id, 'de', START)).toMatchObject({ next: null, behind: [SECTION], level: 'A1', begun: true, opened: true });
   });
 });
 

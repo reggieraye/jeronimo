@@ -4,6 +4,14 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- The Mandarin tile is Thomas Daniell's view of the Dutch Folly Fort at Canton, cropped to the fort and the boats before it.
+- Reggie asked for the whole Polish course to be built through C1 without stopping for approval of each unit. Every unit stays a draft until he has read it.
+- The first lesson of every course opens with a welcome of about five sentences, in Reggie's voice. `docs/course.md`, "Writing a section".
+- The first line of a caption keeps to one line, which is 89 characters at most, measured in the caption's own type. A test holds it.
+- The button at the learner's place says Begin until the learner has opened a section of the course. `docs/brief.md`, "Screens".
+- Before a language with progress is removed, one line says the progress will be deleted and offers the download. `docs/brief.md`, "Screens".
+- A Swiss accent is enough for Swiss German. A speaker with no voice chosen at the learner's provider takes that provider's voice only if it is of the speaker's own accent. Otherwise the speaker keeps the voice chosen by ear, through the relay.
+- The recordings of a list of words are made while the learner reads the list.
 - Reggie approved the ten artworks of Polish A2, Unit 1, and the picture for the first section of A1: five plates and five pictures in line.
 - The line by Jan Brzechwa, *W Szczebrzeszynie chrząszcz brzmi w trzcinie*, stays in the third section of Polish A1, with his name.
 - Reggie heard the voices. The Polish voices are fine.

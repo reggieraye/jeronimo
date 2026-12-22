@@ -11,7 +11,7 @@ Each folder here is one language. The app reads these files as they are; adding 
 | `placement.json` | The placement test: the same kinds of task at each level from A1 to C1. A language without this file has no placement test |
 | `grading.json` | Fifty answers graded by hand, used by `npm run check:grading` to test the grading of open answers. `verifiedBy` names the person who checked the grades |
 | `glosses.json` | The gloss shown when a word is hovered, keyed by the lowercase word |
-| `art/art.json` | One record per image: a two-line caption, maker, year, source address, and the basis for its public-domain status |
+| `art/art.json` | One record per image: a two-line caption, maker, year, source address, and the basis for its public-domain status. The first line of the caption is shown under the picture and has at most 89 characters, so that it keeps to one line |
 | `sections/*.json` | One section each: eight parts in a fixed order. Each part is a list of pages, and each page a list of blocks that belong together |
 
 ## The course
@@ -68,6 +68,10 @@ Two blocks teach the sounds of a language, in the grammar part of a section. A `
 A `retelling` block follows the conversation on a page of its own. Its `instruction` asks for the same story again, and `minutes` gives the length of each telling, two at most and the second shorter.
 
 A `speaking` block names its `persona`, tells the learner what to do in `scenario`, and tells the language model who the partner is and what happens in `brief`. Its `items` are the forms the conversation is built to call for. The grammar rules of the section are offered to the model when it corrects, so an error can be shown beside the rule it breaks.
+
+## Words to the learner
+
+A `rule` block with `"aside": true` holds words to the learner that teach no rule, such as the welcome that opens the first lesson of a course. No error in conversation is tied to it.
 
 Run `npm test` after editing a pack. The tests report any file that breaks the format.
 

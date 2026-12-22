@@ -773,6 +773,13 @@ textarea.field:focus {
   flex: none;
   width: calc(4em + var(--space-group));
 }
+/* What is said before a language with progress is removed, with the download beside it. */
+.removal-note {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-edge);
+}
 .removal {
   margin-left: auto;
 }

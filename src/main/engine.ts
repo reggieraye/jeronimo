@@ -299,6 +299,7 @@ export class Engine {
       behind: at?.behind ?? [],
       complete: at?.complete ?? false,
       begun: rows.some((r) => r.completed_at),
+      opened: rows.length > 0,
     };
   }
 

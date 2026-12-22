@@ -3,7 +3,8 @@ import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from '
 import { join } from 'node:path';
 import type { LoadedPack, Voice } from '../shared/types';
 import type { Services } from './services';
-import { ServiceError } from './services/types';
+import { RELAYED } from './services/relay';
+import { ServiceError, type TextToSpeech, type VoiceOffer } from './services/types';
 
 /**
  * Speech, made once and kept. The same words in the same voice are never paid
@@ -12,6 +13,8 @@ import { ServiceError } from './services/types';
  */
 export class Speech {
   private making = new Map<string, Promise<string>>();
+  /** The voice found for a speaker without a chosen one, kept so that the provider is asked once. */
+  private stands = new Map<string, Promise<{ voice: string; relayed: boolean }>>();
 
   constructor(
     private folder: string,
@@ -65,16 +68,38 @@ export class Speech {
 
   /** Speaks without keeping the result, for words that will not be said again. */
   async say(profileId: number, provider: string, voice: Voice, text: string): Promise<Buffer> {
-    const id = voice.ids[provider] ?? (await this.standIn(profileId, voice));
-    return this.services.call(profileId, 'textToSpeech', (tts) => tts.speak({ text, voice: id, locale: voice.locale, format: 'mp3' }));
+    const speak = (id: string) => (tts: TextToSpeech) => tts.speak({ text, voice: id, locale: voice.locale, format: 'mp3' as const });
+    const chosen = voice.ids[provider];
+    if (chosen) return this.services.call(profileId, 'textToSpeech', speak(chosen));
+    const key = `${provider} ${voice.locale} ${voice.gender}`;
+    let stand = this.stands.get(key);
+    if (!stand) {
+      stand = this.standIn(profileId, provider, voice);
+      this.stands.set(key, stand);
+      stand.catch(() => this.stands.delete(key));
+    }
+    const found = await stand;
+    return found.relayed
+      ? this.services.relayed(profileId, 'textToSpeech', speak(found.voice))
+      : this.services.call(profileId, 'textToSpeech', speak(found.voice));
   }
 
-  /** The provider's best-known voice for the locale, until one has been chosen by ear. */
-  private async standIn(profileId: number, voice: Voice): Promise<string> {
+  /**
+   * The voice for a speaker whom the learner's provider has no chosen voice for. It is the provider's
+   * best-known voice of the speaker's own accent. A provider asked for one accent may offer voices of
+   * another, as ElevenLabs does for Swiss German. The speaker then keeps the voice chosen by ear at
+   * the relay's provider, while the relay answers. Failing both, it is the provider's first voice.
+   */
+  private async standIn(profileId: number, provider: string, voice: Voice): Promise<{ voice: string; relayed: boolean }> {
     const offers = await this.services.offers(profileId, voice.locale);
-    const offer = offers.find((o) => o.gender.toLowerCase() === voice.gender) ?? offers[0];
-    if (!offer) throw new ServiceError('failed', `No voice with an accent from ${voice.accent} was found.`);
-    return offer.voice;
+    const pick = (from: VoiceOffer[]) => from.find((o) => o.gender.toLowerCase() === voice.gender) ?? from[0];
+    const own = pick(offers.filter((o) => o.locale === voice.locale));
+    if (own) return { voice: own.voice, relayed: false };
+    const atRelay = voice.ids[RELAYED.textToSpeech.provider];
+    if (atRelay && provider !== RELAYED.textToSpeech.provider && this.services.sponsoring()) return { voice: atRelay, relayed: true };
+    const any = pick(offers);
+    if (!any) throw new ServiceError('failed', `No voice with an accent from ${voice.accent} was found.`);
+    return { voice: any.voice, relayed: false };
   }
 }
 

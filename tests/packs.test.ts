@@ -82,12 +82,14 @@ describe('language packs', () => {
     const broken = structuredClone(packs.find((p) => p.manifest.code === 'de')!);
     broken.manifest.palette.paper = '#000000';
     broken.art[0]!.caption = ['Only one line', ''];
+    broken.art[1]!.caption = ['A caption that goes on and on, naming the place, the maker, the engraver, the book, and the year', 'A book'];
     broken.sections[0]!.parts.pop();
     const sounds = broken.sections.find((s) => s.id === 'consonants')!.parts.find((p) => p.kind === 'grammar')!.pages[0]!.blocks;
     sounds.push(sounds.splice(sounds.findIndex((b) => b.type === 'say'), 1)[0]!);
     const problems = validatePack(broken).join('\n');
     expect(problems).toContain('paper must not be black');
     expect(problems).toContain('caption must have two lines');
+    expect(problems).toContain('would take two lines');
     expect(problems).toContain('parts must be exactly');
     expect(problems).toContain('words to hear and say must come before the pairs to tell apart');
   });

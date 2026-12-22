@@ -16,7 +16,7 @@ function Check({ label }: { label: string }) {
 /**
  * The contents of a course: its levels, their units, and each unit's sections.
  * A section behind the learner, finished or placed out of, carries a check. The
- * section to study next carries the Continue button. Sections further on are
+ * section to study next carries the Continue button, which says Begin until the learner has opened a section. Sections further on are
  * faint, and any that is written can be opened.
  *
  * Only the level the learner is studying is laid out. Every other level is one line,
@@ -27,6 +27,7 @@ export function Contents({
   current,
   behind,
   placed,
+  opened,
   note,
   due,
   reviewMinutes,
@@ -43,6 +44,8 @@ export function Contents({
   behind: string[];
   /** False before the learner has a place. Nothing is then ahead, and every written section is full color. */
   placed: boolean;
+  /** False until the learner has opened a section of this course. The button at the place then says Begin. */
+  opened: boolean;
   /** A remark about the course, shown under its name. */
   note?: string;
   /** Reviews still waiting today. */
@@ -135,7 +138,7 @@ export function Contents({
                                 {section.draft && <span className="t-gloss"> Draft</span>}
                               </span>
                               <button className="action" onClick={() => onOpen(id)}>
-                                Continue
+                                {opened ? 'Continue' : 'Begin'}
                               </button>
                             </li>
                           );

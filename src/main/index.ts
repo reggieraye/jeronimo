@@ -212,6 +212,7 @@ void app.whenReady().then(() => {
       console.error('Backup failed:', error);
     }
   });
+  ipcMain.handle('languagesWithWork', (_e, id: number) => store.languagesWithWork(id));
   ipcMain.handle('exportData', async (event, id: number) => {
     const parent = await chooseFolder(event.sender, 'Choose where to save your coursework');
     if (!parent) return null;

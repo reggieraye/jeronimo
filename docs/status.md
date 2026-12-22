@@ -17,8 +17,8 @@ Last written on December 22, 2026.
 | French | Three plates and the tile | Three sections written for a class on December 17 |
 
 - **Every reading** in German, Spanish, and French has a one-line credit with a link, and its full record in `provenance`.
-- **Pictures in line** stand in most German and Spanish sections. All artwork in the Polish pack is approved. Candidates for a new Mandarin tile, an oil of China, are being found.
-- **All work is committed and pushed**, except the candidates for the Mandarin tile.
+- **Pictures in line** stand in most German and Spanish sections. All artwork in the Polish pack is approved. The Mandarin tile is approved.
+- **The last round of December 22 is not committed**: the welcome, the captions, Begin, the removal line, the Swiss voices, the quicker playback, and the Mandarin tile. Reggie has been asked.
 
 ## The next step
 
@@ -30,7 +30,7 @@ Polish, which is a Christmas present for Reggie's mother. She speaks some Polish
 
 ## Unfinished
 
-- **Voices.** Reggie has heard them, and the Polish ones are fine. Piotr has no voice chosen, so he speaks with the service's first male voice. The voice check offers ElevenLabs voices for Swiss German that are not Swiss. See the conversation of December 22.
+- **Voices.** Reggie has heard them, and the Polish ones are fine. Piotr has no voice chosen, so he speaks with the service's first Polish male voice. The fix for Swiss German with an ElevenLabs key is tested without the network, and has not been heard with a real key.
 - **The download link is dead.** No release has been published on GitHub, so the link on the website and in the README finds nothing.
 - **Not verified in Polish A2, Unit 1.** The dates of four engravers and of two plates rest on the Commons records. The rule on how a Polish email opens and closes was written from knowledge, with no source opened. The legend of the trumpeter dates only from the 1920s, and is told as a legend.
 - **Portraits placed by eye.** The eyes and mouths of the German pair (Anna, Klara) and the four Polish partners were set from the picture. The blink and the mouth need a look in a conversation.
@@ -42,6 +42,8 @@ Polish, which is a Christmas present for Reggie's mother. She speaks some Polish
 - **The Lilienstein etching** now stands in the German section on the comparative. A reading about a walk has not been written.
 - **Sequence.** `docs/outlines/sequence.md` lists German and Spanish only. Polish has outlines for A1, Unit 1, and A2, Unit 1.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
+- **Not seen in the app.** The welcome, the Begin button, the line before a language is removed, and the quicker playback of words are tested, and Claude has not looked at them in the running app.
+- **French has no A1.** Its first lesson will need the welcome when it is written.
 
 ## Where things are
 

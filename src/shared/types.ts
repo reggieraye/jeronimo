@@ -113,7 +113,8 @@ export interface ExercisePrompt {
 export type Block =
   | { type: 'art'; art: string }
   /** `id` is the heading in the language, by which an error is tied to the rule whichever version is read. */
-  | { type: 'rule'; id?: string; heading: string; body: string[]; table?: TableData; examples?: { target: string; gloss: string }[] }
+  /** `aside` marks words to the learner that teach no rule, such as the welcome that opens a course. No error is tied to them. */
+  | { type: 'rule'; id?: string; heading: string; body: string[]; table?: TableData; examples?: { target: string; gloss: string }[]; aside?: boolean }
   | {
       type: 'exercise';
       instruction: string;
@@ -362,6 +363,8 @@ export interface StudyState {
   complete: boolean;
   /** True once the learner has finished any section, so that a review-only session has something to review. */
   begun: boolean;
+  /** True once the learner has opened any section of the course. Until then the button at the place says Begin. */
+  opened: boolean;
 }
 
 export type PlacementPart = 'reading' | 'listening' | 'writing' | 'speaking';
@@ -621,6 +624,8 @@ export interface Bridge {
   endSession(id: number): Promise<void>;
   /** Asks for a folder and writes the learner's data there. Resolves to the folder written, or null. */
   exportData(id: number): Promise<string | null>;
+  /** The codes of the languages in which the learner has progress that removing the language would delete. */
+  languagesWithWork(id: number): Promise<string[]>;
   /** Asks for an exported folder and restores it as a profile. Resolves to null if the learner cancels. */
   restoreData(): Promise<Profile | null>;
   keyStatus(id: number): Promise<KeyStatus>;

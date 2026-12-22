@@ -128,6 +128,27 @@ export class Services {
     }
   }
 
+  /**
+   * Makes one paid call through the relay's own provider, for a learner whose own provider
+   * cannot do what is asked. It is refused where the relay does not answer.
+   */
+  async relayed<K extends Service, T>(profileId: number, service: K, make: (service: Kinds[K]) => Promise<Answer<T>>): Promise<T> {
+    if (!this.sponsoring()) throw new ServiceError('noKey', 'The free service is not available now.');
+    if (this.spent(profileId) >= this.store.profile(profileId).monthlyLimit) {
+      throw new ServiceError('limit', 'Your monthly spending limit has been reached. You can raise it in Settings.');
+    }
+    const key = RELAYED[service];
+    const opened = ADAPTERS[service][key.provider]!(key, relayFetch(this.relay!, this.fetcher), this.now);
+    try {
+      const { value, use } = await make(opened);
+      this.record(profileId, service, key.provider, true, use);
+      return value;
+    } catch (error) {
+      if (error instanceof ServiceError) this.record(profileId, service, key.provider, true, error.use);
+      throw error;
+    }
+  }
+
   /** The voices a provider offers for a locale. Free, so it is neither limited nor metered. */
   async offers(profileId: number, locale: string) {
     return (await this.open(profileId, 'textToSpeech')).offers(locale);

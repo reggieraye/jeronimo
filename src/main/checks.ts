@@ -168,7 +168,8 @@ export async function checkVoices({ store, services: chosen, vault, fetcher, pac
             offers.set(locale, await services.offers(profile.id, locale));
             return '';
           });
-          const found = offers.get(locale) ?? [];
+          // Only voices the provider marks with this accent are offered. It may answer with others, and the app passes over them too.
+          const found = (offers.get(locale) ?? []).filter((o) => o.locale === locale);
           offers.set(locale, found);
           const shown = ['female', 'male'].flatMap((g) => found.filter((o) => o.gender.toLowerCase() === g && o.previewUrl).slice(0, 4));
           if (shown.length === 0) rows.push(`<tr><td>${html(voice.accent)}</td><td colspan="2">${heard || 'No voice was found for this accent.'}</td></tr>`);

@@ -8,7 +8,7 @@ import sys
 S=sys.argv[1]  # the folder to build the page in
 START=int(sys.argv[2]) if len(sys.argv)>2 else 1  # the first number, which goes on from the last page
 os.makedirs(S,exist_ok=True)
-NAMES={'de':'German','es':'Spanish','pl':'Polish','fr':'French'}
+NAMES={'de':'German','es':'Spanish','pl':'Polish','fr':'French','zh':'Mandarin'}
 e=html.escape; rows=[]
 T=lambda v: v.get('english') if isinstance(v,dict) else v
 for l in NAMES:

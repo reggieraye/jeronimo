@@ -87,6 +87,12 @@ export function Settings({
   const [status, setStatus] = useState<KeyStatus>();
   const [exported, setExported] = useState('');
   const [spent, setSpent] = useState(0);
+  const [withWork, setWithWork] = useState<string[]>([]);
+
+  // Asked again whenever the languages change, since a removal empties one.
+  useEffect(() => {
+    void bridge().languagesWithWork(profile.id).then(setWithWork).catch(() => {});
+  }, [profile.id, profile.enrollments]);
 
   const download = async () => {
     try {
@@ -129,6 +135,8 @@ export function Settings({
                 enrollments={profile.enrollments}
                 onChange={(e) => void setEnrollments(e)}
                 confirmRemoval
+                withWork={withWork}
+                onDownload={() => void download()}
               />
               <div className="setting">
                 <div className="labeled">

@@ -404,3 +404,45 @@ describe('answers in a section', () => {
     expect(result.attempts).toHaveLength(test.length);
   });
 });
+
+describe('a speaker with no voice chosen at the learner’s provider', () => {
+  const nina = german.voices.find((v) => v.name === 'Nina')!;
+  const FREE = new Date('2027-01-10T12:00:00Z');
+  const offer = (voice_id: string, locale: string | null, gender = 'female') => ({ voice_id, public_owner_id: 'o', name: voice_id, gender, accent: 'german', locale, preview_url: null });
+
+  /** A learner with an ElevenLabs key of their own, and the relay beside it. */
+  function speechWith(offers: unknown[], now: Date) {
+    const net = network((call) => (call.url.includes('/shared-voices') ? json({ voices: offers }) : new Response(new Uint8Array([1, 2, 3]))));
+    const store = new Store(':memory:');
+    const { id } = store.createProfile({ name: 'Learner', enrollments: [] });
+    const keys = { key: async (_id: number, s: Service) => (s === 'textToSpeech' ? { provider: 'elevenlabs', key: 'k' } : null) };
+    const services = new Services(store, keys, net.fetcher, () => now, { url: 'https://relay.example', installation: 'i' });
+    return { net, id, store, speech: new Speech(mkdtempSync(join(tmpdir(), 'jeronimo-')), services) };
+  }
+  const last = (s: ReturnType<typeof speechWith>) => s.net.calls.at(-1)!;
+
+  it('speaks with the provider’s voice of the speaker’s own accent', async () => {
+    const s = speechWith([offer('german', 'de-DE'), offer('swiss', 'de-CH')], FREE);
+    await s.speech.say(s.id, 'elevenlabs', nina, 'Grüezi');
+    expect(last(s).url).toContain('api.elevenlabs.io/v1/text-to-speech/swiss');
+  });
+
+  it('keeps the voice chosen by ear, through the relay, where the provider offers only another accent', async () => {
+    const s = speechWith([offer('german', 'de-DE'), offer('other', null)], FREE);
+    expect(nina.locale).toBe('de-CH');
+    await s.speech.say(s.id, 'elevenlabs', nina, 'Grüezi');
+    expect(last(s).url).toBe('https://relay.example/api/p');
+    expect(new Headers(last(s).init.headers).get('x-jeronimo-upstream')).toBe('azure-tts');
+    expect(String(last(s).init.body)).toContain(nina.ids.azure);
+    expect(s.store.spentByRelay(s.id)).toBeGreaterThan(0);
+    // The provider is asked for its voices once, however many words are said.
+    await s.speech.say(s.id, 'elevenlabs', nina, 'Merci');
+    expect(s.net.calls.filter((c) => c.url.includes('/shared-voices'))).toHaveLength(1);
+  });
+
+  it('falls back on the provider’s first voice once the relay no longer answers', async () => {
+    const s = speechWith([offer('german', 'de-DE')], NOW);
+    await s.speech.say(s.id, 'elevenlabs', nina, 'Grüezi');
+    expect(last(s).url).toContain('api.elevenlabs.io/v1/text-to-speech/german');
+  });
+});

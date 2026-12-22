@@ -24,6 +24,7 @@ const bridge: Bridge = {
     ipcRenderer.invoke('answerReview', id, code, itemId, skill, answer, responseMs, record),
   endSession: (id) => ipcRenderer.invoke('endSession', id),
   exportData: (id) => ipcRenderer.invoke('exportData', id),
+  languagesWithWork: (id) => ipcRenderer.invoke('languagesWithWork', id),
   restoreData: () => ipcRenderer.invoke('restoreData'),
   keyStatus: (id) => ipcRenderer.invoke('keyStatus', id),
   saveKeys: (id, keys) => ipcRenderer.invoke('saveKeys', id, keys),

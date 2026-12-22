@@ -2,6 +2,20 @@ import { Dropdown } from '../parts/Dropdown';
 import { useState } from 'react';
 import type { Enrollment, LoadedPack } from '../../../shared/types';
 
+/** What is said before a language with progress is removed. The button keeps the pointer from taking the focus, so the removal stays armed. */
+export function RemovalNote({ name, onDownload }: { name: string; onDownload?: (() => void) | undefined }) {
+  return (
+    <div className="removal-note">
+      <p className="t-gloss">Removing {name} deletes your progress in it. Download your data first if you want to keep it.</p>
+      {onDownload && (
+        <button type="button" className="quiet" onMouseDown={(event) => event.preventDefault()} onClick={onDownload}>
+          Download
+        </button>
+      )}
+    </div>
+  );
+}
+
 /**
  * The learner's languages, in the order they were added. Every language pack
  * can be added, and each is removed with its own control. Where a pack offers
@@ -12,10 +26,16 @@ export function LanguageEditor({
   enrollments,
   onChange,
   confirmRemoval = false,
+  withWork = [],
+  onDownload,
 }: {
   packs: LoadedPack[];
   enrollments: Enrollment[];
   onChange: (enrollments: Enrollment[]) => void;
+  /** The languages the learner has progress in. Before one of these is removed, a line says what will be lost. */
+  withWork?: string[];
+  /** Downloads the learner's data. Offered in that line. */
+  onDownload?: () => void;
   /** In Settings a removal takes a second click, because it will discard progress. */
   confirmRemoval?: boolean;
 }) {
@@ -44,7 +64,7 @@ export function LanguageEditor({
     <div>
       {enrollments.map((enrollment) => {
         const manifest = packFor(enrollment.code)?.manifest;
-        return (
+        const row = (
           <div key={enrollment.code} className="choice">
             <span className="swatch" style={{ background: manifest?.palette.ink ?? 'var(--rule)' }} />
             <span className="t-body language-name">
@@ -65,6 +85,14 @@ export function LanguageEditor({
               {removing === enrollment.code ? 'Confirm removal' : 'Remove'}
             </button>
           </div>
+        );
+        return removing === enrollment.code && withWork.includes(enrollment.code) ? (
+          <div key={enrollment.code}>
+            {row}
+            <RemovalNote name={nameFor(enrollment.code)} onDownload={onDownload} />
+          </div>
+        ) : (
+          row
         );
       })}
       {available.length > 0 && (

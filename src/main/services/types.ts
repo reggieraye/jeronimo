@@ -56,6 +56,8 @@ export interface VoiceOffer {
   name: string;
   gender: string;
   accent: string;
+  /** The locale the provider gives the voice, where it gives one. A provider asked for one accent may answer with voices of another. */
+  locale?: string | null;
   previewUrl: string | null;
 }
 

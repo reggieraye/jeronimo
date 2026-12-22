@@ -7,7 +7,7 @@ import { Corrected } from './Corrected';
 import { Debrief, RuleErrors, Speaking } from './conversation';
 import { Listening } from './Listening';
 import { Retelling } from './Retelling';
-import { Heard, Say, Sounds } from './Sounds';
+import { Heard, HeardAhead, Say, Sounds } from './Sounds';
 import { TypingNote } from './TypingNote';
 import { artUrl } from '../screens/Landing';
 
@@ -223,7 +223,7 @@ function BlockView({
               ))}
             </div>
           )}
-          <RuleErrors rule={block.id ?? block.heading} />
+          {!block.aside && <RuleErrors rule={block.id ?? block.heading} />}
         </div>
       );
 
@@ -235,6 +235,7 @@ function BlockView({
         <div className="block">
           {block.heading && <h2 className="t-rule-heading">{block.heading}</h2>}
           <Picture pack={pack} id={block.picture} />
+          <HeardAhead texts={block.entries.map((entry) => entry.headword)} />
           <div className="entries">
             {block.entries.map((entry, i) => (
               <div key={i} className="entry">

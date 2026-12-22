@@ -55,6 +55,7 @@ export class ElevenLabsSpeech implements TextToSpeech {
       name: v.name,
       gender: v.gender,
       accent: v.accent,
+      locale: v.locale,
       previewUrl: v.preview_url,
     }));
   }

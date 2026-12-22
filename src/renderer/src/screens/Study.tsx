@@ -97,6 +97,7 @@ export function Study({
           current={next}
           behind={state.behind}
           placed={state.placed}
+          opened={state.opened}
           note={remark(pack, state, term)}
           due={state.due}
           reviewMinutes={state.reviewMinutes}
