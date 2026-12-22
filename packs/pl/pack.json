@@ -1,7 +1,7 @@
 {
   "code": "pl",
   "name": "Polish",
-  "status": "planned",
+  "status": "active",
   "script": "Latin",
   "explanationLanguage": "en",
   "license": "CC BY-SA 4.0",
@@ -45,6 +45,31 @@
       "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})"
     ]
   },
-  "note": "The Polish course has not been written yet.",
-  "course": []
+  "course": [
+    {
+      "level": "A1",
+      "units": [
+        {
+          "title": "Sounds and Spelling",
+          "sections": [
+            {
+              "title": "The Vowels and Stress",
+              "file": "sections/vowels-and-stress-pl.json",
+              "draft": true
+            },
+            {
+              "title": "The Hard and the Soft Consonants",
+              "file": "sections/hard-and-soft-consonants.json",
+              "draft": true
+            },
+            {
+              "title": "Clusters, Voicing, and the Alphabet",
+              "file": "sections/clusters-voicing-and-the-alphabet.json",
+              "draft": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

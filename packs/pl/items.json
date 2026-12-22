@@ -1,1 +1,3038 @@
-[]
+[
+  {
+    "id": "pl.word.czesc",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cześć",
+        "promptIsTarget": true,
+        "answers": [
+          "hi, and also bye",
+          "hi",
+          "hello",
+          "bye",
+          "hi, bye",
+          "hi and bye",
+          "hello, goodbye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "hi, and also bye (among friends)",
+        "answers": [
+          "cześć",
+          "Cześć",
+          "Cześć!",
+          "cześć!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dzien-dobry",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dzień dobry",
+        "promptIsTarget": true,
+        "answers": [
+          "good morning, good afternoon, hello",
+          "good morning",
+          "good afternoon",
+          "hello",
+          "good day",
+          "good morning, good afternoon"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "good morning, good afternoon (said by day, to anyone)",
+        "answers": [
+          "dzień dobry",
+          "Dzień dobry",
+          "Dzień dobry!",
+          "dzień dobry!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dobry-wieczor",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dobry wieczór",
+        "promptIsTarget": true,
+        "answers": [
+          "good evening"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "good evening",
+        "answers": [
+          "dobry wieczór",
+          "Dobry wieczór",
+          "Dobry wieczór!",
+          "dobry wieczór!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dobranoc",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dobranoc",
+        "promptIsTarget": true,
+        "answers": [
+          "good night",
+          "goodnight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "good night",
+        "answers": [
+          "dobranoc",
+          "Dobranoc",
+          "Dobranoc!",
+          "dobranoc!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.do-widzenia",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "do widzenia",
+        "promptIsTarget": true,
+        "answers": [
+          "goodbye",
+          "good-bye",
+          "bye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "goodbye (to anyone)",
+        "answers": [
+          "do widzenia",
+          "Do widzenia",
+          "Do widzenia!",
+          "do widzenia!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.na-razie",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "na razie",
+        "promptIsTarget": true,
+        "answers": [
+          "bye for now, see you",
+          "bye for now",
+          "see you",
+          "see you later",
+          "bye",
+          "so long"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "bye for now, see you (among friends)",
+        "answers": [
+          "na razie",
+          "Na razie",
+          "Na razie!",
+          "na razie!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.do-zobaczenia",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "do zobaczenia",
+        "promptIsTarget": true,
+        "answers": [
+          "see you, until we meet again",
+          "see you",
+          "see you later",
+          "see you soon",
+          "until we meet again",
+          "till we meet again"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "see you, until we meet again",
+        "answers": [
+          "do zobaczenia",
+          "Do zobaczenia",
+          "Do zobaczenia!",
+          "do zobaczenia!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.juz-ide",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1700,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "już idę",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm coming, I'm on my way",
+          "I'm coming",
+          "I'm on my way",
+          "I am coming",
+          "I am on my way",
+          "on my way",
+          "coming"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I'm coming, I'm on my way",
+        "answers": [
+          "już idę",
+          "Już idę",
+          "Już idę!",
+          "już idę!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.jak-masz-na-imie",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Jak masz na imię?",
+        "promptIsTarget": true,
+        "answers": [
+          "What's your name?",
+          "what's your name",
+          "what is your name",
+          "what is your first name",
+          "what's your first name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "What's your name?",
+        "answers": [
+          "Jak masz na imię?",
+          "jak masz na imię?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.mam-na-imie",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Mam na imię ...",
+        "promptIsTarget": true,
+        "answers": [
+          "my name is ...",
+          "my name is",
+          "my first name is",
+          "I'm called",
+          "I am called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "my name is ...",
+        "answers": [
+          "Mam na imię ...",
+          "Mam na imię",
+          "mam na imię ...",
+          "mam na imię"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.skad-jestes",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Skąd jesteś?",
+        "promptIsTarget": true,
+        "answers": [
+          "Where are you from?",
+          "where are you from",
+          "where do you come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "Where are you from?",
+        "answers": [
+          "Skąd jesteś?",
+          "skąd jesteś?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.jestem-z",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Jestem z ...",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm from ...",
+          "I'm from",
+          "I am from",
+          "I come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I'm from ...",
+        "answers": [
+          "Jestem z ...",
+          "Jestem z",
+          "jestem z ...",
+          "jestem z"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.a-ty",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "A ty?",
+        "promptIsTarget": true,
+        "answers": [
+          "And you?",
+          "and you",
+          "what about you",
+          "how about you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "And you?",
+        "answers": [
+          "A ty?",
+          "a ty?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.milo-mi",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1100,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "miło mi",
+        "promptIsTarget": true,
+        "answers": [
+          "pleased to meet you",
+          "nice to meet you",
+          "glad to meet you",
+          "it's a pleasure",
+          "a pleasure"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "pleased to meet you",
+        "answers": [
+          "miło mi",
+          "Miło mi",
+          "Miło mi!",
+          "miło mi!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.tak",
+    "type": "word",
+    "level": "A1",
+    "rank": 40,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tak",
+        "promptIsTarget": true,
+        "answers": [
+          "yes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "yes",
+        "answers": [
+          "tak",
+          "Tak"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.nie",
+    "type": "word",
+    "level": "A1",
+    "rank": 10,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie",
+        "promptIsTarget": true,
+        "answers": [
+          "no",
+          "no, not",
+          "not"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "no",
+        "answers": [
+          "nie",
+          "Nie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.tez",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "też",
+        "promptIsTarget": true,
+        "answers": [
+          "also, too",
+          "also",
+          "too",
+          "as well"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "also, too",
+        "answers": [
+          "też",
+          "Też"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.miasto",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "miasto",
+        "promptIsTarget": true,
+        "answers": [
+          "city, town",
+          "city",
+          "town"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "city, town",
+        "answers": [
+          "miasto, miasta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pociag",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pociąg",
+        "promptIsTarget": true,
+        "answers": [
+          "train"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "train",
+        "answers": [
+          "pociąg, pociągi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.zero",
+    "type": "word",
+    "level": "A1",
+    "rank": 1900,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zero",
+        "promptIsTarget": true,
+        "answers": [
+          "zero"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "zero",
+        "answers": [
+          "zero",
+          "Zero"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.jeden",
+    "type": "word",
+    "level": "A1",
+    "rank": 50,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jeden",
+        "promptIsTarget": true,
+        "answers": [
+          "one"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "one",
+        "answers": [
+          "jeden",
+          "Jeden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dwa",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dwa",
+        "promptIsTarget": true,
+        "answers": [
+          "two"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "two",
+        "answers": [
+          "dwa",
+          "Dwa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.trzy",
+    "type": "word",
+    "level": "A1",
+    "rank": 110,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trzy",
+        "promptIsTarget": true,
+        "answers": [
+          "three"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "three",
+        "answers": [
+          "trzy",
+          "Trzy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.cztery",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cztery",
+        "promptIsTarget": true,
+        "answers": [
+          "four"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "four",
+        "answers": [
+          "cztery",
+          "Cztery"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.piec",
+    "type": "word",
+    "level": "A1",
+    "rank": 230,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pięć",
+        "promptIsTarget": true,
+        "answers": [
+          "five"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "five",
+        "answers": [
+          "pięć",
+          "Pięć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.szesc",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sześć",
+        "promptIsTarget": true,
+        "answers": [
+          "six"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "six",
+        "answers": [
+          "sześć",
+          "Sześć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.siedem",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "siedem",
+        "promptIsTarget": true,
+        "answers": [
+          "seven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "seven",
+        "answers": [
+          "siedem",
+          "Siedem"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.osiem",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "osiem",
+        "promptIsTarget": true,
+        "answers": [
+          "eight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "eight",
+        "answers": [
+          "osiem",
+          "Osiem"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dziewiec",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dziewięć",
+        "promptIsTarget": true,
+        "answers": [
+          "nine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "nine",
+        "answers": [
+          "dziewięć",
+          "Dziewięć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dziesiec",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dziesięć",
+        "promptIsTarget": true,
+        "answers": [
+          "ten"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "ten",
+        "answers": [
+          "dziesięć",
+          "Dziesięć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.jedenascie",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jedenaście",
+        "promptIsTarget": true,
+        "answers": [
+          "eleven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "eleven",
+        "answers": [
+          "jedenaście",
+          "Jedenaście"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dwanascie",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dwanaście",
+        "promptIsTarget": true,
+        "answers": [
+          "twelve"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "twelve",
+        "answers": [
+          "dwanaście",
+          "Dwanaście"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.vowels",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which English word has the nearest vowel, see or food.",
+        "prompt": "tu",
+        "promptIsTarget": true,
+        "answers": [
+          "food",
+          "the oo of food"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowel. Type the whole word, or only the missing letter.",
+        "prompt": "miast_ (cities, more than one)",
+        "answers": [
+          "miasta",
+          "Miasta",
+          "a",
+          "A"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.i-and-y",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which English word has the nearest vowel, see or bit.",
+        "prompt": "ty",
+        "promptIsTarget": true,
+        "answers": [
+          "bit",
+          "the i of bit"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowel, which is i or y. Type the whole word, or only the missing letter.",
+        "prompt": "trz_ (three)",
+        "answers": [
+          "trzy",
+          "Trzy",
+          "y",
+          "Y"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.nasal-vowels",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which sound is heard after the nasal vowel of this word and is not written: n, m, or ng.",
+        "prompt": "pociąg",
+        "promptIsTarget": true,
+        "answers": [
+          "ng",
+          "the ng of sing"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing letter, which is ą or ę. Type the whole word, or only the missing letter.",
+        "prompt": "pi_ć (five)",
+        "answers": [
+          "pięć",
+          "Pięć",
+          "ę",
+          "Ę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.stress",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "production": {
+        "instruction": "The word is divided into syllables. Type the syllable that is stressed.",
+        "prompt": "do-bra-noc",
+        "answers": [
+          "bra",
+          "Bra"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.script.polish-letters",
+    "type": "script",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress-pl",
+    "cards": {
+      "production": {
+        "instruction": "The word is written here without its marks. Type it as it should be written.",
+        "prompt": "pociag (train)",
+        "answers": [
+          "pociąg",
+          "Pociąg"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.chleb",
+    "type": "word",
+    "level": "A1",
+    "rank": 1900,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chleb",
+        "promptIsTarget": true,
+        "answers": [
+          "bread",
+          "the bread",
+          "a loaf of bread",
+          "a loaf",
+          "loaf of bread"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bread",
+        "answers": [
+          "chleb, chleby",
+          "chleb"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.bulka",
+    "type": "word",
+    "level": "A1",
+    "rank": 4200,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bułka",
+        "promptIsTarget": true,
+        "answers": [
+          "roll",
+          "bread roll",
+          "a roll",
+          "the roll",
+          "a bread roll",
+          "bun"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "roll, bread roll",
+        "answers": [
+          "bułka, bułki",
+          "bułka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.paczek",
+    "type": "word",
+    "level": "A1",
+    "rank": 6000,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pączek",
+        "promptIsTarget": true,
+        "answers": [
+          "doughnut",
+          "donut",
+          "a doughnut",
+          "a donut",
+          "the doughnut",
+          "Polish doughnut",
+          "jam doughnut"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "doughnut",
+        "answers": [
+          "pączek, pączki",
+          "pączek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ciastko",
+    "type": "word",
+    "level": "A1",
+    "rank": 4800,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ciastko",
+        "promptIsTarget": true,
+        "answers": [
+          "small cake",
+          "a small cake",
+          "cake",
+          "pastry",
+          "a pastry",
+          "cookie",
+          "a cookie",
+          "biscuit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a small cake, a pastry",
+        "answers": [
+          "ciastko, ciastka",
+          "ciastko"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kawa",
+    "type": "word",
+    "level": "A1",
+    "rank": 1300,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kawa",
+        "promptIsTarget": true,
+        "answers": [
+          "coffee",
+          "the coffee",
+          "a coffee"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "coffee",
+        "answers": [
+          "kawa, kawy",
+          "kawa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.herbata",
+    "type": "word",
+    "level": "A1",
+    "rank": 2100,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "herbata",
+        "promptIsTarget": true,
+        "answers": [
+          "tea",
+          "the tea",
+          "a tea"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tea",
+        "answers": [
+          "herbata, herbaty",
+          "herbata"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.woda",
+    "type": "word",
+    "level": "A1",
+    "rank": 320,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "woda",
+        "promptIsTarget": true,
+        "answers": [
+          "water",
+          "the water",
+          "a water"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "water",
+        "answers": [
+          "woda, wody",
+          "woda"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.mleko",
+    "type": "word",
+    "level": "A1",
+    "rank": 2500,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mleko",
+        "promptIsTarget": true,
+        "answers": [
+          "milk",
+          "the milk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "milk",
+        "answers": [
+          "mleko, mleka",
+          "mleko"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.cukier",
+    "type": "word",
+    "level": "A1",
+    "rank": 3600,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cukier",
+        "promptIsTarget": true,
+        "answers": [
+          "sugar",
+          "the sugar"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "sugar",
+        "answers": [
+          "cukier, cukry",
+          "cukier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ser",
+    "type": "word",
+    "level": "A1",
+    "rank": 3900,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ser",
+        "promptIsTarget": true,
+        "answers": [
+          "cheese",
+          "the cheese"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "cheese",
+        "answers": [
+          "ser, sery",
+          "ser"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.szynka",
+    "type": "word",
+    "level": "A1",
+    "rank": 5500,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "szynka",
+        "promptIsTarget": true,
+        "answers": [
+          "ham",
+          "the ham"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "ham",
+        "answers": [
+          "szynka, szynki",
+          "szynka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.smaczny",
+    "type": "word",
+    "level": "A1",
+    "rank": 4400,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "smaczny",
+        "promptIsTarget": true,
+        "answers": [
+          "tasty",
+          "good",
+          "delicious",
+          "tasty, good to eat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "tasty",
+        "answers": [
+          "smaczny",
+          "Smaczny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.prosze",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "proszę",
+        "promptIsTarget": true,
+        "answers": [
+          "please",
+          "here you are",
+          "you’re welcome",
+          "you're welcome",
+          "here you go"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "please",
+        "answers": [
+          "proszę",
+          "Proszę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dziekuje",
+    "type": "word",
+    "level": "A1",
+    "rank": 260,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dziękuję",
+        "promptIsTarget": true,
+        "answers": [
+          "thank you",
+          "thanks"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "thank you",
+        "answers": [
+          "dziękuję",
+          "Dziękuję",
+          "dziękuję bardzo",
+          "Dziękuję bardzo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nie-ma-za-co",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1800,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie ma za co",
+        "promptIsTarget": true,
+        "answers": [
+          "you’re welcome",
+          "you're welcome",
+          "don’t mention it",
+          "don't mention it",
+          "not at all",
+          "no problem"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "you’re welcome, don’t mention it",
+        "answers": [
+          "nie ma za co",
+          "Nie ma za co"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.przepraszam",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przepraszam",
+        "promptIsTarget": true,
+        "answers": [
+          "excuse me",
+          "sorry",
+          "I am sorry",
+          "I’m sorry",
+          "I'm sorry",
+          "pardon me",
+          "excuse me; I am sorry"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "excuse me",
+        "answers": [
+          "przepraszam",
+          "Przepraszam"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.poprosze",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Poproszę …",
+        "promptIsTarget": true,
+        "answers": [
+          "I would like …, please",
+          "I would like …",
+          "I would like ...",
+          "I would like",
+          "I’d like",
+          "I'd like",
+          "I’d like …",
+          "I'd like ...",
+          "I would like, please",
+          "… please",
+          "please",
+          "Can I have …?",
+          "I’ll have",
+          "I'll have"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I would like …, please",
+        "answers": [
+          "Poproszę …",
+          "Poproszę ...",
+          "Poproszę",
+          "poproszę",
+          "poproszę …",
+          "poproszę ..."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ile-kosztuje",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1500,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ile kosztuje …?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much does … cost?",
+          "How much does ... cost?",
+          "How much does it cost?",
+          "How much does it cost",
+          "How much is …?",
+          "How much is ...?",
+          "How much is it?",
+          "How much is it",
+          "What does it cost?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "How much does it cost?",
+        "answers": [
+          "Ile kosztuje?",
+          "Ile kosztuje …?",
+          "Ile kosztuje ...?",
+          "ile kosztuje?",
+          "Ile to kosztuje?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ile-place",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 2600,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ile płacę?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much do I pay?",
+          "How much do I pay",
+          "How much is it?",
+          "How much is it",
+          "How much is it in all?",
+          "How much do I owe?",
+          "How much do I owe you?",
+          "What do I pay?",
+          "What do I owe?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "How much do I pay?",
+        "answers": [
+          "Ile płacę?",
+          "ile płacę?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zloty",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "złoty",
+        "promptIsTarget": true,
+        "answers": [
+          "zloty",
+          "the zloty",
+          "a zloty",
+          "złoty",
+          "zloty, the money of Poland",
+          "Polish zloty"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "zloty (the money of Poland)",
+        "answers": [
+          "złoty, złote",
+          "złoty"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.z",
+    "type": "word",
+    "level": "A1",
+    "rank": 12,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "z",
+        "promptIsTarget": true,
+        "answers": [
+          "with"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "with",
+        "answers": [
+          "z",
+          "Z"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.bez",
+    "type": "word",
+    "level": "A1",
+    "rank": 110,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bez",
+        "promptIsTarget": true,
+        "answers": [
+          "without"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "without",
+        "answers": [
+          "bez",
+          "Bez"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.i",
+    "type": "word",
+    "level": "A1",
+    "rank": 3,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "i",
+        "promptIsTarget": true,
+        "answers": [
+          "and"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "and",
+        "answers": [
+          "i",
+          "I"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.trzynascie",
+    "type": "word",
+    "level": "A1",
+    "rank": 2900,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trzynaście",
+        "promptIsTarget": true,
+        "answers": [
+          "thirteen",
+          "13"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "thirteen",
+        "answers": [
+          "trzynaście",
+          "Trzynaście"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.pietnascie",
+    "type": "word",
+    "level": "A1",
+    "rank": 2300,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "piętnaście",
+        "promptIsTarget": true,
+        "answers": [
+          "fifteen",
+          "15"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "fifteen",
+        "answers": [
+          "piętnaście",
+          "Piętnaście"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dwadziescia",
+    "type": "word",
+    "level": "A1",
+    "rank": 1000,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dwadzieścia",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty",
+          "20"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "twenty",
+        "answers": [
+          "dwadzieścia",
+          "Dwadzieścia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dwadziescia-jeden",
+    "type": "word",
+    "level": "A1",
+    "rank": 3300,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dwadzieścia jeden",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty-one",
+          "twenty one",
+          "21"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "twenty-one",
+        "answers": [
+          "dwadzieścia jeden",
+          "Dwadzieścia jeden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.trzydziesci",
+    "type": "word",
+    "level": "A1",
+    "rank": 1400,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trzydzieści",
+        "promptIsTarget": true,
+        "answers": [
+          "thirty",
+          "30"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "thirty",
+        "answers": [
+          "trzydzieści",
+          "Trzydzieści"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.piecdziesiat",
+    "type": "word",
+    "level": "A1",
+    "rank": 1700,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pięćdziesiąt",
+        "promptIsTarget": true,
+        "answers": [
+          "fifty",
+          "50"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "fifty",
+        "answers": [
+          "pięćdziesiąt",
+          "Pięćdziesiąt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.sto",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sto",
+        "promptIsTarget": true,
+        "answers": [
+          "a hundred",
+          "one hundred",
+          "hundred",
+          "100"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "a hundred",
+        "answers": [
+          "sto",
+          "Sto"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.w",
+    "type": "sound",
+    "level": "A1",
+    "rank": 100,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_oda (water)",
+        "answers": [
+          "woda",
+          "Woda",
+          "w",
+          "W"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.l",
+    "type": "sound",
+    "level": "A1",
+    "rank": 110,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "bu_ka (roll, with the sound of English w)",
+        "answers": [
+          "bułka",
+          "Bułka",
+          "ł"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.c",
+    "type": "sound",
+    "level": "A1",
+    "rank": 120,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_ukier (sugar)",
+        "answers": [
+          "cukier",
+          "Cukier",
+          "c",
+          "C"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.ch",
+    "type": "sound",
+    "level": "A1",
+    "rank": 130,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_leb (bread; the gap stands for two letters)",
+        "answers": [
+          "chleb",
+          "Chleb",
+          "ch",
+          "Ch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.sz",
+    "type": "sound",
+    "level": "A1",
+    "rank": 140,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_ynka (ham; the gap stands for two letters)",
+        "answers": [
+          "szynka",
+          "Szynka",
+          "sz",
+          "Sz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.cz",
+    "type": "sound",
+    "level": "A1",
+    "rank": 150,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "pą_ek (doughnut; the gap stands for two letters)",
+        "answers": [
+          "pączek",
+          "Pączek",
+          "cz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.rz",
+    "type": "sound",
+    "level": "A1",
+    "rank": 160,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "p_epraszam (excuse me; the gap stands for two letters)",
+        "answers": [
+          "przepraszam",
+          "Przepraszam",
+          "rz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.si",
+    "type": "sound",
+    "level": "A1",
+    "rank": 170,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "sze_ć (six)",
+        "answers": [
+          "sześć",
+          "Sześć",
+          "ś"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.ci",
+    "type": "sound",
+    "level": "A1",
+    "rank": 180,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_astko (small cake; the gap stands for two letters)",
+        "answers": [
+          "ciastko",
+          "Ciastko",
+          "ci",
+          "Ci"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.dzi",
+    "type": "sound",
+    "level": "A1",
+    "rank": 190,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_ękuję (thank you; the gap stands for three letters)",
+        "answers": [
+          "dziękuję",
+          "Dziękuję",
+          "dzi",
+          "Dzi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.script.en",
+    "type": "script",
+    "level": "A1",
+    "rank": 200,
+    "section": "hard-and-soft-consonants",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "dzie_ dobry (good day)",
+        "answers": [
+          "dzień dobry",
+          "Dzień dobry",
+          "dzień",
+          "Dzień",
+          "ń"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rodzina",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rodzina",
+        "promptIsTarget": true,
+        "answers": [
+          "family",
+          "the family"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "family",
+        "answers": [
+          "rodzina, rodziny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.moj",
+    "type": "word",
+    "level": "A1",
+    "rank": 40,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mój, moja",
+        "promptIsTarget": true,
+        "answers": [
+          "my"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "my (with a man, and then with a woman)",
+        "answers": [
+          "mój, moja",
+          "mój moja",
+          "mój i moja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.matka",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "matka",
+        "promptIsTarget": true,
+        "answers": [
+          "mother",
+          "the mother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "mother",
+        "answers": [
+          "matka, matki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ojciec",
+    "type": "word",
+    "level": "A1",
+    "rank": 360,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ojciec",
+        "promptIsTarget": true,
+        "answers": [
+          "father",
+          "the father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "father",
+        "answers": [
+          "ojciec, ojcowie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.mama",
+    "type": "word",
+    "level": "A1",
+    "rank": 320,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mama",
+        "promptIsTarget": true,
+        "answers": [
+          "mom",
+          "mum",
+          "mommy",
+          "mother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "mom",
+        "answers": [
+          "mama, mamy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.tata",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tata",
+        "promptIsTarget": true,
+        "answers": [
+          "dad",
+          "daddy",
+          "father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "dad",
+        "answers": [
+          "tata, tatowie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.brat",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "brat",
+        "promptIsTarget": true,
+        "answers": [
+          "brother",
+          "the brother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "brother",
+        "answers": [
+          "brat, bracia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.siostra",
+    "type": "word",
+    "level": "A1",
+    "rank": 420,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "siostra",
+        "promptIsTarget": true,
+        "answers": [
+          "sister",
+          "the sister"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "sister",
+        "answers": [
+          "siostra, siostry"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.syn",
+    "type": "word",
+    "level": "A1",
+    "rank": 380,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "syn",
+        "promptIsTarget": true,
+        "answers": [
+          "son",
+          "the son"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "son",
+        "answers": [
+          "syn, synowie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.corka",
+    "type": "word",
+    "level": "A1",
+    "rank": 390,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "córka",
+        "promptIsTarget": true,
+        "answers": [
+          "daughter",
+          "the daughter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "daughter",
+        "answers": [
+          "córka, córki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.dziadek",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dziadek",
+        "promptIsTarget": true,
+        "answers": [
+          "grandfather",
+          "the grandfather",
+          "grandpa",
+          "granddad"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "grandfather",
+        "answers": [
+          "dziadek, dziadkowie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.babcia",
+    "type": "word",
+    "level": "A1",
+    "rank": 880,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "babcia",
+        "promptIsTarget": true,
+        "answers": [
+          "grandmother",
+          "the grandmother",
+          "grandma",
+          "granny"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "grandmother",
+        "answers": [
+          "babcia, babcie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.poniedzialek",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "poniedziałek",
+        "promptIsTarget": true,
+        "answers": [
+          "Monday",
+          "monday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Monday",
+        "answers": [
+          "poniedziałek, poniedziałki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wtorek",
+    "type": "word",
+    "level": "A1",
+    "rank": 1210,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wtorek",
+        "promptIsTarget": true,
+        "answers": [
+          "Tuesday",
+          "tuesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Tuesday",
+        "answers": [
+          "wtorek, wtorki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.sroda",
+    "type": "word",
+    "level": "A1",
+    "rank": 1220,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "środa",
+        "promptIsTarget": true,
+        "answers": [
+          "Wednesday",
+          "wednesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Wednesday",
+        "answers": [
+          "środa, środy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.czwartek",
+    "type": "word",
+    "level": "A1",
+    "rank": 1230,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "czwartek",
+        "promptIsTarget": true,
+        "answers": [
+          "Thursday",
+          "thursday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Thursday",
+        "answers": [
+          "czwartek, czwartki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.piatek",
+    "type": "word",
+    "level": "A1",
+    "rank": 1240,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "piątek",
+        "promptIsTarget": true,
+        "answers": [
+          "Friday",
+          "friday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Friday",
+        "answers": [
+          "piątek, piątki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.sobota",
+    "type": "word",
+    "level": "A1",
+    "rank": 1250,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sobota",
+        "promptIsTarget": true,
+        "answers": [
+          "Saturday",
+          "saturday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Saturday",
+        "answers": [
+          "sobota, soboty"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.niedziela",
+    "type": "word",
+    "level": "A1",
+    "rank": 1260,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niedziela",
+        "promptIsTarget": true,
+        "answers": [
+          "Sunday",
+          "sunday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "Sunday",
+        "answers": [
+          "niedziela, niedziele"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dzisiaj",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dzisiaj",
+        "promptIsTarget": true,
+        "answers": [
+          "today"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "today",
+        "answers": [
+          "dzisiaj"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.jutro",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jutro",
+        "promptIsTarget": true,
+        "answers": [
+          "tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "tomorrow",
+        "answers": [
+          "jutro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.do-jutra",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "do jutra",
+        "promptIsTarget": true,
+        "answers": [
+          "see you tomorrow",
+          "See you tomorrow",
+          "until tomorrow",
+          "till tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "see you tomorrow",
+        "answers": [
+          "do jutra"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.halo",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Halo?",
+        "promptIsTarget": true,
+        "answers": [
+          "hello?",
+          "Hello?",
+          "hello",
+          "Hello"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "hello? (answering the telephone, the word that sounds like the English one)",
+        "answers": [
+          "halo?",
+          "Halo?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.slucham",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 910,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Słucham?",
+        "promptIsTarget": true,
+        "answers": [
+          "hello?",
+          "Hello?",
+          "hello",
+          "Hello",
+          "I am listening",
+          "I'm listening",
+          "yes?",
+          "Yes?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "hello? (answering the telephone, the word that means I am listening)",
+        "answers": [
+          "słucham?",
+          "Słucham?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.telefon",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "telefon",
+        "promptIsTarget": true,
+        "answers": [
+          "telephone",
+          "the telephone",
+          "phone",
+          "the phone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "telephone",
+        "answers": [
+          "telefon, telefony"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.numer",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "numer",
+        "promptIsTarget": true,
+        "answers": [
+          "number",
+          "the number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "number",
+        "answers": [
+          "numer, numery"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.imie",
+    "type": "word",
+    "level": "A1",
+    "rank": 450,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "imię",
+        "promptIsTarget": true,
+        "answers": [
+          "first name",
+          "the first name",
+          "name",
+          "given name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "first name",
+        "answers": [
+          "imię, imiona"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ma-na-imie",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 460,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ma na imię …",
+        "promptIsTarget": true,
+        "answers": [
+          "his name is",
+          "her name is",
+          "his name is …",
+          "her name is …",
+          "his name is, her name is",
+          "is called",
+          "he is called",
+          "she is called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "his name is …, her name is …",
+        "answers": [
+          "ma na imię",
+          "ma na imię …",
+          "Ma na imię"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nazwisko",
+    "type": "word",
+    "level": "A1",
+    "rank": 470,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nazwisko",
+        "promptIsTarget": true,
+        "answers": [
+          "surname",
+          "the surname",
+          "last name",
+          "the last name",
+          "family name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "surname",
+        "answers": [
+          "nazwisko, nazwiska"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.jak-to-sie-pisze",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 950,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Jak to się pisze?",
+        "promptIsTarget": true,
+        "answers": [
+          "How is it spelled?",
+          "how is it spelled?",
+          "How do you spell it?",
+          "How do you spell that?",
+          "How is it written?",
+          "How is that spelled?",
+          "How do you write it?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "How is it spelled?",
+        "answers": [
+          "jak to się pisze?",
+          "Jak to się pisze?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rezerwacja",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rezerwacja",
+        "promptIsTarget": true,
+        "answers": [
+          "reservation",
+          "the reservation",
+          "booking",
+          "a reservation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "reservation",
+        "answers": [
+          "rezerwacja, rezerwacje"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.stolik",
+    "type": "word",
+    "level": "A1",
+    "rank": 1400,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stolik",
+        "promptIsTarget": true,
+        "answers": [
+          "table",
+          "the table",
+          "a table",
+          "small table"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "table (in a restaurant)",
+        "answers": [
+          "stolik, stoliki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.osoba",
+    "type": "word",
+    "level": "A1",
+    "rank": 120,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "osoba",
+        "promptIsTarget": true,
+        "answers": [
+          "person",
+          "the person",
+          "a person"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "person",
+        "answers": [
+          "osoba, osoby"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.na",
+    "type": "word",
+    "level": "A1",
+    "rank": 20,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "na",
+        "promptIsTarget": true,
+        "answers": [
+          "for",
+          "on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "for (a table for tomorrow)",
+        "answers": [
+          "na"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.clusters",
+    "type": "sound",
+    "level": "A1",
+    "rank": 50,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This word is written as it is said. Write it as it is spelled.",
+        "prompt": "pszepraszam (excuse me)",
+        "answers": [
+          "przepraszam",
+          "Przepraszam"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.final-devoicing",
+    "type": "sound",
+    "level": "A1",
+    "rank": 52,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This word is written as it is said. Write it as it is spelled.",
+        "prompt": "chlep (bread)",
+        "answers": [
+          "chleb",
+          "Chleb"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.voicing-in-groups",
+    "type": "sound",
+    "level": "A1",
+    "rank": 54,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This word is written as it is said. Write it as it is spelled.",
+        "prompt": "ftorek (Tuesday)",
+        "answers": [
+          "wtorek",
+          "Wtorek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.sound.question-rise",
+    "type": "sound",
+    "level": "A1",
+    "rank": 60,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "In ordinary speech, does the voice rise at the end? Answer yes or no.",
+        "prompt": "Na sobotę?",
+        "answers": [
+          "yes",
+          "Yes",
+          "tak",
+          "Tak"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.script.letter-names",
+    "type": "script",
+    "level": "A1",
+    "rank": 40,
+    "section": "clusters-voicing-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "Write the word that is spelled out.",
+        "prompt": "es, te, o, el, i, ka",
+        "answers": [
+          "stolik",
+          "Stolik"
+        ]
+      }
+    }
+  }
+]
