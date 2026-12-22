@@ -53,7 +53,7 @@ Each of the five levels has eight `words`, a passage and a recording with two qu
 
 ## Sounds
 
-Two blocks teach the sounds of a language, in the grammar part of a section. A `sounds` block has `pairs`, each with two `options` that differ in one sound and `says`, the number of the one that is played, counted from 0. A `say` block has `words`, each with its `gloss`, which the learner hears, says, and has judged. Neither is graded.
+Two blocks teach the sounds of a language, in the grammar part of a section. A `sounds` block has `pairs`, each with two `options` that differ in one sound and `says`, the number of the one that is played, counted from 0. A `say` block has `words`, each with its `gloss`, which the learner hears, says, and has judged. Neither is graded. On a page, the `say` block comes before the `sounds` block, so that the learner hears a sound in words before being asked to tell it from another. The tests refuse a page that has them the other way around.
 
 ## Conversations
 

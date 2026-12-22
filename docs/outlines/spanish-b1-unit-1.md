@@ -1,6 +1,6 @@
 # Spanish, Level B1, Unit 1: Wishes, Feelings, and Doubts
 
-A draft outline for Reggie to approve. Section 1 is written as a draft.
+A draft outline. Section 1 is written as a draft.
 
 ## Where the unit stands
 
@@ -74,9 +74,3 @@ Translation both ways, sentences to complete in the indicative or the subjunctiv
 - Four of the five sections have something from the twenty-first century: the drills, the parade, the group chat, and the building in Barcelona.
 - Two pieces are long-tail: the blackmailer and the chupacabras.
 - Four sections concern Latin America and one concerns Spain. The conversation in Section 5 is with a speaker from Spain.
-
-## Questions for Reggie
-
-1. **The list of sections.** The unit in `packs/es/pack.json` lists "The Subjunctive in Time Clauses", "Commands", "Relative Clauses", and "The Future and the Conditional" after Section 1. I recommend the list above, in which every section uses the present subjunctive. Relative clauses and the future and the conditional would open Unit 2.
-2. **Section 1 covers every use.** It introduces wanting, feeling, doubt, necessity, and wishes in one table. I recommend leaving it as it is. Sections 3 and 4 then return to feeling and to doubt with more expressions and with the cases that take the indicative.
-3. **The poem in Section 2.** *Nada te turbe* is a religious poem. I recommend it because it is among the best-known short poems in the language and every line is a command. If you would rather not, a recipe from a Mexican cookbook of the nineteenth century would serve.

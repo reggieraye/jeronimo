@@ -2760,5 +2760,2163 @@
         ]
       }
     }
+  },
+  {
+    "id": "de.noun.zimmer",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Zimmer",
+        "promptIsTarget": true,
+        "answers": [
+          "room"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "room",
+        "answers": [
+          "das Zimmer, die Zimmer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.haus",
+    "type": "word",
+    "level": "A1",
+    "rank": 160,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Haus",
+        "promptIsTarget": true,
+        "answers": [
+          "house"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "house",
+        "answers": [
+          "das Haus, die Häuser"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.wohnung",
+    "type": "word",
+    "level": "A1",
+    "rank": 550,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Wohnung",
+        "promptIsTarget": true,
+        "answers": [
+          "apartment",
+          "flat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "apartment",
+        "answers": [
+          "die Wohnung, die Wohnungen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.sofa",
+    "type": "word",
+    "level": "A1",
+    "rank": 5000,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Sofa",
+        "promptIsTarget": true,
+        "answers": [
+          "sofa",
+          "couch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "sofa",
+        "answers": [
+          "das Sofa, die Sofas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.regal",
+    "type": "word",
+    "level": "A1",
+    "rank": 4500,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Regal",
+        "promptIsTarget": true,
+        "answers": [
+          "shelf",
+          "bookcase",
+          "shelves"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "shelf",
+        "answers": [
+          "das Regal, die Regale"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.spiegel",
+    "type": "word",
+    "level": "A1",
+    "rank": 2000,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Spiegel",
+        "promptIsTarget": true,
+        "answers": [
+          "mirror"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "mirror",
+        "answers": [
+          "der Spiegel, die Spiegel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.gross",
+    "type": "word",
+    "level": "A1",
+    "rank": 75,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "groß",
+        "promptIsTarget": true,
+        "answers": [
+          "big, tall",
+          "big",
+          "tall",
+          "large",
+          "great"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "big, tall",
+        "answers": [
+          "groß",
+          "Groß"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.klein",
+    "type": "word",
+    "level": "A1",
+    "rank": 110,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "klein",
+        "promptIsTarget": true,
+        "answers": [
+          "small, little",
+          "small",
+          "little"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "small, little",
+        "answers": [
+          "klein",
+          "Klein"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.alt",
+    "type": "word",
+    "level": "A1",
+    "rank": 120,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "alt",
+        "promptIsTarget": true,
+        "answers": [
+          "old"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "old",
+        "answers": [
+          "alt",
+          "Alt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.neu",
+    "type": "word",
+    "level": "A1",
+    "rank": 85,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "neu",
+        "promptIsTarget": true,
+        "answers": [
+          "new"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "new",
+        "answers": [
+          "neu",
+          "Neu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.schoen",
+    "type": "word",
+    "level": "A1",
+    "rank": 190,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "schön",
+        "promptIsTarget": true,
+        "answers": [
+          "beautiful, nice",
+          "beautiful",
+          "nice",
+          "pretty",
+          "lovely"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "beautiful, nice",
+        "answers": [
+          "schön",
+          "Schön"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.hier",
+    "type": "word",
+    "level": "A1",
+    "rank": 70,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hier",
+        "promptIsTarget": true,
+        "answers": [
+          "here"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "here",
+        "answers": [
+          "hier",
+          "Hier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.dort",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dort",
+        "promptIsTarget": true,
+        "answers": [
+          "there",
+          "over there"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "there",
+        "answers": [
+          "dort",
+          "Dort",
+          "da",
+          "Da"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.nicht",
+    "type": "word",
+    "level": "A1",
+    "rank": 12,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nicht",
+        "promptIsTarget": true,
+        "answers": [
+          "not"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "not",
+        "answers": [
+          "nicht",
+          "Nicht"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.aber",
+    "type": "word",
+    "level": "A1",
+    "rank": 32,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aber",
+        "promptIsTarget": true,
+        "answers": [
+          "but"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "but",
+        "answers": [
+          "aber",
+          "Aber"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.was-ist-das",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 400,
+    "section": "nouns-and-gender",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Was ist das?",
+        "promptIsTarget": true,
+        "answers": [
+          "What is that?",
+          "What is that",
+          "What's that?",
+          "What's that",
+          "What is this?",
+          "What's this?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "What is that?",
+        "answers": [
+          "Was ist das?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.pronoun-er-sie-es",
+    "type": "construction",
+    "level": "A1",
+    "rank": 14,
+    "section": "nouns-and-gender",
+    "requires": [
+      "de.noun.tisch",
+      "de.word.alt"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "The table is old. It is old.",
+        "answers": [
+          "Der Tisch ist alt. Er ist alt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.sein",
+    "type": "word",
+    "level": "A1",
+    "rank": 2,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sein",
+        "promptIsTarget": true,
+        "answers": [
+          "to be",
+          "be"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to be",
+        "answers": [
+          "sein"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.haben",
+    "type": "word",
+    "level": "A1",
+    "rank": 6,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "haben",
+        "promptIsTarget": true,
+        "answers": [
+          "to have",
+          "have"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to have",
+        "answers": [
+          "haben"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.wohnen",
+    "type": "word",
+    "level": "A1",
+    "rank": 650,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wohnen",
+        "promptIsTarget": true,
+        "answers": [
+          "to live",
+          "live",
+          "to live (in a place)",
+          "to reside"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to live (in a place)",
+        "answers": [
+          "wohnen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.machen",
+    "type": "word",
+    "level": "A1",
+    "rank": 50,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "machen",
+        "promptIsTarget": true,
+        "answers": [
+          "to do, to make",
+          "to do",
+          "to make",
+          "do",
+          "make"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to do, to make",
+        "answers": [
+          "machen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.lernen",
+    "type": "word",
+    "level": "A1",
+    "rank": 450,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lernen",
+        "promptIsTarget": true,
+        "answers": [
+          "to learn, to study",
+          "to learn",
+          "to study",
+          "learn",
+          "study"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to learn, to study",
+        "answers": [
+          "lernen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.arbeiten",
+    "type": "word",
+    "level": "A1",
+    "rank": 220,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "arbeiten",
+        "promptIsTarget": true,
+        "answers": [
+          "to work",
+          "work"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to work",
+        "answers": [
+          "arbeiten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.spielen",
+    "type": "word",
+    "level": "A1",
+    "rank": 210,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "spielen",
+        "promptIsTarget": true,
+        "answers": [
+          "to play",
+          "play"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to play",
+        "answers": [
+          "spielen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.sprechen",
+    "type": "word",
+    "level": "A1",
+    "rank": 160,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sprechen (er spricht)",
+        "promptIsTarget": true,
+        "answers": [
+          "to speak",
+          "speak",
+          "to talk",
+          "talk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to speak",
+        "answers": [
+          "sprechen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.lesen",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lesen (er liest)",
+        "promptIsTarget": true,
+        "answers": [
+          "to read",
+          "read"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to read",
+        "answers": [
+          "lesen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.fahren",
+    "type": "word",
+    "level": "A1",
+    "rank": 180,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "fahren (er fährt)",
+        "promptIsTarget": true,
+        "answers": [
+          "to go, to drive",
+          "to go",
+          "to drive",
+          "to travel",
+          "to ride",
+          "go",
+          "drive",
+          "to go (by vehicle), to drive",
+          "to go (by vehicle)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to go (by vehicle), to drive",
+        "answers": [
+          "fahren"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.gehen",
+    "type": "word",
+    "level": "A1",
+    "rank": 65,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gehen",
+        "promptIsTarget": true,
+        "answers": [
+          "to go, to walk",
+          "to go",
+          "to walk",
+          "go",
+          "walk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to go, to walk",
+        "answers": [
+          "gehen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.schreiben",
+    "type": "word",
+    "level": "A1",
+    "rank": 230,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "schreiben",
+        "promptIsTarget": true,
+        "answers": [
+          "to write",
+          "write"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to write",
+        "answers": [
+          "schreiben"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.arbeit",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Arbeit",
+        "promptIsTarget": true,
+        "answers": [
+          "work",
+          "job"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "work",
+        "answers": [
+          "die Arbeit, die Arbeiten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.schule",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Schule",
+        "promptIsTarget": true,
+        "answers": [
+          "school"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "school",
+        "answers": [
+          "die Schule, die Schulen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.musik",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Musik",
+        "promptIsTarget": true,
+        "answers": [
+          "music"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article.",
+        "prompt": "music",
+        "answers": [
+          "die Musik"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.sprache",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Sprache",
+        "promptIsTarget": true,
+        "answers": [
+          "language"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "language",
+        "answers": [
+          "die Sprache, die Sprachen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.deutsch",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Deutsch",
+        "promptIsTarget": true,
+        "answers": [
+          "German",
+          "German (the language)",
+          "the German language"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "German (the language)",
+        "answers": [
+          "Deutsch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.englisch",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Englisch",
+        "promptIsTarget": true,
+        "answers": [
+          "English",
+          "English (the language)",
+          "the English language"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "English (the language)",
+        "answers": [
+          "Englisch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.freund",
+    "type": "word",
+    "level": "A1",
+    "rank": 270,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Freund",
+        "promptIsTarget": true,
+        "answers": [
+          "friend (male)",
+          "friend",
+          "boyfriend"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "friend (male)",
+        "answers": [
+          "der Freund, die Freunde"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.freundin",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Freundin",
+        "promptIsTarget": true,
+        "answers": [
+          "friend (female)",
+          "friend",
+          "girlfriend"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "friend (female)",
+        "answers": [
+          "die Freundin, die Freundinnen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.kirche",
+    "type": "word",
+    "level": "A1",
+    "rank": 480,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Kirche",
+        "promptIsTarget": true,
+        "answers": [
+          "church"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "church",
+        "answers": [
+          "die Kirche, die Kirchen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.jetzt",
+    "type": "word",
+    "level": "A1",
+    "rank": 72,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jetzt",
+        "promptIsTarget": true,
+        "answers": [
+          "now"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "now",
+        "answers": [
+          "jetzt",
+          "Jetzt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.heute",
+    "type": "word",
+    "level": "A1",
+    "rank": 120,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "heute",
+        "promptIsTarget": true,
+        "answers": [
+          "today"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "today",
+        "answers": [
+          "heute",
+          "Heute"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.gern",
+    "type": "word",
+    "level": "A1",
+    "rank": 280,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gern",
+        "promptIsTarget": true,
+        "answers": [
+          "gladly",
+          "with pleasure",
+          "like to",
+          "to like to",
+          "to like doing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "gladly. With a verb it means to like doing something",
+        "answers": [
+          "gern",
+          "gerne",
+          "Gern",
+          "Gerne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.viel",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "viel",
+        "promptIsTarget": true,
+        "answers": [
+          "much, a lot",
+          "much",
+          "a lot",
+          "a lot of",
+          "lots"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "much, a lot",
+        "answers": [
+          "viel",
+          "Viel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.ein-bisschen",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 800,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ein bisschen",
+        "promptIsTarget": true,
+        "answers": [
+          "a little, a bit",
+          "a little",
+          "a bit",
+          "a little bit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "a little, a bit",
+        "answers": [
+          "ein bisschen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.sehr",
+    "type": "word",
+    "level": "A1",
+    "rank": 55,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sehr",
+        "promptIsTarget": true,
+        "answers": [
+          "very",
+          "very much"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "very",
+        "answers": [
+          "sehr",
+          "Sehr"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.in",
+    "type": "word",
+    "level": "A1",
+    "rank": 4,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "in",
+        "promptIsTarget": true,
+        "answers": [
+          "in"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "in",
+        "answers": [
+          "in",
+          "In"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.nach",
+    "type": "word",
+    "level": "A1",
+    "rank": 35,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nach",
+        "promptIsTarget": true,
+        "answers": [
+          "to",
+          "to (a city or country)",
+          "to (a city)",
+          "toward"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to (a city or country)",
+        "answers": [
+          "nach",
+          "Nach"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.zu-fuss",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 2500,
+    "section": "present-tense",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zu Fuß",
+        "promptIsTarget": true,
+        "answers": [
+          "on foot",
+          "by foot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "on foot",
+        "answers": [
+          "zu Fuß"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.sein-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 3,
+    "section": "present-tense",
+    "requires": [
+      "de.verb.sein"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the forms of sein.",
+        "prompt": "I am, you are (to a friend), he is, we are, you are (to friends), they are",
+        "answers": [
+          "ich bin, du bist, er ist, wir sind, ihr seid, sie sind"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.present-endings",
+    "type": "construction",
+    "level": "A1",
+    "rank": 9,
+    "section": "present-tense",
+    "requires": [
+      "de.verb.wohnen"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the forms of wohnen.",
+        "prompt": "I live, you live (to a friend), she lives, we live, you live (to friends), they live",
+        "answers": [
+          "ich wohne, du wohnst, sie wohnt, wir wohnen, ihr wohnt, sie wohnen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.stem-in-t",
+    "type": "construction",
+    "level": "A1",
+    "rank": 40,
+    "section": "present-tense",
+    "requires": [
+      "de.verb.arbeiten",
+      "de.word.viel"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "You work a lot. (to a friend)",
+        "answers": [
+          "Du arbeitest viel."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.haben-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 10,
+    "section": "present-tense",
+    "requires": [
+      "de.verb.haben"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "You have two brothers, and she has two sisters. (to a friend)",
+        "answers": [
+          "Du hast zwei Brüder, und sie hat zwei Schwestern.",
+          "Du hast zwei Brüder und sie hat zwei Schwestern."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.vowel-change",
+    "type": "construction",
+    "level": "A1",
+    "rank": 45,
+    "section": "present-tense",
+    "requires": [
+      "de.verb.sprechen",
+      "de.verb.lesen",
+      "de.verb.fahren"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the forms.",
+        "prompt": "I speak, you speak (to a friend), he speaks. I read, you read, he reads. I go, you go, he goes (by train).",
+        "answers": [
+          "ich spreche, du sprichst, er spricht. ich lese, du liest, er liest. ich fahre, du fährst, er fährt.",
+          "Ich spreche, du sprichst, er spricht. Ich lese, du liest, er liest. Ich fahre, du fährst, er fährt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.wer",
+    "type": "word",
+    "level": "A1",
+    "rank": 95,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wer",
+        "promptIsTarget": true,
+        "answers": [
+          "who"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "who",
+        "answers": [
+          "wer",
+          "Wer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.was",
+    "type": "word",
+    "level": "A1",
+    "rank": 38,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "was",
+        "promptIsTarget": true,
+        "answers": [
+          "what"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "what",
+        "answers": [
+          "was",
+          "Was"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.wo",
+    "type": "word",
+    "level": "A1",
+    "rank": 108,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wo",
+        "promptIsTarget": true,
+        "answers": [
+          "where"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "where",
+        "answers": [
+          "wo",
+          "Wo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.wohin",
+    "type": "word",
+    "level": "A1",
+    "rank": 1700,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wohin",
+        "promptIsTarget": true,
+        "answers": [
+          "where to",
+          "where",
+          "to where",
+          "whither"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "where to",
+        "answers": [
+          "wohin",
+          "Wohin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.wann",
+    "type": "word",
+    "level": "A1",
+    "rank": 320,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wann",
+        "promptIsTarget": true,
+        "answers": [
+          "when"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "when",
+        "answers": [
+          "wann",
+          "Wann"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.wie",
+    "type": "word",
+    "level": "A1",
+    "rank": 28,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wie",
+        "promptIsTarget": true,
+        "answers": [
+          "how"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "how",
+        "answers": [
+          "wie",
+          "Wie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.warum",
+    "type": "word",
+    "level": "A1",
+    "rank": 310,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "warum",
+        "promptIsTarget": true,
+        "answers": [
+          "why"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "why",
+        "answers": [
+          "warum",
+          "Warum"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.wie-viel",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wie viel",
+        "promptIsTarget": true,
+        "answers": [
+          "how much",
+          "how many"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "how much",
+        "answers": [
+          "wie viel",
+          "Wie viel",
+          "wieviel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.doch",
+    "type": "word",
+    "level": "A1",
+    "rank": 80,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "doch",
+        "promptIsTarget": true,
+        "answers": [
+          "yes",
+          "yes, I am",
+          "yes, I do",
+          "on the contrary",
+          "yes (contradicting a negative)",
+          "yes, in answer to a question with nicht or kein"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "yes, in answer to a question with nicht or kein",
+        "answers": [
+          "doch",
+          "Doch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.strasse",
+    "type": "word",
+    "level": "A1",
+    "rank": 390,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Straße",
+        "promptIsTarget": true,
+        "answers": [
+          "street",
+          "road"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "street",
+        "answers": [
+          "die Straße, die Straßen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.bahnhof",
+    "type": "word",
+    "level": "A1",
+    "rank": 1900,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Bahnhof",
+        "promptIsTarget": true,
+        "answers": [
+          "station",
+          "train station",
+          "railway station",
+          "railroad station"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "station",
+        "answers": [
+          "der Bahnhof, die Bahnhöfe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.cafe",
+    "type": "word",
+    "level": "A1",
+    "rank": 3600,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Café",
+        "promptIsTarget": true,
+        "answers": [
+          "café",
+          "cafe",
+          "coffee shop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "café",
+        "answers": [
+          "das Café, die Cafés"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.kino",
+    "type": "word",
+    "level": "A1",
+    "rank": 2400,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Kino",
+        "promptIsTarget": true,
+        "answers": [
+          "movie theater",
+          "cinema",
+          "movies",
+          "the movies"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "movie theater",
+        "answers": [
+          "das Kino, die Kinos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.museum",
+    "type": "word",
+    "level": "A1",
+    "rank": 1800,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "das Museum",
+        "promptIsTarget": true,
+        "answers": [
+          "museum"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "museum",
+        "answers": [
+          "das Museum, die Museen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.park",
+    "type": "word",
+    "level": "A1",
+    "rank": 2900,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Park",
+        "promptIsTarget": true,
+        "answers": [
+          "park"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "park",
+        "answers": [
+          "der Park, die Parks"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.film",
+    "type": "word",
+    "level": "A1",
+    "rank": 430,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Film",
+        "promptIsTarget": true,
+        "answers": [
+          "film",
+          "movie"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "film",
+        "answers": [
+          "der Film, die Filme"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.zeit",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Zeit",
+        "promptIsTarget": true,
+        "answers": [
+          "time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "time",
+        "answers": [
+          "die Zeit, die Zeiten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.abend",
+    "type": "word",
+    "level": "A1",
+    "rank": 440,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "der Abend",
+        "promptIsTarget": true,
+        "answers": [
+          "evening"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "evening",
+        "answers": [
+          "der Abend, die Abende"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.noun.sendung",
+    "type": "word",
+    "level": "A1",
+    "rank": 2700,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "die Sendung",
+        "promptIsTarget": true,
+        "answers": [
+          "program",
+          "broadcast",
+          "show",
+          "programme",
+          "TV program"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German, with its article and its plural.",
+        "prompt": "program",
+        "answers": [
+          "die Sendung, die Sendungen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.kein",
+    "type": "word",
+    "level": "A1",
+    "rank": 46,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kein",
+        "promptIsTarget": true,
+        "answers": [
+          "no, not a, not any",
+          "no",
+          "not a",
+          "not any",
+          "none"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "no, not a, not any",
+        "answers": [
+          "kein",
+          "keine",
+          "Kein",
+          "Keine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.morgen",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "morgen",
+        "promptIsTarget": true,
+        "answers": [
+          "tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "tomorrow",
+        "answers": [
+          "morgen",
+          "Morgen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.um-acht-uhr",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "um acht Uhr",
+        "promptIsTarget": true,
+        "answers": [
+          "at eight o’clock",
+          "at eight o'clock",
+          "at eight",
+          "at 8",
+          "at 8 o'clock",
+          "at 8 o’clock"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "at eight o’clock",
+        "answers": [
+          "um acht Uhr",
+          "um acht",
+          "Um acht Uhr"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.chunk.ins-kino",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 2400,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ins Kino",
+        "promptIsTarget": true,
+        "answers": [
+          "to the movies",
+          "to the cinema",
+          "to the movie theater"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to the movies",
+        "answers": [
+          "ins Kino"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.beginnen",
+    "type": "word",
+    "level": "A1",
+    "rank": 240,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "beginnen",
+        "promptIsTarget": true,
+        "answers": [
+          "to begin",
+          "to start",
+          "begin",
+          "start"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to begin",
+        "answers": [
+          "beginnen",
+          "anfangen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.fragen",
+    "type": "word",
+    "level": "A1",
+    "rank": 190,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "fragen",
+        "promptIsTarget": true,
+        "answers": [
+          "to ask",
+          "ask"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to ask",
+        "answers": [
+          "fragen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.antworten",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "antworten",
+        "promptIsTarget": true,
+        "answers": [
+          "to answer",
+          "to reply",
+          "answer",
+          "reply"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to answer",
+        "answers": [
+          "antworten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.verb.sehen",
+    "type": "word",
+    "level": "A1",
+    "rank": 80,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sehen (er sieht)",
+        "promptIsTarget": true,
+        "answers": [
+          "to see, to watch",
+          "to see",
+          "to watch",
+          "see",
+          "watch",
+          "to look"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "to see, to watch",
+        "answers": [
+          "sehen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.word.oder",
+    "type": "word",
+    "level": "A1",
+    "rank": 30,
+    "section": "word-order-and-questions",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oder",
+        "promptIsTarget": true,
+        "answers": [
+          "or"
+        ]
+      },
+      "production": {
+        "instruction": "Give the German.",
+        "prompt": "or",
+        "answers": [
+          "oder",
+          "Oder"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.verb-second",
+    "type": "construction",
+    "level": "A1",
+    "rank": 16,
+    "section": "word-order-and-questions",
+    "requires": [
+      "de.word.heute",
+      "de.verb.lernen"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "Today I am learning German. (Begin with the word for today.)",
+        "answers": [
+          "Heute lerne ich Deutsch."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.yes-no-question",
+    "type": "construction",
+    "level": "A1",
+    "rank": 18,
+    "section": "word-order-and-questions",
+    "requires": [
+      "de.verb.wohnen"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "Do you live in Berlin? (to a friend)",
+        "answers": [
+          "Wohnst du in Berlin?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.question-word",
+    "type": "construction",
+    "level": "A1",
+    "rank": 20,
+    "section": "word-order-and-questions",
+    "requires": [
+      "de.word.wann",
+      "de.noun.film",
+      "de.verb.beginnen"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "When does the film begin?",
+        "answers": [
+          "Wann beginnt der Film?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.kein",
+    "type": "construction",
+    "level": "A1",
+    "rank": 22,
+    "section": "word-order-and-questions",
+    "requires": [
+      "de.word.kein",
+      "de.noun.bahnhof",
+      "de.noun.zeit"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "That is not a station. I have no time.",
+        "answers": [
+          "Das ist kein Bahnhof. Ich habe keine Zeit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "de.rule.nicht-position",
+    "type": "construction",
+    "level": "A1",
+    "rank": 24,
+    "section": "word-order-and-questions",
+    "requires": [
+      "de.word.nicht",
+      "de.noun.park"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into German.",
+        "prompt": "I am not coming today. The park is not big.",
+        "answers": [
+          "Ich komme heute nicht. Der Park ist nicht groß."
+        ]
+      }
+    }
   }
 ]

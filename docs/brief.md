@@ -25,7 +25,7 @@ The content teaches the culture along with the language. Most of it is tradition
 
 - Items (sounds, script units, words, chunks, constructions) in a prerequisite graph, each tracked for recognition, cued production, and spontaneous production.
 - Spaced review with FSRS. Parameters fitted to the learner carry across languages.
-- A course is divided into the five levels A1 to C1, each level into units of about five sections closed by a review test, and each unit into sections. The introduction to sounds and spelling is the first unit of A1. A unit takes about a month at 60 minutes a day.
+- A course is divided into the five levels A1 to C1, each level into as many units as the language needs, each of about five sections closed by a review test, and each unit into sections. The introduction to sounds and spelling is the first unit of A1. A unit takes about a month at 60 minutes a day.
 - A section has eight parts, each on its own screen: header art, grammar, new items, reading, listening, speaking, debrief, test. On screen the learner sees textbook names for these: Plate, Grammar, Vocabulary, Reading, Listening, Conversation, Feedback, Test.
 - Hard grammar from the start: rules stated outright with full paradigm tables. Open-ended exercises and tests, graded by a language model against a rubric. Pass mark 85%.
 - Readings below intermediate: graded text for volume, plus short authentic canonical passages to gloss and learn by heart. Authentic text is the default from intermediate on.
@@ -76,10 +76,11 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 
 ## Where the build stands
 
-- Phases 1 to 5 are done.
-- Phase 6 is under way, and it now covers Reggie's own two units. Spanish has one approved section at B2 and one at C1, and the other four sections of B2, Unit 1, are drafts. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are marked as drafts until Reggie approves them. German has one approved section at A1, and the three sections of A1, Unit 1 (the sounds), are drafts. Spanish B2, Unit 1, and German A1, Unit 1, each close with a review test, also a draft.
-- The order of work from here: Reggie's own courses first (the rest of Spanish B2, Unit 1, and the first unit of German A1), then the polish of the interface, then the release, then Russian, and then French.
-- The first unit at each of the other levels of Spanish and German is outlined in `docs/outlines/`, for Reggie to approve. These eight units are written in phase 8.
+- Phases 1 to 6 are done. Reggie approved Spanish B2, Unit 1, and German A1, Unit 1, with their review tests, on December 21, 2026, and has clicked through them. Their artwork is approved.
+- German A1, Unit 2, is written and approved: "The Gender of Nouns" brought up to the model, "The Present Tense", "Word Order and Questions", and the review test.
+- Spanish has one more approved section, which stands at C1 and moves to A2. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are drafts.
+- The order of work from here: course content and the details of its sequence, then the release once Apple has approved the developer account, then Russian, and then French. The polish of the interface has mostly stopped, because the interface is good enough.
+- The first unit at each of the other levels of Spanish and German is outlined in `docs/outlines/`, and every unit of both courses is listed in `docs/outlines/sequence.md`. These eight units are written in phase 8.
 
 ## Not settled
 
@@ -95,7 +96,7 @@ Each phase ends with something Reggie can open. He approves before the next begi
 3. Services. The four service interfaces, key entry, spend meter, cached audio, grading. Done when model grades agree with hand grades on at least 45 of 50 answers per language and the voices pass by ear.
 4. Conversation. Push-to-talk, character, debrief, errors marked on finished parts. Done when a 10-minute Spanish conversation yields a debrief Reggie judges accurate, at the estimated cost.
 5. Placement. The placement test for Spanish and German, with its feedback, the two other ways in, and the learner's place, which any written section can be made with "Move my place here". Done when Reggie has taken both tests and agrees with where each one puts him, and has moved his place back and forth with nothing lost.
-6. Reggie's own units. Spanish B2, Unit 1, and German A1, Unit 1, each complete with its review test. Done when Reggie has approved every section of both units and has finished a section in each.
+6. Reggie's own units. Spanish B2, Unit 1, and German A1, Unit 1, each complete with its review test. Done when Reggie has approved every section of both units and has clicked through them.
 7. Release. A signed Mac app, the relay, the download page, and the school's Self Service, as described under "Release". Then Windows, a guide to writing language packs, the first Russian sections, and placement tests for the languages that lack one.
-8. The whole courses. First a start at every level: the first unit at each of the other four levels of Spanish and of German, from the outlines Reggie has approved, so that a learner placed anywhere can begin at once. Then the remaining units, a level at a time, beginning with the levels at which people are studying.
+8. The whole courses. First a start at every level: the first unit at each of the other four levels of Spanish and of German, from their outlines, so that a learner placed anywhere can begin at once. Then the remaining units, a level at a time, beginning with the levels at which people are studying.
 9. Any language. From the language menu and the first run, a learner can ask for a language that is not offered. Claude writes the course with the learner's own key, on the model of the finished ones, and the app marks it as experimental.

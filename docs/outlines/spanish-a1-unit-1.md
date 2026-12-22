@@ -1,6 +1,6 @@
 # Spanish, Level A1, Unit 1: Sounds and Spelling
 
-A draft outline for Reggie to approve. Nothing in it has been written yet.
+A draft outline. Nothing in it has been written yet.
 
 ## Where the unit stands
 
@@ -50,9 +50,3 @@ A dictation of ten simple sentences, passed at 90%, and reading ten sentences al
 - Sections 1 and 2 each have something from the twenty-first century or near it: the text message, and the keyboards of 1991.
 - The long-tail piece is the story of the letter *ñ*.
 - Everything is explained in English, as at every A1.
-
-## Questions for Reggie
-
-1. **The sounds of *c* and *z*.** Most of the Spanish-speaking world says *c* and *z* like *s*. Most of Spain does not. I recommend that the recordings follow the accent the learner chose, and that Section 2 explain the other pronunciation in a few lines so that it is recognized.
-2. **Length.** Spanish spelling is more regular than German spelling, and a learner may finish this unit in less than the 20 hours the course allows. I recommend keeping three sections of the usual size anyway, because the 75 words and the three conversations are needed before Unit 2.
-3. **What follows.** The Spanish course has no A1 units after this one in `packs/es/pack.json`. I recommend outlining the whole of A1 by title before this unit is written, as German A1 is, so that Unit 1 teaches the words Unit 2 will need.

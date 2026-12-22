@@ -342,8 +342,10 @@ describe('answers in a section', () => {
 
     const door = test.find((p) => p.prompt === 'The door is open.')!;
     const walls = test.find((p) => p.prompt.startsWith('Die Wände'))!;
-    const result = await submit(s, { ...rightAnswers(), [door.place]: '', [walls.place]: '' });
-    expect(result.test!.score).toBeCloseTo(7 / 9);
+    const mirror = test.find((p) => p.prompt === 'The mirror is not small.')!;
+    const clock = test.find((p) => p.prompt.startsWith('Die Uhr'))!;
+    const result = await submit(s, { ...rightAnswers(), [door.place]: '', [walls.place]: '', [mirror.place]: '', [clock.place]: '' });
+    expect(result.test!.score).toBeCloseTo(17 / 21);
     expect(result.test!.passed).toBe(false);
 
     const state = (rows: typeof before, item: string) => rows.find((r) => r.item_id === item && r.skill === 'production')!;
@@ -378,7 +380,7 @@ describe('answers in a section', () => {
     const s = setUp(net.fetcher);
     const door = test.find((p) => p.prompt === 'The door is open.')!;
     const result = await submit(s, { ...rightAnswers(), [door.place]: 'Der Tür ist offen.' });
-    expect(result.test!.score).toBeCloseTo(8.5 / 9);
+    expect(result.test!.score).toBeCloseTo(20.5 / 21);
     const attempt = result.attempts.find((a) => a.place === door.place)!;
     expect(attempt.errors[0]!.kind).toBe('grammar');
     const disputed = s.assessor.dispute(s.id, 'de', section.id, attempt.id);

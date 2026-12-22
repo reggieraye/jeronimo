@@ -1,6 +1,6 @@
 # German, Level B1, Unit 1: Wishes, Advice, and Unreal Conditions
 
-A draft outline for Reggie to approve. Nothing in it has been written yet.
+A draft outline. Nothing in it has been written yet.
 
 ## Where the unit stands
 
@@ -73,9 +73,3 @@ Translation both ways, sentences to change from real to unreal, a dictation, a p
 - Four of the five sections have something from the twenty-first century: the email, the forum, the offer of 2019, and the saying.
 - Two pieces are long-tail, and both concern Bielefeld.
 - The unit reaches from 1778 to 2019, and has one piece from the Nazi years, told as history.
-
-## Questions for Reggie
-
-1. **The level of this grammar.** In Spanish the unreal condition is taught at B2. In German it is taught at B1, because the forms are few and polite speech needs them from the start. The two courses differ here on purpose.
-2. **Rilke's letters.** They were published in 1929, three years after his death. I will confirm their public-domain status in the United States before a passage is copied.
-3. **Georg Elser.** The reading is about an attempt to kill Hitler. I recommend it because it is a famous "what if" of German history, and the grammar of the section is the grammar of that question. It is told plainly and takes four sentences to state.

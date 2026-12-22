@@ -1,6 +1,6 @@
 # German, Level A2, Unit 1: Telling a Story
 
-A draft outline for Reggie to approve. Nothing in it has been written yet.
+A draft outline. Nothing in it has been written yet.
 
 ## Where the unit stands
 
@@ -70,9 +70,3 @@ A story to complete in the simple past, translation both ways, a dictation, and 
 - The long-tail piece is the questioning about the Captain of Köpenick.
 - Three sections rest on the Grimms' tales, which the course gives as the graded and authentic reading for this level.
 - Short instructions that are repeated often are in German, as at every A2. Everything else is explained in English.
-
-## Questions for Reggie
-
-1. **What A1 teaches.** This outline assumes the A1 listed in `packs/de/pack.json`. That list puts adjective endings in A1, Unit 5, which is early. The superlative before a noun in Section 5 needs them. I recommend keeping a first treatment in A1 and returning to them in A2, Unit 2.
-2. **Two tenses for the past.** The conversation in Section 2 asks for a fairy tale, because that is the one kind of speech in which the simple past is natural. Elsewhere the partner speaks in the perfect, as Germans do.
-3. **The share of the twenty-first century.** This unit has less of it than the others, because fairy tales carry the simple past. I recommend making it up in A2, Unit 2.

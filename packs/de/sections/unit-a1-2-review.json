@@ -1,0 +1,339 @@
+{
+  "id": "unit-a1-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: nouns and verbs",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write each noun with its article and its plural.",
+              "prompts": [
+                {
+                  "prompt": "room",
+                  "answers": [
+                    "das Zimmer, die Zimmer"
+                  ],
+                  "items": [
+                    "de.noun.zimmer"
+                  ]
+                },
+                {
+                  "prompt": "apartment",
+                  "answers": [
+                    "die Wohnung, die Wohnungen"
+                  ],
+                  "items": [
+                    "de.noun.wohnung"
+                  ]
+                },
+                {
+                  "prompt": "mirror",
+                  "answers": [
+                    "der Spiegel, die Spiegel"
+                  ],
+                  "items": [
+                    "de.noun.spiegel"
+                  ]
+                },
+                {
+                  "prompt": "language",
+                  "answers": [
+                    "die Sprache, die Sprachen"
+                  ],
+                  "items": [
+                    "de.noun.sprache"
+                  ]
+                },
+                {
+                  "prompt": "station",
+                  "answers": [
+                    "der Bahnhof, die Bahnhöfe"
+                  ],
+                  "items": [
+                    "de.noun.bahnhof"
+                  ]
+                },
+                {
+                  "prompt": "movie theater",
+                  "answers": [
+                    "das Kino, die Kinos"
+                  ],
+                  "items": [
+                    "de.noun.kino"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the verb in the right form.",
+              "prompts": [
+                {
+                  "prompt": "du (sein)",
+                  "answers": [
+                    "bist",
+                    "du bist"
+                  ],
+                  "items": [
+                    "de.rule.sein-present"
+                  ]
+                },
+                {
+                  "prompt": "wir (haben)",
+                  "answers": [
+                    "haben",
+                    "wir haben"
+                  ],
+                  "items": [
+                    "de.rule.haben-present"
+                  ]
+                },
+                {
+                  "prompt": "er (sprechen)",
+                  "answers": [
+                    "spricht",
+                    "er spricht"
+                  ],
+                  "items": [
+                    "de.rule.vowel-change"
+                  ]
+                },
+                {
+                  "prompt": "ihr (arbeiten)",
+                  "answers": [
+                    "arbeitet",
+                    "ihr arbeitet"
+                  ],
+                  "items": [
+                    "de.rule.stem-in-t"
+                  ]
+                },
+                {
+                  "prompt": "du (sehen)",
+                  "answers": [
+                    "siehst",
+                    "du siehst"
+                  ],
+                  "items": [
+                    "de.verb.sehen"
+                  ]
+                },
+                {
+                  "prompt": "Anna (fahren)",
+                  "answers": [
+                    "fährt",
+                    "Anna fährt"
+                  ],
+                  "items": [
+                    "de.rule.vowel-change"
+                  ]
+                }
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into German.",
+              "prompts": [
+                {
+                  "prompt": "The apartment is small, but it is very beautiful.",
+                  "answers": [
+                    "Die Wohnung ist klein, aber sie ist sehr schön.",
+                    "Die Wohnung ist klein, aber sehr schön."
+                  ],
+                  "items": [
+                    "de.noun.wohnung",
+                    "de.rule.pronoun-er-sie-es",
+                    "de.word.sehr"
+                  ]
+                },
+                {
+                  "prompt": "My sister lives in Vienna and works a lot.",
+                  "answers": [
+                    "Meine Schwester wohnt in Wien und arbeitet viel.",
+                    "Meine Schwester wohnt in Wien und sie arbeitet viel.",
+                    "Meine Schwester wohnt in Wien, und sie arbeitet viel."
+                  ],
+                  "items": [
+                    "de.verb.wohnen",
+                    "de.verb.arbeiten",
+                    "de.word.viel"
+                  ]
+                },
+                {
+                  "prompt": "Do you speak English? Yes, a little.",
+                  "answers": [
+                    "Sprichst du Englisch? Ja, ein bisschen.",
+                    "Sprechen Sie Englisch? Ja, ein bisschen.",
+                    "Sprecht ihr Englisch? Ja, ein bisschen."
+                  ],
+                  "items": [
+                    "de.verb.sprechen",
+                    "de.word.englisch",
+                    "de.chunk.ein-bisschen",
+                    "de.rule.yes-no-question"
+                  ]
+                },
+                {
+                  "prompt": "On Saturday we are going to the movies.",
+                  "answers": [
+                    "Am Samstag gehen wir ins Kino.",
+                    "Wir gehen am Samstag ins Kino."
+                  ],
+                  "items": [
+                    "de.rule.verb-second",
+                    "de.chunk.ins-kino"
+                  ]
+                },
+                {
+                  "prompt": "When does the film begin? At eight o’clock.",
+                  "answers": [
+                    "Wann beginnt der Film? Um acht Uhr.",
+                    "Wann beginnt der Film? Um acht."
+                  ],
+                  "items": [
+                    "de.word.wann",
+                    "de.verb.beginnen",
+                    "de.chunk.um-acht-uhr"
+                  ]
+                },
+                {
+                  "prompt": "That is not a school. That is a church.",
+                  "answers": [
+                    "Das ist keine Schule. Das ist eine Kirche."
+                  ],
+                  "items": [
+                    "de.rule.kein",
+                    "de.noun.schule",
+                    "de.noun.kirche"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Was ist das? Das ist ein Regal.",
+                  "target": true,
+                  "answers": [
+                    "What is that? That is a shelf.",
+                    "What's that? That's a shelf.",
+                    "What is that? It is a shelf.",
+                    "What is that? That's a shelf.",
+                    "What is that? That is a bookcase.",
+                    "What's that? It's a shelf."
+                  ],
+                  "items": [
+                    "de.chunk.was-ist-das",
+                    "de.noun.regal"
+                  ]
+                },
+                {
+                  "prompt": "Mein Freund liest gern.",
+                  "target": true,
+                  "answers": [
+                    "My friend likes to read.",
+                    "My friend likes reading.",
+                    "My boyfriend likes to read.",
+                    "My friend enjoys reading.",
+                    "My boyfriend likes reading."
+                  ],
+                  "items": [
+                    "de.noun.freund",
+                    "de.verb.lesen",
+                    "de.word.gern"
+                  ]
+                },
+                {
+                  "prompt": "Warum hast du heute keine Zeit?",
+                  "target": true,
+                  "answers": [
+                    "Why do you have no time today?",
+                    "Why don't you have time today?",
+                    "Why do you not have time today?",
+                    "Why don't you have any time today?",
+                    "Why have you no time today?",
+                    "Why don’t you have time today?"
+                  ],
+                  "items": [
+                    "de.word.warum",
+                    "de.rule.kein",
+                    "de.noun.zeit"
+                  ]
+                },
+                {
+                  "prompt": "Wohin fährst du morgen?",
+                  "target": true,
+                  "answers": [
+                    "Where are you going tomorrow?",
+                    "Where are you traveling tomorrow?",
+                    "Where are you driving tomorrow?",
+                    "Where are you going to tomorrow?",
+                    "Where are you headed tomorrow?",
+                    "Where do you go tomorrow?"
+                  ],
+                  "items": [
+                    "de.word.wohin",
+                    "de.verb.fahren",
+                    "de.word.morgen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Das Zimmer ist klein, aber schön.",
+                "Die Stühle sind neu.",
+                "Ich wohne jetzt in Leipzig.",
+                "Sprichst du ein bisschen Deutsch?",
+                "Am Abend gehen wir ins Kino.",
+                "Heute habe ich keine Zeit."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write six sentences about where you live. Describe one room, say who lives there with you, and say what you are doing this week.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ],
+              "long": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

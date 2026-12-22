@@ -1,6 +1,6 @@
 # German, Level B2, Unit 1: The Passive and Reported Speech
 
-A draft outline for Reggie to approve. Nothing in it has been written yet.
+A draft outline. Nothing in it has been written yet.
 
 ## Where the unit stands
 
@@ -72,9 +72,3 @@ Sentences to turn from active to passive and from direct speech to reported spee
 - Four of the five sections have something from the twenty-first century: the airport, the bottle deposit, the tests of Hauser's DNA, and the law of 2013.
 - Two pieces are long-tail: the note on the door, and Kaspar Hauser.
 - The authentic passages run from 1810 to 1915 and take in Heine, Kafka, Kleist, and Thomas Mann.
-
-## Questions for Reggie
-
-1. **Where the passive begins.** Many courses teach the passive with *werden* at B1. I recommend a first meeting in B1 and the full treatment here, where the learner reads enough formal German to need it.
-2. **Speech and writing.** *Konjunktiv I* and the participle phrase are written forms. The conversations in Sections 3 and 5 therefore ask the learner to say the same thing in spoken German, and the written forms carry the new grammar.
-3. **The Hitler diaries.** The reading is about a forgery and the newspaper that believed it. It says nothing about the content. I recommend it because it is the best-known press scandal in postwar Germany, and every sentence about it reports what someone claimed.

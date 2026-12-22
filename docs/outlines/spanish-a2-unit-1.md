@@ -1,6 +1,6 @@
 # Spanish, Level A2, Unit 1: Telling What Happened
 
-A draft outline for Reggie to approve. Section 1 is written as a draft. Section 5 exists elsewhere in the course, as explained in the questions at the end.
+A draft outline. Section 1 is written as a draft. Section 5 is written and approved. It stands in C1 for now, and moves here when this unit is written.
 
 ## Where the unit stands
 
@@ -55,7 +55,7 @@ This section is written. Its pieces are listed so that the others do not repeat 
 
 ### 5. Direct and Indirect Object Pronouns
 
-This section is written and approved, and now stands in C1. Its pieces are listed here.
+This section is written and approved, and now stands in C1. It has about 12 words, and is brought up to 24 to 30 when it moves. Its pieces are listed here.
 
 - **Graded reading:** "El paraguas", an invented story of an umbrella that is lent and lent again.
 - **To learn by heart:** the first sentence of *Don Quijote* (1605).
@@ -73,9 +73,3 @@ A story to complete in the right tenses, translation both ways, a dictation, and
 - The long-tail piece is the object in the sky over Mexico City.
 - Four pieces concern Latin America, and two concern Spain.
 - Short instructions that are repeated often are in Spanish, as at every A2. Everything else is explained in English.
-
-## Questions for Reggie
-
-1. **The list of sections.** The unit in `packs/es/pack.json` lists "Past Participles and the Present Perfect", "Time Expressions", "Object Pronouns in the Past", and "Comparisons" after Section 1. I recommend the list above. Section 1 teaches only six irregular verbs, and the others need a section of their own. "Comparisons" has nothing to do with the past, and belongs in a later unit of A2.
-2. **The section on object pronouns.** "Direct and Indirect Object Pronouns" is listed as the first section of C1. Its grammar is taught at A2 in every course I know. I recommend moving it here as Section 5, and bringing it up to the model, since it has about 12 words where an A2 section has 24 to 30.
-3. **The first section.** It teaches two tenses in one section, which is a great deal for the first week of A2. I recommend keeping it, because the choice between the tenses is easier to learn when both are met together, and Section 2 takes the weight of the irregular verbs.

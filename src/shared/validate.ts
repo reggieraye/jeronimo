@@ -141,6 +141,11 @@ export function validatePack(pack: LoadedPack): string[] {
       if (!part.title) problems.push(`${at}, ${part.kind}: title is missing`);
       if (!part.pages?.length) problems.push(`${at}, ${part.kind}: needs at least one page`);
       for (const page of part.pages ?? []) {
+        // The ear is asked to tell two sounds apart only after it has heard them in words.
+        const kinds = (page.blocks ?? []).map((b) => b.type);
+        if (kinds.includes('sounds') && !kinds.slice(0, kinds.indexOf('sounds')).includes('say')) {
+          problems.push(`${at}, ${part.kind}: words to hear and say must come before the pairs to tell apart`);
+        }
         if (!page.blocks?.length) problems.push(`${at}, ${part.kind}: every page needs at least one block`);
         for (const block of page.blocks ?? []) {
           if (block.type === 'art' && !artIds.has(block.art)) {

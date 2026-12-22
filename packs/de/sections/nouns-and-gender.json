@@ -26,7 +26,9 @@
               "type": "rule",
               "heading": "The three genders",
               "body": [
-                "Every German noun is masculine, feminine, or neuter. The gender can seldom be guessed from the meaning. Learn each noun together with its article and its plural."
+                "Every German noun is masculine, feminine, or neuter, and the article shows which: *der*, *die*, or *das*. The gender can seldom be guessed from the meaning. *Der Tisch* (the table) is masculine, *die Lampe* (the lamp) is feminine, and *das Buch* (the book) is neuter.",
+                "Learn each noun together with its article and its plural, as one thing. The vocabulary of this course always gives all three.",
+                "A few endings help. Nouns that end in *‑e* are mostly feminine: *die Lampe*, *die Woche* (the week). Nouns in *‑ung* are always feminine: *die Wohnung* (the apartment). Nouns in *‑chen* are always neuter, whatever they mean: *das Brötchen* (the roll), *das Mädchen* (the girl). The days of the week are masculine: *der Montag*."
               ],
               "table": {
                 "columns": [
@@ -108,8 +110,46 @@
               "type": "rule",
               "heading": "The nominative case",
               "body": [
-                "German shows the role of a noun in the sentence by the form of its article. The nominative is the form given in the dictionary. It is used for the subject of a sentence and for a noun that follows the verb *sein*, _to be_."
+                "German shows the role of a noun in the sentence by the form of its article. The nominative is the form given in the dictionary. It is used for the subject of a sentence and for a noun that follows the verb *sein*, _to be_.",
+                "A noun is replaced by *er*, *sie*, or *es* according to its gender, and by *sie* in the plural. A table is therefore *er*, and a lamp is *sie*. English says _it_ for both."
               ],
+              "table": {
+                "columns": [
+                  "",
+                  "Noun",
+                  "Pronoun"
+                ],
+                "rows": [
+                  {
+                    "label": "Masculine",
+                    "cells": [
+                      "*der* Tisch",
+                      "*er*"
+                    ]
+                  },
+                  {
+                    "label": "Feminine",
+                    "cells": [
+                      "*die* Lampe",
+                      "*sie*"
+                    ]
+                  },
+                  {
+                    "label": "Neuter",
+                    "cells": [
+                      "*das* Buch",
+                      "*es*"
+                    ]
+                  },
+                  {
+                    "label": "Several",
+                    "cells": [
+                      "*die* Bücher",
+                      "*sie*"
+                    ]
+                  }
+                ]
+              },
               "examples": [
                 {
                   "target": "*Der* Tisch ist alt.",
@@ -122,6 +162,14 @@
                 {
                   "target": "*Die* Bücher sind neu.",
                   "gloss": "The books are new."
+                },
+                {
+                  "target": "Wo ist der Schrank? *Er* ist hier.",
+                  "gloss": "Where is the cupboard? It is here."
+                },
+                {
+                  "target": "Die Lampe ist neu. *Sie* ist schön.",
+                  "gloss": "The lamp is new. It is beautiful."
                 }
               ]
             },
@@ -129,7 +177,8 @@
               "type": "rule",
               "heading": "The plural of nouns",
               "body": [
-                "German nouns form the plural in several ways, and the plural must be learned with each noun. All plural nouns take the article *die*."
+                "German nouns form the plural in several ways, and the plural must be learned with each noun. All plural nouns take the article *die*.",
+                "Only *a*, *o*, and *u* can change in the plural. They become *ä*, *ö*, and *ü*, and *au* becomes *äu*: *das Haus*, *die Häuser*."
               ],
               "table": {
                 "columns": [
@@ -139,31 +188,38 @@
                 ],
                 "rows": [
                   {
-                    "label": "Adds -e",
+                    "label": "Adds ‑e",
                     "cells": [
                       "*der* Tisch",
                       "*die* Tische"
                     ]
                   },
                   {
-                    "label": "Adds -e and changes the vowel",
+                    "label": "Adds ‑e and changes the vowel",
                     "cells": [
                       "*der* Stuhl",
                       "*die* Stühle"
                     ]
                   },
                   {
-                    "label": "Adds -n or -en",
+                    "label": "Adds ‑n or ‑en",
                     "cells": [
                       "*die* Tür",
                       "*die* Türen"
                     ]
                   },
                   {
-                    "label": "Adds -er and changes the vowel",
+                    "label": "Adds ‑er and changes the vowel",
                     "cells": [
                       "*das* Buch",
                       "*die* Bücher"
+                    ]
+                  },
+                  {
+                    "label": "Changes the vowel only",
+                    "cells": [
+                      "*die* Mutter",
+                      "*die* Mütter"
                     ]
                   },
                   {
@@ -174,7 +230,7 @@
                     ]
                   },
                   {
-                    "label": "Adds -s",
+                    "label": "Adds ‑s",
                     "cells": [
                       "*das* Sofa",
                       "*die* Sofas"
@@ -220,10 +276,75 @@
                   "answers": [
                     "das Fenster, die Fenster"
                   ]
+                },
+                {
+                  "prompt": "room",
+                  "answers": [
+                    "das Zimmer, die Zimmer"
+                  ]
+                },
+                {
+                  "prompt": "house",
+                  "answers": [
+                    "das Haus, die Häuser"
+                  ]
+                },
+                {
+                  "prompt": "door",
+                  "answers": [
+                    "die Tür, die Türen"
+                  ]
                 }
               ],
               "fixed": true
             },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again with er, sie, or es in place of the noun.",
+              "prompts": [
+                {
+                  "prompt": "Der Tisch ist alt.",
+                  "answers": [
+                    "Er ist alt."
+                  ]
+                },
+                {
+                  "prompt": "Die Uhr ist neu.",
+                  "answers": [
+                    "Sie ist neu."
+                  ]
+                },
+                {
+                  "prompt": "Das Zimmer ist klein.",
+                  "answers": [
+                    "Es ist klein."
+                  ]
+                },
+                {
+                  "prompt": "Die Bilder sind schön.",
+                  "answers": [
+                    "Sie sind schön."
+                  ]
+                },
+                {
+                  "prompt": "Der Spiegel ist groß.",
+                  "answers": [
+                    "Er ist groß."
+                  ]
+                },
+                {
+                  "prompt": "Die Wohnung ist nicht neu.",
+                  "answers": [
+                    "Sie ist nicht neu."
+                  ]
+                }
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "blocks": [
             {
               "type": "exercise",
               "instruction": "Translate into German.",
@@ -245,6 +366,32 @@
                   "answers": [
                     "Die Fenster sind alt."
                   ]
+                },
+                {
+                  "prompt": "The room is small, but it is beautiful.",
+                  "answers": [
+                    "Das Zimmer ist klein, aber es ist schön.",
+                    "Das Zimmer ist klein, aber schön."
+                  ]
+                },
+                {
+                  "prompt": "Where is the mirror? It is there.",
+                  "answers": [
+                    "Wo ist der Spiegel? Er ist dort.",
+                    "Wo ist der Spiegel? Er ist da."
+                  ]
+                },
+                {
+                  "prompt": "The apartment is not big.",
+                  "answers": [
+                    "Die Wohnung ist nicht groß."
+                  ]
+                },
+                {
+                  "prompt": "What is that? That is a shelf.",
+                  "answers": [
+                    "Was ist das? Das ist ein Regal."
+                  ]
                 }
               ]
             }
@@ -254,12 +401,89 @@
     },
     {
       "kind": "items",
-      "title": "Vocabulary: things in a room",
+      "title": "Vocabulary: the room, furniture, and describing things",
       "pages": [
         {
           "blocks": [
             {
               "type": "items",
+              "heading": "The room",
+              "entries": [
+                {
+                  "headword": "das Zimmer, die Zimmer",
+                  "gloss": "room",
+                  "example": "Das Zimmer ist klein.",
+                  "exampleGloss": "The room is small."
+                },
+                {
+                  "headword": "das Haus, die Häuser",
+                  "gloss": "house",
+                  "example": "Das Haus ist alt.",
+                  "exampleGloss": "The house is old."
+                },
+                {
+                  "headword": "die Wohnung, die Wohnungen",
+                  "gloss": "apartment",
+                  "example": "Die Wohnung ist neu.",
+                  "exampleGloss": "The apartment is new."
+                },
+                {
+                  "headword": "die Tür, die Türen",
+                  "gloss": "door",
+                  "example": "Die Tür ist offen.",
+                  "exampleGloss": "The door is open."
+                },
+                {
+                  "headword": "das Fenster, die Fenster",
+                  "gloss": "window",
+                  "example": "Die Fenster sind groß.",
+                  "exampleGloss": "The windows are big."
+                },
+                {
+                  "headword": "die Wand, die Wände",
+                  "gloss": "wall",
+                  "example": "Die Wand ist weiß.",
+                  "exampleGloss": "The wall is white."
+                },
+                {
+                  "headword": "der Teppich, die Teppiche",
+                  "gloss": "carpet, rug",
+                  "example": "Der Teppich ist rot.",
+                  "exampleGloss": "The carpet is red."
+                },
+                {
+                  "headword": "die Lampe, die Lampen",
+                  "gloss": "lamp",
+                  "example": "Die Lampe ist neu.",
+                  "exampleGloss": "The lamp is new."
+                },
+                {
+                  "headword": "das Bild, die Bilder",
+                  "gloss": "picture",
+                  "example": "Das Bild ist schön.",
+                  "exampleGloss": "The picture is beautiful."
+                },
+                {
+                  "headword": "die Uhr, die Uhren",
+                  "gloss": "clock, watch",
+                  "example": "Die Uhr ist alt.",
+                  "exampleGloss": "The clock is old."
+                },
+                {
+                  "headword": "das Buch, die Bücher",
+                  "gloss": "book",
+                  "example": "Das Buch ist dick.",
+                  "exampleGloss": "The book is thick."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "Furniture",
               "entries": [
                 {
                   "headword": "der Tisch, die Tische",
@@ -280,58 +504,98 @@
                   "exampleGloss": "The cupboard is empty."
                 },
                 {
-                  "headword": "der Teppich, die Teppiche",
-                  "gloss": "carpet, rug",
-                  "example": "Der Teppich ist rot.",
-                  "exampleGloss": "The carpet is red."
-                },
-                {
-                  "headword": "die Lampe, die Lampen",
-                  "gloss": "lamp",
-                  "example": "Die Lampe ist neu.",
-                  "exampleGloss": "The lamp is new."
-                },
-                {
-                  "headword": "die Tür, die Türen",
-                  "gloss": "door",
-                  "example": "Die Tür ist offen.",
-                  "exampleGloss": "The door is open."
-                },
-                {
-                  "headword": "die Uhr, die Uhren",
-                  "gloss": "clock, watch",
-                  "example": "Die Uhr ist alt.",
-                  "exampleGloss": "The clock is old."
-                },
-                {
-                  "headword": "die Wand, die Wände",
-                  "gloss": "wall",
-                  "example": "Die Wand ist weiß.",
-                  "exampleGloss": "The wall is white."
-                },
-                {
-                  "headword": "das Buch, die Bücher",
-                  "gloss": "book",
-                  "example": "Das Buch ist dick.",
-                  "exampleGloss": "The book is thick."
-                },
-                {
-                  "headword": "das Fenster, die Fenster",
-                  "gloss": "window",
-                  "example": "Das Fenster ist klein.",
-                  "exampleGloss": "The window is small."
-                },
-                {
                   "headword": "das Bett, die Betten",
                   "gloss": "bed",
                   "example": "Das Bett ist weich.",
                   "exampleGloss": "The bed is soft."
                 },
                 {
-                  "headword": "das Bild, die Bilder",
-                  "gloss": "picture",
-                  "example": "Das Bild ist schön.",
-                  "exampleGloss": "The picture is beautiful."
+                  "headword": "das Sofa, die Sofas",
+                  "gloss": "sofa",
+                  "example": "Das Sofa ist neu.",
+                  "exampleGloss": "The sofa is new."
+                },
+                {
+                  "headword": "das Regal, die Regale",
+                  "gloss": "shelf",
+                  "example": "Das Regal ist nicht leer.",
+                  "exampleGloss": "The shelf is not empty."
+                },
+                {
+                  "headword": "der Spiegel, die Spiegel",
+                  "gloss": "mirror",
+                  "example": "Der Spiegel ist groß.",
+                  "exampleGloss": "The mirror is big."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": "Describing things",
+              "entries": [
+                {
+                  "headword": "groß",
+                  "gloss": "big, tall",
+                  "example": "Das Haus ist groß.",
+                  "exampleGloss": "The house is big."
+                },
+                {
+                  "headword": "klein",
+                  "gloss": "small, little",
+                  "example": "Das Bild ist klein.",
+                  "exampleGloss": "The picture is small."
+                },
+                {
+                  "headword": "alt",
+                  "gloss": "old",
+                  "example": "Der Teppich ist alt.",
+                  "exampleGloss": "The carpet is old."
+                },
+                {
+                  "headword": "neu",
+                  "gloss": "new",
+                  "example": "Das Bett ist neu.",
+                  "exampleGloss": "The bed is new."
+                },
+                {
+                  "headword": "schön",
+                  "gloss": "beautiful, nice",
+                  "example": "Die Wohnung ist schön.",
+                  "exampleGloss": "The apartment is beautiful."
+                },
+                {
+                  "headword": "hier",
+                  "gloss": "here",
+                  "example": "Hier ist die Tür.",
+                  "exampleGloss": "Here is the door."
+                },
+                {
+                  "headword": "dort",
+                  "gloss": "there",
+                  "example": "Dort ist das Fenster.",
+                  "exampleGloss": "There is the window."
+                },
+                {
+                  "headword": "nicht",
+                  "gloss": "not",
+                  "example": "Der Stuhl ist nicht neu.",
+                  "exampleGloss": "The chair is not new."
+                },
+                {
+                  "headword": "aber",
+                  "gloss": "but",
+                  "example": "Das Zimmer ist klein, aber schön.",
+                  "exampleGloss": "The room is small but beautiful."
+                },
+                {
+                  "headword": "Was ist das?",
+                  "gloss": "What is that?",
+                  "example": "Was ist das? Das ist ein Regal.",
+                  "exampleGloss": "What is that? That is a shelf."
                 }
               ]
             }
@@ -355,6 +619,7 @@
                 "Wo sind die Geißlein? Hier ist der Tisch, hier ist das Bett, hier ist der Schrank. Und dort ist die Uhr. Die Uhr ist groß und alt.",
                 "Der Wolf ist satt und müde. Sechs Geißlein sind weg. Aber die Uhr ist nicht leer: Dort ist das jüngste Geißlein. Es ist klein, aber klug."
               ],
+              "translation": "The Wolf and the Seven Young Kids\n\nThat is a house. The house is small. Here are a mother and seven children. The mother is a goat. The children are seven young kids.\n\nThe mother is not there. Who is at the door? That is the wolf! The wolf is big and wicked. The door is open.\n\nWhere are the kids? Here is the table, here is the bed, here is the cupboard. And there is the clock. The clock is big and old.\n\nThe wolf is full and tired. Six kids are gone. But the clock is not empty. There is the youngest kid. It is small but clever.",
               "source": "Adapted from the Brothers Grimm, Kinder- und Hausmärchen (1812)"
             }
           ]
@@ -370,6 +635,54 @@
               "source": "German proverb"
             }
           ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Answer in English.",
+              "prompts": [
+                {
+                  "prompt": "Who is at the door?",
+                  "answers": [
+                    "The wolf.",
+                    "The wolf",
+                    "A wolf.",
+                    "It is the wolf.",
+                    "The wolf is at the door.",
+                    "The big bad wolf.",
+                    "The wolf is."
+                  ]
+                },
+                {
+                  "prompt": "Where is the youngest kid?",
+                  "answers": [
+                    "In the clock.",
+                    "In the clock",
+                    "Inside the clock.",
+                    "It is in the clock.",
+                    "In the clock case.",
+                    "In the big old clock.",
+                    "In the old clock.",
+                    "It is hiding in the clock."
+                  ]
+                },
+                {
+                  "prompt": "How many kids are gone?",
+                  "answers": [
+                    "Six.",
+                    "Six",
+                    "6",
+                    "Six kids.",
+                    "Six of them.",
+                    "Six are gone.",
+                    "Six kids are gone.",
+                    "Six of the seven."
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -382,7 +695,7 @@
             {
               "type": "listening",
               "title": "Der Wolf und die sieben Geißlein",
-              "instruction": "Listen to the tale once without the text. Then write down the four sentences that are read to you.",
+              "instruction": "Listen to the tale once without the text. Then write down the five sentences that are read to you.",
               "text": [
                 "Das ist ein Haus. Das Haus ist klein. Hier sind eine Mutter und sieben Kinder. Die Mutter ist eine Ziege. Die Kinder sind sieben Geißlein.",
                 "Die Mutter ist nicht da. Wer ist an der Tür? Das ist der Wolf! Der Wolf ist groß und böse. Die Tür ist offen.",
@@ -392,6 +705,7 @@
               "dictation": [
                 "Das Haus ist klein.",
                 "Der Wolf ist groß und böse.",
+                "Die Tür ist offen.",
                 "Hier ist der Tisch, hier ist das Bett, hier ist der Schrank.",
                 "Aber die Uhr ist nicht leer."
               ]
@@ -410,8 +724,9 @@
               "type": "speaking",
               "persona": "Anna",
               "scenario": "Show Anna your room. Name each thing she asks about with its article, and say one thing about it.",
-              "brief": "You are a friend of the learner's, and you use du with each other. The learner has just moved into a new room and is showing it to you for the first time. You do not know what is in it. Ask about one thing at a time: what it is, whether it is old or new, big or small, and what color it is. Use only the present tense, sein, short main clauses, and everyday words for things in a room. Now and then, guess wrongly, so that the learner has to tell you what a thing really is.",
+              "brief": "You are Anna, a friend of the learner’s, and you use du with each other. The learner has just moved into a new room and is showing it to you for the first time. The learner is a beginner in the first weeks of German. Speak slowly, in sentences of three to seven words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Use only the present tense of sein, short main clauses, and these words: Zimmer, Haus, Wohnung, Tür, Fenster, Wand, Teppich, Lampe, Bild, Uhr, Buch, Tisch, Stuhl, Schrank, Bett, Sofa, Regal, Spiegel, groß, klein, alt, neu, schön, hier, dort, nicht, aber, Was ist das?, ja, nein, und, auch, and the numbers. You do not know what is in the room. Ask about one thing at a time: what it is, whether it is old or new, and whether it is big or small. Now and then, guess wrongly, so that the learner has to tell you what a thing really is. Use er, sie, and es for the things you have named. You are curious and warm.",
               "items": [
+                "de.noun.zimmer",
                 "de.noun.tisch",
                 "de.noun.stuhl",
                 "de.noun.schrank",
@@ -419,7 +734,27 @@
                 "de.noun.bett",
                 "de.noun.fenster",
                 "de.noun.bild",
-                "de.rule.indefinite-article"
+                "de.noun.regal",
+                "de.noun.spiegel",
+                "de.word.gross",
+                "de.word.klein",
+                "de.word.alt",
+                "de.word.neu",
+                "de.word.nicht",
+                "de.rule.indefinite-article",
+                "de.rule.pronoun-er-sie-es"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": "Describe your room again, from the door to the window. You have two minutes. Then describe it in one minute.",
+              "minutes": [
+                2,
+                1
               ]
             }
           ]
@@ -445,6 +780,93 @@
       "pages": [
         {
           "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write the article: der, die, or das.",
+              "prompts": [
+                {
+                  "prompt": "___ Zimmer",
+                  "answers": [
+                    "das",
+                    "das Zimmer"
+                  ],
+                  "items": [
+                    "de.noun.zimmer"
+                  ]
+                },
+                {
+                  "prompt": "___ Spiegel",
+                  "answers": [
+                    "der",
+                    "der Spiegel"
+                  ],
+                  "items": [
+                    "de.noun.spiegel"
+                  ]
+                },
+                {
+                  "prompt": "___ Wohnung",
+                  "answers": [
+                    "die",
+                    "die Wohnung"
+                  ],
+                  "items": [
+                    "de.noun.wohnung"
+                  ]
+                },
+                {
+                  "prompt": "___ Regal",
+                  "answers": [
+                    "das",
+                    "das Regal"
+                  ],
+                  "items": [
+                    "de.noun.regal"
+                  ]
+                },
+                {
+                  "prompt": "___ Wand",
+                  "answers": [
+                    "die",
+                    "die Wand"
+                  ],
+                  "items": [
+                    "de.noun.wand"
+                  ]
+                },
+                {
+                  "prompt": "___ Teppich",
+                  "answers": [
+                    "der",
+                    "der Teppich"
+                  ],
+                  "items": [
+                    "de.noun.teppich"
+                  ]
+                },
+                {
+                  "prompt": "___ Haus",
+                  "answers": [
+                    "das",
+                    "das Haus"
+                  ],
+                  "items": [
+                    "de.noun.haus"
+                  ]
+                },
+                {
+                  "prompt": "___ Uhr",
+                  "answers": [
+                    "die",
+                    "die Uhr"
+                  ],
+                  "items": [
+                    "de.noun.uhr"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
             {
               "type": "exercise",
               "instruction": "Translate into German.",
@@ -477,7 +899,42 @@
                   "items": [
                     "de.noun.stuhl",
                     "de.noun.tisch",
-                    "de.rule.plural-article"
+                    "de.rule.plural-article",
+                    "de.word.aber"
+                  ]
+                },
+                {
+                  "prompt": "The house is big and beautiful.",
+                  "answers": [
+                    "Das Haus ist groß und schön."
+                  ],
+                  "items": [
+                    "de.noun.haus",
+                    "de.word.gross",
+                    "de.word.schoen"
+                  ]
+                },
+                {
+                  "prompt": "Where is the lamp? It is here.",
+                  "answers": [
+                    "Wo ist die Lampe? Sie ist hier.",
+                    "Wo ist die Lampe? Sie ist da."
+                  ],
+                  "items": [
+                    "de.noun.lampe",
+                    "de.rule.pronoun-er-sie-es",
+                    "de.word.hier"
+                  ]
+                },
+                {
+                  "prompt": "The mirror is not small.",
+                  "answers": [
+                    "Der Spiegel ist nicht klein."
+                  ],
+                  "items": [
+                    "de.noun.spiegel",
+                    "de.word.nicht",
+                    "de.word.klein"
                   ]
                 }
               ]
@@ -487,13 +944,14 @@
               "instruction": "Translate into English.",
               "prompts": [
                 {
-                  "prompt": "Die Wände sind weiß.",
+                  "prompt": "Die Wände sind alt.",
                   "target": true,
                   "answers": [
-                    "The walls are white."
+                    "The walls are old."
                   ],
                   "items": [
-                    "de.noun.wand"
+                    "de.noun.wand",
+                    "de.word.alt"
                   ]
                 },
                 {
@@ -503,11 +961,16 @@
                     "Here is a bed and there is a cupboard.",
                     "Here is a bed and there is a wardrobe.",
                     "Here is a bed, and there is a cupboard.",
-                    "Here is a bed, and there is a wardrobe."
+                    "Here is a bed, and there is a wardrobe.",
+                    "Here is a bed and over there is a cupboard.",
+                    "Here is a bed and over there is a wardrobe.",
+                    "Here is a bed and there is a closet.",
+                    "Here is a bed, and there is a closet."
                   ],
                   "items": [
                     "de.noun.bett",
-                    "de.noun.schrank"
+                    "de.noun.schrank",
+                    "de.word.dort"
                   ]
                 },
                 {
@@ -520,7 +983,26 @@
                     "The watch isn't new."
                   ],
                   "items": [
-                    "de.noun.uhr"
+                    "de.noun.uhr",
+                    "de.word.neu"
+                  ]
+                },
+                {
+                  "prompt": "Das Zimmer ist klein, aber schön.",
+                  "target": true,
+                  "answers": [
+                    "The room is small but beautiful.",
+                    "The room is small, but beautiful.",
+                    "The room is small but nice.",
+                    "The room is small, but nice.",
+                    "The room is small but pretty.",
+                    "The room is small, but pretty.",
+                    "The room is small, but it is beautiful.",
+                    "The room is small but lovely."
+                  ],
+                  "items": [
+                    "de.noun.zimmer",
+                    "de.word.schoen"
                   ]
                 }
               ]

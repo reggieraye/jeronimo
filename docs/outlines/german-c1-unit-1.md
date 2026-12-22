@@ -1,6 +1,6 @@
 # German, Level C1, Unit 1: Spoken and Written Style
 
-A draft outline for Reggie to approve. Nothing in it has been written yet.
+A draft outline. Nothing in it has been written yet.
 
 ## Where the unit stands
 
@@ -72,10 +72,3 @@ Sentences to rewrite from the spoken style to the written and back, translation 
 - Every section has something from the twenty-first century, in its linked article or its written form.
 - Two pieces are long-tail: the evening with *Tatort*, and the ghost of Adenauer.
 - Austria and Switzerland are heard in Sections 1 and 5, since listening in the other varieties is open from B1.
-
-## Questions for Reggie
-
-1. **What C1 is for.** The course document describes C1 as repair, register, and speed. I have taken register as the subject of the first unit, in German and in Spanish, because it is what a learner arriving from B2 lacks most. The two units are built alike on purpose.
-2. **Particles in the feedback.** The feedback after a conversation says which words of conversation the learner used. I recommend that from this section it also name a particle that would have fitted and was left out, with the sentence.
-3. **Linked journalism.** A link can stop working. I recommend that each linked piece be summarized in the section in our own words, so that the section still works without it.
-4. **The ghost.** Adenauer's ghost is among your own examples in the course document. He is placed here because his speech would be full of the verbs of Section 4.

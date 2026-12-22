@@ -4,6 +4,19 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- The polish of the interface mostly stops. Sound teaching and the details of sequence come first. `docs/brief.md`, "Where the build stands".
+- The plates of German A1, Units 1 and 2, and of Spanish B2, Unit 1, are approved.
+- German A1, Unit 2, is approved, with its review test.
+- Phase 6 is done when Reggie has approved both units and clicked through them. He has, and phase 6 is closed. `docs/brief.md`, "Build phases".
+- Schwind's *Erl-King* is approved as the plate of "Word Order and Questions". Nudity of the kind found in academic painting is no reason to pass over a picture.
+- On a page that teaches sounds, the learner hears and says words with the sound before choosing which of two words was played. This holds for every language. `packs/README.md`, "Sounds".
+- Spanish B2, Unit 1, and German A1, Unit 1, are approved, each with its review test. Their artwork is not yet chosen.
+- German A1, Unit 2, is written after them, beginning with "The Gender of Nouns" brought up to the model.
+- A unit is roughly the same size in every level and every language. A learner's proficiency at the end of a level is roughly the same in every language. The number of units in a level follows from the language and from no fixed target, so a language that is harder for English speakers, such as Arabic, has more units. `docs/course.md`, "Levels, units, and sections".
+- Claude decides the sequence of each course. It follows respected textbooks and the published inventories for each level, and is checked against the themes of the College Board's AP courses. The units of Spanish and German are listed in `docs/outlines/sequence.md`.
+- An outline carries no questions for Reggie. Claude settles them, and raises only an urgent decision in conversation.
+- A standard religious text may be used as a reading.
+- In Spanish, the sections listed at C1 are replaced, and "Direct and Indirect Object Pronouns" moves to A2, Unit 1. In A2 and B1, the first unit keeps to one subject. The pack changes as each unit is written. `docs/outlines/`.
 - Phase 6 ends with Reggie's own two units, Spanish B2, Unit 1, and German A1, Unit 1. The first unit at each of the other eight levels moves to phase 8, and is outlined now. `docs/brief.md`, "Build phases", and `docs/outlines/`.
 
 - A unit's review test is a section with a test and nothing else, listed last in its unit. Reading aloud in it is practice and does not count. `docs/course.md`, "The review test of a unit".

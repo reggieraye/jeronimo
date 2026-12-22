@@ -58,7 +58,8 @@ describe('language packs', () => {
     expect(levels[0]!.units[0]!.sections.at(-1)).toMatchObject({ title: 'Review Test', review: true });
     expect(locate(german, 'consonants')).toMatchObject({ unit: 1, units: 5, lesson: 2, lessons: 3 });
     expect(locate(german, 'unit-a1-1-review')).toMatchObject({ unit: 1, lesson: 0, lessons: 3 });
-    expect(levels[0]!.units[1]!.sections[1]!.id).toBeNull();
+    expect(levels[0]!.units[1]!.sections.map((s) => s.id)).toEqual(['nouns-and-gender', 'present-tense', 'word-order-and-questions', 'unit-a1-2-review']);
+    expect(levels[0]!.units[2]!.sections[0]!.id).toBeNull();
     const place = locate(german, nouns.id)!;
     expect(placeName(place)).toBe('Level A1, Unit 2');
     expect(place.unitTitle).toBe('Nouns and Verbs');
@@ -81,10 +82,13 @@ describe('language packs', () => {
     broken.manifest.palette.paper = '#000000';
     broken.art[0]!.caption = ['Only one line', ''];
     broken.sections[0]!.parts.pop();
+    const sounds = broken.sections.find((s) => s.id === 'consonants')!.parts[1]!.pages[0]!.blocks;
+    sounds.push(sounds.splice(sounds.findIndex((b) => b.type === 'say'), 1)[0]!);
     const problems = validatePack(broken).join('\n');
     expect(problems).toContain('paper must not be black');
     expect(problems).toContain('caption must have two lines');
     expect(problems).toContain('parts must be exactly');
+    expect(problems).toContain('words to hear and say must come before the pairs to tell apart');
   });
 
   it('refuses a file path that leaves the packs folder', () => {

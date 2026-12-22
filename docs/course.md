@@ -73,7 +73,7 @@ A course is divided three ways, as a textbook series is. The level says how far 
 | Unit | A run of about five sections on related grammar, closed by a review test | About 25 hours, so about a month at 60 minutes a day |
 | Section | One grammar topic, described below | About 5 hours, so 5 days at 60 minutes |
 
-The number of units in a level follows from its vocabulary. The figures are estimates until the packs are written.
+The size of a unit is fixed, and so is what a learner can do at the end of each level. The number of units in a level is not fixed. It depends on the language, and is set when the level is outlined. German needs more units at A1 and A2 than Spanish does, because its genders, cases, and word order come early. Spanish needs more at B1 and B2, where its verbs are hardest. A language that is harder for English speakers, such as Arabic, has more units at every level. The figures below are a starting estimate from vocabulary alone. The units of Spanish and German are listed in `docs/outlines/sequence.md`.
 
 | Level | New items | Sections | Units | Test at the end of the level |
 | --- | --- | --- | --- | --- |

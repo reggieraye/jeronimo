@@ -1,6 +1,6 @@
 # Spanish, Level C1, Unit 1: Finer Points of Mood and Register
 
-A draft outline for Reggie to approve. Nothing in it has been written yet. It replaces the list of sections that now stands at C1 in `packs/es/pack.json`, for the reasons given in the questions at the end.
+A draft outline. Nothing in it has been written yet. It replaces the list of sections that now stands at C1 in `packs/es/pack.json`. The pack changes when this unit is written.
 
 ## Where the unit stands
 
@@ -72,10 +72,3 @@ Translation into Spanish of sentences that call for each construction, a dictati
 - Every section has something from the twenty-first century, in its linked article or its written form.
 - Two pieces are long-tail: the clerk at the window, and Zinder.
 - Three authentic passages are from Spain and two are from Latin America. The conversations are with speakers from Mexico, Spain, Colombia, and Argentina, since listening at C1 covers them all.
-
-## Questions for Reggie
-
-1. **The list now in the pack.** C1 lists "Direct and Indirect Object Pronouns", "The Subjunctive in Time Clauses", "Finer Points of Conditions and Concessions", "Greetings, Telephone Calls, and Small Talk", and "The Body and Its Injuries". The first two are grammar of A2 and B1, and the last two are vocabulary with no grammar. I recommend the five sections above.
-2. **Nothing of the old list is lost.** The object pronouns move to A2, Unit 1, as that outline proposes. Time clauses are in B1, Unit 1. Conditions and concessions become Sections 1 and 2 here. The telephone and small talk are the vocabulary of Section 5, and the body and its injuries are the vocabulary of Section 4.
-3. **The approved section.** "Direct and Indirect Object Pronouns" is the one approved section at C1. Until this unit is written, I recommend leaving it where it is, so that C1 still opens to something.
-4. **Linked journalism.** A link can stop working. I recommend that each linked piece be summarized in the section in our own words, so that the section still works without it.
