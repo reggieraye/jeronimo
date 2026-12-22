@@ -27,6 +27,24 @@
     "name": "WordReference",
     "urlTemplate": "https://www.wordreference.com/plen/{word}"
   },
+  "variants": [
+    {
+      "id": "pl",
+      "name": "Poland"
+    }
+  ],
+  "speakerCues": {
+    "female": [
+      "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Zofia|Agnieszka|Anna|Maria|Katarzyna|Małgorzata|Ewa|Magda|Ola|Kasia|Basia|Joanna|Monika|Hanna|Julia)(?!\\p{L})",
+      "(?<!\\p{L})\\p{L}+(łam|łabym)(?!\\p{L})",
+      "[Jj]estem (Polką|Amerykanką|studentką|nauczycielką|lekarką|zmęczona|gotowa|pewna|zadowolona|chora)(?!\\p{L})"
+    ],
+    "male": [
+      "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
+      "(?<!\\p{L})\\p{L}+(łem|łbym)(?!\\p{L})",
+      "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})"
+    ]
+  },
   "note": "The Polish course has not been written yet.",
   "course": []
 }
