@@ -11,6 +11,9 @@ keys.bin
 .env
 .env.*
 
+# Artwork whose rights cannot be settled. It is used on the machine that builds the app, and is not published.
+packs/*/art/held/
+
 # A trial's locked keys and recordings.
 trial/
 .vercel

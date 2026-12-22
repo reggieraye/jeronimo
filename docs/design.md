@@ -154,8 +154,3 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 - Every page begins at the same height, whether it is short or long. A long page scrolls; content that belongs together is not broken up to fit.
 - **Near and far.** Things that belong together stand at most half as far apart as the groups they form. A word and its buttons are a label apart, and one word stands an item from the next. Short rows of one kind, such as pairs of words to tell apart, stand an edge apart.
 - A page keeps room for its scrollbar, so nothing moves sideways when one appears, and the scrollbar stands on the page's own paper.
-
-## Open questions
-
-- Whether notes and the outline read better in the sans.
-- Whether 20 pixels is the right text size once real sections are being studied for an hour at a time.

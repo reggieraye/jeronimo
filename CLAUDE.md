@@ -20,6 +20,7 @@ Jeronimo is a desktop language-learning app. Reggie Raye directs, and Claude bui
 - Each phase ends with something he can open and judge. Do not start the next phase until he approves.
 - Ask before adding any dependency, service, or screen the brief does not name.
 - When he decides something, add a line to `docs/decisions.md`, and change the document it belongs in.
+- Keep no list of open questions in the documents. Raise a pending decision with him in conversation, when it matters.
 
 ## Rules that are broken most easily
 
@@ -36,5 +37,5 @@ Jeronimo is a desktop language-learning app. Reggie Raye directs, and Claude bui
 - A language is a folder of plain files (a language pack). Adding a language never changes code.
 - Every outside service (language model, text-to-speech, speech-to-text, pronunciation scoring) sits behind an interface. A learner uses their own keys, or Reggie's through the relay described in `docs/brief.md`. Keys are stored locally and are never committed, exported, or backed up. The relay's keys exist only on the relay.
 - Automated tests run with no network and no keys.
-- Only public-domain or openly licensed material is committed. Anything in copyright is linked, never copied in.
+- Only public-domain or openly licensed material is committed. Artwork whose rights cannot be settled may be used, and is kept in a pack's `art/held/` folder, which is never committed. Anything plainly in copyright is linked, never copied in.
 - License: PolyForm Noncommercial 1.0.0 for code, with the required notice naming Reggie Raye as originator. Fetch the official license text from polyformproject.org; do not write it from memory. Language packs carry a share-alike Creative Commons license because the Wiktionary data requires it.

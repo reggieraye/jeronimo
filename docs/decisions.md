@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- The users at launch are Reggie, for all nine languages, with Spanish and German first, Andrea for Spanish, and Reggie's mother for Polish. `docs/brief.md`, "What it is".
+- Polish is built next, as a Christmas present for Reggie's mother. `docs/brief.md`, "Where the build stands".
+- The documents keep no lists of open questions. Claude raises a pending decision in conversation. The two lists in the brief and the design document are removed.
+- A course shows the best art of its culture. Artwork whose rights cannot be settled may be used, and is kept in `art/held/`, out of the public repository. Bilibin needs no such care, because his illustrations are in the public domain. `docs/course.md`, "Artwork".
 - A reading is told plainly and boldly. Where sources differ, it commits to one version. `docs/course.md`, "Writing a section".
 - The credit under a reading is one short sentence with a link and no underline. The full record moves to `provenance`. `packs/README.md`, "The credit under a reading".
 - Every section is to have one or two pictures in line, as decided earlier today. Two searches were started for the German and Spanish sections.

@@ -283,13 +283,13 @@ Conversation scenarios and listening use contemporary speech (interviews, film d
 
 ### Artwork
 
-No image ships without Reggie's approval. For each section Claude proposes five candidates from named sources and Reggie picks one. Every image has a record: first caption line (what it is), second caption line (book or collection), maker, year, source address, and the basis for its public-domain status.
+No image ships without Reggie's approval. A course shows the best art of its culture. Where the rights in a work cannot be settled, the work may still be used, and its file is kept in the pack's `art/held/` folder, which is not committed to the public repository. A work plainly still in copyright is linked and not copied. For each section Claude proposes five candidates from named sources and Reggie picks one. Every image has a record: first caption line (what it is), second caption line (book or collection), maker, year, source address, and the basis for its public-domain status.
 
 | Language | Starting sources |
 | --- | --- |
 | Spanish | Gustave Doré's Don Quixote illustrations (1863); the Ibarra Quixote of 1780; Goya's Caprichos (1799) |
 | German | Ludwig Richter's woodcuts; Wilhelm Busch's drawings; Dürer's prints |
-| Russian | Ivan Bilibin's fairy-tale illustrations, public-domain status to confirm |
+| Russian | Ivan Bilibin's fairy-tale illustrations, which are in the public domain. He died in 1942, and they were published between 1899 and 1910 |
 
 ## Voice, conversation, and feedback
 

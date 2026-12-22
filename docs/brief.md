@@ -6,7 +6,7 @@ Last revised on December 21, 2026. This says what is being built and where the b
 
 A local desktop app for learning languages to conversational fluency. One engine drives every language. The source is public under a noncommercial license. Each user downloads it. Until February 1, 2027, Reggie pays for everyone's use of the outside services. After that, each user supplies their own service keys and pays their own usage. Named after St Jerome, the influential polyglot.
 
-- Users at launch: Reggie and hopefully his girlfriend, each with a separate private profile. No comparison between profiles.
+- Users at launch: Reggie, who studies all nine languages, with Spanish and German first; his girlfriend Andrea, who studies Spanish; and his mother, who studies Polish. Each has a separate private profile. No comparison between profiles.
 - Languages offered: Spanish, German, Russian, French, Italian, Polish, Ukrainian, Mandarin, and Arabic. A learner can add others at the end of the build. Spanish and German are built thoroughly, for immediate use. Each is written as a whole course from the start of A1, so that the app can take up any learner wherever placement puts them, including a learner who knows nothing. Reggie takes the placement test in both, like any other learner. The first few sections of Russian are built to the same standard. The other six are stubs, with just enough content to make their tiles open. Every one of the nine gets a thorough placement exam, so that none has to be retrofitted later.
 - Platforms: Mac first, then Windows.
 - Study pattern: two kinds of session, one language at a time. A full session begins with reviews and goes on to new material, and lasts 20 to 120 minutes, 60 by default. A review session only protects what is known, and lasts 5 to 20 minutes, 10 by default.
@@ -83,13 +83,8 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 - German A1 is written to the end of the level. Units 3, 4, and 5 (the accusative, the dative, and the past and the subordinate clause) are drafts, each with its review test. The level has 16 sections in five units.
 - Spanish B2, Unit 2 (the perfect tenses and supposition), is written as a draft, with its review test. The sections of these units were written in parallel by several authors, and each was proofread by another reader.
 - Spanish has one more approved section, which stands at C1 and moves to A2. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are drafts.
-- The order of work from here: course content and the details of its sequence, then the release once Apple has approved the developer account, then Russian, and then French. The polish of the interface has mostly stopped, because the interface is good enough.
+- The order of work from here: Polish first, because the app is a Christmas present for Reggie's mother in 2026. Then the Spanish and German courses, then the release once Apple has approved the developer account, then Russian, and then French. The polish of the interface has mostly stopped, because the interface is good enough.
 - The first unit at each of the other levels of Spanish and German is outlined in `docs/outlines/`, and every unit of both courses is listed in `docs/outlines/sequence.md`. These eight units are written in phase 8.
-
-## Not settled
-
-- Which artwork heads each section.
-- Whether Bilibin's illustrations ship in the repository or are linked.
 
 ## Build phases
 
