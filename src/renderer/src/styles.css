@@ -872,15 +872,14 @@ textarea.field:focus {
   margin: 0;
   padding: 0;
 }
-/* Every row is tall enough for the Continue button and the space around it, so the list keeps an even rhythm and the button stands clear of the rules. */
+/* Every row is as tall as the Continue button, so the list keeps an even rhythm. The rows have no rules between them:
+   they are the lines of one list, and a rule would touch the button. */
 .contents-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-beside);
-  min-height: 64px;
-  padding: var(--space-label) 0;
-  border-bottom: 1px solid var(--rule);
+  min-height: 48px;
 }
 .contents .ahead {
   color: color-mix(in srgb, var(--muted) 55%, var(--paper));
