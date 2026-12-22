@@ -812,10 +812,50 @@ textarea.field:focus {
   flex-direction: column;
   gap: var(--space-text);
 }
+/* The levels of a course, one under another. A closed level is a single line. */
+.contents-levels {
+  display: flex;
+  flex-direction: column;
+}
 .contents-level {
   display: flex;
   flex-direction: column;
   gap: var(--space-item);
+}
+/* An open level stands clear of the level after it. */
+.contents-level.open {
+  padding-bottom: var(--space-margin);
+}
+/* The name of a level is the whole line, with the mark that opens and closes it at the right edge, where the checks stand. */
+.contents-level-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-beside);
+  width: 100%;
+  min-height: 64px;
+  border-bottom: 1px solid var(--rule);
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+.contents-level-marks {
+  display: flex;
+  align-items: center;
+  gap: var(--space-edge);
+}
+.chevron {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--muted);
+  transition: color 120ms ease-out;
+}
+.chevron.up {
+  transform: rotate(180deg);
+}
+.contents-level-head:hover .chevron {
+  color: var(--ink);
 }
 .contents-unit {
   display: flex;

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { outline } from '../../../shared/course';
 import type { LoadedPack } from '../../../shared/types';
 import { paletteVars } from '../theme';
@@ -18,6 +18,9 @@ function Check({ label }: { label: string }) {
  * A section behind the learner, finished or placed out of, carries a check. The
  * section to study next carries the Continue button. Sections further on are
  * faint, and any that is written can be opened.
+ *
+ * Only the level the learner is studying is laid out. Every other level is one line,
+ * which opens to show its units and sections, so that the learner's place is easy to find.
  */
 export function Contents({
   pack,
@@ -54,6 +57,10 @@ export function Contents({
 }) {
   const levels = outline(pack);
   const here = useRef<HTMLLIElement>(null);
+  // The level being studied is open. With no place in the course yet, the first level is.
+  const studied = levels.find((l) => l.units.some((u) => u.sections.some((s) => s.id !== null && s.id === current)))?.level ?? levels[0]?.level;
+  const [open, setOpen] = useState<string[]>(studied ? [studied] : []);
+  const toggle = (level: string) => setOpen((now) => (now.includes(level) ? now.filter((l) => l !== level) : [...now, level]));
 
   // A long course opens at the learner's place in it, unless reviews are waiting: that line is at the head of the page.
   useEffect(() => {
@@ -92,10 +99,24 @@ export function Contents({
                 </div>
               )}
             </div>
-            {levels.map((level) => (
-              <section key={level.level} className="contents-level">
-                <h2 className="t-rule-heading">Level {level.level}</h2>
-                {level.units.map((unit) => (
+            <div className="contents-levels">
+            {levels.map((level) => {
+              const shown = open.includes(level.level);
+              const written = level.units.flatMap((u) => u.sections).filter((s) => s.id !== null);
+              return (
+              <section key={level.level} className={`contents-level${shown ? ' open' : ''}`}>
+                <h2 className="t-rule-heading">
+                  <button className="contents-level-head" onClick={() => toggle(level.level)} aria-expanded={shown}>
+                    <span>Level {level.level}</span>
+                    <span className="contents-level-marks">
+                      {written.length > 0 && written.every((s) => behind.includes(s.id!)) && <Check label="Level completed" />}
+                      <svg className={`chevron${shown ? ' up' : ''}`} viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                      </svg>
+                    </span>
+                  </button>
+                </h2>
+                {shown && level.units.map((unit) => (
                   <div key={unit.number} className="contents-unit">
                     <div className="contents-unit-head">
                       <h3 className="t-unit">
@@ -142,7 +163,9 @@ export function Contents({
                   </div>
                 ))}
               </section>
-            ))}
+              );
+            })}
+            </div>
           </div>
         </div>
       </div>
