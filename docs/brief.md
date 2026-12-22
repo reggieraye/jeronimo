@@ -79,7 +79,8 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 
 - Phases 1 to 6 are done. Reggie approved Spanish B2, Unit 1, and German A1, Unit 1, with their review tests, on December 21, 2026, and has clicked through them. Their artwork is approved.
 - German A1, Unit 2, is written and approved: "The Gender of Nouns" brought up to the model, "The Present Tense", "Word Order and Questions", and the review test.
-- German A1, Unit 3 (the accusative, the modal verbs, and separable verbs), and Spanish B2, Unit 2 (the perfect tenses and supposition), are written as drafts, each with its review test. Their sections were written in parallel by several authors, and each was proofread by another reader.
+- German A1 is written to the end of the level. Units 3, 4, and 5 (the accusative, the dative, and the past and the subordinate clause) are drafts, each with its review test. The level has 16 sections in five units.
+- Spanish B2, Unit 2 (the perfect tenses and supposition), is written as a draft, with its review test. The sections of these units were written in parallel by several authors, and each was proofread by another reader.
 - Spanish has one more approved section, which stands at C1 and moves to A2. Five more sections, in Spanish at A2 and B1 and in French at A2, B1, and B2, were written for a class on December 17, 2026, and are drafts.
 - The order of work from here: course content and the details of its sequence, then the release once Apple has approved the developer account, then Russian, and then French. The polish of the interface has mostly stopped, because the interface is good enough.
 - The first unit at each of the other levels of Spanish and German is outlined in `docs/outlines/`, and every unit of both courses is listed in `docs/outlines/sequence.md`. These eight units are written in phase 8.

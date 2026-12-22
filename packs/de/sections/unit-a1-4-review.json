@@ -1,0 +1,332 @@
+{
+  "id": "unit-a1-4-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the dative",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write the word in parentheses in the right form.",
+              "prompts": [
+                {
+                  "prompt": "Ich gebe ___ Kind einen Apfel. (das)",
+                  "answers": [
+                    "dem",
+                    "Ich gebe dem Kind einen Apfel."
+                  ],
+                  "items": [
+                    "de.rule.dative-articles"
+                  ]
+                },
+                {
+                  "prompt": "Wir fahren mit ___ Bus. (der)",
+                  "answers": [
+                    "dem",
+                    "Wir fahren mit dem Bus."
+                  ],
+                  "items": [
+                    "de.rule.dative-prepositions"
+                  ]
+                },
+                {
+                  "prompt": "Sie zeigt ___ Frau das Bild. (eine)",
+                  "answers": [
+                    "einer",
+                    "Sie zeigt einer Frau das Bild."
+                  ],
+                  "items": [
+                    "de.rule.dative-ein"
+                  ]
+                },
+                {
+                  "prompt": "Kannst du ___ helfen? (ich)",
+                  "answers": [
+                    "mir",
+                    "Kannst du mir helfen?"
+                  ],
+                  "items": [
+                    "de.rule.dative-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "Die Jacke gehört ___. (er)",
+                  "answers": [
+                    "ihm",
+                    "Die Jacke gehört ihm."
+                  ],
+                  "items": [
+                    "de.rule.dative-verbs"
+                  ]
+                },
+                {
+                  "prompt": "Das Buch liegt auf ___ Tisch. (der)",
+                  "answers": [
+                    "dem",
+                    "Das Buch liegt auf dem Tisch."
+                  ],
+                  "items": [
+                    "de.rule.two-way-dative"
+                  ]
+                },
+                {
+                  "prompt": "Ich lege das Buch auf ___ Tisch. (der)",
+                  "answers": [
+                    "den",
+                    "Ich lege das Buch auf den Tisch."
+                  ],
+                  "items": [
+                    "de.rule.two-way-accusative"
+                  ]
+                },
+                {
+                  "prompt": "Die Lampe hängt über ___ Bett. (das)",
+                  "answers": [
+                    "dem",
+                    "Die Lampe hängt über dem Bett."
+                  ],
+                  "items": [
+                    "de.rule.two-way-dative"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write wo or wohin.",
+              "prompts": [
+                {
+                  "prompt": "___ steht der Stuhl?",
+                  "answers": [
+                    "Wo",
+                    "Wo steht der Stuhl?"
+                  ],
+                  "items": [
+                    "de.rule.wo-wohin"
+                  ]
+                },
+                {
+                  "prompt": "___ stellst du den Stuhl?",
+                  "answers": [
+                    "Wohin",
+                    "Wohin stellst du den Stuhl?"
+                  ],
+                  "items": [
+                    "de.rule.wo-wohin"
+                  ]
+                },
+                {
+                  "prompt": "___ gehen wir jetzt?",
+                  "answers": [
+                    "Wohin",
+                    "Wohin gehen wir jetzt?"
+                  ],
+                  "items": [
+                    "de.rule.wo-wohin"
+                  ]
+                },
+                {
+                  "prompt": "___ liegt das Buch?",
+                  "answers": [
+                    "Wo",
+                    "Wo liegt das Buch?"
+                  ],
+                  "items": [
+                    "de.rule.wo-wohin"
+                  ]
+                }
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into German.",
+              "prompts": [
+                {
+                  "prompt": "I am giving the man the book.",
+                  "answers": [
+                    "Ich gebe dem Mann das Buch."
+                  ],
+                  "items": [
+                    "de.rule.dative-articles",
+                    "de.rule.indirect-object"
+                  ]
+                },
+                {
+                  "prompt": "She is showing the children the present.",
+                  "answers": [
+                    "Sie zeigt den Kindern das Geschenk."
+                  ],
+                  "items": [
+                    "de.rule.dative-plural-n"
+                  ]
+                },
+                {
+                  "prompt": "We are going to the station by bus.",
+                  "answers": [
+                    "Wir fahren mit dem Bus zum Bahnhof.",
+                    "Mit dem Bus fahren wir zum Bahnhof.",
+                    "Wir fahren mit dem Bus zum Bahnhof"
+                  ],
+                  "items": [
+                    "de.rule.dative-prepositions",
+                    "de.rule.zum-zur-vom-beim"
+                  ]
+                },
+                {
+                  "prompt": "I like the dress, but it does not fit me.",
+                  "answers": [
+                    "Das Kleid gefällt mir, aber es passt mir nicht.",
+                    "Mir gefällt das Kleid, aber es passt mir nicht."
+                  ],
+                  "items": [
+                    "de.rule.gefallen",
+                    "de.rule.dative-verbs"
+                  ]
+                },
+                {
+                  "prompt": "How are you? I am fine, thank you. (to a friend)",
+                  "answers": [
+                    "Wie geht es dir? Mir geht es gut, danke.",
+                    "Wie geht es dir? Es geht mir gut, danke.",
+                    "Wie geht es dir? Danke, mir geht es gut.",
+                    "Wie geht es dir? Danke, es geht mir gut.",
+                    "Wie geht es dir? Gut, danke.",
+                    "Wie geht es dir? Danke, gut.",
+                    "Wie geht's dir? Mir geht es gut, danke.",
+                    "Wie geht's dir? Gut, danke.",
+                    "Wie geht's dir? Danke, gut.",
+                    "Wie geht's? Gut, danke.",
+                    "Wie geht's? Danke, gut."
+                  ],
+                  "items": [
+                    "de.rule.dative-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "We are in the garden. Now we are going into the house.",
+                  "answers": [
+                    "Wir sind im Garten. Jetzt gehen wir ins Haus.",
+                    "Wir sind im Garten. Wir gehen jetzt ins Haus."
+                  ],
+                  "items": [
+                    "de.rule.im-am-ins-ans"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Wem schenkst du die Blumen?",
+                  "target": true,
+                  "answers": [
+                    "Who are you giving the flowers to?",
+                    "To whom are you giving the flowers?",
+                    "Whom are you giving the flowers to?",
+                    "Who do you give the flowers to?",
+                    "Who are you giving the flowers?",
+                    "To whom do you give the flowers?"
+                  ],
+                  "items": [
+                    "de.rule.indirect-object"
+                  ]
+                },
+                {
+                  "prompt": "Mir ist kalt.",
+                  "target": true,
+                  "answers": [
+                    "I am cold.",
+                    "I'm cold.",
+                    "I feel cold."
+                  ],
+                  "items": [
+                    "de.rule.mir-ist-kalt"
+                  ]
+                },
+                {
+                  "prompt": "Ich gebe ihn ihm.",
+                  "target": true,
+                  "answers": [
+                    "I am giving it to him.",
+                    "I'm giving it to him.",
+                    "I give it to him.",
+                    "I am giving him to him.",
+                    "I will give it to him.",
+                    "I'll give it to him."
+                  ],
+                  "items": [
+                    "de.rule.two-pronoun-objects"
+                  ]
+                },
+                {
+                  "prompt": "Die Flasche steht auf dem Boden.",
+                  "target": true,
+                  "answers": [
+                    "The bottle is standing on the floor.",
+                    "The bottle is on the floor.",
+                    "The bottle stands on the floor.",
+                    "The bottle's on the floor."
+                  ],
+                  "items": [
+                    "de.rule.stehen-stellen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Ich gebe dem Kind einen Apfel.",
+                "Wir fahren mit dem Bus zum Bahnhof.",
+                "Kannst du mir bitte helfen?",
+                "Das Kleid gefällt mir sehr gut.",
+                "Das Buch liegt auf dem Tisch.",
+                "Ich stelle die Flasche auf den Boden."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write seven sentences about a room in your home. Say where five things are, and where you are putting two more. Then say to whom one of the things belongs.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ],
+              "long": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

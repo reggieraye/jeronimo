@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- German A1 has five units and 16 sections, as outlined. `docs/outlines/german-a1-unit-4.md` and `docs/outlines/german-a1-unit-5.md`.
 - While the release waits for Apple, the courses are extended along Reggie's own path: German A1 to the end of the level, and Spanish B2, Unit 2.
 - Every word in a vocabulary list is said when it is clicked, at every level. It has no button. `docs/brief.md`, "Screens".
 - Each pair of sounds has a "Hear both" button, which says the two words in turn before the learner chooses. `packs/README.md`, "Sounds".

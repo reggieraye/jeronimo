@@ -1,0 +1,319 @@
+{
+  "id": "unit-a1-5-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the past and the subordinate clause",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again in the perfect tense.",
+              "prompts": [
+                {
+                  "prompt": "Ich lerne viel.",
+                  "answers": [
+                    "Ich habe viel gelernt."
+                  ],
+                  "items": [
+                    "de.rule.perfect-haben",
+                    "de.rule.participle-regular"
+                  ]
+                },
+                {
+                  "prompt": "Sie schreibt einen Brief.",
+                  "answers": [
+                    "Sie hat einen Brief geschrieben."
+                  ],
+                  "items": [
+                    "de.rule.participle-strong"
+                  ]
+                },
+                {
+                  "prompt": "Wir bezahlen.",
+                  "answers": [
+                    "Wir haben bezahlt."
+                  ],
+                  "items": [
+                    "de.rule.participle-no-ge"
+                  ]
+                },
+                {
+                  "prompt": "Er kauft ein.",
+                  "answers": [
+                    "Er hat eingekauft."
+                  ],
+                  "items": [
+                    "de.rule.participle-separable"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe nach Hause.",
+                  "answers": [
+                    "Ich bin nach Hause gegangen."
+                  ],
+                  "items": [
+                    "de.rule.perfect-with-sein"
+                  ]
+                },
+                {
+                  "prompt": "Sie bleibt zu Hause.",
+                  "answers": [
+                    "Sie ist zu Hause geblieben."
+                  ],
+                  "items": [
+                    "de.rule.perfect-with-sein"
+                  ]
+                },
+                {
+                  "prompt": "Wann stehst du auf?",
+                  "answers": [
+                    "Wann bist du aufgestanden?"
+                  ],
+                  "items": [
+                    "de.rule.perfect-sein-separable"
+                  ]
+                },
+                {
+                  "prompt": "Er schläft im Hotel.",
+                  "answers": [
+                    "Er hat im Hotel geschlafen."
+                  ],
+                  "items": [
+                    "de.rule.sein-or-haben"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Join the two sentences with the word in parentheses.",
+              "prompts": [
+                {
+                  "prompt": "Ich komme nicht. Ich bin krank. (weil)",
+                  "answers": [
+                    "Ich komme nicht, weil ich krank bin."
+                  ],
+                  "items": [
+                    "de.rule.weil-verb-last"
+                  ]
+                },
+                {
+                  "prompt": "Ich glaube. Sie ist müde. (dass)",
+                  "answers": [
+                    "Ich glaube, dass sie müde ist."
+                  ],
+                  "items": [
+                    "de.rule.dass-clause"
+                  ]
+                },
+                {
+                  "prompt": "Er ist müde. Er steht früh auf. (weil)",
+                  "answers": [
+                    "Er ist müde, weil er früh aufsteht."
+                  ],
+                  "items": [
+                    "de.rule.subordinate-separable-modal"
+                  ]
+                },
+                {
+                  "prompt": "Ich bin müde. Ich habe nicht geschlafen. (weil)",
+                  "answers": [
+                    "Ich bin müde, weil ich nicht geschlafen habe."
+                  ],
+                  "items": [
+                    "de.rule.subordinate-perfect"
+                  ]
+                }
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into German.",
+              "prompts": [
+                {
+                  "prompt": "What did you do yesterday? (to a friend)",
+                  "answers": [
+                    "Was hast du gestern gemacht?"
+                  ],
+                  "items": [
+                    "de.rule.perfect-question",
+                    "de.rule.participle-regular"
+                  ]
+                },
+                {
+                  "prompt": "I was in Berlin, and I had no time.",
+                  "answers": [
+                    "Ich war in Berlin, und ich hatte keine Zeit.",
+                    "Ich war in Berlin und ich hatte keine Zeit.",
+                    "Ich war in Berlin und hatte keine Zeit."
+                  ],
+                  "items": [
+                    "de.rule.war",
+                    "de.rule.hatte"
+                  ]
+                },
+                {
+                  "prompt": "His sister is here, and her brother is there.",
+                  "answers": [
+                    "Seine Schwester ist hier, und ihr Bruder ist dort.",
+                    "Seine Schwester ist hier und ihr Bruder ist dort.",
+                    "Seine Schwester ist hier, und ihr Bruder ist da.",
+                    "Seine Schwester ist hier und ihr Bruder ist da."
+                  ],
+                  "items": [
+                    "de.rule.possessive-forms"
+                  ]
+                },
+                {
+                  "prompt": "I am looking for my brother.",
+                  "answers": [
+                    "Ich suche meinen Bruder."
+                  ],
+                  "items": [
+                    "de.rule.possessive-accusative"
+                  ]
+                },
+                {
+                  "prompt": "That is a funny uncle and a nice aunt.",
+                  "answers": [
+                    "Das ist ein lustiger Onkel und eine nette Tante."
+                  ],
+                  "items": [
+                    "de.rule.adjective-after-ein"
+                  ]
+                },
+                {
+                  "prompt": "If I have time, I will come.",
+                  "answers": [
+                    "Wenn ich Zeit habe, komme ich.",
+                    "Ich komme, wenn ich Zeit habe."
+                  ],
+                  "items": [
+                    "de.rule.wenn-clause-first"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Hast du schon gegessen?",
+                  "target": true,
+                  "answers": [
+                    "Have you eaten yet?",
+                    "Have you already eaten?",
+                    "Have you eaten already?",
+                    "Did you eat yet?",
+                    "Did you already eat?",
+                    "Did you eat already?"
+                  ],
+                  "items": [
+                    "de.rule.perfect-question"
+                  ]
+                },
+                {
+                  "prompt": "Wir sind mit dem Zug nach Wien gefahren.",
+                  "target": true,
+                  "answers": [
+                    "We went to Vienna by train.",
+                    "We took the train to Vienna.",
+                    "We traveled to Vienna by train.",
+                    "We have gone to Vienna by train.",
+                    "We went by train to Vienna.",
+                    "We rode the train to Vienna.",
+                    "We traveled by train to Vienna."
+                  ],
+                  "items": [
+                    "de.rule.perfect-with-sein"
+                  ]
+                },
+                {
+                  "prompt": "Der alte Onkel hat einen langen Bart.",
+                  "target": true,
+                  "answers": [
+                    "The old uncle has a long beard."
+                  ],
+                  "items": [
+                    "de.rule.adjective-after-der",
+                    "de.rule.adjective-masculine-accusative"
+                  ]
+                },
+                {
+                  "prompt": "Ich bleibe zu Hause, denn ich bin krank.",
+                  "target": true,
+                  "answers": [
+                    "I am staying at home, for I am sick.",
+                    "I am staying home because I am sick.",
+                    "I am staying at home because I am sick.",
+                    "I'm staying home because I'm sick.",
+                    "I'm staying at home because I'm sick.",
+                    "I am staying at home, because I am sick.",
+                    "I am staying home, for I am sick.",
+                    "I am staying at home since I am sick.",
+                    "I am staying home since I am sick.",
+                    "I am staying at home because I am ill.",
+                    "I'm staying at home because I'm ill."
+                  ],
+                  "items": [
+                    "de.rule.weil-denn"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Ich habe gestern viel gelernt.",
+                "Sie hat einen Brief geschrieben.",
+                "Wir sind nach Hause gegangen.",
+                "Ich war in Berlin.",
+                "Seine Schwester ist sehr nett.",
+                "Ich komme nicht, weil ich krank bin."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences about your last weekend. Say what you did, where you went, who was with you, and why you did one of these things.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ],
+              "long": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

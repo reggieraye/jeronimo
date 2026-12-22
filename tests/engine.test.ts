@@ -220,10 +220,10 @@ describe('the learner’s place', () => {
     s.engine.beginAtLevel(s.id, 'de', 'B1');
     expect(s.at()).toMatchObject({ level: 'B1', next: 'third', behind: [SECTION, 'second'] });
     expect(s.engine.progress(s.id, 'de')).toBeCloseTo(0.4);
-    // The fourth of fourteen sections of A1.
+    // The fourth of the sixteen sections of A1. A review test is not counted.
     s.engine.beginAtSection(s.id, 'de', SECTION, START);
     expect(s.at()).toMatchObject({ level: 'A1', next: SECTION, behind: [] });
-    expect(s.engine.progress(s.id, 'de')).toBeCloseTo((3 / 14) * 0.2);
+    expect(s.engine.progress(s.id, 'de')).toBeCloseTo((3 / 16) * 0.2);
   });
 
   it('fills the bar page by page through the section at the place', () => {

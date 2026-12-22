@@ -59,7 +59,8 @@ describe('language packs', () => {
     expect(locate(german, 'consonants')).toMatchObject({ unit: 1, units: 5, lesson: 2, lessons: 3 });
     expect(locate(german, 'unit-a1-1-review')).toMatchObject({ unit: 1, lesson: 0, lessons: 3 });
     expect(levels[0]!.units[1]!.sections.map((s) => s.id)).toEqual(['nouns-and-gender', 'present-tense', 'word-order-and-questions', 'unit-a1-2-review']);
-    expect(levels[0]!.units[3]!.sections[0]!.id).toBeNull();
+    // Every section of A1 is written.
+    expect(levels[0]!.units.flatMap((u) => u.sections).every((s) => s.id !== null)).toBe(true);
     const place = locate(german, nouns.id)!;
     expect(placeName(place)).toBe('Level A1, Unit 2');
     expect(place.unitTitle).toBe('Nouns and Verbs');
