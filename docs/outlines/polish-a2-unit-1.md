@@ -17,7 +17,7 @@ Polish marks the sex of the speaker in the past tense, so a woman says *byłam* 
 ### 1. The Past Tense
 
 - **Graded reading:** Maria Skłodowska's childhood in Warsaw under Russian rule, when she studied in secret at the "Flying University". The details will be checked.
-- **To learn by heart:** *Gdzie się podziały tamte prywatki* is in copyright, so the passage is a proverb: *Czym skorupka za młodu nasiąknie, tym na starość trąci.*
+- **To learn by heart:** *Czym skorupka za młodu nasiąknie, tym na starość trąci*, the proverb.
 - **Listening:** someone remembers their grandmother's kitchen.
 - **Conversation:** with Zofia, about your childhood. Say where you lived, what your home was like, and what you did after school.
 - **First idea for the artwork:** a pastel of a child by Stanisław Wyspiański.
