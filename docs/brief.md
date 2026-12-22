@@ -19,7 +19,7 @@ A local desktop app for learning languages to conversational fluency. One engine
 
 ## Editorial vision
 
-The content teaches the culture along with the language. Most of it is traditional: the greatest writers, and the events, places, and works that educated people in that culture know. At least a quarter belongs to the twenty-first century, much of it as emails and text messages. About 15% is long-tail: unexpected, funny, and not found in standard textbooks. Nothing is overtly sexual, partisan, or occult. The rules and examples are in `docs/course.md`.
+The content teaches the culture along with the language. Most of it is traditional: the greatest writers, and the events, places, and works that educated people in that culture know. At least a quarter belongs to the twenty-first century, much of it as emails and text messages. About 15% is long-tail: unexpected, funny, and not found in standard textbooks. Nothing is overtly sexual, partisan, or occult. The occasional vulgarity is fine, given their ubiquity and importance in communication. Full rules and examples are in `docs/course.md`.
 
 ## Learning design
 

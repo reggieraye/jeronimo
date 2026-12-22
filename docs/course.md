@@ -253,9 +253,8 @@ A long-tail scene is played straight and does its work. It calls for the section
 
 Limits:
 
-- Nothing is overtly sexual, partisan, or occult. A flirtation stays light. A ghost is a comic or literary figure.
+- Nothing is overtly sexual, partisan, or occult. A flirtation stays light. 
 - Politics is treated as history, as language, and as satire. The course takes no side in a current contest.
-- A crime in a comic scene is a plot, and gives no instruction that would be useful in committing one.
 - Facts are real and carry a source. Folklore is the actual folklore of a named people or place.
 - Invented scenes are plainly invented. No invented words are presented as a real quotation.
 - A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
