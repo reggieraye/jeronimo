@@ -35,6 +35,7 @@ The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approv
 - A recording is read by a voice of either sex, so its speaker never says which they are.
 - A new section is marked `draft` in the course until Reggie has approved it, and its artwork is marked unapproved until he has chosen it.
 - Sections can be written in parallel by several authors, each in a folder of their own, and merged afterward. Every one is proofread before it is merged.
+- Before a new unit is shown to Reggie, a fresh reader plays a learner through it page by page and reports where a learner is stuck, misled, or marked wrong unfairly. The faults are fixed first. The `audit-course` skill describes how.
 
 ## How a course is built
 

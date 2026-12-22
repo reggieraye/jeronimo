@@ -4,6 +4,11 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Tests that cost money are welcome, up to 10 dollars a day. Each is aimed at a question. Nothing is tested wholesale.
+- Tests have two fixed places in the build. A learner walk-through is run on every new unit before Reggie sees it, and a click-through of the app is run before every release and after any change to how a section is moved through. `docs/course.md`, "Writing a section", and `docs/brief.md`, phase 7.
+- A test is handed in by a button that reads "Finish the test". A test with nothing written in it is not graded, and its answers are not shown.
+- The conversation and its feedback are checked off in the left column only when a conversation was held.
+- No pictures of furniture are shown. No set from one hand could be found, and the rule asks for one. `docs/design.md`, "Settled rules".
 - Small pictures in line are added inside lessons, one or two to a section, over a list of words or before a reading. A picture stands over the text and never beside it. `docs/design.md`, "Settled rules", and `packs/README.md`, "Pictures".
 - Every picture is trimmed to the edges of its ink before it is added, so that it lines up with the left edge of the text. `tools/trim-picture.py` does this. `docs/design.md`, "Settled rules".
 - Reggie approved three wood engravings after Ludwig Richter: the wolf and the kids, wind and rain, and the Evening Song. The pictures of furniture wait for a better matched set.

@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { locate } from '../../../shared/course';
+import { answerPlaces } from '../../../shared/places';
 import type { LoadedPack, Position, Profile, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { instructionIn } from '../../../shared/coursetext';
 import { InstructionContext, PackContext } from '../text';
 import { AnswersProvider, useSectionAnswers } from '../parts/answers';
-import { TalkProvider, useSectionTalk } from '../parts/conversation';
+import { hasSpoken, TalkProvider, useSectionTalk } from '../parts/conversation';
 import { usePreparedRecordings } from '../parts/Listening';
 import { PageView } from '../parts/pages';
 import { Logotype } from '../parts/Logotype';
@@ -80,6 +81,10 @@ export function SectionScreen({
   const atEnd = lastPage && lastPart;
   // A test not yet taken, or not passed, is taken before the section can be finished. One that cannot be graded yet does not hold the learner back.
   const mustTake = atEnd && !answers.busy && (answers.taking || answers.saved.test?.passed === false);
+  // The page before the result is where the test is handed in, and its button says so.
+  const handsIn = lastPart && part.kind === 'test' && at.page === part.pages.length - 2 && answers.taking;
+  // A test with nothing written in it was only looked at. It is not graded, and its answers are not shown.
+  const written = () => answerPlaces(section).some((p) => p.test && answers.value(p.place).trim() !== '');
 
   const forward = async () => {
     // With no place in the course yet, going on from the first page is how one is chosen.
@@ -93,7 +98,7 @@ export function SectionScreen({
     } else if (!lastPage) {
       go({ part: at.part, page: at.page + 1 }, true);
       // The last page of the test shows the result, so reaching it hands the test in.
-      if (lastPart && at.page + 1 === part.pages.length - 1 && answers.taking) void answers.submitTest();
+      if (handsIn && written()) void answers.submitTest();
     } else if (!lastPart) go({ part: at.part + 1, page: 0 }, true);
     else {
       // The contents are read afresh once the section is recorded as finished.
@@ -121,6 +126,8 @@ export function SectionScreen({
   );
 
   // A part the learner has gone past carries a check at the right edge of the menu.
+  // The conversation and its feedback carry one only when a conversation was held.
+  const passed = (index: number) => index < furthest.part && (!['speaking', 'debrief'].includes(section.parts[index]!.kind) || hasSpoken(talk.latest));
   const done = (
     <svg className="check" viewBox="0 0 20 20" role="img" aria-label="Completed">
       <path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" strokeWidth="2" />
@@ -172,7 +179,7 @@ export function SectionScreen({
               return (
                 <div key={p.kind} className="rail-item t-rail here" aria-current="step">
                   {kept(p.title)}
-                  {index < furthest.part && done}
+                  {passed(index) && done}
                 </div>
               );
             }
@@ -180,7 +187,7 @@ export function SectionScreen({
               return (
                 <button key={p.kind} className="rail-item t-rail" onClick={() => go({ part: index, page: 0 })}>
                   {kept(p.title)}
-                  {index < furthest.part && done}
+                  {passed(index) && done}
                 </button>
               );
             }
@@ -212,7 +219,7 @@ export function SectionScreen({
               Back
             </button>
             <button className="action" onClick={() => void forward()} disabled={atEnd && answers.busy}>
-              {mustTake ? (answers.saved.test ? 'Take the test again' : 'Take the test') : atEnd ? 'Finish' : 'Continue'}
+              {mustTake ? (answers.saved.test ? 'Take the test again' : 'Take the test') : atEnd ? 'Finish' : handsIn ? 'Finish the test' : 'Continue'}
             </button>
           </div>
         </div>
