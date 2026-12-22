@@ -6,9 +6,10 @@ Jeronimo is a desktop language-learning app. Reggie Raye directs, and Claude bui
 
 | Before | Read |
 | --- | --- |
-| Any work | `docs/brief.md`: what is being built, and where the build stands |
+| Any work | `docs/brief.md`: what is being built. `docs/status.md`: where the build stands, what is unfinished, and the next step |
 | Anything a learner sees, and any prose | `docs/design.md`: the look, the type, the spacing, and the writing rules |
 | Any content in `packs/` | `docs/course.md` and `packs/README.md` |
+| Writing a unit | The `write-unit` skill, and "Writing a section" in `docs/course.md` |
 | Reopening a question | `docs/decisions.md`: what was decided, and when |
 
 `docs/archive/` holds the original specification. It is history, and the documents above win.
@@ -21,6 +22,7 @@ Jeronimo is a desktop language-learning app. Reggie Raye directs, and Claude bui
 - Ask before adding any dependency, service, or screen the brief does not name.
 - When he decides something, add a line to `docs/decisions.md`, and change the document it belongs in.
 - Keep no list of open questions in the documents. Raise a pending decision with him in conversation, when it matters.
+- At the end of a session, rewrite `docs/status.md`.
 
 ## Rules that are broken most easily
 

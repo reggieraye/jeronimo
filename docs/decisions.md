@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Where the build stands is kept in `docs/status.md`, rewritten at the end of every session. The brief no longer holds it.
+- The method of writing a unit is the `write-unit` skill, with its briefs and scripts in `tools/`. The rules for a section stay in `docs/course.md` and are not repeated in `CLAUDE.md`.
+- Reggie approved the eleven pictures in line for the German sections, and the three plates and two pictures of Polish A1, Unit 1.
 - Reggie approved the portraits of the four Polish partners: Modrzejewska for Zofia, Grocholska for Agnieszka, Korzeniowski for Marek, and Lipiński for Piotr.
 - Reggie approved the twelve pictures in line for the Spanish sections, the Polish tile, and the three French plates and the French tile.
 - The users at launch are Reggie, for all nine languages, with Spanish and German first, Andrea for Spanish, and Reggie's mother for Polish. `docs/brief.md`, "What it is".
