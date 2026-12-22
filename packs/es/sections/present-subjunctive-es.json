@@ -17,622 +17,6 @@
       ]
     },
     {
-      "kind": "grammar",
-      "title": "Grammar: forms and uses",
-      "pages": [
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": "The forms from the yo form",
-              "body": [
-                "The present subjunctive is formed from the present. Take the form for *yo*, remove the *‑o*, and add the endings. Verbs in *‑ar* take endings with *e*: *‑e, ‑es, ‑e, ‑emos, ‑éis, ‑en*. Verbs in *‑er* and *‑ir* take endings with *a*: *‑a, ‑as, ‑a, ‑amos, ‑áis, ‑an*.",
-                "Because it starts from the form for *yo*, a verb such as *tener* keeps its *g* in every person: *tengo*, *que tenga*. The form for *vosotros* is used only in Spain."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "hablar",
-                  "comer",
-                  "vivir",
-                  "tener"
-                ],
-                "rows": [
-                  {
-                    "label": "Present, yo",
-                    "cells": [
-                      "habl*o*",
-                      "com*o*",
-                      "viv*o*",
-                      "teng*o*"
-                    ]
-                  },
-                  {
-                    "label": "yo",
-                    "cells": [
-                      "habl*e*",
-                      "com*a*",
-                      "viv*a*",
-                      "teng*a*"
-                    ]
-                  },
-                  {
-                    "label": "tú",
-                    "cells": [
-                      "habl*es*",
-                      "com*as*",
-                      "viv*as*",
-                      "teng*as*"
-                    ]
-                  },
-                  {
-                    "label": "él, ella, usted",
-                    "cells": [
-                      "habl*e*",
-                      "com*a*",
-                      "viv*a*",
-                      "teng*a*"
-                    ]
-                  },
-                  {
-                    "label": "nosotros",
-                    "cells": [
-                      "habl*emos*",
-                      "com*amos*",
-                      "viv*amos*",
-                      "teng*amos*"
-                    ]
-                  },
-                  {
-                    "label": "vosotros",
-                    "cells": [
-                      "habl*éis*",
-                      "com*áis*",
-                      "viv*áis*",
-                      "teng*áis*"
-                    ]
-                  },
-                  {
-                    "label": "ellos, ustedes",
-                    "cells": [
-                      "habl*en*",
-                      "com*an*",
-                      "viv*an*",
-                      "teng*an*"
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": "Changes in the stem and in spelling",
-              "body": [
-                "Verbs that change their stem in the present change it here too, except in the forms for *nosotros* and *vosotros*: *piense*, *pensemos*. Verbs in *‑ir* such as *pedir* and *dormir* keep a small change in those two forms as well: *pidamos*, *durmamos*.",
-                "Some verbs change their spelling to keep their sound. Before an *e*, a *c* becomes *qu*, a *g* becomes *gu*, and a *z* becomes *c*: *saque*, *pague*, *empiece*.",
-                "A verb with an irregular form for *yo*, such as *hacer*, *decir*, *poner*, or *conocer*, keeps it in every person: *hago*, *que hagamos*."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "Present, yo",
-                  "Subjunctive, yo",
-                  "Subjunctive, nosotros"
-                ],
-                "rows": [
-                  {
-                    "label": "pensar",
-                    "cells": [
-                      "pienso",
-                      "*piense*",
-                      "*pensemos*"
-                    ]
-                  },
-                  {
-                    "label": "volver",
-                    "cells": [
-                      "vuelvo",
-                      "*vuelva*",
-                      "*volvamos*"
-                    ]
-                  },
-                  {
-                    "label": "pedir",
-                    "cells": [
-                      "pido",
-                      "*pida*",
-                      "*pidamos*"
-                    ]
-                  },
-                  {
-                    "label": "dormir",
-                    "cells": [
-                      "duermo",
-                      "*duerma*",
-                      "*durmamos*"
-                    ]
-                  },
-                  {
-                    "label": "hacer",
-                    "cells": [
-                      "hago",
-                      "*haga*",
-                      "*hagamos*"
-                    ]
-                  },
-                  {
-                    "label": "decir",
-                    "cells": [
-                      "digo",
-                      "*diga*",
-                      "*digamos*"
-                    ]
-                  },
-                  {
-                    "label": "poner",
-                    "cells": [
-                      "pongo",
-                      "*ponga*",
-                      "*pongamos*"
-                    ]
-                  },
-                  {
-                    "label": "conocer",
-                    "cells": [
-                      "conozco",
-                      "*conozca*",
-                      "*conozcamos*"
-                    ]
-                  },
-                  {
-                    "label": "sacar",
-                    "cells": [
-                      "saco",
-                      "*saque*",
-                      "*saquemos*"
-                    ]
-                  },
-                  {
-                    "label": "pagar",
-                    "cells": [
-                      "pago",
-                      "*pague*",
-                      "*paguemos*"
-                    ]
-                  },
-                  {
-                    "label": "empezar",
-                    "cells": [
-                      "empiezo",
-                      "*empiece*",
-                      "*empecemos*"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "type": "rule",
-              "heading": "Six irregular verbs",
-              "body": [
-                "The form for *yo* of these six verbs does not end in *‑o*, so they have forms of their own. *Dé* has a written accent, which tells it apart from the preposition *de*. *Haya* is the subjunctive of *hay*."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "ser",
-                  "estar",
-                  "ir",
-                  "dar",
-                  "saber",
-                  "haber"
-                ],
-                "rows": [
-                  {
-                    "label": "Present, yo",
-                    "cells": [
-                      "soy",
-                      "estoy",
-                      "voy",
-                      "doy",
-                      "sé",
-                      "he"
-                    ]
-                  },
-                  {
-                    "label": "yo",
-                    "cells": [
-                      "*sea*",
-                      "*esté*",
-                      "*vaya*",
-                      "*dé*",
-                      "*sepa*",
-                      "*haya*"
-                    ]
-                  },
-                  {
-                    "label": "tú",
-                    "cells": [
-                      "*seas*",
-                      "*estés*",
-                      "*vayas*",
-                      "*des*",
-                      "*sepas*",
-                      "*hayas*"
-                    ]
-                  },
-                  {
-                    "label": "él, ella, usted",
-                    "cells": [
-                      "*sea*",
-                      "*esté*",
-                      "*vaya*",
-                      "*dé*",
-                      "*sepa*",
-                      "*haya*"
-                    ]
-                  },
-                  {
-                    "label": "nosotros",
-                    "cells": [
-                      "*seamos*",
-                      "*estemos*",
-                      "*vayamos*",
-                      "*demos*",
-                      "*sepamos*",
-                      "*hayamos*"
-                    ]
-                  },
-                  {
-                    "label": "vosotros",
-                    "cells": [
-                      "*seáis*",
-                      "*estéis*",
-                      "*vayáis*",
-                      "*deis*",
-                      "*sepáis*",
-                      "*hayáis*"
-                    ]
-                  },
-                  {
-                    "label": "ellos, ustedes",
-                    "cells": [
-                      "*sean*",
-                      "*estén*",
-                      "*vayan*",
-                      "*den*",
-                      "*sepan*",
-                      "*hayan*"
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": "When to use it",
-              "body": [
-                "The subjunctive follows verbs and expressions of wanting, asking, feeling, doubt, and necessity, when *que* and a new subject come after them. It serves for both the present and the future.",
-                "*Creer que* and *pensar que* take the indicative in an ordinary statement. In the negative they express doubt, and the subjunctive follows: *Creo que es fácil*. *No creo que sea fácil*.",
-                "*Ojalá* expresses a wish. It always takes the subjunctive, with or without *que*."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "Expression",
-                  "Example"
-                ],
-                "rows": [
-                  {
-                    "label": "Wanting and asking",
-                    "cells": [
-                      "querer que, pedir que, preferir que",
-                      "Quiero que *laves* los trastes."
-                    ]
-                  },
-                  {
-                    "label": "Feeling",
-                    "cells": [
-                      "me alegra que, me molesta que, tener miedo de que",
-                      "Me alegra que *vivas* aquí."
-                    ]
-                  },
-                  {
-                    "label": "Doubt",
-                    "cells": [
-                      "dudar que, no creer que",
-                      "Dudo que *sea* tan fácil."
-                    ]
-                  },
-                  {
-                    "label": "Necessity",
-                    "cells": [
-                      "es importante que, es necesario que",
-                      "Es importante que *paguemos* a tiempo."
-                    ]
-                  },
-                  {
-                    "label": "Wishes",
-                    "cells": [
-                      "ojalá, ojalá que",
-                      "Ojalá que *haya* agua caliente."
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "type": "rule",
-              "heading": "One subject or two",
-              "body": [
-                "The subjunctive appears when there are two different subjects: one person wants something, and another does it. If the subject is the same, the infinitive is used.",
-                "After *es importante* and *es necesario*, the infinitive gives a general rule that applies to everyone."
-              ],
-              "examples": [
-                {
-                  "target": "Quiero *mudarme*.",
-                  "gloss": "I want to move."
-                },
-                {
-                  "target": "Quiero que *te mudes*.",
-                  "gloss": "I want you to move."
-                },
-                {
-                  "target": "Me alegra *estar* aquí. Me alegra que *estés* aquí.",
-                  "gloss": "I am glad to be here. I am glad that you are here."
-                },
-                {
-                  "target": "Es importante *ahorrar*. Es importante que *ahorres*.",
-                  "gloss": "It is important to save. It is important that you save."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Escribe el verbo en presente de subjuntivo.",
-                "english": "Write the verb in the present subjunctive."
-              },
-              "prompts": [
-                {
-                  "prompt": "hacer, tú",
-                  "answers": [
-                    "hagas",
-                    "tú hagas",
-                    "que tú hagas",
-                    "que hagas"
-                  ]
-                },
-                {
-                  "prompt": "ser, nosotros",
-                  "answers": [
-                    "seamos",
-                    "nosotros seamos",
-                    "que nosotros seamos",
-                    "que seamos"
-                  ]
-                },
-                {
-                  "prompt": "ir, ellos",
-                  "answers": [
-                    "vayan",
-                    "ellos vayan",
-                    "que ellos vayan",
-                    "que vayan"
-                  ]
-                },
-                {
-                  "prompt": "dar, él",
-                  "answers": [
-                    "dé",
-                    "él dé",
-                    "que él dé",
-                    "que dé"
-                  ]
-                },
-                {
-                  "prompt": "saber, yo",
-                  "answers": [
-                    "sepa",
-                    "yo sepa",
-                    "que yo sepa",
-                    "que sepa"
-                  ]
-                },
-                {
-                  "prompt": "dormir, nosotros",
-                  "answers": [
-                    "durmamos",
-                    "nosotros durmamos",
-                    "que nosotros durmamos",
-                    "que durmamos"
-                  ]
-                },
-                {
-                  "prompt": "sacar, ustedes",
-                  "answers": [
-                    "saquen",
-                    "ustedes saquen",
-                    "que ustedes saquen",
-                    "que saquen"
-                  ]
-                },
-                {
-                  "prompt": "empezar, yo",
-                  "answers": [
-                    "empiece",
-                    "yo empiece",
-                    "que yo empiece",
-                    "que empiece"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Vuelve a escribir cada oración. Empieza con las palabras entre paréntesis.",
-                "english": "Rewrite each sentence. Begin with the words in parentheses."
-              },
-              "prompts": [
-                {
-                  "prompt": "Lavas los trastes. (Quiero que)",
-                  "answers": [
-                    "Quiero que laves los trastes."
-                  ]
-                },
-                {
-                  "prompt": "Pagamos la renta a tiempo. (Es importante que)",
-                  "answers": [
-                    "Es importante que paguemos la renta a tiempo."
-                  ]
-                },
-                {
-                  "prompt": "Tu hermano vive con nosotros. (Me alegra que)",
-                  "answers": [
-                    "Me alegra que tu hermano viva con nosotros."
-                  ]
-                },
-                {
-                  "prompt": "El perro está solo todo el día. (Me preocupa que)",
-                  "answers": [
-                    "Me preocupa que el perro esté solo todo el día."
-                  ]
-                },
-                {
-                  "prompt": "Lucía sabe cocinar. (Dudo que)",
-                  "answers": [
-                    "Dudo que Lucía sepa cocinar."
-                  ]
-                },
-                {
-                  "prompt": "Hay agua caliente mañana. (Ojalá que)",
-                  "answers": [
-                    "Ojalá que haya agua caliente mañana.",
-                    "Ojalá que mañana haya agua caliente."
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Completa cada oración con el verbo entre paréntesis, en infinitivo o en subjuntivo.",
-                "english": "Complete each sentence with the verb in parentheses, in the infinitive or the subjunctive."
-              },
-              "prompts": [
-                {
-                  "prompt": "Quiero ___ (vivir) cerca de la universidad.",
-                  "answers": [
-                    "vivir"
-                  ]
-                },
-                {
-                  "prompt": "Mis papás quieren que yo ___ (vivir) con ellos.",
-                  "answers": [
-                    "viva"
-                  ]
-                },
-                {
-                  "prompt": "Me alegra ___ (tener) una recámara para mí.",
-                  "answers": [
-                    "tener"
-                  ]
-                },
-                {
-                  "prompt": "Me alegra que tú ___ (tener) una recámara grande.",
-                  "answers": [
-                    "tengas"
-                  ]
-                },
-                {
-                  "prompt": "Es importante ___ (sacar) la basura los martes.",
-                  "answers": [
-                    "sacar"
-                  ]
-                },
-                {
-                  "prompt": "Es importante que alguien ___ (sacar) la basura los martes.",
-                  "answers": [
-                    "saque"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Traduce al español.",
-                "english": "Translate into Spanish."
-              },
-              "prompts": [
-                {
-                  "prompt": "I want you to wash the dishes.",
-                  "answers": [
-                    "Quiero que laves los trastes.",
-                    "Quiero que tú laves los trastes.",
-                    "Quiero que laves los platos.",
-                    "Quiero que tú laves los platos.",
-                    "Quiero que laven los trastes.",
-                    "Quiero que lave los trastes."
-                  ]
-                },
-                {
-                  "prompt": "It is important that we pay the rent on time.",
-                  "answers": [
-                    "Es importante que paguemos la renta a tiempo.",
-                    "Es importante que nosotros paguemos la renta a tiempo.",
-                    "Es importante que paguemos el alquiler a tiempo."
-                  ]
-                },
-                {
-                  "prompt": "I doubt that she knows how to cook.",
-                  "answers": [
-                    "Dudo que sepa cocinar.",
-                    "Dudo que ella sepa cocinar."
-                  ]
-                },
-                {
-                  "prompt": "I hope there is hot water.",
-                  "answers": [
-                    "Ojalá haya agua caliente.",
-                    "Ojalá que haya agua caliente.",
-                    "Espero que haya agua caliente."
-                  ]
-                },
-                {
-                  "prompt": "I want to move in March.",
-                  "answers": [
-                    "Quiero mudarme en marzo.",
-                    "Me quiero mudar en marzo.",
-                    "Yo quiero mudarme en marzo."
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "kind": "items",
       "title": "Vocabulary: sharing an apartment, household tasks, and feelings",
       "pages": [
@@ -1034,6 +418,660 @@
                   },
                   "example": "Avísame si vas a llegar tarde.",
                   "exampleGloss": "Let me know if you are going to be late."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: forms and uses",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The forms from the yo form",
+              "body": [
+                "The present subjunctive is formed from the present. Take the form for *yo*, remove the *‑o*, and add the endings. Verbs in *‑ar* take endings with *e*: *‑e, ‑es, ‑e, ‑emos, ‑éis, ‑en*. Verbs in *‑er* and *‑ir* take endings with *a*: *‑a, ‑as, ‑a, ‑amos, ‑áis, ‑an*.",
+                "Because it starts from the form for *yo*, a verb such as *tener* keeps its *g* in every person: *tengo*, *que tenga*. The form for *vosotros* is used only in Spain."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "hablar",
+                  "comer",
+                  "vivir",
+                  "tener"
+                ],
+                "rows": [
+                  {
+                    "label": "Present, yo",
+                    "cells": [
+                      "habl*o*",
+                      "com*o*",
+                      "viv*o*",
+                      "teng*o*"
+                    ]
+                  },
+                  {
+                    "label": "yo",
+                    "cells": [
+                      "habl*e*",
+                      "com*a*",
+                      "viv*a*",
+                      "teng*a*"
+                    ]
+                  },
+                  {
+                    "label": "tú",
+                    "cells": [
+                      "habl*es*",
+                      "com*as*",
+                      "viv*as*",
+                      "teng*as*"
+                    ]
+                  },
+                  {
+                    "label": "él, ella, usted",
+                    "cells": [
+                      "habl*e*",
+                      "com*a*",
+                      "viv*a*",
+                      "teng*a*"
+                    ]
+                  },
+                  {
+                    "label": "nosotros",
+                    "cells": [
+                      "habl*emos*",
+                      "com*amos*",
+                      "viv*amos*",
+                      "teng*amos*"
+                    ]
+                  },
+                  {
+                    "label": "vosotros",
+                    "cells": [
+                      "habl*éis*",
+                      "com*áis*",
+                      "viv*áis*",
+                      "teng*áis*"
+                    ]
+                  },
+                  {
+                    "label": "ellos, ustedes",
+                    "cells": [
+                      "habl*en*",
+                      "com*an*",
+                      "viv*an*",
+                      "teng*an*"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "Changes in the stem and in spelling",
+              "body": [
+                "Verbs that change their stem in the present change it here too, except in the forms for *nosotros* and *vosotros*: *piense*, *pensemos*. Verbs in *‑ir* such as *pedir* and *dormir* keep a small change in those two forms as well: *pidamos*, *durmamos*.",
+                "Some verbs change their spelling to keep their sound. Before an *e*, a *c* becomes *qu*, a *g* becomes *gu*, and a *z* becomes *c*: *saque*, *pague*, *empiece*.",
+                "A verb with an irregular form for *yo*, such as *hacer*, *decir*, *poner*, or *conocer*, keeps it in every person: *hago*, *que hagamos*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Present, yo",
+                  "Subjunctive, yo",
+                  "Subjunctive, nosotros"
+                ],
+                "rows": [
+                  {
+                    "label": "pensar",
+                    "cells": [
+                      "pienso",
+                      "*piense*",
+                      "*pensemos*"
+                    ]
+                  },
+                  {
+                    "label": "volver",
+                    "cells": [
+                      "vuelvo",
+                      "*vuelva*",
+                      "*volvamos*"
+                    ]
+                  },
+                  {
+                    "label": "pedir",
+                    "cells": [
+                      "pido",
+                      "*pida*",
+                      "*pidamos*"
+                    ]
+                  },
+                  {
+                    "label": "dormir",
+                    "cells": [
+                      "duermo",
+                      "*duerma*",
+                      "*durmamos*"
+                    ]
+                  },
+                  {
+                    "label": "hacer",
+                    "cells": [
+                      "hago",
+                      "*haga*",
+                      "*hagamos*"
+                    ]
+                  },
+                  {
+                    "label": "decir",
+                    "cells": [
+                      "digo",
+                      "*diga*",
+                      "*digamos*"
+                    ]
+                  },
+                  {
+                    "label": "poner",
+                    "cells": [
+                      "pongo",
+                      "*ponga*",
+                      "*pongamos*"
+                    ]
+                  },
+                  {
+                    "label": "conocer",
+                    "cells": [
+                      "conozco",
+                      "*conozca*",
+                      "*conozcamos*"
+                    ]
+                  },
+                  {
+                    "label": "sacar",
+                    "cells": [
+                      "saco",
+                      "*saque*",
+                      "*saquemos*"
+                    ]
+                  },
+                  {
+                    "label": "pagar",
+                    "cells": [
+                      "pago",
+                      "*pague*",
+                      "*paguemos*"
+                    ]
+                  },
+                  {
+                    "label": "empezar",
+                    "cells": [
+                      "empiezo",
+                      "*empiece*",
+                      "*empecemos*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "Six irregular verbs",
+              "body": [
+                "The form for *yo* of these six verbs does not end in *‑o*, so they have forms of their own. *Dé* has a written accent, which tells it apart from the preposition *de*. *Haya* is the subjunctive of *hay*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "ser",
+                  "estar",
+                  "ir",
+                  "dar",
+                  "saber",
+                  "haber"
+                ],
+                "rows": [
+                  {
+                    "label": "Present, yo",
+                    "cells": [
+                      "soy",
+                      "estoy",
+                      "voy",
+                      "doy",
+                      "sé",
+                      "he"
+                    ]
+                  },
+                  {
+                    "label": "yo",
+                    "cells": [
+                      "*sea*",
+                      "*esté*",
+                      "*vaya*",
+                      "*dé*",
+                      "*sepa*",
+                      "*haya*"
+                    ]
+                  },
+                  {
+                    "label": "tú",
+                    "cells": [
+                      "*seas*",
+                      "*estés*",
+                      "*vayas*",
+                      "*des*",
+                      "*sepas*",
+                      "*hayas*"
+                    ]
+                  },
+                  {
+                    "label": "él, ella, usted",
+                    "cells": [
+                      "*sea*",
+                      "*esté*",
+                      "*vaya*",
+                      "*dé*",
+                      "*sepa*",
+                      "*haya*"
+                    ]
+                  },
+                  {
+                    "label": "nosotros",
+                    "cells": [
+                      "*seamos*",
+                      "*estemos*",
+                      "*vayamos*",
+                      "*demos*",
+                      "*sepamos*",
+                      "*hayamos*"
+                    ]
+                  },
+                  {
+                    "label": "vosotros",
+                    "cells": [
+                      "*seáis*",
+                      "*estéis*",
+                      "*vayáis*",
+                      "*deis*",
+                      "*sepáis*",
+                      "*hayáis*"
+                    ]
+                  },
+                  {
+                    "label": "ellos, ustedes",
+                    "cells": [
+                      "*sean*",
+                      "*estén*",
+                      "*vayan*",
+                      "*den*",
+                      "*sepan*",
+                      "*hayan*"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "When to use it",
+              "body": [
+                "The subjunctive follows verbs and expressions of wanting, asking, feeling, doubt, and necessity, when *que* and a new subject come after them. It serves for both the present and the future.",
+                "*Creer que* and *pensar que* take the indicative in an ordinary statement. In the negative they express doubt, and the subjunctive follows: *Creo que es fácil*. *No creo que sea fácil*.",
+                "*Ojalá* expresses a wish. It always takes the subjunctive, with or without *que*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Expression",
+                  "Example"
+                ],
+                "rows": [
+                  {
+                    "label": "Wanting and asking",
+                    "cells": [
+                      "querer que, pedir que, preferir que",
+                      "Quiero que *laves* los trastes."
+                    ]
+                  },
+                  {
+                    "label": "Feeling",
+                    "cells": [
+                      "me alegra que, me molesta que, tener miedo de que",
+                      "Me alegra que *vivas* aquí."
+                    ]
+                  },
+                  {
+                    "label": "Doubt",
+                    "cells": [
+                      "dudar que, no creer que",
+                      "Dudo que *sea* tan fácil."
+                    ]
+                  },
+                  {
+                    "label": "Necessity",
+                    "cells": [
+                      "es importante que, es necesario que",
+                      "Es importante que *paguemos* a tiempo."
+                    ]
+                  },
+                  {
+                    "label": "Wishes",
+                    "cells": [
+                      "ojalá, ojalá que",
+                      "Ojalá que *haya* agua caliente."
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "One subject or two",
+              "body": [
+                "The subjunctive appears when there are two different subjects: one person wants something, and another does it. If the subject is the same, the infinitive is used.",
+                "After *es importante* and *es necesario*, the infinitive gives a general rule that applies to everyone."
+              ],
+              "examples": [
+                {
+                  "target": "Quiero *mudarme*.",
+                  "gloss": "I want to move."
+                },
+                {
+                  "target": "Quiero que *te mudes*.",
+                  "gloss": "I want you to move."
+                },
+                {
+                  "target": "Me alegra *estar* aquí. Me alegra que *estés* aquí.",
+                  "gloss": "I am glad to be here. I am glad that you are here."
+                },
+                {
+                  "target": "Es importante *ahorrar*. Es importante que *ahorres*.",
+                  "gloss": "It is important to save. It is important that you save."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Escribe el verbo en presente de subjuntivo.",
+                "english": "Write the verb in the present subjunctive."
+              },
+              "prompts": [
+                {
+                  "prompt": "hacer, tú",
+                  "answers": [
+                    "hagas",
+                    "tú hagas",
+                    "que tú hagas",
+                    "que hagas",
+                    "Hagas",
+                    "Tú hagas",
+                    "Que tú hagas",
+                    "Que hagas"
+                  ]
+                },
+                {
+                  "prompt": "ser, nosotros",
+                  "answers": [
+                    "seamos",
+                    "nosotros seamos",
+                    "que nosotros seamos",
+                    "que seamos",
+                    "Seamos",
+                    "Nosotros seamos",
+                    "Que nosotros seamos",
+                    "Que seamos"
+                  ]
+                },
+                {
+                  "prompt": "ir, ellos",
+                  "answers": [
+                    "vayan",
+                    "ellos vayan",
+                    "que ellos vayan",
+                    "que vayan",
+                    "Vayan",
+                    "Ellos vayan",
+                    "Que ellos vayan",
+                    "Que vayan"
+                  ]
+                },
+                {
+                  "prompt": "dar, él",
+                  "answers": [
+                    "dé",
+                    "él dé",
+                    "que él dé",
+                    "que dé",
+                    "Dé",
+                    "Él dé",
+                    "Que él dé",
+                    "Que dé"
+                  ]
+                },
+                {
+                  "prompt": "saber, yo",
+                  "answers": [
+                    "sepa",
+                    "yo sepa",
+                    "que yo sepa",
+                    "que sepa",
+                    "Sepa",
+                    "Yo sepa",
+                    "Que yo sepa",
+                    "Que sepa"
+                  ]
+                },
+                {
+                  "prompt": "dormir, nosotros",
+                  "answers": [
+                    "durmamos",
+                    "nosotros durmamos",
+                    "que nosotros durmamos",
+                    "que durmamos",
+                    "Durmamos",
+                    "Nosotros durmamos",
+                    "Que nosotros durmamos",
+                    "Que durmamos"
+                  ]
+                },
+                {
+                  "prompt": "sacar, ustedes",
+                  "answers": [
+                    "saquen",
+                    "ustedes saquen",
+                    "que ustedes saquen",
+                    "que saquen",
+                    "Saquen",
+                    "Ustedes saquen",
+                    "Que ustedes saquen",
+                    "Que saquen"
+                  ]
+                },
+                {
+                  "prompt": "empezar, yo",
+                  "answers": [
+                    "empiece",
+                    "yo empiece",
+                    "que yo empiece",
+                    "que empiece",
+                    "Empiece",
+                    "Yo empiece",
+                    "Que yo empiece",
+                    "Que empiece"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Vuelve a escribir cada oración. Empieza con las palabras entre paréntesis.",
+                "english": "Rewrite each sentence. Begin with the words in parentheses."
+              },
+              "prompts": [
+                {
+                  "prompt": "Lavas los trastes. (Quiero que)",
+                  "answers": [
+                    "Quiero que laves los trastes."
+                  ]
+                },
+                {
+                  "prompt": "Pagamos la renta a tiempo. (Es importante que)",
+                  "answers": [
+                    "Es importante que paguemos la renta a tiempo."
+                  ]
+                },
+                {
+                  "prompt": "Tu hermano vive con nosotros. (Me alegra que)",
+                  "answers": [
+                    "Me alegra que tu hermano viva con nosotros."
+                  ]
+                },
+                {
+                  "prompt": "El perro está solo todo el día. (Me preocupa que)",
+                  "answers": [
+                    "Me preocupa que el perro esté solo todo el día."
+                  ]
+                },
+                {
+                  "prompt": "Lucía sabe cocinar. (Dudo que)",
+                  "answers": [
+                    "Dudo que Lucía sepa cocinar."
+                  ]
+                },
+                {
+                  "prompt": "Hay agua caliente mañana. (Ojalá que)",
+                  "answers": [
+                    "Ojalá que haya agua caliente mañana.",
+                    "Ojalá que mañana haya agua caliente."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Completa cada oración con el verbo entre paréntesis, en infinitivo o en subjuntivo.",
+                "english": "Complete each sentence with the verb in parentheses, in the infinitive or the subjunctive."
+              },
+              "prompts": [
+                {
+                  "prompt": "Quiero ___ (vivir) cerca de la universidad.",
+                  "answers": [
+                    "vivir",
+                    "Quiero vivir cerca de la universidad."
+                  ]
+                },
+                {
+                  "prompt": "Mis papás quieren que yo ___ (vivir) con ellos.",
+                  "answers": [
+                    "viva",
+                    "Mis papás quieren que yo viva con ellos."
+                  ]
+                },
+                {
+                  "prompt": "Me alegra ___ (tener) una recámara para mí.",
+                  "answers": [
+                    "tener",
+                    "Me alegra tener una recámara para mí."
+                  ]
+                },
+                {
+                  "prompt": "Me alegra que tú ___ (tener) una recámara grande.",
+                  "answers": [
+                    "tengas",
+                    "Me alegra que tú tengas una recámara grande."
+                  ]
+                },
+                {
+                  "prompt": "Es importante ___ (sacar) la basura los martes.",
+                  "answers": [
+                    "sacar",
+                    "Es importante sacar la basura los martes."
+                  ]
+                },
+                {
+                  "prompt": "Es importante que alguien ___ (sacar) la basura los martes.",
+                  "answers": [
+                    "saque",
+                    "Es importante que alguien saque la basura los martes."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "I want you to wash the dishes.",
+                  "answers": [
+                    "Quiero que laves los trastes.",
+                    "Quiero que tú laves los trastes.",
+                    "Quiero que laves los platos.",
+                    "Quiero que tú laves los platos.",
+                    "Quiero que laven los trastes.",
+                    "Quiero que lave los trastes."
+                  ]
+                },
+                {
+                  "prompt": "It is important that we pay the rent on time.",
+                  "answers": [
+                    "Es importante que paguemos la renta a tiempo.",
+                    "Es importante que nosotros paguemos la renta a tiempo.",
+                    "Es importante que paguemos el alquiler a tiempo."
+                  ]
+                },
+                {
+                  "prompt": "I doubt that she knows how to cook.",
+                  "answers": [
+                    "Dudo que sepa cocinar.",
+                    "Dudo que ella sepa cocinar."
+                  ]
+                },
+                {
+                  "prompt": "I hope there is hot water.",
+                  "answers": [
+                    "Ojalá haya agua caliente.",
+                    "Ojalá que haya agua caliente.",
+                    "Espero que haya agua caliente."
+                  ]
+                },
+                {
+                  "prompt": "I want to move in March.",
+                  "answers": [
+                    "Quiero mudarme en marzo.",
+                    "Me quiero mudar en marzo.",
+                    "Yo quiero mudarme en marzo."
+                  ]
                 }
               ]
             }

@@ -45,6 +45,16 @@
       "name": "Spain"
     }
   ],
+  "speakerCues": {
+    "female": [
+      "([Mm]e llamo|[Ss]oy|[Mm]i nombre es) (María|Ana|Lucía|Sofía|Elena|Carmen|Laura|Marta|Isabel|Rosa|Julia|Paula|Valentina|Camila|Daniela|Gabriela|Teresa|Pilar|Inés|Clara)(?!\\p{L})",
+      "([Ss]oy|[Ee]stoy) (muy )?(profesora|maestra|doctora|abogada|ingeniera|mexicana|colombiana|argentina|española|cansada|contenta|casada|soltera|lista|segura|nerviosa|ocupada|enferma|sola)(?!\\p{L})"
+    ],
+    "male": [
+      "([Mm]e llamo|[Ss]oy|[Mm]i nombre es) (José|Juan|Carlos|Luis|Miguel|Pedro|Pablo|Diego|Javier|Andrés|Manuel|Antonio|Jorge|Fernando|Daniel|Alejandro|Santiago|Mateo|Tomás|Rafael)(?!\\p{L})",
+      "([Ss]oy|[Ee]stoy) (muy )?(profesor|maestro|doctor|abogado|ingeniero|mexicano|colombiano|argentino|español|cansado|contento|casado|soltero|listo|seguro|nervioso|ocupado|enfermo|solo)(?!\\p{L})"
+    ]
+  },
   "course": [
     {
       "level": "A2",

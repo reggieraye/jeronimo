@@ -15,7 +15,8 @@
                 {
                   "prompt": "room",
                   "answers": [
-                    "das Zimmer, die Zimmer"
+                    "das Zimmer, die Zimmer",
+                    "Das Zimmer, die Zimmer"
                   ],
                   "items": [
                     "de.noun.zimmer"
@@ -24,7 +25,8 @@
                 {
                   "prompt": "apartment",
                   "answers": [
-                    "die Wohnung, die Wohnungen"
+                    "die Wohnung, die Wohnungen",
+                    "Die Wohnung, die Wohnungen"
                   ],
                   "items": [
                     "de.noun.wohnung"
@@ -33,7 +35,8 @@
                 {
                   "prompt": "mirror",
                   "answers": [
-                    "der Spiegel, die Spiegel"
+                    "der Spiegel, die Spiegel",
+                    "Der Spiegel, die Spiegel"
                   ],
                   "items": [
                     "de.noun.spiegel"
@@ -42,7 +45,8 @@
                 {
                   "prompt": "language",
                   "answers": [
-                    "die Sprache, die Sprachen"
+                    "die Sprache, die Sprachen",
+                    "Die Sprache, die Sprachen"
                   ],
                   "items": [
                     "de.noun.sprache"
@@ -51,7 +55,8 @@
                 {
                   "prompt": "station",
                   "answers": [
-                    "der Bahnhof, die Bahnhöfe"
+                    "der Bahnhof, die Bahnhöfe",
+                    "Der Bahnhof, die Bahnhöfe"
                   ],
                   "items": [
                     "de.noun.bahnhof"
@@ -60,7 +65,8 @@
                 {
                   "prompt": "movie theater",
                   "answers": [
-                    "das Kino, die Kinos"
+                    "das Kino, die Kinos",
+                    "Das Kino, die Kinos"
                   ],
                   "items": [
                     "de.noun.kino"
@@ -77,7 +83,9 @@
                   "prompt": "du (sein)",
                   "answers": [
                     "bist",
-                    "du bist"
+                    "du bist",
+                    "Bist",
+                    "Du bist"
                   ],
                   "items": [
                     "de.rule.sein-present"
@@ -87,7 +95,9 @@
                   "prompt": "wir (haben)",
                   "answers": [
                     "haben",
-                    "wir haben"
+                    "wir haben",
+                    "Haben",
+                    "Wir haben"
                   ],
                   "items": [
                     "de.rule.haben-present"
@@ -97,7 +107,9 @@
                   "prompt": "er (sprechen)",
                   "answers": [
                     "spricht",
-                    "er spricht"
+                    "er spricht",
+                    "Spricht",
+                    "Er spricht"
                   ],
                   "items": [
                     "de.rule.vowel-change"
@@ -107,7 +119,9 @@
                   "prompt": "ihr (arbeiten)",
                   "answers": [
                     "arbeitet",
-                    "ihr arbeitet"
+                    "ihr arbeitet",
+                    "Arbeitet",
+                    "Ihr arbeitet"
                   ],
                   "items": [
                     "de.rule.stem-in-t"
@@ -117,7 +131,9 @@
                   "prompt": "du (sehen)",
                   "answers": [
                     "siehst",
-                    "du siehst"
+                    "du siehst",
+                    "Siehst",
+                    "Du siehst"
                   ],
                   "items": [
                     "de.verb.sehen"
@@ -127,7 +143,8 @@
                   "prompt": "Anna (fahren)",
                   "answers": [
                     "fährt",
-                    "Anna fährt"
+                    "Anna fährt",
+                    "Fährt"
                   ],
                   "items": [
                     "de.rule.vowel-change"
@@ -315,7 +332,7 @@
           "blocks": [
             {
               "type": "exercise",
-              "instruction": "Write six sentences about where you live. Describe one room, say who lives there with you, and say what you are doing this week.",
+              "instruction": "Write six sentences about where you live. Describe one room, say who else lives there, and say what you are doing this week.",
               "prompts": [
                 {
                   "prompt": ""

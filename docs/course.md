@@ -22,6 +22,11 @@ The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approv
 
 - A section has about 40 vocabulary entries at B2 and above, and 24 to 30 below, on pages of at most 12 under a heading each.
 - Grammar is three or four rules with full tables, then a page of fixed exercises and a page of open ones.
+- An exercise asks the learner to write only words that an earlier page has taught. A sentence to be read may hold a few new words, as long as each one has a gloss on hover. No exercise asks for the gender or the form of a word that has not been taught.
+- An exercise is marked fixed only when the listed answers are the only right ones. Where the order of the words is free, or a word may be left out, every right version is listed, or the exercise is left open for grading. A gap can be answered with the missing words or with the whole sentence.
+- A dictation uses as few words as it can that the learner has never seen written. Such a word is allowed where its spelling follows from its sound by the rules taught so far, and its meaning is plain from the recording.
+- A conversation, a retelling, and a composition ask only for forms that have been taught. The partner keeps to those forms as well.
+- An explanation says "always" or "never" only where that is true of every case. Where a rule has exceptions, it says "almost always" or "usually", or it names the cases it covers.
 - The graded reading rests on real events, checked, with the source named under it. The authentic passage is copied exactly from a public-domain edition that was opened, never from memory.
 - The conversation is followed by a retelling, told in three minutes and then in one.
 - From B1, the vocabulary of a section ends with four to six words of conversation: fillers, interjections, and stock replies, such as _pues_, _o sea_, _órale_, and _¿a poco?_ in Mexican Spanish. Each is defined by what it does, since none is literal, and each has an example. They are items like any other, the partner uses them, and the feedback says which the learner used. They belong to the accent the learner chose.
@@ -92,8 +97,8 @@ Each course opens with an introduction to sounds and spelling, which is the firs
 A section is the unit of the course: one grammar topic, about 40 new items, two readings, one listening piece, one conversation scenario, and one test. It is about 5 hours of work, so 5 days at 60 minutes.
 
 1. Header art.
-2. Grammar. The rule is stated outright with full paradigm tables, then drilled with open-ended exercises: translate into the language, transform sentences, write paradigms from memory.
-3. New items. Each is met in a sentence and enters the review queue.
+2. New items. Each is met in a sentence. The words come before the grammar, so that the exercises on the grammar can use them.
+3. Grammar. The rule is stated outright with full paradigm tables, then drilled with open-ended exercises: translate into the language, transform sentences, write paradigms from memory. The section's items enter the review queue once both parts have been read.
 4. Reading. One graded text, then one short authentic passage with marginal glosses, which can be set to learn by heart.
 5. Listening. The audio of a reading, followed by dictation.
 6. Speaking. A conversation scenario built to force the section's items, then a retelling of the same story twice, in 3 minutes and in 1. The retelling is recorded for the learner to hear, and is not corrected, sent, or kept.

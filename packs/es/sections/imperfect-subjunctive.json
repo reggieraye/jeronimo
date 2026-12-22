@@ -17,588 +17,6 @@
       ]
     },
     {
-      "kind": "grammar",
-      "title": "Grammar: forms and uses",
-      "pages": [
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Las formas en ‑ra",
-                "english": "The forms in ‑ra"
-              },
-              "body": [
-                {
-                  "target": "El imperfecto de subjuntivo se forma a partir del pretérito. Se toma la forma de *ellos*, se quita *‑ron* y se añaden las terminaciones *‑ra, ‑ras, ‑ra, ‑ramos, ‑rais, ‑ran*. La regla vale para todos los verbos, sin excepción.",
-                  "english": "The imperfect subjunctive is formed from the preterite. Take the form for *ellos*, remove *‑ron*, and add the endings *‑ra, ‑ras, ‑ra, ‑ramos, ‑rais, ‑ran*. The rule holds for every verb, without exception."
-                },
-                {
-                  "target": "La forma de *nosotros* lleva siempre acento escrito. La forma de *vosotros* se usa solo en España.",
-                  "english": "The form for *nosotros* always has a written accent. The form for *vosotros* is used only in Spain."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "hablar",
-                  "comer",
-                  "vivir"
-                ],
-                "rows": [
-                  {
-                    "label": "Pretérito, ellos",
-                    "cells": [
-                      "habla*ron*",
-                      "comie*ron*",
-                      "vivie*ron*"
-                    ]
-                  },
-                  {
-                    "label": "yo",
-                    "cells": [
-                      "habla*ra*",
-                      "comie*ra*",
-                      "vivie*ra*"
-                    ]
-                  },
-                  {
-                    "label": "tú",
-                    "cells": [
-                      "habla*ras*",
-                      "comie*ras*",
-                      "vivie*ras*"
-                    ]
-                  },
-                  {
-                    "label": "él, ella, usted",
-                    "cells": [
-                      "habla*ra*",
-                      "comie*ra*",
-                      "vivie*ra*"
-                    ]
-                  },
-                  {
-                    "label": "nosotros",
-                    "cells": [
-                      "hablá*ramos*",
-                      "comié*ramos*",
-                      "vivié*ramos*"
-                    ]
-                  },
-                  {
-                    "label": "vosotros",
-                    "cells": [
-                      "habla*rais*",
-                      "comie*rais*",
-                      "vivie*rais*"
-                    ]
-                  },
-                  {
-                    "label": "ellos, ustedes",
-                    "cells": [
-                      "habla*ran*",
-                      "comie*ran*",
-                      "vivie*ran*"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Los verbos irregulares",
-                "english": "Irregular verbs"
-              },
-              "body": [
-                {
-                  "target": "Un verbo irregular en el pretérito lo es también aquí, y de la misma manera. Los verbos *ser* e *ir* tienen las mismas formas.",
-                  "english": "A verb that is irregular in the preterite is irregular here too, and in the same way. The verbs *ser* and *ir* share the same forms."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "Pretérito, ellos",
-                  "Subjuntivo, yo"
-                ],
-                "rows": [
-                  {
-                    "label": "tener",
-                    "cells": [
-                      "tuvieron",
-                      "*tuviera*"
-                    ]
-                  },
-                  {
-                    "label": "poder",
-                    "cells": [
-                      "pudieron",
-                      "*pudiera*"
-                    ]
-                  },
-                  {
-                    "label": "poner",
-                    "cells": [
-                      "pusieron",
-                      "*pusiera*"
-                    ]
-                  },
-                  {
-                    "label": "querer",
-                    "cells": [
-                      "quisieron",
-                      "*quisiera*"
-                    ]
-                  },
-                  {
-                    "label": "venir",
-                    "cells": [
-                      "vinieron",
-                      "*viniera*"
-                    ]
-                  },
-                  {
-                    "label": "hacer",
-                    "cells": [
-                      "hicieron",
-                      "*hiciera*"
-                    ]
-                  },
-                  {
-                    "label": "decir",
-                    "cells": [
-                      "dijeron",
-                      "*dijera*"
-                    ]
-                  },
-                  {
-                    "label": "traer",
-                    "cells": [
-                      "trajeron",
-                      "*trajera*"
-                    ]
-                  },
-                  {
-                    "label": "ser, ir",
-                    "cells": [
-                      "fueron",
-                      "*fuera*"
-                    ]
-                  },
-                  {
-                    "label": "dar",
-                    "cells": [
-                      "dieron",
-                      "*diera*"
-                    ]
-                  },
-                  {
-                    "label": "pedir",
-                    "cells": [
-                      "pidieron",
-                      "*pidiera*"
-                    ]
-                  },
-                  {
-                    "label": "dormir",
-                    "cells": [
-                      "durmieron",
-                      "*durmiera*"
-                    ]
-                  },
-                  {
-                    "label": "leer",
-                    "cells": [
-                      "leyeron",
-                      "*leyera*"
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": {
-                "target": "El uso después de un verbo en pasado",
-                "english": "Use after a verb in the past"
-              },
-              "body": [
-                {
-                  "target": "Los verbos de deseo, petición, duda y sentimiento piden subjuntivo. Si ese verbo está en presente, se usa el presente de subjuntivo. Si está en pasado o en condicional, se usa el imperfecto de subjuntivo.",
-                  "english": "Verbs of wanting, asking, doubt, and feeling call for the subjunctive. If that verb is in the present, the present subjunctive follows. If it is in the past or the conditional, the imperfect subjunctive follows."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  {
-                    "target": "En presente",
-                    "english": "In the present"
-                  },
-                  {
-                    "target": "En pasado",
-                    "english": "In the past"
-                  }
-                ],
-                "rows": [
-                  {
-                    "label": {
-                      "target": "Deseo",
-                      "english": "Wanting"
-                    },
-                    "cells": [
-                      "Quiero que *vengas*.",
-                      "Quería que *vinieras*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Petición",
-                      "english": "Asking"
-                    },
-                    "cells": [
-                      "Me pide que la *ayude*.",
-                      "Me pidió que la *ayudara*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Duda",
-                      "english": "Doubt"
-                    },
-                    "cells": [
-                      "No creo que *sea* cierto.",
-                      "No creía que *fuera* cierto."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Sentimiento",
-                      "english": "Feeling"
-                    },
-                    "cells": [
-                      "Me alegra que *estés* aquí.",
-                      "Me alegró que *estuvieras* aquí."
-                    ]
-                  }
-                ]
-              },
-              "examples": [
-                {
-                  "target": "Me *gustaría* que me *acompañaras*.",
-                  "gloss": "I would like you to come with me."
-                },
-                {
-                  "target": "Temíamos que *llegaran* tarde.",
-                  "gloss": "We were afraid that they would arrive late."
-                }
-              ]
-            },
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Un sujeto o dos",
-                "english": "One subject or two"
-              },
-              "body": [
-                {
-                  "target": "El subjuntivo aparece cuando hay dos sujetos distintos: una persona quiere algo y otra lo hace. Si el sujeto es el mismo, se usa el infinitivo.",
-                  "english": "The subjunctive appears when there are two different subjects: one person wants something, and another does it. If the subject is the same, the infinitive is used."
-                },
-                {
-                  "target": "Con *dejar*, *permitir*, *prohibir*, *mandar* e *impedir* se puede usar también el infinitivo, aunque haya dos sujetos.",
-                  "english": "With *dejar*, *permitir*, *prohibir*, *mandar*, and *impedir*, the infinitive can be used as well, even with two subjects."
-                }
-              ],
-              "examples": [
-                {
-                  "target": "Quería *irme*.",
-                  "gloss": "I wanted to leave."
-                },
-                {
-                  "target": "Quería que *te fueras*.",
-                  "gloss": "I wanted you to leave."
-                },
-                {
-                  "target": "No nos dejaron *entrar*. No dejaron que *entráramos*.",
-                  "gloss": "They did not let us in."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Las formas en ‑se",
-                "english": "The forms in ‑se"
-              },
-              "body": [
-                {
-                  "target": "Hay una segunda serie de formas, en *‑se*: *hablase*, *comieses*, *viviésemos*. Significa lo mismo. Se oye sobre todo en España y aparece en todas partes en los libros. Basta con reconocerla.",
-                  "english": "There is a second set of forms, in *‑se*: *hablase*, *comieses*, *viviésemos*. It means the same. It is heard mostly in Spain and appears in books from everywhere. It is enough to recognize it."
-                }
-              ],
-              "examples": [
-                {
-                  "target": "No quiso que nadie lo *viese*.",
-                  "gloss": "He did not want anyone to see him."
-                }
-              ]
-            },
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Quisiera",
-                "english": "Quisiera"
-              },
-              "body": [
-                {
-                  "target": "*Quisiera* se usa solo, sin otro verbo antes, para pedir algo con cortesía. Es más suave que *quiero*.",
-                  "english": "*Quisiera* is used alone, with no other verb before it, to ask for something politely. It is softer than *quiero*."
-                }
-              ],
-              "examples": [
-                {
-                  "target": "*Quisiera* hablar con el encargado.",
-                  "gloss": "I would like to speak with the manager."
-                },
-                {
-                  "target": "*Quisiera* que me explicara esta cuenta.",
-                  "gloss": "I would like you to explain this bill to me."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Escribe la forma en ‑ra del verbo.",
-                "english": "Write the form of the verb in ‑ra."
-              },
-              "prompts": [
-                {
-                  "prompt": "tener, yo",
-                  "answers": [
-                    "tuviera",
-                    "yo tuviera"
-                  ]
-                },
-                {
-                  "prompt": "decir, ellos",
-                  "answers": [
-                    "dijeran",
-                    "ellos dijeran"
-                  ]
-                },
-                {
-                  "prompt": "ir, nosotros",
-                  "answers": [
-                    "fuéramos",
-                    "nosotros fuéramos"
-                  ]
-                },
-                {
-                  "prompt": "dormir, ella",
-                  "answers": [
-                    "durmiera",
-                    "ella durmiera"
-                  ]
-                },
-                {
-                  "prompt": "traer, tú",
-                  "answers": [
-                    "trajeras",
-                    "tú trajeras"
-                  ]
-                },
-                {
-                  "prompt": "caber, ustedes",
-                  "answers": [
-                    "cupieran",
-                    "ustedes cupieran"
-                  ]
-                },
-                {
-                  "prompt": "oír, nosotros",
-                  "answers": [
-                    "oyéramos",
-                    "nosotros oyéramos"
-                  ]
-                },
-                {
-                  "prompt": "conducir, yo",
-                  "answers": [
-                    "condujera",
-                    "yo condujera"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Pon las oraciones en pasado.",
-                "english": "Put the sentences into the past."
-              },
-              "prompts": [
-                {
-                  "prompt": "Mi padre quiere que yo sea médico.",
-                  "answers": [
-                    "Mi padre quería que yo fuera médico.",
-                    "Mi padre quiso que yo fuera médico."
-                  ]
-                },
-                {
-                  "prompt": "Te pido que me hagas caso.",
-                  "answers": [
-                    "Te pedí que me hicieras caso.",
-                    "Te pedía que me hicieras caso."
-                  ]
-                },
-                {
-                  "prompt": "No hay nadie que sepa el camino.",
-                  "answers": [
-                    "No había nadie que supiera el camino."
-                  ]
-                },
-                {
-                  "prompt": "Nos molesta que fumen aquí.",
-                  "answers": [
-                    "Nos molestaba que fumaran aquí.",
-                    "Nos molestó que fumaran aquí."
-                  ]
-                },
-                {
-                  "prompt": "Esperan a que deje de llover.",
-                  "answers": [
-                    "Esperaron a que dejara de llover.",
-                    "Esperaban a que dejara de llover."
-                  ]
-                },
-                {
-                  "prompt": "Les prohíben que enciendan fuego.",
-                  "answers": [
-                    "Les prohibieron que encendieran fuego.",
-                    "Les prohibían que encendieran fuego."
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Completa cada oración con el verbo entre paréntesis, en infinitivo o en subjuntivo.",
-                "english": "Complete each sentence with the verb in parentheses, in the infinitive or the subjunctive."
-              },
-              "fixed": true,
-              "prompts": [
-                {
-                  "prompt": "Mi hermana quería ___ (estudiar) música.",
-                  "answers": [
-                    "estudiar"
-                  ]
-                },
-                {
-                  "prompt": "Mi hermana quería que yo ___ (estudiar) música.",
-                  "answers": [
-                    "estudiara",
-                    "estudiase"
-                  ]
-                },
-                {
-                  "prompt": "Me alegré de ___ (ver) a tus padres.",
-                  "answers": [
-                    "ver"
-                  ]
-                },
-                {
-                  "prompt": "Me alegré de que ___ (venir) tus padres.",
-                  "answers": [
-                    "vinieran",
-                    "viniesen"
-                  ]
-                },
-                {
-                  "prompt": "Salimos temprano para que no nos ___ (ver) nadie.",
-                  "answers": [
-                    "viera",
-                    "viese"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Traduce al español.",
-                "english": "Translate into Spanish."
-              },
-              "prompts": [
-                {
-                  "prompt": "She asked me to wait for her.",
-                  "answers": [
-                    "Me pidió que la esperara."
-                  ]
-                },
-                {
-                  "prompt": "My parents did not want me to live so far away.",
-                  "answers": [
-                    "Mis padres no querían que viviera tan lejos.",
-                    "Mis padres no querían que yo viviera tan lejos."
-                  ]
-                },
-                {
-                  "prompt": "I advised him not to sell the house.",
-                  "answers": [
-                    "Le aconsejé que no vendiera la casa."
-                  ]
-                },
-                {
-                  "prompt": "It was a pity that you could not come.",
-                  "answers": [
-                    "Fue una lástima que no pudieras venir.",
-                    "Era una lástima que no pudieras venir.",
-                    "Fue una lástima que no pudieran venir."
-                  ]
-                },
-                {
-                  "prompt": "I wanted to pay, but they did not let me.",
-                  "answers": [
-                    "Quería pagar, pero no me dejaron.",
-                    "Quise pagar, pero no me dejaron."
-                  ]
-                },
-                {
-                  "prompt": "Nobody believed that the village existed.",
-                  "answers": [
-                    "Nadie creía que el pueblo existiera.",
-                    "Nadie creyó que el pueblo existiera."
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "kind": "items",
       "title": "Vocabulary: requests, feelings, and the forest",
       "pages": [
@@ -1182,6 +600,612 @@
                   },
                   "example": "Llegan a principios de noviembre.",
                   "exampleGloss": "They arrive at the beginning of November."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: forms and uses",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Las formas en ‑ra",
+                "english": "The forms in ‑ra"
+              },
+              "body": [
+                {
+                  "target": "El imperfecto de subjuntivo se forma a partir del pretérito. Se toma la forma de *ellos*, se quita *‑ron* y se añaden las terminaciones *‑ra, ‑ras, ‑ra, ‑ramos, ‑rais, ‑ran*. La regla vale para todos los verbos, sin excepción.",
+                  "english": "The imperfect subjunctive is formed from the preterite. Take the form for *ellos*, remove *‑ron*, and add the endings *‑ra, ‑ras, ‑ra, ‑ramos, ‑rais, ‑ran*. The rule holds for every verb, without exception."
+                },
+                {
+                  "target": "La forma de *nosotros* lleva siempre acento escrito. La forma de *vosotros* se usa solo en España.",
+                  "english": "The form for *nosotros* always has a written accent. The form for *vosotros* is used only in Spain."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "hablar",
+                  "comer",
+                  "vivir"
+                ],
+                "rows": [
+                  {
+                    "label": "Pretérito, ellos",
+                    "cells": [
+                      "habla*ron*",
+                      "comie*ron*",
+                      "vivie*ron*"
+                    ]
+                  },
+                  {
+                    "label": "yo",
+                    "cells": [
+                      "habla*ra*",
+                      "comie*ra*",
+                      "vivie*ra*"
+                    ]
+                  },
+                  {
+                    "label": "tú",
+                    "cells": [
+                      "habla*ras*",
+                      "comie*ras*",
+                      "vivie*ras*"
+                    ]
+                  },
+                  {
+                    "label": "él, ella, usted",
+                    "cells": [
+                      "habla*ra*",
+                      "comie*ra*",
+                      "vivie*ra*"
+                    ]
+                  },
+                  {
+                    "label": "nosotros",
+                    "cells": [
+                      "hablá*ramos*",
+                      "comié*ramos*",
+                      "vivié*ramos*"
+                    ]
+                  },
+                  {
+                    "label": "vosotros",
+                    "cells": [
+                      "habla*rais*",
+                      "comie*rais*",
+                      "vivie*rais*"
+                    ]
+                  },
+                  {
+                    "label": "ellos, ustedes",
+                    "cells": [
+                      "habla*ran*",
+                      "comie*ran*",
+                      "vivie*ran*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Los verbos irregulares",
+                "english": "Irregular verbs"
+              },
+              "body": [
+                {
+                  "target": "Un verbo irregular en el pretérito lo es también aquí, y de la misma manera. Los verbos *ser* e *ir* tienen las mismas formas.",
+                  "english": "A verb that is irregular in the preterite is irregular here too, and in the same way. The verbs *ser* and *ir* share the same forms."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Pretérito, ellos",
+                  "Subjuntivo, yo"
+                ],
+                "rows": [
+                  {
+                    "label": "tener",
+                    "cells": [
+                      "tuvieron",
+                      "*tuviera*"
+                    ]
+                  },
+                  {
+                    "label": "poder",
+                    "cells": [
+                      "pudieron",
+                      "*pudiera*"
+                    ]
+                  },
+                  {
+                    "label": "poner",
+                    "cells": [
+                      "pusieron",
+                      "*pusiera*"
+                    ]
+                  },
+                  {
+                    "label": "querer",
+                    "cells": [
+                      "quisieron",
+                      "*quisiera*"
+                    ]
+                  },
+                  {
+                    "label": "venir",
+                    "cells": [
+                      "vinieron",
+                      "*viniera*"
+                    ]
+                  },
+                  {
+                    "label": "hacer",
+                    "cells": [
+                      "hicieron",
+                      "*hiciera*"
+                    ]
+                  },
+                  {
+                    "label": "decir",
+                    "cells": [
+                      "dijeron",
+                      "*dijera*"
+                    ]
+                  },
+                  {
+                    "label": "traer",
+                    "cells": [
+                      "trajeron",
+                      "*trajera*"
+                    ]
+                  },
+                  {
+                    "label": "ser, ir",
+                    "cells": [
+                      "fueron",
+                      "*fuera*"
+                    ]
+                  },
+                  {
+                    "label": "dar",
+                    "cells": [
+                      "dieron",
+                      "*diera*"
+                    ]
+                  },
+                  {
+                    "label": "pedir",
+                    "cells": [
+                      "pidieron",
+                      "*pidiera*"
+                    ]
+                  },
+                  {
+                    "label": "dormir",
+                    "cells": [
+                      "durmieron",
+                      "*durmiera*"
+                    ]
+                  },
+                  {
+                    "label": "leer",
+                    "cells": [
+                      "leyeron",
+                      "*leyera*"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "El uso después de un verbo en pasado",
+                "english": "Use after a verb in the past"
+              },
+              "body": [
+                {
+                  "target": "Los verbos de deseo, petición, duda y sentimiento piden subjuntivo. Si ese verbo está en presente, se usa el presente de subjuntivo. Si está en pasado o en condicional, se usa el imperfecto de subjuntivo.",
+                  "english": "Verbs of wanting, asking, doubt, and feeling call for the subjunctive. If that verb is in the present, the present subjunctive follows. If it is in the past or the conditional, the imperfect subjunctive follows."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "En presente",
+                    "english": "In the present"
+                  },
+                  {
+                    "target": "En pasado",
+                    "english": "In the past"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Deseo",
+                      "english": "Wanting"
+                    },
+                    "cells": [
+                      "Quiero que *vengas*.",
+                      "Quería que *vinieras*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Petición",
+                      "english": "Asking"
+                    },
+                    "cells": [
+                      "Me pide que la *ayude*.",
+                      "Me pidió que la *ayudara*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Duda",
+                      "english": "Doubt"
+                    },
+                    "cells": [
+                      "No creo que *sea* cierto.",
+                      "No creía que *fuera* cierto."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Sentimiento",
+                      "english": "Feeling"
+                    },
+                    "cells": [
+                      "Me alegra que *estés* aquí.",
+                      "Me alegró que *estuvieras* aquí."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Me *gustaría* que me *acompañaras*.",
+                  "gloss": "I would like you to come with me."
+                },
+                {
+                  "target": "Temíamos que *llegaran* tarde.",
+                  "gloss": "We were afraid that they would arrive late."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Un sujeto o dos",
+                "english": "One subject or two"
+              },
+              "body": [
+                {
+                  "target": "El subjuntivo aparece cuando hay dos sujetos distintos: una persona quiere algo y otra lo hace. Si el sujeto es el mismo, se usa el infinitivo.",
+                  "english": "The subjunctive appears when there are two different subjects: one person wants something, and another does it. If the subject is the same, the infinitive is used."
+                },
+                {
+                  "target": "Con *dejar*, *permitir*, *prohibir*, *mandar* e *impedir* se puede usar también el infinitivo, aunque haya dos sujetos.",
+                  "english": "With *dejar*, *permitir*, *prohibir*, *mandar*, and *impedir*, the infinitive can be used as well, even with two subjects."
+                }
+              ],
+              "examples": [
+                {
+                  "target": "Quería *irme*.",
+                  "gloss": "I wanted to leave."
+                },
+                {
+                  "target": "Quería que *te fueras*.",
+                  "gloss": "I wanted you to leave."
+                },
+                {
+                  "target": "No nos dejaron *entrar*. No dejaron que *entráramos*.",
+                  "gloss": "They did not let us in."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Las formas en ‑se",
+                "english": "The forms in ‑se"
+              },
+              "body": [
+                {
+                  "target": "Hay una segunda serie de formas, en *‑se*: *hablase*, *comieses*, *viviésemos*. Significa lo mismo. Se oye sobre todo en España y aparece en todas partes en los libros. Basta con reconocerla.",
+                  "english": "There is a second set of forms, in *‑se*: *hablase*, *comieses*, *viviésemos*. It means the same. It is heard mostly in Spain and appears in books from everywhere. It is enough to recognize it."
+                }
+              ],
+              "examples": [
+                {
+                  "target": "No quiso que nadie lo *viese*.",
+                  "gloss": "He did not want anyone to see him."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Quisiera",
+                "english": "Quisiera"
+              },
+              "body": [
+                {
+                  "target": "*Quisiera* se usa solo, sin otro verbo antes, para pedir algo con cortesía. Es más suave que *quiero*.",
+                  "english": "*Quisiera* is used alone, with no other verb before it, to ask for something politely. It is softer than *quiero*."
+                }
+              ],
+              "examples": [
+                {
+                  "target": "*Quisiera* hablar con el encargado.",
+                  "gloss": "I would like to speak with the manager."
+                },
+                {
+                  "target": "*Quisiera* que me explicara esta cuenta.",
+                  "gloss": "I would like you to explain this bill to me."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Escribe la forma en ‑ra del verbo.",
+                "english": "Write the form of the verb in ‑ra."
+              },
+              "prompts": [
+                {
+                  "prompt": "tener, yo",
+                  "answers": [
+                    "tuviera",
+                    "yo tuviera",
+                    "Tuviera",
+                    "Yo tuviera"
+                  ]
+                },
+                {
+                  "prompt": "decir, ellos",
+                  "answers": [
+                    "dijeran",
+                    "ellos dijeran",
+                    "Dijeran",
+                    "Ellos dijeran"
+                  ]
+                },
+                {
+                  "prompt": "ir, nosotros",
+                  "answers": [
+                    "fuéramos",
+                    "nosotros fuéramos",
+                    "Fuéramos",
+                    "Nosotros fuéramos"
+                  ]
+                },
+                {
+                  "prompt": "dormir, ella",
+                  "answers": [
+                    "durmiera",
+                    "ella durmiera",
+                    "Durmiera",
+                    "Ella durmiera"
+                  ]
+                },
+                {
+                  "prompt": "traer, tú",
+                  "answers": [
+                    "trajeras",
+                    "tú trajeras",
+                    "Trajeras",
+                    "Tú trajeras"
+                  ]
+                },
+                {
+                  "prompt": "caber, ustedes",
+                  "answers": [
+                    "cupieran",
+                    "ustedes cupieran",
+                    "Cupieran",
+                    "Ustedes cupieran"
+                  ]
+                },
+                {
+                  "prompt": "oír, nosotros",
+                  "answers": [
+                    "oyéramos",
+                    "nosotros oyéramos",
+                    "Oyéramos",
+                    "Nosotros oyéramos"
+                  ]
+                },
+                {
+                  "prompt": "conducir, yo",
+                  "answers": [
+                    "condujera",
+                    "yo condujera",
+                    "Condujera",
+                    "Yo condujera"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Pon las oraciones en pasado.",
+                "english": "Put the sentences into the past."
+              },
+              "prompts": [
+                {
+                  "prompt": "Mi padre quiere que yo sea médico.",
+                  "answers": [
+                    "Mi padre quería que yo fuera médico.",
+                    "Mi padre quiso que yo fuera médico."
+                  ]
+                },
+                {
+                  "prompt": "Te pido que me hagas caso.",
+                  "answers": [
+                    "Te pedí que me hicieras caso.",
+                    "Te pedía que me hicieras caso."
+                  ]
+                },
+                {
+                  "prompt": "No hay nadie que sepa el camino.",
+                  "answers": [
+                    "No había nadie que supiera el camino."
+                  ]
+                },
+                {
+                  "prompt": "Nos molesta que fumen aquí.",
+                  "answers": [
+                    "Nos molestaba que fumaran aquí.",
+                    "Nos molestó que fumaran aquí."
+                  ]
+                },
+                {
+                  "prompt": "Esperan a que deje de llover.",
+                  "answers": [
+                    "Esperaron a que dejara de llover.",
+                    "Esperaban a que dejara de llover."
+                  ]
+                },
+                {
+                  "prompt": "Les prohíben que enciendan fuego.",
+                  "answers": [
+                    "Les prohibieron que encendieran fuego.",
+                    "Les prohibían que encendieran fuego."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Completa cada oración con el verbo entre paréntesis, en infinitivo o en subjuntivo.",
+                "english": "Complete each sentence with the verb in parentheses, in the infinitive or the subjunctive."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mi hermana quería ___ (estudiar) música.",
+                  "answers": [
+                    "estudiar",
+                    "Mi hermana quería estudiar música."
+                  ]
+                },
+                {
+                  "prompt": "Mi hermana quería que yo ___ (estudiar) música.",
+                  "answers": [
+                    "estudiara",
+                    "estudiase",
+                    "Mi hermana quería que yo estudiara música.",
+                    "Mi hermana quería que yo estudiase música."
+                  ]
+                },
+                {
+                  "prompt": "Me alegré de ___ (ver) a tus padres.",
+                  "answers": [
+                    "ver",
+                    "Me alegré de ver a tus padres."
+                  ]
+                },
+                {
+                  "prompt": "Me alegré de que ___ (venir) tus padres.",
+                  "answers": [
+                    "vinieran",
+                    "viniesen",
+                    "Me alegré de que vinieran tus padres.",
+                    "Me alegré de que viniesen tus padres."
+                  ]
+                },
+                {
+                  "prompt": "Salimos temprano para que no nos ___ (ver) nadie.",
+                  "answers": [
+                    "viera",
+                    "viese",
+                    "Salimos temprano para que no nos viera nadie.",
+                    "Salimos temprano para que no nos viese nadie."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "She asked me to wait for her.",
+                  "answers": [
+                    "Me pidió que la esperara."
+                  ]
+                },
+                {
+                  "prompt": "My parents did not want me to live so far away.",
+                  "answers": [
+                    "Mis padres no querían que viviera tan lejos.",
+                    "Mis padres no querían que yo viviera tan lejos."
+                  ]
+                },
+                {
+                  "prompt": "I advised him not to sell the house.",
+                  "answers": [
+                    "Le aconsejé que no vendiera la casa."
+                  ]
+                },
+                {
+                  "prompt": "It was a pity that you could not come.",
+                  "answers": [
+                    "Fue una lástima que no pudieras venir.",
+                    "Era una lástima que no pudieras venir.",
+                    "Fue una lástima que no pudieran venir."
+                  ]
+                },
+                {
+                  "prompt": "I wanted to pay, but they did not let me.",
+                  "answers": [
+                    "Quería pagar, pero no me dejaron.",
+                    "Quise pagar, pero no me dejaron."
+                  ]
+                },
+                {
+                  "prompt": "Nobody believed that the village existed.",
+                  "answers": [
+                    "Nadie creía que el pueblo existiera.",
+                    "Nadie creyó que el pueblo existiera."
+                  ]
                 }
               ]
             }

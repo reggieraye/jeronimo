@@ -3,7 +3,7 @@ import { mkdtempSync, readdirSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Assessor } from '../src/main/assess';
-import { speakers, Speech } from '../src/main/audio';
+import { speakerFor, speakers, Speech } from '../src/main/audio';
 import type { GradingSet } from '../src/main/checks';
 import { Engine } from '../src/main/engine';
 import { readAnswers, settle, type Reading } from '../src/main/grading';
@@ -254,6 +254,15 @@ describe('cached audio', () => {
     expect(new Set(speakers(german, 'at').map((v) => v.accent))).toEqual(new Set(['Austria']));
     expect(new Set(speakers(german, null).map((v) => v.accent))).toEqual(new Set(['Germany']));
     expect(speakers(german, 'de').length).toBeGreaterThanOrEqual(4);
+  });
+
+  it('has a woman read a line that says its speaker is a woman, and a man one that says he is a man', () => {
+    for (let turn = 0; turn < 8; turn += 1) {
+      expect(speakerFor(german, null, 'Guten Tag, ich heiße Anna.', turn)?.gender).toBe('female');
+      expect(speakerFor(german, 'at', 'Ich heiße Paul und wohne in Wien.', turn)?.gender).toBe('male');
+    }
+    expect(new Set([0, 1, 2, 3].map((turn) => speakerFor(german, null, 'Ich komme aus München.', turn)?.gender))).toEqual(new Set(['female', 'male']));
+    expect(speakerFor(german, null, 'Ich bin in Berlin.', 1)?.name).toBe(speakers(german, null)[1]?.name);
   });
 });
 

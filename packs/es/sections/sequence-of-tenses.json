@@ -17,659 +17,6 @@
       ]
     },
     {
-      "kind": "grammar",
-      "title": "Grammar: the sequence of tenses",
-      "pages": [
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": {
-                "target": "La concordancia de tiempos",
-                "english": "The sequence of tenses"
-              },
-              "body": [
-                {
-                  "target": "El subjuntivo tiene cuatro tiempos. Son el presente (*venga*), el pretérito perfecto (*haya venido*), el imperfecto (*viniera* o *viniese*) y el pluscuamperfecto (*hubiera venido* o *hubiese venido*). Ya los conoces todos.",
-                  "english": "The subjunctive has four tenses. They are the present (*venga*), the present perfect (*haya venido*), the imperfect (*viniera* or *viniese*), and the pluperfect (*hubiera venido* or *hubiese venido*). You already know all of them."
-                },
-                {
-                  "target": "Para elegir uno hay que mirar dos cosas. La primera es el tiempo del verbo principal. La segunda es cuándo pasa la acción del subjuntivo. Puede pasar al mismo tiempo que la del verbo principal o después, o puede haber pasado antes.",
-                  "english": "To choose one, look at two things. The first is the tense of the main verb. The second is when the action in the subjunctive takes place. It may take place at the same time as the main verb or later, or it may have taken place earlier."
-                },
-                {
-                  "target": "Si el verbo principal está en presente o en futuro, se usan el presente y el pretérito perfecto de subjuntivo. Si está en pasado o en condicional, se usan el imperfecto y el pluscuamperfecto. Esta regla se llama concordancia de tiempos.",
-                  "english": "If the main verb is in the present or the future, the present and the present perfect subjunctive are used. If it is in the past or the conditional, the imperfect and the pluperfect are used. This rule is called the sequence of tenses."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  {
-                    "target": "La acción pasa al mismo tiempo o después",
-                    "english": "The action is at the same time or later"
-                  },
-                  {
-                    "target": "La acción pasó antes",
-                    "english": "The action came earlier"
-                  }
-                ],
-                "rows": [
-                  {
-                    "label": {
-                      "target": "Verbo principal en presente o en futuro",
-                      "english": "Main verb in the present or the future"
-                    },
-                    "cells": [
-                      "Espero que *venga*.",
-                      "Espero que *haya venido*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Verbo principal en pasado o en condicional",
-                      "english": "Main verb in the past or the conditional"
-                    },
-                    "cells": [
-                      "Esperaba que *viniera*.",
-                      "Esperaba que *hubiera venido*."
-                    ]
-                  }
-                ]
-              },
-              "examples": [
-                {
-                  "target": "*Espero* que el barco *llegue* mañana.",
-                  "gloss": "I hope that the ship arrives tomorrow."
-                },
-                {
-                  "target": "*Espero* que el barco *haya llegado* ya.",
-                  "gloss": "I hope that the ship has already arrived."
-                },
-                {
-                  "target": "*Esperaba* que el barco *llegara* ese día.",
-                  "gloss": "I hoped that the ship would arrive that day."
-                },
-                {
-                  "target": "*Esperaba* que el barco *hubiera llegado* ya.",
-                  "gloss": "I hoped that the ship had already arrived."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Después del presente y del futuro",
-                "english": "After the present and the future"
-              },
-              "body": [
-                {
-                  "target": "En este grupo están el presente, el pretérito perfecto, el futuro y el imperativo. Después de estos tiempos, el presente de subjuntivo habla de una acción de ahora o de después. El pretérito perfecto de subjuntivo habla de una acción que ya terminó.",
-                  "english": "This group holds the present, the present perfect, the future, and the imperative. After these tenses, the present subjunctive speaks of an action now or later. The present perfect subjunctive speaks of an action that is already finished."
-                },
-                {
-                  "target": "El presente de subjuntivo sirve también para el futuro, porque el subjuntivo no tiene un futuro que se use hoy. *No creo que venga* puede hablar de hoy o de la semana que viene.",
-                  "english": "The present subjunctive also serves for the future, because the subjunctive has no future tense in use today. *No creo que venga* can speak of today or of next week."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  {
-                    "target": "Ahora o después",
-                    "english": "Now or later"
-                  },
-                  {
-                    "target": "Antes",
-                    "english": "Earlier"
-                  }
-                ],
-                "rows": [
-                  {
-                    "label": {
-                      "target": "Presente",
-                      "english": "Present"
-                    },
-                    "cells": [
-                      "Me alegra que *estés* aquí.",
-                      "Me alegra que *hayas llegado* bien."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Pretérito perfecto",
-                      "english": "Present perfect"
-                    },
-                    "cells": [
-                      "Le he pedido que me *espere*.",
-                      "Me ha extrañado que no *haya escrito*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Futuro",
-                      "english": "Future"
-                    },
-                    "cells": [
-                      "Le pediré que me *llame*.",
-                      "Me alegraré de que *hayan vuelto*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Ir a + infinitivo",
-                      "english": "Ir a + infinitive"
-                    },
-                    "cells": [
-                      "Le voy a decir que *venga*.",
-                      "Nunca va a creer que lo *hayamos logrado*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Imperativo",
-                      "english": "Imperative"
-                    },
-                    "cells": [
-                      "Dile que nos *espere*.",
-                      "Alégrate de que no *haya pasado* nada."
-                    ]
-                  }
-                ]
-              },
-              "examples": [
-                {
-                  "target": "*Dudo* que el vuelo *salga* a tiempo.",
-                  "gloss": "I doubt that the flight will leave on time."
-                },
-                {
-                  "target": "*Dudo* que el vuelo *haya salido* a tiempo.",
-                  "gloss": "I doubt that the flight left on time."
-                }
-              ]
-            },
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Después del pasado y del condicional",
-                "english": "After the past and the conditional"
-              },
-              "body": [
-                {
-                  "target": "En este grupo están el pretérito, el imperfecto, el pluscuamperfecto y el condicional. Después de estos tiempos, el imperfecto de subjuntivo habla de una acción del mismo momento o posterior. El pluscuamperfecto de subjuntivo habla de una acción anterior.",
-                  "english": "This group holds the preterite, the imperfect, the pluperfect, and the conditional. After these tenses, the imperfect subjunctive speaks of an action at the same moment or later. The pluperfect subjunctive speaks of an action that came earlier."
-                },
-                {
-                  "target": "El condicional pide el imperfecto de subjuntivo aunque se hable de ahora o de mañana. Por eso se dice *Me gustaría que vinieras mañana*. Lo mismo pasa con *quisiera*.",
-                  "english": "The conditional calls for the imperfect subjunctive even when it speaks of now or of tomorrow. That is why one says *Me gustaría que vinieras mañana*. The same holds for *quisiera*."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  {
-                    "target": "En ese momento o después",
-                    "english": "At that moment or later"
-                  },
-                  {
-                    "target": "Antes",
-                    "english": "Earlier"
-                  }
-                ],
-                "rows": [
-                  {
-                    "label": {
-                      "target": "Pretérito",
-                      "english": "Preterite"
-                    },
-                    "cells": [
-                      "Le pedí que me *esperara*.",
-                      "Me alegré de que *hubieran vuelto*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Imperfecto",
-                      "english": "Imperfect"
-                    },
-                    "cells": [
-                      "Esperaba que me *llamaras*.",
-                      "Temía que *hubiera perdido* el vuelo."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Pluscuamperfecto",
-                      "english": "Pluperfect"
-                    },
-                    "cells": [
-                      "Les había pedido que me *avisaran*.",
-                      "Me había extrañado que no *hubiera escrito*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Condicional",
-                      "english": "Conditional"
-                    },
-                    "cells": [
-                      "Me gustaría que *vinieras*.",
-                      "Me gustaría que *hubieras venido*."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Condicional perfecto",
-                      "english": "Conditional perfect"
-                    },
-                    "cells": [
-                      "Habría preferido que me lo *dijeras*.",
-                      "Habría preferido que me lo *hubieras dicho*."
-                    ]
-                  }
-                ]
-              },
-              "examples": [
-                {
-                  "target": "Nadie *creía* que la nave *volviera*.",
-                  "gloss": "Nobody believed that the ship would return."
-                },
-                {
-                  "target": "Nadie *creía* que la tripulación *hubiera sobrevivido*.",
-                  "gloss": "Nobody believed that the crew had survived."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Los casos que rompen la regla",
-                "english": "The cases that break the rule"
-              },
-              "body": [
-                {
-                  "target": "La tabla dice qué se usa en la mayoría de los casos. Lo que decide al final es el tiempo de cada acción, y por eso hay tres casos que no siguen la tabla.",
-                  "english": "The table says what is used in most cases. What decides in the end is the time of each action, and so there are three cases that do not follow the table."
-                },
-                {
-                  "target": "Primero, después de un verbo en presente puede ir el imperfecto de subjuntivo cuando la acción es del pasado. Es el subjuntivo que corresponde a *estaba* o a *llegó*. Se dice *No creo que estuviera en casa ayer*. En México se oye tanto *Me alegra que hayas venido* como *Me alegra que vinieras*.",
-                  "english": "First, after a verb in the present the imperfect subjunctive may come when the action lies in the past. It is the subjunctive that corresponds to *estaba* or *llegó*. One says *No creo que estuviera en casa ayer*. In Mexico both *Me alegra que hayas venido* and *Me alegra que vinieras* are heard."
-                },
-                {
-                  "target": "Segundo, después de un verbo en pasado puede ir el presente de subjuntivo cuando la acción todavía no ha pasado en el momento de hablar. *Me pidió que te llame mañana* se oye mucho en América. Por escrito es más seguro el imperfecto, *Me pidió que te llamara mañana*, que siempre es correcto.",
-                  "english": "Second, after a verb in the past the present subjunctive may come when the action has still not happened at the moment of speaking. *Me pidió que te llame mañana* is heard a great deal in Latin America. In writing the imperfect is safer, *Me pidió que te llamara mañana*, which is always correct."
-                },
-                {
-                  "target": "Tercero, el pretérito perfecto mira al pasado y al presente a la vez, así que admite los dos grupos. Se dice *Me ha pedido que vaya* y también *Me ha pedido que fuera*.",
-                  "english": "Third, the present perfect looks at the past and the present at once, so it takes either group. One says *Me ha pedido que vaya* and also *Me ha pedido que fuera*."
-                }
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  {
-                    "target": "Según la tabla",
-                    "english": "By the table"
-                  },
-                  {
-                    "target": "También se dice",
-                    "english": "Also said"
-                  }
-                ],
-                "rows": [
-                  {
-                    "label": {
-                      "target": "Presente y una acción pasada",
-                      "english": "Present with a past action"
-                    },
-                    "cells": [
-                      "No creo que *haya estado* en casa.",
-                      "No creo que *estuviera* en casa ayer."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Pasado y una acción que no ha llegado",
-                      "english": "Past with an action still to come"
-                    },
-                    "cells": [
-                      "Me pidió que te *llamara* mañana.",
-                      "Me pidió que te *llame* mañana."
-                    ]
-                  },
-                  {
-                    "label": {
-                      "target": "Pretérito perfecto",
-                      "english": "Present perfect"
-                    },
-                    "cells": [
-                      "Me ha pedido que *vaya*.",
-                      "Me ha pedido que *fuera*."
-                    ]
-                  }
-                ]
-              },
-              "examples": [
-                {
-                  "target": "Es posible que entonces no lo *supiera*.",
-                  "gloss": "It is possible that he did not know it then."
-                },
-                {
-                  "target": "Me dijo que le *avise* cuando llegues.",
-                  "gloss": "She told me to let her know when you arrive."
-                }
-              ]
-            },
-            {
-              "type": "rule",
-              "heading": {
-                "target": "Un correo para insistir",
-                "english": "A follow-up email"
-              },
-              "body": [
-                {
-                  "target": "Cuando una carta o un correo queda sin respuesta, se escribe otro para insistir. El correo empieza con un saludo y dice enseguida de qué carta se trata y cuándo se envió. Después repite lo que se pedía, supone con cortesía por qué no hubo respuesta y dice qué se espera ahora. Termina con una despedida y el nombre.",
-                  "english": "When a letter or an email goes unanswered, one writes another to follow up. The email begins with a greeting and says at once which letter it concerns and when it was sent. Then it repeats what was asked for, politely supposes why there was no answer, and says what is expected now. It ends with a closing and the name."
-                },
-                {
-                  "target": "Un correo así usa los cuatro tiempos del subjuntivo. Lo que se pedía va en imperfecto (*le pedía que me devolviera*). Lo que quizá pasó va en pretérito perfecto (*es posible que no haya llegado*). Lo que se esperaba y no pasó va en pluscuamperfecto (*esperaba que ya se hubiera resuelto*). Lo que se pide ahora va en presente (*le ruego que me indique*) o, con más cortesía, en imperfecto después del condicional (*le agradecería que me confirmara*).",
-                  "english": "An email of this kind uses all four tenses of the subjunctive. What was asked for goes in the imperfect (*le pedía que me devolviera*). What may have happened goes in the present perfect (*es posible que no haya llegado*). What was expected and did not happen goes in the pluperfect (*esperaba que ya se hubiera resuelto*). What is asked for now goes in the present (*le ruego que me indique*) or, more politely, in the imperfect after the conditional (*le agradecería que me confirmara*)."
-                }
-              ],
-              "examples": [
-                {
-                  "target": "Estimada licenciada Torres:",
-                  "gloss": "Dear Ms. Torres,"
-                },
-                {
-                  "target": "Le escribo de nuevo porque no he recibido respuesta a la carta que le envié el 3 de marzo.",
-                  "gloss": "I am writing to you again because I have not received an answer to the letter I sent you on March 3."
-                },
-                {
-                  "target": "En ella le pedía que me devolviera el depósito del departamento.",
-                  "gloss": "In it I asked you to return the deposit on the apartment."
-                },
-                {
-                  "target": "Es posible que la carta no haya llegado, así que la adjunto a este correo.",
-                  "gloss": "It is possible that the letter did not arrive, so I am attaching it to this email."
-                },
-                {
-                  "target": "Esperaba que el asunto ya se hubiera resuelto.",
-                  "gloss": "I was hoping that the matter would have been settled by now."
-                },
-                {
-                  "target": "Le agradecería que me confirmara que recibió este mensaje.",
-                  "gloss": "I would be grateful if you would confirm that you received this message."
-                },
-                {
-                  "target": "Quedo en espera de su respuesta.",
-                  "gloss": "I look forward to your reply."
-                },
-                {
-                  "target": "Atentamente,",
-                  "gloss": "Sincerely,"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Completa cada oración con el verbo entre paréntesis, en el tiempo del subjuntivo que pide la tabla.",
-                "english": "Complete each sentence with the verb in parentheses, in the tense of the subjunctive that the table calls for."
-              },
-              "prompts": [
-                {
-                  "prompt": "Espero que el barco ___ (llegar) mañana.",
-                  "answers": [
-                    "llegue"
-                  ]
-                },
-                {
-                  "prompt": "Esperaba que el barco ___ (llegar) al día siguiente.",
-                  "answers": [
-                    "llegara",
-                    "llegase"
-                  ]
-                },
-                {
-                  "prompt": "Me alegra que ustedes ya ___ (volver) del viaje.",
-                  "answers": [
-                    "hayan vuelto"
-                  ]
-                },
-                {
-                  "prompt": "Cuando llegué al muelle, me molestó que todos ya ___ (irse).",
-                  "answers": [
-                    "se hubieran ido",
-                    "se hubiesen ido"
-                  ]
-                },
-                {
-                  "prompt": "Le pediré al capitán que nos ___ (esperar) en el puerto.",
-                  "answers": [
-                    "espere"
-                  ]
-                },
-                {
-                  "prompt": "Me gustaría que tú ___ (venir) conmigo al aeropuerto.",
-                  "answers": [
-                    "vinieras",
-                    "vinieses"
-                  ]
-                },
-                {
-                  "prompt": "Les había pedido a mis amigos que me ___ (avisar) antes de salir.",
-                  "answers": [
-                    "avisaran",
-                    "avisasen"
-                  ]
-                },
-                {
-                  "prompt": "Dile a tu hermano que ___ (traer) las maletas.",
-                  "answers": [
-                    "traiga"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Pasa cada oración al pasado. Empieza con las palabras entre paréntesis.",
-                "english": "Put each sentence into the past. Begin with the words in parentheses."
-              },
-              "prompts": [
-                {
-                  "prompt": "Espero que el vuelo llegue a tiempo. (Esperaba que...)",
-                  "answers": [
-                    "Esperaba que el vuelo llegara a tiempo.",
-                    "Esperaba que el vuelo llegase a tiempo."
-                  ]
-                },
-                {
-                  "prompt": "Me alegra que hayas venido. (Me alegró que...)",
-                  "answers": [
-                    "Me alegró que hubieras venido.",
-                    "Me alegró que hubieses venido.",
-                    "Me alegró que vinieras.",
-                    "Me alegró que vinieses."
-                  ]
-                },
-                {
-                  "prompt": "Dudo que el barco haya salido. (Dudaba que...)",
-                  "answers": [
-                    "Dudaba que el barco hubiera salido.",
-                    "Dudaba que el barco hubiese salido.",
-                    "Dudaba que hubiera salido el barco.",
-                    "Dudaba que hubiese salido el barco."
-                  ]
-                },
-                {
-                  "prompt": "Les pido que me esperen en la entrada. (Les pedí que...)",
-                  "answers": [
-                    "Les pedí que me esperaran en la entrada.",
-                    "Les pedí que me esperasen en la entrada."
-                  ]
-                },
-                {
-                  "prompt": "No creo que tengan suficiente comida. (No creía que...)",
-                  "answers": [
-                    "No creía que tuvieran suficiente comida.",
-                    "No creía que tuviesen suficiente comida."
-                  ]
-                },
-                {
-                  "prompt": "Es posible que se hayan perdido. (Era posible que...)",
-                  "answers": [
-                    "Era posible que se hubieran perdido.",
-                    "Era posible que se hubiesen perdido."
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Completa cada oración con el verbo entre paréntesis. Fíjate en cuándo pasa cada acción.",
-                "english": "Complete each sentence with the verb in parentheses. Notice when each action takes place."
-              },
-              "prompts": [
-                {
-                  "prompt": "No creo que mi abuelo ___ (tener) coche cuando era joven.",
-                  "answers": [
-                    "tuviera",
-                    "tuviese",
-                    "haya tenido"
-                  ]
-                },
-                {
-                  "prompt": "Me gustaría que ustedes me ___ (escribir) pronto.",
-                  "answers": [
-                    "escribieran",
-                    "escribiesen"
-                  ]
-                },
-                {
-                  "prompt": "Me extraña que de niño no te ___ (gustar) el mar.",
-                  "answers": [
-                    "gustara",
-                    "gustase",
-                    "haya gustado"
-                  ]
-                },
-                {
-                  "prompt": "Carmen me pidió ayer que hoy te ___ (dar) este recado.",
-                  "answers": [
-                    "diera",
-                    "diese",
-                    "dé"
-                  ]
-                },
-                {
-                  "prompt": "Si me hubieran avisado, les habría pedido que nos ___ (esperar).",
-                  "answers": [
-                    "esperaran",
-                    "esperasen"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Traduce al español.",
-                "english": "Translate into Spanish."
-              },
-              "prompts": [
-                {
-                  "prompt": "I hope that they arrive tomorrow.",
-                  "answers": [
-                    "Espero que lleguen mañana.",
-                    "Espero que ellos lleguen mañana.",
-                    "Espero que ellas lleguen mañana.",
-                    "Espero que mañana lleguen."
-                  ]
-                },
-                {
-                  "prompt": "I hope that they have arrived.",
-                  "answers": [
-                    "Espero que hayan llegado.",
-                    "Espero que ya hayan llegado.",
-                    "Espero que ellos hayan llegado.",
-                    "Espero que ellas hayan llegado."
-                  ]
-                },
-                {
-                  "prompt": "I hoped that they would arrive that day.",
-                  "answers": [
-                    "Esperaba que llegaran ese día.",
-                    "Esperaba que llegasen ese día.",
-                    "Esperaba que llegaran aquel día.",
-                    "Esperaba que llegasen aquel día.",
-                    "Esperaba que ellos llegaran ese día.",
-                    "Esperaba que ellas llegaran ese día."
-                  ]
-                },
-                {
-                  "prompt": "I hoped that they had arrived.",
-                  "answers": [
-                    "Esperaba que hubieran llegado.",
-                    "Esperaba que hubiesen llegado.",
-                    "Esperaba que ya hubieran llegado.",
-                    "Esperaba que ya hubiesen llegado.",
-                    "Esperaba que ellos hubieran llegado.",
-                    "Esperaba que ellas hubieran llegado."
-                  ]
-                },
-                {
-                  "prompt": "She would like us to write to her.",
-                  "answers": [
-                    "Le gustaría que le escribiéramos.",
-                    "Le gustaría que le escribiésemos.",
-                    "A ella le gustaría que le escribiéramos.",
-                    "A ella le gustaría que le escribiésemos.",
-                    "Quisiera que le escribiéramos.",
-                    "Quisiera que le escribiésemos.",
-                    "Querría que le escribiéramos.",
-                    "Querría que le escribiésemos."
-                  ]
-                },
-                {
-                  "prompt": "I don't think he knew the answer.",
-                  "answers": [
-                    "No creo que supiera la respuesta.",
-                    "No creo que supiese la respuesta.",
-                    "No creo que él supiera la respuesta.",
-                    "No creo que él supiese la respuesta.",
-                    "No creo que haya sabido la respuesta.",
-                    "No creo que él haya sabido la respuesta."
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "kind": "items",
       "title": "Vocabulary: the sea, hunger, and waiting",
       "pages": [
@@ -1214,6 +561,684 @@
                   },
                   "example": "—Llegaron todos sanos y salvos. —¡Qué bueno!",
                   "exampleGloss": "“They all arrived safe and sound.” “That’s great!”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: the sequence of tenses",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "La concordancia de tiempos",
+                "english": "The sequence of tenses"
+              },
+              "body": [
+                {
+                  "target": "El subjuntivo tiene cuatro tiempos. Son el presente (*venga*), el pretérito perfecto (*haya venido*), el imperfecto (*viniera* o *viniese*) y el pluscuamperfecto (*hubiera venido* o *hubiese venido*). Ya los conoces todos.",
+                  "english": "The subjunctive has four tenses. They are the present (*venga*), the present perfect (*haya venido*), the imperfect (*viniera* or *viniese*), and the pluperfect (*hubiera venido* or *hubiese venido*). You already know all of them."
+                },
+                {
+                  "target": "Para elegir uno hay que mirar dos cosas. La primera es el tiempo del verbo principal. La segunda es cuándo pasa la acción del subjuntivo. Puede pasar al mismo tiempo que la del verbo principal o después, o puede haber pasado antes.",
+                  "english": "To choose one, look at two things. The first is the tense of the main verb. The second is when the action in the subjunctive takes place. It may take place at the same time as the main verb or later, or it may have taken place earlier."
+                },
+                {
+                  "target": "Si el verbo principal está en presente o en futuro, se usan el presente y el pretérito perfecto de subjuntivo. Si está en pasado o en condicional, se usan el imperfecto y el pluscuamperfecto. Esta regla se llama concordancia de tiempos.",
+                  "english": "If the main verb is in the present or the future, the present and the present perfect subjunctive are used. If it is in the past or the conditional, the imperfect and the pluperfect are used. This rule is called the sequence of tenses."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "La acción pasa al mismo tiempo o después",
+                    "english": "The action is at the same time or later"
+                  },
+                  {
+                    "target": "La acción pasó antes",
+                    "english": "The action came earlier"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Verbo principal en presente o en futuro",
+                      "english": "Main verb in the present or the future"
+                    },
+                    "cells": [
+                      "Espero que *venga*.",
+                      "Espero que *haya venido*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Verbo principal en pasado o en condicional",
+                      "english": "Main verb in the past or the conditional"
+                    },
+                    "cells": [
+                      "Esperaba que *viniera*.",
+                      "Esperaba que *hubiera venido*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Espero* que el barco *llegue* mañana.",
+                  "gloss": "I hope that the ship arrives tomorrow."
+                },
+                {
+                  "target": "*Espero* que el barco *haya llegado* ya.",
+                  "gloss": "I hope that the ship has already arrived."
+                },
+                {
+                  "target": "*Esperaba* que el barco *llegara* ese día.",
+                  "gloss": "I hoped that the ship would arrive that day."
+                },
+                {
+                  "target": "*Esperaba* que el barco *hubiera llegado* ya.",
+                  "gloss": "I hoped that the ship had already arrived."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Después del presente y del futuro",
+                "english": "After the present and the future"
+              },
+              "body": [
+                {
+                  "target": "En este grupo están el presente, el pretérito perfecto, el futuro y el imperativo. Después de estos tiempos, el presente de subjuntivo habla de una acción de ahora o de después. El pretérito perfecto de subjuntivo habla de una acción que ya terminó.",
+                  "english": "This group holds the present, the present perfect, the future, and the imperative. After these tenses, the present subjunctive speaks of an action now or later. The present perfect subjunctive speaks of an action that is already finished."
+                },
+                {
+                  "target": "El presente de subjuntivo sirve también para el futuro, porque el subjuntivo no tiene un futuro que se use hoy. *No creo que venga* puede hablar de hoy o de la semana que viene.",
+                  "english": "The present subjunctive also serves for the future, because the subjunctive has no future tense in use today. *No creo que venga* can speak of today or of next week."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Ahora o después",
+                    "english": "Now or later"
+                  },
+                  {
+                    "target": "Antes",
+                    "english": "Earlier"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Presente",
+                      "english": "Present"
+                    },
+                    "cells": [
+                      "Me alegra que *estés* aquí.",
+                      "Me alegra que *hayas llegado* bien."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pretérito perfecto",
+                      "english": "Present perfect"
+                    },
+                    "cells": [
+                      "Le he pedido que me *espere*.",
+                      "Me ha extrañado que no *haya escrito*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Futuro",
+                      "english": "Future"
+                    },
+                    "cells": [
+                      "Le pediré que me *llame*.",
+                      "Me alegraré de que *hayan vuelto*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Ir a + infinitivo",
+                      "english": "Ir a + infinitive"
+                    },
+                    "cells": [
+                      "Le voy a decir que *venga*.",
+                      "Nunca va a creer que lo *hayamos logrado*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Imperativo",
+                      "english": "Imperative"
+                    },
+                    "cells": [
+                      "Dile que nos *espere*.",
+                      "Alégrate de que no *haya pasado* nada."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Dudo* que el vuelo *salga* a tiempo.",
+                  "gloss": "I doubt that the flight will leave on time."
+                },
+                {
+                  "target": "*Dudo* que el vuelo *haya salido* a tiempo.",
+                  "gloss": "I doubt that the flight left on time."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Después del pasado y del condicional",
+                "english": "After the past and the conditional"
+              },
+              "body": [
+                {
+                  "target": "En este grupo están el pretérito, el imperfecto, el pluscuamperfecto y el condicional. Después de estos tiempos, el imperfecto de subjuntivo habla de una acción del mismo momento o posterior. El pluscuamperfecto de subjuntivo habla de una acción anterior.",
+                  "english": "This group holds the preterite, the imperfect, the pluperfect, and the conditional. After these tenses, the imperfect subjunctive speaks of an action at the same moment or later. The pluperfect subjunctive speaks of an action that came earlier."
+                },
+                {
+                  "target": "El condicional pide el imperfecto de subjuntivo aunque se hable de ahora o de mañana. Por eso se dice *Me gustaría que vinieras mañana*. Lo mismo pasa con *quisiera*.",
+                  "english": "The conditional calls for the imperfect subjunctive even when it speaks of now or of tomorrow. That is why one says *Me gustaría que vinieras mañana*. The same holds for *quisiera*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "En ese momento o después",
+                    "english": "At that moment or later"
+                  },
+                  {
+                    "target": "Antes",
+                    "english": "Earlier"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Pretérito",
+                      "english": "Preterite"
+                    },
+                    "cells": [
+                      "Le pedí que me *esperara*.",
+                      "Me alegré de que *hubieran vuelto*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Imperfecto",
+                      "english": "Imperfect"
+                    },
+                    "cells": [
+                      "Esperaba que me *llamaras*.",
+                      "Temía que *hubiera perdido* el vuelo."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pluscuamperfecto",
+                      "english": "Pluperfect"
+                    },
+                    "cells": [
+                      "Les había pedido que me *avisaran*.",
+                      "Me había extrañado que no *hubiera escrito*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Condicional",
+                      "english": "Conditional"
+                    },
+                    "cells": [
+                      "Me gustaría que *vinieras*.",
+                      "Me gustaría que *hubieras venido*."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Condicional perfecto",
+                      "english": "Conditional perfect"
+                    },
+                    "cells": [
+                      "Habría preferido que me lo *dijeras*.",
+                      "Habría preferido que me lo *hubieras dicho*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Nadie *creía* que la nave *volviera*.",
+                  "gloss": "Nobody believed that the ship would return."
+                },
+                {
+                  "target": "Nadie *creía* que la tripulación *hubiera sobrevivido*.",
+                  "gloss": "Nobody believed that the crew had survived."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Los casos que rompen la regla",
+                "english": "The cases that break the rule"
+              },
+              "body": [
+                {
+                  "target": "La tabla dice qué se usa en la mayoría de los casos. Lo que decide al final es el tiempo de cada acción, y por eso hay tres casos que no siguen la tabla.",
+                  "english": "The table says what is used in most cases. What decides in the end is the time of each action, and so there are three cases that do not follow the table."
+                },
+                {
+                  "target": "Primero, después de un verbo en presente puede ir el imperfecto de subjuntivo cuando la acción es del pasado. Es el subjuntivo que corresponde a *estaba* o a *llegó*. Se dice *No creo que estuviera en casa ayer*. En México se oye tanto *Me alegra que hayas venido* como *Me alegra que vinieras*.",
+                  "english": "First, after a verb in the present the imperfect subjunctive may come when the action lies in the past. It is the subjunctive that corresponds to *estaba* or *llegó*. One says *No creo que estuviera en casa ayer*. In Mexico both *Me alegra que hayas venido* and *Me alegra que vinieras* are heard."
+                },
+                {
+                  "target": "Segundo, después de un verbo en pasado puede ir el presente de subjuntivo cuando la acción todavía no ha pasado en el momento de hablar. *Me pidió que te llame mañana* se oye mucho en América. Por escrito es más seguro el imperfecto, *Me pidió que te llamara mañana*, que siempre es correcto.",
+                  "english": "Second, after a verb in the past the present subjunctive may come when the action has still not happened at the moment of speaking. *Me pidió que te llame mañana* is heard a great deal in Latin America. In writing the imperfect is safer, *Me pidió que te llamara mañana*, which is always correct."
+                },
+                {
+                  "target": "Tercero, el pretérito perfecto mira al pasado y al presente a la vez, así que admite los dos grupos. Se dice *Me ha pedido que vaya* y también *Me ha pedido que fuera*.",
+                  "english": "Third, the present perfect looks at the past and the present at once, so it takes either group. One says *Me ha pedido que vaya* and also *Me ha pedido que fuera*."
+                }
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  {
+                    "target": "Según la tabla",
+                    "english": "By the table"
+                  },
+                  {
+                    "target": "También se dice",
+                    "english": "Also said"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "Presente y una acción pasada",
+                      "english": "Present with a past action"
+                    },
+                    "cells": [
+                      "No creo que *haya estado* en casa.",
+                      "No creo que *estuviera* en casa ayer."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pasado y una acción que no ha llegado",
+                      "english": "Past with an action still to come"
+                    },
+                    "cells": [
+                      "Me pidió que te *llamara* mañana.",
+                      "Me pidió que te *llame* mañana."
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "Pretérito perfecto",
+                      "english": "Present perfect"
+                    },
+                    "cells": [
+                      "Me ha pedido que *vaya*.",
+                      "Me ha pedido que *fuera*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Es posible que entonces no lo *supiera*.",
+                  "gloss": "It is possible that he did not know it then."
+                },
+                {
+                  "target": "Me dijo que le *avise* cuando llegues.",
+                  "gloss": "She told me to let her know when you arrive."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Un correo para insistir",
+                "english": "A follow-up email"
+              },
+              "body": [
+                {
+                  "target": "Cuando una carta o un correo queda sin respuesta, se escribe otro para insistir. El correo empieza con un saludo y dice enseguida de qué carta se trata y cuándo se envió. Después repite lo que se pedía, supone con cortesía por qué no hubo respuesta y dice qué se espera ahora. Termina con una despedida y el nombre.",
+                  "english": "When a letter or an email goes unanswered, one writes another to follow up. The email begins with a greeting and says at once which letter it concerns and when it was sent. Then it repeats what was asked for, politely supposes why there was no answer, and says what is expected now. It ends with a closing and the name."
+                },
+                {
+                  "target": "Un correo así usa los cuatro tiempos del subjuntivo. Lo que se pedía va en imperfecto (*le pedía que me devolviera*). Lo que quizá pasó va en pretérito perfecto (*es posible que no haya llegado*). Lo que se esperaba y no pasó va en pluscuamperfecto (*esperaba que ya se hubiera resuelto*). Lo que se pide ahora va en presente (*le ruego que me indique*) o, con más cortesía, en imperfecto después del condicional (*le agradecería que me confirmara*).",
+                  "english": "An email of this kind uses all four tenses of the subjunctive. What was asked for goes in the imperfect (*le pedía que me devolviera*). What may have happened goes in the present perfect (*es posible que no haya llegado*). What was expected and did not happen goes in the pluperfect (*esperaba que ya se hubiera resuelto*). What is asked for now goes in the present (*le ruego que me indique*) or, more politely, in the imperfect after the conditional (*le agradecería que me confirmara*)."
+                }
+              ],
+              "examples": [
+                {
+                  "target": "Estimada licenciada Torres:",
+                  "gloss": "Dear Ms. Torres,"
+                },
+                {
+                  "target": "Le escribo de nuevo porque no he recibido respuesta a la carta que le envié el 3 de marzo.",
+                  "gloss": "I am writing to you again because I have not received an answer to the letter I sent you on March 3."
+                },
+                {
+                  "target": "En ella le pedía que me devolviera el depósito del departamento.",
+                  "gloss": "In it I asked you to return the deposit on the apartment."
+                },
+                {
+                  "target": "Es posible que la carta no haya llegado, así que la adjunto a este correo.",
+                  "gloss": "It is possible that the letter did not arrive, so I am attaching it to this email."
+                },
+                {
+                  "target": "Esperaba que el asunto ya se hubiera resuelto.",
+                  "gloss": "I was hoping that the matter would have been settled by now."
+                },
+                {
+                  "target": "Le agradecería que me confirmara que recibió este mensaje.",
+                  "gloss": "I would be grateful if you would confirm that you received this message."
+                },
+                {
+                  "target": "Quedo en espera de su respuesta.",
+                  "gloss": "I look forward to your reply."
+                },
+                {
+                  "target": "Atentamente,",
+                  "gloss": "Sincerely,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Completa cada oración con el verbo entre paréntesis, en el tiempo del subjuntivo que pide la tabla.",
+                "english": "Complete each sentence with the verb in parentheses, in the tense of the subjunctive that the table calls for."
+              },
+              "prompts": [
+                {
+                  "prompt": "Espero que el barco ___ (llegar) mañana.",
+                  "answers": [
+                    "llegue",
+                    "Espero que el barco llegue mañana."
+                  ]
+                },
+                {
+                  "prompt": "Esperaba que el barco ___ (llegar) al día siguiente.",
+                  "answers": [
+                    "llegara",
+                    "llegase",
+                    "Esperaba que el barco llegara al día siguiente.",
+                    "Esperaba que el barco llegase al día siguiente."
+                  ]
+                },
+                {
+                  "prompt": "Me alegra que ustedes ya ___ (volver) del viaje.",
+                  "answers": [
+                    "hayan vuelto",
+                    "Me alegra que ustedes ya hayan vuelto del viaje."
+                  ]
+                },
+                {
+                  "prompt": "Cuando llegué al muelle, me molestó que todos ya ___ (irse).",
+                  "answers": [
+                    "se hubieran ido",
+                    "se hubiesen ido",
+                    "Cuando llegué al muelle, me molestó que todos ya se hubieran ido.",
+                    "Cuando llegué al muelle, me molestó que todos ya se hubiesen ido."
+                  ]
+                },
+                {
+                  "prompt": "Le pediré al capitán que nos ___ (esperar) en el puerto.",
+                  "answers": [
+                    "espere",
+                    "Le pediré al capitán que nos espere en el puerto."
+                  ]
+                },
+                {
+                  "prompt": "Me gustaría que tú ___ (venir) conmigo al aeropuerto.",
+                  "answers": [
+                    "vinieras",
+                    "vinieses",
+                    "Me gustaría que tú vinieras conmigo al aeropuerto.",
+                    "Me gustaría que tú vinieses conmigo al aeropuerto."
+                  ]
+                },
+                {
+                  "prompt": "Les había pedido a mis amigos que me ___ (avisar) antes de salir.",
+                  "answers": [
+                    "avisaran",
+                    "avisasen",
+                    "Les había pedido a mis amigos que me avisaran antes de salir.",
+                    "Les había pedido a mis amigos que me avisasen antes de salir."
+                  ]
+                },
+                {
+                  "prompt": "Dile a tu hermano que ___ (traer) las maletas.",
+                  "answers": [
+                    "traiga",
+                    "Dile a tu hermano que traiga las maletas."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Pasa cada oración al pasado. Empieza con las palabras entre paréntesis.",
+                "english": "Put each sentence into the past. Begin with the words in parentheses."
+              },
+              "prompts": [
+                {
+                  "prompt": "Espero que el vuelo llegue a tiempo. (Esperaba que...)",
+                  "answers": [
+                    "Esperaba que el vuelo llegara a tiempo.",
+                    "Esperaba que el vuelo llegase a tiempo."
+                  ]
+                },
+                {
+                  "prompt": "Me alegra que hayas venido. (Me alegró que...)",
+                  "answers": [
+                    "Me alegró que hubieras venido.",
+                    "Me alegró que hubieses venido.",
+                    "Me alegró que vinieras.",
+                    "Me alegró que vinieses."
+                  ]
+                },
+                {
+                  "prompt": "Dudo que el barco haya salido. (Dudaba que...)",
+                  "answers": [
+                    "Dudaba que el barco hubiera salido.",
+                    "Dudaba que el barco hubiese salido.",
+                    "Dudaba que hubiera salido el barco.",
+                    "Dudaba que hubiese salido el barco."
+                  ]
+                },
+                {
+                  "prompt": "Les pido que me esperen en la entrada. (Les pedí que...)",
+                  "answers": [
+                    "Les pedí que me esperaran en la entrada.",
+                    "Les pedí que me esperasen en la entrada."
+                  ]
+                },
+                {
+                  "prompt": "No creo que tengan suficiente comida. (No creía que...)",
+                  "answers": [
+                    "No creía que tuvieran suficiente comida.",
+                    "No creía que tuviesen suficiente comida."
+                  ]
+                },
+                {
+                  "prompt": "Es posible que se hayan perdido. (Era posible que...)",
+                  "answers": [
+                    "Era posible que se hubieran perdido.",
+                    "Era posible que se hubiesen perdido."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Completa cada oración con el verbo entre paréntesis. Fíjate en cuándo pasa cada acción.",
+                "english": "Complete each sentence with the verb in parentheses. Notice when each action takes place."
+              },
+              "prompts": [
+                {
+                  "prompt": "No creo que mi abuelo ___ (tener) coche cuando era joven.",
+                  "answers": [
+                    "tuviera",
+                    "tuviese",
+                    "haya tenido",
+                    "No creo que mi abuelo tuviera coche cuando era joven.",
+                    "No creo que mi abuelo tuviese coche cuando era joven.",
+                    "No creo que mi abuelo haya tenido coche cuando era joven."
+                  ]
+                },
+                {
+                  "prompt": "Me gustaría que ustedes me ___ (escribir) pronto.",
+                  "answers": [
+                    "escribieran",
+                    "escribiesen",
+                    "Me gustaría que ustedes me escribieran pronto.",
+                    "Me gustaría que ustedes me escribiesen pronto."
+                  ]
+                },
+                {
+                  "prompt": "Me extraña que de niño no te ___ (gustar) el mar.",
+                  "answers": [
+                    "gustara",
+                    "gustase",
+                    "haya gustado",
+                    "Me extraña que de niño no te gustara el mar.",
+                    "Me extraña que de niño no te gustase el mar.",
+                    "Me extraña que de niño no te haya gustado el mar."
+                  ]
+                },
+                {
+                  "prompt": "Carmen me pidió ayer que hoy te ___ (dar) este recado.",
+                  "answers": [
+                    "diera",
+                    "diese",
+                    "dé",
+                    "Carmen me pidió ayer que hoy te diera este recado.",
+                    "Carmen me pidió ayer que hoy te diese este recado.",
+                    "Carmen me pidió ayer que hoy te dé este recado."
+                  ]
+                },
+                {
+                  "prompt": "Si me hubieran avisado, les habría pedido que nos ___ (esperar).",
+                  "answers": [
+                    "esperaran",
+                    "esperasen",
+                    "Si me hubieran avisado, les habría pedido que nos esperaran.",
+                    "Si me hubieran avisado, les habría pedido que nos esperasen."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "I hope that they arrive tomorrow.",
+                  "answers": [
+                    "Espero que lleguen mañana.",
+                    "Espero que ellos lleguen mañana.",
+                    "Espero que ellas lleguen mañana.",
+                    "Espero que mañana lleguen."
+                  ]
+                },
+                {
+                  "prompt": "I hope that they have arrived.",
+                  "answers": [
+                    "Espero que hayan llegado.",
+                    "Espero que ya hayan llegado.",
+                    "Espero que ellos hayan llegado.",
+                    "Espero que ellas hayan llegado."
+                  ]
+                },
+                {
+                  "prompt": "I hoped that they would arrive that day.",
+                  "answers": [
+                    "Esperaba que llegaran ese día.",
+                    "Esperaba que llegasen ese día.",
+                    "Esperaba que llegaran aquel día.",
+                    "Esperaba que llegasen aquel día.",
+                    "Esperaba que ellos llegaran ese día.",
+                    "Esperaba que ellas llegaran ese día."
+                  ]
+                },
+                {
+                  "prompt": "I hoped that they had arrived.",
+                  "answers": [
+                    "Esperaba que hubieran llegado.",
+                    "Esperaba que hubiesen llegado.",
+                    "Esperaba que ya hubieran llegado.",
+                    "Esperaba que ya hubiesen llegado.",
+                    "Esperaba que ellos hubieran llegado.",
+                    "Esperaba que ellas hubieran llegado."
+                  ]
+                },
+                {
+                  "prompt": "She would like us to write to her.",
+                  "answers": [
+                    "Le gustaría que le escribiéramos.",
+                    "Le gustaría que le escribiésemos.",
+                    "A ella le gustaría que le escribiéramos.",
+                    "A ella le gustaría que le escribiésemos.",
+                    "Quisiera que le escribiéramos.",
+                    "Quisiera que le escribiésemos.",
+                    "Querría que le escribiéramos.",
+                    "Querría que le escribiésemos."
+                  ]
+                },
+                {
+                  "prompt": "I don't think he knew the answer.",
+                  "answers": [
+                    "No creo que supiera la respuesta.",
+                    "No creo que supiese la respuesta.",
+                    "No creo que él supiera la respuesta.",
+                    "No creo que él supiese la respuesta.",
+                    "No creo que haya sabido la respuesta.",
+                    "No creo que él haya sabido la respuesta."
+                  ]
                 }
               ]
             }

@@ -83,7 +83,7 @@ describe('language packs', () => {
     broken.manifest.palette.paper = '#000000';
     broken.art[0]!.caption = ['Only one line', ''];
     broken.sections[0]!.parts.pop();
-    const sounds = broken.sections.find((s) => s.id === 'consonants')!.parts[1]!.pages[0]!.blocks;
+    const sounds = broken.sections.find((s) => s.id === 'consonants')!.parts.find((p) => p.kind === 'grammar')!.pages[0]!.blocks;
     sounds.push(sounds.splice(sounds.findIndex((b) => b.type === 'say'), 1)[0]!);
     const problems = validatePack(broken).join('\n');
     expect(problems).toContain('paper must not be black');
@@ -125,5 +125,20 @@ describe('tokenize', () => {
 
   it('keeps umlauts, eszett, and Cyrillic inside a word', () => {
     expect(tokenize('Geißlein Bücher стол').filter((t) => t.word).map((t) => t.text)).toEqual(['Geißlein', 'Bücher', 'стол']);
+  });
+});
+
+describe('letters that need a held key', () => {
+  it('finds each one and the key to hold, and passes over plain letters', async () => {
+    const { heldLetters, listed } = await import('../src/shared/typing');
+    expect(heldLetters(['Ich heiße Jörg.', 'Fünf Äpfel'])).toEqual([
+      { letter: 'ß', key: 's' },
+      { letter: 'ö', key: 'o' },
+      { letter: 'ü', key: 'u' },
+      { letter: 'ä', key: 'a' },
+    ]);
+    expect(heldLetters(['El niño comió.']).map((l) => l.key)).toEqual(['n', 'o']);
+    expect(heldLetters(['Guten Tag, Anna!'])).toEqual([]);
+    expect(listed(['ä', 'ö', 'ß'])).toBe('ä, ö, or ß');
   });
 });

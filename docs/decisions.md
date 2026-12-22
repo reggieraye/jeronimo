@@ -2,6 +2,27 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 22, 2026
+
+- Small pictures in line are added inside lessons, one or two to a section, over a list of words or before a reading. A picture stands over the text and never beside it. `docs/design.md`, "Settled rules", and `packs/README.md`, "Pictures".
+- Every picture is trimmed to the edges of its ink before it is added, so that it lines up with the left edge of the text. `tools/trim-picture.py` does this. `docs/design.md`, "Settled rules".
+- Reggie approved three wood engravings after Ludwig Richter: the wolf and the kids, wind and rain, and the Evening Song. The pictures of furniture wait for a better matched set.
+- Anna's picture is Amalie Neumann, after Franz Krüger, and Klara's is Wilhelmine Schröder-Devrient, by August Weger. The housemaid and the self-portrait by Kollwitz are removed.
+- A gap can be answered with the missing words or with the whole sentence, and a short answer is accepted with or without a capital. This was applied to every fixed exercise in the German, Spanish, and French sections.
+- In every section the vocabulary comes before the grammar, so that exercises use words already taught. A few new words may stand in a sentence to be read, as long as each has a gloss on hover. `docs/course.md`, "Section" and "Writing a section".
+- Where more than one answer is right, every right version is accepted, or the exercise is graded as an open one. `docs/course.md`, "Writing a section".
+- A dictation keeps words never seen in writing to a minimum. One is allowed where its spelling follows from its sound and its meaning is plain. `docs/course.md`, "Writing a section".
+- Conversations, retellings, and compositions ask only for forms already taught. `docs/course.md`, "Writing a section".
+- An explanation says "always" or "never" only where that is true of every case, and "almost always" where it is not. `docs/course.md`, "Writing a section".
+- No letters are added to the interface for typing ä, ö, ü, and ß. On a Mac, a note says which key to hold down, the first three times such a letter is needed. Windows is still to be solved. `docs/brief.md`, "Screens".
+- These rules come from an audit of German A1 by learner walk-throughs, run on December 22, 2026.
+- A portrait of a conversation partner faces the learner, or nearly so, and is never in profile. The figure is very serious or a little comic, and never grim or lifeless. `docs/design.md`, "Settled rules".
+- The approval of Käthe Kollwitz's self-portrait as Klara's picture is withdrawn. The housemaid who is Anna's picture is in profile, so she is replaced as well. Both stay in place until Reggie approves their replacements.
+- A line that says its speaker is a woman or a man, such as "Ich heiße Anna", is read by a speaker of that sex. Each pack lists the patterns that show this. `packs/README.md`, "The placement test".
+- Reggie approved eighteen plates from the review sheet: eleven German and seven Spanish. `packs/de/art/art.json` and `packs/es/art/art.json`.
+- A photograph of an artwork that shows glare, or reads as a poor photograph in any other way, is not used. `docs/design.md`, "Settled rules".
+- The painting of Sor Juana is wanted, and its photograph is refused for the glare along its top. The plate waits for a clean photograph. A photograph under a share-alike license may be used with a credit at the end of the caption.
+
 ## December 21, 2026
 
 - German A1 has five units and 16 sections, as outlined. `docs/outlines/german-a1-unit-4.md` and `docs/outlines/german-a1-unit-5.md`.

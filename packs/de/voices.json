@@ -9,22 +9,29 @@
       "azure": "de-DE-KatjaNeural"
     },
     "figure": {
-      "art": "figure-stubenmaedchen",
+      "art": "figure-neumann",
       "eyes": [
         {
-          "x": 36.4,
-          "y": 35.6,
-          "rx": 3.5,
+          "x": 43.7,
+          "y": 51.1,
+          "rx": 4.0,
           "ry": 1.9,
-          "tilt": 8
+          "tilt": -9
+        },
+        {
+          "x": 59.2,
+          "y": 48.7,
+          "rx": 3.8,
+          "ry": 1.9,
+          "tilt": -9
         }
       ],
       "mouth": {
-        "x": 32.4,
-        "y": 49.7,
-        "rx": 2.6,
-        "ry": 1.4,
-        "tilt": 3
+        "x": 54.4,
+        "y": 66.4,
+        "rx": 5.0,
+        "ry": 1.6,
+        "tilt": -8
       }
     }
   },
@@ -73,26 +80,29 @@
       "azure": "de-DE-AmalaNeural"
     },
     "figure": {
-      "art": "figure-kollwitz",
+      "art": "figure-schroeder-devrient",
       "eyes": [
         {
-          "x": 39,
-          "y": 36.3,
-          "rx": 6,
-          "ry": 3
+          "x": 39.4,
+          "y": 44.2,
+          "rx": 4.6,
+          "ry": 2.0,
+          "tilt": 3
         },
         {
-          "x": 62.5,
-          "y": 35.8,
-          "rx": 6,
-          "ry": 3
+          "x": 61.4,
+          "y": 45.6,
+          "rx": 4.6,
+          "ry": 2.0,
+          "tilt": 3
         }
       ],
       "mouth": {
-        "x": 50.5,
-        "y": 62,
-        "rx": 9,
-        "ry": 2.8
+        "x": 48.9,
+        "y": 67.6,
+        "rx": 6.5,
+        "ry": 1.8,
+        "tilt": 2
       }
     }
   },

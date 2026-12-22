@@ -54,6 +54,8 @@ export interface PackManifest {
   dictionary?: { name: string; urlTemplate: string };
   /** Regional variants a learner can prefer. The first is the default. */
   variants?: { id: string; name: string }[];
+  /** Patterns that show a speaker is a woman or a man, such as a sentence that gives the speaker's name. A line that matches is read by a speaker of that sex. */
+  speakerCues?: { female?: string[]; male?: string[] };
   /** One sentence shown when the pack has no sections to open. */
   note?: string;
   /** The whole course in order: levels, their units, and each unit's sections. */
@@ -82,8 +84,8 @@ export interface CourseSectionRef {
 
 export const PART_KINDS = [
   'art',
-  'grammar',
   'items',
+  'grammar',
   'reading',
   'listening',
   'speaking',
@@ -122,9 +124,11 @@ export type Block =
       fixed?: boolean;
     }
   /** From B1 the gloss is a definition in the language, and the English is shown on hover. */
-  | { type: 'items'; heading?: string; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
+  /** `picture` names a small picture in line from the art records. It stands over the list. */
+  | { type: 'items'; heading?: string; picture?: string; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
   /** An authentic text with no paragraphs is a short passage to learn by heart, given whole in its title. */
-  | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; paragraphs: string[]; translation?: string; source: string }
+  /** `picture` names a small picture in line from the art records. It stands before the text. */
+  | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; picture?: string; paragraphs: string[]; translation?: string; source: string }
   /** `text` is read aloud whole. Each sentence of `dictation` is then read for the learner to write down. In a test `text` may be empty, and the block is a dictation alone. */
   | { type: 'listening'; title: string; instruction: string; text: string[]; dictation: string[] }
   | {

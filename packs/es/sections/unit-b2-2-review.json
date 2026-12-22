@@ -22,7 +22,8 @@
                 {
                   "prompt": "Para el viernes yo ya ___ (terminar) el informe.",
                   "answers": [
-                    "habré terminado"
+                    "habré terminado",
+                    "Para el viernes yo ya habré terminado el informe."
                   ],
                   "items": [
                     "es.rule.future-perfect-form"
@@ -31,7 +32,8 @@
                 {
                   "prompt": "Cuando ustedes ___ (llegar), ya habremos cenado.",
                   "answers": [
-                    "lleguen"
+                    "lleguen",
+                    "Cuando ustedes lleguen, ya habremos cenado."
                   ],
                   "items": [
                     "es.rule.future-perfect-cuando"
@@ -40,7 +42,8 @@
                 {
                   "prompt": "Dentro de un año ellos ya ___ (volver) a Lima.",
                   "answers": [
-                    "habrán vuelto"
+                    "habrán vuelto",
+                    "Dentro de un año ellos ya habrán vuelto a Lima."
                   ],
                   "items": [
                     "es.rule.future-perfect-irregular-participle"
@@ -49,7 +52,8 @@
                 {
                   "prompt": "No traigo reloj, pero ya ___ (ser) las tres.",
                   "answers": [
-                    "serán"
+                    "serán",
+                    "No traigo reloj, pero ya serán las tres."
                   ],
                   "items": [
                     "es.rule.supposition-future"
@@ -58,7 +62,8 @@
                 {
                   "prompt": "No vi la hora, pero cuando llegaron ___ (ser) las diez de la noche.",
                   "answers": [
-                    "serían"
+                    "serían",
+                    "No vi la hora, pero cuando llegaron serían las diez de la noche."
                   ],
                   "items": [
                     "es.rule.supposition-conditional"
@@ -67,7 +72,9 @@
                 {
                   "prompt": "Marta no contesta. Ya se ___ (dormir).",
                   "answers": [
-                    "habrá dormido"
+                    "habrá dormido",
+                    "Marta no contesta. Ya se habrá dormido.",
+                    "Ya se habrá dormido."
                   ],
                   "items": [
                     "es.rule.supposition-future-perfect"
@@ -76,7 +83,8 @@
                 {
                   "prompt": "Gracias por ___ (venir) anoche.",
                   "answers": [
-                    "haber venido"
+                    "haber venido",
+                    "Gracias por haber venido anoche."
                   ],
                   "items": [
                     "es.rule.perfect-infinitive-form"
@@ -85,7 +93,8 @@
                 {
                   "prompt": "Se fue sin ___ (decir) una palabra.",
                   "answers": [
-                    "haber dicho"
+                    "haber dicho",
+                    "Se fue sin haber dicho una palabra."
                   ],
                   "items": [
                     "es.rule.perfect-infinitive-irregular-participle"
@@ -94,7 +103,8 @@
                 {
                   "prompt": "Puede que el plomero ___ (venir) mañana.",
                   "answers": [
-                    "venga"
+                    "venga",
+                    "Puede que el plomero venga mañana."
                   ],
                   "items": [
                     "es.rule.puede-que-subjunctive"
@@ -104,7 +114,9 @@
                   "prompt": "A lo mejor el plomero ___ (venir) mañana.",
                   "answers": [
                     "viene",
-                    "vendrá"
+                    "vendrá",
+                    "A lo mejor el plomero viene mañana.",
+                    "A lo mejor el plomero vendrá mañana."
                   ],
                   "items": [
                     "es.rule.a-lo-mejor-indicative"
@@ -113,7 +125,9 @@
                 {
                   "prompt": "Dudo que el vuelo ya ___ (salir). Todavía es temprano.",
                   "answers": [
-                    "haya salido"
+                    "haya salido",
+                    "Dudo que el vuelo ya haya salido. Todavía es temprano.",
+                    "Dudo que el vuelo ya haya salido."
                   ],
                   "items": [
                     "es.rule.sequence-present-perfect"
@@ -123,7 +137,9 @@
                   "prompt": "Esperaba que tú me ___ (llamar) esa noche.",
                   "answers": [
                     "llamaras",
-                    "llamases"
+                    "llamases",
+                    "Esperaba que tú me llamaras esa noche.",
+                    "Esperaba que tú me llamases esa noche."
                   ],
                   "items": [
                     "es.rule.sequence-past-imperfect"
@@ -133,7 +149,9 @@
                   "prompt": "Me sorprendió que todos ya se ___ (ir) cuando llegué.",
                   "answers": [
                     "hubieran ido",
-                    "hubiesen ido"
+                    "hubiesen ido",
+                    "Me sorprendió que todos ya se hubieran ido cuando llegué.",
+                    "Me sorprendió que todos ya se hubiesen ido cuando llegué."
                   ],
                   "items": [
                     "es.rule.sequence-past-pluperfect"
@@ -143,7 +161,9 @@
                   "prompt": "Me gustaría que ustedes ___ (venir) a la fiesta del sábado.",
                   "answers": [
                     "vinieran",
-                    "viniesen"
+                    "viniesen",
+                    "Me gustaría que ustedes vinieran a la fiesta del sábado.",
+                    "Me gustaría que ustedes viniesen a la fiesta del sábado."
                   ],
                   "items": [
                     "es.rule.sequence-conditional-imperfect"

@@ -8,6 +8,7 @@ import { Debrief, RuleErrors, Speaking } from './conversation';
 import { Listening } from './Listening';
 import { Retelling } from './Retelling';
 import { Heard, Say, Sounds } from './Sounds';
+import { TypingNote } from './TypingNote';
 import { artUrl } from '../screens/Landing';
 
 // One renderer per kind of block. A page stacks the blocks that belong together.
@@ -55,6 +56,18 @@ function Glossed({ children, english }: { children: string; english?: string }) 
   );
 }
 
+/** A small picture in line that belongs to a list of words or to a reading. Its paper is dropped, so that the lines stand on the page. */
+function Picture({ pack, id }: { pack: LoadedPack; id?: string }) {
+  const record = pack.art.find((a) => a.id === id);
+  if (!record) return null;
+  return (
+    <figure className="picture">
+      <img src={artUrl(pack, record.id)} alt={record.caption[0]} />
+      <figcaption className="t-gloss">{record.caption[0]}</figcaption>
+    </figure>
+  );
+}
+
 function Note({ children }: { children: ReactNode }) {
   return <p className="t-gloss">{children}</p>;
 }
@@ -72,6 +85,7 @@ function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: Pa
   return (
     <div className="block">
       <p className="t-instruction">{block.instruction}</p>
+      <TypingNote answers={block.prompts.flatMap((prompt) => (prompt.target ? [] : (prompt.answers ?? [])))} />
       <div className="prompts">
         {block.prompts.map((prompt, i) => {
           const place = places[i]!;
@@ -88,7 +102,7 @@ function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: Pa
               <label className="labeled">
                 {prompt.prompt && (
                   <span className="t-prompt">
-                    <Target plain>{prompt.prompt}</Target>
+                    <Target plain={test}>{prompt.prompt}</Target>
                   </span>
                 )}
                 {block.long ? <textarea aria-label={prompt.prompt ? undefined : block.instruction} {...field} /> : <input {...field} />}
@@ -216,6 +230,7 @@ function BlockView({
       return (
         <div className="block">
           {block.heading && <h2 className="t-rule-heading">{block.heading}</h2>}
+          <Picture pack={pack} id={block.picture} />
           <div className="entries">
             {block.entries.map((entry, i) => (
               <div key={i} className="entry">
@@ -239,6 +254,7 @@ function BlockView({
     case 'reading':
       return block.channel === 'graded' || block.paragraphs.length > 0 ? (
         <div className="block">
+          <Picture pack={pack} id={block.picture} />
           <h2 className="t-rule-heading">
             <Target plain>{block.title}</Target>
           </h2>
@@ -251,6 +267,7 @@ function BlockView({
         </div>
       ) : (
         <div className="block">
+          <Picture pack={pack} id={block.picture} />
           <p className="t-passage verse">
             <Target>{block.title}</Target>
           </p>

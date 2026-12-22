@@ -47,7 +47,9 @@
                   "prompt": "Wo ist der Käse? Ich finde ___ nicht. (er)",
                   "answers": [
                     "ihn",
-                    "Ich finde ihn nicht."
+                    "Ich finde ihn nicht.",
+                    "Wo ist der Käse? Ich finde ihn nicht.",
+                    "Wo ist der Käse? Ich finde Ich finde ihn nicht. nicht."
                   ],
                   "items": [
                     "de.rule.accusative-pronouns"
@@ -92,7 +94,8 @@
                 {
                   "prompt": "Wir ___ um halb sieben ___. (aufstehen)",
                   "answers": [
-                    "Wir stehen um halb sieben auf."
+                    "Wir stehen um halb sieben auf.",
+                    "stehen auf"
                   ],
                   "items": [
                     "de.rule.separable-main"
@@ -110,7 +113,8 @@
                 {
                   "prompt": "___ du mich ___? (anrufen)",
                   "answers": [
-                    "Rufst du mich an?"
+                    "Rufst du mich an?",
+                    "Rufst an"
                   ],
                   "items": [
                     "de.rule.separable-question"

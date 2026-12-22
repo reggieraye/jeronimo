@@ -41,6 +41,18 @@
       "name": "Switzerland"
     }
   ],
+  "speakerCues": {
+    "female": [
+      "[Ii]ch (heiße|bin) (Anna|Klara|Johanna|Nina|Lea|Lena|Maria|Marie|Emma|Eva|Julia|Laura|Lisa|Sophie|Greta|Frieda|Hanna|Clara|Petra|Monika|Sabine|Ursula|Helga|Katrin|Martina)(?!\\p{L})",
+      "[Mm]ein Name ist (Anna|Klara|Johanna|Nina|Lea|Lena|Maria|Marie|Emma|Eva|Julia|Laura|Lisa|Sophie|Greta|Frieda|Hanna|Clara|Petra|Monika|Sabine|Ursula|Helga|Katrin|Martina|Frau)(?!\\p{L})",
+      "[Ii]ch bin (Lehrerin|Studentin|Schülerin|Ärztin|Köchin|Verkäuferin|Ingenieurin|Österreicherin|Schweizerin|Amerikanerin|Engländerin)(?!\\p{L})"
+    ],
+    "male": [
+      "[Ii]ch (heiße|bin) (Lukas|Felix|Jakob|Reto|Paul|Peter|Max|Jonas|Leon|Karl|Hans|Otto|Fritz|Thomas|Stefan|Michael|Andreas|Klaus|Jan|Tim|Ben|Moritz|Emil|Anton|Martin)(?!\\p{L})",
+      "[Mm]ein Name ist (Lukas|Felix|Jakob|Reto|Paul|Peter|Max|Jonas|Leon|Karl|Hans|Otto|Fritz|Thomas|Stefan|Michael|Andreas|Klaus|Jan|Tim|Ben|Moritz|Emil|Anton|Martin|Herr)(?!\\p{L})",
+      "[Ii]ch bin (Lehrer|Student|Schüler|Arzt|Koch|Verkäufer|Ingenieur|Österreicher|Schweizer|Amerikaner|Engländer)(?!\\p{L})"
+    ]
+  },
   "course": [
     {
       "level": "A1",

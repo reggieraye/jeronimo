@@ -29,7 +29,8 @@ interface Due {
 
 const fullReviewMinutes = (dailyMinutes: number) => Math.max(5, Math.round(dailyMinutes * REVIEW_SHARE));
 
-const vocabularyPart = (section: Section) => section.parts.findIndex((p) => p.kind === 'items');
+/** The later of the vocabulary and the grammar. A section's items hold both words and constructions, so they are reviewed once both have been taught. */
+const vocabularyPart = (section: Section) => Math.max(...['items', 'grammar'].map((kind) => section.parts.findIndex((p) => p.kind === kind)));
 
 export class Engine {
   constructor(

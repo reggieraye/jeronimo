@@ -3,6 +3,7 @@ import { placeOf } from '../../../shared/places';
 import type { Block, PartKind, Section } from '../../../shared/types';
 import { Target } from '../text';
 import { Feedback, useAnswers, type Answers } from './answers';
+import { TypingNote } from './TypingNote';
 
 type ListeningBlock = Extract<Block, { type: 'listening' }>;
 
@@ -87,6 +88,7 @@ export function Listening({ block, kind, page, index }: { block: ListeningBlock;
         <Target plain>{block.title}</Target>
       </h2>
       <p className="t-instruction">{block.instruction}</p>
+      <TypingNote answers={block.dictation} />
       {block.text.length > 0 && (
       <div>
         <button type="button" className={`action${loading(0)}`} aria-busy={loading(0) !== ''} onClick={() => void play(block.text.join('\n\n'), 0)}>

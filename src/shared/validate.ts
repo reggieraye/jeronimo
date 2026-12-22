@@ -50,6 +50,13 @@ export function validatePack(pack: LoadedPack): string[] {
     problems.push(`${where}: dictionary address must contain {word}`);
   }
 
+  for (const pattern of Object.values(m.speakerCues ?? {}).flat()) {
+    try {
+      new RegExp(pattern ?? '', 'u');
+    } catch {
+      problems.push(`${where}: the speaker cue "${pattern}" is not a pattern`);
+    }
+  }
   const variantIds = (m.variants ?? []).map((v) => v.id);
   if (new Set(variantIds).size !== variantIds.length) problems.push(`${where}: variant ids must be unique`);
   for (const variant of m.variants ?? []) {
@@ -150,6 +157,9 @@ export function validatePack(pack: LoadedPack): string[] {
         for (const block of page.blocks ?? []) {
           if (block.type === 'art' && !artIds.has(block.art)) {
             problems.push(`${at}, ${part.kind}: art "${block.art}" is not in the art records`);
+          }
+          if ((block.type === 'items' || block.type === 'reading') && block.picture && !artIds.has(block.picture)) {
+            problems.push(`${at}, ${part.kind}: picture "${block.picture}" is not in the art records`);
           }
           if (block.type === 'exercise') {
             for (const prompt of block.prompts) {

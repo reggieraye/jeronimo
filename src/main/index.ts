@@ -8,7 +8,7 @@ import { Engine } from './engine';
 import { backupProfile, exportProfile, restoreProfile } from './export';
 import { Services } from './services';
 import { ServiceError } from './services/types';
-import { speakers, Speech } from './audio';
+import { speakerFor, Speech } from './audio';
 import { Assessor } from './assess';
 import { Conversations } from './conversation';
 import { Placements } from './placement';
@@ -219,8 +219,7 @@ void app.whenReady().then(() => {
     const pack = packs.find((p) => p.manifest.code === code);
     if (!pack) throw new Error(`No language pack "${code}"`);
     const variant = store.profile(id).enrollments.find((e) => e.code === code)?.variant ?? null;
-    const voices = speakers(pack, variant);
-    const voice = voices[turn % voices.length];
+    const voice = speakerFor(pack, variant, text, turn);
     if (!voice) return { problem: 'This language has no speakers yet.' };
     try {
       return { url: `audio://recording/${await speech.speak(id, voice, text)}`, speaker: voice.name, accent: voice.accent };

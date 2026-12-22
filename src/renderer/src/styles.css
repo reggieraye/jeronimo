@@ -1138,6 +1138,24 @@ button.rail-item:hover {
   min-height: 240px;
 }
 
+/* A picture in line over a list of words or before a reading. It keeps the left edge of the text.
+   Its own paper is dropped and its ink made gray, so that pictures from different books match the page. */
+.picture {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-edge);
+  margin: 0;
+  max-width: 100%;
+}
+.picture img {
+  display: block;
+  max-width: min(100%, 560px);
+  max-height: 400px;
+  filter: grayscale(1) contrast(1.08);
+  mix-blend-mode: multiply;
+}
+
 /* Paradigm tables, set at the size of the text around them, as in a printed grammar. */
 .paradigm {
   border-collapse: separate;

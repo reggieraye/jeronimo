@@ -43,13 +43,17 @@ The last entry of a finished unit is its review test: a section file whose only 
 
 A section above A1 gives two versions of its course text wherever its level calls for it. Any text can be written as `{ "target": "Traduce al español.", "english": "Translate into Spanish." }`, and the learner's setting chooses between them. Instructions and the definitions in the vocabulary change at B1, and explanations of grammar at B2. Both versions must have the same questions in the same order. Prompts and answers are never given in two versions. A vocabulary entry with a definition in the language has its English in `english`, which is shown on hover.
 
+## Pictures
+
+A list of words or a reading may name a `picture`, which is the `id` of a record in `art/art.json`. It is a small print or drawing in line. It is shown over the list, or before the reading, with the first line of its caption under it. A section has at most two. Before a picture is added, run `python3 tools/trim-picture.py` on its file. This crops the file to the edges of the ink, so that the picture lines up with the text.
+
 ## Exercises
 
-A prompt may list `answers` that are known to be right. They are accepted at once, with no call to a language model, and any other answer is sent to be graded. An exercise marked `fixed` accepts the listed answers and no others, so it is checked without a connection. A prompt in a test may list `items`, which return to the learner's reviews when the answer is wrong.
+A prompt may list `answers` that are known to be right. They are accepted at once, with no call to a language model, and any other answer is sent to be graded. An exercise marked `fixed` accepts the listed answers and no others, so it is checked without a connection. Mark an exercise `fixed` only when no other answer is right. Outside a test, a word in a prompt shows its gloss on hover. A prompt in a test may list `items`, which return to the learner's reviews when the answer is wrong.
 
 ## The placement test
 
-Each of the five levels has eight `words`, a passage and a recording with two questions each, one sentence for `dictation`, two `translations` from English with answers known to be right, and two sentences to repeat. These grow harder in grammar more than in length, and none has more than ten words, so that they do not become a test of memory. `invented` lists words that look real and do not exist, so check each one against a dictionary. A question has four `options`, and `answer` is the number of the right one, counted from 0. Recordings are read by speakers of either sex, so they should not say which the speaker is. `message` tells the learner what to write, and `conversation` names the partner and tells the language model what to talk about.
+Each of the five levels has eight `words`, a passage and a recording with two questions each, one sentence for `dictation`, two `translations` from English with answers known to be right, and two sentences to repeat. These grow harder in grammar more than in length, and none has more than ten words, so that they do not become a test of memory. `invented` lists words that look real and do not exist, so check each one against a dictionary. A question has four `options`, and `answer` is the number of the right one, counted from 0. Recordings are read by speakers of either sex. A line that says which the speaker is, such as one that gives the speaker's name, is read by a speaker of that sex. The patterns that show this are listed under `speakerCues` in `pack.json`, so add a name or a word there when a line uses a new one. `message` tells the learner what to write, and `conversation` names the partner and tells the language model what to talk about.
 
 ## Sounds
 

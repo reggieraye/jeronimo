@@ -86,6 +86,25 @@ export function speakers(pack: LoadedPack, variant: string | null): Voice[] {
 }
 
 /**
+ * The speaker who reads a line. The turn picks one, so that a learner hears several.
+ * A line that says its speaker is a woman or a man is read by one. The pack lists
+ * the patterns that say so, and the first one found in the line decides.
+ */
+export function speakerFor(pack: LoadedPack, variant: string | null, text: string, turn: number): Voice | undefined {
+  const voices = speakers(pack, variant);
+  let found: { gender: string; at: number } | null = null;
+  for (const [gender, patterns] of Object.entries(pack.manifest.speakerCues ?? {})) {
+    for (const pattern of patterns ?? []) {
+      const at = text.search(new RegExp(pattern, 'u'));
+      if (at >= 0 && (!found || at < found.at)) found = { gender, at };
+    }
+  }
+  const fitting = voices.filter((v) => v.gender === found?.gender);
+  const group = fitting.length > 0 ? fitting : voices;
+  return group[turn % group.length];
+}
+
+/**
  * The voice of a conversation partner. A learner who has chosen another variant
  * talks with a speaker of that variant, a man or a woman as the partner was.
  */

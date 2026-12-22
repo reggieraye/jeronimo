@@ -2,7 +2,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { LEVELS } from '../shared/levels';
 import type { LoadedPack } from '../shared/types';
-import { speakers, Speech } from './audio';
+import { speakerFor, Speech } from './audio';
 import type { Services } from './services';
 
 // Recordings that are made once and travel with the app, so that the placement
@@ -38,12 +38,11 @@ export async function prepareRecordings(folder: string, profileId: number, servi
   let made = 0;
   const failed: string[] = [];
   for (const pack of packs) {
-    const voices = speakers(pack, null);
     const lines = readAloud(pack);
     const work = async () => {
       for (let line = lines.shift(); line; line = lines.shift()) {
         try {
-          await speech.speak(profileId, voices[line[1] % voices.length]!, line[0]);
+          await speech.speak(profileId, speakerFor(pack, null, line[0], line[1])!, line[0]);
           made += 1;
         } catch (error) {
           failed.push(`${line[0].slice(0, 40)}: ${error instanceof Error ? error.message : String(error)}`);

@@ -17,558 +17,6 @@
       ]
     },
     {
-      "kind": "grammar",
-      "title": "Grammar: forms and uses",
-      "pages": [
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": "The regular forms",
-              "body": [
-                "The present subjunctive usually follows *que*. Take the form for *ils* in the present, remove *‑ent*, and add the endings *‑e, ‑es, ‑e, ‑ions, ‑iez, ‑ent*. The rule holds for verbs of every group.",
-                "Some verbs, such as *venir*, *prendre*, *devoir*, and *voir*, change their stem in the present. The forms for *nous* and *vous* then keep the stem of *nous* in the present: *nous venons*, *que nous venions*. For every regular verb, these two forms are the same as in the imperfect."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "parler",
-                  "finir",
-                  "attendre",
-                  "venir"
-                ],
-                "rows": [
-                  {
-                    "label": "Present, ils",
-                    "cells": [
-                      "parl*ent*",
-                      "finiss*ent*",
-                      "attend*ent*",
-                      "vienn*ent*"
-                    ]
-                  },
-                  {
-                    "label": "que je",
-                    "cells": [
-                      "parl*e*",
-                      "finiss*e*",
-                      "attend*e*",
-                      "vienn*e*"
-                    ]
-                  },
-                  {
-                    "label": "que tu",
-                    "cells": [
-                      "parl*es*",
-                      "finiss*es*",
-                      "attend*es*",
-                      "vienn*es*"
-                    ]
-                  },
-                  {
-                    "label": "qu'il, qu'elle",
-                    "cells": [
-                      "parl*e*",
-                      "finiss*e*",
-                      "attend*e*",
-                      "vienn*e*"
-                    ]
-                  },
-                  {
-                    "label": "que nous",
-                    "cells": [
-                      "parl*ions*",
-                      "finiss*ions*",
-                      "attend*ions*",
-                      "ven*ions*"
-                    ]
-                  },
-                  {
-                    "label": "que vous",
-                    "cells": [
-                      "parl*iez*",
-                      "finiss*iez*",
-                      "attend*iez*",
-                      "ven*iez*"
-                    ]
-                  },
-                  {
-                    "label": "qu'ils, qu'elles",
-                    "cells": [
-                      "parl*ent*",
-                      "finiss*ent*",
-                      "attend*ent*",
-                      "vienn*ent*"
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": "Être and avoir",
-              "body": [
-                "These two verbs have forms of their own, and they are the most frequent of all. No form has an *i* after the *y*: *soyons*, *ayez*."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "être",
-                  "avoir"
-                ],
-                "rows": [
-                  {
-                    "label": "que je, que j'",
-                    "cells": [
-                      "*sois*",
-                      "*aie*"
-                    ]
-                  },
-                  {
-                    "label": "que tu",
-                    "cells": [
-                      "*sois*",
-                      "*aies*"
-                    ]
-                  },
-                  {
-                    "label": "qu'il, qu'elle",
-                    "cells": [
-                      "*soit*",
-                      "*ait*"
-                    ]
-                  },
-                  {
-                    "label": "que nous",
-                    "cells": [
-                      "*soyons*",
-                      "*ayons*"
-                    ]
-                  },
-                  {
-                    "label": "que vous",
-                    "cells": [
-                      "*soyez*",
-                      "*ayez*"
-                    ]
-                  },
-                  {
-                    "label": "qu'ils, qu'elles",
-                    "cells": [
-                      "*soient*",
-                      "*aient*"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "type": "rule",
-              "heading": "Other irregular verbs",
-              "body": [
-                "*Faire*, *pouvoir*, and *savoir* have one new stem for all the persons. *Aller* and *vouloir* return to their usual stem with *nous* and *vous*. The endings are the regular ones."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "faire",
-                  "pouvoir",
-                  "savoir",
-                  "aller",
-                  "vouloir"
-                ],
-                "rows": [
-                  {
-                    "label": "que je",
-                    "cells": [
-                      "*fasse*",
-                      "*puisse*",
-                      "*sache*",
-                      "*aille*",
-                      "*veuille*"
-                    ]
-                  },
-                  {
-                    "label": "que tu",
-                    "cells": [
-                      "*fasses*",
-                      "*puisses*",
-                      "*saches*",
-                      "*ailles*",
-                      "*veuilles*"
-                    ]
-                  },
-                  {
-                    "label": "qu'il, qu'elle",
-                    "cells": [
-                      "*fasse*",
-                      "*puisse*",
-                      "*sache*",
-                      "*aille*",
-                      "*veuille*"
-                    ]
-                  },
-                  {
-                    "label": "que nous",
-                    "cells": [
-                      "*fassions*",
-                      "*puissions*",
-                      "*sachions*",
-                      "*allions*",
-                      "*voulions*"
-                    ]
-                  },
-                  {
-                    "label": "que vous",
-                    "cells": [
-                      "*fassiez*",
-                      "*puissiez*",
-                      "*sachiez*",
-                      "*alliez*",
-                      "*vouliez*"
-                    ]
-                  },
-                  {
-                    "label": "qu'ils, qu'elles",
-                    "cells": [
-                      "*fassent*",
-                      "*puissent*",
-                      "*sachent*",
-                      "*aillent*",
-                      "*veuillent*"
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "rule",
-              "heading": "When to use it",
-              "body": [
-                "The subjunctive follows expressions of necessity, wanting, feeling, and doubt, when they are followed by *que*. It serves for both the present and the future.",
-                "*Espérer que* takes the indicative. So do *penser que* and *croire que* in an ordinary statement. In the negative, *penser* and *croire* express doubt, and the subjunctive follows."
-              ],
-              "table": {
-                "columns": [
-                  "",
-                  "Expression",
-                  "Example"
-                ],
-                "rows": [
-                  {
-                    "label": "Necessity",
-                    "cells": [
-                      "il faut que, il vaut mieux que",
-                      "Il faut que tu *viennes*."
-                    ]
-                  },
-                  {
-                    "label": "Wanting",
-                    "cells": [
-                      "vouloir que, souhaiter que, exiger que",
-                      "Je veux que tu *viennes*."
-                    ]
-                  },
-                  {
-                    "label": "Feeling",
-                    "cells": [
-                      "être content que, avoir peur que",
-                      "Je suis content que tu *viennes*."
-                    ]
-                  },
-                  {
-                    "label": "Doubt",
-                    "cells": [
-                      "douter que, ne pas croire que",
-                      "Je doute qu'elle *vienne*."
-                    ]
-                  }
-                ]
-              },
-              "examples": [
-                {
-                  "target": "Je pense qu'il *a* raison.",
-                  "gloss": "I think he is right."
-                },
-                {
-                  "target": "Je ne pense pas qu'il *ait* raison.",
-                  "gloss": "I don't think he is right."
-                },
-                {
-                  "target": "J'espère que tu *viendras*.",
-                  "gloss": "I hope you will come."
-                }
-              ]
-            },
-            {
-              "type": "rule",
-              "heading": "One subject or two",
-              "body": [
-                "The subjunctive appears when there are two different subjects: one person wants something, and another does it. If the subject is the same, the infinitive is used. After an expression of feeling, such as *être content* or *avoir peur*, the infinitive takes *de*.",
-                "*Il faut* with an infinitive gives a general rule, or one that is clear from the situation.",
-                "With *conseiller* and *interdire*, French usually says *à* before the person and *de* before the infinitive, even though there are two subjects."
-              ],
-              "examples": [
-                {
-                  "target": "Je veux *partir*.",
-                  "gloss": "I want to leave."
-                },
-                {
-                  "target": "Je veux que tu *partes*.",
-                  "gloss": "I want you to leave."
-                },
-                {
-                  "target": "Elle est contente d'*être* ici.",
-                  "gloss": "She is happy to be here."
-                },
-                {
-                  "target": "Elle est contente que tu *sois* ici.",
-                  "gloss": "She is happy that you are here."
-                },
-                {
-                  "target": "Il faut *travailler*.",
-                  "gloss": "It is necessary to work."
-                },
-                {
-                  "target": "Je conseille à Paul de *partir*.",
-                  "gloss": "I advise Paul to leave."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Écrivez le verbe au présent du subjonctif.",
-                "english": "Write the verb in the present subjunctive."
-              },
-              "prompts": [
-                {
-                  "prompt": "finir, nous",
-                  "answers": [
-                    "finissions",
-                    "nous finissions",
-                    "que nous finissions"
-                  ]
-                },
-                {
-                  "prompt": "être, tu",
-                  "answers": [
-                    "sois",
-                    "tu sois",
-                    "que tu sois"
-                  ]
-                },
-                {
-                  "prompt": "avoir, elle",
-                  "answers": [
-                    "ait",
-                    "elle ait",
-                    "qu'elle ait"
-                  ]
-                },
-                {
-                  "prompt": "faire, je",
-                  "answers": [
-                    "fasse",
-                    "je fasse",
-                    "que je fasse"
-                  ]
-                },
-                {
-                  "prompt": "aller, vous",
-                  "answers": [
-                    "alliez",
-                    "vous alliez",
-                    "que vous alliez"
-                  ]
-                },
-                {
-                  "prompt": "pouvoir, ils",
-                  "answers": [
-                    "puissent",
-                    "ils puissent",
-                    "qu'ils puissent"
-                  ]
-                },
-                {
-                  "prompt": "savoir, tu",
-                  "answers": [
-                    "saches",
-                    "tu saches",
-                    "que tu saches"
-                  ]
-                },
-                {
-                  "prompt": "prendre, nous",
-                  "answers": [
-                    "prenions",
-                    "nous prenions",
-                    "que nous prenions"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Récrivez chaque phrase en commençant par les mots entre parenthèses.",
-                "english": "Rewrite each sentence, beginning with the words in parentheses."
-              },
-              "prompts": [
-                {
-                  "prompt": "Tu fais tes devoirs. (Il faut que)",
-                  "answers": [
-                    "Il faut que tu fasses tes devoirs."
-                  ]
-                },
-                {
-                  "prompt": "Nous sommes à l'heure. (Le professeur exige que)",
-                  "answers": [
-                    "Le professeur exige que nous soyons à l'heure."
-                  ]
-                },
-                {
-                  "prompt": "Ma sœur va à l'université. (Mes parents veulent que)",
-                  "answers": [
-                    "Mes parents veulent que ma sœur aille à l'université."
-                  ]
-                },
-                {
-                  "prompt": "Vous avez une bonne note. (Je suis content que)",
-                  "answers": [
-                    "Je suis content que vous ayez une bonne note."
-                  ]
-                },
-                {
-                  "prompt": "Il sait la réponse. (Je doute que)",
-                  "answers": [
-                    "Je doute qu'il sache la réponse."
-                  ]
-                },
-                {
-                  "prompt": "Elle réussira. (J'espère que)",
-                  "answers": [
-                    "J'espère qu'elle réussira."
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "blocks": [
-            {
-              "type": "exercise",
-              "fixed": true,
-              "instruction": {
-                "target": "Complétez chaque phrase avec le verbe entre parenthèses, à l'infinitif ou au subjonctif.",
-                "english": "Complete each sentence with the verb in parentheses, in the infinitive or the subjunctive."
-              },
-              "prompts": [
-                {
-                  "prompt": "Je veux ___ (devenir) boulanger.",
-                  "answers": [
-                    "devenir"
-                  ]
-                },
-                {
-                  "prompt": "Ma mère veut que je ___ (devenir) médecin.",
-                  "answers": [
-                    "devienne"
-                  ]
-                },
-                {
-                  "prompt": "Elle a peur de ___ (rater) l'examen.",
-                  "answers": [
-                    "rater"
-                  ]
-                },
-                {
-                  "prompt": "Elle a peur que son frère ___ (rater) l'examen.",
-                  "answers": [
-                    "rate"
-                  ]
-                },
-                {
-                  "prompt": "Il vaut mieux que vous ___ (prendre) le train.",
-                  "answers": [
-                    "preniez"
-                  ]
-                },
-                {
-                  "prompt": "Nous sommes contents de ___ (pouvoir) vous aider.",
-                  "answers": [
-                    "pouvoir"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "exercise",
-              "instruction": {
-                "target": "Traduisez en français.",
-                "english": "Translate into French."
-              },
-              "prompts": [
-                {
-                  "prompt": "I have to finish this essay.",
-                  "answers": [
-                    "Il faut que je finisse cette dissertation.",
-                    "Je dois finir cette dissertation.",
-                    "Il faut que je termine cette dissertation."
-                  ]
-                },
-                {
-                  "prompt": "My father wants me to study medicine.",
-                  "answers": [
-                    "Mon père veut que je fasse des études de médecine.",
-                    "Mon père veut que j'étudie la médecine.",
-                    "Mon père veut que je fasse médecine."
-                  ]
-                },
-                {
-                  "prompt": "I want to open a bakery.",
-                  "answers": [
-                    "Je veux ouvrir une boulangerie."
-                  ]
-                },
-                {
-                  "prompt": "We are afraid that the exam is too difficult.",
-                  "answers": [
-                    "Nous avons peur que l'examen soit trop difficile.",
-                    "On a peur que l'examen soit trop difficile.",
-                    "Nous avons peur que l'épreuve soit trop difficile.",
-                    "Nous avons peur que l'examen ne soit trop difficile.",
-                    "Nous avons peur que l'examen soit trop dur."
-                  ]
-                },
-                {
-                  "prompt": "I don't think she is wrong.",
-                  "answers": [
-                    "Je ne pense pas qu'elle ait tort.",
-                    "Je ne crois pas qu'elle ait tort."
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "kind": "items",
       "title": "Vocabulary: school, parents, and wishes",
       "pages": [
@@ -996,6 +444,588 @@
                   },
                   "example": "J'ai envie de voyager après le lycée.",
                   "exampleGloss": "I feel like traveling after high school."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Grammar: forms and uses",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "The regular forms",
+              "body": [
+                "The present subjunctive usually follows *que*. Take the form for *ils* in the present, remove *‑ent*, and add the endings *‑e, ‑es, ‑e, ‑ions, ‑iez, ‑ent*. The rule holds for verbs of every group.",
+                "Some verbs, such as *venir*, *prendre*, *devoir*, and *voir*, change their stem in the present. The forms for *nous* and *vous* then keep the stem of *nous* in the present: *nous venons*, *que nous venions*. For every regular verb, these two forms are the same as in the imperfect."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "parler",
+                  "finir",
+                  "attendre",
+                  "venir"
+                ],
+                "rows": [
+                  {
+                    "label": "Present, ils",
+                    "cells": [
+                      "parl*ent*",
+                      "finiss*ent*",
+                      "attend*ent*",
+                      "vienn*ent*"
+                    ]
+                  },
+                  {
+                    "label": "que je",
+                    "cells": [
+                      "parl*e*",
+                      "finiss*e*",
+                      "attend*e*",
+                      "vienn*e*"
+                    ]
+                  },
+                  {
+                    "label": "que tu",
+                    "cells": [
+                      "parl*es*",
+                      "finiss*es*",
+                      "attend*es*",
+                      "vienn*es*"
+                    ]
+                  },
+                  {
+                    "label": "qu'il, qu'elle",
+                    "cells": [
+                      "parl*e*",
+                      "finiss*e*",
+                      "attend*e*",
+                      "vienn*e*"
+                    ]
+                  },
+                  {
+                    "label": "que nous",
+                    "cells": [
+                      "parl*ions*",
+                      "finiss*ions*",
+                      "attend*ions*",
+                      "ven*ions*"
+                    ]
+                  },
+                  {
+                    "label": "que vous",
+                    "cells": [
+                      "parl*iez*",
+                      "finiss*iez*",
+                      "attend*iez*",
+                      "ven*iez*"
+                    ]
+                  },
+                  {
+                    "label": "qu'ils, qu'elles",
+                    "cells": [
+                      "parl*ent*",
+                      "finiss*ent*",
+                      "attend*ent*",
+                      "vienn*ent*"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "Être and avoir",
+              "body": [
+                "These two verbs have forms of their own, and they are the most frequent of all. No form has an *i* after the *y*: *soyons*, *ayez*."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "être",
+                  "avoir"
+                ],
+                "rows": [
+                  {
+                    "label": "que je, que j'",
+                    "cells": [
+                      "*sois*",
+                      "*aie*"
+                    ]
+                  },
+                  {
+                    "label": "que tu",
+                    "cells": [
+                      "*sois*",
+                      "*aies*"
+                    ]
+                  },
+                  {
+                    "label": "qu'il, qu'elle",
+                    "cells": [
+                      "*soit*",
+                      "*ait*"
+                    ]
+                  },
+                  {
+                    "label": "que nous",
+                    "cells": [
+                      "*soyons*",
+                      "*ayons*"
+                    ]
+                  },
+                  {
+                    "label": "que vous",
+                    "cells": [
+                      "*soyez*",
+                      "*ayez*"
+                    ]
+                  },
+                  {
+                    "label": "qu'ils, qu'elles",
+                    "cells": [
+                      "*soient*",
+                      "*aient*"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rule",
+              "heading": "Other irregular verbs",
+              "body": [
+                "*Faire*, *pouvoir*, and *savoir* have one new stem for all the persons. *Aller* and *vouloir* return to their usual stem with *nous* and *vous*. The endings are the regular ones."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "faire",
+                  "pouvoir",
+                  "savoir",
+                  "aller",
+                  "vouloir"
+                ],
+                "rows": [
+                  {
+                    "label": "que je",
+                    "cells": [
+                      "*fasse*",
+                      "*puisse*",
+                      "*sache*",
+                      "*aille*",
+                      "*veuille*"
+                    ]
+                  },
+                  {
+                    "label": "que tu",
+                    "cells": [
+                      "*fasses*",
+                      "*puisses*",
+                      "*saches*",
+                      "*ailles*",
+                      "*veuilles*"
+                    ]
+                  },
+                  {
+                    "label": "qu'il, qu'elle",
+                    "cells": [
+                      "*fasse*",
+                      "*puisse*",
+                      "*sache*",
+                      "*aille*",
+                      "*veuille*"
+                    ]
+                  },
+                  {
+                    "label": "que nous",
+                    "cells": [
+                      "*fassions*",
+                      "*puissions*",
+                      "*sachions*",
+                      "*allions*",
+                      "*voulions*"
+                    ]
+                  },
+                  {
+                    "label": "que vous",
+                    "cells": [
+                      "*fassiez*",
+                      "*puissiez*",
+                      "*sachiez*",
+                      "*alliez*",
+                      "*vouliez*"
+                    ]
+                  },
+                  {
+                    "label": "qu'ils, qu'elles",
+                    "cells": [
+                      "*fassent*",
+                      "*puissent*",
+                      "*sachent*",
+                      "*aillent*",
+                      "*veuillent*"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": "When to use it",
+              "body": [
+                "The subjunctive follows expressions of necessity, wanting, feeling, and doubt, when they are followed by *que*. It serves for both the present and the future.",
+                "*Espérer que* takes the indicative. So do *penser que* and *croire que* in an ordinary statement. In the negative, *penser* and *croire* express doubt, and the subjunctive follows."
+              ],
+              "table": {
+                "columns": [
+                  "",
+                  "Expression",
+                  "Example"
+                ],
+                "rows": [
+                  {
+                    "label": "Necessity",
+                    "cells": [
+                      "il faut que, il vaut mieux que",
+                      "Il faut que tu *viennes*."
+                    ]
+                  },
+                  {
+                    "label": "Wanting",
+                    "cells": [
+                      "vouloir que, souhaiter que, exiger que",
+                      "Je veux que tu *viennes*."
+                    ]
+                  },
+                  {
+                    "label": "Feeling",
+                    "cells": [
+                      "être content que, avoir peur que",
+                      "Je suis content que tu *viennes*."
+                    ]
+                  },
+                  {
+                    "label": "Doubt",
+                    "cells": [
+                      "douter que, ne pas croire que",
+                      "Je doute qu'elle *vienne*."
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Je pense qu'il *a* raison.",
+                  "gloss": "I think he is right."
+                },
+                {
+                  "target": "Je ne pense pas qu'il *ait* raison.",
+                  "gloss": "I don't think he is right."
+                },
+                {
+                  "target": "J'espère que tu *viendras*.",
+                  "gloss": "I hope you will come."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": "One subject or two",
+              "body": [
+                "The subjunctive appears when there are two different subjects: one person wants something, and another does it. If the subject is the same, the infinitive is used. After an expression of feeling, such as *être content* or *avoir peur*, the infinitive takes *de*.",
+                "*Il faut* with an infinitive gives a general rule, or one that is clear from the situation.",
+                "With *conseiller* and *interdire*, French usually says *à* before the person and *de* before the infinitive, even though there are two subjects."
+              ],
+              "examples": [
+                {
+                  "target": "Je veux *partir*.",
+                  "gloss": "I want to leave."
+                },
+                {
+                  "target": "Je veux que tu *partes*.",
+                  "gloss": "I want you to leave."
+                },
+                {
+                  "target": "Elle est contente d'*être* ici.",
+                  "gloss": "She is happy to be here."
+                },
+                {
+                  "target": "Elle est contente que tu *sois* ici.",
+                  "gloss": "She is happy that you are here."
+                },
+                {
+                  "target": "Il faut *travailler*.",
+                  "gloss": "It is necessary to work."
+                },
+                {
+                  "target": "Je conseille à Paul de *partir*.",
+                  "gloss": "I advise Paul to leave."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Écrivez le verbe au présent du subjonctif.",
+                "english": "Write the verb in the present subjunctive."
+              },
+              "prompts": [
+                {
+                  "prompt": "finir, nous",
+                  "answers": [
+                    "finissions",
+                    "nous finissions",
+                    "que nous finissions",
+                    "Finissions",
+                    "Nous finissions",
+                    "Que nous finissions"
+                  ]
+                },
+                {
+                  "prompt": "être, tu",
+                  "answers": [
+                    "sois",
+                    "tu sois",
+                    "que tu sois",
+                    "Sois",
+                    "Tu sois",
+                    "Que tu sois"
+                  ]
+                },
+                {
+                  "prompt": "avoir, elle",
+                  "answers": [
+                    "ait",
+                    "elle ait",
+                    "qu'elle ait",
+                    "Ait",
+                    "Elle ait",
+                    "Qu'elle ait"
+                  ]
+                },
+                {
+                  "prompt": "faire, je",
+                  "answers": [
+                    "fasse",
+                    "je fasse",
+                    "que je fasse",
+                    "Fasse",
+                    "Je fasse",
+                    "Que je fasse"
+                  ]
+                },
+                {
+                  "prompt": "aller, vous",
+                  "answers": [
+                    "alliez",
+                    "vous alliez",
+                    "que vous alliez",
+                    "Alliez",
+                    "Vous alliez",
+                    "Que vous alliez"
+                  ]
+                },
+                {
+                  "prompt": "pouvoir, ils",
+                  "answers": [
+                    "puissent",
+                    "ils puissent",
+                    "qu'ils puissent",
+                    "Puissent",
+                    "Ils puissent",
+                    "Qu'ils puissent"
+                  ]
+                },
+                {
+                  "prompt": "savoir, tu",
+                  "answers": [
+                    "saches",
+                    "tu saches",
+                    "que tu saches",
+                    "Saches",
+                    "Tu saches",
+                    "Que tu saches"
+                  ]
+                },
+                {
+                  "prompt": "prendre, nous",
+                  "answers": [
+                    "prenions",
+                    "nous prenions",
+                    "que nous prenions",
+                    "Prenions",
+                    "Nous prenions",
+                    "Que nous prenions"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez chaque phrase en commençant par les mots entre parenthèses.",
+                "english": "Rewrite each sentence, beginning with the words in parentheses."
+              },
+              "prompts": [
+                {
+                  "prompt": "Tu fais tes devoirs. (Il faut que)",
+                  "answers": [
+                    "Il faut que tu fasses tes devoirs."
+                  ]
+                },
+                {
+                  "prompt": "Nous sommes à l'heure. (Le professeur exige que)",
+                  "answers": [
+                    "Le professeur exige que nous soyons à l'heure."
+                  ]
+                },
+                {
+                  "prompt": "Ma sœur va à l'université. (Mes parents veulent que)",
+                  "answers": [
+                    "Mes parents veulent que ma sœur aille à l'université."
+                  ]
+                },
+                {
+                  "prompt": "Vous avez une bonne note. (Je suis content que)",
+                  "answers": [
+                    "Je suis content que vous ayez une bonne note."
+                  ]
+                },
+                {
+                  "prompt": "Il sait la réponse. (Je doute que)",
+                  "answers": [
+                    "Je doute qu'il sache la réponse."
+                  ]
+                },
+                {
+                  "prompt": "Elle réussira. (J'espère que)",
+                  "answers": [
+                    "J'espère qu'elle réussira."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Complétez chaque phrase avec le verbe entre parenthèses, à l'infinitif ou au subjonctif.",
+                "english": "Complete each sentence with the verb in parentheses, in the infinitive or the subjunctive."
+              },
+              "prompts": [
+                {
+                  "prompt": "Je veux ___ (devenir) boulanger.",
+                  "answers": [
+                    "devenir",
+                    "Je veux devenir boulanger."
+                  ]
+                },
+                {
+                  "prompt": "Ma mère veut que je ___ (devenir) médecin.",
+                  "answers": [
+                    "devienne",
+                    "Ma mère veut que je devienne médecin."
+                  ]
+                },
+                {
+                  "prompt": "Elle a peur de ___ (rater) l'examen.",
+                  "answers": [
+                    "rater",
+                    "Elle a peur de rater l'examen."
+                  ]
+                },
+                {
+                  "prompt": "Elle a peur que son frère ___ (rater) l'examen.",
+                  "answers": [
+                    "rate",
+                    "Elle a peur que son frère rate l'examen."
+                  ]
+                },
+                {
+                  "prompt": "Il vaut mieux que vous ___ (prendre) le train.",
+                  "answers": [
+                    "preniez",
+                    "Il vaut mieux que vous preniez le train."
+                  ]
+                },
+                {
+                  "prompt": "Nous sommes contents de ___ (pouvoir) vous aider.",
+                  "answers": [
+                    "pouvoir",
+                    "Nous sommes contents de pouvoir vous aider."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "I have to finish this essay.",
+                  "answers": [
+                    "Il faut que je finisse cette dissertation.",
+                    "Je dois finir cette dissertation.",
+                    "Il faut que je termine cette dissertation."
+                  ]
+                },
+                {
+                  "prompt": "My father wants me to study medicine.",
+                  "answers": [
+                    "Mon père veut que je fasse des études de médecine.",
+                    "Mon père veut que j'étudie la médecine.",
+                    "Mon père veut que je fasse médecine."
+                  ]
+                },
+                {
+                  "prompt": "I want to open a bakery.",
+                  "answers": [
+                    "Je veux ouvrir une boulangerie."
+                  ]
+                },
+                {
+                  "prompt": "We are afraid that the exam is too difficult.",
+                  "answers": [
+                    "Nous avons peur que l'examen soit trop difficile.",
+                    "On a peur que l'examen soit trop difficile.",
+                    "Nous avons peur que l'épreuve soit trop difficile.",
+                    "Nous avons peur que l'examen ne soit trop difficile.",
+                    "Nous avons peur que l'examen soit trop dur."
+                  ]
+                },
+                {
+                  "prompt": "I don't think she is wrong.",
+                  "answers": [
+                    "Je ne pense pas qu'elle ait tort.",
+                    "Je ne crois pas qu'elle ait tort."
+                  ]
                 }
               ]
             }
