@@ -2,7 +2,7 @@
 
 How the app looks and reads: the settled rules, then the type system, then space. Everything a learner sees follows this document, and so does the prose of the project's own documents.
 
-The look is a 1950s pamphlet crossed with a mid-1990s DK book. It is elegant and harmonious, never barren, and never overstimulating.
+The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, the design drivers are elegance and compositional balance. 
 
 ## Settled rules
 
