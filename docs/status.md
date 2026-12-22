@@ -13,24 +13,26 @@ Last written on December 22, 2026.
 | --- | --- | --- |
 | German | A1, all five units (16 sections). A2, Unit 1 (5 sections) | None |
 | Spanish | A1, Unit 1 (3 sections). A2, Unit 1: the section on object pronouns. B2, Units 1 and 2 (10 sections) | A2, "The Preterite and the Imperfect", and B1, "The Present Subjunctive", both written for a class on December 17 |
-| Polish | The placement test. The four partners' portraits | A1, Unit 1: three sections, merged and NOT yet proofread, walked through, or given a review test |
+| Polish | The placement test. The four partners' portraits | A1, Unit 1 (3 sections and the review test) and A2, Unit 1 (5 sections and the review test). Both are proofread and walked through, and wait for Reggie to read them and approve them |
 | French | Three plates and the tile | Three sections written for a class on December 17 |
 
 - **Every reading** in German, Spanish, and French has a one-line credit with a link, and its full record in `provenance`.
-- **Pictures in line** stand in most German and Spanish sections. All artwork in the packs is approved.
-- **All work is committed and pushed.** No agent is running.
+- **Pictures in line** stand in most German and Spanish sections. All artwork in the Polish pack is approved. Candidates for a new Mandarin tile, an oil of China, are being found.
+- **All work is committed and pushed**, except the candidates for the Mandarin tile.
 
 ## The next step
 
 Polish, which is a Christmas present for Reggie's mother. She speaks some Polish and uses a Mac.
 
-1. Finish Polish A1, Unit 1: write its review test, proofread the three sections, run the learner walk-through, fix what it finds, and show the unit to Reggie. Steps 5 to 9 of the `write-unit` skill.
-2. Write Polish A2, Unit 1, from `docs/outlines/polish-a2-unit-1.md`. It teaches the past tense, which marks the speaker's sex, so every exercise accepts both forms.
-3. Build the Mac app for her. If Apple has not approved the account, write the steps for opening an unsigned app with a right-click.
+1. Reggie reads Polish A1, Unit 1, and A2, Unit 1, in the app, and approves or returns them. Their artwork is approved, and the sections are still marked `draft`. On approval, clear the marks.
+2. Build the Mac app for her. Telling her how to open an unsigned app is a last resort, and the step is now "Open Anyway" in System Settings, under Privacy & Security. A right-click no longer works.
+3. Polish A1, Units 2 to 5, are not written. The A2 unit assumes an ordinary A1 course. A learner who finishes A1, Unit 1, has nothing to go on to until they are written, or until she moves her place to A2.
 
 ## Unfinished
 
-- **Polish voices are untested.** Three have Azure voices named in `packs/pl/voices.json`, and Piotr has none. Reggie must listen, since Claude cannot hear.
+- **Voices.** Reggie has heard them, and the Polish ones are fine. Piotr has no voice chosen, so he speaks with the service's first male voice. The voice check offers ElevenLabs voices for Swiss German that are not Swiss. See the conversation of December 22.
+- **The download link is dead.** No release has been published on GitHub, so the link on the website and in the README finds nothing.
+- **Not verified in Polish A2, Unit 1.** The dates of four engravers and of two plates rest on the Commons records. The rule on how a Polish email opens and closes was written from knowledge, with no source opened. The legend of the trumpeter dates only from the 1920s, and is told as a legend.
 - **Portraits placed by eye.** The eyes and mouths of the German pair (Anna, Klara) and the four Polish partners were set from the picture. The blink and the mouth need a look in a conversation.
 - **About Jeronimo.** Reggie has not yet opened it from the menu. Claude could not click a system menu.
 - **Recordings.** Units written since December 21 have no bundled recordings. Each is made on first use. `npm run recordings` needs keys.
@@ -39,9 +41,10 @@ Polish, which is a Christmas present for Reggie's mother. She speaks some Polish
 - **Two Spanish B2 sections and two German sections have no picture in line:** "The Future Perfect", "Supposition", "Clauses of Time", and "Dative Pronouns and Verbs". The Spanish A2 and B1 sections have none either.
 - **The Lilienstein etching** now stands in the German section on the comparative. A reading about a walk has not been written.
 - **Sequence.** `docs/outlines/sequence.md` lists German and Spanish only. Polish has outlines for A1, Unit 1, and A2, Unit 1.
+- **The update notice** is approved and belongs to phase 9. Nothing of it is built.
 
 ## Where things are
 
 - The website deploys by itself on every push, at https://jeronimo-gamma.vercel.app/.
-- Reggie reviews artwork on one artifact page, "Jeronimo: New Art for Review". Build it with `tools/art-review-page.py`, and go on from number 38.
-- The scratch folder of the session of December 21 and 22 is temporary. Everything needed from it is now in `tools/`.
+- Reggie reviews artwork on one artifact page, "Jeronimo: New Art for Review". Build it with `tools/art-review-page.py`, and go on from number 48.
+- The scratch folders of the sessions are temporary. Everything needed from them is now in `tools/`, with three Polish briefs in `tools/briefs/`.

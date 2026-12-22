@@ -7,7 +7,7 @@ The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, 
 ## Settled rules
 
 - Less is more: close to one element per screen, easy wayfinding, never a black background.
-- The files in `docs/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
+- The files in `docs/archive/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
 - Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates; a complementary color appears only where contrast is needed. The inks are Spanish orange-leaning red, German Prussian blue, Russian russet brown, French purple, Italian olive, Polish crimson, Ukrainian sky blue, Mandarin emerald green, and Arabic goldenrod. An ink need not be a national color. What matters most is that the nine look good side by side on the landing page.
 - Type follows the system below: four sizes (40, 26, 20, 15), two weights, Source Serif 4 for reading and IBM Plex Sans for labels and buttons. Every piece of text takes one role from that document and looks the same wherever it appears. Do not introduce a size, weight, or style outside it; if a screen seems to need one, raise it with Reggie.
 - Text in the language being learned is set at the same size as the English that explains it, tables included. A form is picked out by weight, never by color, and its English companion differs only by a quieter color. In an exercise the instruction is full color and every prompt is the quieter color, whichever language the prompt is in.
@@ -46,7 +46,7 @@ The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, 
   - Prefer a work made in the region of the language, or by someone from it.
   - Prefer a horizontal work, which fits the window better.
   - Draw on the master works that museums and Wikimedia Commons have released openly.
-- Choosing the painting on a language's tile: it should be evocative and romantic in the old sense, in the academic oil style, by a painter who traveled to or lived in the country, and cropped to a level of detail similar to the other tiles.
+- Choosing the painting on a language's tile: it should be evocative and romantic in the old sense, in the academic oil style, by a painter who traveled to or lived in the country, and cropped to a level of detail similar to the other tiles. The tiles keep one look, so every tile is an oil in this manner, and the painter need not come from the country.
 - Gender is not color-coded. The largest study of the method (283 learners, 2015) found color alone no better than the plain article.
 - No reward sounds. One optional completion sound, recorded from something real, is the limit.
 - Small engravings from old books may stand at the head of a reading or a vocabulary page, printed in the language's ink. They are approved in batches from a contact sheet.

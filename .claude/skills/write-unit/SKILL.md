@@ -27,4 +27,5 @@ The rules a section must keep are in `docs/course.md`, "Writing a section", and 
 - A script that adds answers must be run once, and its output checked for garbled strings.
 - A proofreader without the network "corrects" facts from memory. The author's opened source wins.
 - Do not start agents shortly before Reggie opens a new thread. A new session does not hear them finish.
+- Polish marks the sex of the speaker in the past tense. The Polish briefs, `author-polish-grammar-unit.md` and `proofread-polish-*.md`, say how answers, recordings, and partners deal with it.
 - Other briefs kept for reuse: `placement-test.md`, `partner-portraits.md`, `rewrite-section-for-level.md`, and `credits-and-storytelling.md`.

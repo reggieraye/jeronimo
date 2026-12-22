@@ -18,6 +18,8 @@ The overall goal is to offer a standard, rigorous, up-to-date curriculum that is
 
 In short, the journey to fluency is never easy, but you’d be hard-pressed to find a more efficient path than the one offered here. 
 
+If you find any deficit in the interface or the content, or have a feature request, I’d be most grateful to [hear from you about it](https://docs.google.com/forms/d/e/1FAIpQLScupb37uNEljjFtDpXvwCMF6bKPmxH5MaGsmXnmG579NQEa4w/viewform?usp=dialog).
+
 ## Data Privacy
 
 The fastest route to fluency is by making mistakes—lots of them. But who wants to make mistakes when someone else is watching? For this reason, I have built Jeronimo with an extremist position on data privacy: your data is stored only on your own computer, where you can download it or delete it as you please. In other words, this is a local app without any cloud-based storage. In fact, outside of real-time conversation and grading, the app doesn’t require an internet connection at all. Turn off the internet or climb a mountain and learn without distraction.

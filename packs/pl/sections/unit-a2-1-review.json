@@ -1,0 +1,1017 @@
+{
+  "id": "unit-a2-1-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: telling what happened",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The eight sentences tell one story. Choose the verb that fits, and write it in the past tense.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Jako dziecko Marta często ___ do Krakowa z rodzicami. (jeździć, pojechać)",
+                  "answers": [
+                    "jeździła",
+                    "Jako dziecko Marta często jeździła do Krakowa z rodzicami.",
+                    "Jeździła"
+                  ],
+                  "items": [
+                    "pl.rule.chodzic-and-jezdzic",
+                    "pl.rule.imperfective-repeated",
+                    "pl.chunk.jako-dziecko",
+                    "pl.word.czesto"
+                  ]
+                },
+                {
+                  "prompt": "W sobotę rano Marta wzięła plecak i ___ z bratem na dworzec. (iść, pójść)",
+                  "answers": [
+                    "poszła",
+                    "W sobotę rano Marta wzięła plecak i poszła z bratem na dworzec.",
+                    "Poszła"
+                  ],
+                  "items": [
+                    "pl.rule.pojsc-and-pojechac",
+                    "pl.rule.perfective-finished",
+                    "pl.noun.plecak",
+                    "pl.noun.dworzec"
+                  ]
+                },
+                {
+                  "prompt": "Marta i jej brat Tomek długo ___ przez most, a potem zaczął padać deszcz. (iść, pójść)",
+                  "answers": [
+                    "szli",
+                    "Marta i jej brat Tomek długo szli przez most, a potem zaczął padać deszcz.",
+                    "Szli"
+                  ],
+                  "items": [
+                    "pl.rule.isc-past",
+                    "pl.rule.imperfective-going-on",
+                    "pl.rule.kiedy-and-jak",
+                    "pl.noun.most"
+                  ]
+                },
+                {
+                  "prompt": "Na dworcu Tomek ___ dwa bilety i wrócił do siostry. (kupować, kupić)",
+                  "answers": [
+                    "kupił",
+                    "Na dworcu Tomek kupił dwa bilety i wrócił do siostry.",
+                    "Kupił"
+                  ],
+                  "items": [
+                    "pl.verb.kupowac",
+                    "pl.rule.perfective-finished",
+                    "pl.noun.bilet",
+                    "pl.verb.wracac"
+                  ]
+                },
+                {
+                  "prompt": "Pociąg do Krakowa ___ dwie godziny. (jechać, pojechać)",
+                  "answers": [
+                    "jechał",
+                    "Pociąg do Krakowa jechał dwie godziny.",
+                    "Jechał"
+                  ],
+                  "items": [
+                    "pl.rule.chodzic-and-jezdzic",
+                    "pl.rule.imperfective-going-on"
+                  ]
+                },
+                {
+                  "prompt": "W pociągu Tomek długo ___ gazetę, a Marta spała. (czytać, przeczytać)",
+                  "answers": [
+                    "czytał",
+                    "W pociągu Tomek długo czytał gazetę, a Marta spała.",
+                    "Czytał"
+                  ],
+                  "items": [
+                    "pl.verb.czytac",
+                    "pl.word.dlugo",
+                    "pl.rule.imperfective-going-on",
+                    "pl.verb.spac"
+                  ]
+                },
+                {
+                  "prompt": "W Krakowie Tomek był bardzo głodny i ___ wszystkie pierogi. (jeść, zjeść)",
+                  "answers": [
+                    "zjadł",
+                    "W Krakowie Tomek był bardzo głodny i zjadł wszystkie pierogi.",
+                    "Zjadł"
+                  ],
+                  "items": [
+                    "pl.verb.zjesc",
+                    "pl.rule.past-of-jesc",
+                    "pl.rule.perfective-finished",
+                    "pl.word.glodny",
+                    "pl.noun.pierog"
+                  ]
+                },
+                {
+                  "prompt": "Potem Marta ___ list do babci i poszła na pocztę. (pisać, napisać)",
+                  "answers": [
+                    "napisała",
+                    "Potem Marta napisała list do babci i poszła na pocztę.",
+                    "Napisała"
+                  ],
+                  "items": [
+                    "pl.verb.pisac",
+                    "pl.rule.perfective-finished",
+                    "pl.noun.list",
+                    "pl.noun.poczta",
+                    "pl.word.potem"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The story goes on. Write the verb in parentheses in the past tense.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Marta ___ zobaczyć zamek. (chcieć)",
+                  "answers": [
+                    "chciała",
+                    "Marta chciała zobaczyć zamek.",
+                    "Chciała"
+                  ],
+                  "items": [
+                    "pl.rule.past-of-verbs-in-ec",
+                    "pl.verb.zobaczyc",
+                    "pl.noun.zamek"
+                  ]
+                },
+                {
+                  "prompt": "Tomek nie ___ znaleźć drogi do zamku. (móc)",
+                  "answers": [
+                    "mógł",
+                    "Tomek nie mógł znaleźć drogi do zamku.",
+                    "Mógł"
+                  ],
+                  "items": [
+                    "pl.rule.past-of-moc",
+                    "pl.verb.znalezc",
+                    "pl.noun.droga"
+                  ]
+                },
+                {
+                  "prompt": "Nagle ___ się burza. (zacząć)",
+                  "answers": [
+                    "zaczęła",
+                    "Nagle zaczęła się burza.",
+                    "Zaczęła"
+                  ],
+                  "items": [
+                    "pl.rule.past-of-verbs-in-ac",
+                    "pl.verb.zaczac",
+                    "pl.word.nagle",
+                    "pl.noun.burza"
+                  ]
+                },
+                {
+                  "prompt": "Marta była zmęczona, więc Tomek ___ jej plecak. (wziąć)",
+                  "answers": [
+                    "wziął",
+                    "Marta była zmęczona, więc Tomek wziął jej plecak.",
+                    "Wziął"
+                  ],
+                  "items": [
+                    "pl.rule.past-of-verbs-in-ac",
+                    "pl.verb.wziac",
+                    "pl.noun.plecak"
+                  ]
+                },
+                {
+                  "prompt": "W końcu Marta i Tomek ___ obiad blisko zamku. (zjeść)",
+                  "answers": [
+                    "zjedli",
+                    "W końcu Marta i Tomek zjedli obiad blisko zamku.",
+                    "Zjedli"
+                  ],
+                  "items": [
+                    "pl.rule.past-of-jesc",
+                    "pl.verb.zjesc",
+                    "pl.chunk.w-koncu",
+                    "pl.word.blisko",
+                    "pl.rule.past-two-plurals"
+                  ]
+                },
+                {
+                  "prompt": "Wieczorem Tomek ___ pieszo na dworzec, a Marta została w Krakowie. (pójść)",
+                  "answers": [
+                    "poszedł",
+                    "Wieczorem Tomek poszedł pieszo na dworzec, a Marta została w Krakowie.",
+                    "Poszedł"
+                  ],
+                  "items": [
+                    "pl.rule.isc-past",
+                    "pl.rule.pojsc-and-pojechac",
+                    "pl.word.pieszo",
+                    "pl.verb.zostac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *do*, *na*, or *z*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Anna wyjechała z Krakowa ___ Paryża.",
+                  "answers": [
+                    "do",
+                    "Anna wyjechała z Krakowa do Paryża.",
+                    "Do"
+                  ],
+                  "items": [
+                    "pl.rule.do-and-na",
+                    "pl.verb.wyjechac"
+                  ]
+                },
+                {
+                  "prompt": "Rano Ewa poszła ___ pocztę.",
+                  "answers": [
+                    "na",
+                    "Rano Ewa poszła na pocztę.",
+                    "Na"
+                  ],
+                  "items": [
+                    "pl.rule.do-and-na",
+                    "pl.noun.poczta",
+                    "pl.rule.pojsc-and-pojechac"
+                  ]
+                },
+                {
+                  "prompt": "Babcia przyjechała do Ameryki ___ Polski.",
+                  "answers": [
+                    "z",
+                    "Babcia przyjechała do Ameryki z Polski.",
+                    "Z"
+                  ],
+                  "items": [
+                    "pl.rule.z-where-from",
+                    "pl.verb.przyjechac"
+                  ]
+                },
+                {
+                  "prompt": "W sobotę pojechaliśmy ___ wycieczkę w góry.",
+                  "answers": [
+                    "na",
+                    "W sobotę pojechaliśmy na wycieczkę w góry.",
+                    "Na"
+                  ],
+                  "items": [
+                    "pl.rule.do-and-na",
+                    "pl.noun.wycieczka",
+                    "pl.noun.gora"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the word in parentheses in the form that says when. Put *w* or *we* before a day or a month. Write a season as one word.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Marta urodziła się ___. (marzec)",
+                  "answers": [
+                    "w marcu",
+                    "Marta urodziła się w marcu.",
+                    "W marcu"
+                  ],
+                  "items": [
+                    "pl.rule.day-month-and-season",
+                    "pl.noun.marzec",
+                    "pl.verb.urodzic-sie"
+                  ]
+                },
+                {
+                  "prompt": "___ pojechaliśmy na lotnisko. (wtorek)",
+                  "answers": [
+                    "We wtorek",
+                    "We wtorek pojechaliśmy na lotnisko.",
+                    "we wtorek"
+                  ],
+                  "items": [
+                    "pl.rule.day-month-and-season",
+                    "pl.noun.lotnisko"
+                  ]
+                },
+                {
+                  "prompt": "___ rodzice często jeździli nad morze. (lato)",
+                  "answers": [
+                    "Latem",
+                    "Latem rodzice często jeździli nad morze.",
+                    "W lecie",
+                    "W lecie rodzice często jeździli nad morze.",
+                    "latem",
+                    "w lecie"
+                  ],
+                  "items": [
+                    "pl.rule.day-month-and-season",
+                    "pl.noun.lato",
+                    "pl.noun.morze",
+                    "pl.rule.chodzic-and-jezdzic"
+                  ]
+                },
+                {
+                  "prompt": "Ślub był ___. (sobota)",
+                  "answers": [
+                    "w sobotę",
+                    "Ślub był w sobotę.",
+                    "W sobotę"
+                  ],
+                  "items": [
+                    "pl.rule.day-month-and-season",
+                    "pl.noun.slub"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "When I was little, we lived in the country.",
+                  "answers": [
+                    "Kiedy byłem mały, mieszkaliśmy na wsi.",
+                    "Kiedy byłam mała, mieszkaliśmy na wsi.",
+                    "Kiedy byłam mała, mieszkałyśmy na wsi.",
+                    "Kiedy byłem dzieckiem, mieszkaliśmy na wsi.",
+                    "Kiedy byłam dzieckiem, mieszkaliśmy na wsi.",
+                    "Kiedy byłam dzieckiem, mieszkałyśmy na wsi.",
+                    "Jak byłem mały, mieszkaliśmy na wsi.",
+                    "Jak byłam mała, mieszkaliśmy na wsi.",
+                    "Jak byłam mała, mieszkałyśmy na wsi.",
+                    "Jak byłem dzieckiem, mieszkaliśmy na wsi.",
+                    "Jak byłam dzieckiem, mieszkaliśmy na wsi.",
+                    "Jak byłam dzieckiem, mieszkałyśmy na wsi.",
+                    "Mieszkaliśmy na wsi, kiedy byłem mały.",
+                    "Mieszkaliśmy na wsi, kiedy byłam mała.",
+                    "Mieszkałyśmy na wsi, kiedy byłam mała.",
+                    "Mieszkaliśmy na wsi, kiedy byłem dzieckiem.",
+                    "Mieszkaliśmy na wsi, kiedy byłam dzieckiem.",
+                    "Mieszkałyśmy na wsi, kiedy byłam dzieckiem.",
+                    "Mieszkaliśmy na wsi, jak byłem mały.",
+                    "Mieszkaliśmy na wsi, jak byłam mała.",
+                    "Mieszkałyśmy na wsi, jak byłam mała.",
+                    "Mieszkaliśmy na wsi, jak byłem dzieckiem.",
+                    "Mieszkaliśmy na wsi, jak byłam dzieckiem.",
+                    "Mieszkałyśmy na wsi, jak byłam dzieckiem."
+                  ],
+                  "items": [
+                    "pl.rule.kiedy-and-jak",
+                    "pl.rule.past-of-byc",
+                    "pl.rule.past-sex-of-speaker",
+                    "pl.rule.past-two-plurals",
+                    "pl.verb.mieszkac",
+                    "pl.noun.wies"
+                  ]
+                },
+                {
+                  "prompt": "Mom was cooking dinner when Grandpa called.",
+                  "answers": [
+                    "Mama gotowała obiad, kiedy dziadek zadzwonił.",
+                    "Kiedy dziadek zadzwonił, mama gotowała obiad.",
+                    "Mama gotowała obiad, kiedy zadzwonił dziadek.",
+                    "Kiedy zadzwonił dziadek, mama gotowała obiad.",
+                    "Mama gotowała obiad, jak dziadek zadzwonił.",
+                    "Jak dziadek zadzwonił, mama gotowała obiad.",
+                    "Mama gotowała obiad, jak zadzwonił dziadek.",
+                    "Jak zadzwonił dziadek, mama gotowała obiad.",
+                    "Mama gotowała kolację, kiedy dziadek zadzwonił.",
+                    "Kiedy dziadek zadzwonił, mama gotowała kolację.",
+                    "Mama gotowała kolację, kiedy zadzwonił dziadek.",
+                    "Kiedy zadzwonił dziadek, mama gotowała kolację.",
+                    "Mama gotowała kolację, jak dziadek zadzwonił.",
+                    "Jak dziadek zadzwonił, mama gotowała kolację.",
+                    "Mama gotowała kolację, jak zadzwonił dziadek.",
+                    "Jak zadzwonił dziadek, mama gotowała kolację.",
+                    "Moja mama gotowała obiad, kiedy dziadek zadzwonił.",
+                    "Kiedy dziadek zadzwonił, moja mama gotowała obiad.",
+                    "Moja mama gotowała obiad, kiedy zadzwonił dziadek.",
+                    "Kiedy zadzwonił dziadek, moja mama gotowała obiad.",
+                    "Moja mama gotowała obiad, jak dziadek zadzwonił.",
+                    "Jak dziadek zadzwonił, moja mama gotowała obiad.",
+                    "Moja mama gotowała obiad, jak zadzwonił dziadek.",
+                    "Jak zadzwonił dziadek, moja mama gotowała obiad.",
+                    "Moja mama gotowała kolację, kiedy dziadek zadzwonił.",
+                    "Kiedy dziadek zadzwonił, moja mama gotowała kolację.",
+                    "Moja mama gotowała kolację, kiedy zadzwonił dziadek.",
+                    "Kiedy zadzwonił dziadek, moja mama gotowała kolację.",
+                    "Moja mama gotowała kolację, jak dziadek zadzwonił.",
+                    "Jak dziadek zadzwonił, moja mama gotowała kolację.",
+                    "Moja mama gotowała kolację, jak zadzwonił dziadek.",
+                    "Jak zadzwonił dziadek, moja mama gotowała kolację."
+                  ],
+                  "items": [
+                    "pl.rule.imperfective-going-on",
+                    "pl.rule.perfective-finished",
+                    "pl.verb.gotowac",
+                    "pl.verb.dzwonic",
+                    "pl.noun.obiad",
+                    "pl.rule.kiedy-and-jak"
+                  ]
+                },
+                {
+                  "prompt": "Last week I went to Kraków by train.",
+                  "answers": [
+                    "W zeszłym tygodniu pojechałem do Krakowa pociągiem.",
+                    "W zeszłym tygodniu pojechałem pociągiem do Krakowa.",
+                    "Pojechałem do Krakowa pociągiem w zeszłym tygodniu.",
+                    "Pojechałem pociągiem do Krakowa w zeszłym tygodniu.",
+                    "Pojechałem w zeszłym tygodniu do Krakowa pociągiem.",
+                    "Pojechałem w zeszłym tygodniu pociągiem do Krakowa.",
+                    "W zeszłym tygodniu pojechałam do Krakowa pociągiem.",
+                    "W zeszłym tygodniu pojechałam pociągiem do Krakowa.",
+                    "Pojechałam do Krakowa pociągiem w zeszłym tygodniu.",
+                    "Pojechałam pociągiem do Krakowa w zeszłym tygodniu.",
+                    "Pojechałam w zeszłym tygodniu do Krakowa pociągiem.",
+                    "Pojechałam w zeszłym tygodniu pociągiem do Krakowa."
+                  ],
+                  "items": [
+                    "pl.rule.pojsc-and-pojechac",
+                    "pl.rule.do-and-na",
+                    "pl.rule.wczoraj-and-temu",
+                    "pl.rule.past-sex-of-speaker"
+                  ]
+                },
+                {
+                  "prompt": "My mother was born in 1950.",
+                  "answers": [
+                    "Moja mama urodziła się w tysiąc dziewięćset pięćdziesiątym roku.",
+                    "Moja mama urodziła się w 1950 roku.",
+                    "Moja mama urodziła się w roku 1950.",
+                    "Moja mama urodziła się w 1950 r.",
+                    "Moja mama urodziła się w roku tysiąc dziewięćset pięćdziesiątym.",
+                    "Moja mama urodziła się w pięćdziesiątym roku.",
+                    "Mama urodziła się w tysiąc dziewięćset pięćdziesiątym roku.",
+                    "Mama urodziła się w 1950 roku.",
+                    "Mama urodziła się w roku 1950.",
+                    "Mama urodziła się w 1950 r.",
+                    "Mama urodziła się w roku tysiąc dziewięćset pięćdziesiątym.",
+                    "Mama urodziła się w pięćdziesiątym roku.",
+                    "Moja matka urodziła się w tysiąc dziewięćset pięćdziesiątym roku.",
+                    "Moja matka urodziła się w 1950 roku.",
+                    "Moja matka urodziła się w roku 1950.",
+                    "Moja matka urodziła się w 1950 r.",
+                    "Moja matka urodziła się w roku tysiąc dziewięćset pięćdziesiątym.",
+                    "Moja matka urodziła się w pięćdziesiątym roku."
+                  ],
+                  "items": [
+                    "pl.verb.urodzic-sie",
+                    "pl.rule.the-year"
+                  ]
+                },
+                {
+                  "prompt": "First we ate dinner, and then we went to the park.",
+                  "answers": [
+                    "Najpierw zjedliśmy obiad, a potem poszliśmy do parku.",
+                    "Najpierw zjedliśmy obiad i potem poszliśmy do parku.",
+                    "Najpierw zjedliśmy obiad, potem poszliśmy do parku.",
+                    "Najpierw zjadłyśmy obiad, a potem poszłyśmy do parku.",
+                    "Najpierw zjadłyśmy obiad i potem poszłyśmy do parku.",
+                    "Najpierw zjadłyśmy obiad, potem poszłyśmy do parku.",
+                    "Najpierw zjedliśmy obiad, a potem pojechaliśmy do parku.",
+                    "Najpierw zjedliśmy obiad i potem pojechaliśmy do parku.",
+                    "Najpierw zjedliśmy obiad, potem pojechaliśmy do parku.",
+                    "Najpierw zjadłyśmy obiad, a potem pojechałyśmy do parku.",
+                    "Najpierw zjadłyśmy obiad i potem pojechałyśmy do parku.",
+                    "Najpierw zjadłyśmy obiad, potem pojechałyśmy do parku.",
+                    "Najpierw zjedliśmy kolację, a potem poszliśmy do parku.",
+                    "Najpierw zjedliśmy kolację i potem poszliśmy do parku.",
+                    "Najpierw zjedliśmy kolację, potem poszliśmy do parku.",
+                    "Najpierw zjadłyśmy kolację, a potem poszłyśmy do parku.",
+                    "Najpierw zjadłyśmy kolację i potem poszłyśmy do parku.",
+                    "Najpierw zjadłyśmy kolację, potem poszłyśmy do parku.",
+                    "Najpierw zjedliśmy kolację, a potem pojechaliśmy do parku.",
+                    "Najpierw zjedliśmy kolację i potem pojechaliśmy do parku.",
+                    "Najpierw zjedliśmy kolację, potem pojechaliśmy do parku.",
+                    "Najpierw zjadłyśmy kolację, a potem pojechałyśmy do parku.",
+                    "Najpierw zjadłyśmy kolację i potem pojechałyśmy do parku.",
+                    "Najpierw zjadłyśmy kolację, potem pojechałyśmy do parku."
+                  ],
+                  "items": [
+                    "pl.word.najpierw",
+                    "pl.word.potem",
+                    "pl.rule.ordering-a-story",
+                    "pl.rule.past-of-jesc",
+                    "pl.verb.zjesc",
+                    "pl.rule.pojsc-and-pojechac"
+                  ]
+                },
+                {
+                  "prompt": "I have already cleaned the kitchen, but I have not cooked dinner yet.",
+                  "answers": [
+                    "Już posprzątałem kuchnię, ale jeszcze nie ugotowałem obiadu.",
+                    "Już posprzątałem kuchnię, ale nie ugotowałem jeszcze obiadu.",
+                    "Już posprzątałem kuchnię, ale obiadu jeszcze nie ugotowałem.",
+                    "Już posprzątałem kuchnię, ale jeszcze nie ugotowałem kolacji.",
+                    "Już posprzątałem kuchnię, ale nie ugotowałem jeszcze kolacji.",
+                    "Już posprzątałem kuchnię, ale kolacji jeszcze nie ugotowałem.",
+                    "Posprzątałem już kuchnię, ale jeszcze nie ugotowałem obiadu.",
+                    "Posprzątałem już kuchnię, ale nie ugotowałem jeszcze obiadu.",
+                    "Posprzątałem już kuchnię, ale obiadu jeszcze nie ugotowałem.",
+                    "Posprzątałem już kuchnię, ale jeszcze nie ugotowałem kolacji.",
+                    "Posprzątałem już kuchnię, ale nie ugotowałem jeszcze kolacji.",
+                    "Posprzątałem już kuchnię, ale kolacji jeszcze nie ugotowałem.",
+                    "Kuchnię już posprzątałem, ale jeszcze nie ugotowałem obiadu.",
+                    "Kuchnię już posprzątałem, ale nie ugotowałem jeszcze obiadu.",
+                    "Kuchnię już posprzątałem, ale obiadu jeszcze nie ugotowałem.",
+                    "Kuchnię już posprzątałem, ale jeszcze nie ugotowałem kolacji.",
+                    "Kuchnię już posprzątałem, ale nie ugotowałem jeszcze kolacji.",
+                    "Kuchnię już posprzątałem, ale kolacji jeszcze nie ugotowałem.",
+                    "Już posprzątałam kuchnię, ale jeszcze nie ugotowałam obiadu.",
+                    "Już posprzątałam kuchnię, ale nie ugotowałam jeszcze obiadu.",
+                    "Już posprzątałam kuchnię, ale obiadu jeszcze nie ugotowałam.",
+                    "Już posprzątałam kuchnię, ale jeszcze nie ugotowałam kolacji.",
+                    "Już posprzątałam kuchnię, ale nie ugotowałam jeszcze kolacji.",
+                    "Już posprzątałam kuchnię, ale kolacji jeszcze nie ugotowałam.",
+                    "Posprzątałam już kuchnię, ale jeszcze nie ugotowałam obiadu.",
+                    "Posprzątałam już kuchnię, ale nie ugotowałam jeszcze obiadu.",
+                    "Posprzątałam już kuchnię, ale obiadu jeszcze nie ugotowałam.",
+                    "Posprzątałam już kuchnię, ale jeszcze nie ugotowałam kolacji.",
+                    "Posprzątałam już kuchnię, ale nie ugotowałam jeszcze kolacji.",
+                    "Posprzątałam już kuchnię, ale kolacji jeszcze nie ugotowałam.",
+                    "Kuchnię już posprzątałam, ale jeszcze nie ugotowałam obiadu.",
+                    "Kuchnię już posprzątałam, ale nie ugotowałam jeszcze obiadu.",
+                    "Kuchnię już posprzątałam, ale obiadu jeszcze nie ugotowałam.",
+                    "Kuchnię już posprzątałam, ale jeszcze nie ugotowałam kolacji.",
+                    "Kuchnię już posprzątałam, ale nie ugotowałam jeszcze kolacji.",
+                    "Kuchnię już posprzątałam, ale kolacji jeszcze nie ugotowałam."
+                  ],
+                  "items": [
+                    "pl.word.juz",
+                    "pl.chunk.jeszcze-nie",
+                    "pl.rule.not-yet",
+                    "pl.rule.perfective-finished",
+                    "pl.verb.sprzatac",
+                    "pl.verb.gotowac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Jako dziecko często chodziłam do lasu z dziadkiem.",
+                  "target": true,
+                  "answers": [
+                    "As a child, I often went to the forest with my grandfather.",
+                    "As a child, I often went to the forest with my grandpa.",
+                    "As a child, I often went to the forest with Grandpa.",
+                    "As a child, I often went to the woods with my grandfather.",
+                    "As a child, I often went to the woods with my grandpa.",
+                    "As a child, I often went to the woods with Grandpa.",
+                    "As a child, I often went into the forest with my grandfather.",
+                    "As a child, I often went into the forest with my grandpa.",
+                    "As a child, I often went into the forest with Grandpa.",
+                    "As a child, I often went into the woods with my grandfather.",
+                    "As a child, I often went into the woods with my grandpa.",
+                    "As a child, I often went into the woods with Grandpa.",
+                    "As a child, I often used to go to the forest with my grandfather.",
+                    "As a child, I often used to go to the forest with my grandpa.",
+                    "As a child, I often used to go to the forest with Grandpa.",
+                    "As a child, I often used to go to the woods with my grandfather.",
+                    "As a child, I often used to go to the woods with my grandpa.",
+                    "As a child, I often used to go to the woods with Grandpa.",
+                    "As a child, I often used to go into the forest with my grandfather.",
+                    "As a child, I often used to go into the forest with my grandpa.",
+                    "As a child, I often used to go into the forest with Grandpa.",
+                    "As a child, I often used to go into the woods with my grandfather.",
+                    "As a child, I often used to go into the woods with my grandpa.",
+                    "As a child, I often used to go into the woods with Grandpa.",
+                    "As a child, I would often go to the forest with my grandfather.",
+                    "As a child, I would often go to the forest with my grandpa.",
+                    "As a child, I would often go to the forest with Grandpa.",
+                    "As a child, I would often go to the woods with my grandfather.",
+                    "As a child, I would often go to the woods with my grandpa.",
+                    "As a child, I would often go to the woods with Grandpa.",
+                    "As a child, I would often go into the forest with my grandfather.",
+                    "As a child, I would often go into the forest with my grandpa.",
+                    "As a child, I would often go into the forest with Grandpa.",
+                    "As a child, I would often go into the woods with my grandfather.",
+                    "As a child, I would often go into the woods with my grandpa.",
+                    "As a child, I would often go into the woods with Grandpa.",
+                    "As a child, I often walked to the forest with my grandfather.",
+                    "As a child, I often walked to the forest with my grandpa.",
+                    "As a child, I often walked to the forest with Grandpa.",
+                    "As a child, I often walked to the woods with my grandfather.",
+                    "As a child, I often walked to the woods with my grandpa.",
+                    "As a child, I often walked to the woods with Grandpa.",
+                    "As a child, I often walked into the forest with my grandfather.",
+                    "As a child, I often walked into the forest with my grandpa.",
+                    "As a child, I often walked into the forest with Grandpa.",
+                    "As a child, I often walked into the woods with my grandfather.",
+                    "As a child, I often walked into the woods with my grandpa.",
+                    "As a child, I often walked into the woods with Grandpa.",
+                    "As a child, I often went with my grandfather to the forest.",
+                    "As a child, I often went with my grandfather to the woods.",
+                    "As a child, I often went with my grandpa to the forest.",
+                    "As a child, I often went with my grandpa to the woods.",
+                    "As a child, I often went with Grandpa to the forest.",
+                    "As a child, I often went with Grandpa to the woods.",
+                    "When I was a child, I often went to the forest with my grandfather.",
+                    "When I was a child, I often went to the forest with my grandpa.",
+                    "When I was a child, I often went to the forest with Grandpa.",
+                    "When I was a child, I often went to the woods with my grandfather.",
+                    "When I was a child, I often went to the woods with my grandpa.",
+                    "When I was a child, I often went to the woods with Grandpa.",
+                    "When I was a child, I often went into the forest with my grandfather.",
+                    "When I was a child, I often went into the forest with my grandpa.",
+                    "When I was a child, I often went into the forest with Grandpa.",
+                    "When I was a child, I often went into the woods with my grandfather.",
+                    "When I was a child, I often went into the woods with my grandpa.",
+                    "When I was a child, I often went into the woods with Grandpa.",
+                    "When I was a child, I often used to go to the forest with my grandfather.",
+                    "When I was a child, I often used to go to the forest with my grandpa.",
+                    "When I was a child, I often used to go to the forest with Grandpa.",
+                    "When I was a child, I often used to go to the woods with my grandfather.",
+                    "When I was a child, I often used to go to the woods with my grandpa.",
+                    "When I was a child, I often used to go to the woods with Grandpa.",
+                    "When I was a child, I often used to go into the forest with my grandfather.",
+                    "When I was a child, I often used to go into the forest with my grandpa.",
+                    "When I was a child, I often used to go into the forest with Grandpa.",
+                    "When I was a child, I often used to go into the woods with my grandfather.",
+                    "When I was a child, I often used to go into the woods with my grandpa.",
+                    "When I was a child, I often used to go into the woods with Grandpa.",
+                    "When I was a child, I would often go to the forest with my grandfather.",
+                    "When I was a child, I would often go to the forest with my grandpa.",
+                    "When I was a child, I would often go to the forest with Grandpa.",
+                    "When I was a child, I would often go to the woods with my grandfather.",
+                    "When I was a child, I would often go to the woods with my grandpa.",
+                    "When I was a child, I would often go to the woods with Grandpa.",
+                    "When I was a child, I would often go into the forest with my grandfather.",
+                    "When I was a child, I would often go into the forest with my grandpa.",
+                    "When I was a child, I would often go into the forest with Grandpa.",
+                    "When I was a child, I would often go into the woods with my grandfather.",
+                    "When I was a child, I would often go into the woods with my grandpa.",
+                    "When I was a child, I would often go into the woods with Grandpa.",
+                    "When I was a child, I often walked to the forest with my grandfather.",
+                    "When I was a child, I often walked to the forest with my grandpa.",
+                    "When I was a child, I often walked to the forest with Grandpa.",
+                    "When I was a child, I often walked to the woods with my grandfather.",
+                    "When I was a child, I often walked to the woods with my grandpa.",
+                    "When I was a child, I often walked to the woods with Grandpa.",
+                    "When I was a child, I often walked into the forest with my grandfather.",
+                    "When I was a child, I often walked into the forest with my grandpa.",
+                    "When I was a child, I often walked into the forest with Grandpa.",
+                    "When I was a child, I often walked into the woods with my grandfather.",
+                    "When I was a child, I often walked into the woods with my grandpa.",
+                    "When I was a child, I often walked into the woods with Grandpa.",
+                    "When I was a child, I often went with my grandfather to the forest.",
+                    "When I was a child, I often went with my grandfather to the woods.",
+                    "When I was a child, I often went with my grandpa to the forest.",
+                    "When I was a child, I often went with my grandpa to the woods.",
+                    "When I was a child, I often went with Grandpa to the forest.",
+                    "When I was a child, I often went with Grandpa to the woods."
+                  ],
+                  "items": [
+                    "pl.chunk.jako-dziecko",
+                    "pl.rule.chodzic-and-jezdzic",
+                    "pl.rule.imperfective-repeated",
+                    "pl.noun.las",
+                    "pl.word.czesto"
+                  ]
+                },
+                {
+                  "prompt": "Marek właśnie wrócił z pracy i jeszcze nie zjadł kolacji.",
+                  "target": true,
+                  "answers": [
+                    "Marek has just come back from work and has not eaten supper yet.",
+                    "Marek has just come back from work and has not eaten dinner yet.",
+                    "Marek has just come back from work and hasn't eaten supper yet.",
+                    "Marek has just come back from work and hasn't eaten dinner yet.",
+                    "Marek has just come back from work and has not had supper yet.",
+                    "Marek has just come back from work and has not had dinner yet.",
+                    "Marek has just come back from work and hasn't had supper yet.",
+                    "Marek has just come back from work and hasn't had dinner yet.",
+                    "Marek has just come back from work and has not yet eaten supper.",
+                    "Marek has just come back from work and has not yet eaten dinner.",
+                    "Marek has just returned from work and has not eaten supper yet.",
+                    "Marek has just returned from work and has not eaten dinner yet.",
+                    "Marek has just returned from work and hasn't eaten supper yet.",
+                    "Marek has just returned from work and hasn't eaten dinner yet.",
+                    "Marek has just returned from work and has not had supper yet.",
+                    "Marek has just returned from work and has not had dinner yet.",
+                    "Marek has just returned from work and hasn't had supper yet.",
+                    "Marek has just returned from work and hasn't had dinner yet.",
+                    "Marek has just returned from work and has not yet eaten supper.",
+                    "Marek has just returned from work and has not yet eaten dinner.",
+                    "Marek has just come home from work and has not eaten supper yet.",
+                    "Marek has just come home from work and has not eaten dinner yet.",
+                    "Marek has just come home from work and hasn't eaten supper yet.",
+                    "Marek has just come home from work and hasn't eaten dinner yet.",
+                    "Marek has just come home from work and has not had supper yet.",
+                    "Marek has just come home from work and has not had dinner yet.",
+                    "Marek has just come home from work and hasn't had supper yet.",
+                    "Marek has just come home from work and hasn't had dinner yet.",
+                    "Marek has just come home from work and has not yet eaten supper.",
+                    "Marek has just come home from work and has not yet eaten dinner.",
+                    "Marek has just gotten back from work and has not eaten supper yet.",
+                    "Marek has just gotten back from work and has not eaten dinner yet.",
+                    "Marek has just gotten back from work and hasn't eaten supper yet.",
+                    "Marek has just gotten back from work and hasn't eaten dinner yet.",
+                    "Marek has just gotten back from work and has not had supper yet.",
+                    "Marek has just gotten back from work and has not had dinner yet.",
+                    "Marek has just gotten back from work and hasn't had supper yet.",
+                    "Marek has just gotten back from work and hasn't had dinner yet.",
+                    "Marek has just gotten back from work and has not yet eaten supper.",
+                    "Marek has just gotten back from work and has not yet eaten dinner.",
+                    "Marek has just got back from work and has not eaten supper yet.",
+                    "Marek has just got back from work and has not eaten dinner yet.",
+                    "Marek has just got back from work and hasn't eaten supper yet.",
+                    "Marek has just got back from work and hasn't eaten dinner yet.",
+                    "Marek has just got back from work and has not had supper yet.",
+                    "Marek has just got back from work and has not had dinner yet.",
+                    "Marek has just got back from work and hasn't had supper yet.",
+                    "Marek has just got back from work and hasn't had dinner yet.",
+                    "Marek has just got back from work and has not yet eaten supper.",
+                    "Marek has just got back from work and has not yet eaten dinner.",
+                    "Marek just came back from work and has not eaten supper yet.",
+                    "Marek just came back from work and has not eaten dinner yet.",
+                    "Marek just came back from work and hasn't eaten supper yet.",
+                    "Marek just came back from work and hasn't eaten dinner yet.",
+                    "Marek just came back from work and has not had supper yet.",
+                    "Marek just came back from work and has not had dinner yet.",
+                    "Marek just came back from work and hasn't had supper yet.",
+                    "Marek just came back from work and hasn't had dinner yet.",
+                    "Marek just came back from work and has not yet eaten supper.",
+                    "Marek just came back from work and has not yet eaten dinner.",
+                    "Marek just got back from work and has not eaten supper yet.",
+                    "Marek just got back from work and has not eaten dinner yet.",
+                    "Marek just got back from work and hasn't eaten supper yet.",
+                    "Marek just got back from work and hasn't eaten dinner yet.",
+                    "Marek just got back from work and has not had supper yet.",
+                    "Marek just got back from work and has not had dinner yet.",
+                    "Marek just got back from work and hasn't had supper yet.",
+                    "Marek just got back from work and hasn't had dinner yet.",
+                    "Marek just got back from work and has not yet eaten supper.",
+                    "Marek just got back from work and has not yet eaten dinner.",
+                    "Marek just returned from work and has not eaten supper yet.",
+                    "Marek just returned from work and has not eaten dinner yet.",
+                    "Marek just returned from work and hasn't eaten supper yet.",
+                    "Marek just returned from work and hasn't eaten dinner yet.",
+                    "Marek just returned from work and has not had supper yet.",
+                    "Marek just returned from work and has not had dinner yet.",
+                    "Marek just returned from work and hasn't had supper yet.",
+                    "Marek just returned from work and hasn't had dinner yet.",
+                    "Marek just returned from work and has not yet eaten supper.",
+                    "Marek just returned from work and has not yet eaten dinner."
+                  ],
+                  "items": [
+                    "pl.word.wlasnie",
+                    "pl.rule.just-now",
+                    "pl.verb.wracac",
+                    "pl.rule.z-where-from",
+                    "pl.chunk.jeszcze-nie",
+                    "pl.rule.not-yet",
+                    "pl.verb.zjesc",
+                    "pl.noun.kolacja"
+                  ]
+                },
+                {
+                  "prompt": "Dwa lata temu moja siostra wyszła za mąż i przeprowadziła się do Gdańska.",
+                  "target": true,
+                  "answers": [
+                    "Two years ago, my sister got married and moved to Gdańsk.",
+                    "My sister got married two years ago and moved to Gdańsk.",
+                    "My sister got married and moved to Gdańsk two years ago.",
+                    "Two years ago, my sister married and moved to Gdańsk.",
+                    "My sister married two years ago and moved to Gdańsk.",
+                    "My sister married and moved to Gdańsk two years ago.",
+                    "Two years ago, my sister got married and moved to Gdansk.",
+                    "My sister got married two years ago and moved to Gdansk.",
+                    "My sister got married and moved to Gdansk two years ago.",
+                    "Two years ago, my sister married and moved to Gdansk.",
+                    "My sister married two years ago and moved to Gdansk.",
+                    "My sister married and moved to Gdansk two years ago."
+                  ],
+                  "items": [
+                    "pl.rule.wczoraj-and-temu",
+                    "pl.noun.rok",
+                    "pl.chunk.wyjsc-za-maz",
+                    "pl.verb.przeprowadzic-sie"
+                  ]
+                },
+                {
+                  "prompt": "Padał śnieg, kiedy szliśmy na dworzec.",
+                  "target": true,
+                  "answers": [
+                    "It was snowing when we were walking to the station.",
+                    "When we were walking to the station, it was snowing.",
+                    "It was snowing when we were walking to the train station.",
+                    "When we were walking to the train station, it was snowing.",
+                    "It was snowing when we walked to the station.",
+                    "When we walked to the station, it was snowing.",
+                    "It was snowing when we walked to the train station.",
+                    "When we walked to the train station, it was snowing.",
+                    "It was snowing when we were going to the station.",
+                    "When we were going to the station, it was snowing.",
+                    "It was snowing when we were going to the train station.",
+                    "When we were going to the train station, it was snowing.",
+                    "It was snowing when we went to the station.",
+                    "When we went to the station, it was snowing.",
+                    "It was snowing when we went to the train station.",
+                    "When we went to the train station, it was snowing.",
+                    "It was snowing as we were walking to the station.",
+                    "As we were walking to the station, it was snowing.",
+                    "It was snowing as we were walking to the train station.",
+                    "As we were walking to the train station, it was snowing.",
+                    "It was snowing as we walked to the station.",
+                    "As we walked to the station, it was snowing.",
+                    "It was snowing as we walked to the train station.",
+                    "As we walked to the train station, it was snowing.",
+                    "It was snowing as we were going to the station.",
+                    "As we were going to the station, it was snowing.",
+                    "It was snowing as we were going to the train station.",
+                    "As we were going to the train station, it was snowing.",
+                    "It was snowing as we went to the station.",
+                    "As we went to the station, it was snowing.",
+                    "It was snowing as we went to the train station.",
+                    "As we went to the train station, it was snowing.",
+                    "Snow was falling when we were walking to the station.",
+                    "When we were walking to the station, snow was falling.",
+                    "Snow was falling when we were walking to the train station.",
+                    "When we were walking to the train station, snow was falling.",
+                    "Snow was falling when we walked to the station.",
+                    "When we walked to the station, snow was falling.",
+                    "Snow was falling when we walked to the train station.",
+                    "When we walked to the train station, snow was falling.",
+                    "Snow was falling when we were going to the station.",
+                    "When we were going to the station, snow was falling.",
+                    "Snow was falling when we were going to the train station.",
+                    "When we were going to the train station, snow was falling.",
+                    "Snow was falling when we went to the station.",
+                    "When we went to the station, snow was falling.",
+                    "Snow was falling when we went to the train station.",
+                    "When we went to the train station, snow was falling.",
+                    "Snow was falling as we were walking to the station.",
+                    "As we were walking to the station, snow was falling.",
+                    "Snow was falling as we were walking to the train station.",
+                    "As we were walking to the train station, snow was falling.",
+                    "Snow was falling as we walked to the station.",
+                    "As we walked to the station, snow was falling.",
+                    "Snow was falling as we walked to the train station.",
+                    "As we walked to the train station, snow was falling.",
+                    "Snow was falling as we were going to the station.",
+                    "As we were going to the station, snow was falling.",
+                    "Snow was falling as we were going to the train station.",
+                    "As we were going to the train station, snow was falling.",
+                    "Snow was falling as we went to the station.",
+                    "As we went to the station, snow was falling.",
+                    "Snow was falling as we went to the train station.",
+                    "As we went to the train station, snow was falling."
+                  ],
+                  "items": [
+                    "pl.verb.padac",
+                    "pl.noun.snieg",
+                    "pl.rule.isc-past",
+                    "pl.rule.kiedy-and-jak",
+                    "pl.noun.dworzec",
+                    "pl.rule.imperfective-going-on"
+                  ]
+                },
+                {
+                  "prompt": "W końcu Ewa znalazła bilet, wzięła walizkę i pojechała na lotnisko.",
+                  "target": true,
+                  "answers": [
+                    "In the end, Ewa found the ticket, took the suitcase, and went to the airport.",
+                    "In the end, Ewa found the ticket, took the suitcase, and left for the airport.",
+                    "In the end, Ewa found the ticket, took the suitcase, and drove to the airport.",
+                    "In the end, Ewa found the ticket, took her suitcase, and went to the airport.",
+                    "In the end, Ewa found the ticket, took her suitcase, and left for the airport.",
+                    "In the end, Ewa found the ticket, took her suitcase, and drove to the airport.",
+                    "In the end, Ewa found her ticket, took the suitcase, and went to the airport.",
+                    "In the end, Ewa found her ticket, took the suitcase, and left for the airport.",
+                    "In the end, Ewa found her ticket, took the suitcase, and drove to the airport.",
+                    "In the end, Ewa found her ticket, took her suitcase, and went to the airport.",
+                    "In the end, Ewa found her ticket, took her suitcase, and left for the airport.",
+                    "In the end, Ewa found her ticket, took her suitcase, and drove to the airport.",
+                    "At last, Ewa found the ticket, took the suitcase, and went to the airport.",
+                    "At last, Ewa found the ticket, took the suitcase, and left for the airport.",
+                    "At last, Ewa found the ticket, took the suitcase, and drove to the airport.",
+                    "At last, Ewa found the ticket, took her suitcase, and went to the airport.",
+                    "At last, Ewa found the ticket, took her suitcase, and left for the airport.",
+                    "At last, Ewa found the ticket, took her suitcase, and drove to the airport.",
+                    "At last, Ewa found her ticket, took the suitcase, and went to the airport.",
+                    "At last, Ewa found her ticket, took the suitcase, and left for the airport.",
+                    "At last, Ewa found her ticket, took the suitcase, and drove to the airport.",
+                    "At last, Ewa found her ticket, took her suitcase, and went to the airport.",
+                    "At last, Ewa found her ticket, took her suitcase, and left for the airport.",
+                    "At last, Ewa found her ticket, took her suitcase, and drove to the airport.",
+                    "Finally, Ewa found the ticket, took the suitcase, and went to the airport.",
+                    "Finally, Ewa found the ticket, took the suitcase, and left for the airport.",
+                    "Finally, Ewa found the ticket, took the suitcase, and drove to the airport.",
+                    "Finally, Ewa found the ticket, took her suitcase, and went to the airport.",
+                    "Finally, Ewa found the ticket, took her suitcase, and left for the airport.",
+                    "Finally, Ewa found the ticket, took her suitcase, and drove to the airport.",
+                    "Finally, Ewa found her ticket, took the suitcase, and went to the airport.",
+                    "Finally, Ewa found her ticket, took the suitcase, and left for the airport.",
+                    "Finally, Ewa found her ticket, took the suitcase, and drove to the airport.",
+                    "Finally, Ewa found her ticket, took her suitcase, and went to the airport.",
+                    "Finally, Ewa found her ticket, took her suitcase, and left for the airport.",
+                    "Finally, Ewa found her ticket, took her suitcase, and drove to the airport.",
+                    "Eventually, Ewa found the ticket, took the suitcase, and went to the airport.",
+                    "Eventually, Ewa found the ticket, took the suitcase, and left for the airport.",
+                    "Eventually, Ewa found the ticket, took the suitcase, and drove to the airport.",
+                    "Eventually, Ewa found the ticket, took her suitcase, and went to the airport.",
+                    "Eventually, Ewa found the ticket, took her suitcase, and left for the airport.",
+                    "Eventually, Ewa found the ticket, took her suitcase, and drove to the airport.",
+                    "Eventually, Ewa found her ticket, took the suitcase, and went to the airport.",
+                    "Eventually, Ewa found her ticket, took the suitcase, and left for the airport.",
+                    "Eventually, Ewa found her ticket, took the suitcase, and drove to the airport.",
+                    "Eventually, Ewa found her ticket, took her suitcase, and went to the airport.",
+                    "Eventually, Ewa found her ticket, took her suitcase, and left for the airport.",
+                    "Eventually, Ewa found her ticket, took her suitcase, and drove to the airport."
+                  ],
+                  "items": [
+                    "pl.chunk.w-koncu",
+                    "pl.verb.znalezc",
+                    "pl.verb.wziac",
+                    "pl.rule.past-of-verbs-in-ac",
+                    "pl.noun.walizka",
+                    "pl.noun.lotnisko",
+                    "pl.rule.pojsc-and-pojechac",
+                    "pl.rule.ordering-a-story"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Jako dziecko mieszkałam na wsi.",
+                "Babcia codziennie piekła chleb, a dziadek czytał gazetę.",
+                "W zeszłym tygodniu pojechałem pociągiem w góry.",
+                "Moja siostra wyszła za mąż dwa lata temu, we wrześniu.",
+                "Nagle zaczęła się burza i nie mogliśmy spać.",
+                "Najpierw zjedliśmy obiad, a potem umyłem naczynia."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in Polish about what you did last week. Write in the past tense, in the forms that fit you, such as *byłam* or *byłem*. Say what you did on two or three of the days, where you went, what you did often or for a long time, and which jobs you got done. Use at least two imperfective verbs and two perfective verbs. Use one verb of going or coming, such as *pójść*, *pojechać*, or *wrócić*. Use two expressions of time, such as *w poniedziałek*, *przedwczoraj*, or *dwa dni temu*.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.past-regular",
+                    "pl.rule.past-sex-of-speaker",
+                    "pl.rule.imperfective-going-on",
+                    "pl.rule.perfective-finished",
+                    "pl.rule.pojsc-and-pojechac",
+                    "pl.rule.day-month-and-season",
+                    "pl.rule.wczoraj-and-temu"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

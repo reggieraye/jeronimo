@@ -4,6 +4,11 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Reggie approved the ten artworks of Polish A2, Unit 1, and the picture for the first section of A1: five plates and five pictures in line.
+- The line by Jan Brzechwa, *W Szczebrzeszynie chrząszcz brzmi w trzcinie*, stays in the third section of Polish A1, with his name.
+- Reggie heard the voices. The Polish voices are fine.
+- The tiles keep one look. Each is an oil in the same manner as the others, whatever the painter's country, so the Mandarin tile changes from the Song handscroll to an oil of China. `docs/design.md`, "Settled rules".
+- The About text carries a line that links to a form for feedback, at the end of "Learning Design", on the website, in the app, and in the README.
 - The app will tell a learner when a newer version exists, with one line, "Update" and "Later", and three steps. It is built in phase 9. `docs/brief.md`, "Build phases".
 - Telling people how to open an unsigned app is a last resort. The README does not mention it, and the GitHub page is not shared until Apple approves the account or the app is further along.
 - The early mockups are in `docs/archive/mockups/`.
