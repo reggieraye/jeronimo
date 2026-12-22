@@ -185,7 +185,7 @@ The course passes gradually from English into the language being learned. Adults
 
 Settings holds one choice, "Language of the course text". It offers the gradual change, which is the default, or English throughout. There is no control for this on the pages of a section. Glosses on hover stay in English at every level. The pages outside a course stay in English.
 
-The packs therefore carry both versions of this text wherever a level calls for it. The setting is added in milestone 6, with the first units that need it.
+The packs therefore carry both versions of this text wherever a level calls for it.
 
 ### Why the sequence is fixed
 

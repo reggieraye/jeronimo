@@ -1,0 +1,83 @@
+{
+  "id": "unit-a1-1-review",
+  "title": "Review Test",
+  "passMark": 90,
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: sounds and spelling",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the numbers as words. Write the nine Polish letters ą, ć, ę, ł, ń, ó, ś, ź, and ż, because a word is wrong without them.",
+              "text": [],
+              "dictation": [
+                "Dzień dobry, mam na imię Anna.",
+                "Skąd jesteś?",
+                "Jestem z Krakowa.",
+                "Moja mama jest z Warszawy.",
+                "Poproszę chleb i dwie bułki.",
+                "Ile kosztuje pączek?",
+                "Płacę dwadzieścia cztery złote.",
+                "Mój brat ma na imię Jan.",
+                "Poproszę stolik na sobotę.",
+                "Jak to się pisze?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "say",
+              "instruction": "Read each sentence aloud. You may hear it first. This page is practice, and it does not count toward the result of the test.",
+              "words": [
+                {
+                  "word": "Cześć, jestem z Gdańska. A ty?"
+                },
+                {
+                  "word": "Dobry wieczór, miło mi."
+                },
+                {
+                  "word": "Poproszę kawę z mlekiem i herbatę bez cukru."
+                },
+                {
+                  "word": "Chleb kosztuje sześć złotych."
+                },
+                {
+                  "word": "Poproszę cztery pączki i dwie kawy."
+                },
+                {
+                  "word": "Dziękuję, do zobaczenia w piątek."
+                },
+                {
+                  "word": "Moja siostra ma na imię Ewa."
+                },
+                {
+                  "word": "Moje nazwisko to Nowak."
+                },
+                {
+                  "word": "Poproszę stolik na niedzielę, na cztery osoby."
+                },
+                {
+                  "word": "Przepraszam, jak to się pisze?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

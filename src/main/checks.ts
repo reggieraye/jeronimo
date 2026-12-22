@@ -121,6 +121,7 @@ export async function checkGrading({ store, services, packs, packsRoot, folder }
 const SAMPLES: Record<string, string> = {
   es: 'Ayer llovió mucho en la ciudad, así que nos quedamos en casa, hicimos café y charlamos hasta las diez.',
   de: 'Am Wochenende möchte ich gern in die Berge fahren, aber zuerst muss ich noch zwanzig Bücher einpacken.',
+  pl: 'W sobotę rano poszliśmy na targ, kupiliśmy chleb, jabłka i pączki, a potem piliśmy herbatę w ogrodzie.',
 };
 
 /**

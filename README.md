@@ -1,48 +1,60 @@
 # Jeronimo
 
-A local desktop app for learning languages to conversational fluency, named after St Jerome.
+## About Jeronimo
 
-Originated by Reggie Raye. Source available for noncommercial use under the PolyForm Noncommercial License 1.0.0 (see `LICENSE` and `NOTICE`). Language packs under `packs/` carry their own share-alike license.
+Jeronimo is a language learning application for desktop. It’s named after the 4th century polyglot Eusebius Hieronymus, or Jerónimo in Spanish. (His facility with language was such that he translated, from three languages into a fourth, the most-published book of all time.)
 
-See `docs/brief.md` for what is being built, `docs/design.md` for the look, `docs/course.md` for the courses, `docs/decisions.md` for what has been decided, and `CLAUDE.md` for the standing rules.
+Jeronimo is born of my frustration with the state of language learning apps, which tend to be either gimmicky, shallow, overpriced, or just unpleasant. The app has two modes: a learning mode, for when you wish to acquire new skills in your target language, and a review mode, for when you only have a few minutes and wish to keep up the skills you’ve already acquired.
 
-## Running it
+The languages currently offered are Spanish, French, Italian, German, Russian, Polish, Ukrainian, Mandarin, and Arabic. If your target language is not offered, I have built a way for you to connect your AI to Jeronimo, enabling the former to build the course inside the latter in accordance with Jeronimo’s learning design principles.
 
-Node 22.12 or later is required.
+![The first page of a section in Jeronimo](site/assets/app.png)
+
+## Learning Design
+
+Once you install the app, you begin by taking a 15-minute placement exam, or simply selecting the appropriate level for you in the [A1-C1 CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages) sequence, around which Jeronimo’s levels are structured.
+
+The overall goal is to offer a standard, rigorous, up-to-date curriculum that is shorn of fluff, shortening the learning curve as much as possible without short-changing learning. All language modalities (reading, writing, speaking, and listening) are well-represented in the curriculum. Real-time conversations are invigorating. Feedback is near-instant. Frequent assessments and precisely calibrated [repetition](https://en.wikipedia.org/wiki/Spaced_repetition) ensure long-term content retention.
+
+In short, the journey to fluency is never easy, but you’d be hard-pressed to find a more efficient path than the one offered here.
+
+## Data Privacy
+
+The fastest route to fluency is by making mistakes—lots of them. But who wants to make mistakes when someone else is watching? For this reason, I have built Jeronimo with an extremist position on data privacy: your data is stored only on your own computer, where you can download it or delete it as you please. In other words, this is a local app without any cloud-based storage. In fact, outside of real-time conversation and grading, the app doesn’t require an internet connection at all. Turn off the internet or climb a mountain and learn without distraction.
+
+In sum, all of your data lives on your computer and cannot be accessed by anyone else—not even you, if you neglect to back up your data on the settings page. The only exceptions to this policy are conversation and grading, which have to be sent to outside services (like Anthropic and Microsoft), who process data under their own terms. Finally, in the spirit of making Jeronimo easy to try, I am paying out of pocket for those outside services until January 31, 2027, during which time your words pass through my server on their way there.
+
+## Cost
+
+This app is provided as a free service. However, to access the speech and listening tools after January 31, 2027, you will need your own keys to the outside services (e.g. Microsoft’s speech-to-text tool). But even a Jeronimo power user would struggle to rack up more than $20 per month in charges.
+
+Happy learning,
+Reggie
+
+## Install
+
+### The Mac app
+
+The app runs on a Mac with Apple silicon.
+
+1. Download [Jeronimo-mac.zip](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-mac.zip) and open it.
+2. Move Jeronimo to the Applications folder, and open it.
+
+### From the source
+
+This is the way to change the app or to add a language. It needs Git and Node 22.12 or later.
 
 ```
+git clone https://github.com/reggieraye/jeronimo.git
+cd jeronimo
 npm install
 npm run dev
 ```
 
-`npm test` runs the automated tests, which need no network and no service keys.
+`npm test` runs the automated tests, which need no network and no service keys. The app is built and tested on a Mac. Windows is not yet supported.
 
-## Where things are
+A language is a folder of plain files in `packs/`, and `packs/README.md` describes the format. The documents in `docs/` describe what is being built and how the courses are written.
 
-| Folder | Holds |
-| --- | --- |
-| `packs/` | One folder per language: plain files the app reads as they are |
-| `src/main/` | The desktop shell: pack loading, the local database, key storage |
-| `src/renderer/` | The interface |
-| `src/shared/` | Types and checks used by both |
-| `tests/` | Automated tests |
-| `docs/` | The brief, the design, the courses, the decisions, the archived specification, and the early mockups |
-| `site/` | The page the app is downloaded from |
+## License
 
-Your profile and progress are stored in your user data folder, outside this repository. Service keys are encrypted there by the operating system and are never exported, backed up, or committed.
-
-## Status
-
-Phase 6 of 9: a start at every level. The first section of Spanish B2 is written, as the model for the rest, and the course text passes gradually into the language being learned.
-
-The phase before it was placement. A learner opening Spanish or German for the first time takes a test of about 20 minutes in reading, listening, writing, and speaking, or begins at A1, or chooses a section. Each learner has one place in a course. The checks, the Continue button, and the bar on the tile all follow from it, and "Move my place here" in any written section moves it. The rules of the test are in `src/shared/placement.ts`, and the tests themselves are in the language packs.
-
-Behind it are the services. Language model, text to speech, speech to text, and pronunciation scoring, each behind an interface in `src/main/services/`; the spend meter; recordings made once and kept; and the grading of exercises, dictation, and tests.
-
-Three checks use your own keys, should cost about a dollar together, and open a report when they finish. They are run by hand and are not part of `npm test`.
-
-- `npm run check:grading` compares the language model's grades with fifty answers graded by hand in each language.
-- `npm run check:conversation` holds a spoken conversation in Spanish with a stand-in for the learner, who makes ten errors decided in advance, and reports how many were found and what it cost.
-- `npm run check:voices` reads one sentence in every voice, for judging by ear.
-
-`npm run simulate` prints sixty simulated days of reviews, with the interval set at each one.
+The code is available for noncommercial use under the PolyForm Noncommercial License 1.0.0. See `LICENSE` and `NOTICE`. The language packs in `packs/` carry a share-alike Creative Commons license of their own.

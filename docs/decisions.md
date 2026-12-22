@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- The app will tell a learner when a newer version exists, with one line, "Update" and "Later", and three steps. It is built in phase 9. `docs/brief.md`, "Build phases".
+- Telling people how to open an unsigned app is a last resort. The README does not mention it, and the GitHub page is not shared until Apple approves the account or the app is further along.
+- The early mockups are in `docs/archive/mockups/`.
+- The README holds the text of the About page, then a short Install section and the license. `README.md`.
 - Where the build stands is kept in `docs/status.md`, rewritten at the end of every session. The brief no longer holds it.
 - The method of writing a unit is the `write-unit` skill, with its briefs and scripts in `tools/`. The rules for a section stay in `docs/course.md` and are not repeated in `CLAUDE.md`.
 - Reggie approved the eleven pictures in line for the German sections, and the three plates and two pictures of Polish A1, Unit 1.
