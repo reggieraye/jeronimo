@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Reggie approved the portraits of the four Polish partners: Modrzejewska for Zofia, Grocholska for Agnieszka, Korzeniowski for Marek, and Lipiński for Piotr.
 - Reggie approved the twelve pictures in line for the Spanish sections, the Polish tile, and the three French plates and the French tile.
 - The users at launch are Reggie, for all nine languages, with Spanish and German first, Andrea for Spanish, and Reggie's mother for Polish. `docs/brief.md`, "What it is".
 - Polish is built next, as a Christmas present for Reggie's mother. `docs/brief.md`, "Where the build stands".
