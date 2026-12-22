@@ -21,7 +21,7 @@ export function readAloud(pack: LoadedPack): [string, number][] {
   for (const section of pack.sections) {
     for (const block of section.parts.flatMap((p) => p.pages.flatMap((page) => page.blocks))) {
       // A word is read by the same speaker wherever it is heard.
-      if (block.type === 'sounds') block.pairs.forEach((pair, i) => lines.push([pair.options[pair.says]!, i]));
+      if (block.type === 'sounds') block.pairs.forEach((pair, i) => pair.options.forEach((word) => lines.push([word, i])));
       if (block.type === 'say') block.words.forEach(({ word }, i) => lines.push([word, i]));
       if (block.type !== 'listening') continue;
       if (block.text.length > 0) lines.push([block.text.join('\n\n'), 0]);

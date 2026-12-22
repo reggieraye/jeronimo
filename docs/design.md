@@ -118,7 +118,7 @@ There are three kinds, and each has one look.
 | Kind | Used for | Look |
 | --- | --- | --- |
 | Action | Moving the learner on: Continue, Begin, Finish. One to a page, apart from the footer | Filled with the language's ink, 44 high |
-| Tool | Doing something inside the page: Play, Hear it, Hold to speak, Check answers, Review | A border in the language's ink, 32 high |
+| Tool | Doing something inside the page: Play, Hear it, Hear both, Hold to speak, Check answers, Review | A border in the language's ink, 32 high |
 | Link | Going somewhere else, or a minor choice in a row: Back, Settings, Remove, Take the test | Plain words in the language's ink, underlined under the pointer. In the left menu a part takes the ink instead, and nothing is underlined |
 
 Every control answers the pointer, answers again when pressed, turns faint when it cannot be used, and pulses while a recording is on its way.
@@ -138,9 +138,9 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 | column | 40 | Two columns of text |
 | group | 48 | One group and the next |
 | margin | 56 | The page and the edge of the window |
-| block | 72 | One block of a page and the next |
+| block | 64 | One block of a page and the next |
 
-- Blocks on a page are 72 pixels apart; lines inside a block are 20 apart.
+- Blocks on a page are 64 pixels apart; lines inside a block are 20 apart.
 - The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the section, a measure and a half from each, and the parts begin the same distance below the name. Two measures separate the place from the logotype.
 - A source stands 48 pixels clear of the text it credits.
 - Every page begins at the same height, whether it is short or long. A long page scrolls; content that belongs together is not broken up to fit.

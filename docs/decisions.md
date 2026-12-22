@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- Every word in a vocabulary list is said when it is clicked, at every level. It has no button. `docs/brief.md`, "Screens".
+- Each pair of sounds has a "Hear both" button, which says the two words in turn before the learner chooses. `packs/README.md`, "Sounds".
+- The space between one block of a page and the next is 64 pixels, where it was 72. This is the space above every heading. `docs/design.md`, "Space".
 - The polish of the interface mostly stops. Sound teaching and the details of sequence come first. `docs/brief.md`, "Where the build stands".
 - The plates of German A1, Units 1 and 2, and of Spanish B2, Unit 1, are approved.
 - German A1, Unit 2, is approved, with its review test.

@@ -141,7 +141,7 @@ a {
   --space-column: 40px; /* two columns of text */
   --space-group: 48px; /* one group and the next */
   --space-margin: 56px; /* the page and the edge of the window */
-  --space-block: 72px; /* one block of a page and the next */
+  --space-block: 64px; /* one block of a page and the next */
 }
 
 /* The mark. Outside the system: it is a drawing, and the ink of the page fills its shape. */
@@ -1202,6 +1202,25 @@ button.rail-item:hover {
 .headword {
   font-weight: 600;
 }
+/* A word that is said when it is clicked. It looks like the text it is, and takes the mark of a glossed word under the pointer. */
+.heard {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px dotted transparent;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.heard:hover,
+.heard:focus-visible {
+  border-bottom-color: var(--contrast);
+}
+.heard-problem {
+  display: block;
+  font-weight: var(--weight-plain);
+}
 
 .transcript {
   display: grid;
@@ -1370,7 +1389,7 @@ button.rail-item:hover {
   gap: var(--space-label);
 }
 
-/* A pair of words that differ in one sound: Play, then the two to choose between. */
+/* A pair of words that differ in one sound: Hear both, Play, then the two to choose between. */
 .sound-pair {
   display: flex;
   align-items: center;

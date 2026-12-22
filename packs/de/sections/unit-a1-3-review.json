@@ -1,0 +1,330 @@
+{
+  "id": "unit-a1-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the accusative, modal verbs, and separable verbs",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write the word in parentheses in the right form.",
+              "prompts": [
+                {
+                  "prompt": "Ich brauche ___ Tisch. (ein)",
+                  "answers": [
+                    "einen",
+                    "Ich brauche einen Tisch."
+                  ],
+                  "items": [
+                    "de.rule.accusative-masculine"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben ___ Wein. (kein)",
+                  "answers": [
+                    "keinen",
+                    "Wir haben keinen Wein."
+                  ],
+                  "items": [
+                    "de.rule.keinen"
+                  ]
+                },
+                {
+                  "prompt": "Der Kuchen ist für ___. (du)",
+                  "answers": [
+                    "dich",
+                    "Der Kuchen ist für dich."
+                  ],
+                  "items": [
+                    "de.rule.fuer-ohne",
+                    "de.rule.accusative-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "Wo ist der Käse? Ich finde ___ nicht. (er)",
+                  "answers": [
+                    "ihn",
+                    "Ich finde ihn nicht."
+                  ],
+                  "items": [
+                    "de.rule.accusative-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ hier nicht parken. (dürfen)",
+                  "answers": [
+                    "darfst",
+                    "Du darfst hier nicht parken."
+                  ],
+                  "items": [
+                    "de.verb.duerfen"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ heute arbeiten. (müssen)",
+                  "answers": [
+                    "muss",
+                    "Er muss heute arbeiten."
+                  ],
+                  "items": [
+                    "de.rule.modal-no-ending"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again with the verb in parentheses.",
+              "prompts": [
+                {
+                  "prompt": "Ich komme morgen. (können)",
+                  "answers": [
+                    "Ich kann morgen kommen."
+                  ],
+                  "items": [
+                    "de.rule.sentence-bracket"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ um halb sieben ___. (aufstehen)",
+                  "answers": [
+                    "Wir stehen um halb sieben auf."
+                  ],
+                  "items": [
+                    "de.rule.separable-main"
+                  ]
+                },
+                {
+                  "prompt": "Sie steht früh auf. (müssen)",
+                  "answers": [
+                    "Sie muss früh aufstehen."
+                  ],
+                  "items": [
+                    "de.rule.separable-with-modal"
+                  ]
+                },
+                {
+                  "prompt": "___ du mich ___? (anrufen)",
+                  "answers": [
+                    "Rufst du mich an?"
+                  ],
+                  "items": [
+                    "de.rule.separable-question"
+                  ]
+                }
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into German.",
+              "prompts": [
+                {
+                  "prompt": "I am buying a fish, but I do not need wine.",
+                  "answers": [
+                    "Ich kaufe einen Fisch, aber ich brauche keinen Wein."
+                  ],
+                  "items": [
+                    "de.verb.kaufen",
+                    "de.verb.brauchen",
+                    "de.rule.keinen"
+                  ]
+                },
+                {
+                  "prompt": "There is a market here on Saturday.",
+                  "answers": [
+                    "Am Samstag gibt es hier einen Markt.",
+                    "Hier gibt es am Samstag einen Markt.",
+                    "Es gibt hier am Samstag einen Markt.",
+                    "Es gibt am Samstag hier einen Markt."
+                  ],
+                  "items": [
+                    "de.rule.es-gibt-accusative",
+                    "de.noun.markt"
+                  ]
+                },
+                {
+                  "prompt": "Unfortunately I cannot come along.",
+                  "answers": [
+                    "Leider kann ich nicht mitkommen.",
+                    "Ich kann leider nicht mitkommen."
+                  ],
+                  "items": [
+                    "de.word.leider",
+                    "de.verb.mitkommen",
+                    "de.rule.separable-with-modal"
+                  ]
+                },
+                {
+                  "prompt": "You do not have to pay. (to a friend)",
+                  "answers": [
+                    "Du musst nicht bezahlen."
+                  ],
+                  "items": [
+                    "de.rule.nicht-muessen-nicht-duerfen"
+                  ]
+                },
+                {
+                  "prompt": "The film starts at a quarter past eight.",
+                  "answers": [
+                    "Der Film fängt um Viertel nach acht an.",
+                    "Um Viertel nach acht fängt der Film an.",
+                    "Der Film beginnt um Viertel nach acht.",
+                    "Um Viertel nach acht beginnt der Film."
+                  ],
+                  "items": [
+                    "de.verb.anfangen",
+                    "de.chunk.viertel-nach"
+                  ]
+                },
+                {
+                  "prompt": "Please call me tomorrow. (to an adult you do not know well)",
+                  "answers": [
+                    "Rufen Sie mich bitte morgen an!",
+                    "Bitte rufen Sie mich morgen an!",
+                    "Rufen Sie mich morgen bitte an!",
+                    "Rufen Sie mich morgen an, bitte!"
+                  ],
+                  "items": [
+                    "de.rule.imperative-sie-ihr",
+                    "de.verb.anrufen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Ich esse keinen Fisch.",
+                  "target": true,
+                  "answers": [
+                    "I don't eat fish.",
+                    "I do not eat fish.",
+                    "I eat no fish.",
+                    "I'm not eating fish.",
+                    "I am not eating fish.",
+                    "I'm not eating any fish.",
+                    "I am not eating any fish."
+                  ],
+                  "items": [
+                    "de.rule.keinen",
+                    "de.noun.fisch"
+                  ]
+                },
+                {
+                  "prompt": "Am Sonntag darf man nicht einkaufen.",
+                  "target": true,
+                  "answers": [
+                    "You may not shop on Sunday.",
+                    "You cannot shop on Sunday.",
+                    "You can't shop on Sunday.",
+                    "One may not shop on Sunday.",
+                    "On Sunday you may not shop.",
+                    "On Sunday you cannot shop.",
+                    "On Sunday you can't shop.",
+                    "You are not allowed to shop on Sunday.",
+                    "On Sunday one may not shop.",
+                    "You may not go shopping on Sunday.",
+                    "You can't go shopping on Sunday.",
+                    "On Sunday you may not go shopping.",
+                    "On Sunday you can't go shopping.",
+                    "You are not allowed to go shopping on Sunday."
+                  ],
+                  "items": [
+                    "de.verb.duerfen",
+                    "de.verb.einkaufen",
+                    "de.word.man"
+                  ]
+                },
+                {
+                  "prompt": "Wann kommst du nach Hause zurück?",
+                  "target": true,
+                  "answers": [
+                    "When are you coming back home?",
+                    "When are you coming home?",
+                    "When do you come back home?",
+                    "When will you come back home?",
+                    "When will you be back home?",
+                    "When are you coming back?",
+                    "When do you come home?",
+                    "When will you come home?"
+                  ],
+                  "items": [
+                    "de.verb.zurueckkommen",
+                    "de.chunk.nach-hause"
+                  ]
+                },
+                {
+                  "prompt": "Steh auf! Es ist schon halb zehn.",
+                  "target": true,
+                  "answers": [
+                    "Get up! It is already half past nine.",
+                    "Get up! It's already half past nine.",
+                    "Get up! It is already nine thirty.",
+                    "Get up! It's already nine thirty.",
+                    "Get up! It's already 9:30.",
+                    "Get up! It is already 9:30."
+                  ],
+                  "items": [
+                    "de.rule.imperative-du",
+                    "de.rule.clock-time"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Ich brauche einen Fisch und eine Flasche Wein.",
+                "Für meine Mutter kaufe ich einen Kuchen.",
+                "Ich kann am Samstag leider nicht kommen.",
+                "Hier darf man nicht parken.",
+                "Ich stehe jeden Tag um halb sieben auf.",
+                "Ruf mich bitte morgen an!"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write seven sentences about next Saturday. Say when you get up, what you have to buy, what you want to do, and what you cannot do.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ],
+              "long": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

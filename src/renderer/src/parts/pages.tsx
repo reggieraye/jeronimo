@@ -7,7 +7,7 @@ import { Corrected } from './Corrected';
 import { Debrief, RuleErrors, Speaking } from './conversation';
 import { Listening } from './Listening';
 import { Retelling } from './Retelling';
-import { Say, Sounds } from './Sounds';
+import { Heard, Say, Sounds } from './Sounds';
 import { artUrl } from '../screens/Landing';
 
 // One renderer per kind of block. A page stacks the blocks that belong together.
@@ -220,7 +220,9 @@ function BlockView({
             {block.entries.map((entry, i) => (
               <div key={i} className="entry">
                 <p className="t-target headword">
-                  <Glossed english={entry.english}>{entry.headword}</Glossed>
+                  <Heard text={entry.headword} turn={i}>
+                    <Glossed english={entry.english}>{entry.headword}</Glossed>
+                  </Heard>
                 </p>
                 {/* A definition in the language is the language. Its English takes the quiet color. */}
                 <p className={entry.english ? 't-target' : 't-translation'}>{entry.gloss}</p>

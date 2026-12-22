@@ -138,7 +138,7 @@ export type Block =
       /** Items the conversation is built to call for. */
       items: string[];
     }
-  /** Telling sounds apart. The learner hears one word of each pair and chooses which it was. `says` counts from 0. */
+  /** Telling sounds apart. The learner may hear both words of a pair, then hears one and chooses which it was. `says` counts from 0. */
   | { type: 'sounds'; instruction: string; pairs: { options: [string, string]; says: number }[] }
   /** Saying words, or whole sentences. The learner sees and hears each one, says it, and is told whether it was clear. A sentence has no gloss. */
   | { type: 'say'; instruction: string; words: { word: string; gloss?: string }[] }
