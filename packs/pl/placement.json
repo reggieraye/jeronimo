@@ -1,0 +1,540 @@
+{
+  "words": {
+    "A1": [
+      "okno",
+      "wczoraj",
+      "krzesło",
+      "książka",
+      "kupić",
+      "dziewczynka",
+      "śniadanie",
+      "mięso"
+    ],
+    "A2": [
+      "łyżka",
+      "bagaż",
+      "sąsiad",
+      "brudny",
+      "tani",
+      "prezent",
+      "pożyczyć",
+      "rachunek"
+    ],
+    "B1": [
+      "przeprowadzka",
+      "oszczędzać",
+      "rozwój",
+      "dumny",
+      "osiągnąć",
+      "pożegnanie",
+      "przyzwyczajenie",
+      "zaskoczyć"
+    ],
+    "B2": [
+      "wyzwanie",
+      "odrzucić",
+      "wyczerpany",
+      "żałować",
+      "zarzut",
+      "staranny",
+      "pęknięcie",
+      "niedobór"
+    ],
+    "C1": [
+      "podważać",
+      "pobłażliwość",
+      "uszczuplić",
+      "zasadny",
+      "rozterka",
+      "zaniedbanie",
+      "znamienny",
+      "napomknąć"
+    ]
+  },
+  "invented": [
+    "mrzewka",
+    "pokłuszać",
+    "chrąbny",
+    "gnędowaty",
+    "krzemota",
+    "burzelić",
+    "zmorkliwy",
+    "przełuda",
+    "ośliwny",
+    "bęcławić",
+    "łoskliwy",
+    "pierzgota",
+    "trzępolić",
+    "wrzęchowy"
+  ],
+  "passages": {
+    "A1": {
+      "text": [
+        "Cześć, Olu! Jestem dziś u babci w Łodzi i wracam o ósmej wieczorem. W lodówce są zupa i pierogi. Proszę, wyjdź z psem na spacer, bo cały dzień jest sam w domu. Do zobaczenia, Michał"
+      ],
+      "questions": [
+        {
+          "question": "Where is Michał today?",
+          "options": [
+            "At work",
+            "At his grandmother’s",
+            "At the store",
+            "At home"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does he ask Ola to do?",
+          "options": [
+            "Make soup",
+            "Buy pierogi",
+            "Call their grandmother",
+            "Take the dog for a walk"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "W zeszłą sobotę pojechaliśmy z siostrą nad jezioro. Chcieliśmy popływać, ale woda była jeszcze za zimna. Dlatego wypożyczyliśmy rowery i objechaliśmy całe jezioro. Po południu zaczęło padać, więc wróciliśmy wcześniejszym pociągiem. Byłem zmęczony, ale chętnie pojadę tam jeszcze raz."
+      ],
+      "questions": [
+        {
+          "question": "Why did they not swim?",
+          "options": [
+            "The water was too cold.",
+            "It was raining.",
+            "They had no time.",
+            "The lake was closed."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Why did they take an earlier train?",
+          "options": [
+            "They were tired.",
+            "The bicycles had to be returned.",
+            "It began to rain.",
+            "The later train was canceled."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Szanowni Państwo,",
+        "informujemy, że od poniedziałku do środy w naszym budynku będzie remontowana winda. W tym czasie prosimy korzystać ze schodów. Osoby, które mają trudności z chodzeniem, mogą zgłosić się do administracji, a pomożemy im wnieść zakupy. Jeżeli prace się przedłużą, powiadomimy Państwa najpóźniej we wtorek wieczorem. Prosimy też nie zostawiać wózków i rowerów na klatce schodowej, ponieważ robotnicy potrzebują miejsca na narzędzia. Za utrudnienia przepraszamy."
+      ],
+      "questions": [
+        {
+          "question": "What is offered to residents who have trouble walking?",
+          "options": [
+            "A key to another elevator",
+            "A room on the first floor",
+            "A lower rent for the month",
+            "Help with carrying their shopping upstairs"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "Why should strollers and bicycles not be left in the stairwell?",
+          "options": [
+            "They have been stolen there.",
+            "The workers need the room for their tools.",
+            "The stairs are being painted.",
+            "The neighbors have complained."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Maria Skłodowska urodziła się w 1867 roku w Warszawie, gdzie kobiety nie mogły studiować na uniwersytecie. Umówiła się więc ze starszą siostrą Bronisławą, że najpierw sama będzie pracować jako guwernantka i wysyłać jej pieniądze na studia medyczne w Paryżu, a potem siostra pomoże jej. Dopiero w 1891 roku Maria wyjechała do Francji i zaczęła studiować na Sorbonie. Dwanaście lat później otrzymała Nagrodę Nobla w dziedzinie fizyki, a w 1911 roku drugą, w dziedzinie chemii. Jeden z pierwiastków, które odkryła z mężem, nazwała polonem, aby przypomnieć światu o kraju, którego nie było wtedy na mapie."
+      ],
+      "questions": [
+        {
+          "question": "How were Bronisława’s studies in Paris paid for?",
+          "options": [
+            "By a prize",
+            "By their father",
+            "With money that Maria earned as a governess",
+            "By the university"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Why did Maria give polonium its name?",
+          "options": [
+            "To remind the world of her country",
+            "To thank her sister",
+            "Because it was found in Poland",
+            "Because her husband asked her to"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Mówi się, że Polacy narzekają z zamiłowania, i trudno temu zaprzeczyć, skoro na pytanie o samopoczucie odpowiadamy zwykle, że stara bieda. Cudzoziemcy biorą to za pesymizm, podczas gdy jest to raczej forma uprzejmości. Kto bowiem oznajmia, że wiedzie mu się znakomicie, ten wynosi się ponad rozmówcę, a kto ponarzeka, ten zaprasza go do wspólnego stołu. Sam długo uważałem ten zwyczaj za przywarę. Dziś skłaniam się ku poglądowi, że narzekanie mniej nas dzieli, niż łączy, bo o czym mieliby rozmawiać w kolejce ludzie, których nic poza nią nie wiąże?"
+      ],
+      "questions": [
+        {
+          "question": "How does the writer explain the habit of complaining?",
+          "options": [
+            "As a sign of pessimism",
+            "As a form of politeness",
+            "As a result of hard times",
+            "As a way to shorten a conversation"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How has the writer’s opinion changed?",
+          "options": [
+            "It has not changed.",
+            "The writer once enjoyed the habit and is now tired of it.",
+            "The writer now thinks that foreigners are right.",
+            "The writer once thought it a fault and now thinks that it brings people together."
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  },
+  "recordings": {
+    "A1": {
+      "text": [
+        "Dzień dobry. Mieszkam we Wrocławiu z rodzicami i młodszą siostrą. Od poniedziałku do piątku pracuję w księgarni. W soboty chodzę na basen, a w niedziele odpoczywam."
+      ],
+      "questions": [
+        {
+          "question": "Who does the speaker live with?",
+          "options": [
+            "A husband and a daughter",
+            "Two brothers",
+            "Parents and a younger sister",
+            "Nobody"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Where does the speaker work?",
+          "options": [
+            "In a bookstore",
+            "In a library",
+            "At a swimming pool",
+            "In a school"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Cześć, to ja. Jestem jeszcze w autobusie. Odjechał dwadzieścia minut za późno, a teraz stoimy w korku. Będę w domu dopiero o wpół do ósmej. Nie czekaj na mnie z kolacją. Aha, i kup, proszę, chleb, bo w domu nie ma już ani kromki."
+      ],
+      "questions": [
+        {
+          "question": "When will the speaker be home?",
+          "options": [
+            "At half past six",
+            "At seven",
+            "At eight",
+            "At half past seven"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What does the speaker ask for?",
+          "options": [
+            "A ride from the bus stop",
+            "Bread",
+            "A late dinner",
+            "A call back"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Szanowni Państwo, z powodu awarii, do której doszło dziś rano, duży basen będzie zamknięty do końca tygodnia. Mały basen i sauna pozostają otwarte. Osoby, które kupiły bilet na dzisiaj, mogą wykorzystać go w innym terminie albo poprosić o zwrot pieniędzy. Nie trzeba w tym celu dzwonić. Wystarczy pokazać bilet w kasie. Zajęcia dla dzieci odbędą się zgodnie z planem, ale w małym basenie."
+      ],
+      "questions": [
+        {
+          "question": "What is closed until the end of the week?",
+          "options": [
+            "The large pool",
+            "The small pool",
+            "The sauna",
+            "The ticket office"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What will happen to the classes for children?",
+          "options": [
+            "They are canceled.",
+            "They are moved to next week.",
+            "They will be held in the small pool.",
+            "They will cost less."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Od dwudziestu lat prowadzę schronisko w górach, choć moje wykształcenie nie ma z tym nic wspólnego. Wielu gości sądzi, że uciekam tu przed miastem, ale to nie do końca prawda. Pracy jest tu więcej niż w biurze, a zarabia się mniej. W mieście brakowało mi ludzi, którzy mają czas. Tam każdy patrzy na zegarek, a tutaj ktoś, kto przez sześć godzin szedł pod górę, siada przy stole i wreszcie zaczyna rozmawiać."
+      ],
+      "questions": [
+        {
+          "question": "What did the speaker miss in the city?",
+          "options": [
+            "Quiet",
+            "Good pay",
+            "Mountains",
+            "People who have time"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What is said about the work at the mountain hut?",
+          "options": [
+            "There is less of it than in an office.",
+            "There is more of it, and it pays less.",
+            "It is the work the speaker trained for.",
+            "It leaves no time to talk."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Nowy most jest piękny, to trzeba przyznać od razu, i mało kto z obecnych na otwarciu będzie się o to spierał. Nasuwa się jednak pytanie, komu właściwie ma służyć. Tramwaj, który miał po nim jeździć, skreślono z planów, zanim wylano pierwszy beton, a ścieżka rowerowa urywa się po drugiej stronie w szczerym polu. O przeprawie dla wszystkich, którą swego czasu tak szumnie zapowiadano, trudno w tej sytuacji mówić."
+      ],
+      "questions": [
+        {
+          "question": "What does the speaker criticize?",
+          "options": [
+            "The bridge is ugly.",
+            "The bridge was opened too late.",
+            "The bridge is of little use to anyone without a car.",
+            "The bridge cost too much."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What had been promised?",
+          "options": [
+            "A crossing for everyone",
+            "A bridge for streetcars only",
+            "A park on the other side",
+            "A free crossing"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  "dictation": {
+    "A1": "Moja córka czyta książkę w łóżku.",
+    "A2": "W zeszłą środę rodzice kupili żółte krzesła do kuchni.",
+    "B1": "Nie wiem, czy sąsiedzi wrócą przed świętami, czy dopiero w styczniu.",
+    "B2": "Gdyby goście zadzwonili wcześniej, ktoś na pewno wyszedłby po nich na dworzec.",
+    "C1": "Wbrew temu, co twierdzono, żaden z mieszkańców nie został uprzedzony o planowanej rozbiórce."
+  },
+  "translations": {
+    "A1": [
+      {
+        "prompt": "I have a brother.",
+        "answers": [
+          "Mam brata.",
+          "Ja mam brata.",
+          "Mam jednego brata."
+        ]
+      },
+      {
+        "prompt": "The tea is hot.",
+        "answers": [
+          "Herbata jest gorąca.",
+          "Ta herbata jest gorąca."
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "prompt": "Yesterday we went to the movies.",
+        "answers": [
+          "Wczoraj poszliśmy do kina.",
+          "Wczoraj poszłyśmy do kina.",
+          "Poszliśmy wczoraj do kina.",
+          "Poszłyśmy wczoraj do kina.",
+          "Wczoraj byliśmy w kinie.",
+          "Wczoraj byłyśmy w kinie.",
+          "Byliśmy wczoraj w kinie.",
+          "Byłyśmy wczoraj w kinie."
+        ]
+      },
+      {
+        "prompt": "I have to work tomorrow because my colleague is sick.",
+        "answers": [
+          "Muszę jutro pracować, bo mój kolega jest chory.",
+          "Muszę jutro pracować, bo moja koleżanka jest chora.",
+          "Muszę jutro pracować, ponieważ mój kolega jest chory.",
+          "Muszę jutro pracować, ponieważ moja koleżanka jest chora.",
+          "Jutro muszę pracować, bo mój kolega jest chory.",
+          "Jutro muszę pracować, bo moja koleżanka jest chora.",
+          "Jutro muszę pracować, ponieważ mój kolega jest chory.",
+          "Jutro muszę pracować, ponieważ moja koleżanka jest chora."
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "prompt": "The man who lives next door is very friendly.",
+        "answers": [
+          "Mężczyzna, który mieszka obok, jest bardzo miły.",
+          "Mężczyzna, który mieszka obok, jest bardzo sympatyczny.",
+          "Mężczyzna, który mieszka obok, jest bardzo życzliwy.",
+          "Mężczyzna, który mieszka obok, jest bardzo przyjazny.",
+          "Pan, który mieszka obok, jest bardzo miły.",
+          "Pan, który mieszka obok, jest bardzo sympatyczny.",
+          "Pan, który mieszka obok, jest bardzo życzliwy.",
+          "Pan, który mieszka obok, jest bardzo przyjazny.",
+          "Mężczyzna, który mieszka po sąsiedzku, jest bardzo miły.",
+          "Mężczyzna, który mieszka po sąsiedzku, jest bardzo sympatyczny.",
+          "Mężczyzna, który mieszka po sąsiedzku, jest bardzo życzliwy.",
+          "Mężczyzna, który mieszka po sąsiedzku, jest bardzo przyjazny.",
+          "Pan, który mieszka po sąsiedzku, jest bardzo miły.",
+          "Pan, który mieszka po sąsiedzku, jest bardzo sympatyczny.",
+          "Pan, który mieszka po sąsiedzku, jest bardzo życzliwy.",
+          "Pan, który mieszka po sąsiedzku, jest bardzo przyjazny."
+        ]
+      },
+      {
+        "prompt": "When I was a child, I wanted to be a doctor.",
+        "answers": [
+          "Kiedy byłem dzieckiem, chciałem zostać lekarzem.",
+          "Kiedy byłem dzieckiem, chciałem być lekarzem.",
+          "Kiedy byłam dzieckiem, chciałam zostać lekarką.",
+          "Kiedy byłam dzieckiem, chciałam być lekarką.",
+          "Kiedy byłam dzieckiem, chciałam zostać lekarzem.",
+          "Kiedy byłam dzieckiem, chciałam być lekarzem.",
+          "Gdy byłem dzieckiem, chciałem zostać lekarzem.",
+          "Gdy byłem dzieckiem, chciałem być lekarzem.",
+          "Gdy byłam dzieckiem, chciałam zostać lekarką.",
+          "Gdy byłam dzieckiem, chciałam być lekarką.",
+          "Gdy byłam dzieckiem, chciałam zostać lekarzem.",
+          "Gdy byłam dzieckiem, chciałam być lekarzem.",
+          "Jako dziecko chciałem zostać lekarzem.",
+          "Jako dziecko chciałem być lekarzem.",
+          "Jako dziecko chciałam zostać lekarką.",
+          "Jako dziecko chciałam być lekarką.",
+          "Jako dziecko chciałam zostać lekarzem.",
+          "Jako dziecko chciałam być lekarzem."
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "prompt": "If I had known that, I would have stayed at home.",
+        "answers": [
+          "Gdybym to wiedział, zostałbym w domu.",
+          "Gdybym o tym wiedział, zostałbym w domu.",
+          "Gdybym wiedział o tym, zostałbym w domu.",
+          "Gdybym to wiedziała, zostałabym w domu.",
+          "Gdybym o tym wiedziała, zostałabym w domu.",
+          "Gdybym wiedziała o tym, zostałabym w domu."
+        ]
+      },
+      {
+        "prompt": "The bridge is being repaired and will not open again until May.",
+        "answers": [
+          "Most jest remontowany i zostanie ponownie otwarty dopiero w maju.",
+          "Most jest naprawiany i zostanie ponownie otwarty dopiero w maju.",
+          "Most jest w remoncie i zostanie ponownie otwarty dopiero w maju.",
+          "Most jest remontowany i zostanie znowu otwarty dopiero w maju.",
+          "Most jest naprawiany i zostanie znowu otwarty dopiero w maju.",
+          "Most jest remontowany i będzie znowu otwarty dopiero w maju."
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "prompt": "He claims to have known nothing about it.",
+        "answers": [
+          "Twierdzi, że nic o tym nie wiedział.",
+          "On twierdzi, że nic o tym nie wiedział.",
+          "Twierdzi, że o niczym nie wiedział.",
+          "On twierdzi, że o niczym nie wiedział.",
+          "Twierdzi, że o tym nic nie wiedział.",
+          "Utrzymuje, że nic o tym nie wiedział.",
+          "Utrzymuje, że o niczym nie wiedział."
+        ]
+      },
+      {
+        "prompt": "The sooner we decide, the less it will cost us.",
+        "answers": [
+          "Im szybciej się zdecydujemy, tym mniej będzie nas to kosztować.",
+          "Im szybciej się zdecydujemy, tym mniej będzie nas to kosztowało.",
+          "Im szybciej się zdecydujemy, tym mniej nas to będzie kosztować.",
+          "Im szybciej się zdecydujemy, tym mniej nas to będzie kosztowało.",
+          "Im szybciej podejmiemy decyzję, tym mniej będzie nas to kosztować.",
+          "Im szybciej podejmiemy decyzję, tym mniej będzie nas to kosztowało.",
+          "Im szybciej podejmiemy decyzję, tym mniej nas to będzie kosztować.",
+          "Im szybciej podejmiemy decyzję, tym mniej nas to będzie kosztowało.",
+          "Im wcześniej się zdecydujemy, tym mniej będzie nas to kosztować.",
+          "Im wcześniej się zdecydujemy, tym mniej będzie nas to kosztowało.",
+          "Im wcześniej się zdecydujemy, tym mniej nas to będzie kosztować.",
+          "Im wcześniej się zdecydujemy, tym mniej nas to będzie kosztowało.",
+          "Im wcześniej podejmiemy decyzję, tym mniej będzie nas to kosztować.",
+          "Im wcześniej podejmiemy decyzję, tym mniej będzie nas to kosztowało.",
+          "Im wcześniej podejmiemy decyzję, tym mniej nas to będzie kosztować.",
+          "Im wcześniej podejmiemy decyzję, tym mniej nas to będzie kosztowało.",
+          "Im prędzej się zdecydujemy, tym mniej będzie nas to kosztować.",
+          "Im prędzej się zdecydujemy, tym mniej będzie nas to kosztowało.",
+          "Im prędzej się zdecydujemy, tym mniej nas to będzie kosztować.",
+          "Im prędzej się zdecydujemy, tym mniej nas to będzie kosztowało.",
+          "Im prędzej podejmiemy decyzję, tym mniej będzie nas to kosztować.",
+          "Im prędzej podejmiemy decyzję, tym mniej będzie nas to kosztowało.",
+          "Im prędzej podejmiemy decyzję, tym mniej nas to będzie kosztować.",
+          "Im prędzej podejmiemy decyzję, tym mniej nas to będzie kosztowało."
+        ]
+      }
+    ]
+  },
+  "message": "Write four or five sentences to a friend who lives in Poland. Say that you would like to visit in the summer, ask what you should bring, and describe something you remember from the last time you saw each other.",
+  "repeats": {
+    "A1": [
+      "Dzisiaj jest bardzo zimno.",
+      "Mój brat mieszka w Warszawie."
+    ],
+    "A2": [
+      "W niedzielę babcia upiekła szarlotkę.",
+      "Nie przyjdę, bo muszę dziś pracować."
+    ],
+    "B1": [
+      "Kiedy pociąg przyjechał, na peronie nikogo już nie było.",
+      "Mówi, że w przyszłym roku przeprowadzi się do Gdańska."
+    ],
+    "B2": [
+      "Gdyby autobus się nie spóźnił, nikt by nie narzekał.",
+      "List został wysłany pod niewłaściwy adres."
+    ],
+    "C1": [
+      "Uparł się, że sam wyremontuje cały dom.",
+      "Im dłużej się czeka, tym trudniej podjąć decyzję."
+    ]
+  },
+  "conversation": {
+    "persona": "Zofia",
+    "scenario": "Talk with Zofia about your life, and about something that has happened to you recently. Say as much as you can.",
+    "brief": "You and the learner have just met at a friend's house. You are curious about them: where they live, what they do, what they did last weekend, and, if their Polish allows it, what they hope to do, what they would change about the place where they live, and why."
+  }
+}

@@ -7,6 +7,32 @@
     "gender": "female",
     "ids": {
       "azure": "pl-PL-ZofiaNeural"
+    },
+    "figure": {
+      "art": "figure-modrzejewska",
+      "eyes": [
+        {
+          "x": 34.4,
+          "y": 52.2,
+          "rx": 4.2,
+          "ry": 1.9,
+          "tilt": 9
+        },
+        {
+          "x": 53.3,
+          "y": 55.2,
+          "rx": 4.2,
+          "ry": 1.9,
+          "tilt": 9
+        }
+      ],
+      "mouth": {
+        "x": 42.8,
+        "y": 73.3,
+        "rx": 6.0,
+        "ry": 1.8,
+        "tilt": 8
+      }
     }
   },
   {
@@ -17,6 +43,32 @@
     "gender": "male",
     "ids": {
       "azure": "pl-PL-MarekNeural"
+    },
+    "figure": {
+      "art": "figure-korzeniowski",
+      "eyes": [
+        {
+          "x": 46.7,
+          "y": 33.3,
+          "rx": 3.8,
+          "ry": 1.8,
+          "tilt": 2
+        },
+        {
+          "x": 65.0,
+          "y": 33.9,
+          "rx": 3.8,
+          "ry": 1.8,
+          "tilt": 2
+        }
+      ],
+      "mouth": {
+        "x": 57.6,
+        "y": 49.8,
+        "rx": 5.0,
+        "ry": 1.6,
+        "tilt": 2
+      }
     }
   },
   {
@@ -27,6 +79,29 @@
     "gender": "female",
     "ids": {
       "azure": "pl-PL-AgnieszkaNeural"
+    },
+    "figure": {
+      "art": "figure-grocholska",
+      "eyes": [
+        {
+          "x": 39.1,
+          "y": 44.4,
+          "rx": 4.2,
+          "ry": 2.0
+        },
+        {
+          "x": 60.6,
+          "y": 44.7,
+          "rx": 4.2,
+          "ry": 2.0
+        }
+      ],
+      "mouth": {
+        "x": 49.7,
+        "y": 64.4,
+        "rx": 6.2,
+        "ry": 1.7
+      }
     }
   },
   {
@@ -35,6 +110,32 @@
     "accent": "Poland",
     "locale": "pl-PL",
     "gender": "male",
-    "ids": {}
+    "ids": {},
+    "figure": {
+      "art": "figure-lipinski",
+      "eyes": [
+        {
+          "x": 36.7,
+          "y": 39.4,
+          "rx": 4.4,
+          "ry": 2.1,
+          "tilt": -4
+        },
+        {
+          "x": 57.2,
+          "y": 37.8,
+          "rx": 4.4,
+          "ry": 2.1,
+          "tilt": -4
+        }
+      ],
+      "mouth": {
+        "x": 48.9,
+        "y": 60.6,
+        "rx": 6.2,
+        "ry": 1.8,
+        "tilt": -2
+      }
+    }
   }
 ]
