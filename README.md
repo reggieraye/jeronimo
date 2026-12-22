@@ -16,7 +16,7 @@ Once you install the app, you begin by taking a 15-minute placement exam, or sim
 
 The overall goal is to offer a standard, rigorous, up-to-date curriculum that is shorn of fluff, shortening the learning curve as much as possible without short-changing learning. All language modalities (reading, writing, speaking, and listening) are well-represented in the curriculum. Real-time conversations are invigorating. Feedback is near-instant. Frequent assessments and precisely calibrated [repetition](https://en.wikipedia.org/wiki/Spaced_repetition) ensure long-term content retention.
 
-In short, the journey to fluency is never easy, but you’d be hard-pressed to find a more efficient path than the one offered here.
+In short, the journey to fluency is never easy, but you’d be hard-pressed to find a more efficient path than the one offered here. 
 
 ## Data Privacy
 
@@ -27,9 +27,6 @@ In sum, all of your data lives on your computer and cannot be accessed by anyone
 ## Cost
 
 This app is provided as a free service. However, to access the speech and listening tools after January 31, 2027, you will need your own keys to the outside services (e.g. Microsoft’s speech-to-text tool). But even a Jeronimo power user would struggle to rack up more than $20 per month in charges.
-
-Happy learning,
-Reggie
 
 ## Install
 
