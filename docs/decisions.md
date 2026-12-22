@@ -4,6 +4,11 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Reggie approved Spanish A1, Unit 1, the object pronouns section as rewritten for A2, and four plates: Goya, Meléndez, Sorolla, and the new photograph of Sor Juana.
+- Spanish A1, Unit 1, is written as a draft: three sections on sounds and a review test. It was proofread and then walked through by a fresh reader before Reggie saw it. `docs/outlines/spanish-a1-unit-1.md`.
+- The plate of Sor Juana now uses a clean photograph in the public domain, and awaits approval.
+- "About Jeronimo" in the app's menu shows Reggie's page about the app, without the download button. `docs/brief.md`, "Screens".
+- Reggie approved German A1, Units 3 to 5, and Spanish B2, Unit 2. Phase 8 begins with Spanish A1, Unit 1, written one unit at a time.
 - Vulgar words are taught from B1, sparingly, in scenes where a real speaker would use them, and in a table that says how strong each is. The strongest are left out. `docs/course.md`, "Editorial vision", "Limits".
 - The Spanish section on object pronouns moves from C1 to A2, Unit 1. Its readings were written for C1, so it is a draft again until they are rewritten for A2. `packs/es/pack.json`.
 - A rule that says "usually" names its common exception, where an exercise depends on it. `docs/course.md`, "Writing a section".

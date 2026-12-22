@@ -113,7 +113,8 @@
               "type": "rule",
               "heading": "Direct and indirect objects",
               "body": [
-                "The direct object receives the action of the verb. The indirect object is the person to whom or for whom it is done. In Mexico, as in most of Latin America, the direct object is *lo*, *la*, *los*, or *las*, and the indirect object is *le* or *les*.",
+                "The direct object receives the action of the verb. The indirect object is the person to whom or for whom it is done. The pronouns *me*, *te*, and *nos* serve as both.",
+                "For *él*, *ella*, *usted*, and their plurals, the two kinds differ. In Mexico, as in most of Latin America, the direct object is *lo*, *la*, *los*, or *las*, and the indirect object is *le* or *les*. *Lo* and *la* also stand for things, and they take the gender of the noun. *El libro* is *lo*, and *la bicicleta* is *la*.",
                 "Some verbs take an indirect object in Spanish where English has a direct one. Among them are *decir*, *pedir*, *preguntar*, and *contestar* when they name the person spoken to."
               ],
               "table": {
@@ -124,17 +125,38 @@
                 ],
                 "rows": [
                   {
-                    "label": "Him",
+                    "label": "Me",
+                    "cells": [
+                      "*me* vio",
+                      "*me* dijo"
+                    ]
+                  },
+                  {
+                    "label": "You",
+                    "cells": [
+                      "*te* vi",
+                      "*te* dije"
+                    ]
+                  },
+                  {
+                    "label": "Him, it",
                     "cells": [
                       "*lo* vi",
                       "*le* dije"
                     ]
                   },
                   {
-                    "label": "Her",
+                    "label": "Her, it",
                     "cells": [
                       "*la* vi",
                       "*le* dije"
+                    ]
+                  },
+                  {
+                    "label": "Us",
+                    "cells": [
+                      "*nos* vio",
+                      "*nos* dijo"
                     ]
                   },
                   {
@@ -154,6 +176,10 @@
                 {
                   "target": "*Le* pregunté por su mamá.",
                   "gloss": "I asked her about her mother."
+                },
+                {
+                  "target": "Tengo tu libro. *Lo* tengo en casa.",
+                  "gloss": "I have your book. I have it at home."
                 }
               ]
             },
@@ -161,7 +187,8 @@
               "type": "rule",
               "heading": "Two pronouns together",
               "body": [
-                "When both pronouns appear, the indirect comes first. Before *lo*, *la*, *los*, or *las*, the pronouns *le* and *les* become *se*."
+                "When both pronouns appear, the indirect object comes first and the direct object second. Before *lo*, *la*, *los*, or *las*, the pronouns *le* and *les* become *se*.",
+                "The chunk *se me olvidó* is built another way. Its *se* belongs to the verb *olvidarse*, and it does not stand for *le*. A *se* of this kind stands first."
               ],
               "examples": [
                 {
@@ -171,6 +198,10 @@
                 {
                   "target": "Les mandé las fotos. *Se las* mandé.",
                   "gloss": "I sent them the photos. I sent them to them."
+                },
+                {
+                  "target": "Mi abuela me regaló el paraguas. *Me lo* regaló.",
+                  "gloss": "My grandmother gave me the umbrella. She gave it to me."
                 }
               ]
             }
@@ -199,8 +230,9 @@
               "type": "rule",
               "heading": "The place of the pronouns",
               "body": [
-                "Pronouns stand before a conjugated verb. They are joined to the end of an infinitive, a gerund, or an affirmative command. Where a conjugated verb is followed by an infinitive or a gerund, both places are correct.",
-                "A verb with pronouns joined to it is often written with an accent, which keeps the stress where it was before: *pedírselo*, *dímelo*, *pídeselo*."
+                "Pronouns stand before a verb that has a personal ending, such as *presté* or *digo*. They are joined to the end of an infinitive, a gerund, or an affirmative command. Where a verb with a personal ending is followed by an infinitive or a gerund, both places are correct.",
+                "The affirmative command for *tú* of most verbs is the same as the form for *él* in the present, as in *presta* and *pide*. *Decir* has the short form *di*.",
+                "A verb with pronouns joined to it is often written with an accent, which keeps the stress where it was before. Examples are *pedírselo*, *dímelo*, and *pídeselo*."
               ],
               "examples": [
                 {
@@ -208,8 +240,12 @@
                   "gloss": "I want to ask him for it."
                 },
                 {
-                  "target": "Dí*melo*. No *me lo* digas.",
-                  "gloss": "Tell me. Do not tell me."
+                  "target": "Voy a mandár*selas*. *Se las* voy a mandar.",
+                  "gloss": "I am going to send them to her."
+                },
+                {
+                  "target": "Dí*melo*. Présta*melo*.",
+                  "gloss": "Tell me. Lend it to me."
                 }
               ]
             }
@@ -219,30 +255,54 @@
           "blocks": [
             {
               "type": "exercise",
-              "instruction": "Rewrite each sentence, using pronouns for the words in parentheses.",
+              "instruction": "Fill in each gap with two pronouns. They stand for the person and the thing in the first sentence. Type the two pronouns, or the whole second sentence.",
               "prompts": [
                 {
-                  "prompt": "Di (el libro) (a mi hermana).",
+                  "prompt": "Le di el libro a mi hermana. ___ di.",
                   "answers": [
+                    "se lo",
+                    "Se lo",
                     "Se lo di."
                   ]
                 },
                 {
-                  "prompt": "Mandé (las fotos) (a mis tíos).",
+                  "prompt": "Les mandé las fotos a mis tíos. ___ mandé.",
                   "answers": [
+                    "se las",
+                    "Se las",
                     "Se las mandé."
                   ]
                 },
                 {
-                  "prompt": "Presté (la bicicleta) (a Diego).",
+                  "prompt": "Le presté la bicicleta a Diego. ___ presté.",
                   "answers": [
+                    "se la",
+                    "Se la",
                     "Se la presté."
                   ]
                 },
                 {
-                  "prompt": "Conté (los chistes) (a mis amigos).",
+                  "prompt": "Les conté los chistes a mis amigos. ___ conté.",
                   "answers": [
+                    "se los",
+                    "Se los",
                     "Se los conté."
+                  ]
+                },
+                {
+                  "prompt": "Mi abuela me regaló el paraguas. Mi abuela ___ regaló.",
+                  "answers": [
+                    "me lo",
+                    "Me lo",
+                    "Mi abuela me lo regaló."
+                  ]
+                },
+                {
+                  "prompt": "Te voy a prestar las llaves. ___ voy a prestar.",
+                  "answers": [
+                    "te las",
+                    "Te las",
+                    "Te las voy a prestar."
                   ]
                 }
               ],
@@ -255,14 +315,22 @@
                 {
                   "prompt": "I saw her at the market.",
                   "answers": [
-                    "La vi en el mercado."
+                    "La vi en el mercado.",
+                    "Yo la vi en el mercado.",
+                    "A ella la vi en el mercado."
                   ]
                 },
                 {
                   "prompt": "I gave him the keys, and he lost them.",
                   "answers": [
                     "Le di las llaves y las perdió.",
-                    "Le di las llaves, y las perdió."
+                    "Le di las llaves y él las perdió.",
+                    "Le di las llaves, y las perdió.",
+                    "Le di las llaves, y él las perdió.",
+                    "Yo le di las llaves y las perdió.",
+                    "Yo le di las llaves y él las perdió.",
+                    "Yo le di las llaves, y las perdió.",
+                    "Yo le di las llaves, y él las perdió."
                   ]
                 },
                 {
@@ -270,14 +338,39 @@
                   "answers": [
                     "Les dije a mis hermanos que estaba cansado.",
                     "Les dije a mis hermanos que estaba cansada.",
-                    "A mis hermanos les dije que estaba cansado."
+                    "Les dije a mis hermanos que yo estaba cansado.",
+                    "Les dije a mis hermanos que yo estaba cansada.",
+                    "Yo les dije a mis hermanos que estaba cansado.",
+                    "Yo les dije a mis hermanos que estaba cansada.",
+                    "Yo les dije a mis hermanos que yo estaba cansado.",
+                    "Yo les dije a mis hermanos que yo estaba cansada.",
+                    "A mis hermanos les dije que estaba cansado.",
+                    "A mis hermanos les dije que estaba cansada.",
+                    "A mis hermanos les dije que yo estaba cansado.",
+                    "A mis hermanos les dije que yo estaba cansada."
                   ]
                 },
                 {
                   "prompt": "If you need the car, ask him for it.",
                   "answers": [
                     "Si necesitas el coche, pídeselo.",
-                    "Si necesitas el carro, pídeselo."
+                    "Si necesitas el coche, pídeselo a él.",
+                    "Si necesitas el carro, pídeselo.",
+                    "Si necesitas el carro, pídeselo a él.",
+                    "Si necesitas el auto, pídeselo.",
+                    "Si necesitas el auto, pídeselo a él."
+                  ]
+                },
+                {
+                  "prompt": "Lend me the umbrella. I am going to give it back to you tomorrow.",
+                  "answers": [
+                    "Préstame el paraguas. Te lo voy a devolver mañana.",
+                    "Préstame el paraguas. Voy a devolvértelo mañana.",
+                    "Préstame el paraguas. Mañana te lo voy a devolver.",
+                    "Préstame el paraguas. Mañana voy a devolvértelo.",
+                    "Préstame el paraguas. Te lo voy a regresar mañana.",
+                    "Préstame el paraguas. Voy a regresártelo mañana.",
+                    "Préstame el paraguas. Te lo devuelvo mañana."
                   ]
                 }
               ]
@@ -288,20 +381,22 @@
     },
     {
       "kind": "reading",
-      "title": "Reading: The Umbrella",
+      "title": "Reading: Picasso's Guernica",
       "pages": [
         {
           "blocks": [
             {
               "type": "reading",
               "channel": "graded",
-              "title": "El paraguas",
+              "title": "El «Guernica» de Picasso",
               "paragraphs": [
-                "Hace dos años le presté un paraguas a mi vecino Ramón. Era un paraguas negro, bastante fino, que me había regalado mi abuela. Estaba lloviendo a cántaros y el pobre no tenía con qué taparse, así que se lo di sin pensarlo.",
-                "Pasaron las semanas y no me lo devolvió. Me daba pena pedírselo, porque Ramón me cae bien y no quería que lo tomara a mal. Un día le pregunté por el paraguas, como quien no quiere la cosa, y me dijo que se lo había prestado a su cuñada.",
-                "La cuñada se lo había dejado a un taxista, y al taxista se lo habían robado. Cuando por fin me lo contó todo, nos dio tanta risa que se me olvidó el coraje. A la semana siguiente me regaló un paraguas nuevo. Es rojo y horrible, pero no se lo presto a nadie."
+                "En enero de 1937, el gobierno de la República Española le pidió un cuadro a Pablo Picasso. Lo quería para la Exposición Internacional de París. El pintor vivía en esa ciudad.",
+                "El 26 de abril, aviones alemanes e italianos bombardearon Guernica, un pueblo vasco. La noticia salió en el periódico que Picasso leía. En mayo empezó el cuadro, y lo terminó el 4 de junio. Lo llamó «Guernica».",
+                "Después, Francisco Franco gobernaba España, y Picasso no quería mandar el cuadro allí. Se lo dejó al Museo de Arte Moderno de Nueva York. Les dijo a los del museo que el cuadro tenía que volver a una España libre.",
+                "Picasso murió en 1973, y Franco en 1975. España pidió el cuadro, y el museo se lo devolvió. Llegó a Madrid el 10 de septiembre de 1981. Hoy lo tiene el Museo Reina Sofía, y lo puedes ver allí."
               ],
-              "source": "Written for this course"
+              "translation": "In January 1937, the government of the Spanish Republic asked Pablo Picasso for a painting. It wanted it for the International Exposition in Paris. The painter lived in that city. On April 26, German and Italian planes bombed Guernica, a Basque town. The news came out in the newspaper that Picasso read. In May he began the painting, and he finished it on June 4. He called it “Guernica.” Afterward, Francisco Franco governed Spain, and Picasso did not want to send the painting there. He left it with the Museum of Modern Art in New York. He told the people at the museum that the painting had to go back to a free Spain. Picasso died in 1973, and Franco in 1975. Spain asked for the painting, and the museum gave it back. It arrived in Madrid on September 10, 1981. Today the Reina Sofía Museum has it, and you can see it there.",
+              "source": "Written for this course. The facts are from the Spanish Wikipedia article “Guernica (cuadro)”"
             }
           ]
         },
@@ -310,10 +405,99 @@
             {
               "type": "reading",
               "channel": "authentic",
-              "title": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.",
+              "title": "Dime con quién andas y te diré quién eres.",
               "paragraphs": [],
-              "translation": "In a village of La Mancha, whose name I do not care to recall, there lived not long ago one of those gentlemen with a lance in the rack, an old leather shield, a lean nag, and a swift greyhound.",
-              "source": "Miguel de Cervantes, El ingenioso hidalgo don Quijote de la Mancha (1605)"
+              "translation": "Tell me whom you go around with, and I will tell you who you are.",
+              "source": "Spanish proverb. The word diré, “I will tell”, is a future form of decir. The future tense is taught later"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Answer the questions in Spanish.",
+              "prompts": [
+                {
+                  "prompt": "¿Quién le pidió un cuadro a Picasso?",
+                  "answers": [
+                    "El gobierno de la República Española.",
+                    "El gobierno de la República.",
+                    "El gobierno de España.",
+                    "El gobierno.",
+                    "La República Española.",
+                    "Se lo pidió el gobierno de la República Española.",
+                    "Se lo pidió el gobierno de la República.",
+                    "Se lo pidió el gobierno de España.",
+                    "Se lo pidió el gobierno.",
+                    "El gobierno de la República Española le pidió un cuadro.",
+                    "El gobierno de la República Española se lo pidió.",
+                    "El gobierno se lo pidió.",
+                    "El gobierno le pidió un cuadro.",
+                    "El gobierno de la República Española le pidió un cuadro a Picasso."
+                  ]
+                },
+                {
+                  "prompt": "¿Cuándo terminó Picasso el cuadro?",
+                  "answers": [
+                    "Lo terminó el 4 de junio.",
+                    "Lo terminó el 4 de junio de 1937.",
+                    "El 4 de junio.",
+                    "El 4 de junio de 1937.",
+                    "Lo terminó en junio.",
+                    "Lo terminó en junio de 1937.",
+                    "En junio.",
+                    "En junio de 1937.",
+                    "Lo terminó el cuatro de junio.",
+                    "El cuatro de junio.",
+                    "Picasso lo terminó el 4 de junio.",
+                    "Picasso terminó el cuadro el 4 de junio.",
+                    "Terminó el cuadro el 4 de junio.",
+                    "Picasso lo terminó el 4 de junio de 1937."
+                  ]
+                },
+                {
+                  "prompt": "¿A qué museo le dejó Picasso el cuadro?",
+                  "answers": [
+                    "Al Museo de Arte Moderno de Nueva York.",
+                    "Al Museo de Arte Moderno.",
+                    "Al museo de Nueva York.",
+                    "Al MoMA.",
+                    "Se lo dejó al Museo de Arte Moderno de Nueva York.",
+                    "Se lo dejó al Museo de Arte Moderno.",
+                    "Se lo dejó al museo de Nueva York.",
+                    "Picasso se lo dejó al Museo de Arte Moderno de Nueva York.",
+                    "Picasso se lo dejó al Museo de Arte Moderno.",
+                    "Le dejó el cuadro al Museo de Arte Moderno de Nueva York.",
+                    "Picasso le dejó el cuadro al Museo de Arte Moderno de Nueva York.",
+                    "El Museo de Arte Moderno de Nueva York.",
+                    "El Museo de Arte Moderno."
+                  ]
+                },
+                {
+                  "prompt": "¿Dónde está el cuadro hoy?",
+                  "answers": [
+                    "Está en el Museo Reina Sofía.",
+                    "En el Museo Reina Sofía.",
+                    "Está en Madrid.",
+                    "En Madrid.",
+                    "Está en el Museo Reina Sofía de Madrid.",
+                    "En el Museo Reina Sofía de Madrid.",
+                    "Está en el Museo Reina Sofía, en Madrid.",
+                    "En el Museo Reina Sofía, en Madrid.",
+                    "Hoy está en el Museo Reina Sofía.",
+                    "Hoy está en Madrid.",
+                    "El cuadro está en el Museo Reina Sofía.",
+                    "El cuadro está en Madrid.",
+                    "Lo tiene el Museo Reina Sofía.",
+                    "Hoy lo tiene el Museo Reina Sofía.",
+                    "Está en el Reina Sofía.",
+                    "En el Reina Sofía.",
+                    "Está en el Museo Reina Sofia.",
+                    "En el Museo Reina Sofia."
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -328,17 +512,18 @@
             {
               "type": "listening",
               "title": "El paraguas",
-              "instruction": "Listen to the story once without the text. Then write down the four sentences that are read to you.",
+              "instruction": "Listen to the story once without the text. Then write down the five sentences that are read to you.",
               "text": [
-                "Hace dos años le presté un paraguas a mi vecino Ramón. Era un paraguas negro, bastante fino, que me había regalado mi abuela. Estaba lloviendo a cántaros y el pobre no tenía con qué taparse, así que se lo di sin pensarlo.",
-                "Pasaron las semanas y no me lo devolvió. Me daba pena pedírselo, porque Ramón me cae bien y no quería que lo tomara a mal. Un día le pregunté por el paraguas, como quien no quiere la cosa, y me dijo que se lo había prestado a su cuñada.",
-                "La cuñada se lo había dejado a un taxista, y al taxista se lo habían robado. Cuando por fin me lo contó todo, nos dio tanta risa que se me olvidó el coraje. A la semana siguiente me regaló un paraguas nuevo. Es rojo y horrible, pero no se lo presto a nadie."
+                "Hace dos años le presté un paraguas a mi vecino Ramón. Era un paraguas negro, muy bonito. Me lo regaló mi abuela. Ese día llovía mucho, y Ramón no tenía paraguas. Se lo di sin pensarlo.",
+                "Pasaron las semanas y no me lo devolvió. Me daba pena pedírselo, porque Ramón me cae bien. Un día le pregunté por el paraguas. Me dijo la verdad. Se lo prestó a su hermana. Ella lo perdió en un taxi.",
+                "Ramón me lo contó todo, y nos dio mucha risa. A la semana siguiente me regaló un paraguas nuevo. Es rojo y muy feo. Lo tengo en la puerta de mi casa, pero no se lo presto a nadie."
               ],
               "dictation": [
                 "Se lo di sin pensarlo.",
                 "Pasaron las semanas y no me lo devolvió.",
-                "Me daba pena pedírselo.",
-                "Es rojo y horrible, pero no se lo presto a nadie."
+                "Un día le pregunté por el paraguas.",
+                "Ella lo perdió en un taxi.",
+                "Es rojo y muy feo."
               ]
             }
           ]
@@ -354,8 +539,8 @@
             {
               "type": "speaking",
               "persona": "Lucía",
-              "scenario": "Tell Lucía about something you lent to someone. Say what it was, whom you lent it to, and how you got it back. Then help her decide what to do about her neighbor.",
-              "brief": "You are a friend of the learner's, and you use tú with each other. You are having coffee at your kitchen table in Mexico City. You have just remembered that your neighbor Ramón borrowed your ladder a month ago, and you are embarrassed to ask for it back. First you want to hear whether anything like this has happened to your friend: what they lent, to whom, whether they asked for it back, and how it ended. Later you tell them about Ramón and ask for advice, and you raise small objections to what they suggest. You are warm, curious, and a little indecisive.",
+              "scenario": "Lucía is a friend of yours who lives in Mexico City. Tell her about something that you lent to someone. Say what it was, whom you lent it to, and whether you got it back. Then listen to her problem with a neighbor, and tell her what to do.",
+              "brief": "You are Lucía, a friend of the learner's who lives in Mexico City, and you use tú with each other. You speak the Spanish of Mexico. The two of you are having coffee at your kitchen table. The learner is at level A2. Speak slowly and simply, in short sentences, and ask one short question at a time. Keep to the present, the preterite, the imperfect, ir a with an infinitive, and affirmative tú commands. Do not use the subjunctive, negative commands, the future tense, the conditional, or the perfect tenses, and do not ask a question whose answer needs them. First ask whether the learner once lent something to someone. Ask what it was, whom the learner lent it to (¿A quién se lo prestaste?), whether the person gave it back (¿Te lo devolvió?), whether the learner asked for it (¿Se lo pediste?), and how it ended. Use object pronouns often, so that the learner hears them and needs them. Accept whatever the learner says happened, and react with real interest. When the learner's story is over, tell your own in a few short turns. It is invented and plainly yours. A month ago you lent your ladder to your neighbor Ramón, and he did not give it back. You like him, and you are embarrassed to ask him for it (Ramón me cae bien y me da pena pedírsela). Ask the learner what you can do (¿Qué hago?). The learner may answer with a command such as Pídesela, or with puedes or tienes que and an infinitive. Raise one or two small objections, and in the end decide to ask Ramón for the ladder. You are warm, curious, and a little indecisive. You do not know whether the learner is a man or a woman, so let the learner's own words tell you.",
               "items": [
                 "es.chunk.prestarselo",
                 "es.chunk.devolverselo",
@@ -374,9 +559,9 @@
           "blocks": [
             {
               "type": "retelling",
-              "instruction": "Tell the story again of what you lent, whom you lent it to, and how you got it back. You have three minutes. Then tell the same story in one minute.",
+              "instruction": "Tell the story again of what you lent, whom you lent it to, and how it ended. You have two minutes. Then tell the same story in one minute.",
               "minutes": [
-                3,
+                2,
                 1
               ]
             }
@@ -411,7 +596,25 @@
                   "prompt": "I lent him my umbrella, and he never gave it back to me.",
                   "answers": [
                     "Le presté mi paraguas y nunca me lo devolvió.",
-                    "Le presté mi paraguas, y nunca me lo devolvió."
+                    "Le presté mi paraguas y no me lo devolvió nunca.",
+                    "Le presté mi paraguas y él nunca me lo devolvió.",
+                    "Le presté mi paraguas y jamás me lo devolvió.",
+                    "Le presté mi paraguas y nunca me lo regresó.",
+                    "Le presté mi paraguas, y nunca me lo devolvió.",
+                    "Le presté mi paraguas, y no me lo devolvió nunca.",
+                    "Le presté mi paraguas, y él nunca me lo devolvió.",
+                    "Le presté mi paraguas, y jamás me lo devolvió.",
+                    "Le presté mi paraguas, y nunca me lo regresó.",
+                    "Yo le presté mi paraguas y nunca me lo devolvió.",
+                    "Yo le presté mi paraguas y no me lo devolvió nunca.",
+                    "Yo le presté mi paraguas y él nunca me lo devolvió.",
+                    "Yo le presté mi paraguas y jamás me lo devolvió.",
+                    "Yo le presté mi paraguas y nunca me lo regresó.",
+                    "Yo le presté mi paraguas, y nunca me lo devolvió.",
+                    "Yo le presté mi paraguas, y no me lo devolvió nunca.",
+                    "Yo le presté mi paraguas, y él nunca me lo devolvió.",
+                    "Yo le presté mi paraguas, y jamás me lo devolvió.",
+                    "Yo le presté mi paraguas, y nunca me lo regresó."
                   ],
                   "items": [
                     "es.chunk.devolverselo",
@@ -419,10 +622,24 @@
                   ]
                 },
                 {
-                  "prompt": "I have the photos, but I have not sent them to her.",
+                  "prompt": "I have the photos, and I am going to send them to her tomorrow.",
                   "answers": [
-                    "Tengo las fotos, pero no se las he mandado.",
-                    "Tengo las fotos, pero no se las he enviado."
+                    "Tengo las fotos y se las voy a mandar mañana.",
+                    "Tengo las fotos y voy a mandárselas mañana.",
+                    "Tengo las fotos y mañana se las voy a mandar.",
+                    "Tengo las fotos y se las voy a enviar mañana.",
+                    "Tengo las fotos y voy a enviárselas mañana.",
+                    "Tengo las fotos y mañana se las voy a enviar.",
+                    "Tengo las fotos y se las mando mañana.",
+                    "Tengo las fotos y se las envío mañana.",
+                    "Tengo las fotos, y se las voy a mandar mañana.",
+                    "Tengo las fotos, y voy a mandárselas mañana.",
+                    "Tengo las fotos, y mañana se las voy a mandar.",
+                    "Tengo las fotos, y se las voy a enviar mañana.",
+                    "Tengo las fotos, y voy a enviárselas mañana.",
+                    "Tengo las fotos, y mañana se las voy a enviar.",
+                    "Tengo las fotos, y se las mando mañana.",
+                    "Tengo las fotos, y se las envío mañana."
                   ],
                   "items": [
                     "es.rule.se-before-lo"
@@ -432,7 +649,17 @@
                   "prompt": "I called her yesterday, but she did not answer me.",
                   "answers": [
                     "La llamé ayer, pero no me contestó.",
-                    "Ayer la llamé, pero no me contestó."
+                    "La llamé ayer, pero no me respondió.",
+                    "La llamé ayer, pero ella no me contestó.",
+                    "La llamé ayer, pero ella no me respondió.",
+                    "Ayer la llamé, pero no me contestó.",
+                    "Ayer la llamé, pero no me respondió.",
+                    "Ayer la llamé, pero ella no me contestó.",
+                    "Ayer la llamé, pero ella no me respondió.",
+                    "Yo la llamé ayer, pero no me contestó.",
+                    "Yo la llamé ayer, pero no me respondió.",
+                    "Yo la llamé ayer, pero ella no me contestó.",
+                    "Yo la llamé ayer, pero ella no me respondió."
                   ],
                   "items": [
                     "es.rule.direct-object"
@@ -441,10 +668,12 @@
                 {
                   "prompt": "When I realized it, I told my parents.",
                   "answers": [
-                    "Cuando me di cuenta, les dije a mis padres.",
                     "Cuando me di cuenta, se lo dije a mis padres.",
+                    "Cuando me di cuenta, se lo dije a mis papás.",
+                    "Cuando me di cuenta, les dije a mis padres.",
                     "Cuando me di cuenta, les dije a mis papás.",
-                    "Cuando me di cuenta, se lo dije a mis papás."
+                    "Cuando me di cuenta, se lo conté a mis padres.",
+                    "Cuando me di cuenta, se lo conté a mis papás."
                   ],
                   "items": [
                     "es.chunk.darse-cuenta",
@@ -462,9 +691,25 @@
                   "target": true,
                   "answers": [
                     "I am embarrassed to ask him for it.",
-                    "I'm embarrassed to ask him for it.",
                     "I am embarrassed to ask her for it.",
-                    "I'm embarrassed to ask her for it."
+                    "I am embarrassed to ask them for it.",
+                    "I am embarrassed to ask you for it.",
+                    "I'm embarrassed to ask him for it.",
+                    "I'm embarrassed to ask her for it.",
+                    "I'm embarrassed to ask them for it.",
+                    "I'm embarrassed to ask you for it.",
+                    "I feel embarrassed to ask him for it.",
+                    "I feel embarrassed to ask her for it.",
+                    "I feel embarrassed to ask them for it.",
+                    "I feel embarrassed to ask you for it.",
+                    "It embarrasses me to ask him for it.",
+                    "It embarrasses me to ask her for it.",
+                    "It embarrasses me to ask them for it.",
+                    "It embarrasses me to ask you for it.",
+                    "I am ashamed to ask him for it.",
+                    "I am ashamed to ask her for it.",
+                    "I am ashamed to ask them for it.",
+                    "I am ashamed to ask you for it."
                   ],
                   "items": [
                     "es.chunk.dar-pena"
@@ -476,7 +721,10 @@
                   "answers": [
                     "I forgot to tell you.",
                     "I forgot to tell you about it.",
-                    "I forgot to tell it to you."
+                    "I forgot to tell it to you.",
+                    "I forgot to tell you that.",
+                    "I forgot to tell you it.",
+                    "I forgot to say it to you."
                   ],
                   "items": [
                     "es.chunk.olvidarsele"
@@ -490,7 +738,7 @@
           "blocks": [
             {
               "type": "exercise",
-              "instruction": "Tell the story of something you lent or borrowed. Write six sentences, and use at least four object pronouns.",
+              "instruction": "Write six sentences in Spanish about something that you lent to someone, or something that someone lent to you. Say what it was, who had it, and how it ended. Use the preterite and the imperfect, and use at least four object pronouns.",
               "prompts": [
                 {
                   "prompt": ""

@@ -35,6 +35,37 @@ protocol.registerSchemesAsPrivileged([
   { scheme: 'audio', privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true } },
 ]);
 
+let about: BrowserWindow | null = null;
+
+/**
+ * Shows what Reggie wrote about the app. It is the page the app is downloaded from,
+ * so the two never differ, with the download button taken away.
+ */
+function showAbout(): void {
+  if (about) return about.focus();
+  about = new BrowserWindow({
+    width: 820,
+    height: 860,
+    minWidth: 480,
+    minHeight: 480,
+    backgroundColor: '#F5ECD3',
+    title: 'About Jeronimo',
+    webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false },
+  });
+  about.on('closed', () => (about = null));
+  // A link opens in the user's browser, and the window never leaves its page.
+  about.webContents.setWindowOpenHandler(({ url }) => {
+    if (url.startsWith('https://')) void shell.openExternal(url);
+    return { action: 'deny' };
+  });
+  about.webContents.on('will-navigate', (event, url) => {
+    event.preventDefault();
+    if (url.startsWith('https://')) void shell.openExternal(url);
+  });
+  about.webContents.on('did-finish-load', () => void about?.webContents.insertCSS('p:has(> a.action) { display: none; }'));
+  void about.loadFile(join(app.getAppPath(), 'site', 'index.html'));
+}
+
 function createWindow(): void {
   const window = new BrowserWindow({
     width: 1280,
@@ -256,7 +287,22 @@ void app.whenReady().then(() => {
   // Only the commands that mean something here. Reloading and the developer tools are for a run from source.
   const edit: Electron.MenuItemConstructorOptions = { role: 'editMenu' };
   const view: Electron.MenuItemConstructorOptions = { label: 'View', submenu: [{ role: 'togglefullscreen' }, ...(app.isPackaged ? [] : ([{ role: 'reload' }, { role: 'toggleDevTools' }] as const))] };
-  Menu.setApplicationMenu(Menu.buildFromTemplate([...(process.platform === 'darwin' ? [{ role: 'appMenu' as const }] : []), edit, view, { role: 'windowMenu' }]));
+  // The menu that bears the app's name is written out, so that it reads "Jeronimo" in a run from source as well.
+  const named: Electron.MenuItemConstructorOptions = {
+    label: 'Jeronimo',
+    submenu: [
+      { label: 'About Jeronimo', click: showAbout },
+      { type: 'separator' },
+      { role: 'services' },
+      { type: 'separator' },
+      { role: 'hide', label: 'Hide Jeronimo' },
+      { role: 'hideOthers' },
+      { role: 'unhide' },
+      { type: 'separator' },
+      { role: 'quit', label: 'Quit Jeronimo' },
+    ],
+  };
+  Menu.setApplicationMenu(Menu.buildFromTemplate([...(process.platform === 'darwin' ? [named] : []), edit, view, { role: 'windowMenu' }]));
 
   createWindow();
   app.on('activate', () => {

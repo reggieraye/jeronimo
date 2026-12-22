@@ -1,6 +1,6 @@
 # Spanish, Level A1, Unit 1: Sounds and Spelling
 
-A draft outline. Nothing in it has been written yet.
+The unit was written on December 22, 2026, and is a draft until Reggie approves it. Two things differ from this outline. The reading on *ñ* follows the sources: Spain's rule dates from 1985, the European Community pressed to remove it in 1991, and a decree of 1993 kept it. The proverb is given as *Poco a poco se anda lejos*, the wording found in a source.
 
 ## Where the unit stands
 

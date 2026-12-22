@@ -243,7 +243,7 @@ describe('taking the test', () => {
     expect(view.step.kind).toBe('result');
     const done = await s.placements.finish(s.id, view.id, NOW);
     expect(done.result).toMatchObject({ begins: 'A1', levels: { reading: 'A1', listening: 'A1', writing: 'A1', speaking: 'A1' } });
-    expect(s.engine.study(s.id, 'es', NOW)).toMatchObject({ placed: true, level: 'A1', next: null, due: 0 });
+    expect(s.engine.study(s.id, 'es', NOW)).toMatchObject({ placed: true, level: 'A1', next: 'vowels-and-stress', due: 0 });
     // Nothing was written, so only the last reading of the results was paid for.
     expect(s.state.graded).toBe(0);
     expect(s.state.systems).toHaveLength(1);

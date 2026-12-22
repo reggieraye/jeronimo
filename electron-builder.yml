@@ -8,6 +8,9 @@ directories:
 files:
   - out/**
   - packs/**
+  # The page about the app, which the About window shows.
+  - site/index.html
+  - site/assets/**
   - package.json
   - relay.json
   - LICENSE

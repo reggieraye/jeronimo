@@ -1,0 +1,83 @@
+{
+  "id": "unit-a1-1-review",
+  "title": "Review Test",
+  "passMark": 90,
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: sounds and spelling",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the accents and ñ, and open every question with ¿.",
+              "text": [],
+              "dictation": [
+                "Buenos días, me llamo Ana.",
+                "¿De dónde eres?",
+                "Soy de México.",
+                "Mi mamá es de Bogotá.",
+                "Quiero un jugo de piña, por favor.",
+                "¿Cuánto cuesta el café?",
+                "Son treinta y cinco pesos.",
+                "Mi hermana se llama Sofía.",
+                "Quiero una mesa para el sábado.",
+                "¿Cómo se escribe?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "say",
+              "instruction": "Read each sentence aloud. You may hear it first. This page is practice, and it does not count toward the result of the test.",
+              "words": [
+                {
+                  "word": "Me llamo Luis y soy de Lima."
+                },
+                {
+                  "word": "¡Adiós! ¡Hasta mañana!"
+                },
+                {
+                  "word": "Quiero un taco de carne con queso y un jugo de piña."
+                },
+                {
+                  "word": "La cerveza cuesta cuarenta pesos."
+                },
+                {
+                  "word": "Doce tortillas cuestan veinte pesos."
+                },
+                {
+                  "word": "Mi hermano y mi abuela son de Sevilla."
+                },
+                {
+                  "word": "El miércoles y el jueves no. El viernes sí."
+                },
+                {
+                  "word": "Mi apellido es Rivas. Se escribe erre, i, ve chica, a, ese."
+                },
+                {
+                  "word": "Quiero una reservación para cuatro personas."
+                },
+                {
+                  "word": "Perdón, ¿cómo te llamas?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

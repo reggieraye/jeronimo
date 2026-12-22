@@ -57,6 +57,32 @@
   },
   "course": [
     {
+      "level": "A1",
+      "units": [
+        {
+          "title": "Sounds and Spelling",
+          "sections": [
+            {
+              "title": "The Vowels and Stress",
+              "file": "sections/vowels-and-stress.json"
+            },
+            {
+              "title": "The Consonants",
+              "file": "sections/consonants-es.json"
+            },
+            {
+              "title": "Linking, Questions, and the Alphabet",
+              "file": "sections/linking-and-the-alphabet.json"
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-a1-1-review.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "level": "A2",
       "units": [
         {
@@ -75,8 +101,7 @@
             },
             {
               "title": "Direct and Indirect Object Pronouns",
-              "file": "sections/object-pronouns.json",
-              "draft": true
+              "file": "sections/object-pronouns.json"
             },
             {
               "title": "Comparisons"
@@ -149,33 +174,27 @@
           "sections": [
             {
               "title": "The Future Perfect",
-              "file": "sections/future-perfect.json",
-              "draft": true
+              "file": "sections/future-perfect.json"
             },
             {
               "title": "The Future and the Conditional for Supposition",
-              "file": "sections/supposition.json",
-              "draft": true
+              "file": "sections/supposition.json"
             },
             {
               "title": "The Perfect Infinitive",
-              "file": "sections/perfect-infinitive.json",
-              "draft": true
+              "file": "sections/perfect-infinitive.json"
             },
             {
               "title": "Deber de, Poder, and Other Ways to Guess",
-              "file": "sections/ways-to-guess.json",
-              "draft": true
+              "file": "sections/ways-to-guess.json"
             },
             {
               "title": "The Sequence of Tenses",
-              "file": "sections/sequence-of-tenses.json",
-              "draft": true
+              "file": "sections/sequence-of-tenses.json"
             },
             {
               "title": "Review Test",
-              "file": "sections/unit-b2-2-review.json",
-              "draft": true
+              "file": "sections/unit-b2-2-review.json"
             }
           ]
         }

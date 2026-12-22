@@ -130,7 +130,7 @@ describe('tokenize', () => {
 
 describe('letters that need a held key', () => {
   it('finds each one and the key to hold, and passes over plain letters', async () => {
-    const { heldLetters, listed } = await import('../src/shared/typing');
+    const { heldLetters, listed, optionMarks } = await import('../src/shared/typing');
     expect(heldLetters(['Ich heiße Jörg.', 'Fünf Äpfel'])).toEqual([
       { letter: 'ß', key: 's' },
       { letter: 'ö', key: 'o' },
@@ -140,5 +140,7 @@ describe('letters that need a held key', () => {
     expect(heldLetters(['El niño comió.']).map((l) => l.key)).toEqual(['n', 'o']);
     expect(heldLetters(['Guten Tag, Anna!'])).toEqual([]);
     expect(listed(['ä', 'ö', 'ß'])).toBe('ä, ö, or ß');
+    expect(optionMarks(['¡Hola! ¿Cómo te llamas?']).map((m) => m.mark)).toEqual(['¡', '¿']);
+    expect(optionMarks(['Guten Tag!'])).toEqual([]);
   });
 });

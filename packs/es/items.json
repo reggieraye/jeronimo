@@ -1144,7 +1144,7 @@
   {
     "id": "es.chunk.prestarselo",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 2100,
     "section": "object-pronouns",
     "cards": {
@@ -1170,7 +1170,7 @@
   {
     "id": "es.chunk.devolverselo",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 2300,
     "section": "object-pronouns",
     "cards": {
@@ -1197,7 +1197,7 @@
   {
     "id": "es.chunk.pedirselo",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 1900,
     "section": "object-pronouns",
     "cards": {
@@ -1223,7 +1223,7 @@
   {
     "id": "es.chunk.decirle",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 900,
     "section": "object-pronouns",
     "cards": {
@@ -1250,7 +1250,7 @@
   {
     "id": "es.chunk.darse-cuenta",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 700,
     "section": "object-pronouns",
     "cards": {
@@ -1275,7 +1275,7 @@
   {
     "id": "es.chunk.olvidarsele",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 1200,
     "section": "object-pronouns",
     "cards": {
@@ -1301,7 +1301,7 @@
   {
     "id": "es.chunk.caer-bien",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 2600,
     "section": "object-pronouns",
     "cards": {
@@ -1326,7 +1326,7 @@
   {
     "id": "es.chunk.hacer-falta",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 1500,
     "section": "object-pronouns",
     "cards": {
@@ -1351,7 +1351,7 @@
   {
     "id": "es.chunk.dar-pena",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 2800,
     "section": "object-pronouns",
     "cards": {
@@ -1377,7 +1377,7 @@
   {
     "id": "es.chunk.dar-risa",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 3100,
     "section": "object-pronouns",
     "cards": {
@@ -1401,7 +1401,7 @@
   {
     "id": "es.chunk.extranar",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 1700,
     "section": "object-pronouns",
     "cards": {
@@ -1425,7 +1425,7 @@
   {
     "id": "es.chunk.tomar-a-mal",
     "type": "chunk",
-    "level": "C1",
+    "level": "A2",
     "rank": 4200,
     "section": "object-pronouns",
     "cards": {
@@ -1451,7 +1451,7 @@
   {
     "id": "es.rule.indirect-object",
     "type": "construction",
-    "level": "C1",
+    "level": "A2",
     "rank": 60,
     "section": "object-pronouns",
     "cards": {
@@ -1467,7 +1467,7 @@
   {
     "id": "es.rule.direct-object",
     "type": "construction",
-    "level": "C1",
+    "level": "A2",
     "rank": 61,
     "section": "object-pronouns",
     "cards": {
@@ -1483,7 +1483,7 @@
   {
     "id": "es.rule.se-before-lo",
     "type": "construction",
-    "level": "C1",
+    "level": "A2",
     "rank": 62,
     "section": "object-pronouns",
     "cards": {
@@ -13876,6 +13876,2846 @@
         "answers": [
           "supiera",
           "supiese"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.hola",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hola",
+        "promptIsTarget": true,
+        "answers": [
+          "hello, hi",
+          "hello",
+          "hi"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "hello, hi",
+        "answers": [
+          "hola",
+          "Hola",
+          "¡Hola!",
+          "¡hola!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.buenos-dias",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "buenos días",
+        "promptIsTarget": true,
+        "answers": [
+          "good morning",
+          "good day",
+          "hello"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "good morning",
+        "answers": [
+          "buenos días",
+          "Buenos días",
+          "¡Buenos días!",
+          "¡buenos días!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.buenas-tardes",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 800,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "buenas tardes",
+        "promptIsTarget": true,
+        "answers": [
+          "good afternoon",
+          "good evening"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "good afternoon",
+        "answers": [
+          "buenas tardes",
+          "Buenas tardes",
+          "¡Buenas tardes!",
+          "¡buenas tardes!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.buenas-noches",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 800,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "buenas noches",
+        "promptIsTarget": true,
+        "answers": [
+          "good evening, good night",
+          "good evening",
+          "good night"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "good evening, good night (said after dark)",
+        "answers": [
+          "buenas noches",
+          "Buenas noches",
+          "¡Buenas noches!",
+          "¡buenas noches!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.adios",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "adiós",
+        "promptIsTarget": true,
+        "answers": [
+          "goodbye",
+          "bye",
+          "good-bye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "goodbye",
+        "answers": [
+          "adiós",
+          "Adiós",
+          "¡Adiós!",
+          "¡adiós!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.hasta-luego",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hasta luego",
+        "promptIsTarget": true,
+        "answers": [
+          "see you later",
+          "see you",
+          "until later",
+          "so long"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "see you later",
+        "answers": [
+          "hasta luego",
+          "Hasta luego",
+          "¡Hasta luego!",
+          "¡hasta luego!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.nos-vemos",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1200,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nos vemos",
+        "promptIsTarget": true,
+        "answers": [
+          "see you",
+          "see you later",
+          "see you around",
+          "we will see each other",
+          "we'll see each other"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "see you (among friends)",
+        "answers": [
+          "nos vemos",
+          "Nos vemos",
+          "¡Nos vemos!",
+          "¡nos vemos!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.ya-voy",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1700,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ya voy",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm coming, I'm on my way",
+          "I'm coming",
+          "I'm on my way",
+          "I am coming",
+          "I am on my way",
+          "on my way",
+          "coming"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I'm coming, I'm on my way",
+        "answers": [
+          "ya voy",
+          "Ya voy",
+          "¡Ya voy!",
+          "¡ya voy!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.como-te-llamas",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿Cómo te llamas?",
+        "promptIsTarget": true,
+        "answers": [
+          "What's your name?",
+          "what is your name",
+          "what are you called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "What's your name?",
+        "answers": [
+          "¿Cómo te llamas?",
+          "¿cómo te llamas?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.me-llamo",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Me llamo ...",
+        "promptIsTarget": true,
+        "answers": [
+          "my name is ...",
+          "my name is",
+          "I'm called",
+          "I am called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "my name is ...",
+        "answers": [
+          "Me llamo ...",
+          "Me llamo",
+          "me llamo ...",
+          "me llamo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.de-donde-eres",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿De dónde eres?",
+        "promptIsTarget": true,
+        "answers": [
+          "Where are you from?",
+          "where do you come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "Where are you from?",
+        "answers": [
+          "¿De dónde eres?",
+          "¿de dónde eres?",
+          "¿De dónde eres tú?",
+          "¿Tú de dónde eres?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.soy-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Soy de ...",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm from ...",
+          "I'm from",
+          "I am from",
+          "I am from ...",
+          "I come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I'm from ...",
+        "answers": [
+          "Soy de ...",
+          "Soy de",
+          "soy de ...",
+          "soy de",
+          "Yo soy de ...",
+          "Yo soy de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.y-tu",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿Y tú?",
+        "promptIsTarget": true,
+        "answers": [
+          "And you?",
+          "and you",
+          "what about you",
+          "how about you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "And you?",
+        "answers": [
+          "¿Y tú?",
+          "¿y tú?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.mucho-gusto",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1100,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mucho gusto",
+        "promptIsTarget": true,
+        "answers": [
+          "pleased to meet you",
+          "nice to meet you",
+          "a pleasure",
+          "it's a pleasure",
+          "glad to meet you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "pleased to meet you",
+        "answers": [
+          "mucho gusto",
+          "Mucho gusto",
+          "¡Mucho gusto!",
+          "¡mucho gusto!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.si",
+    "type": "word",
+    "level": "A1",
+    "rank": 40,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sí",
+        "promptIsTarget": true,
+        "answers": [
+          "yes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "yes",
+        "answers": [
+          "sí",
+          "Sí"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.no",
+    "type": "word",
+    "level": "A1",
+    "rank": 10,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "no",
+        "promptIsTarget": true,
+        "answers": [
+          "no"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "no (the opposite of yes)",
+        "answers": [
+          "no",
+          "No"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.tambien",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "también",
+        "promptIsTarget": true,
+        "answers": [
+          "also, too",
+          "also",
+          "too",
+          "as well"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "also, too",
+        "answers": [
+          "también",
+          "También"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.ciudad",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la ciudad",
+        "promptIsTarget": true,
+        "answers": [
+          "city",
+          "town",
+          "city, town"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "city",
+        "answers": [
+          "la ciudad, las ciudades"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.autobus",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el autobús",
+        "promptIsTarget": true,
+        "answers": [
+          "bus",
+          "coach"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "bus",
+        "answers": [
+          "el autobús, los autobuses"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.cero",
+    "type": "word",
+    "level": "A1",
+    "rank": 1900,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cero",
+        "promptIsTarget": true,
+        "answers": [
+          "zero"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "zero",
+        "answers": [
+          "cero",
+          "Cero"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.uno",
+    "type": "word",
+    "level": "A1",
+    "rank": 50,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uno",
+        "promptIsTarget": true,
+        "answers": [
+          "one"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "one",
+        "answers": [
+          "uno",
+          "Uno"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.dos",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dos",
+        "promptIsTarget": true,
+        "answers": [
+          "two"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "two",
+        "answers": [
+          "dos",
+          "Dos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.tres",
+    "type": "word",
+    "level": "A1",
+    "rank": 110,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tres",
+        "promptIsTarget": true,
+        "answers": [
+          "three"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "three",
+        "answers": [
+          "tres",
+          "Tres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.cuatro",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cuatro",
+        "promptIsTarget": true,
+        "answers": [
+          "four"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "four",
+        "answers": [
+          "cuatro",
+          "Cuatro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.cinco",
+    "type": "word",
+    "level": "A1",
+    "rank": 230,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cinco",
+        "promptIsTarget": true,
+        "answers": [
+          "five"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "five",
+        "answers": [
+          "cinco",
+          "Cinco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.seis",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "seis",
+        "promptIsTarget": true,
+        "answers": [
+          "six"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "six",
+        "answers": [
+          "seis",
+          "Seis"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.siete",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "siete",
+        "promptIsTarget": true,
+        "answers": [
+          "seven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "seven",
+        "answers": [
+          "siete",
+          "Siete"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.ocho",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ocho",
+        "promptIsTarget": true,
+        "answers": [
+          "eight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "eight",
+        "answers": [
+          "ocho",
+          "Ocho"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.nueve",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nueve",
+        "promptIsTarget": true,
+        "answers": [
+          "nine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "nine",
+        "answers": [
+          "nueve",
+          "Nueve"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.diez",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "diez",
+        "promptIsTarget": true,
+        "answers": [
+          "ten"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "ten",
+        "answers": [
+          "diez",
+          "Diez"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.once",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "once",
+        "promptIsTarget": true,
+        "answers": [
+          "eleven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "eleven",
+        "answers": [
+          "once",
+          "Once"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.doce",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "doce",
+        "promptIsTarget": true,
+        "answers": [
+          "twelve"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "twelve",
+        "answers": [
+          "doce",
+          "Doce"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.vowels",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which English word has the nearest vowel, see or food.",
+        "prompt": "tú",
+        "promptIsTarget": true,
+        "answers": [
+          "food",
+          "the oo of food"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowel. Type the whole word, or only the missing letter.",
+        "prompt": "un_ (one, in its feminine form)",
+        "answers": [
+          "una",
+          "Una",
+          "a"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.diphthongs",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress",
+    "cards": {
+      "recognition": {
+        "instruction": "Say how many syllables the word has.",
+        "prompt": "siete",
+        "promptIsTarget": true,
+        "answers": [
+          "two",
+          "2",
+          "two syllables",
+          "2 syllables",
+          "it has two",
+          "it has two syllables"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowels. The gap stands for two letters. Type the whole word, or only the two missing letters.",
+        "prompt": "n_ve (nine)",
+        "answers": [
+          "nueve",
+          "Nueve",
+          "ue"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.stress",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress",
+    "cards": {
+      "production": {
+        "instruction": "Is the last syllable of the word stressed? Answer yes or no.",
+        "prompt": "ciudad",
+        "answers": [
+          "yes",
+          "Yes",
+          "sí",
+          "Sí"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.script.written-accent",
+    "type": "script",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-stress",
+    "cards": {
+      "production": {
+        "instruction": "The word is written here without its accent. Type it as it should be written.",
+        "prompt": "autobus (bus)",
+        "answers": [
+          "autobús",
+          "Autobús"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.taco",
+    "type": "word",
+    "level": "A1",
+    "rank": 3000,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el taco",
+        "promptIsTarget": true,
+        "answers": [
+          "taco",
+          "the taco",
+          "a taco"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "taco",
+        "answers": [
+          "el taco, los tacos",
+          "el taco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.tortilla",
+    "type": "word",
+    "level": "A1",
+    "rank": 3200,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la tortilla",
+        "promptIsTarget": true,
+        "answers": [
+          "tortilla",
+          "the tortilla",
+          "a tortilla"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "tortilla",
+        "answers": [
+          "la tortilla, las tortillas",
+          "la tortilla"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.salsa",
+    "type": "word",
+    "level": "A1",
+    "rank": 2800,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la salsa",
+        "promptIsTarget": true,
+        "answers": [
+          "sauce",
+          "salsa",
+          "the sauce",
+          "the salsa",
+          "chili sauce"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "sauce, salsa",
+        "answers": [
+          "la salsa, las salsas",
+          "la salsa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.queso",
+    "type": "word",
+    "level": "A1",
+    "rank": 2400,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el queso",
+        "promptIsTarget": true,
+        "answers": [
+          "cheese",
+          "the cheese"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "cheese",
+        "answers": [
+          "el queso, los quesos",
+          "el queso"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.pollo",
+    "type": "word",
+    "level": "A1",
+    "rank": 2300,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el pollo",
+        "promptIsTarget": true,
+        "answers": [
+          "chicken",
+          "the chicken"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "chicken",
+        "answers": [
+          "el pollo, los pollos",
+          "el pollo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.carne",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la carne",
+        "promptIsTarget": true,
+        "answers": [
+          "meat",
+          "beef",
+          "the meat",
+          "the beef"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "meat",
+        "answers": [
+          "la carne, las carnes",
+          "la carne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.pina",
+    "type": "word",
+    "level": "A1",
+    "rank": 4500,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la piña",
+        "promptIsTarget": true,
+        "answers": [
+          "pineapple",
+          "the pineapple",
+          "a pineapple"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "pineapple",
+        "answers": [
+          "la piña, las piñas",
+          "la piña"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.agua",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el agua",
+        "promptIsTarget": true,
+        "answers": [
+          "water",
+          "the water"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "water",
+        "answers": [
+          "el agua, las aguas",
+          "el agua"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.jugo",
+    "type": "word",
+    "level": "A1",
+    "rank": 3400,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el jugo",
+        "promptIsTarget": true,
+        "answers": [
+          "juice",
+          "the juice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "juice",
+        "answers": [
+          "el jugo, los jugos",
+          "el jugo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.cerveza",
+    "type": "word",
+    "level": "A1",
+    "rank": 2600,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la cerveza",
+        "promptIsTarget": true,
+        "answers": [
+          "beer",
+          "the beer",
+          "a beer"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "beer",
+        "answers": [
+          "la cerveza, las cervezas",
+          "la cerveza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.cafe",
+    "type": "word",
+    "level": "A1",
+    "rank": 1000,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el café",
+        "promptIsTarget": true,
+        "answers": [
+          "coffee",
+          "the coffee",
+          "café",
+          "cafe",
+          "a coffee"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "coffee",
+        "answers": [
+          "el café, los cafés",
+          "el café"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.picante",
+    "type": "word",
+    "level": "A1",
+    "rank": 4000,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "picante",
+        "promptIsTarget": true,
+        "answers": [
+          "spicy",
+          "hot",
+          "spicy hot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "spicy",
+        "answers": [
+          "picante",
+          "Picante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.por-favor",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "por favor",
+        "promptIsTarget": true,
+        "answers": [
+          "please"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "please",
+        "answers": [
+          "por favor",
+          "Por favor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.gracias",
+    "type": "word",
+    "level": "A1",
+    "rank": 280,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gracias",
+        "promptIsTarget": true,
+        "answers": [
+          "thank you",
+          "thanks"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "thank you",
+        "answers": [
+          "gracias",
+          "muchas gracias",
+          "Muchas gracias",
+          "Gracias"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.de-nada",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "de nada",
+        "promptIsTarget": true,
+        "answers": [
+          "you're welcome",
+          "you’re welcome",
+          "you are welcome",
+          "not at all",
+          "it's nothing",
+          "it’s nothing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "you’re welcome",
+        "answers": [
+          "de nada",
+          "De nada"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.perdon",
+    "type": "word",
+    "level": "A1",
+    "rank": 1300,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "perdón",
+        "promptIsTarget": true,
+        "answers": [
+          "excuse me",
+          "sorry",
+          "pardon",
+          "pardon me"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "excuse me; sorry",
+        "answers": [
+          "perdón",
+          "Perdón"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.quiero",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 200,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Quiero …",
+        "promptIsTarget": true,
+        "answers": [
+          "I want",
+          "I want …",
+          "I want ...",
+          "I would like",
+          "I'd like",
+          "I’d like"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "I want …",
+        "answers": [
+          "Quiero …",
+          "Quiero ...",
+          "Quiero",
+          "quiero",
+          "quiero …",
+          "quiero ...",
+          "Yo quiero",
+          "yo quiero"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.cuanto-cuesta",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1500,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿Cuánto cuesta …?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much does … cost?",
+          "How much does it cost?",
+          "How much does it cost",
+          "How much is …?",
+          "How much is it?",
+          "How much is it",
+          "What does it cost?",
+          "How much does ... cost?",
+          "How much is ...?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "How much does it cost?",
+        "answers": [
+          "¿Cuánto cuesta?",
+          "¿Cuánto cuesta …?",
+          "¿Cuánto cuesta ...?",
+          "¿cuánto cuesta?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.cuanto-es",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1400,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿Cuánto es?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much is it?",
+          "How much is it",
+          "How much is that?",
+          "How much is it in all?",
+          "How much is it altogether?",
+          "How much do I owe?",
+          "How much do I owe you?",
+          "What does it come to?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "How much is it? (asking for the total)",
+        "answers": [
+          "¿Cuánto es?",
+          "¿cuánto es?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.peso",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el peso",
+        "promptIsTarget": true,
+        "answers": [
+          "peso",
+          "the peso",
+          "a peso"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "peso (the money of Mexico)",
+        "answers": [
+          "el peso, los pesos",
+          "el peso"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.con",
+    "type": "word",
+    "level": "A1",
+    "rank": 20,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "con",
+        "promptIsTarget": true,
+        "answers": [
+          "with"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "with",
+        "answers": [
+          "con",
+          "Con"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.sin",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sin",
+        "promptIsTarget": true,
+        "answers": [
+          "without"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "without",
+        "answers": [
+          "sin",
+          "Sin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.trece",
+    "type": "word",
+    "level": "A1",
+    "rank": 2900,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trece",
+        "promptIsTarget": true,
+        "answers": [
+          "thirteen",
+          "13"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "thirteen",
+        "answers": [
+          "trece",
+          "Trece"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.dieciseis",
+    "type": "word",
+    "level": "A1",
+    "rank": 3100,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dieciséis",
+        "promptIsTarget": true,
+        "answers": [
+          "sixteen",
+          "16"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "sixteen",
+        "answers": [
+          "dieciséis",
+          "Dieciséis"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.veinte",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "veinte",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty",
+          "20"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "twenty",
+        "answers": [
+          "veinte",
+          "Veinte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.veintiuno",
+    "type": "word",
+    "level": "A1",
+    "rank": 3300,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "veintiuno",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty-one",
+          "twenty one",
+          "21"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "twenty-one",
+        "answers": [
+          "veintiuno",
+          "Veintiuno"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.treinta",
+    "type": "word",
+    "level": "A1",
+    "rank": 1000,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "treinta",
+        "promptIsTarget": true,
+        "answers": [
+          "thirty",
+          "30"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "thirty",
+        "answers": [
+          "treinta",
+          "Treinta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.y",
+    "type": "word",
+    "level": "A1",
+    "rank": 5,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "y",
+        "promptIsTarget": true,
+        "answers": [
+          "and"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "and",
+        "answers": [
+          "y",
+          "Y"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.cuarenta",
+    "type": "word",
+    "level": "A1",
+    "rank": 1600,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cuarenta",
+        "promptIsTarget": true,
+        "answers": [
+          "forty",
+          "40"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "forty",
+        "answers": [
+          "cuarenta",
+          "Cuarenta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.cien",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "consonants-es",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cien",
+        "promptIsTarget": true,
+        "answers": [
+          "a hundred",
+          "one hundred",
+          "hundred",
+          "100"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "a hundred",
+        "answers": [
+          "cien",
+          "Cien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.h",
+    "type": "sound",
+    "level": "A1",
+    "rank": 100,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_ola (hello, beginning with a silent letter)",
+        "answers": [
+          "hola",
+          "Hola",
+          "h"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.b-v",
+    "type": "sound",
+    "level": "A1",
+    "rank": 110,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "cer_eza (beer)",
+        "answers": [
+          "cerveza",
+          "Cerveza",
+          "v"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.c-z",
+    "type": "sound",
+    "level": "A1",
+    "rank": 120,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "die_ (ten)",
+        "answers": [
+          "diez",
+          "Diez",
+          "z"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.qu",
+    "type": "sound",
+    "level": "A1",
+    "rank": 130,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_eso (cheese; the gap stands for two letters)",
+        "answers": [
+          "queso",
+          "Queso",
+          "qu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.g-j",
+    "type": "sound",
+    "level": "A1",
+    "rank": 140,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_ugo (juice, beginning with the rubbing sound)",
+        "answers": [
+          "jugo",
+          "Jugo",
+          "j"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.gu",
+    "type": "sound",
+    "level": "A1",
+    "rank": 150,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "a_a (water; the gap stands for two letters)",
+        "answers": [
+          "agua",
+          "Agua",
+          "gu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.ll-y",
+    "type": "sound",
+    "level": "A1",
+    "rank": 160,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "po_o (chicken; the gap stands for two letters)",
+        "answers": [
+          "pollo",
+          "Pollo",
+          "ll"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.rr",
+    "type": "sound",
+    "level": "A1",
+    "rank": 170,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "pe_o (dog, with the trill; the gap stands for two letters)",
+        "answers": [
+          "perro",
+          "Perro",
+          "rr"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.script.ene",
+    "type": "script",
+    "level": "A1",
+    "rank": 180,
+    "section": "consonants-es",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "pi_a (pineapple)",
+        "answers": [
+          "piña",
+          "Piña",
+          "ñ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.familia",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la familia",
+        "promptIsTarget": true,
+        "answers": [
+          "family",
+          "the family"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "family",
+        "answers": [
+          "la familia, las familias"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.mi",
+    "type": "word",
+    "level": "A1",
+    "rank": 40,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mi, mis",
+        "promptIsTarget": true,
+        "answers": [
+          "my"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "my",
+        "answers": [
+          "mi, mis",
+          "mi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.madre",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la madre",
+        "promptIsTarget": true,
+        "answers": [
+          "mother",
+          "the mother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "mother",
+        "answers": [
+          "la madre, las madres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.padre",
+    "type": "word",
+    "level": "A1",
+    "rank": 320,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el padre",
+        "promptIsTarget": true,
+        "answers": [
+          "father",
+          "the father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "father",
+        "answers": [
+          "el padre, los padres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.mama",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la mamá",
+        "promptIsTarget": true,
+        "answers": [
+          "mom",
+          "the mom",
+          "mother",
+          "mum"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "mom",
+        "answers": [
+          "la mamá, las mamás"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.papa",
+    "type": "word",
+    "level": "A1",
+    "rank": 650,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el papá",
+        "promptIsTarget": true,
+        "answers": [
+          "dad",
+          "the dad",
+          "father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "dad",
+        "answers": [
+          "el papá, los papás"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.hermano",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el hermano",
+        "promptIsTarget": true,
+        "answers": [
+          "brother",
+          "the brother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "brother",
+        "answers": [
+          "el hermano, los hermanos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.hermana",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la hermana",
+        "promptIsTarget": true,
+        "answers": [
+          "sister",
+          "the sister"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "sister",
+        "answers": [
+          "la hermana, las hermanas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.hijo",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el hijo",
+        "promptIsTarget": true,
+        "answers": [
+          "son",
+          "the son"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "son",
+        "answers": [
+          "el hijo, los hijos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.hija",
+    "type": "word",
+    "level": "A1",
+    "rank": 450,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la hija",
+        "promptIsTarget": true,
+        "answers": [
+          "daughter",
+          "the daughter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "daughter",
+        "answers": [
+          "la hija, las hijas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.abuelo",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el abuelo",
+        "promptIsTarget": true,
+        "answers": [
+          "grandfather",
+          "the grandfather",
+          "grandpa"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "grandfather",
+        "answers": [
+          "el abuelo, los abuelos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.abuela",
+    "type": "word",
+    "level": "A1",
+    "rank": 1600,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la abuela",
+        "promptIsTarget": true,
+        "answers": [
+          "grandmother",
+          "the grandmother",
+          "grandma"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "grandmother",
+        "answers": [
+          "la abuela, las abuelas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.lunes",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el lunes",
+        "promptIsTarget": true,
+        "answers": [
+          "Monday",
+          "on Monday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Monday",
+        "answers": [
+          "el lunes, los lunes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.martes",
+    "type": "word",
+    "level": "A1",
+    "rank": 1900,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el martes",
+        "promptIsTarget": true,
+        "answers": [
+          "Tuesday",
+          "on Tuesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Tuesday",
+        "answers": [
+          "el martes, los martes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.miercoles",
+    "type": "word",
+    "level": "A1",
+    "rank": 2000,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el miércoles",
+        "promptIsTarget": true,
+        "answers": [
+          "Wednesday",
+          "on Wednesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Wednesday",
+        "answers": [
+          "el miércoles, los miércoles"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.jueves",
+    "type": "word",
+    "level": "A1",
+    "rank": 1800,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el jueves",
+        "promptIsTarget": true,
+        "answers": [
+          "Thursday",
+          "on Thursday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Thursday",
+        "answers": [
+          "el jueves, los jueves"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.viernes",
+    "type": "word",
+    "level": "A1",
+    "rank": 1400,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el viernes",
+        "promptIsTarget": true,
+        "answers": [
+          "Friday",
+          "on Friday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Friday",
+        "answers": [
+          "el viernes, los viernes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.sabado",
+    "type": "word",
+    "level": "A1",
+    "rank": 1300,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el sábado",
+        "promptIsTarget": true,
+        "answers": [
+          "Saturday",
+          "on Saturday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Saturday",
+        "answers": [
+          "el sábado, los sábados"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.domingo",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el domingo",
+        "promptIsTarget": true,
+        "answers": [
+          "Sunday",
+          "on Sunday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "Sunday",
+        "answers": [
+          "el domingo, los domingos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.hoy",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hoy",
+        "promptIsTarget": true,
+        "answers": [
+          "today"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "today",
+        "answers": [
+          "hoy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.manana",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mañana",
+        "promptIsTarget": true,
+        "answers": [
+          "tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "tomorrow",
+        "answers": [
+          "mañana"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.hasta-manana",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hasta mañana",
+        "promptIsTarget": true,
+        "answers": [
+          "see you tomorrow",
+          "See you tomorrow",
+          "until tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "see you tomorrow",
+        "answers": [
+          "hasta mañana"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.bueno-telefono",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿Bueno?",
+        "promptIsTarget": true,
+        "answers": [
+          "hello?",
+          "Hello?",
+          "hello",
+          "Hello"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "hello? (answering the telephone in Mexico)",
+        "answers": [
+          "¿Bueno?",
+          "¿bueno?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.telefono",
+    "type": "word",
+    "level": "A1",
+    "rank": 800,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el teléfono",
+        "promptIsTarget": true,
+        "answers": [
+          "telephone",
+          "the telephone",
+          "phone",
+          "telephone number",
+          "phone number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "telephone",
+        "answers": [
+          "el teléfono, los teléfonos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.numero",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el número",
+        "promptIsTarget": true,
+        "answers": [
+          "number",
+          "the number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "number",
+        "answers": [
+          "el número, los números"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.nombre",
+    "type": "word",
+    "level": "A1",
+    "rank": 180,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el nombre",
+        "promptIsTarget": true,
+        "answers": [
+          "name",
+          "the name",
+          "first name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "name",
+        "answers": [
+          "el nombre, los nombres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.apellido",
+    "type": "word",
+    "level": "A1",
+    "rank": 2500,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "el apellido",
+        "promptIsTarget": true,
+        "answers": [
+          "surname",
+          "the surname",
+          "last name",
+          "the last name",
+          "family name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "surname, last name",
+        "answers": [
+          "el apellido, los apellidos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.chunk.como-se-escribe",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 950,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "¿Cómo se escribe?",
+        "promptIsTarget": true,
+        "answers": [
+          "How is it spelled?",
+          "how is it spelled?",
+          "How do you spell it?",
+          "How do you spell that?",
+          "How is it written?",
+          "How is that spelled?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "How is it spelled?",
+        "answers": [
+          "¿Cómo se escribe?",
+          "¿cómo se escribe?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.reservacion",
+    "type": "word",
+    "level": "A1",
+    "rank": 3000,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la reservación",
+        "promptIsTarget": true,
+        "answers": [
+          "reservation",
+          "the reservation",
+          "booking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "reservation",
+        "answers": [
+          "la reservación, las reservaciones"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.mesa",
+    "type": "word",
+    "level": "A1",
+    "rank": 550,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la mesa",
+        "promptIsTarget": true,
+        "answers": [
+          "table",
+          "the table"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "table",
+        "answers": [
+          "la mesa, las mesas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.noun.persona",
+    "type": "word",
+    "level": "A1",
+    "rank": 120,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la persona",
+        "promptIsTarget": true,
+        "answers": [
+          "person",
+          "the person"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish, with its article and its plural.",
+        "prompt": "person",
+        "answers": [
+          "la persona, las personas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.word.para",
+    "type": "word",
+    "level": "A1",
+    "rank": 20,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "para",
+        "promptIsTarget": true,
+        "answers": [
+          "for"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Spanish.",
+        "prompt": "for (a table for two)",
+        "answers": [
+          "para"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.linking",
+    "type": "sound",
+    "level": "A1",
+    "rank": 50,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This phrase is written as it is said. Write it as it is spelled, in two words.",
+        "prompt": "lo‑sa‑bue‑los (the grandparents)",
+        "answers": [
+          "los abuelos",
+          "Los abuelos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.sound.question-rise",
+    "type": "sound",
+    "level": "A1",
+    "rank": 60,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "In ordinary speech, does the voice rise at the end? Answer yes or no.",
+        "prompt": "¿Es para hoy?",
+        "answers": [
+          "yes",
+          "Yes",
+          "sí",
+          "Sí"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.script.letter-names",
+    "type": "script",
+    "level": "A1",
+    "rank": 40,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "Write the word that is spelled out.",
+        "prompt": "eme, e, ese, a",
+        "answers": [
+          "mesa",
+          "Mesa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es.script.opening-marks",
+    "type": "script",
+    "level": "A1",
+    "rank": 45,
+    "section": "linking-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This sentence has lost its opening mark. Type the whole sentence with ¿ or ¡ at its start.",
+        "prompt": "Cómo se escribe?",
+        "answers": [
+          "¿Cómo se escribe?",
+          "¿cómo se escribe?"
         ]
       }
     }
