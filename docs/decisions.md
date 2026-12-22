@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
+- While the release waits for Apple, the courses are extended along Reggie's own path: German A1 to the end of the level, and Spanish B2, Unit 2.
 - Every word in a vocabulary list is said when it is clicked, at every level. It has no button. `docs/brief.md`, "Screens".
 - Each pair of sounds has a "Hear both" button, which says the two words in turn before the learner chooses. `packs/README.md`, "Sounds".
 - The space between one block of a page and the next is 64 pixels, where it was 72. This is the space above every heading. `docs/design.md`, "Space".

@@ -1,0 +1,347 @@
+{
+  "id": "unit-b2-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Examen: los tiempos compuestos y la suposición",
+        "english": "Test: the perfect tenses and supposition"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Escribe la forma correcta del verbo.",
+                "english": "Write the correct form of the verb."
+              },
+              "prompts": [
+                {
+                  "prompt": "Para el viernes yo ya ___ (terminar) el informe.",
+                  "answers": [
+                    "habré terminado"
+                  ],
+                  "items": [
+                    "es.rule.future-perfect-form"
+                  ]
+                },
+                {
+                  "prompt": "Cuando ustedes ___ (llegar), ya habremos cenado.",
+                  "answers": [
+                    "lleguen"
+                  ],
+                  "items": [
+                    "es.rule.future-perfect-cuando"
+                  ]
+                },
+                {
+                  "prompt": "Dentro de un año ellos ya ___ (volver) a Lima.",
+                  "answers": [
+                    "habrán vuelto"
+                  ],
+                  "items": [
+                    "es.rule.future-perfect-irregular-participle"
+                  ]
+                },
+                {
+                  "prompt": "No traigo reloj, pero ya ___ (ser) las tres.",
+                  "answers": [
+                    "serán"
+                  ],
+                  "items": [
+                    "es.rule.supposition-future"
+                  ]
+                },
+                {
+                  "prompt": "No vi la hora, pero cuando llegaron ___ (ser) las diez de la noche.",
+                  "answers": [
+                    "serían"
+                  ],
+                  "items": [
+                    "es.rule.supposition-conditional"
+                  ]
+                },
+                {
+                  "prompt": "Marta no contesta. Ya se ___ (dormir).",
+                  "answers": [
+                    "habrá dormido"
+                  ],
+                  "items": [
+                    "es.rule.supposition-future-perfect"
+                  ]
+                },
+                {
+                  "prompt": "Gracias por ___ (venir) anoche.",
+                  "answers": [
+                    "haber venido"
+                  ],
+                  "items": [
+                    "es.rule.perfect-infinitive-form"
+                  ]
+                },
+                {
+                  "prompt": "Se fue sin ___ (decir) una palabra.",
+                  "answers": [
+                    "haber dicho"
+                  ],
+                  "items": [
+                    "es.rule.perfect-infinitive-irregular-participle"
+                  ]
+                },
+                {
+                  "prompt": "Puede que el plomero ___ (venir) mañana.",
+                  "answers": [
+                    "venga"
+                  ],
+                  "items": [
+                    "es.rule.puede-que-subjunctive"
+                  ]
+                },
+                {
+                  "prompt": "A lo mejor el plomero ___ (venir) mañana.",
+                  "answers": [
+                    "viene",
+                    "vendrá"
+                  ],
+                  "items": [
+                    "es.rule.a-lo-mejor-indicative"
+                  ]
+                },
+                {
+                  "prompt": "Dudo que el vuelo ya ___ (salir). Todavía es temprano.",
+                  "answers": [
+                    "haya salido"
+                  ],
+                  "items": [
+                    "es.rule.sequence-present-perfect"
+                  ]
+                },
+                {
+                  "prompt": "Esperaba que tú me ___ (llamar) esa noche.",
+                  "answers": [
+                    "llamaras",
+                    "llamases"
+                  ],
+                  "items": [
+                    "es.rule.sequence-past-imperfect"
+                  ]
+                },
+                {
+                  "prompt": "Me sorprendió que todos ya se ___ (ir) cuando llegué.",
+                  "answers": [
+                    "hubieran ido",
+                    "hubiesen ido"
+                  ],
+                  "items": [
+                    "es.rule.sequence-past-pluperfect"
+                  ]
+                },
+                {
+                  "prompt": "Me gustaría que ustedes ___ (venir) a la fiesta del sábado.",
+                  "answers": [
+                    "vinieran",
+                    "viniesen"
+                  ],
+                  "items": [
+                    "es.rule.sequence-conditional-imperfect"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduce al español.",
+                "english": "Translate into Spanish."
+              },
+              "prompts": [
+                {
+                  "prompt": "By Monday we will have finished.",
+                  "answers": [
+                    "Para el lunes habremos terminado.",
+                    "Para el lunes ya habremos terminado.",
+                    "Habremos terminado para el lunes.",
+                    "El lunes ya habremos terminado.",
+                    "Para el lunes habremos acabado.",
+                    "Para el lunes ya habremos acabado."
+                  ],
+                  "items": [
+                    "es.rule.future-perfect-form",
+                    "es.rule.future-perfect-time-limit"
+                  ]
+                },
+                {
+                  "prompt": "Someone is knocking. Who can it be at this hour?",
+                  "answers": [
+                    "Tocan a la puerta. ¿Quién será a estas horas?",
+                    "Alguien toca a la puerta. ¿Quién será a estas horas?",
+                    "Están tocando. ¿Quién será a estas horas?",
+                    "Alguien está tocando. ¿Quién será a estas horas?",
+                    "Tocan. ¿Quién será a estas horas?",
+                    "Alguien toca. ¿Quién será a estas horas?",
+                    "Están tocando a la puerta. ¿Quién será a estas horas?",
+                    "Alguien está tocando a la puerta. ¿Quién será a estas horas?"
+                  ],
+                  "items": [
+                    "es.rule.supposition-question"
+                  ]
+                },
+                {
+                  "prompt": "She must have left already.",
+                  "answers": [
+                    "Ya se habrá ido.",
+                    "Se habrá ido ya.",
+                    "Ya habrá salido.",
+                    "Ya debe de haberse ido.",
+                    "Ya se debe de haber ido.",
+                    "Debe de haberse ido ya.",
+                    "Ya debe haberse ido.",
+                    "Ya se debe haber ido.",
+                    "Ya debe de haber salido.",
+                    "Ya tiene que haberse ido.",
+                    "Ya se habrá marchado."
+                  ],
+                  "items": [
+                    "es.rule.supposition-future-perfect",
+                    "es.rule.deber-de-supposition"
+                  ]
+                },
+                {
+                  "prompt": "I am sorry for not having called you sooner.",
+                  "answers": [
+                    "Perdón por no haberte llamado antes.",
+                    "Perdona por no haberte llamado antes.",
+                    "Perdóname por no haberte llamado antes.",
+                    "Siento no haberte llamado antes.",
+                    "Lamento no haberte llamado antes.",
+                    "Perdón por no haberlo llamado antes.",
+                    "Perdón por no haberla llamado antes.",
+                    "Perdone por no haberlo llamado antes.",
+                    "Perdone por no haberla llamado antes.",
+                    "Siento no haberlo llamado antes.",
+                    "Siento no haberla llamado antes.",
+                    "Lamento no haberlo llamado antes.",
+                    "Lamento no haberla llamado antes.",
+                    "Disculpa por no haberte llamado antes.",
+                    "Disculpe por no haberlo llamado antes.",
+                    "Disculpe por no haberla llamado antes."
+                  ],
+                  "items": [
+                    "es.rule.perfect-infinitive-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "After having read the letter, he tore it up.",
+                  "answers": [
+                    "Después de haber leído la carta, la rompió.",
+                    "Después de haber leído la carta la rompió.",
+                    "Tras haber leído la carta, la rompió.",
+                    "Luego de haber leído la carta, la rompió.",
+                    "Después de leer la carta, la rompió."
+                  ],
+                  "items": [
+                    "es.rule.perfect-infinitive-after-preposition"
+                  ]
+                },
+                {
+                  "prompt": "It may be that they have not arrived yet.",
+                  "answers": [
+                    "Puede que todavía no hayan llegado.",
+                    "Puede que aún no hayan llegado.",
+                    "Puede que no hayan llegado todavía.",
+                    "Puede que no hayan llegado aún.",
+                    "Puede ser que todavía no hayan llegado.",
+                    "Puede ser que aún no hayan llegado.",
+                    "Puede ser que no hayan llegado todavía.",
+                    "Es posible que todavía no hayan llegado.",
+                    "Es posible que aún no hayan llegado.",
+                    "Es posible que no hayan llegado todavía."
+                  ],
+                  "items": [
+                    "es.rule.puede-que-subjunctive",
+                    "es.rule.sequence-present-perfect"
+                  ]
+                },
+                {
+                  "prompt": "I was hoping that you had received my letter.",
+                  "answers": [
+                    "Esperaba que hubieras recibido mi carta.",
+                    "Esperaba que hubieses recibido mi carta.",
+                    "Esperaba que hubiera recibido mi carta.",
+                    "Esperaba que hubiese recibido mi carta.",
+                    "Esperaba que hubieran recibido mi carta.",
+                    "Esperaba que hubiesen recibido mi carta.",
+                    "Esperaba que ya hubieras recibido mi carta.",
+                    "Esperaba que ya hubiera recibido mi carta.",
+                    "Esperaba que ya hubieran recibido mi carta."
+                  ],
+                  "items": [
+                    "es.rule.sequence-past-pluperfect"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dictado",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Escucha cada oración y escríbela. Puedes oírla las veces que quieras.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Para el viernes ya habré terminado el informe.",
+                "¿Quién será a estas horas?",
+                "Gracias por haber venido.",
+                "Debe de haber sido un error.",
+                "Esperaba que ya hubieras llegado."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Escribe un correo de ocho a diez oraciones a alguien que no ha contestado tu última carta. Di qué esperabas, qué supones que habrá pasado, qué habrás hecho tú para el fin de mes, y agradécele algo que hizo por ti.",
+                "english": "Write an email of eight to ten sentences in Spanish to someone who has not answered your last letter. Say what you were hoping for, what you suppose has happened, and what you will have done by the end of the month, and thank them for something they did for you."
+              },
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Respuestas para repasar",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
