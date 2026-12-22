@@ -1,0 +1,774 @@
+{
+  "id": "unit-a2-1-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: telling a story",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the simple past.",
+              "prompts": [
+                {
+                  "prompt": "Als Kind ___ ich mit meinen Eltern und einem alten Hund in einem kleinen Dorf. (leben)",
+                  "answers": [
+                    "lebte",
+                    "Als Kind lebte ich mit meinen Eltern und einem alten Hund in einem kleinen Dorf.",
+                    "Lebte"
+                  ],
+                  "items": [
+                    "de.rule.simple-past-regular",
+                    "de.verb.leben",
+                    "de.chunk.als-kind"
+                  ]
+                },
+                {
+                  "prompt": "An einem Abend ___ der Hund nicht nach Hause. (kommen)",
+                  "answers": [
+                    "kam",
+                    "An einem Abend kam der Hund nicht nach Hause.",
+                    "Kam"
+                  ],
+                  "items": [
+                    "de.rule.simple-past-strong",
+                    "de.verb.kommen"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ nicht schlafen. (können)",
+                  "answers": [
+                    "konnte",
+                    "Ich konnte nicht schlafen.",
+                    "Konnte"
+                  ],
+                  "items": [
+                    "de.rule.modal-past-forms",
+                    "de.rule.modal-past-bracket"
+                  ]
+                },
+                {
+                  "prompt": "Mein Vater und ich ___ in den Wald. (gehen)",
+                  "answers": [
+                    "gingen",
+                    "Mein Vater und ich gingen in den Wald.",
+                    "Gingen"
+                  ],
+                  "items": [
+                    "de.rule.simple-past-strong",
+                    "de.noun.wald"
+                  ]
+                },
+                {
+                  "prompt": "Plötzlich ___ wir ein Licht. (sehen)",
+                  "answers": [
+                    "sahen",
+                    "Plötzlich sahen wir ein Licht.",
+                    "Sahen"
+                  ],
+                  "items": [
+                    "de.rule.simple-past-strong",
+                    "de.word.ploetzlich",
+                    "de.noun.licht"
+                  ]
+                },
+                {
+                  "prompt": "Der Hund ___ vor einem alten Haus und bellte. (sitzen)",
+                  "answers": [
+                    "saß",
+                    "Der Hund saß vor einem alten Haus und bellte.",
+                    "Saß"
+                  ],
+                  "items": [
+                    "de.rule.simple-past-strong",
+                    "de.noun.hund",
+                    "de.verb.bellen"
+                  ]
+                },
+                {
+                  "prompt": "Zu Hause ___ meine Mutter ihm Wasser. (bringen)",
+                  "answers": [
+                    "brachte",
+                    "Zu Hause brachte meine Mutter ihm Wasser.",
+                    "Brachte"
+                  ],
+                  "items": [
+                    "de.rule.simple-past-mixed"
+                  ]
+                },
+                {
+                  "prompt": "Danach ___ er nie wieder allein in den Wald gehen. (dürfen)",
+                  "answers": [
+                    "durfte",
+                    "Danach durfte er nie wieder allein in den Wald gehen.",
+                    "Durfte"
+                  ],
+                  "items": [
+                    "de.rule.durfte-sollte",
+                    "de.word.danach",
+                    "de.word.allein"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write als or wenn.",
+              "prompts": [
+                {
+                  "prompt": "___ ich zehn Jahre alt war, verletzte ich mich am Bein.",
+                  "answers": [
+                    "Als",
+                    "Als ich zehn Jahre alt war, verletzte ich mich am Bein.",
+                    "als"
+                  ],
+                  "items": [
+                    "de.rule.als-one-time-in-the-past",
+                    "de.word.als-when",
+                    "de.verb.verletzen",
+                    "de.noun.bein"
+                  ]
+                },
+                {
+                  "prompt": "Immer ___ ich mich verspätete, wartete mein Bruder vor der Schule auf mich.",
+                  "answers": [
+                    "wenn",
+                    "Immer wenn ich mich verspätete, wartete mein Bruder vor der Schule auf mich.",
+                    "Wenn"
+                  ],
+                  "items": [
+                    "de.rule.wenn-again-and-again",
+                    "de.verb.verspaeten"
+                  ]
+                },
+                {
+                  "prompt": "Ich putzte mir gerade die Zähne, ___ meine Mutter mich rief.",
+                  "answers": [
+                    "als",
+                    "Ich putzte mir gerade die Zähne, als meine Mutter mich rief.",
+                    "Als"
+                  ],
+                  "items": [
+                    "de.rule.als-one-time-in-the-past",
+                    "de.word.als-when",
+                    "de.verb.putzen",
+                    "de.verb.rufen"
+                  ]
+                },
+                {
+                  "prompt": "___ du dich nicht gut fühlst, musst du zu Hause bleiben.",
+                  "answers": [
+                    "Wenn",
+                    "Wenn du dich nicht gut fühlst, musst du zu Hause bleiben.",
+                    "wenn"
+                  ],
+                  "items": [
+                    "de.rule.wenn-again-and-again",
+                    "de.verb.fuehlen"
+                  ]
+                }
+              ],
+              "fixed": true
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the form that is named in parentheses.",
+              "prompts": [
+                {
+                  "prompt": "Mein Bruder ist zwei Jahre ___ als ich. (alt, Komparativ)",
+                  "answers": [
+                    "älter",
+                    "Mein Bruder ist zwei Jahre älter als ich.",
+                    "Älter"
+                  ],
+                  "items": [
+                    "de.rule.comparative-umlaut",
+                    "de.rule.als-and-so-wie"
+                  ]
+                },
+                {
+                  "prompt": "Die Wohnungen im Dorf waren ___ als in der Stadt. (billig, Komparativ)",
+                  "answers": [
+                    "billiger",
+                    "Die Wohnungen im Dorf waren billiger als in der Stadt.",
+                    "Billiger"
+                  ],
+                  "items": [
+                    "de.rule.comparative-er",
+                    "de.word.billig",
+                    "de.noun.dorf"
+                  ]
+                },
+                {
+                  "prompt": "In der Nacht war es am ___. (kalt, Superlativ)",
+                  "answers": [
+                    "kältesten",
+                    "In der Nacht war es am kältesten.",
+                    "Kältesten"
+                  ],
+                  "items": [
+                    "de.rule.superlative-am",
+                    "de.rule.comparative-umlaut"
+                  ]
+                },
+                {
+                  "prompt": "Meine Schwester hatte die ___ Noten in der Klasse. (gut, Superlativ)",
+                  "answers": [
+                    "besten",
+                    "Meine Schwester hatte die besten Noten in der Klasse.",
+                    "Besten"
+                  ],
+                  "items": [
+                    "de.rule.gut-besser-am-besten",
+                    "de.rule.superlative-before-noun",
+                    "de.noun.note"
+                  ]
+                }
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Übersetze ins Deutsche.",
+                "english": "Translate into German."
+              },
+              "prompts": [
+                {
+                  "prompt": "When I was a child, I was not allowed to play outside alone.",
+                  "answers": [
+                    "Als ich ein Kind war, durfte ich nicht allein draußen spielen.",
+                    "Als ich ein Kind war, durfte ich nicht alleine draußen spielen.",
+                    "Als ich ein Kind war, durfte ich draußen nicht allein spielen.",
+                    "Als ich ein Kind war, durfte ich draußen nicht alleine spielen.",
+                    "Als ich Kind war, durfte ich nicht allein draußen spielen.",
+                    "Als ich Kind war, durfte ich nicht alleine draußen spielen.",
+                    "Als ich Kind war, durfte ich draußen nicht allein spielen.",
+                    "Als ich Kind war, durfte ich draußen nicht alleine spielen.",
+                    "Als ich klein war, durfte ich nicht allein draußen spielen.",
+                    "Als ich klein war, durfte ich nicht alleine draußen spielen.",
+                    "Als ich klein war, durfte ich draußen nicht allein spielen.",
+                    "Als ich klein war, durfte ich draußen nicht alleine spielen.",
+                    "Als Kind durfte ich nicht allein draußen spielen.",
+                    "Als Kind durfte ich nicht alleine draußen spielen.",
+                    "Als Kind durfte ich draußen nicht allein spielen.",
+                    "Als Kind durfte ich draußen nicht alleine spielen.",
+                    "Ich durfte nicht allein draußen spielen, als ich ein Kind war.",
+                    "Ich durfte nicht allein draußen spielen, als ich Kind war.",
+                    "Ich durfte nicht allein draußen spielen, als ich klein war.",
+                    "Ich durfte nicht alleine draußen spielen, als ich ein Kind war.",
+                    "Ich durfte nicht alleine draußen spielen, als ich Kind war.",
+                    "Ich durfte nicht alleine draußen spielen, als ich klein war.",
+                    "Ich durfte draußen nicht allein spielen, als ich ein Kind war.",
+                    "Ich durfte draußen nicht allein spielen, als ich Kind war.",
+                    "Ich durfte draußen nicht allein spielen, als ich klein war.",
+                    "Ich durfte draußen nicht alleine spielen, als ich ein Kind war.",
+                    "Ich durfte draußen nicht alleine spielen, als ich Kind war.",
+                    "Ich durfte draußen nicht alleine spielen, als ich klein war.",
+                    "Ich durfte als Kind nicht allein draußen spielen.",
+                    "Ich durfte als Kind nicht alleine draußen spielen.",
+                    "Ich durfte als Kind draußen nicht allein spielen.",
+                    "Ich durfte als Kind draußen nicht alleine spielen."
+                  ],
+                  "items": [
+                    "de.rule.als-one-time-in-the-past",
+                    "de.word.als-when",
+                    "de.rule.durfte-sollte",
+                    "de.word.draussen",
+                    "de.word.allein"
+                  ]
+                },
+                {
+                  "prompt": "Before we ate, we had to wash our hands.",
+                  "answers": [
+                    "Bevor wir aßen, mussten wir uns die Hände waschen.",
+                    "Bevor wir gegessen haben, mussten wir uns die Hände waschen.",
+                    "Vor dem Essen mussten wir uns die Hände waschen.",
+                    "Wir mussten uns die Hände waschen, bevor wir aßen.",
+                    "Wir mussten uns die Hände waschen, bevor wir gegessen haben.",
+                    "Wir mussten uns vor dem Essen die Hände waschen."
+                  ],
+                  "items": [
+                    "de.rule.bevor-waehrend-bis",
+                    "de.word.bevor",
+                    "de.rule.reflexive-dative",
+                    "de.verb.waschen",
+                    "de.noun.hand",
+                    "de.rule.modal-past-forms"
+                  ]
+                },
+                {
+                  "prompt": "I hurried because I did not want to be late.",
+                  "answers": [
+                    "Ich beeilte mich, weil ich mich nicht verspäten wollte.",
+                    "Ich beeilte mich, weil ich nicht zu spät kommen wollte.",
+                    "Ich beeilte mich, weil ich nicht zu spät sein wollte.",
+                    "Ich beeilte mich, denn ich wollte mich nicht verspäten.",
+                    "Ich beeilte mich, denn ich wollte nicht zu spät kommen.",
+                    "Ich beeilte mich, denn ich wollte nicht zu spät sein.",
+                    "Ich habe mich beeilt, weil ich mich nicht verspäten wollte.",
+                    "Ich habe mich beeilt, weil ich nicht zu spät kommen wollte.",
+                    "Ich habe mich beeilt, weil ich nicht zu spät sein wollte.",
+                    "Ich habe mich beeilt, denn ich wollte mich nicht verspäten.",
+                    "Ich habe mich beeilt, denn ich wollte nicht zu spät kommen.",
+                    "Ich habe mich beeilt, denn ich wollte nicht zu spät sein.",
+                    "Weil ich mich nicht verspäten wollte, beeilte ich mich.",
+                    "Weil ich mich nicht verspäten wollte, habe ich mich beeilt.",
+                    "Weil ich nicht zu spät kommen wollte, beeilte ich mich.",
+                    "Weil ich nicht zu spät kommen wollte, habe ich mich beeilt.",
+                    "Weil ich nicht zu spät sein wollte, beeilte ich mich.",
+                    "Weil ich nicht zu spät sein wollte, habe ich mich beeilt."
+                  ],
+                  "items": [
+                    "de.verb.beeilen",
+                    "de.verb.verspaeten",
+                    "de.rule.reflexive-word-order",
+                    "de.rule.modal-past-bracket"
+                  ]
+                },
+                {
+                  "prompt": "After the children had gone to bed, the parents rested.",
+                  "answers": [
+                    "Nachdem die Kinder ins Bett gegangen waren, ruhten sich die Eltern aus.",
+                    "Nachdem die Kinder ins Bett gegangen waren, ruhten die Eltern sich aus.",
+                    "Nachdem die Kinder ins Bett gegangen waren, haben sich die Eltern ausgeruht.",
+                    "Nachdem die Kinder ins Bett gegangen waren, haben die Eltern sich ausgeruht.",
+                    "Nachdem die Kinder ins Bett gegangen waren, erholten sich die Eltern.",
+                    "Nachdem die Kinder ins Bett gegangen waren, erholten die Eltern sich.",
+                    "Nachdem die Kinder ins Bett gegangen waren, haben sich die Eltern erholt.",
+                    "Nachdem die Kinder ins Bett gegangen waren, haben die Eltern sich erholt.",
+                    "Nachdem die Kinder zu Bett gegangen waren, ruhten sich die Eltern aus.",
+                    "Nachdem die Kinder zu Bett gegangen waren, ruhten die Eltern sich aus.",
+                    "Nachdem die Kinder zu Bett gegangen waren, haben sich die Eltern ausgeruht.",
+                    "Nachdem die Kinder zu Bett gegangen waren, haben die Eltern sich ausgeruht.",
+                    "Nachdem die Kinder zu Bett gegangen waren, erholten sich die Eltern.",
+                    "Nachdem die Kinder zu Bett gegangen waren, erholten die Eltern sich.",
+                    "Nachdem die Kinder zu Bett gegangen waren, haben sich die Eltern erholt.",
+                    "Nachdem die Kinder zu Bett gegangen waren, haben die Eltern sich erholt.",
+                    "Die Eltern ruhten sich aus, nachdem die Kinder ins Bett gegangen waren.",
+                    "Die Eltern ruhten sich aus, nachdem die Kinder zu Bett gegangen waren.",
+                    "Die Eltern haben sich ausgeruht, nachdem die Kinder ins Bett gegangen waren.",
+                    "Die Eltern haben sich ausgeruht, nachdem die Kinder zu Bett gegangen waren.",
+                    "Die Eltern erholten sich, nachdem die Kinder ins Bett gegangen waren.",
+                    "Die Eltern erholten sich, nachdem die Kinder zu Bett gegangen waren.",
+                    "Die Eltern haben sich erholt, nachdem die Kinder ins Bett gegangen waren.",
+                    "Die Eltern haben sich erholt, nachdem die Kinder zu Bett gegangen waren."
+                  ],
+                  "items": [
+                    "de.rule.nachdem-past-perfect",
+                    "de.rule.past-perfect",
+                    "de.word.nachdem",
+                    "de.verb.ausruhen"
+                  ]
+                },
+                {
+                  "prompt": "My sister was older than me, but I was taller.",
+                  "answers": [
+                    "Meine Schwester war älter als ich, aber ich war größer."
+                  ],
+                  "items": [
+                    "de.rule.comparative-umlaut",
+                    "de.rule.als-and-so-wie"
+                  ]
+                },
+                {
+                  "prompt": "Whenever it rained, we stayed at home.",
+                  "answers": [
+                    "Immer wenn es regnete, blieben wir zu Hause.",
+                    "Immer wenn es regnete, blieben wir zuhause.",
+                    "Immer wenn es regnete, sind wir zu Hause geblieben.",
+                    "Immer wenn es regnete, sind wir zuhause geblieben.",
+                    "Wenn es regnete, blieben wir zu Hause.",
+                    "Wenn es regnete, blieben wir zuhause.",
+                    "Wenn es regnete, sind wir zu Hause geblieben.",
+                    "Wenn es regnete, sind wir zuhause geblieben.",
+                    "Jedes Mal, wenn es regnete, blieben wir zu Hause.",
+                    "Jedes Mal, wenn es regnete, blieben wir zuhause.",
+                    "Jedes Mal, wenn es regnete, sind wir zu Hause geblieben.",
+                    "Jedes Mal, wenn es regnete, sind wir zuhause geblieben.",
+                    "Wenn es regnete, blieben wir immer zu Hause.",
+                    "Wenn es regnete, blieben wir immer zuhause.",
+                    "Wenn es regnete, sind wir immer zu Hause geblieben.",
+                    "Wenn es regnete, sind wir immer zuhause geblieben.",
+                    "Immer wenn es geregnet hat, sind wir zu Hause geblieben.",
+                    "Immer wenn es geregnet hat, sind wir zuhause geblieben.",
+                    "Immer wenn es geregnet hat, sind wir immer zu Hause geblieben.",
+                    "Immer wenn es geregnet hat, sind wir immer zuhause geblieben.",
+                    "Wenn es geregnet hat, sind wir zu Hause geblieben.",
+                    "Wenn es geregnet hat, sind wir zuhause geblieben.",
+                    "Wenn es geregnet hat, sind wir immer zu Hause geblieben.",
+                    "Wenn es geregnet hat, sind wir immer zuhause geblieben.",
+                    "Wir blieben zu Hause, wenn es regnete.",
+                    "Wir blieben zuhause, wenn es regnete.",
+                    "Wir blieben immer zu Hause, wenn es regnete.",
+                    "Wir blieben immer zuhause, wenn es regnete.",
+                    "Wir sind zu Hause geblieben, wenn es regnete.",
+                    "Wir sind zuhause geblieben, wenn es regnete.",
+                    "Wir sind immer zu Hause geblieben, wenn es regnete.",
+                    "Wir sind immer zuhause geblieben, wenn es regnete."
+                  ],
+                  "items": [
+                    "de.rule.wenn-again-and-again",
+                    "de.rule.simple-past-strong",
+                    "de.verb.regnen",
+                    "de.verb.bleiben"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Übersetze ins Englische.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Während die Mutter kochte, räumten die Kinder ihre Zimmer auf.",
+                  "target": true,
+                  "answers": [
+                    "While the mother cooked, the children tidied up their rooms.",
+                    "While the mother cooked, the children tidied their rooms.",
+                    "While the mother cooked, the children cleaned up their rooms.",
+                    "While the mother cooked, the children cleaned their rooms.",
+                    "While the mother cooked, the children were tidying up their rooms.",
+                    "While the mother cooked, the children were cleaning up their rooms.",
+                    "While the mother was cooking, the children tidied up their rooms.",
+                    "While the mother was cooking, the children tidied their rooms.",
+                    "While the mother was cooking, the children cleaned up their rooms.",
+                    "While the mother was cooking, the children cleaned their rooms.",
+                    "While the mother was cooking, the children were tidying up their rooms.",
+                    "While the mother was cooking, the children were cleaning up their rooms.",
+                    "While their mother cooked, the children tidied up their rooms.",
+                    "While their mother cooked, the children tidied their rooms.",
+                    "While their mother cooked, the children cleaned up their rooms.",
+                    "While their mother cooked, the children cleaned their rooms.",
+                    "While their mother cooked, the children were tidying up their rooms.",
+                    "While their mother cooked, the children were cleaning up their rooms.",
+                    "While their mother was cooking, the children tidied up their rooms.",
+                    "While their mother was cooking, the children tidied their rooms.",
+                    "While their mother was cooking, the children cleaned up their rooms.",
+                    "While their mother was cooking, the children cleaned their rooms.",
+                    "While their mother was cooking, the children were tidying up their rooms.",
+                    "While their mother was cooking, the children were cleaning up their rooms.",
+                    "While Mother cooked, the children tidied up their rooms.",
+                    "While Mother cooked, the children tidied their rooms.",
+                    "While Mother cooked, the children cleaned up their rooms.",
+                    "While Mother cooked, the children cleaned their rooms.",
+                    "While Mother cooked, the children were tidying up their rooms.",
+                    "While Mother cooked, the children were cleaning up their rooms.",
+                    "While Mother was cooking, the children tidied up their rooms.",
+                    "While Mother was cooking, the children tidied their rooms.",
+                    "While Mother was cooking, the children cleaned up their rooms.",
+                    "While Mother was cooking, the children cleaned their rooms.",
+                    "While Mother was cooking, the children were tidying up their rooms.",
+                    "While Mother was cooking, the children were cleaning up their rooms.",
+                    "While Mom cooked, the children tidied up their rooms.",
+                    "While Mom cooked, the children tidied their rooms.",
+                    "While Mom cooked, the children cleaned up their rooms.",
+                    "While Mom cooked, the children cleaned their rooms.",
+                    "While Mom cooked, the children were tidying up their rooms.",
+                    "While Mom cooked, the children were cleaning up their rooms.",
+                    "While Mom was cooking, the children tidied up their rooms.",
+                    "While Mom was cooking, the children tidied their rooms.",
+                    "While Mom was cooking, the children cleaned up their rooms.",
+                    "While Mom was cooking, the children cleaned their rooms.",
+                    "While Mom was cooking, the children were tidying up their rooms.",
+                    "While Mom was cooking, the children were cleaning up their rooms.",
+                    "The children tidied up their rooms while the mother cooked.",
+                    "The children tidied up their rooms while the mother was cooking.",
+                    "The children tidied up their rooms while their mother cooked.",
+                    "The children tidied up their rooms while their mother was cooking.",
+                    "The children tidied up their rooms while Mother cooked.",
+                    "The children tidied up their rooms while Mother was cooking.",
+                    "The children tidied up their rooms while Mom cooked.",
+                    "The children tidied up their rooms while Mom was cooking.",
+                    "The children tidied their rooms while the mother cooked.",
+                    "The children tidied their rooms while the mother was cooking.",
+                    "The children tidied their rooms while their mother cooked.",
+                    "The children tidied their rooms while their mother was cooking.",
+                    "The children tidied their rooms while Mother cooked.",
+                    "The children tidied their rooms while Mother was cooking.",
+                    "The children tidied their rooms while Mom cooked.",
+                    "The children tidied their rooms while Mom was cooking.",
+                    "The children cleaned up their rooms while the mother cooked.",
+                    "The children cleaned up their rooms while the mother was cooking.",
+                    "The children cleaned up their rooms while their mother cooked.",
+                    "The children cleaned up their rooms while their mother was cooking.",
+                    "The children cleaned up their rooms while Mother cooked.",
+                    "The children cleaned up their rooms while Mother was cooking.",
+                    "The children cleaned up their rooms while Mom cooked.",
+                    "The children cleaned up their rooms while Mom was cooking.",
+                    "The children cleaned their rooms while the mother cooked.",
+                    "The children cleaned their rooms while the mother was cooking.",
+                    "The children cleaned their rooms while their mother cooked.",
+                    "The children cleaned their rooms while their mother was cooking.",
+                    "The children cleaned their rooms while Mother cooked.",
+                    "The children cleaned their rooms while Mother was cooking.",
+                    "The children cleaned their rooms while Mom cooked.",
+                    "The children cleaned their rooms while Mom was cooking.",
+                    "The children were tidying up their rooms while the mother cooked.",
+                    "The children were tidying up their rooms while the mother was cooking.",
+                    "The children were tidying up their rooms while their mother cooked.",
+                    "The children were tidying up their rooms while their mother was cooking.",
+                    "The children were tidying up their rooms while Mother cooked.",
+                    "The children were tidying up their rooms while Mother was cooking.",
+                    "The children were tidying up their rooms while Mom cooked.",
+                    "The children were tidying up their rooms while Mom was cooking.",
+                    "The children were cleaning up their rooms while the mother cooked.",
+                    "The children were cleaning up their rooms while the mother was cooking.",
+                    "The children were cleaning up their rooms while their mother cooked.",
+                    "The children were cleaning up their rooms while their mother was cooking.",
+                    "The children were cleaning up their rooms while Mother cooked.",
+                    "The children were cleaning up their rooms while Mother was cooking.",
+                    "The children were cleaning up their rooms while Mom cooked.",
+                    "The children were cleaning up their rooms while Mom was cooking."
+                  ],
+                  "items": [
+                    "de.rule.bevor-waehrend-bis",
+                    "de.word.waehrend",
+                    "de.verb.aufraeumen",
+                    "de.rule.simple-past-separable"
+                  ]
+                },
+                {
+                  "prompt": "Als Kind konnte ich schneller laufen als mein Bruder.",
+                  "target": true,
+                  "answers": [
+                    "As a child, I could run faster than my brother.",
+                    "As a child, I could run faster than my brother could.",
+                    "As a child, I could run faster than my brother did.",
+                    "As a child, I was able to run faster than my brother.",
+                    "As a child, I was able to run faster than my brother could.",
+                    "As a child, I was able to run faster than my brother did.",
+                    "As a child I could run faster than my brother.",
+                    "As a child I could run faster than my brother could.",
+                    "As a child I could run faster than my brother did.",
+                    "As a child I was able to run faster than my brother.",
+                    "As a child I was able to run faster than my brother could.",
+                    "As a child I was able to run faster than my brother did.",
+                    "When I was a child, I could run faster than my brother.",
+                    "When I was a child, I could run faster than my brother could.",
+                    "When I was a child, I could run faster than my brother did.",
+                    "When I was a child, I was able to run faster than my brother.",
+                    "When I was a child, I was able to run faster than my brother could.",
+                    "When I was a child, I was able to run faster than my brother did.",
+                    "When I was a child I could run faster than my brother.",
+                    "When I was a child I could run faster than my brother could.",
+                    "When I was a child I could run faster than my brother did.",
+                    "When I was a child I was able to run faster than my brother.",
+                    "When I was a child I was able to run faster than my brother could.",
+                    "When I was a child I was able to run faster than my brother did.",
+                    "As a kid, I could run faster than my brother.",
+                    "As a kid, I could run faster than my brother could.",
+                    "As a kid, I could run faster than my brother did.",
+                    "As a kid, I was able to run faster than my brother.",
+                    "As a kid, I was able to run faster than my brother could.",
+                    "As a kid, I was able to run faster than my brother did.",
+                    "As a kid I could run faster than my brother.",
+                    "As a kid I could run faster than my brother could.",
+                    "As a kid I could run faster than my brother did.",
+                    "As a kid I was able to run faster than my brother.",
+                    "As a kid I was able to run faster than my brother could.",
+                    "As a kid I was able to run faster than my brother did.",
+                    "When I was a kid, I could run faster than my brother.",
+                    "When I was a kid, I could run faster than my brother could.",
+                    "When I was a kid, I could run faster than my brother did.",
+                    "When I was a kid, I was able to run faster than my brother.",
+                    "When I was a kid, I was able to run faster than my brother could.",
+                    "When I was a kid, I was able to run faster than my brother did.",
+                    "When I was a kid I could run faster than my brother.",
+                    "When I was a kid I could run faster than my brother could.",
+                    "When I was a kid I could run faster than my brother did.",
+                    "When I was a kid I was able to run faster than my brother.",
+                    "When I was a kid I was able to run faster than my brother could.",
+                    "When I was a kid I was able to run faster than my brother did.",
+                    "I could run faster than my brother as a child.",
+                    "I could run faster than my brother as a kid.",
+                    "I could run faster than my brother when I was a child.",
+                    "I could run faster than my brother when I was a kid.",
+                    "I was able to run faster than my brother as a child.",
+                    "I was able to run faster than my brother as a kid.",
+                    "I was able to run faster than my brother when I was a child.",
+                    "I was able to run faster than my brother when I was a kid."
+                  ],
+                  "items": [
+                    "de.chunk.als-kind",
+                    "de.rule.modal-past-forms",
+                    "de.rule.comparative-er",
+                    "de.rule.als-and-so-wie",
+                    "de.verb.laufen"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben uns lange nicht gesehen, aber ich erinnere mich gut an dich.",
+                  "target": true,
+                  "answers": [
+                    "We have not seen each other for a long time, but I remember you well.",
+                    "We have not seen each other for a long time but I remember you well.",
+                    "We have not seen each other in a long time, but I remember you well.",
+                    "We have not seen each other in a long time but I remember you well.",
+                    "We have not seen each other for a long while, but I remember you well.",
+                    "We have not seen each other for a long while but I remember you well.",
+                    "We have not seen each other in a long while, but I remember you well.",
+                    "We have not seen each other in a long while but I remember you well.",
+                    "We haven't seen each other for a long time, but I remember you well.",
+                    "We haven't seen each other for a long time but I remember you well.",
+                    "We haven't seen each other in a long time, but I remember you well.",
+                    "We haven't seen each other in a long time but I remember you well.",
+                    "We haven't seen each other for a long while, but I remember you well.",
+                    "We haven't seen each other for a long while but I remember you well.",
+                    "We haven't seen each other in a long while, but I remember you well.",
+                    "We haven't seen each other in a long while but I remember you well.",
+                    "We haven’t seen each other for a long time, but I remember you well.",
+                    "We haven’t seen each other for a long time but I remember you well.",
+                    "We haven’t seen each other in a long time, but I remember you well.",
+                    "We haven’t seen each other in a long time but I remember you well.",
+                    "We haven’t seen each other for a long while, but I remember you well.",
+                    "We haven’t seen each other for a long while but I remember you well.",
+                    "We haven’t seen each other in a long while, but I remember you well.",
+                    "We haven’t seen each other in a long while but I remember you well.",
+                    "We did not see each other for a long time, but I remember you well.",
+                    "We did not see each other for a long time but I remember you well.",
+                    "We did not see each other in a long time, but I remember you well.",
+                    "We did not see each other in a long time but I remember you well.",
+                    "We did not see each other for a long while, but I remember you well.",
+                    "We did not see each other for a long while but I remember you well.",
+                    "We did not see each other in a long while, but I remember you well.",
+                    "We did not see each other in a long while but I remember you well."
+                  ],
+                  "items": [
+                    "de.rule.reflexive-each-other",
+                    "de.verb.erinnern",
+                    "de.rule.reflexive-prepositions"
+                  ]
+                },
+                {
+                  "prompt": "Nachdem der Räuber das Geld gestohlen hatte, verhaftete ihn die Polizei.",
+                  "target": true,
+                  "answers": [
+                    "After the robber had stolen the money, the police arrested him.",
+                    "After the robber had stolen the money, he was arrested by the police.",
+                    "After the robber stole the money, the police arrested him.",
+                    "After the robber stole the money, he was arrested by the police.",
+                    "After the thief had stolen the money, the police arrested him.",
+                    "After the thief had stolen the money, he was arrested by the police.",
+                    "After the thief stole the money, the police arrested him.",
+                    "After the thief stole the money, he was arrested by the police.",
+                    "The police arrested the robber after he had stolen the money.",
+                    "The police arrested the robber after he stole the money.",
+                    "The police arrested the thief after he had stolen the money.",
+                    "The police arrested the thief after he stole the money."
+                  ],
+                  "items": [
+                    "de.rule.nachdem-past-perfect",
+                    "de.verb.stehlen",
+                    "de.verb.verhaften",
+                    "de.noun.raeuber",
+                    "de.noun.polizei"
+                  ]
+                },
+                {
+                  "prompt": "Der jüngste Schüler in der Klasse hatte die besten Noten.",
+                  "target": true,
+                  "answers": [
+                    "The youngest student in the class had the best grades.",
+                    "The youngest student in the class had the best marks.",
+                    "The youngest student in his class had the best grades.",
+                    "The youngest student in his class had the best marks.",
+                    "The youngest student in class had the best grades.",
+                    "The youngest student in class had the best marks.",
+                    "The youngest student in the grade had the best grades.",
+                    "The youngest student in the grade had the best marks.",
+                    "The youngest pupil in the class had the best grades.",
+                    "The youngest pupil in the class had the best marks.",
+                    "The youngest pupil in his class had the best grades.",
+                    "The youngest pupil in his class had the best marks.",
+                    "The youngest pupil in class had the best grades.",
+                    "The youngest pupil in class had the best marks.",
+                    "The youngest pupil in the grade had the best grades.",
+                    "The youngest pupil in the grade had the best marks.",
+                    "The youngest schoolboy in the class had the best grades.",
+                    "The youngest schoolboy in the class had the best marks.",
+                    "The youngest schoolboy in his class had the best grades.",
+                    "The youngest schoolboy in his class had the best marks.",
+                    "The youngest schoolboy in class had the best grades.",
+                    "The youngest schoolboy in class had the best marks.",
+                    "The youngest schoolboy in the grade had the best grades.",
+                    "The youngest schoolboy in the grade had the best marks.",
+                    "The youngest boy in the class had the best grades.",
+                    "The youngest boy in the class had the best marks.",
+                    "The youngest boy in his class had the best grades.",
+                    "The youngest boy in his class had the best marks.",
+                    "The youngest boy in class had the best grades.",
+                    "The youngest boy in class had the best marks.",
+                    "The youngest boy in the grade had the best grades.",
+                    "The youngest boy in the grade had the best marks."
+                  ],
+                  "items": [
+                    "de.rule.superlative-before-noun",
+                    "de.rule.comparative-umlaut",
+                    "de.rule.gut-besser-am-besten",
+                    "de.noun.schueler",
+                    "de.noun.klasse",
+                    "de.noun.note"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Höre jeden Satz und schreibe ihn auf. Du kannst einen Satz so oft hören, wie du möchtest.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Als ich ein Kind war, wohnten wir in einem Dorf.",
+                "Ich musste jeden Tag mein Zimmer aufräumen.",
+                "Plötzlich sprang die Katze auf den Tisch.",
+                "Nachdem wir gegessen hatten, gingen wir in den Wald.",
+                "Ich freue mich sehr auf das Wochenende.",
+                "Im Süden sind die Berge am höchsten."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences about your childhood. Say where you lived when you were a child, what you had to do at home, what you were not allowed to do, what you did whenever you had free time, what you looked forward to, and who in your family was older or younger than you. Use als and wenn, and the simple past of sein, haben, and the modal verbs. Use the perfect for a verb whose simple past you do not know.",
+              "prompts": [
+                {
+                  "prompt": ""
+                }
+              ],
+              "long": true
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

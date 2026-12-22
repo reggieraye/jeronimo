@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- German A2, Unit 1, is written as a draft: five sections and a review test. It was proofread and walked through before Reggie saw it. `docs/outlines/german-a2-unit-1.md`.
+- At A2 only the short repeated instructions are in the language. A longer instruction that names a tense stays in English. `docs/course.md`, "Writing a section".
 - In the contents, only the level being studied is laid out. The other levels are one line each, and open on a click. `docs/brief.md`, "Screens".
 - Reggie approved Spanish A1, Unit 1, the object pronouns section as rewritten for A2, and four plates: Goya, Meléndez, Sorolla, and the new photograph of Sor Juana.
 - Spanish A1, Unit 1, is written as a draft: three sections on sounds and a review test. It was proofread and then walked through by a fresh reader before Reggie saw it. `docs/outlines/spanish-a1-unit-1.md`.

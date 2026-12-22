@@ -1,6 +1,6 @@
 # German, Level A2, Unit 1: Telling a Story
 
-A draft outline. Nothing in it has been written yet.
+The unit was written on December 22, 2026, and is a draft until Reggie approves it. Where a source differed from this outline, the unit follows the source. The gate at Bornholmer Straße was opened against orders. Wilhelm Voigt put his uniform together from several dealers. Section 5 says how each river and lake is measured, and names no largest lake for Austria.
 
 ## Where the unit stands
 

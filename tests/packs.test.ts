@@ -48,7 +48,7 @@ describe('language packs', () => {
   it('places every German section in a level and a unit', () => {
     const german = packs.find((p) => p.manifest.code === 'de')!;
     const levels = outline(german);
-    expect(levels.map((l) => l.level)).toEqual(['A1']);
+    expect(levels.map((l) => l.level)).toEqual(['A1', 'A2']);
     expect(levels[0]!.units.map((u) => u.number)).toEqual([1, 2, 3, 4, 5]);
     // A written section is listed under the title in its own file; one still to be written has no id.
     const nouns = german.sections.find((s) => s.id === 'nouns-and-gender')!;
