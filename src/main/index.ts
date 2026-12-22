@@ -62,7 +62,7 @@ function showAbout(): void {
     event.preventDefault();
     if (url.startsWith('https://')) void shell.openExternal(url);
   });
-  about.webContents.on('did-finish-load', () => void about?.webContents.insertCSS('p:has(> a.action) { display: none; }'));
+  about.webContents.on('did-finish-load', () => void about?.webContents.insertCSS('.download { display: none; }'));
   void about.loadFile(join(app.getAppPath(), 'site', 'index.html'));
 }
 

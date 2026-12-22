@@ -43,6 +43,10 @@ The last entry of a finished unit is its review test: a section file whose only 
 
 A section above A1 gives two versions of its course text wherever its level calls for it. Any text can be written as `{ "target": "Traduce al español.", "english": "Translate into Spanish." }`, and the learner's setting chooses between them. Instructions and the definitions in the vocabulary change at B1, and explanations of grammar at B2. Both versions must have the same questions in the same order. Prompts and answers are never given in two versions. A vocabulary entry with a definition in the language has its English in `english`, which is shown on hover.
 
+## The credit under a reading
+
+`source` is one short sentence, shown under the reading. A name written as `[Hauptmann von Köpenick](https://de.wikipedia.org/wiki/Hauptmann_von_K%C3%B6penick)` is a link. `provenance` holds the full record of editions, pages, and checks, and is not shown.
+
 ## Pictures
 
 A list of words or a reading may name a `picture`, which is the `id` of a record in `art/art.json`. It is a small print or drawing in line. It is shown over the list, or before the reading, with the first line of its caption under it. A section has at most two. Before a picture is added, run `python3 tools/trim-picture.py` on its file. This crops the file to the edges of the ink, so that the picture lines up with the text.

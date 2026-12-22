@@ -1,7 +1,7 @@
 import { useContext, type ReactNode } from 'react';
 import { answerPlaces, placeOf } from '../../../shared/places';
 import type { Block, LoadedPack, Page, PartKind, Section, TableData } from '../../../shared/types';
-import { PackContext, Prose, Target } from '../text';
+import { Credit, PackContext, Prose, Target } from '../text';
 import { Feedback, useAnswers } from './answers';
 import { Corrected } from './Corrected';
 import { Debrief, RuleErrors, Speaking } from './conversation';
@@ -144,7 +144,9 @@ function TestEnd({ heading, section }: { heading: string; section: Section }) {
           <div className="prompts">
             {wrong.map((a) => (
               <div key={a.id}>
-                <p className="t-prompt">{asked.get(a.place)!.prompt || asked.get(a.place)!.instruction}</p>
+                <p className="t-prompt">
+                  <Target plain>{asked.get(a.place)!.prompt || asked.get(a.place)!.instruction}</Target>
+                </p>
                 {!a.answer && <p className="t-gloss">You gave no answer.</p>}
                 {a.corrected ? <Corrected given={a.answer} corrected={a.corrected} /> : <p className="t-target">{a.answer}</p>}
                 {a.errors.map((e, i) => (
@@ -263,7 +265,9 @@ function BlockView({
               <Target>{paragraph}</Target>
             </p>
           ))}
-          <p className="t-gloss source">{block.source}</p>
+          <p className="t-gloss source">
+            <Credit>{block.source}</Credit>
+          </p>
         </div>
       ) : (
         <div className="block">
@@ -272,7 +276,9 @@ function BlockView({
             <Target>{block.title}</Target>
           </p>
           {block.translation && <p className="t-translation">{block.translation}</p>}
-          <p className="t-gloss source">{block.source}</p>
+          <p className="t-gloss source">
+            <Credit>{block.source}</Credit>
+          </p>
         </div>
       );
 

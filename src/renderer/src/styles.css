@@ -267,6 +267,22 @@ a {
   margin-top: calc(var(--space-group) - var(--space-text));
 }
 
+/* A name in a credit that leads to its page. It looks like the note around it, and takes the ink under the pointer. */
+.credit-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 120ms ease-out;
+}
+.credit-link:hover {
+  color: var(--ink);
+}
+/* A gap to fill in, drawn as one line on the baseline. */
+.gap {
+  display: inline-block;
+  width: 3em;
+  border-bottom: 1px solid currentColor;
+}
+
 /* SMALL: LABEL. Names a column or a field. The sans, strong weight. */
 .t-label {
   margin: 0;
@@ -803,7 +819,9 @@ textarea.field:focus {
 
 /* ---------- The contents of a course ---------- */
 
+/* The contents are wider than other columns, so that the name of a lesson keeps to one line. Where one still runs over, its two lines are balanced. */
 .column.contents {
+  max-width: 620px;
   gap: var(--space-margin);
   padding-bottom: var(--space-block);
 }
@@ -880,6 +898,9 @@ textarea.field:focus {
   justify-content: space-between;
   gap: var(--space-beside);
   min-height: 48px;
+}
+.contents-row .t-body {
+  text-wrap: balance;
 }
 .contents .ahead {
   color: color-mix(in srgb, var(--muted) 55%, var(--paper));
@@ -1433,6 +1454,10 @@ button.rail-item:hover {
   display: flex;
   align-items: center;
   gap: var(--space-label);
+}
+/* Under the learner's own words in the corrected conversation, the button stands clear of the lines that mark errors. */
+.transcript .talk-tools {
+  margin-top: var(--space-edge);
 }
 .corrections {
   display: flex;

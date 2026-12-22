@@ -4,6 +4,12 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- A reading is told plainly and boldly. Where sources differ, it commits to one version. `docs/course.md`, "Writing a section".
+- The credit under a reading is one short sentence with a link and no underline. The full record moves to `provenance`. `packs/README.md`, "The credit under a reading".
+- Every section is to have one or two pictures in line, as decided earlier today. Two searches were started for the German and Spanish sections.
+- In the corrected conversation, a word that was said wrongly is said rightly when it is clicked. It has no button.
+- A gap is drawn as one line. The contents column is 620 pixels wide.
+- Reggie approved German A2, Unit 1, and its five plates.
 - German A2, Unit 1, is written as a draft: five sections and a review test. It was proofread and walked through before Reggie saw it. `docs/outlines/german-a2-unit-1.md`.
 - At A2 only the short repeated instructions are in the language. A longer instruction that names a tense stays in English. `docs/course.md`, "Writing a section".
 - In the contents, only the level being studied is laid out. The other levels are one line each, and open on a click. `docs/brief.md`, "Screens".

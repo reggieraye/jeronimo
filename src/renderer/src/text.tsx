@@ -17,7 +17,10 @@ export function Target({ children, plain = false }: { children: string; plain?: 
   const pack = useContext(PackContext);
   return tokenize(children).map((token, index) => {
     const entry = token.word && !plain ? pack?.glosses[token.text.toLowerCase()] : undefined;
-    let node: ReactNode = token.text;
+    // A gap written as underscores is drawn as one line, since the font sets each underscore apart from the next.
+    let node: ReactNode = token.word
+      ? token.text
+      : token.text.split(/(_{2,})/).map((piece, i) => (/^_{2,}$/.test(piece) ? <span className="gap" key={i} role="img" aria-label="gap" /> : piece));
     if (entry) {
       const template = pack?.manifest.dictionary?.urlTemplate;
       const url = template ? dictionaryUrl(template, entry.lemma ?? token.text) : undefined;
@@ -58,5 +61,25 @@ export function Prose({ children }: { children: string }): ReactNode {
     }
     if (piece.length > 2 && piece.startsWith('_') && piece.endsWith('_')) return <em key={index}>{piece.slice(1, -1)}</em>;
     return <span key={index}>{piece}</span>;
+  });
+}
+
+/**
+ * The line that credits a reading. A name written as [name](https://…) opens that page in the
+ * learner's browser. It carries no underline, so that the line stays a quiet note.
+ */
+export function Credit({ children }: { children: string }): ReactNode {
+  return children.split(/(\[[^\]]+\]\(https:\/\/[^)\s]+\))/).map((piece, index) => {
+    const link = /^\[([^\]]+)\]\((https:\/\/[^)\s]+)\)$/.exec(piece);
+    if (!link) return <span key={index}>{piece}</span>;
+    const open = (event: MouseEvent) => {
+      event.preventDefault();
+      void bridge().openExternal(link[2]!);
+    };
+    return (
+      <a className="credit-link" href={link[2]} key={index} onClick={open}>
+        {link[1]}
+      </a>
+    );
   });
 }

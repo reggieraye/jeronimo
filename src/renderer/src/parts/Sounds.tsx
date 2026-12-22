@@ -1,8 +1,10 @@
-import { useState, type ReactNode } from 'react';
+import { useState } from 'react';
 import type { Block } from '../../../shared/types';
 import { usePlayer } from '../sound';
 import { useAnswers } from './answers';
 import { DrillLine } from './conversation';
+
+export { Heard } from './Heard';
 
 type SoundsBlock = Extract<Block, { type: 'sounds' }>;
 type SayBlock = Extract<Block, { type: 'say' }>;
@@ -88,29 +90,3 @@ export function Say({ block }: { block: SayBlock }) {
   );
 }
 
-/** A word of the vocabulary, which is said when it is clicked. The recording is made the first time and kept. */
-export function Heard({ text, turn, children }: { text: string; turn: number; children: ReactNode }) {
-  const { speak } = useAnswers();
-  const { play, playing } = usePlayer();
-  const [loading, setLoading] = useState(false);
-  const [problem, setProblem] = useState('');
-
-  const hear = async () => {
-    if (loading || playing !== null) return;
-    setProblem('');
-    setLoading(true);
-    const spoken = await speak(text, turn).catch(() => ({ problem: 'The recording could not be made.' }));
-    setLoading(false);
-    if ('problem' in spoken) setProblem(spoken.problem);
-    else await play(spoken.url).catch(() => setProblem('The recording could not be played.'));
-  };
-
-  return (
-    <>
-      <button type="button" className={`heard${loading ? ' loading' : ''}`} aria-label={`Hear ${text}`} onClick={() => void hear()}>
-        {children}
-      </button>
-      {problem && <span className="t-gloss heard-problem">{problem}</span>}
-    </>
-  );
-}

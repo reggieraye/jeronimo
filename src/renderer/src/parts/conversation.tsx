@@ -4,6 +4,7 @@ import { bridge } from '../bridge';
 import { useMicrophone, usePlayer } from '../sound';
 import { InstructionContext, Prose, Target } from '../text';
 import { Character } from './Character';
+import { Heard } from './Heard';
 
 // The conversation part of a section and the feedback that follows it.
 
@@ -153,7 +154,9 @@ export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; 
   return (
     <div className="block">
       {figure ? <Character pack={pack} figure={figure} element={face} /> : null}
-      <p className="t-instruction">{block.scenario}</p>
+      <p className="t-instruction">
+        <Prose>{block.scenario}</Prose>
+      </p>
       {over && (
         <>
           <p className="t-body">
@@ -256,7 +259,14 @@ function ErrorNote({ error }: { error: ConversationError }) {
     <div className="correction">
       <p className="t-label">{KIND_NAMES[error.kind]}</p>
       <p className="t-target">
-        <Target plain>{error.correction}</Target>
+        {/* A word that was said wrongly is said rightly when it is clicked. */}
+        {error.kind === 'pronunciation' ? (
+          <Heard text={error.correction} turn={0}>
+            <Target plain>{error.correction}</Target>
+          </Heard>
+        ) : (
+          <Target plain>{error.correction}</Target>
+        )}
       </p>
       <p className="t-gloss">
         <Prose>{error.explanation}</Prose>

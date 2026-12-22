@@ -127,8 +127,8 @@ export type Block =
   /** `picture` names a small picture in line from the art records. It stands over the list. */
   | { type: 'items'; heading?: string; picture?: string; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
   /** An authentic text with no paragraphs is a short passage to learn by heart, given whole in its title. */
-  /** `picture` names a small picture in line from the art records. It stands before the text. */
-  | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; picture?: string; paragraphs: string[]; translation?: string; source: string }
+  /** `picture` names a small picture in line from the art records. It stands before the text. `source` is one short line, in which [a name](https://…) is a link. `provenance` keeps the full record of editions and checks, and is not shown. */
+  | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; picture?: string; paragraphs: string[]; translation?: string; source: string; provenance?: string }
   /** `text` is read aloud whole. Each sentence of `dictation` is then read for the learner to write down. In a test `text` may be empty, and the block is a dictation alone. */
   | { type: 'listening'; title: string; instruction: string; text: string[]; dictation: string[] }
   | {
