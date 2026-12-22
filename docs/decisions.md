@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Vulgar words are taught from B1, sparingly, in scenes where a real speaker would use them, and in a table that says how strong each is. The strongest are left out. `docs/course.md`, "Editorial vision", "Limits".
+- The Spanish section on object pronouns moves from C1 to A2, Unit 1. Its readings were written for C1, so it is a draft again until they are rewritten for A2. `packs/es/pack.json`.
+- A rule that says "usually" names its common exception, where an exercise depends on it. `docs/course.md`, "Writing a section".
+- A loose translation of an example is allowed. Harder languages often need one.
 - Tests that cost money are welcome, up to 10 dollars a day. Each is aimed at a question. Nothing is tested wholesale.
 - Tests have two fixed places in the build. A learner walk-through is run on every new unit before Reggie sees it, and a click-through of the app is run before every release and after any change to how a section is moved through. `docs/course.md`, "Writing a section", and `docs/brief.md`, phase 7.
 - A test is handed in by a button that reads "Finish the test". A test with nothing written in it is not graded, and its answers are not shown.

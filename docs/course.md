@@ -12,6 +12,7 @@ The detail and examples are below, under "Editorial vision". These rules cover r
 - At least a quarter of it belongs to the twenty-first century. Everyday written forms, such as emails and text messages, carry much of this share and are part of every course.
 - About 15% is long-tail: unexpected, funny, and not found in standard textbooks. It is still anchored in the language's own culture wherever it can be, and it still calls for the section's grammar and vocabulary.
 - Nothing is overtly sexual, partisan, or occult. Politics and dictators are fair subjects as history and as satire. A course does not campaign.
+- From B1 the course teaches the vulgar words a learner needs in order to follow ordinary speech. It uses them sparingly, and leaves out the strongest.
 - Facts are real and can be checked. Folklore is the actual folklore of a named people or place, with its source. Invented scenes are plainly invented, and no invented words are presented as a real quotation.
 - A figure from the past may be played in conversation. A living person may be discussed and is not played.
 - A writer still in copyright, such as Borges, is discussed, and linked where the text is online. The text itself is not copied in.
@@ -26,7 +27,7 @@ The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approv
 - An exercise is marked fixed only when the listed answers are the only right ones. Where the order of the words is free, or a word may be left out, every right version is listed, or the exercise is left open for grading. A gap can be answered with the missing words or with the whole sentence.
 - A dictation uses as few words as it can that the learner has never seen written. Such a word is allowed where its spelling follows from its sound by the rules taught so far, and its meaning is plain from the recording.
 - A conversation, a retelling, and a composition ask only for forms that have been taught. The partner keeps to those forms as well.
-- An explanation says "always" or "never" only where that is true of every case. Where a rule has exceptions, it says "almost always" or "usually", or it names the cases it covers.
+- An explanation says "always" or "never" only where that is true of every case. Where a rule has exceptions, it says "almost always" or "usually", or it names the cases it covers. A rule that says "usually" also names its common exception, where an exercise depends on that exception.
 - The graded reading rests on real events, checked, with the source named under it. The authentic passage is copied exactly from a public-domain edition that was opened, never from memory.
 - The conversation is followed by a retelling, told in three minutes and then in one.
 - From B1, the vocabulary of a section ends with four to six words of conversation: fillers, interjections, and stock replies, such as _pues_, _o sea_, _órale_, and _¿a poco?_ in Mexican Spanish. Each is defined by what it does, since none is literal, and each has an example. They are items like any other, the partner uses them, and the feedback says which the learner used. They belong to the accent the learner chose.
@@ -253,7 +254,11 @@ A long-tail scene is played straight and does its work. It calls for the section
 
 Limits:
 
-- Nothing is overtly sexual, partisan, or occult. A flirtation stays light. 
+- Nothing is overtly sexual, partisan, or occult. A flirtation stays light.
+- Vulgar words are taught from B1, because a learner cannot follow ordinary speech without them. In Mexico that means words such as _puta_ and _chingado_. The course does not go out of its way to swear, and it does not leave the words out.
+- A vulgar word is met where a real speaker would use it. A speaker lets one slip and is sorry, as in "¡Mierda! No se lo debería haber dicho." Or a speaker reports a quarrel: someone was rude to him, he answered worse than he meant to, and now he feels guilty. The words are heard in what he reports, and the scene shows what they cost.
+- A level that teaches vulgar words also sets them out in a table. The table says how strong each word is, who says it to whom, and where it gives offense, so that a learner knows when a word can be used and when it is only to be understood.
+- The strongest words are left out, and so is any word that insults people for what they are.
 - Politics is treated as history, as language, and as satire. The course takes no side in a current contest.
 - Facts are real and carry a source. Folklore is the actual folklore of a named people or place.
 - Invented scenes are plainly invented. No invented words are presented as a real quotation.
