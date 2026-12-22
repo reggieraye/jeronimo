@@ -839,16 +839,21 @@ textarea.field:focus {
   color: inherit;
   text-align: left;
 }
+/* A rule closes a thing. An open level goes on below its name, so it has none there. */
+.contents-level.open .contents-level-head {
+  border-bottom-color: transparent;
+}
 .contents-level-marks {
   display: flex;
   align-items: center;
-  gap: var(--space-edge);
+  gap: var(--space-beside);
 }
+/* The mark that opens a level is faint, so that the check beside it is the one that is read. */
 .chevron {
   flex: none;
   width: 20px;
   height: 20px;
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted) 45%, var(--paper));
   transition: color 120ms ease-out;
 }
 .chevron.up {
@@ -867,13 +872,14 @@ textarea.field:focus {
   margin: 0;
   padding: 0;
 }
-/* Every row is tall enough for the Continue button, so the list keeps an even rhythm. */
+/* Every row is tall enough for the Continue button and the space around it, so the list keeps an even rhythm and the button stands clear of the rules. */
 .contents-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-beside);
-  min-height: 48px;
+  min-height: 64px;
+  padding: var(--space-label) 0;
   border-bottom: 1px solid var(--rule);
 }
 .contents .ahead {
