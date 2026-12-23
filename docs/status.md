@@ -28,16 +28,16 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 | --- | --- |
 | A1, Units 1 to 5. A2, Units 1 to 5 | Written, merged, proofread, given review tests, and walked through. All are drafts. Ten units, 48 lessons |
 | B1, Unit 1 | All five lessons written and NOT merged. They are in `.drafts/b1u1/s1` to `s5` |
-| B1, Unit 2 | Four of five lessons written and NOT merged: Lessons 1, 2, 4, and 5, in `.drafts/b1u2/`. Lesson 3, `prze-do-and-ob`, was still with its author when the session of December 23 ended |
+| B1, Unit 2 | All five lessons written and NOT merged. They are in `.drafts/b1u2/s1` to `s5` |
 | B1, Units 3 to 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
 | C1 | In the sequence only. Each of its fifteen units needs an outline first |
 
 ### To take up the work
 
-1. **Find the B1 lessons.** The nine finished ones are kept in `.drafts/b1u1/` and `.drafts/b1u2/`, which Git ignores. The one that was still being written is in the scratch folder of the last session, `/private/tmp/claude-1429393662/s/744765613851/scratchpad/b1u2/s3`. A lesson is finished if its folder holds `section.json`, `items.json`, `glosses.json`, `art.json`, and `notes.md`. That folder had no `notes.md` yet. A new session does not hear the author finish. If the scratch folder is gone, or the lesson is not finished, start a new author for it.
+1. **Find the B1 lessons.** All ten are kept in `.drafts/b1u1/` and `.drafts/b1u2/`, which Git ignores, so they exist only on this Mac. Each folder holds `section.json`, `items.json`, `glosses.json`, `art.json`, and `notes.md`. No author is still running.
 2. **Merge** Unit 1 and then Unit 2, in the order of their lessons, and go on as the list below says.
 3. **At the merge of B1, Unit 1,** do what its authors asked for. Add to `speakerCues` in `packs/pl/pack.json`: *powinnam* and *powinnyśmy* for a woman, *powinienem* for a man, *żebym* with a form in *-ła* or *-ł*, and a *by* that stands before the verb, as in *Chętnie bym poszedł*. Widen the glosses of *da* (now only part of "Leonardo da Vinci", and the lesson teaches *da się*), *ważny* (also valid, of a ticket), *łódź* and *łodzi* (a boat, beside the city), and *kanał* (a canal). Make the Polish wording of each repeated instruction the same across the unit, since these are the first lessons with instructions in Polish. The spelling rules in force since January 1, 2026, write *by* apart from a conjunction, so Lesson 3 teaches *jeśli by* and *jeżeli by* where the outline has one word. Check that the other four lessons and the review test agree. Lesson 3 has no picture in line, and its plate is by Jerzy Kossak, whose date of death (1955) needs checking against the rule for artwork.
-4. **At the merge of B1, Unit 2,** widen the gloss of *przyszły* (now _next, future_) with _they came_. The plate of Lesson 1 is only 1,400 pixels wide.
+4. **At the merge of B1, Unit 2,** widen the gloss of *przyszły* (now _next, future_) with _they came_. The plate of Lesson 1 is only 1,400 pixels wide. Lesson 3 asks for seven glosses to be widened, among them *łazienki* (now only "bathrooms") and *południe* (now only "noon"). The list is in its `notes.md`. Its author doubts the year of Wybicki's death in the provenance of the A2 anthem, which says 1828. Check it against a source that is opened. The reading of Lesson 3 says that the copies of Canaletto's pictures still stand on Krakowskie Przedmieście, and this is not verified.
 5. **Look hard at the first proofreaders' reports for B1.** These are the first lessons written on Opus, and the first with instructions and definitions in Polish.
 
 ### How a unit is written now
