@@ -69,6 +69,7 @@ Your supplement gives the exact wording of the repeated instructions in your lan
 
 ## How to write
 - American spelling and the Oxford comma in all English.
+- Say "parentheses", never "brackets", for the marks ( and ).
 - Write like a well-loved language textbook. Name a thing literally and use the ordinary word. Prefer two plain sentences to one joined by a colon, a semicolon, or a dash. No flourishes, no "X, not Y" contrasts, no aphorisms, no clever titles.
 - Part titles follow the model: "Plate: …", "Vocabulary: …", "Grammar: …", "Reading: …", "Listening and dictation", "Conversation: …", "Feedback: the corrected conversation", "Test: …".
 

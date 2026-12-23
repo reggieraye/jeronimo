@@ -70,7 +70,7 @@ Each lesson also teaches five or six words of conversation, as every lesson does
 - **Listening:** the host of a radio program sums up the three main items of the day in one minute, after the items themselves have been heard in full.
 - **Conversation:** with Zofia, who belongs to your book club. The club meets tonight, and she has not read the book. Tell her in three minutes what happens in it, who the main figures are, and how it ends. She asks what she needs to know and no more. The learner chooses a book or a film that he or she knows well. This belongs to the twenty-first century.
 - **Written form, the composition:** a summary of the graded reading in 70 to 90 words, and a summary in three sentences of a film or a book that the learner knows.
-- **First idea for the plate:** Leon Wyczółkowski, *Wiosna w Gościeradzu* (1933), an early spring like that of the title. Wyczółkowski died in 1936. The second choice is Jan Stanisławski, *Bodiaki pod słońce* (1895). Stanisławski died in 1907.
+- **First idea for the plate:** Leon Wyczółkowski, *Wiosna w Gościeradzu* (1933), an early spring like that of the title. Wyczółkowski died in 1936. The second choice is an early spring landscape in oils by Julian Fałat, who died in 1929.
 
 #### Core
 

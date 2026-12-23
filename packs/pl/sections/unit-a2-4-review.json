@@ -1,0 +1,1128 @@
+{
+  "id": "unit-a2-4-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the plural in every case",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The eight sentences tell about one wedding. Write the word or words in parentheses in the plural, in the case that the sentence needs. In the second sentence, *Niemcy* is the country.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ewa i Marek zaprosili na wesele wszystkich swoich ___. (sąsiad)",
+                  "answers": [
+                    "sąsiadów",
+                    "Ewa i Marek zaprosili na wesele wszystkich swoich sąsiadów.",
+                    "Sąsiadów"
+                  ],
+                  "items": [
+                    "pl.rule.accusative-plural-men",
+                    "pl.noun.sasiad",
+                    "pl.noun.wesele",
+                    "pl.verb.zapraszac"
+                  ]
+                },
+                {
+                  "prompt": "Teściowie Ewy przyjechali pociągiem, bo mieszkają w ___. (Niemcy)",
+                  "answers": [
+                    "Niemczech",
+                    "Teściowie Ewy przyjechali pociągiem, bo mieszkają w Niemczech."
+                  ],
+                  "items": [
+                    "pl.rule.countries-with-plural-names",
+                    "pl.noun.niemcy-germany",
+                    "pl.noun.tesc"
+                  ]
+                },
+                {
+                  "prompt": "___ Ewy pomagali kucharzom w kuchni. (brat)",
+                  "answers": [
+                    "Bracia",
+                    "Bracia Ewy pomagali kucharzom w kuchni.",
+                    "bracia"
+                  ],
+                  "items": [
+                    "pl.rule.men-plural-by-heart",
+                    "pl.noun.brat",
+                    "pl.rule.past-li-and-ly"
+                  ]
+                },
+                {
+                  "prompt": "Na stole było dużo ___. (czerwone jabłko)",
+                  "answers": [
+                    "czerwonych jabłek",
+                    "Na stole było dużo czerwonych jabłek.",
+                    "Czerwonych jabłek"
+                  ],
+                  "items": [
+                    "pl.rule.genitive-plural-bare-stem",
+                    "pl.rule.genitive-plural-of-adjectives",
+                    "pl.rule.quantity-with-singular-verb",
+                    "pl.noun.jablko"
+                  ]
+                },
+                {
+                  "prompt": "Babcia dała ___ cukierki i czekoladę. (dziecko)",
+                  "answers": [
+                    "dzieciom",
+                    "Babcia dała dzieciom cukierki i czekoladę.",
+                    "Dzieciom"
+                  ],
+                  "items": [
+                    "pl.rule.dative-plural",
+                    "pl.noun.dziecko"
+                  ]
+                },
+                {
+                  "prompt": "___ grali do rana. (młody muzyk)",
+                  "answers": [
+                    "Młodzi muzycy",
+                    "Młodzi muzycy grali do rana.",
+                    "młodzi muzycy"
+                  ],
+                  "items": [
+                    "pl.rule.men-plural-consonant-change",
+                    "pl.rule.adjectives-with-men",
+                    "pl.noun.muzyk"
+                  ]
+                },
+                {
+                  "prompt": "Dziadek siedział przy stole i rozmawiał z ___. (przyjaciel)",
+                  "answers": [
+                    "przyjaciółmi",
+                    "Dziadek siedział przy stole i rozmawiał z przyjaciółmi.",
+                    "Przyjaciółmi"
+                  ],
+                  "items": [
+                    "pl.rule.instrumental-plural-in-mi",
+                    "pl.noun.przyjaciel",
+                    "pl.word.przy"
+                  ]
+                },
+                {
+                  "prompt": "Na ___ z wesela Ewa ma białą suknię. (zdjęcie)",
+                  "answers": [
+                    "zdjęciach",
+                    "Na zdjęciach z wesela Ewa ma białą suknię.",
+                    "Zdjęciach"
+                  ],
+                  "items": [
+                    "pl.rule.locative-plural",
+                    "pl.noun.zdjecie",
+                    "pl.noun.suknia"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. It speaks of one person or one thing. Make it speak of the several people or things that are named in parentheses. Change every word that has to change, and no other word.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ten sławny poeta mieszkał w Paryżu. (several poets)",
+                  "answers": [
+                    "Ci sławni poeci mieszkali w Paryżu."
+                  ],
+                  "items": [
+                    "pl.rule.men-plural-consonant-change",
+                    "pl.rule.adjectives-with-men",
+                    "pl.rule.past-li-and-ly",
+                    "pl.noun.poeta"
+                  ]
+                },
+                {
+                  "prompt": "Moja siostra pracowała w aptece. (several sisters)",
+                  "answers": [
+                    "Moje siostry pracowały w aptece."
+                  ],
+                  "items": [
+                    "pl.rule.past-li-and-ly",
+                    "pl.noun.siostra"
+                  ]
+                },
+                {
+                  "prompt": "Lubię tego polskiego aktora. (several actors)",
+                  "answers": [
+                    "Lubię tych polskich aktorów."
+                  ],
+                  "items": [
+                    "pl.rule.accusative-plural-men",
+                    "pl.rule.accusative-plural-men-adjectives",
+                    "pl.noun.aktor"
+                  ]
+                },
+                {
+                  "prompt": "Pamiętam tę pielęgniarkę. (several nurses)",
+                  "answers": [
+                    "Pamiętam te pielęgniarki."
+                  ],
+                  "items": [
+                    "pl.rule.accusative-plural-two-patterns",
+                    "pl.noun.pielegniarka"
+                  ]
+                },
+                {
+                  "prompt": "Nie mam polskiej książki. (several books)",
+                  "answers": [
+                    "Nie mam polskich książek."
+                  ],
+                  "items": [
+                    "pl.rule.genitive-plural-bare-stem",
+                    "pl.rule.genitive-plural-of-adjectives",
+                    "pl.noun.ksiazka"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the number in parentheses as a word, in the form that fits the noun and the verb.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Przed kościołem czekało ___ panów. (6)",
+                  "answers": [
+                    "sześciu",
+                    "Przed kościołem czekało sześciu panów.",
+                    "Sześciu"
+                  ],
+                  "items": [
+                    "pl.rule.five-men-and-more",
+                    "pl.word.szesc"
+                  ]
+                },
+                {
+                  "prompt": "Przy stole siedziało ___ kobiet. (7)",
+                  "answers": [
+                    "siedem",
+                    "Przy stole siedziało siedem kobiet.",
+                    "Siedem"
+                  ],
+                  "items": [
+                    "pl.rule.five-men-and-more",
+                    "pl.word.siedem",
+                    "pl.rule.quantity-with-singular-verb"
+                  ]
+                },
+                {
+                  "prompt": "___ panowie rozmawiali przy bramie. (3)",
+                  "answers": [
+                    "Trzej",
+                    "Trzej panowie rozmawiali przy bramie.",
+                    "trzej"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-and-dwoch",
+                    "pl.word.trzej",
+                    "pl.noun.brama"
+                  ]
+                },
+                {
+                  "prompt": "Babcia Ewy ma ___ synów. (2)",
+                  "answers": [
+                    "dwóch",
+                    "Babcia Ewy ma dwóch synów.",
+                    "Dwóch",
+                    "dwu",
+                    "Babcia Ewy ma dwu synów.",
+                    "Dwu"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-and-dwoch",
+                    "pl.word.dwaj",
+                    "pl.noun.syn"
+                  ]
+                },
+                {
+                  "prompt": "Na podwórku bawiło się ___ dzieci. (4)",
+                  "answers": [
+                    "czworo",
+                    "Na podwórku bawiło się czworo dzieci.",
+                    "Czworo"
+                  ],
+                  "items": [
+                    "pl.rule.dwoje-for-children-and-mixed-groups",
+                    "pl.word.troje"
+                  ]
+                },
+                {
+                  "prompt": "___ córki sąsiada studiują w Krakowie. (2)",
+                  "answers": [
+                    "Dwie",
+                    "Dwie córki sąsiada studiują w Krakowie.",
+                    "dwie"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-and-dwoch",
+                    "pl.word.dwa"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *ich*, *nie*, *im*, or *nimi*. Use each word once.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "To są moi teściowie. Dobrze ___ znam.",
+                  "answers": [
+                    "ich",
+                    "To są moi teściowie. Dobrze ich znam.",
+                    "Ich"
+                  ],
+                  "items": [
+                    "pl.rule.ich-and-je",
+                    "pl.noun.tesc"
+                  ]
+                },
+                {
+                  "prompt": "Siostry Marka jeszcze nie przyjechały. Ewa czeka na ___.",
+                  "answers": [
+                    "nie",
+                    "Siostry Marka jeszcze nie przyjechały. Ewa czeka na nie.",
+                    "Nie"
+                  ],
+                  "items": [
+                    "pl.rule.nich-and-nie"
+                  ]
+                },
+                {
+                  "prompt": "Dziadkowie sprzątają piwnicę. Marek ___ pomaga.",
+                  "answers": [
+                    "im",
+                    "Dziadkowie sprzątają piwnicę. Marek im pomaga.",
+                    "Im"
+                  ],
+                  "items": [
+                    "pl.rule.plural-adjectives-three-cases",
+                    "pl.verb.pomagac"
+                  ]
+                },
+                {
+                  "prompt": "To są nasi sąsiedzi. Często z ___ rozmawiamy.",
+                  "answers": [
+                    "nimi",
+                    "To są nasi sąsiedzi. Często z nimi rozmawiamy.",
+                    "Nimi"
+                  ],
+                  "items": [
+                    "pl.rule.plural-adjectives-three-cases",
+                    "pl.noun.sasiad"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "These actors (men) are young, but they are already famous.",
+                  "answers": [
+                    "Ci aktorzy są młodzi, ale już są sławni.",
+                    "Ci aktorzy są młodzi, ale są już sławni.",
+                    "Ci aktorzy są młodzi, ale już sławni.",
+                    "Ci aktorzy są młodzi, ale oni już są sławni.",
+                    "Ci aktorzy są młodzi, ale oni są już sławni."
+                  ],
+                  "items": [
+                    "pl.rule.men-plural-consonant-change",
+                    "pl.rule.adjectives-with-men",
+                    "pl.noun.aktor",
+                    "pl.word.slawny",
+                    "pl.word.juz"
+                  ]
+                },
+                {
+                  "prompt": "Yesterday there were no strawberries, but there were a lot of apples.",
+                  "answers": [
+                    "Wczoraj nie było truskawek, ale było dużo jabłek.",
+                    "Wczoraj nie było truskawek, ale było wiele jabłek.",
+                    "Wczoraj nie było truskawek, ale jabłek było dużo.",
+                    "Wczoraj nie było truskawek, ale dużo było jabłek.",
+                    "Nie było wczoraj truskawek, ale było dużo jabłek.",
+                    "Nie było wczoraj truskawek, ale było wiele jabłek.",
+                    "Nie było wczoraj truskawek, ale jabłek było dużo.",
+                    "Nie było wczoraj truskawek, ale dużo było jabłek.",
+                    "Wczoraj truskawek nie było, ale było dużo jabłek.",
+                    "Wczoraj truskawek nie było, ale było wiele jabłek.",
+                    "Wczoraj truskawek nie było, ale jabłek było dużo.",
+                    "Wczoraj truskawek nie było, ale dużo było jabłek.",
+                    "Truskawek wczoraj nie było, ale było dużo jabłek.",
+                    "Truskawek wczoraj nie było, ale było wiele jabłek.",
+                    "Truskawek wczoraj nie było, ale jabłek było dużo.",
+                    "Truskawek wczoraj nie było, ale dużo było jabłek."
+                  ],
+                  "items": [
+                    "pl.rule.quantity-with-singular-verb",
+                    "pl.rule.genitive-plural-bare-stem",
+                    "pl.noun.truskawka",
+                    "pl.noun.jablko"
+                  ]
+                },
+                {
+                  "prompt": "We are inviting all our friends and their children. (Some of the friends are men.)",
+                  "answers": [
+                    "Zapraszamy wszystkich naszych przyjaciół i ich dzieci.",
+                    "Zapraszamy wszystkich naszych znajomych i ich dzieci.",
+                    "Zapraszamy wszystkich naszych kolegów i ich dzieci.",
+                    "Zapraszamy wszystkich swoich przyjaciół i ich dzieci.",
+                    "Zapraszamy wszystkich swoich znajomych i ich dzieci.",
+                    "Zapraszamy wszystkich swoich kolegów i ich dzieci.",
+                    "Zapraszamy naszych wszystkich przyjaciół i ich dzieci.",
+                    "Zapraszamy naszych wszystkich znajomych i ich dzieci.",
+                    "Zapraszamy naszych wszystkich kolegów i ich dzieci.",
+                    "Zapraszamy swoich wszystkich przyjaciół i ich dzieci.",
+                    "Zapraszamy swoich wszystkich znajomych i ich dzieci.",
+                    "Zapraszamy swoich wszystkich kolegów i ich dzieci.",
+                    "My zapraszamy wszystkich naszych przyjaciół i ich dzieci.",
+                    "My zapraszamy wszystkich naszych znajomych i ich dzieci.",
+                    "My zapraszamy wszystkich naszych kolegów i ich dzieci.",
+                    "My zapraszamy wszystkich swoich przyjaciół i ich dzieci.",
+                    "My zapraszamy wszystkich swoich znajomych i ich dzieci.",
+                    "My zapraszamy wszystkich swoich kolegów i ich dzieci.",
+                    "My zapraszamy naszych wszystkich przyjaciół i ich dzieci.",
+                    "My zapraszamy naszych wszystkich znajomych i ich dzieci.",
+                    "My zapraszamy naszych wszystkich kolegów i ich dzieci.",
+                    "My zapraszamy swoich wszystkich przyjaciół i ich dzieci.",
+                    "My zapraszamy swoich wszystkich znajomych i ich dzieci.",
+                    "My zapraszamy swoich wszystkich kolegów i ich dzieci."
+                  ],
+                  "items": [
+                    "pl.rule.accusative-plural-men",
+                    "pl.rule.accusative-plural-men-adjectives",
+                    "pl.rule.accusative-plural-two-patterns",
+                    "pl.noun.przyjaciel",
+                    "pl.verb.zapraszac"
+                  ]
+                },
+                {
+                  "prompt": "My sister lives in the United States and sends our parents photographs.",
+                  "answers": [
+                    "Moja siostra mieszka w Stanach Zjednoczonych i wysyła naszym rodzicom zdjęcia.",
+                    "Moja siostra mieszka w Stanach Zjednoczonych i wysyła zdjęcia naszym rodzicom.",
+                    "Moja siostra mieszka w Stanach Zjednoczonych i wysyła rodzicom zdjęcia.",
+                    "Moja siostra mieszka w Stanach Zjednoczonych i wysyła zdjęcia rodzicom.",
+                    "Moja siostra mieszka w Stanach i wysyła naszym rodzicom zdjęcia.",
+                    "Moja siostra mieszka w Stanach i wysyła zdjęcia naszym rodzicom.",
+                    "Moja siostra mieszka w Stanach i wysyła rodzicom zdjęcia.",
+                    "Moja siostra mieszka w Stanach i wysyła zdjęcia rodzicom.",
+                    "Moja siostra mieszka w USA i wysyła naszym rodzicom zdjęcia.",
+                    "Moja siostra mieszka w USA i wysyła zdjęcia naszym rodzicom.",
+                    "Moja siostra mieszka w USA i wysyła rodzicom zdjęcia.",
+                    "Moja siostra mieszka w USA i wysyła zdjęcia rodzicom.",
+                    "Siostra mieszka w Stanach Zjednoczonych i wysyła naszym rodzicom zdjęcia.",
+                    "Siostra mieszka w Stanach Zjednoczonych i wysyła zdjęcia naszym rodzicom.",
+                    "Siostra mieszka w Stanach Zjednoczonych i wysyła rodzicom zdjęcia.",
+                    "Siostra mieszka w Stanach Zjednoczonych i wysyła zdjęcia rodzicom.",
+                    "Siostra mieszka w Stanach i wysyła naszym rodzicom zdjęcia.",
+                    "Siostra mieszka w Stanach i wysyła zdjęcia naszym rodzicom.",
+                    "Siostra mieszka w Stanach i wysyła rodzicom zdjęcia.",
+                    "Siostra mieszka w Stanach i wysyła zdjęcia rodzicom.",
+                    "Siostra mieszka w USA i wysyła naszym rodzicom zdjęcia.",
+                    "Siostra mieszka w USA i wysyła zdjęcia naszym rodzicom.",
+                    "Siostra mieszka w USA i wysyła rodzicom zdjęcia.",
+                    "Siostra mieszka w USA i wysyła zdjęcia rodzicom."
+                  ],
+                  "items": [
+                    "pl.rule.countries-with-plural-names",
+                    "pl.noun.stany-zjednoczone",
+                    "pl.rule.dative-plural",
+                    "pl.rule.plural-adjectives-three-cases",
+                    "pl.noun.rodzice"
+                  ]
+                },
+                {
+                  "prompt": "Five men were waiting in front of the hotel.",
+                  "answers": [
+                    "Pięciu panów czekało przed hotelem.",
+                    "Pięciu mężczyzn czekało przed hotelem.",
+                    "Przed hotelem czekało pięciu panów.",
+                    "Przed hotelem czekało pięciu mężczyzn.",
+                    "Pięciu panów przed hotelem czekało.",
+                    "Czekało pięciu panów przed hotelem.",
+                    "Czekało pięciu mężczyzn przed hotelem."
+                  ],
+                  "items": [
+                    "pl.rule.five-men-and-more",
+                    "pl.rule.genitive-plural-of-men",
+                    "pl.noun.mezczyzna",
+                    "pl.noun.hotel"
+                  ]
+                },
+                {
+                  "prompt": "Both parents work, and they have two children.",
+                  "answers": [
+                    "Oboje rodzice pracują i mają dwoje dzieci.",
+                    "Oboje rodzice pracują i mają dwójkę dzieci.",
+                    "Oboje rodzice pracują i oni mają dwoje dzieci.",
+                    "Oboje rodzice pracują i oni mają dwójkę dzieci.",
+                    "Oboje rodzice pracują, i mają dwoje dzieci.",
+                    "Oboje rodzice pracują, i mają dwójkę dzieci.",
+                    "Obydwoje rodzice pracują i mają dwoje dzieci.",
+                    "Obydwoje rodzice pracują i mają dwójkę dzieci.",
+                    "Obydwoje rodzice pracują i oni mają dwoje dzieci.",
+                    "Obydwoje rodzice pracują i oni mają dwójkę dzieci.",
+                    "Obydwoje rodzice pracują, i mają dwoje dzieci.",
+                    "Obydwoje rodzice pracują, i mają dwójkę dzieci.",
+                    "Rodzice oboje pracują i mają dwoje dzieci.",
+                    "Rodzice oboje pracują i mają dwójkę dzieci.",
+                    "Rodzice oboje pracują i oni mają dwoje dzieci.",
+                    "Rodzice oboje pracują i oni mają dwójkę dzieci.",
+                    "Rodzice oboje pracują, i mają dwoje dzieci.",
+                    "Rodzice oboje pracują, i mają dwójkę dzieci.",
+                    "Rodzice obydwoje pracują i mają dwoje dzieci.",
+                    "Rodzice obydwoje pracują i mają dwójkę dzieci.",
+                    "Rodzice obydwoje pracują i oni mają dwoje dzieci.",
+                    "Rodzice obydwoje pracują i oni mają dwójkę dzieci.",
+                    "Rodzice obydwoje pracują, i mają dwoje dzieci.",
+                    "Rodzice obydwoje pracują, i mają dwójkę dzieci."
+                  ],
+                  "items": [
+                    "pl.rule.obaj-obie-oboje",
+                    "pl.word.oboje",
+                    "pl.rule.dwoje-for-children-and-mixed-groups",
+                    "pl.word.dwoje"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Moi dziadkowie byli robotnikami i pochodzili z Czech.",
+                  "target": true,
+                  "answers": [
+                    "My grandparents were workers and came from the Czech Republic.",
+                    "My grandparents were workers and came from Czechia.",
+                    "My grandparents were workers and were from the Czech Republic.",
+                    "My grandparents were workers and were from Czechia.",
+                    "My grandparents were workers and they came from the Czech Republic.",
+                    "My grandparents were workers and they came from Czechia.",
+                    "My grandparents were workers and they were from the Czech Republic.",
+                    "My grandparents were workers and they were from Czechia.",
+                    "My grandparents were laborers and came from the Czech Republic.",
+                    "My grandparents were laborers and came from Czechia.",
+                    "My grandparents were laborers and were from the Czech Republic.",
+                    "My grandparents were laborers and were from Czechia.",
+                    "My grandparents were laborers and they came from the Czech Republic.",
+                    "My grandparents were laborers and they came from Czechia.",
+                    "My grandparents were laborers and they were from the Czech Republic.",
+                    "My grandparents were laborers and they were from Czechia.",
+                    "My grandparents were blue-collar workers and came from the Czech Republic.",
+                    "My grandparents were blue-collar workers and came from Czechia.",
+                    "My grandparents were blue-collar workers and were from the Czech Republic.",
+                    "My grandparents were blue-collar workers and were from Czechia.",
+                    "My grandparents were blue-collar workers and they came from the Czech Republic.",
+                    "My grandparents were blue-collar workers and they came from Czechia.",
+                    "My grandparents were blue-collar workers and they were from the Czech Republic.",
+                    "My grandparents were blue-collar workers and they were from Czechia.",
+                    "My grandfathers were workers and came from the Czech Republic.",
+                    "My grandfathers were workers and came from Czechia.",
+                    "My grandfathers were workers and were from the Czech Republic.",
+                    "My grandfathers were workers and were from Czechia.",
+                    "My grandfathers were workers and they came from the Czech Republic.",
+                    "My grandfathers were workers and they came from Czechia.",
+                    "My grandfathers were workers and they were from the Czech Republic.",
+                    "My grandfathers were workers and they were from Czechia.",
+                    "My grandfathers were laborers and came from the Czech Republic.",
+                    "My grandfathers were laborers and came from Czechia.",
+                    "My grandfathers were laborers and were from the Czech Republic.",
+                    "My grandfathers were laborers and were from Czechia.",
+                    "My grandfathers were laborers and they came from the Czech Republic.",
+                    "My grandfathers were laborers and they came from Czechia.",
+                    "My grandfathers were laborers and they were from the Czech Republic.",
+                    "My grandfathers were laborers and they were from Czechia.",
+                    "My grandfathers were blue-collar workers and came from the Czech Republic.",
+                    "My grandfathers were blue-collar workers and came from Czechia.",
+                    "My grandfathers were blue-collar workers and were from the Czech Republic.",
+                    "My grandfathers were blue-collar workers and were from Czechia.",
+                    "My grandfathers were blue-collar workers and they came from the Czech Republic.",
+                    "My grandfathers were blue-collar workers and they came from Czechia.",
+                    "My grandfathers were blue-collar workers and they were from the Czech Republic.",
+                    "My grandfathers were blue-collar workers and they were from Czechia."
+                  ],
+                  "items": [
+                    "pl.rule.men-plural-e-owie-anie",
+                    "pl.rule.past-li-and-ly",
+                    "pl.rule.instrumental-plural",
+                    "pl.noun.robotnik",
+                    "pl.verb.pochodzic",
+                    "pl.noun.czechy"
+                  ]
+                },
+                {
+                  "prompt": "Większość sklepów była zamknięta, więc kupiliśmy tylko parę jabłek.",
+                  "target": true,
+                  "answers": [
+                    "Most of the stores were closed, so we bought only a couple of apples.",
+                    "Most of the stores were closed, so we bought only a few apples.",
+                    "Most of the stores were closed, so we bought only a couple apples.",
+                    "Most of the stores were closed, so we only bought a couple of apples.",
+                    "Most of the stores were closed, so we only bought a few apples.",
+                    "Most of the stores were closed, so we only bought a couple apples.",
+                    "Most stores were closed, so we bought only a couple of apples.",
+                    "Most stores were closed, so we bought only a few apples.",
+                    "Most stores were closed, so we bought only a couple apples.",
+                    "Most stores were closed, so we only bought a couple of apples.",
+                    "Most stores were closed, so we only bought a few apples.",
+                    "Most stores were closed, so we only bought a couple apples.",
+                    "Most of the shops were closed, so we bought only a couple of apples.",
+                    "Most of the shops were closed, so we bought only a few apples.",
+                    "Most of the shops were closed, so we bought only a couple apples.",
+                    "Most of the shops were closed, so we only bought a couple of apples.",
+                    "Most of the shops were closed, so we only bought a few apples.",
+                    "Most of the shops were closed, so we only bought a couple apples.",
+                    "Most shops were closed, so we bought only a couple of apples.",
+                    "Most shops were closed, so we bought only a few apples.",
+                    "Most shops were closed, so we bought only a couple apples.",
+                    "Most shops were closed, so we only bought a couple of apples.",
+                    "Most shops were closed, so we only bought a few apples.",
+                    "Most shops were closed, so we only bought a couple apples.",
+                    "The majority of the stores were closed, so we bought only a couple of apples.",
+                    "The majority of the stores were closed, so we bought only a few apples.",
+                    "The majority of the stores were closed, so we bought only a couple apples.",
+                    "The majority of the stores were closed, so we only bought a couple of apples.",
+                    "The majority of the stores were closed, so we only bought a few apples.",
+                    "The majority of the stores were closed, so we only bought a couple apples.",
+                    "The majority of stores were closed, so we bought only a couple of apples.",
+                    "The majority of stores were closed, so we bought only a few apples.",
+                    "The majority of stores were closed, so we bought only a couple apples.",
+                    "The majority of stores were closed, so we only bought a couple of apples.",
+                    "The majority of stores were closed, so we only bought a few apples.",
+                    "The majority of stores were closed, so we only bought a couple apples.",
+                    "The majority of the shops were closed, so we bought only a couple of apples.",
+                    "The majority of the shops were closed, so we bought only a few apples.",
+                    "The majority of the shops were closed, so we bought only a couple apples.",
+                    "The majority of the shops were closed, so we only bought a couple of apples.",
+                    "The majority of the shops were closed, so we only bought a few apples.",
+                    "The majority of the shops were closed, so we only bought a couple apples.",
+                    "The majority of shops were closed, so we bought only a couple of apples.",
+                    "The majority of shops were closed, so we bought only a few apples.",
+                    "The majority of shops were closed, so we bought only a couple apples.",
+                    "The majority of shops were closed, so we only bought a couple of apples.",
+                    "The majority of shops were closed, so we only bought a few apples.",
+                    "The majority of shops were closed, so we only bought a couple apples."
+                  ],
+                  "items": [
+                    "pl.rule.wiekszosc-with-genitive",
+                    "pl.word.wiekszosc",
+                    "pl.word.pare",
+                    "pl.rule.genitive-plural-bare-stem"
+                  ]
+                },
+                {
+                  "prompt": "Nie znam tych panów, ale znam te panie.",
+                  "target": true,
+                  "answers": [
+                    "I do not know these gentlemen, but I know these ladies.",
+                    "I do not know these gentlemen, but I know these women.",
+                    "I do not know these gentlemen, but I know those ladies.",
+                    "I do not know these gentlemen, but I know those women.",
+                    "I do not know these gentlemen, but I do know these ladies.",
+                    "I do not know these gentlemen, but I do know these women.",
+                    "I do not know these gentlemen, but I do know those ladies.",
+                    "I do not know these gentlemen, but I do know those women.",
+                    "I do not know these men, but I know these ladies.",
+                    "I do not know these men, but I know these women.",
+                    "I do not know these men, but I know those ladies.",
+                    "I do not know these men, but I know those women.",
+                    "I do not know these men, but I do know these ladies.",
+                    "I do not know these men, but I do know these women.",
+                    "I do not know these men, but I do know those ladies.",
+                    "I do not know these men, but I do know those women.",
+                    "I do not know those gentlemen, but I know these ladies.",
+                    "I do not know those gentlemen, but I know these women.",
+                    "I do not know those gentlemen, but I know those ladies.",
+                    "I do not know those gentlemen, but I know those women.",
+                    "I do not know those gentlemen, but I do know these ladies.",
+                    "I do not know those gentlemen, but I do know these women.",
+                    "I do not know those gentlemen, but I do know those ladies.",
+                    "I do not know those gentlemen, but I do know those women.",
+                    "I do not know those men, but I know these ladies.",
+                    "I do not know those men, but I know these women.",
+                    "I do not know those men, but I know those ladies.",
+                    "I do not know those men, but I know those women.",
+                    "I do not know those men, but I do know these ladies.",
+                    "I do not know those men, but I do know these women.",
+                    "I do not know those men, but I do know those ladies.",
+                    "I do not know those men, but I do know those women.",
+                    "I don't know these gentlemen, but I know these ladies.",
+                    "I don't know these gentlemen, but I know these women.",
+                    "I don't know these gentlemen, but I know those ladies.",
+                    "I don't know these gentlemen, but I know those women.",
+                    "I don't know these gentlemen, but I do know these ladies.",
+                    "I don't know these gentlemen, but I do know these women.",
+                    "I don't know these gentlemen, but I do know those ladies.",
+                    "I don't know these gentlemen, but I do know those women.",
+                    "I don't know these men, but I know these ladies.",
+                    "I don't know these men, but I know these women.",
+                    "I don't know these men, but I know those ladies.",
+                    "I don't know these men, but I know those women.",
+                    "I don't know these men, but I do know these ladies.",
+                    "I don't know these men, but I do know these women.",
+                    "I don't know these men, but I do know those ladies.",
+                    "I don't know these men, but I do know those women.",
+                    "I don't know those gentlemen, but I know these ladies.",
+                    "I don't know those gentlemen, but I know these women.",
+                    "I don't know those gentlemen, but I know those ladies.",
+                    "I don't know those gentlemen, but I know those women.",
+                    "I don't know those gentlemen, but I do know these ladies.",
+                    "I don't know those gentlemen, but I do know these women.",
+                    "I don't know those gentlemen, but I do know those ladies.",
+                    "I don't know those gentlemen, but I do know those women.",
+                    "I don't know those men, but I know these ladies.",
+                    "I don't know those men, but I know these women.",
+                    "I don't know those men, but I know those ladies.",
+                    "I don't know those men, but I know those women.",
+                    "I don't know those men, but I do know these ladies.",
+                    "I don't know those men, but I do know these women.",
+                    "I don't know those men, but I do know those ladies.",
+                    "I don't know those men, but I do know those women."
+                  ],
+                  "items": [
+                    "pl.rule.genitive-plural-of-men",
+                    "pl.rule.accusative-plural-two-patterns",
+                    "pl.rule.genitive-after-nie"
+                  ]
+                },
+                {
+                  "prompt": "W radiu dziennikarze rozmawiali ze słuchaczami o wakacjach.",
+                  "target": true,
+                  "answers": [
+                    "On the radio, the journalists talked with the listeners about vacation.",
+                    "On the radio, the journalists talked with the listeners about vacations.",
+                    "On the radio, the journalists talked with the listeners about the vacation.",
+                    "On the radio, the journalists talked with the listeners about holidays.",
+                    "On the radio, the journalists talked with the listeners about the holidays.",
+                    "On the radio, the journalists talked with listeners about vacation.",
+                    "On the radio, the journalists talked with listeners about vacations.",
+                    "On the radio, the journalists talked with listeners about the vacation.",
+                    "On the radio, the journalists talked with listeners about holidays.",
+                    "On the radio, the journalists talked with listeners about the holidays.",
+                    "On the radio, the journalists talked to the listeners about vacation.",
+                    "On the radio, the journalists talked to the listeners about vacations.",
+                    "On the radio, the journalists talked to the listeners about the vacation.",
+                    "On the radio, the journalists talked to the listeners about holidays.",
+                    "On the radio, the journalists talked to the listeners about the holidays.",
+                    "On the radio, the journalists talked to listeners about vacation.",
+                    "On the radio, the journalists talked to listeners about vacations.",
+                    "On the radio, the journalists talked to listeners about the vacation.",
+                    "On the radio, the journalists talked to listeners about holidays.",
+                    "On the radio, the journalists talked to listeners about the holidays.",
+                    "On the radio, the journalists were talking with the listeners about vacation.",
+                    "On the radio, the journalists were talking with the listeners about vacations.",
+                    "On the radio, the journalists were talking with the listeners about the vacation.",
+                    "On the radio, the journalists were talking with the listeners about holidays.",
+                    "On the radio, the journalists were talking with the listeners about the holidays.",
+                    "On the radio, the journalists were talking with listeners about vacation.",
+                    "On the radio, the journalists were talking with listeners about vacations.",
+                    "On the radio, the journalists were talking with listeners about the vacation.",
+                    "On the radio, the journalists were talking with listeners about holidays.",
+                    "On the radio, the journalists were talking with listeners about the holidays.",
+                    "On the radio, the journalists were talking to the listeners about vacation.",
+                    "On the radio, the journalists were talking to the listeners about vacations.",
+                    "On the radio, the journalists were talking to the listeners about the vacation.",
+                    "On the radio, the journalists were talking to the listeners about holidays.",
+                    "On the radio, the journalists were talking to the listeners about the holidays.",
+                    "On the radio, the journalists were talking to listeners about vacation.",
+                    "On the radio, the journalists were talking to listeners about vacations.",
+                    "On the radio, the journalists were talking to listeners about the vacation.",
+                    "On the radio, the journalists were talking to listeners about holidays.",
+                    "On the radio, the journalists were talking to listeners about the holidays.",
+                    "On the radio, the journalists spoke with the listeners about vacation.",
+                    "On the radio, the journalists spoke with the listeners about vacations.",
+                    "On the radio, the journalists spoke with the listeners about the vacation.",
+                    "On the radio, the journalists spoke with the listeners about holidays.",
+                    "On the radio, the journalists spoke with the listeners about the holidays.",
+                    "On the radio, the journalists spoke with listeners about vacation.",
+                    "On the radio, the journalists spoke with listeners about vacations.",
+                    "On the radio, the journalists spoke with listeners about the vacation.",
+                    "On the radio, the journalists spoke with listeners about holidays.",
+                    "On the radio, the journalists spoke with listeners about the holidays.",
+                    "On the radio, the journalists spoke to the listeners about vacation.",
+                    "On the radio, the journalists spoke to the listeners about vacations.",
+                    "On the radio, the journalists spoke to the listeners about the vacation.",
+                    "On the radio, the journalists spoke to the listeners about holidays.",
+                    "On the radio, the journalists spoke to the listeners about the holidays.",
+                    "On the radio, the journalists spoke to listeners about vacation.",
+                    "On the radio, the journalists spoke to listeners about vacations.",
+                    "On the radio, the journalists spoke to listeners about the vacation.",
+                    "On the radio, the journalists spoke to listeners about holidays.",
+                    "On the radio, the journalists spoke to listeners about the holidays.",
+                    "On the radio, the journalists were speaking with the listeners about vacation.",
+                    "On the radio, the journalists were speaking with the listeners about vacations.",
+                    "On the radio, the journalists were speaking with the listeners about the vacation.",
+                    "On the radio, the journalists were speaking with the listeners about holidays.",
+                    "On the radio, the journalists were speaking with the listeners about the holidays.",
+                    "On the radio, the journalists were speaking with listeners about vacation.",
+                    "On the radio, the journalists were speaking with listeners about vacations.",
+                    "On the radio, the journalists were speaking with listeners about the vacation.",
+                    "On the radio, the journalists were speaking with listeners about holidays.",
+                    "On the radio, the journalists were speaking with listeners about the holidays.",
+                    "On the radio, the journalists were speaking to the listeners about vacation.",
+                    "On the radio, the journalists were speaking to the listeners about vacations.",
+                    "On the radio, the journalists were speaking to the listeners about the vacation.",
+                    "On the radio, the journalists were speaking to the listeners about holidays.",
+                    "On the radio, the journalists were speaking to the listeners about the holidays.",
+                    "On the radio, the journalists were speaking to listeners about vacation.",
+                    "On the radio, the journalists were speaking to listeners about vacations.",
+                    "On the radio, the journalists were speaking to listeners about the vacation.",
+                    "On the radio, the journalists were speaking to listeners about holidays.",
+                    "On the radio, the journalists were speaking to listeners about the holidays.",
+                    "On the radio, journalists talked with the listeners about vacation.",
+                    "On the radio, journalists talked with the listeners about vacations.",
+                    "On the radio, journalists talked with the listeners about the vacation.",
+                    "On the radio, journalists talked with the listeners about holidays.",
+                    "On the radio, journalists talked with the listeners about the holidays.",
+                    "On the radio, journalists talked with listeners about vacation.",
+                    "On the radio, journalists talked with listeners about vacations.",
+                    "On the radio, journalists talked with listeners about the vacation.",
+                    "On the radio, journalists talked with listeners about holidays.",
+                    "On the radio, journalists talked with listeners about the holidays.",
+                    "On the radio, journalists talked to the listeners about vacation.",
+                    "On the radio, journalists talked to the listeners about vacations.",
+                    "On the radio, journalists talked to the listeners about the vacation.",
+                    "On the radio, journalists talked to the listeners about holidays.",
+                    "On the radio, journalists talked to the listeners about the holidays.",
+                    "On the radio, journalists talked to listeners about vacation.",
+                    "On the radio, journalists talked to listeners about vacations.",
+                    "On the radio, journalists talked to listeners about the vacation.",
+                    "On the radio, journalists talked to listeners about holidays.",
+                    "On the radio, journalists talked to listeners about the holidays.",
+                    "On the radio, journalists were talking with the listeners about vacation.",
+                    "On the radio, journalists were talking with the listeners about vacations.",
+                    "On the radio, journalists were talking with the listeners about the vacation.",
+                    "On the radio, journalists were talking with the listeners about holidays.",
+                    "On the radio, journalists were talking with the listeners about the holidays.",
+                    "On the radio, journalists were talking with listeners about vacation.",
+                    "On the radio, journalists were talking with listeners about vacations.",
+                    "On the radio, journalists were talking with listeners about the vacation.",
+                    "On the radio, journalists were talking with listeners about holidays.",
+                    "On the radio, journalists were talking with listeners about the holidays.",
+                    "On the radio, journalists were talking to the listeners about vacation.",
+                    "On the radio, journalists were talking to the listeners about vacations.",
+                    "On the radio, journalists were talking to the listeners about the vacation.",
+                    "On the radio, journalists were talking to the listeners about holidays.",
+                    "On the radio, journalists were talking to the listeners about the holidays.",
+                    "On the radio, journalists were talking to listeners about vacation.",
+                    "On the radio, journalists were talking to listeners about vacations.",
+                    "On the radio, journalists were talking to listeners about the vacation.",
+                    "On the radio, journalists were talking to listeners about holidays.",
+                    "On the radio, journalists were talking to listeners about the holidays.",
+                    "On the radio, journalists spoke with the listeners about vacation.",
+                    "On the radio, journalists spoke with the listeners about vacations.",
+                    "On the radio, journalists spoke with the listeners about the vacation.",
+                    "On the radio, journalists spoke with the listeners about holidays.",
+                    "On the radio, journalists spoke with the listeners about the holidays.",
+                    "On the radio, journalists spoke with listeners about vacation.",
+                    "On the radio, journalists spoke with listeners about vacations.",
+                    "On the radio, journalists spoke with listeners about the vacation.",
+                    "On the radio, journalists spoke with listeners about holidays.",
+                    "On the radio, journalists spoke with listeners about the holidays.",
+                    "On the radio, journalists spoke to the listeners about vacation.",
+                    "On the radio, journalists spoke to the listeners about vacations.",
+                    "On the radio, journalists spoke to the listeners about the vacation.",
+                    "On the radio, journalists spoke to the listeners about holidays.",
+                    "On the radio, journalists spoke to the listeners about the holidays.",
+                    "On the radio, journalists spoke to listeners about vacation.",
+                    "On the radio, journalists spoke to listeners about vacations.",
+                    "On the radio, journalists spoke to listeners about the vacation.",
+                    "On the radio, journalists spoke to listeners about holidays.",
+                    "On the radio, journalists spoke to listeners about the holidays.",
+                    "On the radio, journalists were speaking with the listeners about vacation.",
+                    "On the radio, journalists were speaking with the listeners about vacations.",
+                    "On the radio, journalists were speaking with the listeners about the vacation.",
+                    "On the radio, journalists were speaking with the listeners about holidays.",
+                    "On the radio, journalists were speaking with the listeners about the holidays.",
+                    "On the radio, journalists were speaking with listeners about vacation.",
+                    "On the radio, journalists were speaking with listeners about vacations.",
+                    "On the radio, journalists were speaking with listeners about the vacation.",
+                    "On the radio, journalists were speaking with listeners about holidays.",
+                    "On the radio, journalists were speaking with listeners about the holidays.",
+                    "On the radio, journalists were speaking to the listeners about vacation.",
+                    "On the radio, journalists were speaking to the listeners about vacations.",
+                    "On the radio, journalists were speaking to the listeners about the vacation.",
+                    "On the radio, journalists were speaking to the listeners about holidays.",
+                    "On the radio, journalists were speaking to the listeners about the holidays.",
+                    "On the radio, journalists were speaking to listeners about vacation.",
+                    "On the radio, journalists were speaking to listeners about vacations.",
+                    "On the radio, journalists were speaking to listeners about the vacation.",
+                    "On the radio, journalists were speaking to listeners about holidays.",
+                    "On the radio, journalists were speaking to listeners about the holidays.",
+                    "The journalists talked with the listeners about vacation on the radio.",
+                    "The journalists talked with the listeners about vacations on the radio.",
+                    "The journalists talked with the listeners about the vacation on the radio.",
+                    "The journalists talked with the listeners about holidays on the radio.",
+                    "The journalists talked with the listeners about the holidays on the radio.",
+                    "The journalists talked with listeners about vacation on the radio.",
+                    "The journalists talked with listeners about vacations on the radio.",
+                    "The journalists talked with listeners about the vacation on the radio.",
+                    "The journalists talked with listeners about holidays on the radio.",
+                    "The journalists talked with listeners about the holidays on the radio.",
+                    "The journalists talked to the listeners about vacation on the radio.",
+                    "The journalists talked to the listeners about vacations on the radio.",
+                    "The journalists talked to the listeners about the vacation on the radio.",
+                    "The journalists talked to the listeners about holidays on the radio.",
+                    "The journalists talked to the listeners about the holidays on the radio.",
+                    "The journalists talked to listeners about vacation on the radio.",
+                    "The journalists talked to listeners about vacations on the radio.",
+                    "The journalists talked to listeners about the vacation on the radio.",
+                    "The journalists talked to listeners about holidays on the radio.",
+                    "The journalists talked to listeners about the holidays on the radio.",
+                    "The journalists were talking with the listeners about vacation on the radio.",
+                    "The journalists were talking with the listeners about vacations on the radio.",
+                    "The journalists were talking with the listeners about the vacation on the radio.",
+                    "The journalists were talking with the listeners about holidays on the radio.",
+                    "The journalists were talking with the listeners about the holidays on the radio.",
+                    "The journalists were talking with listeners about vacation on the radio.",
+                    "The journalists were talking with listeners about vacations on the radio.",
+                    "The journalists were talking with listeners about the vacation on the radio.",
+                    "The journalists were talking with listeners about holidays on the radio.",
+                    "The journalists were talking with listeners about the holidays on the radio.",
+                    "The journalists were talking to the listeners about vacation on the radio.",
+                    "The journalists were talking to the listeners about vacations on the radio.",
+                    "The journalists were talking to the listeners about the vacation on the radio.",
+                    "The journalists were talking to the listeners about holidays on the radio.",
+                    "The journalists were talking to the listeners about the holidays on the radio.",
+                    "The journalists were talking to listeners about vacation on the radio.",
+                    "The journalists were talking to listeners about vacations on the radio.",
+                    "The journalists were talking to listeners about the vacation on the radio.",
+                    "The journalists were talking to listeners about holidays on the radio.",
+                    "The journalists were talking to listeners about the holidays on the radio.",
+                    "The journalists spoke with the listeners about vacation on the radio.",
+                    "The journalists spoke with the listeners about vacations on the radio.",
+                    "The journalists spoke with the listeners about the vacation on the radio.",
+                    "The journalists spoke with the listeners about holidays on the radio.",
+                    "The journalists spoke with the listeners about the holidays on the radio.",
+                    "The journalists spoke with listeners about vacation on the radio.",
+                    "The journalists spoke with listeners about vacations on the radio.",
+                    "The journalists spoke with listeners about the vacation on the radio.",
+                    "The journalists spoke with listeners about holidays on the radio.",
+                    "The journalists spoke with listeners about the holidays on the radio.",
+                    "The journalists spoke to the listeners about vacation on the radio.",
+                    "The journalists spoke to the listeners about vacations on the radio.",
+                    "The journalists spoke to the listeners about the vacation on the radio.",
+                    "The journalists spoke to the listeners about holidays on the radio.",
+                    "The journalists spoke to the listeners about the holidays on the radio.",
+                    "The journalists spoke to listeners about vacation on the radio.",
+                    "The journalists spoke to listeners about vacations on the radio.",
+                    "The journalists spoke to listeners about the vacation on the radio.",
+                    "The journalists spoke to listeners about holidays on the radio.",
+                    "The journalists spoke to listeners about the holidays on the radio.",
+                    "The journalists were speaking with the listeners about vacation on the radio.",
+                    "The journalists were speaking with the listeners about vacations on the radio.",
+                    "The journalists were speaking with the listeners about the vacation on the radio.",
+                    "The journalists were speaking with the listeners about holidays on the radio.",
+                    "The journalists were speaking with the listeners about the holidays on the radio.",
+                    "The journalists were speaking with listeners about vacation on the radio.",
+                    "The journalists were speaking with listeners about vacations on the radio.",
+                    "The journalists were speaking with listeners about the vacation on the radio.",
+                    "The journalists were speaking with listeners about holidays on the radio.",
+                    "The journalists were speaking with listeners about the holidays on the radio.",
+                    "The journalists were speaking to the listeners about vacation on the radio.",
+                    "The journalists were speaking to the listeners about vacations on the radio.",
+                    "The journalists were speaking to the listeners about the vacation on the radio.",
+                    "The journalists were speaking to the listeners about holidays on the radio.",
+                    "The journalists were speaking to the listeners about the holidays on the radio.",
+                    "The journalists were speaking to listeners about vacation on the radio.",
+                    "The journalists were speaking to listeners about vacations on the radio.",
+                    "The journalists were speaking to listeners about the vacation on the radio.",
+                    "The journalists were speaking to listeners about holidays on the radio.",
+                    "The journalists were speaking to listeners about the holidays on the radio.",
+                    "The journalists talked on the radio with the listeners about vacation.",
+                    "The journalists talked on the radio with the listeners about vacations.",
+                    "The journalists talked on the radio with the listeners about the vacation.",
+                    "The journalists talked on the radio with the listeners about holidays.",
+                    "The journalists talked on the radio with the listeners about the holidays.",
+                    "The journalists talked on the radio with listeners about vacation.",
+                    "The journalists talked on the radio with listeners about vacations.",
+                    "The journalists talked on the radio with listeners about the vacation.",
+                    "The journalists talked on the radio with listeners about holidays.",
+                    "The journalists talked on the radio with listeners about the holidays.",
+                    "The journalists talked on the radio to the listeners about vacation.",
+                    "The journalists talked on the radio to the listeners about vacations.",
+                    "The journalists talked on the radio to the listeners about the vacation.",
+                    "The journalists talked on the radio to the listeners about holidays.",
+                    "The journalists talked on the radio to the listeners about the holidays.",
+                    "The journalists talked on the radio to listeners about vacation.",
+                    "The journalists talked on the radio to listeners about vacations.",
+                    "The journalists talked on the radio to listeners about the vacation.",
+                    "The journalists talked on the radio to listeners about holidays.",
+                    "The journalists talked on the radio to listeners about the holidays.",
+                    "The journalists were talking on the radio with the listeners about vacation.",
+                    "The journalists were talking on the radio with the listeners about vacations.",
+                    "The journalists were talking on the radio with the listeners about the vacation.",
+                    "The journalists were talking on the radio with the listeners about holidays.",
+                    "The journalists were talking on the radio with the listeners about the holidays.",
+                    "The journalists were talking on the radio with listeners about vacation.",
+                    "The journalists were talking on the radio with listeners about vacations.",
+                    "The journalists were talking on the radio with listeners about the vacation.",
+                    "The journalists were talking on the radio with listeners about holidays.",
+                    "The journalists were talking on the radio with listeners about the holidays.",
+                    "The journalists were talking on the radio to the listeners about vacation.",
+                    "The journalists were talking on the radio to the listeners about vacations.",
+                    "The journalists were talking on the radio to the listeners about the vacation.",
+                    "The journalists were talking on the radio to the listeners about holidays.",
+                    "The journalists were talking on the radio to the listeners about the holidays.",
+                    "The journalists were talking on the radio to listeners about vacation.",
+                    "The journalists were talking on the radio to listeners about vacations.",
+                    "The journalists were talking on the radio to listeners about the vacation.",
+                    "The journalists were talking on the radio to listeners about holidays.",
+                    "The journalists were talking on the radio to listeners about the holidays.",
+                    "The journalists spoke on the radio with the listeners about vacation.",
+                    "The journalists spoke on the radio with the listeners about vacations.",
+                    "The journalists spoke on the radio with the listeners about the vacation.",
+                    "The journalists spoke on the radio with the listeners about holidays.",
+                    "The journalists spoke on the radio with the listeners about the holidays.",
+                    "The journalists spoke on the radio with listeners about vacation.",
+                    "The journalists spoke on the radio with listeners about vacations.",
+                    "The journalists spoke on the radio with listeners about the vacation.",
+                    "The journalists spoke on the radio with listeners about holidays.",
+                    "The journalists spoke on the radio with listeners about the holidays.",
+                    "The journalists spoke on the radio to the listeners about vacation.",
+                    "The journalists spoke on the radio to the listeners about vacations.",
+                    "The journalists spoke on the radio to the listeners about the vacation.",
+                    "The journalists spoke on the radio to the listeners about holidays.",
+                    "The journalists spoke on the radio to the listeners about the holidays.",
+                    "The journalists spoke on the radio to listeners about vacation.",
+                    "The journalists spoke on the radio to listeners about vacations.",
+                    "The journalists spoke on the radio to listeners about the vacation.",
+                    "The journalists spoke on the radio to listeners about holidays.",
+                    "The journalists spoke on the radio to listeners about the holidays.",
+                    "The journalists were speaking on the radio with the listeners about vacation.",
+                    "The journalists were speaking on the radio with the listeners about vacations.",
+                    "The journalists were speaking on the radio with the listeners about the vacation.",
+                    "The journalists were speaking on the radio with the listeners about holidays.",
+                    "The journalists were speaking on the radio with the listeners about the holidays.",
+                    "The journalists were speaking on the radio with listeners about vacation.",
+                    "The journalists were speaking on the radio with listeners about vacations.",
+                    "The journalists were speaking on the radio with listeners about the vacation.",
+                    "The journalists were speaking on the radio with listeners about holidays.",
+                    "The journalists were speaking on the radio with listeners about the holidays.",
+                    "The journalists were speaking on the radio to the listeners about vacation.",
+                    "The journalists were speaking on the radio to the listeners about vacations.",
+                    "The journalists were speaking on the radio to the listeners about the vacation.",
+                    "The journalists were speaking on the radio to the listeners about holidays.",
+                    "The journalists were speaking on the radio to the listeners about the holidays.",
+                    "The journalists were speaking on the radio to listeners about vacation.",
+                    "The journalists were speaking on the radio to listeners about vacations.",
+                    "The journalists were speaking on the radio to listeners about the vacation.",
+                    "The journalists were speaking on the radio to listeners about holidays.",
+                    "The journalists were speaking on the radio to listeners about the holidays."
+                  ],
+                  "items": [
+                    "pl.rule.instrumental-plural",
+                    "pl.rule.locative-plural",
+                    "pl.noun.sluchacz",
+                    "pl.noun.dziennikarz",
+                    "pl.noun.radio"
+                  ]
+                },
+                {
+                  "prompt": "Było nas pięcioro, a teraz jest nas troje.",
+                  "target": true,
+                  "answers": [
+                    "There were five of us, and now there are three of us.",
+                    "There were five of us, and there are now three of us.",
+                    "There were five of us, and now there are three.",
+                    "There were five of us, and there are three of us now.",
+                    "There were five of us, but now there are three of us.",
+                    "There were five of us, but there are now three of us.",
+                    "There were five of us, but now there are three.",
+                    "There were five of us, but there are three of us now.",
+                    "There used to be five of us, and now there are three of us.",
+                    "There used to be five of us, and there are now three of us.",
+                    "There used to be five of us, and now there are three.",
+                    "There used to be five of us, and there are three of us now.",
+                    "There used to be five of us, but now there are three of us.",
+                    "There used to be five of us, but there are now three of us.",
+                    "There used to be five of us, but now there are three.",
+                    "There used to be five of us, but there are three of us now."
+                  ],
+                  "items": [
+                    "pl.rule.jest-nas",
+                    "pl.rule.dwoje-for-children-and-mixed-groups",
+                    "pl.word.troje"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz. Napisz liczby słowami.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the numbers as words."
+              },
+              "text": [],
+              "dictation": [
+                "Nasi sąsiedzi są młodzi i bardzo mili.",
+                "Poproszę dwa słoiki ogórków i kilogram wiśni.",
+                "Zaprosiłam na wesele wszystkich znajomych z pracy.",
+                "Latem byliśmy z przyjaciółmi na Węgrzech.",
+                "Dziennikarze piszą w gazetach o polskich aktorach.",
+                "Trzech turystów zgubiło się w zamku, a pięciu czekało przed bramą."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in Polish about your family or about a group of friends. They may be real or invented. Say how many of you there are, as in *Jest nas pięcioro*. Say how many brothers, sisters, or children someone has, as in *Mam dwóch braci*, *Mam dwie siostry*, or *Nie mam rodzeństwa*. Write every number as a word. Say what several of the people are like or what work they do, as in *Moi bracia są wysocy* or *Moje siostry są lekarkami*. Say whom you like or whom you invite, as in *Zapraszam wszystkich sąsiadów*. Say with whom you talk and about what, as in *Rozmawiam z przyjaciółmi o filmach*. Use *dużo*, *kilka*, or *większość* once, with a noun in the genitive plural. You may use *rodzice*, *dziadkowie*, *bracia*, *siostry*, *dzieci*, *kuzyni*, *kuzynki*, *przyjaciele*, *znajomi*, *sąsiedzi*, *studenci*, *nauczyciele*, *lekarze*, *inżynierowie*, *młody*, *stary*, *wysoki*, *miły*, *pomagać*, *spotykać się*, *razem*, *w Stanach Zjednoczonych*, and *w Polsce*. Where a form shows whether you are a woman or a man, such as *byłam* or *byłem*, write the form that fits you.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.adjectives-with-men",
+                    "pl.rule.genitive-plural-of-men",
+                    "pl.rule.accusative-plural-men",
+                    "pl.rule.instrumental-plural",
+                    "pl.rule.locative-plural",
+                    "pl.rule.dwaj-and-dwoch",
+                    "pl.rule.dwoje-for-children-and-mixed-groups",
+                    "pl.rule.jest-nas"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

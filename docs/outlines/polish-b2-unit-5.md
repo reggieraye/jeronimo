@@ -46,7 +46,7 @@ Each lesson also teaches five words of conversation, as every lesson does from B
 - **Graded reading:** Everest in winter. Until 1980 no one had stood on a mountain of eight thousand meters in winter, and most climbers held that it could not be done. A Polish expedition led by Andrzej Zawada went to Everest in January of that year. The wind tore the tents, the cold fell below forty degrees of frost, and the permit ran out on February 15. Although Nepal gave them only two days more, Krzysztof Wielicki and Leszek Cichy reached the summit on February 17. In the years that followed, Poles were the first in winter on most of the highest mountains of the world, although their country had no mountain half as high. The details will be checked. Wielicki and Cichy are living, and they are spoken of and not played.
 - **To learn by heart:** the first stanza of the first sonnet of "Krzak dzikiej róży w Ciemnych Smreczynach" by Jan Kasprowicz (1898), which begins *W ciemnosmreczyńskich skał zwaliska*, copied from a public-domain edition. A wild rose holds on among the rocks of the Tatras. Kasprowicz died in 1926.
 - **Listening:** a radio interview with a climber who has come back from a winter expedition without reaching the top. The climber says what went well in spite of the weather and why the team turned back all the same. It is invented and says so.
-- **Conversation:** with Marek, a mountain rescuer in Zakopane. The forecast is bad, and you mean to walk up to a high pass tomorrow in spite of it. He concedes each of your points and holds to his own. Reach an agreement about what you will do even if the weather turns.
+- **Conversation:** with Marek, who trains a group of runners in Warsaw. You have entered the Warsaw marathon, which is in three weeks, and your knee has hurt since Sunday. You mean to run in spite of it. He concedes each of your points and holds to his own. Reach an agreement about what you will do even if the knee is no better. This belongs to the twenty-first century.
 - **Written form:** a message that turns down an invitation politely. It grants what is good in the plan and says no all the same.
 - **First idea for the plate:** Leon Wyczółkowski, *Morskie Oko z Czarnego Stawu* (1905). Wyczółkowski died in 1936. The second choice is a view of the Tatras in oils by Jan Stanisławski, who died in 1907.
 
@@ -58,7 +58,7 @@ Each lesson also teaches five words of conversation, as every lesson does from B
 
 **Words of conversation (5):** *owszem* (yes, granted); *nie przeczę* (I do not deny it); *niby tak* (that may be so); *bądź co bądź* (after all, when all is said); *może i racja* (you may be right).
 
-**Forms for a man and a woman.** The conditional after *choćby* and *nawet gdyby* marks the speaker (*nawet gdybym był sam*, *nawet gdybym była sama*), and so do *wyczerpany* and *wyczerpana*, *wytrwały* and *wytrwała*. A woman who climbs the Himalayas is *himalaistka*, and a rescuer is *ratownik* or *ratowniczka*. Every exercise accepts both forms.
+**Forms for a man and a woman.** The conditional after *choćby* and *nawet gdyby* marks the speaker (*nawet gdybym był sam*, *nawet gdybym była sama*), and so do *wyczerpany* and *wyczerpana*, *wytrwały* and *wytrwała*. A woman who climbs the Himalayas is *himalaistka*, and a trainer is *trener* or *trenerka*. Every exercise accepts both forms.
 
 ### 3. Contrast and Addition (*natomiast*, *zarówno*, *jak i*)
 
@@ -125,7 +125,7 @@ Pairs of plain sentences to join with the written connector that fits, and writt
 
 ## Balance
 
-- The twenty-first century is in the reading on plain Polish and the conversation at the city office in Lesson 5, the choice between Poznań and Lublin in Lesson 3, and the written forms of every lesson.
+- The twenty-first century is in the reading on plain Polish and the conversation at the city office in Lesson 5, the marathon in Lesson 2, the choice between Poznań and Lublin in Lesson 3, and the written forms of every lesson.
 - The long-tail piece is the conversation with the man who answers in proverbs in Lesson 4.
 - The learner sets the capital of his or her own country beside Warsaw in Lesson 1.
 - The move of the court to Warsaw, the partitions and what they left, the winter ascent of Everest, the Constitution of 1921, Słowacki, Mickiewicz, Wyspiański, and Kasprowicz are what an educated Pole knows.
