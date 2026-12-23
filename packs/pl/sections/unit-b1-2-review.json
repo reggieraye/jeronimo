@@ -1,0 +1,1338 @@
+{
+  "id": "unit-b1-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: verbs of motion with prefixes",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Osiem zdań to jedna historia. Wybierz czasownik, który pasuje, i napisz go w czasie przeszłym.",
+                "english": "Fill in the gap. The eight sentences tell one story. Choose the verb that fits, and write it in the past tense."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "W sobotę o szóstej Marta ___ z domu z małą walizką. (wejść, wyjść)",
+                  "answers": [
+                    "wyszła",
+                    "W sobotę o szóstej Marta wyszła z domu z małą walizką.",
+                    "Wyszła"
+                  ],
+                  "items": [
+                    "pl.verb.wyjsc",
+                    "pl.rule.przyszedl-and-przyszla"
+                  ]
+                },
+                {
+                  "prompt": "Marta ___ przez park, bo bardzo się spieszyła. (dojść, przejść)",
+                  "answers": [
+                    "przeszła",
+                    "Marta przeszła przez park, bo bardzo się spieszyła.",
+                    "Przeszła"
+                  ],
+                  "items": [
+                    "pl.verb.przechodzic",
+                    "pl.rule.prze-through-przez"
+                  ]
+                },
+                {
+                  "prompt": "Po dziesięciu minutach Marta ___ do przystanku. (dojść, obejść)",
+                  "answers": [
+                    "doszła",
+                    "Po dziesięciu minutach Marta doszła do przystanku.",
+                    "Doszła"
+                  ],
+                  "items": [
+                    "pl.verb.dochodzic",
+                    "pl.rule.do-reaching-a-point"
+                  ]
+                },
+                {
+                  "prompt": "Marta ___ do autobusu numer pięć. (wsiąść, wysiąść)",
+                  "answers": [
+                    "wsiadła",
+                    "Marta wsiadła do autobusu numer pięć.",
+                    "Wsiadła"
+                  ],
+                  "items": [
+                    "pl.verb.wsiadac",
+                    "pl.rule.wsiadac-do-wysiadac-z"
+                  ]
+                },
+                {
+                  "prompt": "Jedna ulica była zamknięta, więc autobus ___ rynek. (dojechać, objechać)",
+                  "answers": [
+                    "objechał",
+                    "Jedna ulica była zamknięta, więc autobus objechał rynek.",
+                    "Objechał"
+                  ],
+                  "items": [
+                    "pl.verb.objezdzac",
+                    "pl.rule.ob-around-with-accusative"
+                  ]
+                },
+                {
+                  "prompt": "Na dworcu Marta ___ do okienka i kupiła bilet. (obejść, podejść)",
+                  "answers": [
+                    "podeszła",
+                    "Na dworcu Marta podeszła do okienka i kupiła bilet.",
+                    "Podeszła"
+                  ],
+                  "items": [
+                    "pl.verb.podchodzic",
+                    "pl.noun.okienko",
+                    "pl.rule.extra-e-in-wejsc-and-odejsc"
+                  ]
+                },
+                {
+                  "prompt": "Pociąg do Gdyni ___ z peronu trzeciego o siódmej. (odjechać, wjechać)",
+                  "answers": [
+                    "odjechał",
+                    "Pociąg do Gdyni odjechał z peronu trzeciego o siódmej.",
+                    "Odjechał"
+                  ],
+                  "items": [
+                    "pl.verb.odjezdzac",
+                    "pl.rule.odjezdza-z-peronu"
+                  ]
+                },
+                {
+                  "prompt": "Po czterech godzinach Marta ___ do Gdyni, gdzie czekała na nią ciocia. (przyjechać, wyjechać)",
+                  "answers": [
+                    "przyjechała",
+                    "Po czterech godzinach Marta przyjechała do Gdyni, gdzie czekała na nią ciocia.",
+                    "Przyjechała"
+                  ],
+                  "items": [
+                    "pl.verb.przyjechac",
+                    "pl.rule.prefix-with-a-verb-of-motion"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Wybierz czasownik, który pasuje, i napisz go w czasie, który widzisz w nawiasie.",
+                "english": "Fill in the gap. Choose the verb that fits, and write it in the tense that is named in parentheses. *Czas teraźniejszy* is the present, *czas przeszły* is the past, and *czas przyszły* is the future."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Kiedyś dziadek zawsze ___ z biura o piątej. (wychodzić, wyjść; czas przeszły)",
+                  "answers": [
+                    "wychodził",
+                    "Kiedyś dziadek zawsze wychodził z biura o piątej.",
+                    "Wychodził"
+                  ],
+                  "items": [
+                    "pl.verb.wychodzic",
+                    "pl.verb.wyjsc",
+                    "pl.rule.prefixed-imperfective-repeated"
+                  ]
+                },
+                {
+                  "prompt": "Jutro Ewa ___ z biura o trzeciej, bo o czwartej ma wizytę u lekarza. (wychodzić, wyjść; czas przyszły)",
+                  "answers": [
+                    "wyjdzie",
+                    "Jutro Ewa wyjdzie z biura o trzeciej, bo o czwartej ma wizytę u lekarza.",
+                    "Wyjdzie"
+                  ],
+                  "items": [
+                    "pl.verb.wyjsc",
+                    "pl.rule.one-arrival-with-the-perfective"
+                  ]
+                },
+                {
+                  "prompt": "Nauczycielka mojej córki mieszka na wsi i codziennie ___ do szkoły autobusem. (dojeżdżać, dojechać; czas teraźniejszy)",
+                  "answers": [
+                    "dojeżdża",
+                    "Nauczycielka mojej córki mieszka na wsi i codziennie dojeżdża do szkoły autobusem.",
+                    "Dojeżdża"
+                  ],
+                  "items": [
+                    "pl.verb.dojezdzac",
+                    "pl.rule.do-reaching-a-point"
+                  ]
+                },
+                {
+                  "prompt": "Wczoraj padał śnieg i pociąg ___ do Krakowa godzinę za późno. (dojeżdżać, dojechać; czas przeszły)",
+                  "answers": [
+                    "dojechał",
+                    "Wczoraj padał śnieg i pociąg dojechał do Krakowa godzinę za późno.",
+                    "Dojechał"
+                  ],
+                  "items": [
+                    "pl.verb.dojezdzac",
+                    "pl.rule.do-reaching-a-point"
+                  ]
+                },
+                {
+                  "prompt": "Samolot z Paryża ___ codziennie o ósmej. (przylatywać, przylecieć; czas teraźniejszy)",
+                  "answers": [
+                    "przylatuje",
+                    "Samolot z Paryża przylatuje codziennie o ósmej.",
+                    "Przylatuje"
+                  ],
+                  "items": [
+                    "pl.verb.przylatywac",
+                    "pl.rule.latywac-present"
+                  ]
+                },
+                {
+                  "prompt": "Jutro samolot z Paryża ___ godzinę później. (przylatywać, przylecieć; czas przyszły)",
+                  "answers": [
+                    "przyleci",
+                    "Jutro samolot z Paryża przyleci godzinę później.",
+                    "Przyleci"
+                  ],
+                  "items": [
+                    "pl.verb.przylatywac",
+                    "pl.rule.future-of-flying-and-sailing"
+                  ]
+                },
+                {
+                  "prompt": "Latem ten mały statek codziennie ___ z portu o dziesiątej. (odpływać, odpłynąć; czas teraźniejszy)",
+                  "answers": [
+                    "odpływa",
+                    "Latem ten mały statek codziennie odpływa z portu o dziesiątej.",
+                    "Odpływa"
+                  ],
+                  "items": [
+                    "pl.verb.odplywac",
+                    "pl.noun.port"
+                  ]
+                },
+                {
+                  "prompt": "Statek już ___ i jest teraz daleko od brzegu. (odpływać, odpłynąć; czas przeszły)",
+                  "answers": [
+                    "odpłynął",
+                    "Statek już odpłynął i jest teraz daleko od brzegu.",
+                    "Odpłynął"
+                  ],
+                  "items": [
+                    "pl.verb.odplywac",
+                    "pl.noun.brzeg",
+                    "pl.rule.past-of-plynac-and-leciec"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Sześć zdań to jedna historia. Wybierz czasownik, który pasuje, i napisz go w czasie przeszłym.",
+                "english": "Fill in the gap. The six sentences tell one story. Choose the verb that fits, and write it in the past tense."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Na urodziny babci Marek ___ samochodem stół i sześć krzeseł. (przynieść, przywieźć)",
+                  "answers": [
+                    "przywiózł",
+                    "Na urodziny babci Marek przywiózł samochodem stół i sześć krzeseł.",
+                    "Przywiózł"
+                  ],
+                  "items": [
+                    "pl.verb.przywozic",
+                    "pl.rule.niesc-and-wiezc",
+                    "pl.rule.past-of-niesc-and-wiezc"
+                  ]
+                },
+                {
+                  "prompt": "Marek i jego brat Tomek ___ stół na górę po schodach. (wnieść, przewieźć)",
+                  "answers": [
+                    "wnieśli",
+                    "Marek i jego brat Tomek wnieśli stół na górę po schodach.",
+                    "Wnieśli"
+                  ],
+                  "items": [
+                    "pl.verb.wnosic",
+                    "pl.rule.prefixes-with-carrying",
+                    "pl.rule.past-of-niesc-and-wiezc"
+                  ]
+                },
+                {
+                  "prompt": "Ola szła na piechotę i ___ dla babci duży bukiet. (nieść, wieźć)",
+                  "answers": [
+                    "niosła",
+                    "Ola szła na piechotę i niosła dla babci duży bukiet.",
+                    "Niosła"
+                  ],
+                  "items": [
+                    "pl.verb.niesc",
+                    "pl.rule.niesc-and-wiezc",
+                    "pl.rule.past-of-niesc-and-wiezc"
+                  ]
+                },
+                {
+                  "prompt": "Ewa mieszka niedaleko i ___ na obiad dwie koleżanki. (przynieść, przyprowadzić)",
+                  "answers": [
+                    "przyprowadziła",
+                    "Ewa mieszka niedaleko i przyprowadziła na obiad dwie koleżanki.",
+                    "Przyprowadziła"
+                  ],
+                  "items": [
+                    "pl.verb.przyprowadzac",
+                    "pl.rule.prowadzic-for-people"
+                  ]
+                },
+                {
+                  "prompt": "Po obiedzie Tomek ___ psa na spacer. (wynieść, wyprowadzić)",
+                  "answers": [
+                    "wyprowadził",
+                    "Po obiedzie Tomek wyprowadził psa na spacer.",
+                    "Wyprowadził"
+                  ],
+                  "items": [
+                    "pl.verb.wyprowadzac",
+                    "pl.rule.prowadzic-for-people"
+                  ]
+                },
+                {
+                  "prompt": "Wieczorem padał deszcz, więc Marek ___ Olę do domu samochodem. (odprowadzić, odwieźć)",
+                  "answers": [
+                    "odwiózł",
+                    "Wieczorem padał deszcz, więc Marek odwiózł Olę do domu samochodem.",
+                    "Odwiózł"
+                  ],
+                  "items": [
+                    "pl.verb.odwozic",
+                    "pl.rule.prefixes-with-carrying",
+                    "pl.rule.past-of-niesc-and-wiezc"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "Grandma often comes to our place by train.",
+                  "answers": [
+                    "Babcia często przyjeżdża do nas pociągiem.",
+                    "Babcia przyjeżdża często do nas pociągiem.",
+                    "Babcia przyjeżdża do nas często pociągiem.",
+                    "Babcia często przyjeżdża pociągiem do nas.",
+                    "Babcia często do nas przyjeżdża pociągiem.",
+                    "Moja babcia często przyjeżdża do nas pociągiem.",
+                    "Moja babcia przyjeżdża często do nas pociągiem.",
+                    "Moja babcia przyjeżdża do nas często pociągiem.",
+                    "Moja babcia często przyjeżdża pociągiem do nas.",
+                    "Moja babcia często do nas przyjeżdża pociągiem.",
+                    "Nasza babcia często przyjeżdża do nas pociągiem.",
+                    "Nasza babcia przyjeżdża często do nas pociągiem.",
+                    "Nasza babcia przyjeżdża do nas często pociągiem.",
+                    "Nasza babcia często przyjeżdża pociągiem do nas.",
+                    "Nasza babcia często do nas przyjeżdża pociągiem.",
+                    "Często babcia przyjeżdża do nas pociągiem.",
+                    "Często moja babcia przyjeżdża do nas pociągiem.",
+                    "Często nasza babcia przyjeżdża do nas pociągiem."
+                  ],
+                  "items": [
+                    "pl.verb.przyjezdzac",
+                    "pl.rule.prefixed-imperfective-repeated",
+                    "pl.noun.pociag"
+                  ]
+                },
+                {
+                  "prompt": "I went into the compartment and sat down by the window.",
+                  "answers": [
+                    "Weszłam do przedziału i usiadłam przy oknie.",
+                    "Weszłam do przedziału i usiadłam obok okna.",
+                    "Weszłam do przedziału i usiadłam koło okna.",
+                    "Ja weszłam do przedziału i usiadłam przy oknie.",
+                    "Ja weszłam do przedziału i usiadłam obok okna.",
+                    "Ja weszłam do przedziału i usiadłam koło okna.",
+                    "Wszedłem do przedziału i usiadłem przy oknie.",
+                    "Wszedłem do przedziału i usiadłem obok okna.",
+                    "Wszedłem do przedziału i usiadłem koło okna.",
+                    "Ja wszedłem do przedziału i usiadłem przy oknie.",
+                    "Ja wszedłem do przedziału i usiadłem obok okna.",
+                    "Ja wszedłem do przedziału i usiadłem koło okna."
+                  ],
+                  "items": [
+                    "pl.verb.wchodzic",
+                    "pl.noun.przedzial",
+                    "pl.rule.extra-e-in-wejsc-and-odejsc"
+                  ]
+                },
+                {
+                  "prompt": "From which platform does the train to Kraków depart?",
+                  "answers": [
+                    "Z którego peronu odjeżdża pociąg do Krakowa?",
+                    "Z którego peronu odchodzi pociąg do Krakowa?",
+                    "Z którego peronu odjedzie pociąg do Krakowa?",
+                    "Z którego peronu pociąg do Krakowa odjeżdża?",
+                    "Z którego peronu pociąg do Krakowa odchodzi?",
+                    "Z jakiego peronu odjeżdża pociąg do Krakowa?",
+                    "Z jakiego peronu odchodzi pociąg do Krakowa?",
+                    "Z jakiego peronu odjedzie pociąg do Krakowa?",
+                    "Z jakiego peronu pociąg do Krakowa odjeżdża?",
+                    "Z jakiego peronu pociąg do Krakowa odchodzi?"
+                  ],
+                  "items": [
+                    "pl.verb.odjezdzac",
+                    "pl.noun.peron",
+                    "pl.rule.odjezdza-z-peronu"
+                  ]
+                },
+                {
+                  "prompt": "The tourists walked around the lake in three hours.",
+                  "answers": [
+                    "Turyści obeszli jezioro w trzy godziny.",
+                    "W trzy godziny turyści obeszli jezioro.",
+                    "Turyści w trzy godziny obeszli jezioro.",
+                    "Turyści obeszli w trzy godziny jezioro.",
+                    "Turyści obeszli całe jezioro w trzy godziny.",
+                    "Turyści obeszli jezioro w ciągu trzech godzin.",
+                    "W ciągu trzech godzin turyści obeszli jezioro.",
+                    "Turyści obeszli jezioro dookoła w trzy godziny.",
+                    "Turyści obeszli to jezioro w trzy godziny."
+                  ],
+                  "items": [
+                    "pl.verb.obejsc",
+                    "pl.rule.ob-around-with-accusative"
+                  ]
+                },
+                {
+                  "prompt": "Could you give Ola a lift to the airport? (You ask a friend.)",
+                  "answers": [
+                    "Mógłbyś podwieźć Olę na lotnisko?",
+                    "Mógłbyś zawieźć Olę na lotnisko?",
+                    "Mógłbyś odwieźć Olę na lotnisko?",
+                    "Mogłabyś podwieźć Olę na lotnisko?",
+                    "Mogłabyś zawieźć Olę na lotnisko?",
+                    "Mogłabyś odwieźć Olę na lotnisko?",
+                    "Czy mógłbyś podwieźć Olę na lotnisko?",
+                    "Czy mógłbyś zawieźć Olę na lotnisko?",
+                    "Czy mógłbyś odwieźć Olę na lotnisko?",
+                    "Czy mogłabyś podwieźć Olę na lotnisko?",
+                    "Czy mogłabyś zawieźć Olę na lotnisko?",
+                    "Czy mogłabyś odwieźć Olę na lotnisko?",
+                    "Możesz podwieźć Olę na lotnisko?",
+                    "Możesz zawieźć Olę na lotnisko?",
+                    "Możesz odwieźć Olę na lotnisko?",
+                    "Czy możesz podwieźć Olę na lotnisko?",
+                    "Czy możesz zawieźć Olę na lotnisko?",
+                    "Czy możesz odwieźć Olę na lotnisko?",
+                    "Podwieziesz Olę na lotnisko?",
+                    "Podwiózłbyś Olę na lotnisko?",
+                    "Podwiozłabyś Olę na lotnisko?",
+                    "Czy podwieziesz Olę na lotnisko?",
+                    "Czy podwiózłbyś Olę na lotnisko?",
+                    "Czy podwiozłabyś Olę na lotnisko?"
+                  ],
+                  "items": [
+                    "pl.verb.podwozic",
+                    "pl.rule.prefixes-with-carrying",
+                    "pl.noun.lotnisko"
+                  ]
+                },
+                {
+                  "prompt": "I was swimming to the shore when the storm began.",
+                  "answers": [
+                    "Płynęłam do brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, płynęłam do brzegu.",
+                    "Płynęłam w stronę brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, płynęłam w stronę brzegu.",
+                    "Płynęłam do brzegu, kiedy burza się zaczęła.",
+                    "Płynęłam w stronę brzegu, kiedy burza się zaczęła.",
+                    "Płynęłam do brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, płynęłam do brzegu.",
+                    "Płynęłam w stronę brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, płynęłam w stronę brzegu.",
+                    "Płynęłam do brzegu, gdy burza się zaczęła.",
+                    "Płynęłam w stronę brzegu, gdy burza się zaczęła.",
+                    "Płynąłem do brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, płynąłem do brzegu.",
+                    "Płynąłem w stronę brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, płynąłem w stronę brzegu.",
+                    "Płynąłem do brzegu, kiedy burza się zaczęła.",
+                    "Płynąłem w stronę brzegu, kiedy burza się zaczęła.",
+                    "Płynąłem do brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, płynąłem do brzegu.",
+                    "Płynąłem w stronę brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, płynąłem w stronę brzegu.",
+                    "Płynąłem do brzegu, gdy burza się zaczęła.",
+                    "Płynąłem w stronę brzegu, gdy burza się zaczęła.",
+                    "Ja płynęłam do brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, ja płynęłam do brzegu.",
+                    "Ja płynęłam w stronę brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, ja płynęłam w stronę brzegu.",
+                    "Ja płynęłam do brzegu, kiedy burza się zaczęła.",
+                    "Ja płynęłam w stronę brzegu, kiedy burza się zaczęła.",
+                    "Ja płynęłam do brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, ja płynęłam do brzegu.",
+                    "Ja płynęłam w stronę brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, ja płynęłam w stronę brzegu.",
+                    "Ja płynęłam do brzegu, gdy burza się zaczęła.",
+                    "Ja płynęłam w stronę brzegu, gdy burza się zaczęła.",
+                    "Ja płynąłem do brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, ja płynąłem do brzegu.",
+                    "Ja płynąłem w stronę brzegu, kiedy zaczęła się burza.",
+                    "Kiedy zaczęła się burza, ja płynąłem w stronę brzegu.",
+                    "Ja płynąłem do brzegu, kiedy burza się zaczęła.",
+                    "Ja płynąłem w stronę brzegu, kiedy burza się zaczęła.",
+                    "Ja płynąłem do brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, ja płynąłem do brzegu.",
+                    "Ja płynąłem w stronę brzegu, gdy zaczęła się burza.",
+                    "Gdy zaczęła się burza, ja płynąłem w stronę brzegu.",
+                    "Ja płynąłem do brzegu, gdy burza się zaczęła.",
+                    "Ja płynąłem w stronę brzegu, gdy burza się zaczęła."
+                  ],
+                  "items": [
+                    "pl.verb.plynac",
+                    "pl.noun.brzeg",
+                    "pl.rule.past-of-plynac-and-leciec"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Rybacy wyruszyli o świcie i jeszcze nie wrócili.",
+                  "answers": [
+                    "The fishermen set off at dawn and have not come back yet.",
+                    "The fishermen set off at dawn and have not returned yet.",
+                    "The fishermen set off at dawn and have not yet come back.",
+                    "The fishermen set off at dawn and have not yet returned.",
+                    "The fishermen set off at dawn and haven't come back yet.",
+                    "The fishermen set off at dawn and haven't returned yet.",
+                    "The fishermen set off at dawn and still have not come back.",
+                    "The fishermen set off at dawn and still haven't come back.",
+                    "The fishermen set off at dawn and still have not returned.",
+                    "The fishermen set off at dawn and still haven't returned.",
+                    "The fishermen set off at dawn and are not back yet.",
+                    "The fishermen set off at dawn and aren't back yet.",
+                    "The fishermen set off at daybreak and have not come back yet.",
+                    "The fishermen set off at daybreak and have not returned yet.",
+                    "The fishermen set off at daybreak and have not yet come back.",
+                    "The fishermen set off at daybreak and have not yet returned.",
+                    "The fishermen set off at daybreak and haven't come back yet.",
+                    "The fishermen set off at daybreak and haven't returned yet.",
+                    "The fishermen set off at daybreak and still have not come back.",
+                    "The fishermen set off at daybreak and still haven't come back.",
+                    "The fishermen set off at daybreak and still have not returned.",
+                    "The fishermen set off at daybreak and still haven't returned.",
+                    "The fishermen set off at daybreak and are not back yet.",
+                    "The fishermen set off at daybreak and aren't back yet.",
+                    "The fishermen set off at sunrise and have not come back yet.",
+                    "The fishermen set off at sunrise and have not returned yet.",
+                    "The fishermen set off at sunrise and have not yet come back.",
+                    "The fishermen set off at sunrise and have not yet returned.",
+                    "The fishermen set off at sunrise and haven't come back yet.",
+                    "The fishermen set off at sunrise and haven't returned yet.",
+                    "The fishermen set off at sunrise and still have not come back.",
+                    "The fishermen set off at sunrise and still haven't come back.",
+                    "The fishermen set off at sunrise and still have not returned.",
+                    "The fishermen set off at sunrise and still haven't returned.",
+                    "The fishermen set off at sunrise and are not back yet.",
+                    "The fishermen set off at sunrise and aren't back yet.",
+                    "The fishermen set out at dawn and have not come back yet.",
+                    "The fishermen set out at dawn and have not returned yet.",
+                    "The fishermen set out at dawn and have not yet come back.",
+                    "The fishermen set out at dawn and have not yet returned.",
+                    "The fishermen set out at dawn and haven't come back yet.",
+                    "The fishermen set out at dawn and haven't returned yet.",
+                    "The fishermen set out at dawn and still have not come back.",
+                    "The fishermen set out at dawn and still haven't come back.",
+                    "The fishermen set out at dawn and still have not returned.",
+                    "The fishermen set out at dawn and still haven't returned.",
+                    "The fishermen set out at dawn and are not back yet.",
+                    "The fishermen set out at dawn and aren't back yet.",
+                    "The fishermen set out at daybreak and have not come back yet.",
+                    "The fishermen set out at daybreak and have not returned yet.",
+                    "The fishermen set out at daybreak and have not yet come back.",
+                    "The fishermen set out at daybreak and have not yet returned.",
+                    "The fishermen set out at daybreak and haven't come back yet.",
+                    "The fishermen set out at daybreak and haven't returned yet.",
+                    "The fishermen set out at daybreak and still have not come back.",
+                    "The fishermen set out at daybreak and still haven't come back.",
+                    "The fishermen set out at daybreak and still have not returned.",
+                    "The fishermen set out at daybreak and still haven't returned.",
+                    "The fishermen set out at daybreak and are not back yet.",
+                    "The fishermen set out at daybreak and aren't back yet.",
+                    "The fishermen set out at sunrise and have not come back yet.",
+                    "The fishermen set out at sunrise and have not returned yet.",
+                    "The fishermen set out at sunrise and have not yet come back.",
+                    "The fishermen set out at sunrise and have not yet returned.",
+                    "The fishermen set out at sunrise and haven't come back yet.",
+                    "The fishermen set out at sunrise and haven't returned yet.",
+                    "The fishermen set out at sunrise and still have not come back.",
+                    "The fishermen set out at sunrise and still haven't come back.",
+                    "The fishermen set out at sunrise and still have not returned.",
+                    "The fishermen set out at sunrise and still haven't returned.",
+                    "The fishermen set out at sunrise and are not back yet.",
+                    "The fishermen set out at sunrise and aren't back yet.",
+                    "The fishermen left at dawn and have not come back yet.",
+                    "The fishermen left at dawn and have not returned yet.",
+                    "The fishermen left at dawn and have not yet come back.",
+                    "The fishermen left at dawn and have not yet returned.",
+                    "The fishermen left at dawn and haven't come back yet.",
+                    "The fishermen left at dawn and haven't returned yet.",
+                    "The fishermen left at dawn and still have not come back.",
+                    "The fishermen left at dawn and still haven't come back.",
+                    "The fishermen left at dawn and still have not returned.",
+                    "The fishermen left at dawn and still haven't returned.",
+                    "The fishermen left at dawn and are not back yet.",
+                    "The fishermen left at dawn and aren't back yet.",
+                    "The fishermen left at daybreak and have not come back yet.",
+                    "The fishermen left at daybreak and have not returned yet.",
+                    "The fishermen left at daybreak and have not yet come back.",
+                    "The fishermen left at daybreak and have not yet returned.",
+                    "The fishermen left at daybreak and haven't come back yet.",
+                    "The fishermen left at daybreak and haven't returned yet.",
+                    "The fishermen left at daybreak and still have not come back.",
+                    "The fishermen left at daybreak and still haven't come back.",
+                    "The fishermen left at daybreak and still have not returned.",
+                    "The fishermen left at daybreak and still haven't returned.",
+                    "The fishermen left at daybreak and are not back yet.",
+                    "The fishermen left at daybreak and aren't back yet.",
+                    "The fishermen left at sunrise and have not come back yet.",
+                    "The fishermen left at sunrise and have not returned yet.",
+                    "The fishermen left at sunrise and have not yet come back.",
+                    "The fishermen left at sunrise and have not yet returned.",
+                    "The fishermen left at sunrise and haven't come back yet.",
+                    "The fishermen left at sunrise and haven't returned yet.",
+                    "The fishermen left at sunrise and still have not come back.",
+                    "The fishermen left at sunrise and still haven't come back.",
+                    "The fishermen left at sunrise and still have not returned.",
+                    "The fishermen left at sunrise and still haven't returned.",
+                    "The fishermen left at sunrise and are not back yet.",
+                    "The fishermen left at sunrise and aren't back yet.",
+                    "The fishermen departed at dawn and have not come back yet.",
+                    "The fishermen departed at dawn and have not returned yet.",
+                    "The fishermen departed at dawn and have not yet come back.",
+                    "The fishermen departed at dawn and have not yet returned.",
+                    "The fishermen departed at dawn and haven't come back yet.",
+                    "The fishermen departed at dawn and haven't returned yet.",
+                    "The fishermen departed at dawn and still have not come back.",
+                    "The fishermen departed at dawn and still haven't come back.",
+                    "The fishermen departed at dawn and still have not returned.",
+                    "The fishermen departed at dawn and still haven't returned.",
+                    "The fishermen departed at dawn and are not back yet.",
+                    "The fishermen departed at dawn and aren't back yet.",
+                    "The fishermen departed at daybreak and have not come back yet.",
+                    "The fishermen departed at daybreak and have not returned yet.",
+                    "The fishermen departed at daybreak and have not yet come back.",
+                    "The fishermen departed at daybreak and have not yet returned.",
+                    "The fishermen departed at daybreak and haven't come back yet.",
+                    "The fishermen departed at daybreak and haven't returned yet.",
+                    "The fishermen departed at daybreak and still have not come back.",
+                    "The fishermen departed at daybreak and still haven't come back.",
+                    "The fishermen departed at daybreak and still have not returned.",
+                    "The fishermen departed at daybreak and still haven't returned.",
+                    "The fishermen departed at daybreak and are not back yet.",
+                    "The fishermen departed at daybreak and aren't back yet.",
+                    "The fishermen departed at sunrise and have not come back yet.",
+                    "The fishermen departed at sunrise and have not returned yet.",
+                    "The fishermen departed at sunrise and have not yet come back.",
+                    "The fishermen departed at sunrise and have not yet returned.",
+                    "The fishermen departed at sunrise and haven't come back yet.",
+                    "The fishermen departed at sunrise and haven't returned yet.",
+                    "The fishermen departed at sunrise and still have not come back.",
+                    "The fishermen departed at sunrise and still haven't come back.",
+                    "The fishermen departed at sunrise and still have not returned.",
+                    "The fishermen departed at sunrise and still haven't returned.",
+                    "The fishermen departed at sunrise and are not back yet.",
+                    "The fishermen departed at sunrise and aren't back yet.",
+                    "Fishermen set off at dawn and have not come back yet.",
+                    "Fishermen set off at dawn and have not returned yet.",
+                    "Fishermen set off at dawn and have not yet come back.",
+                    "Fishermen set off at dawn and have not yet returned.",
+                    "Fishermen set off at dawn and haven't come back yet.",
+                    "Fishermen set off at dawn and haven't returned yet.",
+                    "Fishermen set off at dawn and still have not come back.",
+                    "Fishermen set off at dawn and still haven't come back.",
+                    "Fishermen set off at dawn and still have not returned.",
+                    "Fishermen set off at dawn and still haven't returned.",
+                    "Fishermen set off at dawn and are not back yet.",
+                    "Fishermen set off at dawn and aren't back yet.",
+                    "Fishermen set off at daybreak and have not come back yet.",
+                    "Fishermen set off at daybreak and have not returned yet.",
+                    "Fishermen set off at daybreak and have not yet come back.",
+                    "Fishermen set off at daybreak and have not yet returned.",
+                    "Fishermen set off at daybreak and haven't come back yet.",
+                    "Fishermen set off at daybreak and haven't returned yet.",
+                    "Fishermen set off at daybreak and still have not come back.",
+                    "Fishermen set off at daybreak and still haven't come back.",
+                    "Fishermen set off at daybreak and still have not returned.",
+                    "Fishermen set off at daybreak and still haven't returned.",
+                    "Fishermen set off at daybreak and are not back yet.",
+                    "Fishermen set off at daybreak and aren't back yet.",
+                    "Fishermen set off at sunrise and have not come back yet.",
+                    "Fishermen set off at sunrise and have not returned yet.",
+                    "Fishermen set off at sunrise and have not yet come back.",
+                    "Fishermen set off at sunrise and have not yet returned.",
+                    "Fishermen set off at sunrise and haven't come back yet.",
+                    "Fishermen set off at sunrise and haven't returned yet.",
+                    "Fishermen set off at sunrise and still have not come back.",
+                    "Fishermen set off at sunrise and still haven't come back.",
+                    "Fishermen set off at sunrise and still have not returned.",
+                    "Fishermen set off at sunrise and still haven't returned.",
+                    "Fishermen set off at sunrise and are not back yet.",
+                    "Fishermen set off at sunrise and aren't back yet.",
+                    "Fishermen set out at dawn and have not come back yet.",
+                    "Fishermen set out at dawn and have not returned yet.",
+                    "Fishermen set out at dawn and have not yet come back.",
+                    "Fishermen set out at dawn and have not yet returned.",
+                    "Fishermen set out at dawn and haven't come back yet.",
+                    "Fishermen set out at dawn and haven't returned yet.",
+                    "Fishermen set out at dawn and still have not come back.",
+                    "Fishermen set out at dawn and still haven't come back.",
+                    "Fishermen set out at dawn and still have not returned.",
+                    "Fishermen set out at dawn and still haven't returned.",
+                    "Fishermen set out at dawn and are not back yet.",
+                    "Fishermen set out at dawn and aren't back yet.",
+                    "Fishermen set out at daybreak and have not come back yet.",
+                    "Fishermen set out at daybreak and have not returned yet.",
+                    "Fishermen set out at daybreak and have not yet come back.",
+                    "Fishermen set out at daybreak and have not yet returned.",
+                    "Fishermen set out at daybreak and haven't come back yet.",
+                    "Fishermen set out at daybreak and haven't returned yet.",
+                    "Fishermen set out at daybreak and still have not come back.",
+                    "Fishermen set out at daybreak and still haven't come back.",
+                    "Fishermen set out at daybreak and still have not returned.",
+                    "Fishermen set out at daybreak and still haven't returned.",
+                    "Fishermen set out at daybreak and are not back yet.",
+                    "Fishermen set out at daybreak and aren't back yet.",
+                    "Fishermen set out at sunrise and have not come back yet.",
+                    "Fishermen set out at sunrise and have not returned yet.",
+                    "Fishermen set out at sunrise and have not yet come back.",
+                    "Fishermen set out at sunrise and have not yet returned.",
+                    "Fishermen set out at sunrise and haven't come back yet.",
+                    "Fishermen set out at sunrise and haven't returned yet.",
+                    "Fishermen set out at sunrise and still have not come back.",
+                    "Fishermen set out at sunrise and still haven't come back.",
+                    "Fishermen set out at sunrise and still have not returned.",
+                    "Fishermen set out at sunrise and still haven't returned.",
+                    "Fishermen set out at sunrise and are not back yet.",
+                    "Fishermen set out at sunrise and aren't back yet.",
+                    "Fishermen left at dawn and have not come back yet.",
+                    "Fishermen left at dawn and have not returned yet.",
+                    "Fishermen left at dawn and have not yet come back.",
+                    "Fishermen left at dawn and have not yet returned.",
+                    "Fishermen left at dawn and haven't come back yet.",
+                    "Fishermen left at dawn and haven't returned yet.",
+                    "Fishermen left at dawn and still have not come back.",
+                    "Fishermen left at dawn and still haven't come back.",
+                    "Fishermen left at dawn and still have not returned.",
+                    "Fishermen left at dawn and still haven't returned.",
+                    "Fishermen left at dawn and are not back yet.",
+                    "Fishermen left at dawn and aren't back yet.",
+                    "Fishermen left at daybreak and have not come back yet.",
+                    "Fishermen left at daybreak and have not returned yet.",
+                    "Fishermen left at daybreak and have not yet come back.",
+                    "Fishermen left at daybreak and have not yet returned.",
+                    "Fishermen left at daybreak and haven't come back yet.",
+                    "Fishermen left at daybreak and haven't returned yet.",
+                    "Fishermen left at daybreak and still have not come back.",
+                    "Fishermen left at daybreak and still haven't come back.",
+                    "Fishermen left at daybreak and still have not returned.",
+                    "Fishermen left at daybreak and still haven't returned.",
+                    "Fishermen left at daybreak and are not back yet.",
+                    "Fishermen left at daybreak and aren't back yet.",
+                    "Fishermen left at sunrise and have not come back yet.",
+                    "Fishermen left at sunrise and have not returned yet.",
+                    "Fishermen left at sunrise and have not yet come back.",
+                    "Fishermen left at sunrise and have not yet returned.",
+                    "Fishermen left at sunrise and haven't come back yet.",
+                    "Fishermen left at sunrise and haven't returned yet.",
+                    "Fishermen left at sunrise and still have not come back.",
+                    "Fishermen left at sunrise and still haven't come back.",
+                    "Fishermen left at sunrise and still have not returned.",
+                    "Fishermen left at sunrise and still haven't returned.",
+                    "Fishermen left at sunrise and are not back yet.",
+                    "Fishermen left at sunrise and aren't back yet.",
+                    "Fishermen departed at dawn and have not come back yet.",
+                    "Fishermen departed at dawn and have not returned yet.",
+                    "Fishermen departed at dawn and have not yet come back.",
+                    "Fishermen departed at dawn and have not yet returned.",
+                    "Fishermen departed at dawn and haven't come back yet.",
+                    "Fishermen departed at dawn and haven't returned yet.",
+                    "Fishermen departed at dawn and still have not come back.",
+                    "Fishermen departed at dawn and still haven't come back.",
+                    "Fishermen departed at dawn and still have not returned.",
+                    "Fishermen departed at dawn and still haven't returned.",
+                    "Fishermen departed at dawn and are not back yet.",
+                    "Fishermen departed at dawn and aren't back yet.",
+                    "Fishermen departed at daybreak and have not come back yet.",
+                    "Fishermen departed at daybreak and have not returned yet.",
+                    "Fishermen departed at daybreak and have not yet come back.",
+                    "Fishermen departed at daybreak and have not yet returned.",
+                    "Fishermen departed at daybreak and haven't come back yet.",
+                    "Fishermen departed at daybreak and haven't returned yet.",
+                    "Fishermen departed at daybreak and still have not come back.",
+                    "Fishermen departed at daybreak and still haven't come back.",
+                    "Fishermen departed at daybreak and still have not returned.",
+                    "Fishermen departed at daybreak and still haven't returned.",
+                    "Fishermen departed at daybreak and are not back yet.",
+                    "Fishermen departed at daybreak and aren't back yet.",
+                    "Fishermen departed at sunrise and have not come back yet.",
+                    "Fishermen departed at sunrise and have not returned yet.",
+                    "Fishermen departed at sunrise and have not yet come back.",
+                    "Fishermen departed at sunrise and have not yet returned.",
+                    "Fishermen departed at sunrise and haven't come back yet.",
+                    "Fishermen departed at sunrise and haven't returned yet.",
+                    "Fishermen departed at sunrise and still have not come back.",
+                    "Fishermen departed at sunrise and still haven't come back.",
+                    "Fishermen departed at sunrise and still have not returned.",
+                    "Fishermen departed at sunrise and still haven't returned.",
+                    "Fishermen departed at sunrise and are not back yet.",
+                    "Fishermen departed at sunrise and aren't back yet."
+                  ],
+                  "items": [
+                    "pl.noun.rybak",
+                    "pl.verb.wyruszac",
+                    "pl.chunk.o-swicie"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Wysiądź z autobusu przy moście i zejdź na dół.",
+                  "answers": [
+                    "Get off the bus at the bridge and go down.",
+                    "Get off the bus at the bridge and come down.",
+                    "Get off the bus at the bridge and walk down.",
+                    "Get off the bus at the bridge and go downstairs.",
+                    "Get off the bus by the bridge and go down.",
+                    "Get off the bus by the bridge and come down.",
+                    "Get off the bus by the bridge and walk down.",
+                    "Get off the bus by the bridge and go downstairs.",
+                    "Get off the bus near the bridge and go down.",
+                    "Get off the bus near the bridge and come down.",
+                    "Get off the bus near the bridge and walk down.",
+                    "Get off the bus near the bridge and go downstairs.",
+                    "Get off the bus next to the bridge and go down.",
+                    "Get off the bus next to the bridge and come down.",
+                    "Get off the bus next to the bridge and walk down.",
+                    "Get off the bus next to the bridge and go downstairs.",
+                    "Get out of the bus at the bridge and go down.",
+                    "Get out of the bus at the bridge and come down.",
+                    "Get out of the bus at the bridge and walk down.",
+                    "Get out of the bus at the bridge and go downstairs.",
+                    "Get out of the bus by the bridge and go down.",
+                    "Get out of the bus by the bridge and come down.",
+                    "Get out of the bus by the bridge and walk down.",
+                    "Get out of the bus by the bridge and go downstairs.",
+                    "Get out of the bus near the bridge and go down.",
+                    "Get out of the bus near the bridge and come down.",
+                    "Get out of the bus near the bridge and walk down.",
+                    "Get out of the bus near the bridge and go downstairs.",
+                    "Get out of the bus next to the bridge and go down.",
+                    "Get out of the bus next to the bridge and come down.",
+                    "Get out of the bus next to the bridge and walk down.",
+                    "Get out of the bus next to the bridge and go downstairs."
+                  ],
+                  "items": [
+                    "pl.verb.wysiadac",
+                    "pl.verb.schodzic",
+                    "pl.rule.wsiadac-do-wysiadac-z"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Minęliśmy stary pałac i zbliżamy się do ronda.",
+                  "answers": [
+                    "We passed the old palace and are approaching the traffic circle.",
+                    "We passed the old palace and are approaching the roundabout.",
+                    "We passed the old palace and are approaching a traffic circle.",
+                    "We passed the old palace and are approaching a roundabout.",
+                    "We passed the old palace and are getting close to the traffic circle.",
+                    "We passed the old palace and are getting close to the roundabout.",
+                    "We passed the old palace and are getting close to a traffic circle.",
+                    "We passed the old palace and are getting close to a roundabout.",
+                    "We passed the old palace and are nearing the traffic circle.",
+                    "We passed the old palace and are nearing the roundabout.",
+                    "We passed the old palace and are nearing a traffic circle.",
+                    "We passed the old palace and are nearing a roundabout.",
+                    "We passed the old palace and we are approaching the traffic circle.",
+                    "We passed the old palace and we are approaching the roundabout.",
+                    "We passed the old palace and we are approaching a traffic circle.",
+                    "We passed the old palace and we are approaching a roundabout.",
+                    "We passed the old palace and we are getting close to the traffic circle.",
+                    "We passed the old palace and we are getting close to the roundabout.",
+                    "We passed the old palace and we are getting close to a traffic circle.",
+                    "We passed the old palace and we are getting close to a roundabout.",
+                    "We passed the old palace and we are nearing the traffic circle.",
+                    "We passed the old palace and we are nearing the roundabout.",
+                    "We passed the old palace and we are nearing a traffic circle.",
+                    "We passed the old palace and we are nearing a roundabout.",
+                    "We passed the old palace and we're approaching the traffic circle.",
+                    "We passed the old palace and we're approaching the roundabout.",
+                    "We passed the old palace and we're approaching a traffic circle.",
+                    "We passed the old palace and we're approaching a roundabout.",
+                    "We passed the old palace and we're getting close to the traffic circle.",
+                    "We passed the old palace and we're getting close to the roundabout.",
+                    "We passed the old palace and we're getting close to a traffic circle.",
+                    "We passed the old palace and we're getting close to a roundabout.",
+                    "We passed the old palace and we're nearing the traffic circle.",
+                    "We passed the old palace and we're nearing the roundabout.",
+                    "We passed the old palace and we're nearing a traffic circle.",
+                    "We passed the old palace and we're nearing a roundabout.",
+                    "We passed an old palace and are approaching the traffic circle.",
+                    "We passed an old palace and are approaching the roundabout.",
+                    "We passed an old palace and are approaching a traffic circle.",
+                    "We passed an old palace and are approaching a roundabout.",
+                    "We passed an old palace and are getting close to the traffic circle.",
+                    "We passed an old palace and are getting close to the roundabout.",
+                    "We passed an old palace and are getting close to a traffic circle.",
+                    "We passed an old palace and are getting close to a roundabout.",
+                    "We passed an old palace and are nearing the traffic circle.",
+                    "We passed an old palace and are nearing the roundabout.",
+                    "We passed an old palace and are nearing a traffic circle.",
+                    "We passed an old palace and are nearing a roundabout.",
+                    "We passed an old palace and we are approaching the traffic circle.",
+                    "We passed an old palace and we are approaching the roundabout.",
+                    "We passed an old palace and we are approaching a traffic circle.",
+                    "We passed an old palace and we are approaching a roundabout.",
+                    "We passed an old palace and we are getting close to the traffic circle.",
+                    "We passed an old palace and we are getting close to the roundabout.",
+                    "We passed an old palace and we are getting close to a traffic circle.",
+                    "We passed an old palace and we are getting close to a roundabout.",
+                    "We passed an old palace and we are nearing the traffic circle.",
+                    "We passed an old palace and we are nearing the roundabout.",
+                    "We passed an old palace and we are nearing a traffic circle.",
+                    "We passed an old palace and we are nearing a roundabout.",
+                    "We passed an old palace and we're approaching the traffic circle.",
+                    "We passed an old palace and we're approaching the roundabout.",
+                    "We passed an old palace and we're approaching a traffic circle.",
+                    "We passed an old palace and we're approaching a roundabout.",
+                    "We passed an old palace and we're getting close to the traffic circle.",
+                    "We passed an old palace and we're getting close to the roundabout.",
+                    "We passed an old palace and we're getting close to a traffic circle.",
+                    "We passed an old palace and we're getting close to a roundabout.",
+                    "We passed an old palace and we're nearing the traffic circle.",
+                    "We passed an old palace and we're nearing the roundabout.",
+                    "We passed an old palace and we're nearing a traffic circle.",
+                    "We passed an old palace and we're nearing a roundabout.",
+                    "We have passed the old palace and are approaching the traffic circle.",
+                    "We have passed the old palace and are approaching the roundabout.",
+                    "We have passed the old palace and are approaching a traffic circle.",
+                    "We have passed the old palace and are approaching a roundabout.",
+                    "We have passed the old palace and are getting close to the traffic circle.",
+                    "We have passed the old palace and are getting close to the roundabout.",
+                    "We have passed the old palace and are getting close to a traffic circle.",
+                    "We have passed the old palace and are getting close to a roundabout.",
+                    "We have passed the old palace and are nearing the traffic circle.",
+                    "We have passed the old palace and are nearing the roundabout.",
+                    "We have passed the old palace and are nearing a traffic circle.",
+                    "We have passed the old palace and are nearing a roundabout.",
+                    "We have passed the old palace and we are approaching the traffic circle.",
+                    "We have passed the old palace and we are approaching the roundabout.",
+                    "We have passed the old palace and we are approaching a traffic circle.",
+                    "We have passed the old palace and we are approaching a roundabout.",
+                    "We have passed the old palace and we are getting close to the traffic circle.",
+                    "We have passed the old palace and we are getting close to the roundabout.",
+                    "We have passed the old palace and we are getting close to a traffic circle.",
+                    "We have passed the old palace and we are getting close to a roundabout.",
+                    "We have passed the old palace and we are nearing the traffic circle.",
+                    "We have passed the old palace and we are nearing the roundabout.",
+                    "We have passed the old palace and we are nearing a traffic circle.",
+                    "We have passed the old palace and we are nearing a roundabout.",
+                    "We have passed the old palace and we're approaching the traffic circle.",
+                    "We have passed the old palace and we're approaching the roundabout.",
+                    "We have passed the old palace and we're approaching a traffic circle.",
+                    "We have passed the old palace and we're approaching a roundabout.",
+                    "We have passed the old palace and we're getting close to the traffic circle.",
+                    "We have passed the old palace and we're getting close to the roundabout.",
+                    "We have passed the old palace and we're getting close to a traffic circle.",
+                    "We have passed the old palace and we're getting close to a roundabout.",
+                    "We have passed the old palace and we're nearing the traffic circle.",
+                    "We have passed the old palace and we're nearing the roundabout.",
+                    "We have passed the old palace and we're nearing a traffic circle.",
+                    "We have passed the old palace and we're nearing a roundabout.",
+                    "We have passed an old palace and are approaching the traffic circle.",
+                    "We have passed an old palace and are approaching the roundabout.",
+                    "We have passed an old palace and are approaching a traffic circle.",
+                    "We have passed an old palace and are approaching a roundabout.",
+                    "We have passed an old palace and are getting close to the traffic circle.",
+                    "We have passed an old palace and are getting close to the roundabout.",
+                    "We have passed an old palace and are getting close to a traffic circle.",
+                    "We have passed an old palace and are getting close to a roundabout.",
+                    "We have passed an old palace and are nearing the traffic circle.",
+                    "We have passed an old palace and are nearing the roundabout.",
+                    "We have passed an old palace and are nearing a traffic circle.",
+                    "We have passed an old palace and are nearing a roundabout.",
+                    "We have passed an old palace and we are approaching the traffic circle.",
+                    "We have passed an old palace and we are approaching the roundabout.",
+                    "We have passed an old palace and we are approaching a traffic circle.",
+                    "We have passed an old palace and we are approaching a roundabout.",
+                    "We have passed an old palace and we are getting close to the traffic circle.",
+                    "We have passed an old palace and we are getting close to the roundabout.",
+                    "We have passed an old palace and we are getting close to a traffic circle.",
+                    "We have passed an old palace and we are getting close to a roundabout.",
+                    "We have passed an old palace and we are nearing the traffic circle.",
+                    "We have passed an old palace and we are nearing the roundabout.",
+                    "We have passed an old palace and we are nearing a traffic circle.",
+                    "We have passed an old palace and we are nearing a roundabout.",
+                    "We have passed an old palace and we're approaching the traffic circle.",
+                    "We have passed an old palace and we're approaching the roundabout.",
+                    "We have passed an old palace and we're approaching a traffic circle.",
+                    "We have passed an old palace and we're approaching a roundabout.",
+                    "We have passed an old palace and we're getting close to the traffic circle.",
+                    "We have passed an old palace and we're getting close to the roundabout.",
+                    "We have passed an old palace and we're getting close to a traffic circle.",
+                    "We have passed an old palace and we're getting close to a roundabout.",
+                    "We have passed an old palace and we're nearing the traffic circle.",
+                    "We have passed an old palace and we're nearing the roundabout.",
+                    "We have passed an old palace and we're nearing a traffic circle.",
+                    "We have passed an old palace and we're nearing a roundabout.",
+                    "We've passed the old palace and are approaching the traffic circle.",
+                    "We've passed the old palace and are approaching the roundabout.",
+                    "We've passed the old palace and are approaching a traffic circle.",
+                    "We've passed the old palace and are approaching a roundabout.",
+                    "We've passed the old palace and are getting close to the traffic circle.",
+                    "We've passed the old palace and are getting close to the roundabout.",
+                    "We've passed the old palace and are getting close to a traffic circle.",
+                    "We've passed the old palace and are getting close to a roundabout.",
+                    "We've passed the old palace and are nearing the traffic circle.",
+                    "We've passed the old palace and are nearing the roundabout.",
+                    "We've passed the old palace and are nearing a traffic circle.",
+                    "We've passed the old palace and are nearing a roundabout.",
+                    "We've passed the old palace and we are approaching the traffic circle.",
+                    "We've passed the old palace and we are approaching the roundabout.",
+                    "We've passed the old palace and we are approaching a traffic circle.",
+                    "We've passed the old palace and we are approaching a roundabout.",
+                    "We've passed the old palace and we are getting close to the traffic circle.",
+                    "We've passed the old palace and we are getting close to the roundabout.",
+                    "We've passed the old palace and we are getting close to a traffic circle.",
+                    "We've passed the old palace and we are getting close to a roundabout.",
+                    "We've passed the old palace and we are nearing the traffic circle.",
+                    "We've passed the old palace and we are nearing the roundabout.",
+                    "We've passed the old palace and we are nearing a traffic circle.",
+                    "We've passed the old palace and we are nearing a roundabout.",
+                    "We've passed the old palace and we're approaching the traffic circle.",
+                    "We've passed the old palace and we're approaching the roundabout.",
+                    "We've passed the old palace and we're approaching a traffic circle.",
+                    "We've passed the old palace and we're approaching a roundabout.",
+                    "We've passed the old palace and we're getting close to the traffic circle.",
+                    "We've passed the old palace and we're getting close to the roundabout.",
+                    "We've passed the old palace and we're getting close to a traffic circle.",
+                    "We've passed the old palace and we're getting close to a roundabout.",
+                    "We've passed the old palace and we're nearing the traffic circle.",
+                    "We've passed the old palace and we're nearing the roundabout.",
+                    "We've passed the old palace and we're nearing a traffic circle.",
+                    "We've passed the old palace and we're nearing a roundabout.",
+                    "We've passed an old palace and are approaching the traffic circle.",
+                    "We've passed an old palace and are approaching the roundabout.",
+                    "We've passed an old palace and are approaching a traffic circle.",
+                    "We've passed an old palace and are approaching a roundabout.",
+                    "We've passed an old palace and are getting close to the traffic circle.",
+                    "We've passed an old palace and are getting close to the roundabout.",
+                    "We've passed an old palace and are getting close to a traffic circle.",
+                    "We've passed an old palace and are getting close to a roundabout.",
+                    "We've passed an old palace and are nearing the traffic circle.",
+                    "We've passed an old palace and are nearing the roundabout.",
+                    "We've passed an old palace and are nearing a traffic circle.",
+                    "We've passed an old palace and are nearing a roundabout.",
+                    "We've passed an old palace and we are approaching the traffic circle.",
+                    "We've passed an old palace and we are approaching the roundabout.",
+                    "We've passed an old palace and we are approaching a traffic circle.",
+                    "We've passed an old palace and we are approaching a roundabout.",
+                    "We've passed an old palace and we are getting close to the traffic circle.",
+                    "We've passed an old palace and we are getting close to the roundabout.",
+                    "We've passed an old palace and we are getting close to a traffic circle.",
+                    "We've passed an old palace and we are getting close to a roundabout.",
+                    "We've passed an old palace and we are nearing the traffic circle.",
+                    "We've passed an old palace and we are nearing the roundabout.",
+                    "We've passed an old palace and we are nearing a traffic circle.",
+                    "We've passed an old palace and we are nearing a roundabout.",
+                    "We've passed an old palace and we're approaching the traffic circle.",
+                    "We've passed an old palace and we're approaching the roundabout.",
+                    "We've passed an old palace and we're approaching a traffic circle.",
+                    "We've passed an old palace and we're approaching a roundabout.",
+                    "We've passed an old palace and we're getting close to the traffic circle.",
+                    "We've passed an old palace and we're getting close to the roundabout.",
+                    "We've passed an old palace and we're getting close to a traffic circle.",
+                    "We've passed an old palace and we're getting close to a roundabout.",
+                    "We've passed an old palace and we're nearing the traffic circle.",
+                    "We've passed an old palace and we're nearing the roundabout.",
+                    "We've passed an old palace and we're nearing a traffic circle.",
+                    "We've passed an old palace and we're nearing a roundabout.",
+                    "We drove past the old palace and are approaching the traffic circle.",
+                    "We drove past the old palace and are approaching the roundabout.",
+                    "We drove past the old palace and are approaching a traffic circle.",
+                    "We drove past the old palace and are approaching a roundabout.",
+                    "We drove past the old palace and are getting close to the traffic circle.",
+                    "We drove past the old palace and are getting close to the roundabout.",
+                    "We drove past the old palace and are getting close to a traffic circle.",
+                    "We drove past the old palace and are getting close to a roundabout.",
+                    "We drove past the old palace and are nearing the traffic circle.",
+                    "We drove past the old palace and are nearing the roundabout.",
+                    "We drove past the old palace and are nearing a traffic circle.",
+                    "We drove past the old palace and are nearing a roundabout.",
+                    "We drove past the old palace and we are approaching the traffic circle.",
+                    "We drove past the old palace and we are approaching the roundabout.",
+                    "We drove past the old palace and we are approaching a traffic circle.",
+                    "We drove past the old palace and we are approaching a roundabout.",
+                    "We drove past the old palace and we are getting close to the traffic circle.",
+                    "We drove past the old palace and we are getting close to the roundabout.",
+                    "We drove past the old palace and we are getting close to a traffic circle.",
+                    "We drove past the old palace and we are getting close to a roundabout.",
+                    "We drove past the old palace and we are nearing the traffic circle.",
+                    "We drove past the old palace and we are nearing the roundabout.",
+                    "We drove past the old palace and we are nearing a traffic circle.",
+                    "We drove past the old palace and we are nearing a roundabout.",
+                    "We drove past the old palace and we're approaching the traffic circle.",
+                    "We drove past the old palace and we're approaching the roundabout.",
+                    "We drove past the old palace and we're approaching a traffic circle.",
+                    "We drove past the old palace and we're approaching a roundabout.",
+                    "We drove past the old palace and we're getting close to the traffic circle.",
+                    "We drove past the old palace and we're getting close to the roundabout.",
+                    "We drove past the old palace and we're getting close to a traffic circle.",
+                    "We drove past the old palace and we're getting close to a roundabout.",
+                    "We drove past the old palace and we're nearing the traffic circle.",
+                    "We drove past the old palace and we're nearing the roundabout.",
+                    "We drove past the old palace and we're nearing a traffic circle.",
+                    "We drove past the old palace and we're nearing a roundabout.",
+                    "We drove past an old palace and are approaching the traffic circle.",
+                    "We drove past an old palace and are approaching the roundabout.",
+                    "We drove past an old palace and are approaching a traffic circle.",
+                    "We drove past an old palace and are approaching a roundabout.",
+                    "We drove past an old palace and are getting close to the traffic circle.",
+                    "We drove past an old palace and are getting close to the roundabout.",
+                    "We drove past an old palace and are getting close to a traffic circle.",
+                    "We drove past an old palace and are getting close to a roundabout.",
+                    "We drove past an old palace and are nearing the traffic circle.",
+                    "We drove past an old palace and are nearing the roundabout.",
+                    "We drove past an old palace and are nearing a traffic circle.",
+                    "We drove past an old palace and are nearing a roundabout.",
+                    "We drove past an old palace and we are approaching the traffic circle.",
+                    "We drove past an old palace and we are approaching the roundabout.",
+                    "We drove past an old palace and we are approaching a traffic circle.",
+                    "We drove past an old palace and we are approaching a roundabout.",
+                    "We drove past an old palace and we are getting close to the traffic circle.",
+                    "We drove past an old palace and we are getting close to the roundabout.",
+                    "We drove past an old palace and we are getting close to a traffic circle.",
+                    "We drove past an old palace and we are getting close to a roundabout.",
+                    "We drove past an old palace and we are nearing the traffic circle.",
+                    "We drove past an old palace and we are nearing the roundabout.",
+                    "We drove past an old palace and we are nearing a traffic circle.",
+                    "We drove past an old palace and we are nearing a roundabout.",
+                    "We drove past an old palace and we're approaching the traffic circle.",
+                    "We drove past an old palace and we're approaching the roundabout.",
+                    "We drove past an old palace and we're approaching a traffic circle.",
+                    "We drove past an old palace and we're approaching a roundabout.",
+                    "We drove past an old palace and we're getting close to the traffic circle.",
+                    "We drove past an old palace and we're getting close to the roundabout.",
+                    "We drove past an old palace and we're getting close to a traffic circle.",
+                    "We drove past an old palace and we're getting close to a roundabout.",
+                    "We drove past an old palace and we're nearing the traffic circle.",
+                    "We drove past an old palace and we're nearing the roundabout.",
+                    "We drove past an old palace and we're nearing a traffic circle.",
+                    "We drove past an old palace and we're nearing a roundabout."
+                  ],
+                  "items": [
+                    "pl.verb.mijac",
+                    "pl.noun.palac",
+                    "pl.verb.zblizac-sie",
+                    "pl.noun.rondo"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Ciężarówka wywiozła skarb z zamku.",
+                  "answers": [
+                    "The truck took the treasure away from the castle.",
+                    "The truck took the treasure out of the castle.",
+                    "The truck took the treasure from the castle.",
+                    "The truck carried the treasure away from the castle.",
+                    "The truck carried the treasure out of the castle.",
+                    "The truck removed the treasure from the castle.",
+                    "The truck drove the treasure away from the castle.",
+                    "The truck hauled the treasure away from the castle.",
+                    "The truck transported the treasure out of the castle.",
+                    "The truck transported the treasure from the castle.",
+                    "A truck took the treasure away from the castle.",
+                    "A truck took the treasure out of the castle.",
+                    "A truck took the treasure from the castle.",
+                    "A truck carried the treasure away from the castle.",
+                    "A truck carried the treasure out of the castle.",
+                    "A truck removed the treasure from the castle.",
+                    "A truck drove the treasure away from the castle.",
+                    "A truck hauled the treasure away from the castle.",
+                    "A truck transported the treasure out of the castle.",
+                    "A truck transported the treasure from the castle."
+                  ],
+                  "items": [
+                    "pl.noun.ciezarowka",
+                    "pl.verb.wywozic",
+                    "pl.noun.skarb"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Fale były wysokie, więc łódź nie odpłynęła.",
+                  "answers": [
+                    "The waves were high, so the boat did not sail.",
+                    "The waves were high, so the boat did not sail away.",
+                    "The waves were high, so the boat did not sail off.",
+                    "The waves were high, so the boat did not set sail.",
+                    "The waves were high, so the boat did not leave.",
+                    "The waves were high, so the boat did not depart.",
+                    "The waves were high, so the boat didn't sail.",
+                    "The waves were high, so the boat didn't sail away.",
+                    "The waves were high, so the boat didn't sail off.",
+                    "The waves were high, so the boat didn't set sail.",
+                    "The waves were high, so the boat didn't leave.",
+                    "The waves were high, so the boat didn't depart.",
+                    "The waves were high, so a boat did not sail.",
+                    "The waves were high, so a boat did not sail away.",
+                    "The waves were high, so a boat did not sail off.",
+                    "The waves were high, so a boat did not set sail.",
+                    "The waves were high, so a boat did not leave.",
+                    "The waves were high, so a boat did not depart.",
+                    "The waves were high, so a boat didn't sail.",
+                    "The waves were high, so a boat didn't sail away.",
+                    "The waves were high, so a boat didn't sail off.",
+                    "The waves were high, so a boat didn't set sail.",
+                    "The waves were high, so a boat didn't leave.",
+                    "The waves were high, so a boat didn't depart.",
+                    "The waves were big, so the boat did not sail.",
+                    "The waves were big, so the boat did not sail away.",
+                    "The waves were big, so the boat did not sail off.",
+                    "The waves were big, so the boat did not set sail.",
+                    "The waves were big, so the boat did not leave.",
+                    "The waves were big, so the boat did not depart.",
+                    "The waves were big, so the boat didn't sail.",
+                    "The waves were big, so the boat didn't sail away.",
+                    "The waves were big, so the boat didn't sail off.",
+                    "The waves were big, so the boat didn't set sail.",
+                    "The waves were big, so the boat didn't leave.",
+                    "The waves were big, so the boat didn't depart.",
+                    "The waves were big, so a boat did not sail.",
+                    "The waves were big, so a boat did not sail away.",
+                    "The waves were big, so a boat did not sail off.",
+                    "The waves were big, so a boat did not set sail.",
+                    "The waves were big, so a boat did not leave.",
+                    "The waves were big, so a boat did not depart.",
+                    "The waves were big, so a boat didn't sail.",
+                    "The waves were big, so a boat didn't sail away.",
+                    "The waves were big, so a boat didn't sail off.",
+                    "The waves were big, so a boat didn't set sail.",
+                    "The waves were big, so a boat didn't leave.",
+                    "The waves were big, so a boat didn't depart.",
+                    "The waves were tall, so the boat did not sail.",
+                    "The waves were tall, so the boat did not sail away.",
+                    "The waves were tall, so the boat did not sail off.",
+                    "The waves were tall, so the boat did not set sail.",
+                    "The waves were tall, so the boat did not leave.",
+                    "The waves were tall, so the boat did not depart.",
+                    "The waves were tall, so the boat didn't sail.",
+                    "The waves were tall, so the boat didn't sail away.",
+                    "The waves were tall, so the boat didn't sail off.",
+                    "The waves were tall, so the boat didn't set sail.",
+                    "The waves were tall, so the boat didn't leave.",
+                    "The waves were tall, so the boat didn't depart.",
+                    "The waves were tall, so a boat did not sail.",
+                    "The waves were tall, so a boat did not sail away.",
+                    "The waves were tall, so a boat did not sail off.",
+                    "The waves were tall, so a boat did not set sail.",
+                    "The waves were tall, so a boat did not leave.",
+                    "The waves were tall, so a boat did not depart.",
+                    "The waves were tall, so a boat didn't sail.",
+                    "The waves were tall, so a boat didn't sail away.",
+                    "The waves were tall, so a boat didn't sail off.",
+                    "The waves were tall, so a boat didn't set sail.",
+                    "The waves were tall, so a boat didn't leave.",
+                    "The waves were tall, so a boat didn't depart."
+                  ],
+                  "items": [
+                    "pl.noun.fala",
+                    "pl.noun.lodz",
+                    "pl.verb.odplywac"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Ciocia przyjechała w piątek i zatrzymała się u nas.",
+                "Wsiadłam do pociągu i znalazłam wolne miejsce.",
+                "Przesiądź się na tramwaj i jedź w kierunku rynku.",
+                "Tata wiózł walizki, a ja niosłem tylko plecak.",
+                "Dzieci biegły po plaży, a nad morzem leciały białe ptaki.",
+                "Spokojnie, zaraz przyjdę i odprowadzę cię na dworzec."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Napisz osiem zdań o swojej drodze do pracy albo do szkoły. Jeśli nie pracujesz i nie chodzisz do szkoły, napisz o drodze do sklepu albo do przyjaciół. Najpierw napisz, jak zwykle wygląda ta droga: o której wychodzisz z domu, co ze sobą zabierasz, przez co przechodzisz albo przejeżdżasz i gdzie wsiadasz, wysiadasz albo się przesiadasz. Potem napisz o jednym dniu, kiedy ta droga była inna, na przykład dlatego, że był objazd. Na końcu napisz, o której wyjdziesz z domu jutro i jak tam dotrzesz. Użyj co najmniej sześciu czasowników z tych pięciu lekcji. W czasie przeszłym pisz formy, które do ciebie pasują, na przykład „wyszłam” albo „wyszedłem”.",
+                "english": "Write eight sentences about your way to work or to school. If you do not work and do not go to school, write about the way to the store or to your friends. First write what the way is usually like. Say what time you leave home, what you take with you, what you walk or ride through, and where you get on, get off, or change. Then write about one day when the way was different, for example because there was a detour. At the end, write what time you will leave home tomorrow and how you will get there. Use at least six verbs from these five lessons. In the past tense, write the forms that fit you, such as *wyszłam* or *wyszedłem*."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.verb.wychodzic",
+                    "pl.verb.wyjsc",
+                    "pl.verb.dojezdzac",
+                    "pl.verb.przechodzic",
+                    "pl.verb.wsiadac",
+                    "pl.verb.wysiadac",
+                    "pl.verb.przesiadac-sie",
+                    "pl.verb.docierac",
+                    "pl.verb.zabierac",
+                    "pl.rule.prefixed-imperfective-repeated",
+                    "pl.rule.one-arrival-with-the-perfective",
+                    "pl.rule.przyszedl-and-przyszla"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

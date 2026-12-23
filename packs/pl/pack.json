@@ -39,14 +39,19 @@
       "(?<!\\p{L})\\p{L}+(łam|łabym)(?!\\p{L})",
       "[Jj]estem (Polką|Amerykanką|studentką|nauczycielką|lekarką|zmęczona|gotowa|pewna|zadowolona|chora)(?!\\p{L})",
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}a(?!\\p{L})",
-      "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})"
+      "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
+      "(?<!\\p{L})[Pp]owinn(am|yśmy)(?!\\p{L})",
+      "(?<!\\p{L})\\p{L}+łyśmy(?!\\p{L})",
+      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})"
     ],
     "male": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+(łem|łbym)(?!\\p{L})",
       "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})",
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})",
-      "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})"
+      "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
+      "(?<!\\p{L})[Pp]owinienem(?!\\p{L})",
+      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})"
     ]
   },
   "welcome": {
@@ -399,6 +404,81 @@
             {
               "title": "Review Test",
               "file": "sections/unit-a2-5-review.json",
+              "draft": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "units": [
+        {
+          "title": "Wishes and Conditions: the Conditional",
+          "sections": [
+            {
+              "title": "The Conditional",
+              "file": "sections/conditional-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Polite Requests",
+              "file": "sections/polite-requests-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Gdyby and Unreal Conditions",
+              "file": "sections/gdyby-and-unreal-conditions.json",
+              "draft": true
+            },
+            {
+              "title": "Żeby after Wishing and Asking",
+              "file": "sections/zeby-after-wishing-and-asking.json",
+              "draft": true
+            },
+            {
+              "title": "Advice and Regret",
+              "file": "sections/advice-and-regret-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b1-1-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "Verbs of Motion with Prefixes",
+          "sections": [
+            {
+              "title": "Przy- and Wy-",
+              "file": "sections/przy-and-wy.json",
+              "draft": true
+            },
+            {
+              "title": "W- and Od-",
+              "file": "sections/w-and-od.json",
+              "draft": true
+            },
+            {
+              "title": "Prze-, Do-, and Ob-",
+              "file": "sections/prze-do-and-ob.json",
+              "draft": true
+            },
+            {
+              "title": "Carrying and Taking (nieść, wieźć, prowadzić)",
+              "file": "sections/carrying-and-taking.json",
+              "draft": true
+            },
+            {
+              "title": "Flying, Running, and Sailing",
+              "file": "sections/flying-running-and-sailing.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b1-2-review.json",
               "draft": true
             }
           ]

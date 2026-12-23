@@ -1,0 +1,1053 @@
+{
+  "id": "unit-b1-1-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: wishes, conditions, and advice",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Napisz czasownik z nawiasu w trybie przypuszczającym.",
+                "english": "Fill in the gap. Write the verb in parentheses in the conditional."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Król Maciuś ___ dzieciom wszystkie zabawki. (rozdać)",
+                  "answers": [
+                    "rozdałby",
+                    "by rozdał",
+                    "Król Maciuś rozdałby dzieciom wszystkie zabawki.",
+                    "Król Maciuś by rozdał dzieciom wszystkie zabawki.",
+                    "Rozdałby",
+                    "By rozdał"
+                  ],
+                  "items": [
+                    "pl.rule.conditional-forms",
+                    "pl.verb.rozdawac"
+                  ]
+                },
+                {
+                  "prompt": "Ewa, czy ___ ze mną do teatru? (pójść)",
+                  "answers": [
+                    "poszłabyś",
+                    "byś poszła",
+                    "Ewa, czy poszłabyś ze mną do teatru?",
+                    "Ewa, czy byś poszła ze mną do teatru?",
+                    "Poszłabyś",
+                    "Byś poszła"
+                  ],
+                  "items": [
+                    "pl.rule.conditional-of-irregular-pasts",
+                    "pl.rule.conditional-forms"
+                  ]
+                },
+                {
+                  "prompt": "Moje siostry chętnie ___ gdzie indziej. (mieszkać)",
+                  "answers": [
+                    "mieszkałyby",
+                    "by mieszkały",
+                    "Moje siostry chętnie mieszkałyby gdzie indziej.",
+                    "Moje siostry chętnie by mieszkały gdzie indziej.",
+                    "Mieszkałyby",
+                    "By mieszkały"
+                  ],
+                  "items": [
+                    "pl.rule.conditional-plural",
+                    "pl.chunk.gdzie-indziej"
+                  ]
+                },
+                {
+                  "prompt": "Tomek mówi: „Ja nigdy nie ___ tej pracy”. (zmienić)",
+                  "answers": [
+                    "zmieniłbym",
+                    "Tomek mówi: „Ja nigdy nie zmieniłbym tej pracy”.",
+                    "Ja nigdy nie zmieniłbym tej pracy.",
+                    "Tomek mówi: „Ja nigdy bym nie zmienił tej pracy”.",
+                    "Ja nigdy bym nie zmienił tej pracy.",
+                    "Tomek mówi: „Ja bym nigdy nie zmienił tej pracy”.",
+                    "Ja bym nigdy nie zmienił tej pracy.",
+                    "Zmieniłbym"
+                  ],
+                  "items": [
+                    "pl.rule.conditional-sex-of-speaker",
+                    "pl.rule.conditional-with-nie",
+                    "pl.verb.zmieniac"
+                  ]
+                },
+                {
+                  "prompt": "Adam i ja ___ pomóc sąsiadce. (móc)",
+                  "answers": [
+                    "moglibyśmy",
+                    "byśmy mogli",
+                    "Adam i ja moglibyśmy pomóc sąsiadce.",
+                    "Adam i ja byśmy mogli pomóc sąsiadce.",
+                    "Moglibyśmy",
+                    "Byśmy mogli"
+                  ],
+                  "items": [
+                    "pl.rule.conditional-of-irregular-pasts",
+                    "pl.rule.conditional-plural"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Napisz zdanie jeszcze raz. Zacznij od słów w nawiasie i zmień formę czasownika, kiedy trzeba. Pierwsze trzy zdania to prośby. Nowe zdanie jest grzeczniejsze.",
+                "english": "Write the sentence again. Begin with the words in parentheses, and change the form of the verb where you need to. The first three sentences are requests. The new sentence is more polite."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Niech pan naprawi ogrzewanie. (Czy mógłby pan)",
+                  "answers": [
+                    "Czy mógłby pan naprawić ogrzewanie?",
+                    "Czy mógłby Pan naprawić ogrzewanie?",
+                    "Czy mógłby pan ogrzewanie naprawić?",
+                    "Czy mógłby Pan ogrzewanie naprawić?"
+                  ],
+                  "items": [
+                    "pl.rule.czy-moglby-pan",
+                    "pl.noun.ogrzewanie"
+                  ]
+                },
+                {
+                  "prompt": "Proszę pokazać mi pokój. (Czy byłaby pani tak miła i)",
+                  "answers": [
+                    "Czy byłaby pani tak miła i pokazała mi pokój?",
+                    "Czy byłaby Pani tak miła i pokazała mi pokój?",
+                    "Czy byłaby pani tak miła i mi pokazała pokój?",
+                    "Czy byłaby Pani tak miła i mi pokazała pokój?"
+                  ],
+                  "items": [
+                    "pl.rule.czy-bylby-pan-tak-mily"
+                  ]
+                },
+                {
+                  "prompt": "Przygotuj śniadanie wcześniej. (Czy dałoby się)",
+                  "answers": [
+                    "Czy dałoby się przygotować śniadanie wcześniej?",
+                    "Czy dałoby się przygotować wcześniej śniadanie?",
+                    "Czy dałoby się wcześniej przygotować śniadanie?",
+                    "Czy dałoby się śniadanie przygotować wcześniej?"
+                  ],
+                  "items": [
+                    "pl.rule.daloby-sie"
+                  ]
+                },
+                {
+                  "prompt": "Jeśli Ola zaryzykuje, wygra nagrodę. (Gdyby Ola)",
+                  "answers": [
+                    "Gdyby Ola zaryzykowała, wygrałaby nagrodę.",
+                    "Gdyby Ola zaryzykowała, to wygrałaby nagrodę.",
+                    "Gdyby Ola zaryzykowała, to by wygrała nagrodę."
+                  ],
+                  "items": [
+                    "pl.rule.jesli-or-gdyby",
+                    "pl.rule.gdyby-with-conditional",
+                    "pl.verb.ryzykowac",
+                    "pl.verb.wygrywac"
+                  ]
+                },
+                {
+                  "prompt": "Jeśli będziemy mieli samochód, pojedziemy w góry. (Gdybyśmy)",
+                  "answers": [
+                    "Gdybyśmy mieli samochód, pojechalibyśmy w góry.",
+                    "Gdybyśmy mieli samochód, to pojechalibyśmy w góry.",
+                    "Gdybyśmy mieli samochód, to byśmy pojechali w góry."
+                  ],
+                  "items": [
+                    "pl.rule.jesli-or-gdyby",
+                    "pl.rule.gdyby-carries-ending",
+                    "pl.rule.gdyby-with-conditional"
+                  ]
+                },
+                {
+                  "prompt": "Jeśli pociąg nie przyjedzie, Adam spóźni się na egzamin. (Gdyby pociąg)",
+                  "answers": [
+                    "Gdyby pociąg nie przyjechał, Adam spóźniłby się na egzamin.",
+                    "Gdyby pociąg nie przyjechał, Adam by się spóźnił na egzamin.",
+                    "Gdyby pociąg nie przyjechał, to Adam spóźniłby się na egzamin.",
+                    "Gdyby pociąg nie przyjechał, to Adam by się spóźnił na egzamin.",
+                    "Gdyby pociąg nie przyjechał, to by się Adam spóźnił na egzamin."
+                  ],
+                  "items": [
+                    "pl.rule.jesli-or-gdyby",
+                    "pl.rule.gdyby-with-conditional"
+                  ]
+                },
+                {
+                  "prompt": "Jeśli moje córki przegrają, nie będą płakać. (Gdyby moje córki)",
+                  "answers": [
+                    "Gdyby moje córki przegrały, nie płakałyby.",
+                    "Gdyby moje córki przegrały, to nie płakałyby.",
+                    "Gdyby moje córki przegrały, to by nie płakały."
+                  ],
+                  "items": [
+                    "pl.rule.jesli-or-gdyby",
+                    "pl.rule.conditional-plural",
+                    "pl.verb.przegrywac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Użyj osoby i czasownika z nawiasu. Napisz „żeby” z formą czasownika, „żeby” z bezokolicznikiem albo sam bezokolicznik.",
+                "english": "Fill in the gap. Use the person and the verb in parentheses. Write *żeby* with the form of the verb, *żeby* with the infinitive, or the infinitive alone."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Adam, proszę cię, ___ to porozumienie. (ty, podpisać)",
+                  "answers": [
+                    "żebyś podpisał",
+                    "Adam, proszę cię, żebyś podpisał to porozumienie.",
+                    "Żebyś podpisał"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-endings",
+                    "pl.rule.zeby-after-wishing",
+                    "pl.verb.podpisywac"
+                  ]
+                },
+                {
+                  "prompt": "Ola oszczędza pieniądze, ___ w góry. (ona, pojechać)",
+                  "answers": [
+                    "żeby pojechać",
+                    "Ola oszczędza pieniądze, żeby pojechać w góry.",
+                    "Żeby pojechać"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-purpose"
+                  ]
+                },
+                {
+                  "prompt": "Lekarz mówi Markowi, ___. (on, nie palić)",
+                  "answers": [
+                    "żeby nie palił",
+                    "Lekarz mówi Markowi, żeby nie palił.",
+                    "Żeby nie palił"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-nie",
+                    "pl.rule.zeby-after-wishing"
+                  ]
+                },
+                {
+                  "prompt": "Babcia nalega, ___ dokładkę. (goście, wziąć)",
+                  "answers": [
+                    "żeby goście wzięli",
+                    "Babcia nalega, żeby goście wzięli dokładkę.",
+                    "Żeby goście wzięli"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-endings",
+                    "pl.verb.nalegac",
+                    "pl.noun.dokladka"
+                  ]
+                },
+                {
+                  "prompt": "Kasia i Ola wolą ___ w domu. (one, zostać)",
+                  "answers": [
+                    "zostać",
+                    "Kasia i Ola wolą zostać w domu.",
+                    "Zostać"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-one-subject"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Napisz słowo, które stoi w nawiasie, w odpowiedniej formie. Jedno słowo zostaje bez zmiany. Są tu trzy krótkie historie. W każdej ktoś najpierw daje dobrą radę, a potem ktoś czegoś żałuje.",
+                "english": "Fill in the gap. Write the word in parentheses in the right form. One of the words stays as it is. There are three short stories here. In each of them someone first gives good advice, and then someone regrets something."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Piotr pokłócił się z bratem. Mama mówi mu: „___ go przeprosić”. (powinien)",
+                  "answers": [
+                    "powinieneś",
+                    "Powinieneś",
+                    "Piotr pokłócił się z bratem. Mama mówi mu: „Powinieneś go przeprosić”.",
+                    "Powinieneś go przeprosić."
+                  ],
+                  "items": [
+                    "pl.word.powinien",
+                    "pl.rule.powinien-now",
+                    "pl.verb.przepraszac"
+                  ]
+                },
+                {
+                  "prompt": "Teraz Piotr żałuje. Mówi: „Niepotrzebnie ___ to przy gościach”. (powiedzieć)",
+                  "answers": [
+                    "powiedziałem",
+                    "Powiedziałem",
+                    "Teraz Piotr żałuje. Mówi: „Niepotrzebnie powiedziałem to przy gościach”.",
+                    "Niepotrzebnie powiedziałem to przy gościach."
+                  ],
+                  "items": [
+                    "pl.word.niepotrzebnie",
+                    "pl.rule.moglem-trzeba-bylo"
+                  ]
+                },
+                {
+                  "prompt": "Ewa ma pociąg o szóstej rano. Adam mówi jej: „Na twoim miejscu ___ taksówkę”. (zamówić)",
+                  "answers": [
+                    "zamówiłbym",
+                    "Zamówiłbym",
+                    "bym zamówił",
+                    "Bym zamówił",
+                    "Ewa ma pociąg o szóstej rano. Adam mówi jej: „Na twoim miejscu zamówiłbym taksówkę”.",
+                    "Na twoim miejscu zamówiłbym taksówkę.",
+                    "Ewa ma pociąg o szóstej rano. Adam mówi jej: „Na twoim miejscu bym zamówił taksówkę”.",
+                    "Na twoim miejscu bym zamówił taksówkę."
+                  ],
+                  "items": [
+                    "pl.chunk.na-twoim-miejscu",
+                    "pl.rule.na-twoim-miejscu-conditional"
+                  ]
+                },
+                {
+                  "prompt": "Ewa nie zdążyła na pociąg. Mówi: „Trzeba było ___ taksówkę”. (zamówić)",
+                  "answers": [
+                    "zamówić",
+                    "Zamówić",
+                    "Ewa nie zdążyła na pociąg. Mówi: „Trzeba było zamówić taksówkę”.",
+                    "Trzeba było zamówić taksówkę."
+                  ],
+                  "items": [
+                    "pl.rule.moglem-trzeba-bylo"
+                  ]
+                },
+                {
+                  "prompt": "Kasia chce szybko kupić stary dom. Ojciec mówi jej: „Dobrze byłoby, gdybyś ___ do wiosny”. (poczekać)",
+                  "answers": [
+                    "poczekała",
+                    "Poczekała",
+                    "Kasia chce szybko kupić stary dom. Ojciec mówi jej: „Dobrze byłoby, gdybyś poczekała do wiosny”.",
+                    "Dobrze byłoby, gdybyś poczekała do wiosny."
+                  ],
+                  "items": [
+                    "pl.rule.advice-gdybys-zebys"
+                  ]
+                },
+                {
+                  "prompt": "Kasia kupiła dom, w którym nie działa ogrzewanie. Mówi: „___ była poczekać”. (powinien)",
+                  "answers": [
+                    "powinnam",
+                    "Powinnam",
+                    "Kasia kupiła dom, w którym nie działa ogrzewanie. Mówi: „Powinnam była poczekać”.",
+                    "Powinnam była poczekać."
+                  ],
+                  "items": [
+                    "pl.word.powinien",
+                    "pl.rule.powinien-byl"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "What would the children change at school?",
+                  "answers": [
+                    "Co by dzieci zmieniły w szkole?",
+                    "Co dzieci zmieniłyby w szkole?",
+                    "Co dzieci by zmieniły w szkole?",
+                    "Co zmieniłyby dzieci w szkole?",
+                    "Co by zmieniły dzieci w szkole?",
+                    "Co zmieniłyby w szkole dzieci?",
+                    "Co by zmieniły w szkole dzieci?",
+                    "Co by dzieci w szkole zmieniły?",
+                    "Co dzieci w szkole zmieniłyby?",
+                    "Co dzieci w szkole by zmieniły?",
+                    "Co by w szkole zmieniły dzieci?",
+                    "Co w szkole zmieniłyby dzieci?",
+                    "Co w szkole by zmieniły dzieci?"
+                  ],
+                  "items": [
+                    "pl.rule.conditional-plural",
+                    "pl.rule.by-before-the-verb",
+                    "pl.verb.zmieniac"
+                  ]
+                },
+                {
+                  "prompt": "Could you repeat the address? (to a man you do not know)",
+                  "answers": [
+                    "Czy mógłby pan powtórzyć adres?",
+                    "Czy mógłby pan powtórzyć ten adres?",
+                    "Czy pan mógłby powtórzyć adres?",
+                    "Czy pan mógłby powtórzyć ten adres?",
+                    "Mógłby pan powtórzyć adres?",
+                    "Mógłby pan powtórzyć ten adres?",
+                    "Czy mógłby Pan powtórzyć adres?",
+                    "Czy mógłby Pan powtórzyć ten adres?",
+                    "Czy Pan mógłby powtórzyć adres?",
+                    "Czy Pan mógłby powtórzyć ten adres?",
+                    "Mógłby Pan powtórzyć adres?",
+                    "Mógłby Pan powtórzyć ten adres?"
+                  ],
+                  "items": [
+                    "pl.rule.czy-moglby-pan"
+                  ]
+                },
+                {
+                  "prompt": "I would like to ask for a favor.",
+                  "answers": [
+                    "Chciałbym prosić o przysługę.",
+                    "Chciałbym poprosić o przysługę.",
+                    "Chciałbym pana prosić o przysługę.",
+                    "Chciałbym prosić pana o przysługę.",
+                    "Chciałbym pana poprosić o przysługę.",
+                    "Chciałbym poprosić pana o przysługę.",
+                    "Chciałbym panią prosić o przysługę.",
+                    "Chciałbym prosić panią o przysługę.",
+                    "Chciałbym panią poprosić o przysługę.",
+                    "Chciałbym poprosić panią o przysługę.",
+                    "Chciałbym cię prosić o przysługę.",
+                    "Chciałbym prosić cię o przysługę.",
+                    "Chciałbym cię poprosić o przysługę.",
+                    "Chciałbym poprosić cię o przysługę.",
+                    "Chciałbym Pana prosić o przysługę.",
+                    "Chciałbym prosić Pana o przysługę.",
+                    "Chciałbym Pana poprosić o przysługę.",
+                    "Chciałbym poprosić Pana o przysługę.",
+                    "Chciałbym Panią prosić o przysługę.",
+                    "Chciałbym prosić Panią o przysługę.",
+                    "Chciałbym Panią poprosić o przysługę.",
+                    "Chciałbym poprosić Panią o przysługę.",
+                    "Chciałabym prosić o przysługę.",
+                    "Chciałabym poprosić o przysługę.",
+                    "Chciałabym pana prosić o przysługę.",
+                    "Chciałabym prosić pana o przysługę.",
+                    "Chciałabym pana poprosić o przysługę.",
+                    "Chciałabym poprosić pana o przysługę.",
+                    "Chciałabym panią prosić o przysługę.",
+                    "Chciałabym prosić panią o przysługę.",
+                    "Chciałabym panią poprosić o przysługę.",
+                    "Chciałabym poprosić panią o przysługę.",
+                    "Chciałabym cię prosić o przysługę.",
+                    "Chciałabym prosić cię o przysługę.",
+                    "Chciałabym cię poprosić o przysługę.",
+                    "Chciałabym poprosić cię o przysługę.",
+                    "Chciałabym Pana prosić o przysługę.",
+                    "Chciałabym prosić Pana o przysługę.",
+                    "Chciałabym Pana poprosić o przysługę.",
+                    "Chciałabym poprosić Pana o przysługę.",
+                    "Chciałabym Panią prosić o przysługę.",
+                    "Chciałabym prosić Panią o przysługę.",
+                    "Chciałabym Panią poprosić o przysługę.",
+                    "Chciałabym poprosić Panią o przysługę."
+                  ],
+                  "items": [
+                    "pl.rule.prosic-o-accusative",
+                    "pl.noun.przysluga"
+                  ]
+                },
+                {
+                  "prompt": "If I had known about the strike, I would have stayed at home.",
+                  "answers": [
+                    "Gdybym wiedział o strajku, zostałbym w domu.",
+                    "Gdybym wiedział o strajku, to zostałbym w domu.",
+                    "Gdybym wiedział o strajku, to bym został w domu.",
+                    "Zostałbym w domu, gdybym wiedział o strajku.",
+                    "Gdybym wiedział o tym strajku, zostałbym w domu.",
+                    "Gdybym wiedział o tym strajku, to zostałbym w domu.",
+                    "Gdybym wiedział o tym strajku, to bym został w domu.",
+                    "Zostałbym w domu, gdybym wiedział o tym strajku.",
+                    "Gdybym o strajku wiedział, zostałbym w domu.",
+                    "Gdybym o strajku wiedział, to zostałbym w domu.",
+                    "Gdybym o strajku wiedział, to bym został w domu.",
+                    "Zostałbym w domu, gdybym o strajku wiedział.",
+                    "Gdybym o tym strajku wiedział, zostałbym w domu.",
+                    "Gdybym o tym strajku wiedział, to zostałbym w domu.",
+                    "Gdybym o tym strajku wiedział, to bym został w domu.",
+                    "Zostałbym w domu, gdybym o tym strajku wiedział.",
+                    "Gdybym wiedział, że jest strajk, zostałbym w domu.",
+                    "Gdybym wiedział, że jest strajk, to zostałbym w domu.",
+                    "Gdybym wiedział, że jest strajk, to bym został w domu.",
+                    "Zostałbym w domu, gdybym wiedział, że jest strajk.",
+                    "Gdybym wiedział, że będzie strajk, zostałbym w domu.",
+                    "Gdybym wiedział, że będzie strajk, to zostałbym w domu.",
+                    "Gdybym wiedział, że będzie strajk, to bym został w domu.",
+                    "Zostałbym w domu, gdybym wiedział, że będzie strajk.",
+                    "Gdybym wiedziała o strajku, zostałabym w domu.",
+                    "Gdybym wiedziała o strajku, to zostałabym w domu.",
+                    "Gdybym wiedziała o strajku, to bym została w domu.",
+                    "Zostałabym w domu, gdybym wiedziała o strajku.",
+                    "Gdybym wiedziała o tym strajku, zostałabym w domu.",
+                    "Gdybym wiedziała o tym strajku, to zostałabym w domu.",
+                    "Gdybym wiedziała o tym strajku, to bym została w domu.",
+                    "Zostałabym w domu, gdybym wiedziała o tym strajku.",
+                    "Gdybym o strajku wiedziała, zostałabym w domu.",
+                    "Gdybym o strajku wiedziała, to zostałabym w domu.",
+                    "Gdybym o strajku wiedziała, to bym została w domu.",
+                    "Zostałabym w domu, gdybym o strajku wiedziała.",
+                    "Gdybym o tym strajku wiedziała, zostałabym w domu.",
+                    "Gdybym o tym strajku wiedziała, to zostałabym w domu.",
+                    "Gdybym o tym strajku wiedziała, to bym została w domu.",
+                    "Zostałabym w domu, gdybym o tym strajku wiedziała.",
+                    "Gdybym wiedziała, że jest strajk, zostałabym w domu.",
+                    "Gdybym wiedziała, że jest strajk, to zostałabym w domu.",
+                    "Gdybym wiedziała, że jest strajk, to bym została w domu.",
+                    "Zostałabym w domu, gdybym wiedziała, że jest strajk.",
+                    "Gdybym wiedziała, że będzie strajk, zostałabym w domu.",
+                    "Gdybym wiedziała, że będzie strajk, to zostałabym w domu.",
+                    "Gdybym wiedziała, że będzie strajk, to bym została w domu.",
+                    "Zostałabym w domu, gdybym wiedziała, że będzie strajk."
+                  ],
+                  "items": [
+                    "pl.rule.gdyby-in-the-past",
+                    "pl.rule.gdyby-carries-ending",
+                    "pl.noun.strajk"
+                  ]
+                },
+                {
+                  "prompt": "Grandma does not want us to argue.",
+                  "answers": [
+                    "Babcia nie chce, żebyśmy się kłócili.",
+                    "Babcia nie chce, żebyśmy się kłóciły.",
+                    "Babcia nie chce, żebyśmy kłócili się.",
+                    "Babcia nie chce, żebyśmy kłóciły się.",
+                    "Babcia nie chce, żebyśmy się pokłócili.",
+                    "Babcia nie chce, żebyśmy się pokłóciły.",
+                    "Babcia nie chce, żebyśmy pokłócili się.",
+                    "Babcia nie chce, żebyśmy pokłóciły się.",
+                    "Babcia nie chce, abyśmy się kłócili.",
+                    "Babcia nie chce, abyśmy się kłóciły.",
+                    "Babcia nie chce, abyśmy kłócili się.",
+                    "Babcia nie chce, abyśmy kłóciły się.",
+                    "Babcia nie chce, abyśmy się pokłócili.",
+                    "Babcia nie chce, abyśmy się pokłóciły.",
+                    "Babcia nie chce, abyśmy pokłócili się.",
+                    "Babcia nie chce, abyśmy pokłóciły się."
+                  ],
+                  "items": [
+                    "pl.rule.zeby-after-wishing",
+                    "pl.rule.zeby-endings",
+                    "pl.verb.klocic-sie"
+                  ]
+                },
+                {
+                  "prompt": "I should have listened to Grandpa.",
+                  "answers": [
+                    "Powinienem był posłuchać dziadka.",
+                    "Powinienem był dziadka posłuchać.",
+                    "Powinienem był słuchać dziadka.",
+                    "Powinnam była posłuchać dziadka.",
+                    "Powinnam była dziadka posłuchać.",
+                    "Powinnam była słuchać dziadka.",
+                    "Ja powinienem był posłuchać dziadka.",
+                    "Ja powinienem był dziadka posłuchać.",
+                    "Ja powinienem był słuchać dziadka.",
+                    "Ja powinnam była posłuchać dziadka.",
+                    "Ja powinnam była dziadka posłuchać.",
+                    "Ja powinnam była słuchać dziadka.",
+                    "Trzeba było posłuchać dziadka.",
+                    "Trzeba było dziadka posłuchać.",
+                    "Trzeba było słuchać dziadka.",
+                    "Mogłem posłuchać dziadka.",
+                    "Mogłem dziadka posłuchać.",
+                    "Mogłam posłuchać dziadka.",
+                    "Mogłam dziadka posłuchać."
+                  ],
+                  "items": [
+                    "pl.rule.powinien-byl",
+                    "pl.rule.moglem-trzeba-bylo"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Moja siostra wolałaby mieszkać gdzieś w górach.",
+                  "target": true,
+                  "answers": [
+                    "My sister would prefer to live somewhere in the mountains.",
+                    "My sister would prefer to live someplace in the mountains.",
+                    "My sister would rather live somewhere in the mountains.",
+                    "My sister would rather live someplace in the mountains.",
+                    "My sister would prefer living somewhere in the mountains.",
+                    "My sister would prefer living someplace in the mountains."
+                  ],
+                  "items": [
+                    "pl.rule.conditional-of-irregular-pasts",
+                    "pl.word.gdzies"
+                  ]
+                },
+                {
+                  "prompt": "Czy dałoby się przesunąć spotkanie na piątek?",
+                  "target": true,
+                  "answers": [
+                    "Would it be possible to move the meeting to Friday?",
+                    "Would it be possible to postpone the meeting to Friday?",
+                    "Would it be possible to reschedule the meeting to Friday?",
+                    "Would it be possible to shift the meeting to Friday?",
+                    "Would it be possible to change the meeting to Friday?",
+                    "Would it be possible for us to move the meeting to Friday?",
+                    "Would it be possible for us to postpone the meeting to Friday?",
+                    "Would it be possible for us to reschedule the meeting to Friday?",
+                    "Would it be possible for us to shift the meeting to Friday?",
+                    "Would it be possible for us to change the meeting to Friday?",
+                    "Would there be a way to move the meeting to Friday?",
+                    "Would there be a way to postpone the meeting to Friday?",
+                    "Would there be a way to reschedule the meeting to Friday?",
+                    "Would there be a way to shift the meeting to Friday?",
+                    "Would there be a way to change the meeting to Friday?",
+                    "Is there any way to move the meeting to Friday?",
+                    "Is there any way to postpone the meeting to Friday?",
+                    "Is there any way to reschedule the meeting to Friday?",
+                    "Is there any way to shift the meeting to Friday?",
+                    "Is there any way to change the meeting to Friday?",
+                    "Could we move the meeting to Friday?",
+                    "Could we postpone the meeting to Friday?",
+                    "Could we reschedule the meeting to Friday?",
+                    "Could we shift the meeting to Friday?",
+                    "Could we change the meeting to Friday?",
+                    "Could you move the meeting to Friday?",
+                    "Could you postpone the meeting to Friday?",
+                    "Could you reschedule the meeting to Friday?",
+                    "Could you shift the meeting to Friday?",
+                    "Could you change the meeting to Friday?",
+                    "Could one move the meeting to Friday?",
+                    "Could one postpone the meeting to Friday?",
+                    "Could one reschedule the meeting to Friday?",
+                    "Could one shift the meeting to Friday?",
+                    "Could one change the meeting to Friday?",
+                    "Would it be possible to postpone the meeting until Friday?",
+                    "Would it be possible to put off the meeting until Friday?",
+                    "Would it be possible to put the meeting off until Friday?",
+                    "Would it be possible to reschedule the meeting for Friday?",
+                    "Could we postpone the meeting until Friday?",
+                    "Could we put off the meeting until Friday?",
+                    "Could we put the meeting off until Friday?",
+                    "Could we reschedule the meeting for Friday?",
+                    "Could you postpone the meeting until Friday?",
+                    "Could you put off the meeting until Friday?",
+                    "Could you put the meeting off until Friday?",
+                    "Could you reschedule the meeting for Friday?",
+                    "Could the meeting be moved to Friday?",
+                    "Could the meeting be postponed to Friday?",
+                    "Could the meeting be postponed until Friday?",
+                    "Could the meeting be rescheduled to Friday?",
+                    "Could the meeting be rescheduled for Friday?",
+                    "Could the meeting be shifted to Friday?",
+                    "Could the meeting be changed to Friday?"
+                  ],
+                  "items": [
+                    "pl.rule.daloby-sie",
+                    "pl.verb.przesuwac"
+                  ]
+                },
+                {
+                  "prompt": "Gdyby nie ten błąd, wygralibyśmy nagrodę.",
+                  "target": true,
+                  "answers": [
+                    "If it were not for this mistake, we would win the prize.",
+                    "If it were not for this mistake, we would win a prize.",
+                    "If it were not for this mistake, we’d win the prize.",
+                    "If it were not for this mistake, we’d win a prize.",
+                    "If it were not for this mistake, we would have won the prize.",
+                    "If it were not for this mistake, we would have won a prize.",
+                    "If it were not for this mistake, we’d have won the prize.",
+                    "If it were not for this mistake, we’d have won a prize.",
+                    "If it were not for that mistake, we would win the prize.",
+                    "If it were not for that mistake, we would win a prize.",
+                    "If it were not for that mistake, we’d win the prize.",
+                    "If it were not for that mistake, we’d win a prize.",
+                    "If it were not for that mistake, we would have won the prize.",
+                    "If it were not for that mistake, we would have won a prize.",
+                    "If it were not for that mistake, we’d have won the prize.",
+                    "If it were not for that mistake, we’d have won a prize.",
+                    "If it weren’t for this mistake, we would win the prize.",
+                    "If it weren’t for this mistake, we would win a prize.",
+                    "If it weren’t for this mistake, we’d win the prize.",
+                    "If it weren’t for this mistake, we’d win a prize.",
+                    "If it weren’t for this mistake, we would have won the prize.",
+                    "If it weren’t for this mistake, we would have won a prize.",
+                    "If it weren’t for this mistake, we’d have won the prize.",
+                    "If it weren’t for this mistake, we’d have won a prize.",
+                    "If it weren’t for that mistake, we would win the prize.",
+                    "If it weren’t for that mistake, we would win a prize.",
+                    "If it weren’t for that mistake, we’d win the prize.",
+                    "If it weren’t for that mistake, we’d win a prize.",
+                    "If it weren’t for that mistake, we would have won the prize.",
+                    "If it weren’t for that mistake, we would have won a prize.",
+                    "If it weren’t for that mistake, we’d have won the prize.",
+                    "If it weren’t for that mistake, we’d have won a prize.",
+                    "If it wasn’t for this mistake, we would win the prize.",
+                    "If it wasn’t for this mistake, we would win a prize.",
+                    "If it wasn’t for this mistake, we’d win the prize.",
+                    "If it wasn’t for this mistake, we’d win a prize.",
+                    "If it wasn’t for this mistake, we would have won the prize.",
+                    "If it wasn’t for this mistake, we would have won a prize.",
+                    "If it wasn’t for this mistake, we’d have won the prize.",
+                    "If it wasn’t for this mistake, we’d have won a prize.",
+                    "If it wasn’t for that mistake, we would win the prize.",
+                    "If it wasn’t for that mistake, we would win a prize.",
+                    "If it wasn’t for that mistake, we’d win the prize.",
+                    "If it wasn’t for that mistake, we’d win a prize.",
+                    "If it wasn’t for that mistake, we would have won the prize.",
+                    "If it wasn’t for that mistake, we would have won a prize.",
+                    "If it wasn’t for that mistake, we’d have won the prize.",
+                    "If it wasn’t for that mistake, we’d have won a prize.",
+                    "If it had not been for this mistake, we would win the prize.",
+                    "If it had not been for this mistake, we would win a prize.",
+                    "If it had not been for this mistake, we’d win the prize.",
+                    "If it had not been for this mistake, we’d win a prize.",
+                    "If it had not been for this mistake, we would have won the prize.",
+                    "If it had not been for this mistake, we would have won a prize.",
+                    "If it had not been for this mistake, we’d have won the prize.",
+                    "If it had not been for this mistake, we’d have won a prize.",
+                    "If it had not been for that mistake, we would win the prize.",
+                    "If it had not been for that mistake, we would win a prize.",
+                    "If it had not been for that mistake, we’d win the prize.",
+                    "If it had not been for that mistake, we’d win a prize.",
+                    "If it had not been for that mistake, we would have won the prize.",
+                    "If it had not been for that mistake, we would have won a prize.",
+                    "If it had not been for that mistake, we’d have won the prize.",
+                    "If it had not been for that mistake, we’d have won a prize.",
+                    "If it hadn’t been for this mistake, we would win the prize.",
+                    "If it hadn’t been for this mistake, we would win a prize.",
+                    "If it hadn’t been for this mistake, we’d win the prize.",
+                    "If it hadn’t been for this mistake, we’d win a prize.",
+                    "If it hadn’t been for this mistake, we would have won the prize.",
+                    "If it hadn’t been for this mistake, we would have won a prize.",
+                    "If it hadn’t been for this mistake, we’d have won the prize.",
+                    "If it hadn’t been for this mistake, we’d have won a prize.",
+                    "If it hadn’t been for that mistake, we would win the prize.",
+                    "If it hadn’t been for that mistake, we would win a prize.",
+                    "If it hadn’t been for that mistake, we’d win the prize.",
+                    "If it hadn’t been for that mistake, we’d win a prize.",
+                    "If it hadn’t been for that mistake, we would have won the prize.",
+                    "If it hadn’t been for that mistake, we would have won a prize.",
+                    "If it hadn’t been for that mistake, we’d have won the prize.",
+                    "If it hadn’t been for that mistake, we’d have won a prize.",
+                    "If not for this mistake, we would win the prize.",
+                    "If not for this mistake, we would win a prize.",
+                    "If not for this mistake, we’d win the prize.",
+                    "If not for this mistake, we’d win a prize.",
+                    "If not for this mistake, we would have won the prize.",
+                    "If not for this mistake, we would have won a prize.",
+                    "If not for this mistake, we’d have won the prize.",
+                    "If not for this mistake, we’d have won a prize.",
+                    "If not for that mistake, we would win the prize.",
+                    "If not for that mistake, we would win a prize.",
+                    "If not for that mistake, we’d win the prize.",
+                    "If not for that mistake, we’d win a prize.",
+                    "If not for that mistake, we would have won the prize.",
+                    "If not for that mistake, we would have won a prize.",
+                    "If not for that mistake, we’d have won the prize.",
+                    "If not for that mistake, we’d have won a prize.",
+                    "We would win the prize if it were not for this mistake.",
+                    "We would win the prize if it were not for that mistake.",
+                    "We would win a prize if it were not for this mistake.",
+                    "We would win a prize if it were not for that mistake.",
+                    "We would win the prize if it weren’t for this mistake.",
+                    "We would win the prize if it weren’t for that mistake.",
+                    "We would win a prize if it weren’t for this mistake.",
+                    "We would win a prize if it weren’t for that mistake.",
+                    "We would have won the prize if it had not been for this mistake.",
+                    "We would have won the prize if it had not been for that mistake.",
+                    "We would have won a prize if it had not been for this mistake.",
+                    "We would have won a prize if it had not been for that mistake.",
+                    "We would have won the prize if it hadn’t been for this mistake.",
+                    "We would have won the prize if it hadn’t been for that mistake.",
+                    "We would have won a prize if it hadn’t been for this mistake.",
+                    "We would have won a prize if it hadn’t been for that mistake."
+                  ],
+                  "items": [
+                    "pl.rule.gdyby-nie-noun",
+                    "pl.chunk.gdyby-nie",
+                    "pl.noun.nagroda"
+                  ]
+                },
+                {
+                  "prompt": "Marek namawia mnie, żebym przeprowadziła się do Krakowa.",
+                  "target": true,
+                  "answers": [
+                    "Marek is urging me to move to Kraków.",
+                    "Marek is urging me to move to Krakow.",
+                    "Marek is urging me to move to Cracow.",
+                    "Marek urges me to move to Kraków.",
+                    "Marek urges me to move to Krakow.",
+                    "Marek urges me to move to Cracow.",
+                    "Marek keeps urging me to move to Kraków.",
+                    "Marek keeps urging me to move to Krakow.",
+                    "Marek keeps urging me to move to Cracow.",
+                    "Marek has been urging me to move to Kraków.",
+                    "Marek has been urging me to move to Krakow.",
+                    "Marek has been urging me to move to Cracow.",
+                    "Marek is encouraging me to move to Kraków.",
+                    "Marek is encouraging me to move to Krakow.",
+                    "Marek is encouraging me to move to Cracow.",
+                    "Marek is trying to persuade me to move to Kraków.",
+                    "Marek is trying to persuade me to move to Krakow.",
+                    "Marek is trying to persuade me to move to Cracow.",
+                    "Marek is trying to convince me to move to Kraków.",
+                    "Marek is trying to convince me to move to Krakow.",
+                    "Marek is trying to convince me to move to Cracow.",
+                    "Marek is persuading me to move to Kraków.",
+                    "Marek is persuading me to move to Krakow.",
+                    "Marek is persuading me to move to Cracow.",
+                    "Marek is trying to talk me into moving to Kraków.",
+                    "Marek is trying to talk me into moving to Krakow.",
+                    "Marek is trying to talk me into moving to Cracow.",
+                    "Marek is talking me into moving to Kraków.",
+                    "Marek is talking me into moving to Krakow.",
+                    "Marek is talking me into moving to Cracow."
+                  ],
+                  "items": [
+                    "pl.verb.namawiac",
+                    "pl.rule.zeby-after-wishing"
+                  ]
+                },
+                {
+                  "prompt": "Na twoim miejscu nie rezygnowałabym z tej szansy.",
+                  "target": true,
+                  "answers": [
+                    "In your place, I would not give up this chance.",
+                    "If I were you, I would not give up this chance.",
+                    "If I were in your place, I would not give up this chance.",
+                    "In your shoes, I would not give up this chance.",
+                    "I would not give up this chance in your place.",
+                    "I would not give up this chance if I were you.",
+                    "In your place, I would not give up that chance.",
+                    "If I were you, I would not give up that chance.",
+                    "If I were in your place, I would not give up that chance.",
+                    "In your shoes, I would not give up that chance.",
+                    "I would not give up that chance in your place.",
+                    "I would not give up that chance if I were you.",
+                    "In your place, I would not give up this opportunity.",
+                    "If I were you, I would not give up this opportunity.",
+                    "If I were in your place, I would not give up this opportunity.",
+                    "In your shoes, I would not give up this opportunity.",
+                    "I would not give up this opportunity in your place.",
+                    "I would not give up this opportunity if I were you.",
+                    "In your place, I would not give up that opportunity.",
+                    "If I were you, I would not give up that opportunity.",
+                    "If I were in your place, I would not give up that opportunity.",
+                    "In your shoes, I would not give up that opportunity.",
+                    "I would not give up that opportunity in your place.",
+                    "I would not give up that opportunity if I were you.",
+                    "In your place, I would not give up on this chance.",
+                    "If I were you, I would not give up on this chance.",
+                    "If I were in your place, I would not give up on this chance.",
+                    "In your shoes, I would not give up on this chance.",
+                    "I would not give up on this chance in your place.",
+                    "I would not give up on this chance if I were you.",
+                    "In your place, I would not give up on that chance.",
+                    "If I were you, I would not give up on that chance.",
+                    "If I were in your place, I would not give up on that chance.",
+                    "In your shoes, I would not give up on that chance.",
+                    "I would not give up on that chance in your place.",
+                    "I would not give up on that chance if I were you.",
+                    "In your place, I would not give up on this opportunity.",
+                    "If I were you, I would not give up on this opportunity.",
+                    "If I were in your place, I would not give up on this opportunity.",
+                    "In your shoes, I would not give up on this opportunity.",
+                    "I would not give up on this opportunity in your place.",
+                    "I would not give up on this opportunity if I were you.",
+                    "In your place, I would not give up on that opportunity.",
+                    "If I were you, I would not give up on that opportunity.",
+                    "If I were in your place, I would not give up on that opportunity.",
+                    "In your shoes, I would not give up on that opportunity.",
+                    "I would not give up on that opportunity in your place.",
+                    "I would not give up on that opportunity if I were you.",
+                    "In your place, I would not pass up this chance.",
+                    "If I were you, I would not pass up this chance.",
+                    "If I were in your place, I would not pass up this chance.",
+                    "In your shoes, I would not pass up this chance.",
+                    "I would not pass up this chance in your place.",
+                    "I would not pass up this chance if I were you.",
+                    "In your place, I would not pass up that chance.",
+                    "If I were you, I would not pass up that chance.",
+                    "If I were in your place, I would not pass up that chance.",
+                    "In your shoes, I would not pass up that chance.",
+                    "I would not pass up that chance in your place.",
+                    "I would not pass up that chance if I were you.",
+                    "In your place, I would not pass up this opportunity.",
+                    "If I were you, I would not pass up this opportunity.",
+                    "If I were in your place, I would not pass up this opportunity.",
+                    "In your shoes, I would not pass up this opportunity.",
+                    "I would not pass up this opportunity in your place.",
+                    "I would not pass up this opportunity if I were you.",
+                    "In your place, I would not pass up that opportunity.",
+                    "If I were you, I would not pass up that opportunity.",
+                    "If I were in your place, I would not pass up that opportunity.",
+                    "In your shoes, I would not pass up that opportunity.",
+                    "I would not pass up that opportunity in your place.",
+                    "I would not pass up that opportunity if I were you.",
+                    "In your place, I wouldn’t give up this chance.",
+                    "If I were you, I wouldn’t give up this chance.",
+                    "If I were in your place, I wouldn’t give up this chance.",
+                    "In your shoes, I wouldn’t give up this chance.",
+                    "I wouldn’t give up this chance in your place.",
+                    "I wouldn’t give up this chance if I were you.",
+                    "In your place, I wouldn’t give up that chance.",
+                    "If I were you, I wouldn’t give up that chance.",
+                    "If I were in your place, I wouldn’t give up that chance.",
+                    "In your shoes, I wouldn’t give up that chance.",
+                    "I wouldn’t give up that chance in your place.",
+                    "I wouldn’t give up that chance if I were you.",
+                    "In your place, I wouldn’t give up this opportunity.",
+                    "If I were you, I wouldn’t give up this opportunity.",
+                    "If I were in your place, I wouldn’t give up this opportunity.",
+                    "In your shoes, I wouldn’t give up this opportunity.",
+                    "I wouldn’t give up this opportunity in your place.",
+                    "I wouldn’t give up this opportunity if I were you.",
+                    "In your place, I wouldn’t give up that opportunity.",
+                    "If I were you, I wouldn’t give up that opportunity.",
+                    "If I were in your place, I wouldn’t give up that opportunity.",
+                    "In your shoes, I wouldn’t give up that opportunity.",
+                    "I wouldn’t give up that opportunity in your place.",
+                    "I wouldn’t give up that opportunity if I were you.",
+                    "In your place, I wouldn’t give up on this chance.",
+                    "If I were you, I wouldn’t give up on this chance.",
+                    "If I were in your place, I wouldn’t give up on this chance.",
+                    "In your shoes, I wouldn’t give up on this chance.",
+                    "I wouldn’t give up on this chance in your place.",
+                    "I wouldn’t give up on this chance if I were you.",
+                    "In your place, I wouldn’t give up on that chance.",
+                    "If I were you, I wouldn’t give up on that chance.",
+                    "If I were in your place, I wouldn’t give up on that chance.",
+                    "In your shoes, I wouldn’t give up on that chance.",
+                    "I wouldn’t give up on that chance in your place.",
+                    "I wouldn’t give up on that chance if I were you.",
+                    "In your place, I wouldn’t give up on this opportunity.",
+                    "If I were you, I wouldn’t give up on this opportunity.",
+                    "If I were in your place, I wouldn’t give up on this opportunity.",
+                    "In your shoes, I wouldn’t give up on this opportunity.",
+                    "I wouldn’t give up on this opportunity in your place.",
+                    "I wouldn’t give up on this opportunity if I were you.",
+                    "In your place, I wouldn’t give up on that opportunity.",
+                    "If I were you, I wouldn’t give up on that opportunity.",
+                    "If I were in your place, I wouldn’t give up on that opportunity.",
+                    "In your shoes, I wouldn’t give up on that opportunity.",
+                    "I wouldn’t give up on that opportunity in your place.",
+                    "I wouldn’t give up on that opportunity if I were you.",
+                    "In your place, I wouldn’t pass up this chance.",
+                    "If I were you, I wouldn’t pass up this chance.",
+                    "If I were in your place, I wouldn’t pass up this chance.",
+                    "In your shoes, I wouldn’t pass up this chance.",
+                    "I wouldn’t pass up this chance in your place.",
+                    "I wouldn’t pass up this chance if I were you.",
+                    "In your place, I wouldn’t pass up that chance.",
+                    "If I were you, I wouldn’t pass up that chance.",
+                    "If I were in your place, I wouldn’t pass up that chance.",
+                    "In your shoes, I wouldn’t pass up that chance.",
+                    "I wouldn’t pass up that chance in your place.",
+                    "I wouldn’t pass up that chance if I were you.",
+                    "In your place, I wouldn’t pass up this opportunity.",
+                    "If I were you, I wouldn’t pass up this opportunity.",
+                    "If I were in your place, I wouldn’t pass up this opportunity.",
+                    "In your shoes, I wouldn’t pass up this opportunity.",
+                    "I wouldn’t pass up this opportunity in your place.",
+                    "I wouldn’t pass up this opportunity if I were you.",
+                    "In your place, I wouldn’t pass up that opportunity.",
+                    "If I were you, I wouldn’t pass up that opportunity.",
+                    "If I were in your place, I wouldn’t pass up that opportunity.",
+                    "In your shoes, I wouldn’t pass up that opportunity.",
+                    "I wouldn’t pass up that opportunity in your place.",
+                    "I wouldn’t pass up that opportunity if I were you."
+                  ],
+                  "items": [
+                    "pl.chunk.na-twoim-miejscu",
+                    "pl.verb.rezygnowac",
+                    "pl.rule.na-twoim-miejscu-conditional"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Moi rodzice nigdy by się nie przeprowadzili do miasta.",
+                "Czy byłby pan tak uprzejmy i podał mi klucz?",
+                "Gdybym wygrał milion, podzieliłbym się z wami.",
+                "Gdyby nie twoja pomoc, nie zdążyłabym na samolot.",
+                "Proszę, żebyście nie zostawiali rowerów przy bramie.",
+                "Żałuję, że nie skorzystałam z tej okazji."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Wyobraź sobie, że w zeszłym tygodniu byłeś albo byłaś w małym pensjonacie. Teraz jesteś w domu, a twój sweter leży jeszcze w tamtym pokoju. Napisz po polsku osiem zdań do gospodarza albo gospodyni. To jest grzeczny e-mail z prośbą o przysługę. Zacznij od „Szanowny Panie” albo „Szanowna Pani” i zakończ słowami „Z poważaniem”. Napisz, co się stało, i poproś o dwie rzeczy, na przykład „Czy mógłby Pan…” albo „Czy mogłaby Pani…”. Napisz jedno zdanie z „gdyby” i jedno z „żeby”. Napisz też, co powinieneś był albo powinnaś była zrobić i za co byłbyś wdzięczny albo byłabyś wdzięczna. Używaj form, które do ciebie pasują.",
+                "english": "Imagine that last week you were at a small guesthouse. Now you are at home, and your sweater is still lying in that room. Write eight sentences in Polish to the host or the hostess. This is a formal email that asks for a favor. Begin with *Szanowny Panie* or *Szanowna Pani*, and close with *Z poważaniem*. Say what happened, and ask for two things, for example with *Czy mógłby Pan* or *Czy mogłaby Pani*. Write one sentence with *gdyby* and one with *żeby*. Write also what you should have done and what you would be grateful for. Use the forms that fit you."
+              },
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.czy-moglby-pan",
+                    "pl.rule.prosic-o-accusative",
+                    "pl.rule.bylbym-wdzieczny-za",
+                    "pl.rule.gdyby-with-conditional",
+                    "pl.rule.zeby-after-wishing",
+                    "pl.rule.powinien-byl",
+                    "pl.chunk.szanowny-panie",
+                    "pl.chunk.z-powazaniem"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

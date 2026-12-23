@@ -26,19 +26,16 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5 | Written, merged, proofread, given review tests, and walked through. All are drafts. Ten units, 48 lessons |
-| B1, Unit 1 | All five lessons written and NOT merged. They are in `.drafts/b1u1/s1` to `s5` |
-| B1, Unit 2 | All five lessons written and NOT merged. They are in `.drafts/b1u2/s1` to `s5` |
-| B1, Units 3 to 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
-| C1 | In the sequence only. Each of its fifteen units needs an outline first |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 and 2 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twelve units, 58 lessons |
+| B1, Unit 3 | Five authors were started on December 23. Their folders are `.drafts/b1u3/s1` to `s5` |
+| B1, Units 4 to 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
+| C1 | An agent was started on December 23 to outline Units 1 to 5. Units 6 to 15 need outlines |
 
 ### To take up the work
 
-1. **Find the B1 lessons.** All ten are kept in `.drafts/b1u1/` and `.drafts/b1u2/`, which Git ignores, so they exist only on this Mac. Each folder holds `section.json`, `items.json`, `glosses.json`, `art.json`, and `notes.md`. No author is still running.
-2. **Merge** Unit 1 and then Unit 2, in the order of their lessons, and go on as the list below says.
-3. **At the merge of B1, Unit 1,** do what its authors asked for. Add to `speakerCues` in `packs/pl/pack.json`: *powinnam* and *powinnyśmy* for a woman, *powinienem* for a man, *żebym* with a form in *-ła* or *-ł*, and a *by* that stands before the verb, as in *Chętnie bym poszedł*. Widen the glosses of *da* (now only part of "Leonardo da Vinci", and the lesson teaches *da się*), *ważny* (also valid, of a ticket), *łódź* and *łodzi* (a boat, beside the city), and *kanał* (a canal). Make the Polish wording of each repeated instruction the same across the unit, since these are the first lessons with instructions in Polish. The spelling rules in force since January 1, 2026, write *by* apart from a conjunction, so Lesson 3 teaches *jeśli by* and *jeżeli by* where the outline has one word. Check that the other four lessons and the review test agree. Lesson 3 has no picture in line, and its plate is by Jerzy Kossak, whose date of death (1955) needs checking against the rule for artwork.
-4. **At the merge of B1, Unit 2,** widen the gloss of *przyszły* (now _next, future_) with _they came_. The plate of Lesson 1 is only 1,400 pixels wide. Lesson 3 asks for seven glosses to be widened, among them *łazienki* (now only "bathrooms") and *południe* (now only "noon"). The list is in its `notes.md`. Its author doubts the year of Wybicki's death in the provenance of the A2 anthem, which says 1828. Check it against a source that is opened. The reading of Lesson 3 says that the copies of Canaletto's pictures still stand on Krakowskie Przedmieście, and this is not verified.
-5. **Look hard at the first proofreaders' reports for B1.** These are the first lessons written on Opus, and the first with instructions and definitions in Polish.
+1. **Look in `.drafts/`,** which Git ignores, so it exists only on this Mac. A lesson's folder is finished when it holds `section.json`, `items.json`, `glosses.json`, `art.json`, and `notes.md`. Write again any lesson whose folder is not finished.
+2. **Merge** a finished unit in the order of its lessons, and go on as the list below says. Do what each `notes.md` asks under "For the merge".
+3. **Write the units in order,** and outline C1 five units at a time before its authors start.
 
 ### How a unit is written now
 
@@ -56,12 +53,12 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 
 ### Waiting for Reggie
 
-- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 98, for A1, Units 2 to 5, and A2, Units 2 to 5. He has not answered on any of them.
+- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 115, for A1, Units 2 to 5, A2, Units 2 to 5, and B1, Units 1 and 2. He has not answered on any of them.
 - **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart. See "Unfinished".
 - **Vulgar words.** The outline of B1, Unit 8, plans a table of sixteen that includes *kurwa*, *wkurwiać*, and *pierdolić* for recognition only. Claude thinks they belong, since a learner hears them constantly. Nothing is written from that outline yet.
 - **The units themselves.** He has read parts of Polish A1 in the app and has approved no unit.
 
-After Polish: build the Mac app for his mother. Telling her how to open an unsigned app is a last resort.
+After Polish: build the Mac app for his mother. Then design mockups for search, which show the range of content to be indexed. Reggie asked for them on December 23, and they wait until Polish is finished. Telling her how to open an unsigned app is a last resort.
 
 ## Unfinished
 
@@ -81,6 +78,7 @@ After Polish: build the Mac app for his mother. Telling her how to open an unsig
 - **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart, "Okulary" in the lesson on the plural and "Lokomotywa" in the lesson on the locative. He died in 1953, so the poems are free in Poland and may still be protected in the United States. Reggie has not yet decided.
 - **Plates to look at.** On the review page, Gierymski's gate, Pankiewicz's vegetable market, and Kostrzewski's mushroom picking are small files. Gerson's Gdańsk is cut at the sides, Fałat's bear hunt was cropped by its author, and Matejko's "Union of Lublin" is a visitor's photograph with strong colors.
 - **Titles without glosses.** Titles of readings now show glosses on hover. About ten title words in Spanish and ten in French have no gloss yet.
+- **Not verified in Polish B1, Units 1 and 2.** Each lesson's `provenance` says what was not checked. A proofreader gave *Warszawiacy* a capital in the lesson on advice and regret, by the spelling rules of 2026, and no source could be opened for it. Whether the cubes with Canaletto's pictures still stand on Krakowskie Przedmieście is not checked. The plate of the lesson on *gdyby* is by Jerzy Kossak, who died in 1955. It is free in Poland since January 1, 2026, and is dated 1923 or 1928 by hand. The plate of the lesson on *przy-* and *wy-* is 1,400 pixels wide and shows the port of Hamburg, and the lesson is about Gdynia. The plate of the lesson on carrying is 806 pixels wide.
 - **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.

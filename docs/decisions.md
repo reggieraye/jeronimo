@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 23, 2026
 
+- Search is wanted: a learner types a word or a grammar term and is taken to the lesson or the page. The next step is design mockups that show the range of content to be indexed. They wait until Polish is finished. `docs/status.md`, "The next step".
 - The welcome is the app's own and the same in every course. It greets the learner by name, stands in the lesson the learner begins at, and keeps its last paragraph for the first lesson of a course. `docs/course.md`, "Writing a lesson".
 - The titles of readings and listening pieces show their glosses on hover, except in a test.
 - Going on with Continue from a page ahead of the furthest one counts as progress, so that the bar of a lesson no longer stops for good once a learner has jumped ahead.
