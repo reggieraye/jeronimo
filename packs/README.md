@@ -4,7 +4,7 @@ Each folder here is one language. The app reads these files as they are; adding 
 
 | File | Holds |
 | --- | --- |
-| `pack.json` | Name, script, status, colors, the tile painting, the accents a learner can choose among (eight at most, and none where one standard is used everywhere), the outside dictionary address, and the course |
+| `pack.json` | Name, script, status, colors, the tile painting, the greeting of the welcome (`welcome`, whose `hello` and `english` hold `{name}` for the learner's name, and whose `from` names where the art is from), the accents a learner can choose among (eight at most, and none where one standard is used everywhere), the outside dictionary address, and the course |
 | `items.json` | Every learnable item: its type, level, frequency rank, the lesson that introduces it, the items it depends on, and a card for each skill reviewed |
 | `voices.json` | The speakers: a name, a regional variant, where the accent is from, the voice used with each text-to-speech provider, and, for a speaker with a picture, the art record and where its eyes and mouth are, in percentages |
 | `phrases.json` | Short instructions that the app repeats, such as "Fill in the gap.", each with its translation into the language. They change to the language at A2 |

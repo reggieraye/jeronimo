@@ -271,10 +271,25 @@ export class Engine {
    */
   saveProgress(profileId: number, code: string, sectionId: string, position: Position, finished: boolean, now: Date): void {
     const section = this.section(code, sectionId);
+    // The first lesson a learner goes on in is the one they began at, and it keeps the welcome.
+    const key = `welcome:${profileId}:${code}`;
+    if (this.store.appState(key) === null && this.store.sectionProgress(profileId, code).length === 0) this.store.setAppState(key, sectionId);
     this.store.saveSectionProgress(profileId, code, sectionId, position, finished ? now.toISOString() : null);
     if (this.here(profileId, code) !== sectionId) return;
     if (finished || position.part > vocabularyPart(section)) this.introduce(profileId, code, sectionId, now);
     if (finished) this.passed(profileId, code, sectionId);
+  }
+
+  /**
+   * The lesson that opens with the welcome: the one the learner began the course at. Until a lesson has been
+   * opened it is the lesson at the learner's place. A learner who began before the welcome was kept has it in
+   * the first lesson of the course.
+   */
+  private welcome(profileId: number, code: string, opened: boolean, next: string | null): string | null {
+    const kept = this.store.appState(`welcome:${profileId}:${code}`);
+    if (kept !== null) return kept;
+    if (!opened) return next;
+    return this.pack(code).sections[0]?.id ?? null;
   }
 
   /** What opening a language should lead to. */
@@ -300,6 +315,7 @@ export class Engine {
       complete: at?.complete ?? false,
       begun: rows.some((r) => r.completed_at),
       opened: rows.length > 0,
+      welcome: this.welcome(profileId, code, rows.length > 0, at?.next ?? null),
     };
   }
 

@@ -56,8 +56,9 @@ Your supplement gives the exact wording of the repeated instructions in your lan
 - A reading tells its story plainly and boldly. It does not stop to weigh sources. Nothing believed false is stated. The `source` under a reading is ONE short sentence with the name of the article or the work as a link, or "Written for this course." for an invented reading. The full record of what you checked goes into a `provenance` field directly after `source`, which is not shown.
 - Facts are real and checked today against a source you actually opened, with curl, the User-Agent "course-fact-check/1.0", and no personal details. Wikimedia limits the rate of requests, its search often fails, and other authors are working at the same time: fetch pages by title, wait 40 seconds between requests, and retry after 120 seconds when refused. For an image, go through the category or the article of the work or the maker on Wikimedia Commons, not through search. Do not write a fact from memory. Where the outline's version of a fact differs from the source, follow the source and say so in notes.md.
 - A passage to learn by heart that has an author is copied exactly from a public-domain edition you opened, and the edition is named. A proverb is given in its usual wording.
+- The title of a reading or a listening piece uses words the learner knows, or words that have a gloss, since a title shows its glosses on hover.
+- The app welcomes the learner itself. Write no welcome into a lesson.
 - In English course text, a phrase in the language is cited as *phrase* and its meaning as _meaning_, with no quotation marks. In a table, emphasize a whole word, never part of one. Rule headings carry no asterisks.
-- The first lesson of a course opens its first vocabulary page with the welcome that docs/course.md describes.
 
 ## The shape of the parts
 - Vocabulary: three pages (four at B2 and C1). Grammar: the rules on two pages, then a page of three fixed exercises, then a page with the one open exercise.

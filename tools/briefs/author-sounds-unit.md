@@ -42,9 +42,6 @@ Polish has no articles, and its nouns change their endings. This unit teaches no
 - A rhyme, proverb, or tongue twister is given in its usual wording, with a source such as "Polish proverb" or "Polish tongue twister". Say in notes.md where you saw that wording.
 - The typed answers of the learner must match exactly, accents and capitals included, ignoring only . ! ? ; , so every Polish letter matters. The app shows a note on how to type ą, ć, ę, ł, ń, ó, ś, ź, and ż on a Mac, by holding the key of the plain letter. Say on an early page that these are nine separate letters and that a word is wrong without them.
 
-## The welcome
-The FIRST lesson of the unit opens its first vocabulary page with a `rule` block before the list of words: `"heading": "Welcome"`, `"aside": true`, and one paragraph of about five sentences. Copy the one in packs/pl/sections/vowels-and-stress-pl.json, and change the greeting, the language, and the country.
-
 ## How to write
 - American spelling and the Oxford comma in all English.
 - Write like a well-loved language textbook. Name a thing literally and use the ordinary word. Prefer two plain sentences to one joined by a colon, a semicolon, or a dash. No flourishes, no "X, not Y" contrasts, no aphorisms, no clever titles.

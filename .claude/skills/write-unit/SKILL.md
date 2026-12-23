@@ -7,6 +7,21 @@ description: Writes a unit of a course (about five lessons and a review test) wi
 
 The rules a lesson must keep are in `docs/course.md`, "Writing a lesson", and the file format is in `packs/README.md`. This skill is the order of work and the tools. One unit at a time: write it, test it, and show it, before the next.
 
+## The model and the effort of each agent
+
+Pass both explicitly every time an agent is started, with the `model` and `effort` of the Agent tool. An agent started without them takes the model of the session, which costs more than the work needs.
+
+| Agent | Model | Effort |
+| --- | --- | --- |
+| Outline of a unit | `fable` | the session's own |
+| Author of a lesson | `opus` | `high` |
+| Proofreader of a lesson | `opus` | `high` |
+| Writer of a review test | `opus` | `high` |
+| Learner walk-through | `sonnet` | `medium` |
+| Search for pictures in line | `sonnet` | `medium` |
+
+`opus` is the best Opus the session offers. An agent that a usage limit stopped is resumed with a message, and keeps the model it began with.
+
 ## Order of work
 
 1. **Outline.** Write `docs/outlines/<language>-<level>-unit-<n>.md` on the model of the existing ones: where the unit stands, a table of lessons with grammar and vocabulary themes, and for each lesson its reading, passage to learn by heart, listening, conversation, and first idea for the plate. No list of questions for Reggie.

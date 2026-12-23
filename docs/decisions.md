@@ -2,6 +2,14 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 23, 2026
+
+- The welcome is the app's own and the same in every course. It greets the learner by name, stands in the lesson the learner begins at, and keeps its last paragraph for the first lesson of a course. `docs/course.md`, "Writing a lesson".
+- The titles of readings and listening pieces show their glosses on hover, except in a test.
+- Going on with Continue from a page ahead of the furthest one counts as progress, so that the bar of a lesson no longer stops for good once a learner has jumped ahead.
+- The mouth of a conversation partner moves 15% more.
+- Authors, proofreaders, and writers of review tests run on the best Opus at high effort. Walk-throughs and picture searches run on Sonnet at medium effort. Outlines stay on Fable. `.claude/skills/write-unit/SKILL.md`.
+
 ## December 22, 2026
 
 - A lesson is the word for what the documents used to call a section. Lessons make up units, and units make up levels. The files and the code keep the name `section`.

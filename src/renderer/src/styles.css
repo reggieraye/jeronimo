@@ -1181,6 +1181,10 @@ button.rail-item:hover {
   align-items: center;
   text-align: center;
 }
+ /* A paragraph takes the whole width of the column. Left to fit its own words, a line that just fits would wrap or not as the pointer moved. */
+.block > p {
+  align-self: stretch;
+}
 .block > .field,
 .block > .prompts,
 .block > .entries,
@@ -1413,10 +1417,10 @@ button.rail-item:hover {
   position: absolute;
   border-radius: 50%;
   background: radial-gradient(closest-side, #4a4038 55%, transparent);
-  transform: translateY(25%) scaleY(calc(var(--open) * 0.75));
+  transform: translateY(25%) scaleY(calc(var(--open) * 0.86));
 }
 .character .character-jaw {
-  transform: translateY(calc(var(--open) * 1%));
+  transform: translateY(calc(var(--open) * 1.15%));
 }
 .character-lid {
   position: absolute;

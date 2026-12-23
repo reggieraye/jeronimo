@@ -120,6 +120,7 @@ export function Study({
           profile={profile}
           section={section}
           start={stage.position}
+          welcome={stage.state.welcome === section.id || (stage.state.welcome === null && !stage.state.opened)}
           onPosition={(position, finished) => bridge().saveProgress(profile.id, code, section.id, position, finished)}
           elsewhere={stage.state.placed && section.id !== stage.state.next ? placeOfLearner(pack, stage.state) : undefined}
           onBeginHere={section.id === stage.state.next ? undefined : () => bridge().beginAtSection(profile.id, code, section.id)}

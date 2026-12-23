@@ -540,6 +540,8 @@ export class Store {
     const keep = new Set(enrollments.map((e) => e.code));
     for (const existing of this.enrollments(id)) {
       if (!keep.has(existing.code)) {
+        // The lesson the learner began at goes with the rest.
+        this.db.prepare('DELETE FROM app_state WHERE key = ?').run(`welcome:${id}:${existing.code}`);
         for (const table of ['enrollment', ...WORK_TABLES]) {
           this.db.prepare(`DELETE FROM ${table} WHERE profile_id = ? AND language = ?`).run(id, existing.code);
         }

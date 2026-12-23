@@ -51,7 +51,7 @@ After Polish: build the Mac app for Reggie's mother. Telling her how to open an 
 - **Voices.** Reggie has heard them, and the Polish ones are fine. Piotr has no voice chosen, so he speaks with the service's first Polish male voice. The fix for Swiss German with an ElevenLabs key is tested without the network, and has not been heard with a real key.
 - **The download link is dead.** No release has been published on GitHub, so the link on the website and in the README finds nothing.
 - **Not verified in Polish A2, Unit 1.** The dates of four engravers and of two plates rest on the Commons records. The rule on how a Polish email opens and closes was written from knowledge, with no source opened. The legend of the trumpeter dates only from the 1920s, and is told as a legend.
-- **Portraits placed by eye.** The eyes and mouths of the German pair (Anna, Klara) and the four Polish partners were set from the picture. The blink and the mouth need a look in a conversation.
+- **Portraits placed by eye.** Reggie says the cutout of the mouth does not always sit on the seam of the lips. The mouths and eyes of all twelve partners (four each in Polish, German, and Spanish) were set from the picture and have not been checked against it. A script in the scratch folder that draws them over the portraits came out blank and was left. To do: draw each mouth line over its portrait, look, and correct `voices.json`.
 - **About Jeronimo.** Reggie has not yet opened it from the menu. Claude could not click a system menu.
 - **Recordings.** Units written since December 21 have no bundled recordings. Each is made on first use. `npm run recordings` needs keys.
 - **Typing note.** It covers the Mac only. Windows has no long press.

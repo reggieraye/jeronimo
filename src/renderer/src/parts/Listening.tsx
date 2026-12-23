@@ -85,7 +85,8 @@ export function Listening({ block, kind, page, index }: { block: ListeningBlock;
   return (
     <div className="block">
       <h2 className="t-rule-heading">
-        <Target plain>{block.title}</Target>
+        {/* In a test a title gives nothing away. */}
+        <Target plain={kind === 'test'}>{block.title}</Target>
       </h2>
       <p className="t-instruction">
         <Prose>{block.instruction}</Prose>

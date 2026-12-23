@@ -261,7 +261,7 @@ function BlockView({
         <div className="block">
           <Picture pack={pack} id={block.picture} />
           <h2 className="t-rule-heading">
-            <Target plain>{block.title}</Target>
+            <Target>{block.title}</Target>
           </h2>
           {block.paragraphs.map((paragraph, i) => (
             <p key={i} className="t-target verse">

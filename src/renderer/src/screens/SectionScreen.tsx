@@ -4,12 +4,32 @@ import { answerPlaces } from '../../../shared/places';
 import type { LoadedPack, Position, Profile, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { instructionIn } from '../../../shared/coursetext';
-import { InstructionContext, PackContext } from '../text';
+import { InstructionContext, PackContext, Prose } from '../text';
 import { AnswersProvider, useSectionAnswers } from '../parts/answers';
 import { hasSpoken, TalkProvider, useSectionTalk } from '../parts/conversation';
 import { usePreparedRecordings } from '../parts/Listening';
 import { PageView } from '../parts/pages';
 import { Logotype } from '../parts/Logotype';
+
+/**
+ * The welcome that opens the lesson a learner begins at. It is the same in every course, so that every learner is
+ * met alike. The pack gives only the greeting and where its art is from. The last paragraph belongs to the first
+ * lesson of a course alone, since only there does the vocabulary come first of all.
+ */
+export function Welcome({ pack, name, first }: { pack: LoadedPack; name: string; first: boolean }) {
+  const { welcome, name: language } = pack.manifest;
+  if (!welcome) return null;
+  const named = (text: string) => text.replaceAll('{name}', name);
+  return (
+    <div className="block">
+      <h2 className="t-rule-heading">Welcome</h2>
+      <p className="t-body">
+        <Prose>{`*${named(welcome.hello)}* (_${named(welcome.english)}_) I’m so glad you’re here. You’re on the verge of learning a lot of ${language}. Learning a language is tough, and Jeronimo has been built to make it as painless as it can be. The learning design is state of the art, your readings have been carefully selected, our real-time conversations will be invigorating, plus there’s plenty of fine art from ${welcome.from}. So hats off to you for trying something hard, be sure to give yourself grace, and have fun!`}</Prose>
+      </p>
+      {first && <p className="t-body">First up is vocabulary, so strap on your memorization hat, and click the words to hear them said out loud.</p>}
+    </div>
+  );
+}
 
 /** Ties short words such as "the" and "of" to the word after them, so that no line ends on one. */
 const kept = (title: string) => title.replace(/(?<!\p{L})(\p{L}{1,3}) /gu, '$1\u00a0');
@@ -24,6 +44,7 @@ export function SectionScreen({
   onPosition,
   elsewhere,
   onBeginHere,
+  welcome = false,
   onContents,
   onHome,
 }: {
@@ -38,6 +59,8 @@ export function SectionScreen({
   elsewhere?: string;
   /** Moves the learner's place to this section. Missing when the place is here already. */
   onBeginHere?: () => Promise<void>;
+  /** True in the lesson the learner began the course at. Its first list of words opens with the welcome. */
+  welcome?: boolean;
   /** Returns to the contents of the course. */
   onContents: () => void;
   onHome: () => void;
@@ -62,9 +85,12 @@ export function SectionScreen({
     main.current?.scrollTo({ top: 0 });
   }, [at]);
 
-  // Only going on from the furthest page counts as progress. A part opened from the menu is read without being reached.
+  // Going on with Continue counts as progress. A part opened from the menu is read without being reached, and going on
+  // from a page that lies behind the furthest one changes nothing. Going on from a page ahead of it does count, so that a
+  // learner who has jumped ahead is not left with a bar that never moves again.
   const go = (next: Position, onward = false) => {
-    const counts = onward && at.part === furthest.part && at.page === furthest.page;
+    const behind = at.part < furthest.part || (at.part === furthest.part && at.page < furthest.page);
+    const counts = onward && !behind;
     setAt(next);
     const reached = counts ? later(furthest, next) : furthest;
     if (reached !== furthest) {
@@ -210,6 +236,7 @@ export function SectionScreen({
           <div className="stage" key={`${at.part}-${at.page}`}>
             <AnswersProvider value={answers}>
               <TalkProvider value={talk}>
+                {welcome && part.kind === 'items' && at.page === 0 && <Welcome pack={pack} name={profile.name} first={pack.sections[0]?.id === section.id} />}
                 <PageView page={page} at={at.page} kind={part.kind} pack={pack} section={section} underTitle={beginHere} />
               </TalkProvider>
             </AnswersProvider>

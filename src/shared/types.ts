@@ -58,6 +58,11 @@ export interface PackManifest {
   speakerCues?: { female?: string[]; male?: string[] };
   /** One sentence shown when the pack has no sections to open. */
   note?: string;
+  /**
+   * The greeting of the welcome that opens the lesson a learner begins at. `hello` and `english` hold {name}, which the
+   * learner's name takes, and `from` names where the course's art comes from. The rest of the welcome is the app's own.
+   */
+  welcome?: { hello: string; english: string; from: string };
   /** The whole course in order: levels, their units, and each unit's sections. */
   course: CourseLevel[];
 }
@@ -365,6 +370,8 @@ export interface StudyState {
   begun: boolean;
   /** True once the learner has opened any section of the course. Until then the button at the place says Begin. */
   opened: boolean;
+  /** The lesson the learner began the course at, which opens with the welcome. Null until a place is set or a lesson is opened. */
+  welcome: string | null;
 }
 
 export type PlacementPart = 'reading' | 'listening' | 'writing' | 'speaking';

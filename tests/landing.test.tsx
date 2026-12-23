@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadPacks } from '../src/main/packs';
 import { Landing } from '../src/renderer/src/screens/Landing';
 import { LanguageEditor, RemovalNote } from '../src/renderer/src/screens/LanguageEditor';
+import { Welcome } from '../src/renderer/src/screens/SectionScreen';
 
 describe('landing page', () => {
   // Deliberately not alphabetical: tiles follow the order the learner added the languages.
@@ -45,5 +46,21 @@ describe('removing a language', () => {
     const html = renderToStaticMarkup(<LanguageEditor packs={loaded} enrollments={[{ code: 'pl', variant: 'pl' }]} onChange={() => {}} confirmRemoval withWork={['pl']} onDownload={() => {}} />);
     expect(html).toContain('>Remove</button>');
     expect(html).not.toContain('deletes your progress');
+  });
+});
+
+describe('the welcome', () => {
+  const polish = loadPacks(join(__dirname, '..', 'packs')).find((p) => p.manifest.code === 'pl')!;
+
+  it('greets the learner by name in the language, and says what comes first only in the first lesson', () => {
+    const first = renderToStaticMarkup(<Welcome pack={polish} name="Ewa" first />);
+    expect(first).toContain('Cześć, Ewa!');
+    expect(first).toContain('Hi, Ewa!');
+    expect(first).toContain('a lot of Polish');
+    expect(first).toContain('fine art from Poland');
+    expect(first).toContain('First up is vocabulary');
+    const later = renderToStaticMarkup(<Welcome pack={polish} name="Ewa" first={false} />);
+    expect(later).toContain('Cześć, Ewa!');
+    expect(later).not.toContain('First up is vocabulary');
   });
 });
