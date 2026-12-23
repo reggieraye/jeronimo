@@ -2,7 +2,7 @@
 
 Where the build stands, what is unfinished, and the next step. Rewrite this at the end of every session. Decisions are in `docs/decisions.md`, and this document does not repeat them.
 
-Last written on December 22, 2026.
+Last written on December 23, 2026.
 
 ## Where things stand
 
@@ -22,31 +22,45 @@ Last written on December 22, 2026.
 
 ## The next step
 
-Polish, through C1, without stopping for approval of each unit. Reggie asked for this on December 22. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units. Every unit stays a draft until he has read it.
+Polish, through C1, without stopping for approval of each unit. Reggie asked for this on December 22. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units. Every unit stays a draft until he has read it. Polish is a Christmas present for his mother, who speaks some Polish and uses a Mac.
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Unit 1. A2, Unit 1 | Proofread, walked through, and their art approved. Still drafts |
-| A1, Units 2 to 5 | Written, merged, proofread, given review tests, and walked through |
-| A2, Units 2 to 4 | The same |
-| A2, Unit 5 | Written, merged, proofread, and given its review test. Its walk-through was running at the last update |
-| B1, Units 1 and 2 | Being written by ten authors on Opus, in the scratch folders `b1u1` and `b1u2` |
-| B1, Units 3 to 8 | Outlined. Not written |
-| B2 | All eight units outlined. Not written |
+| A1, Units 1 to 5. A2, Units 1 to 5 | Written, merged, proofread, given review tests, and walked through. All are drafts. Ten units, 48 lessons |
+| B1, Unit 1 | Four of five lessons written and NOT merged: Lessons 1, 2, 4, and 5. Lesson 3, `gdyby-and-unreal-conditions`, was still with its author when the session of December 23 ended |
+| B1, Unit 2 | Three of five lessons written and NOT merged: Lessons 2, 4, and 5. Lessons 1 (`przy-and-wy`) and 3 (`prze-do-and-ob`) were still with their authors |
+| B1, Units 3 to 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
 | C1 | In the sequence only. Each of its fifteen units needs an outline first |
 
-How a unit is written now:
+### To take up the work
 
-1. One agent outlines a few units at once, with `tools/briefs/` and the brief in the last session's scratch folder as a model. Each outline fixes a "Core" of grammar and words for every lesson, so that authors can work at once and two units can be written together.
-2. One author for each lesson, with `tools/briefs/author.md` and `tools/briefs/language-polish.md`.
+1. **Find the B1 lessons.** The seven finished ones are kept in `.drafts/b1u1/` and `.drafts/b1u2/`, which Git ignores. The three that were still being written are in the scratch folder of the last session, `/private/tmp/claude-1429393662/s/744765613851/scratchpad/b1u1/s3`, `b1u2/s1`, and `b1u2/s3`. A lesson is finished if its folder holds `section.json`, `items.json`, `glosses.json`, `art.json`, and `notes.md`. A new session does not hear those authors finish. If the scratch folder is gone, or a lesson is not finished, start a new author for it.
+2. **Merge** Unit 1 and then Unit 2, in the order of their lessons, and go on as the list below says.
+3. **At the merge of B1, Unit 1,** do what its authors asked for. Add to `speakerCues` in `packs/pl/pack.json`: *powinnam* and *powinnyśmy* for a woman, *powinienem* for a man, *żebym* with a form in *-ła* or *-ł*, and a *by* that stands before the verb, as in *Chętnie bym poszedł*. Widen the glosses of *da* (now only part of "Leonardo da Vinci", and the lesson teaches *da się*), *ważny* (also valid, of a ticket), *łódź* and *łodzi* (a boat, beside the city), and *kanał* (a canal). Make the Polish wording of each repeated instruction the same across the unit, since these are the first lessons with instructions in Polish.
+4. **Look hard at the first proofreaders' reports for B1.** These are the first lessons written on Opus, and the first with instructions and definitions in Polish.
+
+### How a unit is written now
+
+The `write-unit` skill has the order of work, and the model and effort to pass for each agent: authors and review tests on Opus at high effort, proofreaders and outlines on Fable, walk-throughs and picture searches on Sonnet at medium effort.
+
+1. One agent outlines a few units at once, with `tools/briefs/outline-polish-units.md`. Each outline fixes a "Core" of grammar and words for every lesson, so that authors can work at once and two units can be written together. Only C1 is not yet outlined.
+2. One author for each lesson, with `tools/briefs/author.md` and `tools/briefs/language-polish.md`. An author of a unit whose earlier unit is not merged yet is told to read that unit's outline for its words.
 3. `tools/merge-sections.py`, then `tools/add-unit.py`, then `tools/place-pictures.py`, then `npm test`. The size test may ask for a lesson to be trimmed.
-4. One proofreader for each lesson, with `tools/briefs/proofread-polish.md`, and one writer of the review test. Install the test with `tools/add-review.py`.
-5. One walk-through of the unit on the cheaper model, with `tools/audit-brief.md`. Fix what it finds, and put anything general into the brief.
-6. `tools/art-review-page.py`. The page holds every unapproved Polish artwork, numbers 48 to 98, for all of A1 and A2. Build it again from 48 until Reggie has answered, since the numbers shift when artworks are added.
+4. One proofreader for each lesson, with `tools/briefs/proofread-polish.md`, and one writer of the review test, with `tools/briefs/review-test-polish.md`. Install the test with `tools/add-review.py`.
+5. One walk-through of the unit, with `tools/audit-brief.md`. Fix what it finds, and put anything general into the brief.
+6. `tools/art-review-page.py`, and update the page "Jeronimo: New Art for Review".
+7. Commit and push after each unit. Reggie has said to each time he was asked.
 
-The A2 outlines were changed on December 22 where A1 had used their subjects (the milk bar, the dwarfs of Wrocław, Lech, the goats of Poznań, Wieliczka, and Copernicus). The ration cards of the 1980s stay as a reading in A2, Unit 4, though a conversation in A1, Unit 4, is set in a store of 1981.
+A wave of about twenty agents uses most of a five-hour allowance, and the limit stopped the work four times on December 22 and 23. An agent that the limit stops is resumed with a message and goes on from where it was.
 
-After Polish: build the Mac app for Reggie's mother. Telling her how to open an unsigned app is a last resort.
+### Waiting for Reggie
+
+- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 98, for A1, Units 2 to 5, and A2, Units 2 to 5. He has not answered on any of them.
+- **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart. See "Unfinished".
+- **Vulgar words.** The outline of B1, Unit 8, plans a table of sixteen that includes *kurwa*, *wkurwiać*, and *pierdolić* for recognition only. Claude thinks they belong, since a learner hears them constantly. Nothing is written from that outline yet.
+- **The units themselves.** He has read parts of Polish A1 in the app and has approved no unit.
+
+After Polish: build the Mac app for his mother. Telling her how to open an unsigned app is a last resort.
 
 ## Unfinished
 
@@ -60,11 +74,13 @@ After Polish: build the Mac app for Reggie's mother. Telling her how to open an 
 - **Four facts told from memory** in the Spanish readings: Sodeto's 120 million euros, the fresco's 57,000 visitors in its first year, the Portuguese operator's denial, and why Sor Juana stopped writing.
 - **Two Spanish B2 lessons and two German lessons have no picture in line:** "The Future Perfect", "Supposition", "Clauses of Time", and "Dative Pronouns and Verbs". The Spanish A2 and B1 lessons have none either.
 - **The Lilienstein etching** now stands in the German lesson on the comparative. A reading about a walk has not been written.
-- **Sequence.** `docs/outlines/sequence.md` lists German and Spanish only. Polish has outlines for A1, Unit 1, and A2, Unit 1.
+- **Sequence.** `docs/outlines/sequence.md` lists German and Spanish. Polish has its own, `docs/outlines/sequence-polish.md`.
 - **The download before a removal.** Reggie did a few Polish exercises, downloaded his data, and saw Spanish in the file. The download is the whole profile by design, with every language. To check once Polish is written: that the Polish answers were in it too. If the line before a removal should offer one language alone, that is a new feature.
 - **The picture-trimming tool.** Three authors report that `tools/trim-picture.py` announces a crop and leaves the file as it was, and that it takes a pale sky for blank paper. To look at.
 - **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart, "Okulary" in the lesson on the plural and "Lokomotywa" in the lesson on the locative. He died in 1953, so the poems are free in Poland and may still be protected in the United States. Reggie has not yet decided.
 - **Plates to look at.** On the review page, Gierymski's gate, Pankiewicz's vegetable market, and Kostrzewski's mushroom picking are small files. Gerson's Gdańsk is cut at the sides, Fałat's bear hunt was cropped by its author, and Matejko's "Union of Lublin" is a visitor's photograph with strong colors.
+- **Titles without glosses.** Titles of readings now show glosses on hover. About ten title words in Spanish and ten in French have no gloss yet.
+- **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
 - **Not seen in the app.** The welcome, the Begin button, the line before a language is removed, and the quicker playback of words are tested, and Claude has not looked at them in the running app.
@@ -73,5 +89,7 @@ After Polish: build the Mac app for Reggie's mother. Telling her how to open an 
 ## Where things are
 
 - The website deploys by itself on every push, at https://jeronimo-gamma.vercel.app/.
-- Reggie reviews artwork on one artifact page, "Jeronimo: New Art for Review". Build it with `tools/art-review-page.py`, and go on from number 48.
-- The scratch folders of the sessions are temporary. Everything needed from them is now in `tools/`, with three Polish briefs in `tools/briefs/`.
+- Reggie reviews artwork on one artifact page, "Jeronimo: New Art for Review". Build it with `tools/art-review-page.py` from number 48, until he has answered. The numbers shift when artworks are added.
+- The author's brief and its supplements are also on an artifact page, "Jeronimo: The Author's Brief". It was made before "section" became "lesson" and before several rules were added, so it is out of date.
+- Lessons written and not yet merged are kept in `.drafts/`, which Git ignores.
+- The scratch folders of the sessions are temporary. Every brief and tool is in `tools/`.
