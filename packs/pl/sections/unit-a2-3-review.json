@@ -1,0 +1,1115 @@
+{
+  "id": "unit-a2-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the dative",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the word or words in parentheses in the dative. For a pronoun, write the short form.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Marta mówi, że ten portret bardzo ___ się podoba. (ona)",
+                  "answers": [
+                    "jej",
+                    "Marta mówi, że ten portret bardzo jej się podoba.",
+                    "Jej"
+                  ],
+                  "items": [
+                    "pl.rule.dative-pronouns-short",
+                    "pl.rule.podoba-mi-sie",
+                    "pl.verb.podobac-sie",
+                    "pl.noun.portret"
+                  ]
+                },
+                {
+                  "prompt": "Tomek chce już iść do domu, bo jest ___ zimno. (on)",
+                  "answers": [
+                    "mu",
+                    "Tomek chce już iść do domu, bo jest mu zimno.",
+                    "Mu"
+                  ],
+                  "items": [
+                    "pl.rule.dative-pronouns-short",
+                    "pl.rule.jest-mi-zimno",
+                    "pl.word.zimno"
+                  ]
+                },
+                {
+                  "prompt": "Marta kupiła ___ naszyjnik z bursztynu. (mama)",
+                  "answers": [
+                    "mamie",
+                    "Marta kupiła mamie naszyjnik z bursztynu.",
+                    "Mamie"
+                  ],
+                  "items": [
+                    "pl.rule.dative-feminine",
+                    "pl.rule.giving-dative-accusative",
+                    "pl.noun.naszyjnik",
+                    "pl.noun.bursztyn"
+                  ]
+                },
+                {
+                  "prompt": "Tomek wysłał ___ pocztówkę z Gdańska. (dziadek)",
+                  "answers": [
+                    "dziadkowi",
+                    "Tomek wysłał dziadkowi pocztówkę z Gdańska.",
+                    "Dziadkowi"
+                  ],
+                  "items": [
+                    "pl.rule.dative-masculine-owi",
+                    "pl.rule.giving-dative-accusative",
+                    "pl.noun.pocztowka",
+                    "pl.verb.wysylac"
+                  ]
+                },
+                {
+                  "prompt": "Babcia dała ___ pierścionek. (swoja wnuczka)",
+                  "answers": [
+                    "swojej wnuczce",
+                    "Babcia dała swojej wnuczce pierścionek.",
+                    "Swojej wnuczce"
+                  ],
+                  "items": [
+                    "pl.rule.dative-adjectives",
+                    "pl.rule.dative-feminine",
+                    "pl.noun.pierscionek",
+                    "pl.noun.wnuczka"
+                  ]
+                },
+                {
+                  "prompt": "Marta pokazała ___ zdjęcia z podróży. (brat)",
+                  "answers": [
+                    "bratu",
+                    "Marta pokazała bratu zdjęcia z podróży.",
+                    "Bratu"
+                  ],
+                  "items": [
+                    "pl.rule.dative-masculine-u",
+                    "pl.verb.pokazywac",
+                    "pl.noun.zdjecie"
+                  ]
+                },
+                {
+                  "prompt": "Tomek pomógł ___ nosić meble. (nowy sąsiad)",
+                  "answers": [
+                    "nowemu sąsiadowi",
+                    "Tomek pomógł nowemu sąsiadowi nosić meble.",
+                    "Nowemu sąsiadowi"
+                  ],
+                  "items": [
+                    "pl.rule.dative-adjectives",
+                    "pl.rule.dative-masculine-owi",
+                    "pl.rule.verbs-with-dative",
+                    "pl.verb.pomoc",
+                    "pl.noun.meble"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The sentence in parentheses says nearly the same thing. In the first three sentences, write *podobać się* in the form that fits. The third sentence speaks of the past. In the last three sentences, write *trzeba*, with *nie* or *było* where the sentence needs it.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ten portret ___ Annie. (Anna lubi ten portret.)",
+                  "answers": [
+                    "podoba się",
+                    "Ten portret podoba się Annie.",
+                    "się podoba",
+                    "Ten portret się podoba Annie.",
+                    "Podoba się",
+                    "Się podoba"
+                  ],
+                  "items": [
+                    "pl.rule.podoba-mi-sie",
+                    "pl.verb.podobac-sie",
+                    "pl.rule.dative-feminine",
+                    "pl.noun.portret"
+                  ]
+                },
+                {
+                  "prompt": "Te kolczyki ___ Tomkowi. (Tomek lubi te kolczyki.)",
+                  "answers": [
+                    "podobają się",
+                    "Te kolczyki podobają się Tomkowi.",
+                    "się podobają",
+                    "Te kolczyki się podobają Tomkowi.",
+                    "Podobają się",
+                    "Się podobają"
+                  ],
+                  "items": [
+                    "pl.rule.podoba-mi-sie",
+                    "pl.verb.podobac-sie",
+                    "pl.rule.dative-masculine-owi",
+                    "pl.noun.kolczyk"
+                  ]
+                },
+                {
+                  "prompt": "Wystawa bardzo ___ Ewie. (Wczoraj Ewa widziała wystawę i mówi, że była wspaniała.)",
+                  "answers": [
+                    "podobała się",
+                    "Wystawa bardzo podobała się Ewie.",
+                    "się podobała",
+                    "Wystawa bardzo się podobała Ewie.",
+                    "spodobała się",
+                    "Wystawa bardzo spodobała się Ewie.",
+                    "się spodobała",
+                    "Wystawa bardzo się spodobała Ewie.",
+                    "Podobała się",
+                    "Się podobała",
+                    "Spodobała się",
+                    "Się spodobała"
+                  ],
+                  "items": [
+                    "pl.rule.podoba-mi-sie",
+                    "pl.verb.podobac-sie",
+                    "pl.noun.wystawa",
+                    "pl.word.wspanialy"
+                  ]
+                },
+                {
+                  "prompt": "W muzeum ___ kupić bilet. (W muzeum musimy kupić bilet.)",
+                  "answers": [
+                    "trzeba",
+                    "W muzeum trzeba kupić bilet.",
+                    "Trzeba"
+                  ],
+                  "items": [
+                    "pl.word.trzeba",
+                    "pl.rule.four-words-with-infinitive",
+                    "pl.noun.bilet"
+                  ]
+                },
+                {
+                  "prompt": "Wczoraj ___ długo czekać. (Wczoraj musieliśmy długo czekać.)",
+                  "answers": [
+                    "trzeba było",
+                    "Wczoraj trzeba było długo czekać.",
+                    "było trzeba",
+                    "Wczoraj było trzeba długo czekać.",
+                    "Trzeba było",
+                    "Było trzeba"
+                  ],
+                  "items": [
+                    "pl.word.trzeba",
+                    "pl.rule.trzeba-bylo-and-bedzie",
+                    "pl.verb.czekac"
+                  ]
+                },
+                {
+                  "prompt": "W niedzielę ___ wstawać wcześnie. (W niedzielę nie musimy wstawać wcześnie.)",
+                  "answers": [
+                    "nie trzeba",
+                    "W niedzielę nie trzeba wstawać wcześnie.",
+                    "Nie trzeba"
+                  ],
+                  "items": [
+                    "pl.word.trzeba",
+                    "pl.rule.nie-trzeba-no-need",
+                    "pl.verb.wstawac",
+                    "pl.word.wczesnie"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the word in parentheses in the form that the sentence needs.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Marta gratuluje bratu ___. (sukces)",
+                  "answers": [
+                    "sukcesu",
+                    "Marta gratuluje bratu sukcesu.",
+                    "Sukcesu"
+                  ],
+                  "items": [
+                    "pl.verb.gratulowac",
+                    "pl.noun.sukces",
+                    "pl.rule.gratulowac-genitive"
+                  ]
+                },
+                {
+                  "prompt": "Tomek dziękuje koleżance za ___. (kawa)",
+                  "answers": [
+                    "kawę",
+                    "Tomek dziękuje koleżance za kawę.",
+                    "Kawę"
+                  ],
+                  "items": [
+                    "pl.verb.dziekowac",
+                    "pl.rule.dziekowac-za"
+                  ]
+                },
+                {
+                  "prompt": "Dzięki ___ Tomek dobrze zna Gdańsk. (ona)",
+                  "answers": [
+                    "niej",
+                    "Dzięki niej Tomek dobrze zna Gdańsk.",
+                    "Niej"
+                  ],
+                  "items": [
+                    "pl.word.dzieki",
+                    "pl.rule.dzieki-and-przeciwko"
+                  ]
+                },
+                {
+                  "prompt": "Lekarz nie pozwala ___ palić. (tata)",
+                  "answers": [
+                    "tacie",
+                    "Lekarz nie pozwala tacie palić.",
+                    "Tacie"
+                  ],
+                  "items": [
+                    "pl.verb.pozwalac",
+                    "pl.rule.pozwalac-infinitive",
+                    "pl.rule.dative-feminine",
+                    "pl.verb.palic"
+                  ]
+                },
+                {
+                  "prompt": "___ nie wolno jeść cukru. (babcia)",
+                  "answers": [
+                    "Babci",
+                    "Babci nie wolno jeść cukru.",
+                    "babci"
+                  ],
+                  "items": [
+                    "pl.word.wolno",
+                    "pl.rule.wolno-with-dative",
+                    "pl.rule.nie-wolno-forbids",
+                    "pl.rule.dative-feminine"
+                  ]
+                },
+                {
+                  "prompt": "Babcia życzy wnukowi ___. (zdrowie)",
+                  "answers": [
+                    "zdrowia",
+                    "Babcia życzy wnukowi zdrowia.",
+                    "Zdrowia"
+                  ],
+                  "items": [
+                    "pl.verb.zyczyc",
+                    "pl.noun.zdrowie",
+                    "pl.rule.zyczyc-dative-genitive"
+                  ]
+                },
+                {
+                  "prompt": "Wszystkiego najlepszego z okazji ___! (imieniny)",
+                  "answers": [
+                    "imienin",
+                    "Wszystkiego najlepszego z okazji imienin!",
+                    "Imienin"
+                  ],
+                  "items": [
+                    "pl.chunk.wszystkiego-najlepszego",
+                    "pl.noun.okazja",
+                    "pl.noun.imieniny",
+                    "pl.rule.z-okazji"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci składają ___ życzenia. (nauczycielka)",
+                  "answers": [
+                    "nauczycielce",
+                    "Dzieci składają nauczycielce życzenia.",
+                    "Nauczycielce"
+                  ],
+                  "items": [
+                    "pl.verb.skladac",
+                    "pl.noun.zyczenia",
+                    "pl.rule.skladac-zyczenia",
+                    "pl.rule.dative-feminine"
+                  ]
+                },
+                {
+                  "prompt": "Życzymy wam dużo ___. (miłość)",
+                  "answers": [
+                    "miłości",
+                    "Życzymy wam dużo miłości.",
+                    "Miłości"
+                  ],
+                  "items": [
+                    "pl.noun.milosc",
+                    "pl.verb.zyczyc",
+                    "pl.rule.zyczyc-dative-genitive"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "I am cold, and I do not feel like going to the museum.",
+                  "answers": [
+                    "Jest mi zimno i nie chce mi się iść do muzeum.",
+                    "Jest mi zimno i nie chce mi się jechać do muzeum.",
+                    "Jest mi zimno i nie mam ochoty iść do muzeum.",
+                    "Jest mi zimno i nie mam ochoty jechać do muzeum.",
+                    "Zimno mi i nie chce mi się iść do muzeum.",
+                    "Zimno mi i nie chce mi się jechać do muzeum.",
+                    "Zimno mi i nie mam ochoty iść do muzeum.",
+                    "Zimno mi i nie mam ochoty jechać do muzeum."
+                  ],
+                  "items": [
+                    "pl.rule.jest-mi-zimno",
+                    "pl.rule.chce-mi-sie",
+                    "pl.rule.dative-pronouns-short",
+                    "pl.word.zimno"
+                  ]
+                },
+                {
+                  "prompt": "I bought my sister an amber necklace.",
+                  "answers": [
+                    "Kupiłem siostrze naszyjnik z bursztynu.",
+                    "Kupiłem naszyjnik z bursztynu siostrze.",
+                    "Siostrze kupiłem naszyjnik z bursztynu.",
+                    "Kupiłem siostrze bursztynowy naszyjnik.",
+                    "Kupiłem mojej siostrze naszyjnik z bursztynu.",
+                    "Kupiłem naszyjnik z bursztynu mojej siostrze.",
+                    "Mojej siostrze kupiłem naszyjnik z bursztynu.",
+                    "Kupiłem mojej siostrze bursztynowy naszyjnik.",
+                    "Kupiłem swojej siostrze naszyjnik z bursztynu.",
+                    "Kupiłem naszyjnik z bursztynu swojej siostrze.",
+                    "Swojej siostrze kupiłem naszyjnik z bursztynu.",
+                    "Kupiłem swojej siostrze bursztynowy naszyjnik.",
+                    "Kupiłam siostrze naszyjnik z bursztynu.",
+                    "Kupiłam naszyjnik z bursztynu siostrze.",
+                    "Siostrze kupiłam naszyjnik z bursztynu.",
+                    "Kupiłam siostrze bursztynowy naszyjnik.",
+                    "Kupiłam mojej siostrze naszyjnik z bursztynu.",
+                    "Kupiłam naszyjnik z bursztynu mojej siostrze.",
+                    "Mojej siostrze kupiłam naszyjnik z bursztynu.",
+                    "Kupiłam mojej siostrze bursztynowy naszyjnik.",
+                    "Kupiłam swojej siostrze naszyjnik z bursztynu.",
+                    "Kupiłam naszyjnik z bursztynu swojej siostrze.",
+                    "Swojej siostrze kupiłam naszyjnik z bursztynu.",
+                    "Kupiłam swojej siostrze bursztynowy naszyjnik."
+                  ],
+                  "items": [
+                    "pl.rule.dative-feminine",
+                    "pl.rule.giving-dative-accusative",
+                    "pl.rule.past-sex-of-speaker",
+                    "pl.noun.naszyjnik",
+                    "pl.noun.bursztyn"
+                  ]
+                },
+                {
+                  "prompt": "Yesterday I helped Grandpa, and he thanked me.",
+                  "answers": [
+                    "Wczoraj pomogłem dziadkowi, a on mi podziękował.",
+                    "Wczoraj pomogłem dziadkowi i on mi podziękował.",
+                    "Wczoraj pomogłem dziadkowi, a dziadek mi podziękował.",
+                    "Wczoraj pomogłem dziadkowi i podziękował mi.",
+                    "Wczoraj pomogłem dziadkowi, a on podziękował mi.",
+                    "Wczoraj pomogłem dziadkowi i dziadek mi podziękował.",
+                    "Pomogłem wczoraj dziadkowi, a on mi podziękował.",
+                    "Pomogłem wczoraj dziadkowi i on mi podziękował.",
+                    "Pomogłem wczoraj dziadkowi, a dziadek mi podziękował.",
+                    "Pomogłem wczoraj dziadkowi i podziękował mi.",
+                    "Pomogłem wczoraj dziadkowi, a on podziękował mi.",
+                    "Pomogłem wczoraj dziadkowi i dziadek mi podziękował.",
+                    "Wczoraj dziadkowi pomogłem, a on mi podziękował.",
+                    "Wczoraj dziadkowi pomogłem i on mi podziękował.",
+                    "Wczoraj dziadkowi pomogłem, a dziadek mi podziękował.",
+                    "Wczoraj dziadkowi pomogłem i podziękował mi.",
+                    "Wczoraj dziadkowi pomogłem, a on podziękował mi.",
+                    "Wczoraj dziadkowi pomogłem i dziadek mi podziękował.",
+                    "Wczoraj pomogłem mojemu dziadkowi, a on mi podziękował.",
+                    "Wczoraj pomogłem mojemu dziadkowi i on mi podziękował.",
+                    "Wczoraj pomogłem mojemu dziadkowi, a dziadek mi podziękował.",
+                    "Wczoraj pomogłem mojemu dziadkowi i podziękował mi.",
+                    "Wczoraj pomogłem mojemu dziadkowi, a on podziękował mi.",
+                    "Wczoraj pomogłem mojemu dziadkowi i dziadek mi podziękował.",
+                    "Pomogłem wczoraj mojemu dziadkowi, a on mi podziękował.",
+                    "Pomogłem wczoraj mojemu dziadkowi i on mi podziękował.",
+                    "Pomogłem wczoraj mojemu dziadkowi, a dziadek mi podziękował.",
+                    "Pomogłem wczoraj mojemu dziadkowi i podziękował mi.",
+                    "Pomogłem wczoraj mojemu dziadkowi, a on podziękował mi.",
+                    "Pomogłem wczoraj mojemu dziadkowi i dziadek mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłem, a on mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłem i on mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłem, a dziadek mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłem i podziękował mi.",
+                    "Wczoraj mojemu dziadkowi pomogłem, a on podziękował mi.",
+                    "Wczoraj mojemu dziadkowi pomogłem i dziadek mi podziękował.",
+                    "Wczoraj pomogłam dziadkowi, a on mi podziękował.",
+                    "Wczoraj pomogłam dziadkowi i on mi podziękował.",
+                    "Wczoraj pomogłam dziadkowi, a dziadek mi podziękował.",
+                    "Wczoraj pomogłam dziadkowi i podziękował mi.",
+                    "Wczoraj pomogłam dziadkowi, a on podziękował mi.",
+                    "Wczoraj pomogłam dziadkowi i dziadek mi podziękował.",
+                    "Pomogłam wczoraj dziadkowi, a on mi podziękował.",
+                    "Pomogłam wczoraj dziadkowi i on mi podziękował.",
+                    "Pomogłam wczoraj dziadkowi, a dziadek mi podziękował.",
+                    "Pomogłam wczoraj dziadkowi i podziękował mi.",
+                    "Pomogłam wczoraj dziadkowi, a on podziękował mi.",
+                    "Pomogłam wczoraj dziadkowi i dziadek mi podziękował.",
+                    "Wczoraj dziadkowi pomogłam, a on mi podziękował.",
+                    "Wczoraj dziadkowi pomogłam i on mi podziękował.",
+                    "Wczoraj dziadkowi pomogłam, a dziadek mi podziękował.",
+                    "Wczoraj dziadkowi pomogłam i podziękował mi.",
+                    "Wczoraj dziadkowi pomogłam, a on podziękował mi.",
+                    "Wczoraj dziadkowi pomogłam i dziadek mi podziękował.",
+                    "Wczoraj pomogłam mojemu dziadkowi, a on mi podziękował.",
+                    "Wczoraj pomogłam mojemu dziadkowi i on mi podziękował.",
+                    "Wczoraj pomogłam mojemu dziadkowi, a dziadek mi podziękował.",
+                    "Wczoraj pomogłam mojemu dziadkowi i podziękował mi.",
+                    "Wczoraj pomogłam mojemu dziadkowi, a on podziękował mi.",
+                    "Wczoraj pomogłam mojemu dziadkowi i dziadek mi podziękował.",
+                    "Pomogłam wczoraj mojemu dziadkowi, a on mi podziękował.",
+                    "Pomogłam wczoraj mojemu dziadkowi i on mi podziękował.",
+                    "Pomogłam wczoraj mojemu dziadkowi, a dziadek mi podziękował.",
+                    "Pomogłam wczoraj mojemu dziadkowi i podziękował mi.",
+                    "Pomogłam wczoraj mojemu dziadkowi, a on podziękował mi.",
+                    "Pomogłam wczoraj mojemu dziadkowi i dziadek mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłam, a on mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłam i on mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłam, a dziadek mi podziękował.",
+                    "Wczoraj mojemu dziadkowi pomogłam i podziękował mi.",
+                    "Wczoraj mojemu dziadkowi pomogłam, a on podziękował mi.",
+                    "Wczoraj mojemu dziadkowi pomogłam i dziadek mi podziękował."
+                  ],
+                  "items": [
+                    "pl.rule.verbs-with-dative",
+                    "pl.verb.pomoc",
+                    "pl.verb.dziekowac",
+                    "pl.rule.dative-masculine-owi",
+                    "pl.rule.dative-pronouns-short",
+                    "pl.rule.past-sex-of-speaker"
+                  ]
+                },
+                {
+                  "prompt": "You must not eat this mushroom, because it is poisonous.",
+                  "answers": [
+                    "Nie wolno jeść tego grzyba, bo jest trujący.",
+                    "Nie wolno jeść tego grzyba, bo on jest trujący.",
+                    "Nie wolno jeść tego grzyba, ponieważ jest trujący.",
+                    "Nie wolno jeść tego grzyba, ponieważ on jest trujący.",
+                    "Tego grzyba nie wolno jeść, bo jest trujący.",
+                    "Tego grzyba nie wolno jeść, bo on jest trujący.",
+                    "Tego grzyba nie wolno jeść, ponieważ jest trujący.",
+                    "Tego grzyba nie wolno jeść, ponieważ on jest trujący.",
+                    "Nie wolno ci jeść tego grzyba, bo jest trujący.",
+                    "Nie wolno ci jeść tego grzyba, bo on jest trujący.",
+                    "Nie wolno ci jeść tego grzyba, ponieważ jest trujący.",
+                    "Nie wolno ci jeść tego grzyba, ponieważ on jest trujący.",
+                    "Nie można jeść tego grzyba, bo jest trujący.",
+                    "Nie można jeść tego grzyba, bo on jest trujący.",
+                    "Nie można jeść tego grzyba, ponieważ jest trujący.",
+                    "Nie można jeść tego grzyba, ponieważ on jest trujący.",
+                    "Tego grzyba nie można jeść, bo jest trujący.",
+                    "Tego grzyba nie można jeść, bo on jest trujący.",
+                    "Tego grzyba nie można jeść, ponieważ jest trujący.",
+                    "Tego grzyba nie można jeść, ponieważ on jest trujący."
+                  ],
+                  "items": [
+                    "pl.word.wolno",
+                    "pl.rule.nie-wolno-forbids",
+                    "pl.noun.grzyb",
+                    "pl.word.trujacy"
+                  ]
+                },
+                {
+                  "prompt": "I wish you health and a lot of love. (Say it to a friend.)",
+                  "answers": [
+                    "Życzę ci zdrowia i dużo miłości.",
+                    "Życzę ci dużo miłości i zdrowia.",
+                    "Życzę Ci zdrowia i dużo miłości.",
+                    "Życzę Ci dużo miłości i zdrowia."
+                  ],
+                  "items": [
+                    "pl.verb.zyczyc",
+                    "pl.rule.zyczyc-dative-genitive",
+                    "pl.noun.zdrowie",
+                    "pl.noun.milosc"
+                  ]
+                },
+                {
+                  "prompt": "Tomorrow it will be necessary to get up early.",
+                  "answers": [
+                    "Jutro trzeba będzie wstać wcześnie.",
+                    "Jutro będzie trzeba wstać wcześnie.",
+                    "Jutro trzeba będzie wcześnie wstać.",
+                    "Jutro będzie trzeba wcześnie wstać.",
+                    "Trzeba będzie jutro wstać wcześnie.",
+                    "Trzeba będzie jutro wcześnie wstać.",
+                    "Trzeba będzie wstać jutro wcześnie.",
+                    "Będzie trzeba jutro wstać wcześnie.",
+                    "Będzie trzeba jutro wcześnie wstać."
+                  ],
+                  "items": [
+                    "pl.word.trzeba",
+                    "pl.rule.trzeba-bylo-and-bedzie",
+                    "pl.verb.wstawac",
+                    "pl.word.wczesnie"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Przykro mi, ale nie chce mi się dziś gotować.",
+                  "target": true,
+                  "answers": [
+                    "I am sorry, but I do not feel like cooking today.",
+                    "I am sorry, but I don't feel like cooking today.",
+                    "I am sorry, but today I do not feel like cooking.",
+                    "I am sorry, but today I don't feel like cooking.",
+                    "I am sorry, but I am not in the mood to cook today.",
+                    "I am sorry, but I'm not in the mood to cook today.",
+                    "I'm sorry, but I do not feel like cooking today.",
+                    "I'm sorry, but I don't feel like cooking today.",
+                    "I'm sorry, but today I do not feel like cooking.",
+                    "I'm sorry, but today I don't feel like cooking.",
+                    "I'm sorry, but I am not in the mood to cook today.",
+                    "I'm sorry, but I'm not in the mood to cook today.",
+                    "Sorry, but I do not feel like cooking today.",
+                    "Sorry, but I don't feel like cooking today.",
+                    "Sorry, but today I do not feel like cooking.",
+                    "Sorry, but today I don't feel like cooking.",
+                    "Sorry, but I am not in the mood to cook today.",
+                    "Sorry, but I'm not in the mood to cook today."
+                  ],
+                  "items": [
+                    "pl.word.przykro",
+                    "pl.rule.chce-mi-sie",
+                    "pl.rule.dative-pronouns-short",
+                    "pl.verb.gotowac"
+                  ]
+                },
+                {
+                  "prompt": "Tomek przywiózł swojej matce chrzestnej bukiet kwiatów.",
+                  "target": true,
+                  "answers": [
+                    "Tomek brought his godmother a bouquet of flowers.",
+                    "Tomek brought his godmother a bunch of flowers.",
+                    "Tomek brought a bouquet of flowers for his godmother.",
+                    "Tomek brought a bouquet of flowers to his godmother.",
+                    "Tomek brought a bunch of flowers for his godmother.",
+                    "Tomek brought a bunch of flowers to his godmother.",
+                    "Tomek brought back his godmother a bouquet of flowers.",
+                    "Tomek brought back his godmother a bunch of flowers.",
+                    "Tomek brought back a bouquet of flowers for his godmother.",
+                    "Tomek brought back a bouquet of flowers to his godmother.",
+                    "Tomek brought back a bunch of flowers for his godmother.",
+                    "Tomek brought back a bunch of flowers to his godmother."
+                  ],
+                  "items": [
+                    "pl.verb.przywozic",
+                    "pl.chunk.matka-chrzestna",
+                    "pl.rule.dative-adjectives",
+                    "pl.noun.bukiet",
+                    "pl.noun.kwiat"
+                  ]
+                },
+                {
+                  "prompt": "Sąsiadka podziękowała mi za pomoc i poradziła mi iść do lekarza.",
+                  "target": true,
+                  "answers": [
+                    "My neighbor thanked me for my help and advised me to go to the doctor.",
+                    "My neighbor thanked me for my help and advised me to go to a doctor.",
+                    "My neighbor thanked me for my help and advised me to see a doctor.",
+                    "My neighbor thanked me for my help and advised me to see the doctor.",
+                    "My neighbor thanked me for my help and advised me to go to the doctor's.",
+                    "My neighbor thanked me for the help and advised me to go to the doctor.",
+                    "My neighbor thanked me for the help and advised me to go to a doctor.",
+                    "My neighbor thanked me for the help and advised me to see a doctor.",
+                    "My neighbor thanked me for the help and advised me to see the doctor.",
+                    "My neighbor thanked me for the help and advised me to go to the doctor's.",
+                    "My neighbor thanked me for helping and advised me to go to the doctor.",
+                    "My neighbor thanked me for helping and advised me to go to a doctor.",
+                    "My neighbor thanked me for helping and advised me to see a doctor.",
+                    "My neighbor thanked me for helping and advised me to see the doctor.",
+                    "My neighbor thanked me for helping and advised me to go to the doctor's.",
+                    "My neighbor thanked me for helping her and advised me to go to the doctor.",
+                    "My neighbor thanked me for helping her and advised me to go to a doctor.",
+                    "My neighbor thanked me for helping her and advised me to see a doctor.",
+                    "My neighbor thanked me for helping her and advised me to see the doctor.",
+                    "My neighbor thanked me for helping her and advised me to go to the doctor's.",
+                    "The neighbor thanked me for my help and advised me to go to the doctor.",
+                    "The neighbor thanked me for my help and advised me to go to a doctor.",
+                    "The neighbor thanked me for my help and advised me to see a doctor.",
+                    "The neighbor thanked me for my help and advised me to see the doctor.",
+                    "The neighbor thanked me for my help and advised me to go to the doctor's.",
+                    "The neighbor thanked me for the help and advised me to go to the doctor.",
+                    "The neighbor thanked me for the help and advised me to go to a doctor.",
+                    "The neighbor thanked me for the help and advised me to see a doctor.",
+                    "The neighbor thanked me for the help and advised me to see the doctor.",
+                    "The neighbor thanked me for the help and advised me to go to the doctor's.",
+                    "The neighbor thanked me for helping and advised me to go to the doctor.",
+                    "The neighbor thanked me for helping and advised me to go to a doctor.",
+                    "The neighbor thanked me for helping and advised me to see a doctor.",
+                    "The neighbor thanked me for helping and advised me to see the doctor.",
+                    "The neighbor thanked me for helping and advised me to go to the doctor's.",
+                    "The neighbor thanked me for helping her and advised me to go to the doctor.",
+                    "The neighbor thanked me for helping her and advised me to go to a doctor.",
+                    "The neighbor thanked me for helping her and advised me to see a doctor.",
+                    "The neighbor thanked me for helping her and advised me to see the doctor.",
+                    "The neighbor thanked me for helping her and advised me to go to the doctor's.",
+                    "A neighbor thanked me for my help and advised me to go to the doctor.",
+                    "A neighbor thanked me for my help and advised me to go to a doctor.",
+                    "A neighbor thanked me for my help and advised me to see a doctor.",
+                    "A neighbor thanked me for my help and advised me to see the doctor.",
+                    "A neighbor thanked me for my help and advised me to go to the doctor's.",
+                    "A neighbor thanked me for the help and advised me to go to the doctor.",
+                    "A neighbor thanked me for the help and advised me to go to a doctor.",
+                    "A neighbor thanked me for the help and advised me to see a doctor.",
+                    "A neighbor thanked me for the help and advised me to see the doctor.",
+                    "A neighbor thanked me for the help and advised me to go to the doctor's.",
+                    "A neighbor thanked me for helping and advised me to go to the doctor.",
+                    "A neighbor thanked me for helping and advised me to go to a doctor.",
+                    "A neighbor thanked me for helping and advised me to see a doctor.",
+                    "A neighbor thanked me for helping and advised me to see the doctor.",
+                    "A neighbor thanked me for helping and advised me to go to the doctor's.",
+                    "A neighbor thanked me for helping her and advised me to go to the doctor.",
+                    "A neighbor thanked me for helping her and advised me to go to a doctor.",
+                    "A neighbor thanked me for helping her and advised me to see a doctor.",
+                    "A neighbor thanked me for helping her and advised me to see the doctor.",
+                    "A neighbor thanked me for helping her and advised me to go to the doctor's."
+                  ],
+                  "items": [
+                    "pl.verb.dziekowac",
+                    "pl.rule.dziekowac-za",
+                    "pl.noun.pomoc",
+                    "pl.verb.radzic",
+                    "pl.rule.pozwalac-infinitive",
+                    "pl.noun.sasiadka"
+                  ]
+                },
+                {
+                  "prompt": "Wczoraj nie trzeba było stać w kolejce, ale nie wolno było robić zdjęć.",
+                  "target": true,
+                  "answers": [
+                    "Yesterday there was no need to stand in line, but it was not allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but it was not allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but it was not allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but it wasn't allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but it wasn't allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but it wasn't allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but it was forbidden to take pictures.",
+                    "Yesterday there was no need to stand in line, but it was forbidden to take photos.",
+                    "Yesterday there was no need to stand in line, but it was forbidden to take photographs.",
+                    "Yesterday there was no need to stand in line, but one was not allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but one was not allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but one was not allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but it was not allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but it was not allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but it was not allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but it wasn't allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but it wasn't allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but it wasn't allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but it was forbidden to take pictures.",
+                    "Yesterday there was no need to wait in line, but it was forbidden to take photos.",
+                    "Yesterday there was no need to wait in line, but it was forbidden to take photographs.",
+                    "Yesterday there was no need to wait in line, but one was not allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but one was not allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but one was not allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but it was not allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but it was not allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but it was not allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but it wasn't allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but it wasn't allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but it wasn't allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but it was forbidden to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but it was forbidden to take photos.",
+                    "Yesterday it was not necessary to stand in line, but it was forbidden to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but one was not allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but one was not allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but one was not allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but it was not allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but it was not allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but it was not allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but it wasn't allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but it wasn't allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but it wasn't allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but it was forbidden to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but it was forbidden to take photos.",
+                    "Yesterday it was not necessary to wait in line, but it was forbidden to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but one was not allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but one was not allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but one was not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but it was not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but it was not allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but it was not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but it wasn't allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but it wasn't allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but it wasn't allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but it was forbidden to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but it was forbidden to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but it was forbidden to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but one was not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but one was not allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but one was not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but it was not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but it was not allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but it was not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but it wasn't allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but it wasn't allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but it wasn't allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but it was forbidden to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but it was forbidden to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but it was forbidden to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but one was not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but one was not allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but one was not allowed to take photographs.",
+                    "Yesterday one did not have to stand in line, but it was not allowed to take pictures.",
+                    "Yesterday one did not have to stand in line, but it was not allowed to take photos.",
+                    "Yesterday one did not have to stand in line, but it was not allowed to take photographs.",
+                    "Yesterday one did not have to stand in line, but it wasn't allowed to take pictures.",
+                    "Yesterday one did not have to stand in line, but it wasn't allowed to take photos.",
+                    "Yesterday one did not have to stand in line, but it wasn't allowed to take photographs.",
+                    "Yesterday one did not have to stand in line, but it was forbidden to take pictures.",
+                    "Yesterday one did not have to stand in line, but it was forbidden to take photos.",
+                    "Yesterday one did not have to stand in line, but it was forbidden to take photographs.",
+                    "Yesterday one did not have to stand in line, but one was not allowed to take pictures.",
+                    "Yesterday one did not have to stand in line, but one was not allowed to take photos.",
+                    "Yesterday one did not have to stand in line, but one was not allowed to take photographs.",
+                    "Yesterday one did not have to wait in line, but it was not allowed to take pictures.",
+                    "Yesterday one did not have to wait in line, but it was not allowed to take photos.",
+                    "Yesterday one did not have to wait in line, but it was not allowed to take photographs.",
+                    "Yesterday one did not have to wait in line, but it wasn't allowed to take pictures.",
+                    "Yesterday one did not have to wait in line, but it wasn't allowed to take photos.",
+                    "Yesterday one did not have to wait in line, but it wasn't allowed to take photographs.",
+                    "Yesterday one did not have to wait in line, but it was forbidden to take pictures.",
+                    "Yesterday one did not have to wait in line, but it was forbidden to take photos.",
+                    "Yesterday one did not have to wait in line, but it was forbidden to take photographs.",
+                    "Yesterday one did not have to wait in line, but one was not allowed to take pictures.",
+                    "Yesterday one did not have to wait in line, but one was not allowed to take photos.",
+                    "Yesterday one did not have to wait in line, but one was not allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but we were not allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but we were not allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but we were not allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but we weren't allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but we weren't allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but we weren't allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but we could not take pictures.",
+                    "Yesterday there was no need to stand in line, but we could not take photos.",
+                    "Yesterday there was no need to stand in line, but we could not take photographs.",
+                    "Yesterday there was no need to wait in line, but we were not allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but we were not allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but we were not allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but we weren't allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but we weren't allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but we weren't allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but we could not take pictures.",
+                    "Yesterday there was no need to wait in line, but we could not take photos.",
+                    "Yesterday there was no need to wait in line, but we could not take photographs.",
+                    "Yesterday it was not necessary to stand in line, but we were not allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but we were not allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but we were not allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but we weren't allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but we weren't allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but we weren't allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but we could not take pictures.",
+                    "Yesterday it was not necessary to stand in line, but we could not take photos.",
+                    "Yesterday it was not necessary to stand in line, but we could not take photographs.",
+                    "Yesterday it was not necessary to wait in line, but we were not allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but we were not allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but we were not allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but we weren't allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but we weren't allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but we weren't allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but we could not take pictures.",
+                    "Yesterday it was not necessary to wait in line, but we could not take photos.",
+                    "Yesterday it was not necessary to wait in line, but we could not take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but we were not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but we were not allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but we were not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but we weren't allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but we weren't allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but we weren't allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but we could not take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but we could not take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but we could not take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but we were not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but we were not allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but we were not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but we weren't allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but we weren't allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but we weren't allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but we could not take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but we could not take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but we could not take photographs.",
+                    "Yesterday we did not have to stand in line, but we were not allowed to take pictures.",
+                    "Yesterday we did not have to stand in line, but we were not allowed to take photos.",
+                    "Yesterday we did not have to stand in line, but we were not allowed to take photographs.",
+                    "Yesterday we did not have to stand in line, but we weren't allowed to take pictures.",
+                    "Yesterday we did not have to stand in line, but we weren't allowed to take photos.",
+                    "Yesterday we did not have to stand in line, but we weren't allowed to take photographs.",
+                    "Yesterday we did not have to stand in line, but we could not take pictures.",
+                    "Yesterday we did not have to stand in line, but we could not take photos.",
+                    "Yesterday we did not have to stand in line, but we could not take photographs.",
+                    "Yesterday we did not have to wait in line, but we were not allowed to take pictures.",
+                    "Yesterday we did not have to wait in line, but we were not allowed to take photos.",
+                    "Yesterday we did not have to wait in line, but we were not allowed to take photographs.",
+                    "Yesterday we did not have to wait in line, but we weren't allowed to take pictures.",
+                    "Yesterday we did not have to wait in line, but we weren't allowed to take photos.",
+                    "Yesterday we did not have to wait in line, but we weren't allowed to take photographs.",
+                    "Yesterday we did not have to wait in line, but we could not take pictures.",
+                    "Yesterday we did not have to wait in line, but we could not take photos.",
+                    "Yesterday we did not have to wait in line, but we could not take photographs.",
+                    "Yesterday we didn't have to stand in line, but we were not allowed to take pictures.",
+                    "Yesterday we didn't have to stand in line, but we were not allowed to take photos.",
+                    "Yesterday we didn't have to stand in line, but we were not allowed to take photographs.",
+                    "Yesterday we didn't have to stand in line, but we weren't allowed to take pictures.",
+                    "Yesterday we didn't have to stand in line, but we weren't allowed to take photos.",
+                    "Yesterday we didn't have to stand in line, but we weren't allowed to take photographs.",
+                    "Yesterday we didn't have to stand in line, but we could not take pictures.",
+                    "Yesterday we didn't have to stand in line, but we could not take photos.",
+                    "Yesterday we didn't have to stand in line, but we could not take photographs.",
+                    "Yesterday we didn't have to wait in line, but we were not allowed to take pictures.",
+                    "Yesterday we didn't have to wait in line, but we were not allowed to take photos.",
+                    "Yesterday we didn't have to wait in line, but we were not allowed to take photographs.",
+                    "Yesterday we didn't have to wait in line, but we weren't allowed to take pictures.",
+                    "Yesterday we didn't have to wait in line, but we weren't allowed to take photos.",
+                    "Yesterday we didn't have to wait in line, but we weren't allowed to take photographs.",
+                    "Yesterday we didn't have to wait in line, but we could not take pictures.",
+                    "Yesterday we didn't have to wait in line, but we could not take photos.",
+                    "Yesterday we didn't have to wait in line, but we could not take photographs.",
+                    "Yesterday there was no need to stand in line, but you were not allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but you were not allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but you were not allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but you weren't allowed to take pictures.",
+                    "Yesterday there was no need to stand in line, but you weren't allowed to take photos.",
+                    "Yesterday there was no need to stand in line, but you weren't allowed to take photographs.",
+                    "Yesterday there was no need to stand in line, but you could not take pictures.",
+                    "Yesterday there was no need to stand in line, but you could not take photos.",
+                    "Yesterday there was no need to stand in line, but you could not take photographs.",
+                    "Yesterday there was no need to wait in line, but you were not allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but you were not allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but you were not allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but you weren't allowed to take pictures.",
+                    "Yesterday there was no need to wait in line, but you weren't allowed to take photos.",
+                    "Yesterday there was no need to wait in line, but you weren't allowed to take photographs.",
+                    "Yesterday there was no need to wait in line, but you could not take pictures.",
+                    "Yesterday there was no need to wait in line, but you could not take photos.",
+                    "Yesterday there was no need to wait in line, but you could not take photographs.",
+                    "Yesterday it was not necessary to stand in line, but you were not allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but you were not allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but you were not allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but you weren't allowed to take pictures.",
+                    "Yesterday it was not necessary to stand in line, but you weren't allowed to take photos.",
+                    "Yesterday it was not necessary to stand in line, but you weren't allowed to take photographs.",
+                    "Yesterday it was not necessary to stand in line, but you could not take pictures.",
+                    "Yesterday it was not necessary to stand in line, but you could not take photos.",
+                    "Yesterday it was not necessary to stand in line, but you could not take photographs.",
+                    "Yesterday it was not necessary to wait in line, but you were not allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but you were not allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but you were not allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but you weren't allowed to take pictures.",
+                    "Yesterday it was not necessary to wait in line, but you weren't allowed to take photos.",
+                    "Yesterday it was not necessary to wait in line, but you weren't allowed to take photographs.",
+                    "Yesterday it was not necessary to wait in line, but you could not take pictures.",
+                    "Yesterday it was not necessary to wait in line, but you could not take photos.",
+                    "Yesterday it was not necessary to wait in line, but you could not take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but you were not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but you were not allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but you were not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but you weren't allowed to take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but you weren't allowed to take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but you weren't allowed to take photographs.",
+                    "Yesterday it wasn't necessary to stand in line, but you could not take pictures.",
+                    "Yesterday it wasn't necessary to stand in line, but you could not take photos.",
+                    "Yesterday it wasn't necessary to stand in line, but you could not take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but you were not allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but you were not allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but you were not allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but you weren't allowed to take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but you weren't allowed to take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but you weren't allowed to take photographs.",
+                    "Yesterday it wasn't necessary to wait in line, but you could not take pictures.",
+                    "Yesterday it wasn't necessary to wait in line, but you could not take photos.",
+                    "Yesterday it wasn't necessary to wait in line, but you could not take photographs.",
+                    "Yesterday you did not have to stand in line, but you were not allowed to take pictures.",
+                    "Yesterday you did not have to stand in line, but you were not allowed to take photos.",
+                    "Yesterday you did not have to stand in line, but you were not allowed to take photographs.",
+                    "Yesterday you did not have to stand in line, but you weren't allowed to take pictures.",
+                    "Yesterday you did not have to stand in line, but you weren't allowed to take photos.",
+                    "Yesterday you did not have to stand in line, but you weren't allowed to take photographs.",
+                    "Yesterday you did not have to stand in line, but you could not take pictures.",
+                    "Yesterday you did not have to stand in line, but you could not take photos.",
+                    "Yesterday you did not have to stand in line, but you could not take photographs.",
+                    "Yesterday you did not have to wait in line, but you were not allowed to take pictures.",
+                    "Yesterday you did not have to wait in line, but you were not allowed to take photos.",
+                    "Yesterday you did not have to wait in line, but you were not allowed to take photographs.",
+                    "Yesterday you did not have to wait in line, but you weren't allowed to take pictures.",
+                    "Yesterday you did not have to wait in line, but you weren't allowed to take photos.",
+                    "Yesterday you did not have to wait in line, but you weren't allowed to take photographs.",
+                    "Yesterday you did not have to wait in line, but you could not take pictures.",
+                    "Yesterday you did not have to wait in line, but you could not take photos.",
+                    "Yesterday you did not have to wait in line, but you could not take photographs.",
+                    "Yesterday you didn't have to stand in line, but you were not allowed to take pictures.",
+                    "Yesterday you didn't have to stand in line, but you were not allowed to take photos.",
+                    "Yesterday you didn't have to stand in line, but you were not allowed to take photographs.",
+                    "Yesterday you didn't have to stand in line, but you weren't allowed to take pictures.",
+                    "Yesterday you didn't have to stand in line, but you weren't allowed to take photos.",
+                    "Yesterday you didn't have to stand in line, but you weren't allowed to take photographs.",
+                    "Yesterday you didn't have to stand in line, but you could not take pictures.",
+                    "Yesterday you didn't have to stand in line, but you could not take photos.",
+                    "Yesterday you didn't have to stand in line, but you could not take photographs.",
+                    "Yesterday you didn't have to wait in line, but you were not allowed to take pictures.",
+                    "Yesterday you didn't have to wait in line, but you were not allowed to take photos.",
+                    "Yesterday you didn't have to wait in line, but you were not allowed to take photographs.",
+                    "Yesterday you didn't have to wait in line, but you weren't allowed to take pictures.",
+                    "Yesterday you didn't have to wait in line, but you weren't allowed to take photos.",
+                    "Yesterday you didn't have to wait in line, but you weren't allowed to take photographs.",
+                    "Yesterday you didn't have to wait in line, but you could not take pictures.",
+                    "Yesterday you didn't have to wait in line, but you could not take photos.",
+                    "Yesterday you didn't have to wait in line, but you could not take photographs."
+                  ],
+                  "items": [
+                    "pl.word.trzeba",
+                    "pl.word.wolno",
+                    "pl.rule.nie-trzeba-no-need",
+                    "pl.rule.nie-wolno-forbids",
+                    "pl.rule.trzeba-bylo-and-bedzie",
+                    "pl.noun.kolejka"
+                  ]
+                },
+                {
+                  "prompt": "Z okazji Wielkanocy życzymy wam zdrowia i spokoju.",
+                  "target": true,
+                  "answers": [
+                    "For Easter, we wish you health and peace.",
+                    "For Easter, we wish you health and peace and quiet.",
+                    "For Easter, we wish you health and calm.",
+                    "For Easter, we wish you good health and peace.",
+                    "For Easter, we wish you good health and peace and quiet.",
+                    "For Easter, we wish you good health and calm.",
+                    "On the occasion of Easter, we wish you health and peace.",
+                    "On the occasion of Easter, we wish you health and peace and quiet.",
+                    "On the occasion of Easter, we wish you health and calm.",
+                    "On the occasion of Easter, we wish you good health and peace.",
+                    "On the occasion of Easter, we wish you good health and peace and quiet.",
+                    "On the occasion of Easter, we wish you good health and calm.",
+                    "At Easter, we wish you health and peace.",
+                    "At Easter, we wish you health and peace and quiet.",
+                    "At Easter, we wish you health and calm.",
+                    "At Easter, we wish you good health and peace.",
+                    "At Easter, we wish you good health and peace and quiet.",
+                    "At Easter, we wish you good health and calm.",
+                    "This Easter, we wish you health and peace.",
+                    "This Easter, we wish you health and peace and quiet.",
+                    "This Easter, we wish you health and calm.",
+                    "This Easter, we wish you good health and peace.",
+                    "This Easter, we wish you good health and peace and quiet.",
+                    "This Easter, we wish you good health and calm.",
+                    "We wish you health and peace for Easter.",
+                    "We wish you health and peace at Easter.",
+                    "We wish you health and peace this Easter.",
+                    "We wish you health and peace on the occasion of Easter.",
+                    "We wish you health and peace and quiet for Easter.",
+                    "We wish you health and peace and quiet at Easter.",
+                    "We wish you health and peace and quiet this Easter.",
+                    "We wish you health and peace and quiet on the occasion of Easter.",
+                    "We wish you health and calm for Easter.",
+                    "We wish you health and calm at Easter.",
+                    "We wish you health and calm this Easter.",
+                    "We wish you health and calm on the occasion of Easter.",
+                    "We wish you good health and peace for Easter.",
+                    "We wish you good health and peace at Easter.",
+                    "We wish you good health and peace this Easter.",
+                    "We wish you good health and peace on the occasion of Easter.",
+                    "We wish you good health and peace and quiet for Easter.",
+                    "We wish you good health and peace and quiet at Easter.",
+                    "We wish you good health and peace and quiet this Easter.",
+                    "We wish you good health and peace and quiet on the occasion of Easter.",
+                    "We wish you good health and calm for Easter.",
+                    "We wish you good health and calm at Easter.",
+                    "We wish you good health and calm this Easter.",
+                    "We wish you good health and calm on the occasion of Easter."
+                  ],
+                  "items": [
+                    "pl.noun.okazja",
+                    "pl.rule.z-okazji",
+                    "pl.noun.wielkanoc",
+                    "pl.verb.zyczyc",
+                    "pl.rule.zyczyc-dative-genitive",
+                    "pl.noun.spokoj"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Ten portret bardzo mi się podoba.",
+                "Jest nam zimno i chce nam się spać.",
+                "Kupiłam babci pierścionek ze srebra.",
+                "Dziękuję ci za pomoc i za dobrą radę.",
+                "W tym lesie nie wolno zbierać grzybów.",
+                "Życzymy ci zdrowia, szczęścia i miłości."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write a card of wishes in Polish, of eight sentences, to a relative on a name day, on a birthday, or at a holiday. Begin with an opening you have learned, such as *Kochana Babciu*, *Kochany Dziadku*, *Kochana Mamo*, *Kochany Tato*, *Droga Ciociu*, or *Drogi Wujku*. Name the occasion with *z okazji*, as in *z okazji imienin*, *z okazji urodzin*, or *z okazji Wielkanocy*. Wish two or three things with *życzę*, such as *zdrowia*, *szczęścia*, *miłości*, or *spokoju*. Thank your relative for one thing with *dziękuję* and *za*. Say what you bought or sent, and put the person who gets it in the dative. Say what you like with *podoba mi się* or *smakuje mi*. Say one thing that one has to do or that is worth doing on that day, with *trzeba* or *warto*. End with a wish that begins with *niech*, and with your name. Where a form shows whether you are a woman or a man, such as *kupiłam* or *kupiłem*, write the form that fits you.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.zyczyc-dative-genitive",
+                    "pl.rule.z-okazji",
+                    "pl.rule.niech-for-a-wish",
+                    "pl.rule.card-opening",
+                    "pl.rule.dziekowac-za",
+                    "pl.rule.giving-dative-accusative",
+                    "pl.rule.podoba-mi-sie",
+                    "pl.rule.four-words-with-infinitive"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
