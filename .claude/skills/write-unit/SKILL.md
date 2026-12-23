@@ -15,12 +15,12 @@ Pass both explicitly every time an agent is started, with the `model` and `effor
 | --- | --- | --- |
 | Outline of a unit | `fable` | the session's own |
 | Author of a lesson | `opus` | `high` |
-| Proofreader of a lesson | `opus` | `high` |
+| Proofreader of a lesson | `fable` | the session's own |
 | Writer of a review test | `opus` | `high` |
 | Learner walk-through | `sonnet` | `medium` |
 | Search for pictures in line | `sonnet` | `medium` |
 
-`opus` is the best Opus the session offers. An agent that a usage limit stopped is resumed with a message, and keeps the model it began with.
+`opus` is the best Opus the session offers. The proofreader stays on `fable` because it is the last check on the language itself, and it is the cheapest agent of a unit. An agent that a usage limit stopped is resumed with a message, and keeps the model it began with.
 
 ## Order of work
 
