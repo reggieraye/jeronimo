@@ -1,0 +1,596 @@
+{
+  "id": "unit-a1-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: nouns, verbs, and adjectives",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *ten*, *ta*, or *to*. Before *jest* and a noun, the word is *To* for every gender.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___ balkon",
+                  "answers": [
+                    "ten",
+                    "Ten",
+                    "ten balkon",
+                    "Ten balkon"
+                  ],
+                  "items": [
+                    "pl.rule.gender-by-ending",
+                    "pl.rule.ten-ta-to",
+                    "pl.noun.balkon"
+                  ]
+                },
+                {
+                  "prompt": "___ sypialnia",
+                  "answers": [
+                    "ta",
+                    "Ta",
+                    "ta sypialnia",
+                    "Ta sypialnia"
+                  ],
+                  "items": [
+                    "pl.rule.gender-by-ending",
+                    "pl.rule.ten-ta-to",
+                    "pl.noun.sypialnia"
+                  ]
+                },
+                {
+                  "prompt": "___ lustro",
+                  "answers": [
+                    "to",
+                    "To",
+                    "to lustro",
+                    "To lustro"
+                  ],
+                  "items": [
+                    "pl.rule.gender-by-ending",
+                    "pl.rule.ten-ta-to",
+                    "pl.noun.lustro"
+                  ]
+                },
+                {
+                  "prompt": "___ rzecz",
+                  "answers": [
+                    "ta",
+                    "Ta",
+                    "ta rzecz",
+                    "Ta rzecz"
+                  ],
+                  "items": [
+                    "pl.rule.feminine-in-consonant",
+                    "pl.noun.rzecz"
+                  ]
+                },
+                {
+                  "prompt": "___ mężczyzna",
+                  "answers": [
+                    "ten",
+                    "Ten",
+                    "ten mężczyzna",
+                    "Ten mężczyzna"
+                  ],
+                  "items": [
+                    "pl.rule.masculine-in-a",
+                    "pl.noun.mezczyzna"
+                  ]
+                },
+                {
+                  "prompt": "___ jest obraz.",
+                  "answers": [
+                    "To",
+                    "to",
+                    "To jest obraz."
+                  ],
+                  "items": [
+                    "pl.rule.to-jest-and-ta",
+                    "pl.chunk.to-jest",
+                    "pl.noun.obraz"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the form of *być* that fits.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ja nie ___ z Warszawy.",
+                  "answers": [
+                    "jestem",
+                    "Ja nie jestem z Warszawy.",
+                    "Jestem"
+                  ],
+                  "items": [
+                    "pl.rule.byc-singular",
+                    "pl.rule.nie-before-the-verb",
+                    "pl.verb.byc"
+                  ]
+                },
+                {
+                  "prompt": "Czy ty ___ z Krakowa?",
+                  "answers": [
+                    "jesteś",
+                    "Czy ty jesteś z Krakowa?",
+                    "Jesteś"
+                  ],
+                  "items": [
+                    "pl.rule.byc-singular",
+                    "pl.verb.byc"
+                  ]
+                },
+                {
+                  "prompt": "Moja koleżanka ___ teraz w domu.",
+                  "answers": [
+                    "jest",
+                    "Moja koleżanka jest teraz w domu.",
+                    "Jest"
+                  ],
+                  "items": [
+                    "pl.rule.byc-singular",
+                    "pl.noun.kolezanka",
+                    "pl.chunk.w-domu"
+                  ]
+                },
+                {
+                  "prompt": "Skąd wy ___?",
+                  "answers": [
+                    "jesteście",
+                    "Skąd wy jesteście?",
+                    "Jesteście"
+                  ],
+                  "items": [
+                    "pl.rule.byc-plural",
+                    "pl.word.skad",
+                    "pl.word.wy"
+                  ]
+                },
+                {
+                  "prompt": "Anna i Ewa ___ tu.",
+                  "answers": [
+                    "są",
+                    "Anna i Ewa są tu.",
+                    "Są"
+                  ],
+                  "items": [
+                    "pl.rule.byc-plural",
+                    "pl.verb.byc"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the present tense, in the form that fits the sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Babcia ___ w Krakowie. (mieszkać)",
+                  "answers": [
+                    "mieszka",
+                    "Babcia mieszka w Krakowie.",
+                    "Mieszka"
+                  ],
+                  "items": [
+                    "pl.rule.present-am",
+                    "pl.verb.mieszkac",
+                    "pl.chunk.w-krakowie"
+                  ]
+                },
+                {
+                  "prompt": "Czy wy ___ czas? (mieć)",
+                  "answers": [
+                    "macie",
+                    "Czy wy macie czas?",
+                    "Macie"
+                  ],
+                  "items": [
+                    "pl.rule.present-of-miec",
+                    "pl.verb.miec",
+                    "pl.noun.czas"
+                  ]
+                },
+                {
+                  "prompt": "Marek i Anna ___ film. (oglądać)",
+                  "answers": [
+                    "oglądają",
+                    "Marek i Anna oglądają film.",
+                    "Oglądają"
+                  ],
+                  "items": [
+                    "pl.rule.present-they",
+                    "pl.verb.ogladac",
+                    "pl.noun.film"
+                  ]
+                },
+                {
+                  "prompt": "Ja ___ e-mail po polsku. (pisać)",
+                  "answers": [
+                    "piszę",
+                    "Ja piszę e-mail po polsku.",
+                    "Piszę"
+                  ],
+                  "items": [
+                    "pl.rule.present-e-esz",
+                    "pl.verb.pisac",
+                    "pl.noun.e-mail"
+                  ]
+                },
+                {
+                  "prompt": "Mój brat ___ w biurze. (pracować)",
+                  "answers": [
+                    "pracuje",
+                    "Mój brat pracuje w biurze.",
+                    "Pracuje"
+                  ],
+                  "items": [
+                    "pl.rule.present-owac",
+                    "pl.verb.pracowac",
+                    "pl.noun.biuro"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci ___ tańczyć. (lubić)",
+                  "answers": [
+                    "lubią",
+                    "Dzieci lubią tańczyć.",
+                    "Lubią"
+                  ],
+                  "items": [
+                    "pl.rule.present-e-isz",
+                    "pl.rule.lubic-infinitive",
+                    "pl.verb.lubic"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the word in parentheses in the form that fits the noun.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "To jest ___ mieszkanie. (nowy)",
+                  "answers": [
+                    "nowe",
+                    "To jest nowe mieszkanie.",
+                    "Nowe"
+                  ],
+                  "items": [
+                    "pl.rule.adjective-three-forms",
+                    "pl.word.nowy",
+                    "pl.noun.mieszkanie"
+                  ]
+                },
+                {
+                  "prompt": "Ta ulica jest ___. (długi)",
+                  "answers": [
+                    "długa",
+                    "Ta ulica jest długa.",
+                    "Długa"
+                  ],
+                  "items": [
+                    "pl.rule.adjective-after-k-and-g",
+                    "pl.rule.adjective-after-jest",
+                    "pl.word.dlugi"
+                  ]
+                },
+                {
+                  "prompt": "To łóżko jest ___. (niski)",
+                  "answers": [
+                    "niskie",
+                    "To łóżko jest niskie.",
+                    "Niskie"
+                  ],
+                  "items": [
+                    "pl.rule.adjective-after-k-and-g",
+                    "pl.word.niski",
+                    "pl.noun.lozko"
+                  ]
+                },
+                {
+                  "prompt": "___ jest twoja kuchnia? (jaki)",
+                  "answers": [
+                    "Jaka",
+                    "Jaka jest twoja kuchnia?",
+                    "jaka"
+                  ],
+                  "items": [
+                    "pl.rule.jaki-asks-what-like",
+                    "pl.word.jaki",
+                    "pl.noun.kuchnia"
+                  ]
+                },
+                {
+                  "prompt": "Gdzie jest ___ lustro? (mój)",
+                  "answers": [
+                    "moje",
+                    "Gdzie jest moje lustro?",
+                    "Moje"
+                  ],
+                  "items": [
+                    "pl.rule.moj-and-twoj",
+                    "pl.rule.gdzie-asks-where",
+                    "pl.noun.lustro"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into Polish.",
+              "prompts": [
+                {
+                  "prompt": "What is this? This is a mirror.",
+                  "answers": [
+                    "Co to jest? To jest lustro.",
+                    "Co to jest? To lustro.",
+                    "Co to? To jest lustro.",
+                    "Co to? To lustro."
+                  ],
+                  "items": [
+                    "pl.chunk.co-to-jest",
+                    "pl.chunk.to-jest",
+                    "pl.noun.lustro",
+                    "pl.rule.no-articles"
+                  ]
+                },
+                {
+                  "prompt": "We are not from Poland. We are from America.",
+                  "answers": [
+                    "Nie jesteśmy z Polski. Jesteśmy z Ameryki.",
+                    "Nie jesteśmy z Polski. My jesteśmy z Ameryki.",
+                    "Nie jesteśmy z Polski. Jesteśmy z USA.",
+                    "Nie jesteśmy z Polski. Jesteśmy ze Stanów.",
+                    "My nie jesteśmy z Polski. Jesteśmy z Ameryki.",
+                    "My nie jesteśmy z Polski. My jesteśmy z Ameryki.",
+                    "My nie jesteśmy z Polski. Jesteśmy z USA.",
+                    "My nie jesteśmy z Polski. Jesteśmy ze Stanów."
+                  ],
+                  "items": [
+                    "pl.rule.byc-plural",
+                    "pl.rule.nie-before-the-verb",
+                    "pl.rule.pronoun-left-out",
+                    "pl.chunk.z-polski",
+                    "pl.chunk.z-ameryki"
+                  ]
+                },
+                {
+                  "prompt": "My brother has an apartment in Warsaw.",
+                  "answers": [
+                    "Mój brat ma mieszkanie w Warszawie.",
+                    "Brat ma mieszkanie w Warszawie.",
+                    "Mój brat ma w Warszawie mieszkanie."
+                  ],
+                  "items": [
+                    "pl.rule.present-of-miec",
+                    "pl.verb.miec",
+                    "pl.noun.mieszkanie",
+                    "pl.chunk.w-warszawie"
+                  ]
+                },
+                {
+                  "prompt": "I live alone in Kraków.",
+                  "answers": [
+                    "Mieszkam sama w Krakowie.",
+                    "Ja mieszkam sama w Krakowie.",
+                    "W Krakowie mieszkam sama.",
+                    "Mieszkam w Krakowie sama.",
+                    "Mieszkam sam w Krakowie.",
+                    "Ja mieszkam sam w Krakowie.",
+                    "W Krakowie mieszkam sam.",
+                    "Mieszkam w Krakowie sam."
+                  ],
+                  "items": [
+                    "pl.rule.present-am",
+                    "pl.verb.mieszkac",
+                    "pl.word.sam",
+                    "pl.chunk.w-krakowie"
+                  ]
+                },
+                {
+                  "prompt": "Anna works at a school and likes to read.",
+                  "answers": [
+                    "Anna pracuje w szkole i lubi czytać."
+                  ],
+                  "items": [
+                    "pl.rule.present-owac",
+                    "pl.rule.lubic-infinitive",
+                    "pl.verb.pracowac",
+                    "pl.noun.szkola",
+                    "pl.verb.czytac"
+                  ]
+                },
+                {
+                  "prompt": "Where is your new book? (Say it to one person.)",
+                  "answers": [
+                    "Gdzie jest twoja nowa książka?",
+                    "Gdzie twoja nowa książka?"
+                  ],
+                  "items": [
+                    "pl.rule.gdzie-asks-where",
+                    "pl.rule.moj-and-twoj",
+                    "pl.rule.adjective-three-forms",
+                    "pl.word.twoj",
+                    "pl.noun.ksiazka"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "To jest moja sypialnia, a ten pokój to salon.",
+                  "target": true,
+                  "answers": [
+                    "This is my bedroom, and this room is the living room.",
+                    "This is my bedroom, and that room is the living room.",
+                    "That is my bedroom, and this room is the living room.",
+                    "That is my bedroom, and that room is the living room.",
+                    "This is my bedroom, and this room is a living room."
+                  ],
+                  "items": [
+                    "pl.chunk.to-jest",
+                    "pl.rule.to-jest-and-ta",
+                    "pl.noun.sypialnia",
+                    "pl.noun.pokoj",
+                    "pl.noun.salon"
+                  ]
+                },
+                {
+                  "prompt": "Skąd oni są? Są z Polski, ale teraz mieszkają w Chicago.",
+                  "target": true,
+                  "answers": [
+                    "Where are they from? They are from Poland, but now they live in Chicago.",
+                    "Where are they from? They are from Poland, but they live in Chicago now.",
+                    "Where are they from? They are from Poland, but now they are living in Chicago.",
+                    "Where are they from? They are from Poland, but they are living in Chicago now.",
+                    "Where are they from? They are from Poland, but they now live in Chicago.",
+                    "Where are they from? They're from Poland, but now they live in Chicago.",
+                    "Where are they from? They’re from Poland, but now they live in Chicago.",
+                    "Where are they from? They're from Poland, but they live in Chicago now.",
+                    "Where are they from? They’re from Poland, but they live in Chicago now.",
+                    "Where are they from? They're from Poland, but now they are living in Chicago.",
+                    "Where are they from? They’re from Poland, but now they are living in Chicago.",
+                    "Where are they from? They're from Poland, but they are living in Chicago now.",
+                    "Where are they from? They’re from Poland, but they are living in Chicago now.",
+                    "Where are they from? They're from Poland, but they now live in Chicago.",
+                    "Where are they from? They’re from Poland, but they now live in Chicago."
+                  ],
+                  "items": [
+                    "pl.word.skad",
+                    "pl.rule.byc-plural",
+                    "pl.rule.present-they",
+                    "pl.word.ale",
+                    "pl.chunk.w-chicago"
+                  ]
+                },
+                {
+                  "prompt": "Moja mama mówi tylko po polsku.",
+                  "target": true,
+                  "answers": [
+                    "My mom speaks only Polish.",
+                    "My mom only speaks Polish.",
+                    "My mom speaks Polish only.",
+                    "My mother speaks only Polish.",
+                    "My mother only speaks Polish.",
+                    "My mother speaks Polish only."
+                  ],
+                  "items": [
+                    "pl.verb.mowic",
+                    "pl.word.tylko",
+                    "pl.chunk.po-polsku",
+                    "pl.rule.present-e-isz"
+                  ]
+                },
+                {
+                  "prompt": "Co robisz? Piszę e-mail.",
+                  "target": true,
+                  "answers": [
+                    "What are you doing? I am writing an email.",
+                    "What are you doing? I am writing an e-mail.",
+                    "What are you doing? I'm writing an email.",
+                    "What are you doing? I’m writing an email.",
+                    "What are you doing? I'm writing an e-mail.",
+                    "What are you doing? I’m writing an e-mail."
+                  ],
+                  "items": [
+                    "pl.verb.robic",
+                    "pl.verb.pisac",
+                    "pl.rule.present-e-esz",
+                    "pl.rule.one-present-tense",
+                    "pl.noun.e-mail"
+                  ]
+                },
+                {
+                  "prompt": "Jaka jest dzisiaj pogoda w Warszawie?",
+                  "target": true,
+                  "answers": [
+                    "What is the weather like in Warsaw today?",
+                    "What is the weather like today in Warsaw?",
+                    "What's the weather like in Warsaw today?",
+                    "What’s the weather like in Warsaw today?",
+                    "What's the weather like today in Warsaw?",
+                    "What’s the weather like today in Warsaw?",
+                    "How is the weather in Warsaw today?",
+                    "How is the weather today in Warsaw?"
+                  ],
+                  "items": [
+                    "pl.rule.jaki-asks-what-like",
+                    "pl.word.jaki",
+                    "pl.noun.pogoda",
+                    "pl.chunk.w-warszawie"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "To jest mój pokój, a tam jest kuchnia.",
+                "Kto to jest? To moja koleżanka z Ameryki.",
+                "Mieszkamy w Krakowie i mamy małe mieszkanie.",
+                "Mój brat studiuje w Warszawie i dobrze mówi po angielsku.",
+                "Jaka jest twoja nowa praca?",
+                "Jestem zmęczona, ale lubię pracować."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in Polish about yourself. Give your name with *Mam na imię* or *Nazywam się*, and say where you are from with *Jestem z …*. Say where you live, with a phrase such as *w Ameryce*, *w Polsce*, or *w Chicago*. Say whether you work or study, which languages you speak, and what you like to do, with *lubić* and an infinitive. Say what your home is like, with at least three adjectives. Say what you are like, in the form that fits you, such as *wysoka* or *wysoki*. After *mieć*, use only nouns such as *dom*, *mieszkanie*, *telefon*, and *czas*.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.gender-by-ending",
+                    "pl.rule.byc-singular",
+                    "pl.rule.pronoun-left-out",
+                    "pl.rule.present-am",
+                    "pl.rule.present-e-isz",
+                    "pl.rule.present-owac",
+                    "pl.rule.lubic-infinitive",
+                    "pl.rule.adjective-three-forms",
+                    "pl.rule.adjective-after-jest"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

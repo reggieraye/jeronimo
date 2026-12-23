@@ -37,12 +37,14 @@
     "female": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Zofia|Agnieszka|Anna|Maria|Katarzyna|Małgorzata|Ewa|Magda|Ola|Kasia|Basia|Joanna|Monika|Hanna|Julia)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+(łam|łabym)(?!\\p{L})",
-      "[Jj]estem (Polką|Amerykanką|studentką|nauczycielką|lekarką|zmęczona|gotowa|pewna|zadowolona|chora)(?!\\p{L})"
+      "[Jj]estem (Polką|Amerykanką|studentką|nauczycielką|lekarką|zmęczona|gotowa|pewna|zadowolona|chora)(?!\\p{L})",
+      "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}a(?!\\p{L})"
     ],
     "male": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+(łem|łbym)(?!\\p{L})",
-      "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})"
+      "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})",
+      "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})"
     ]
   },
   "course": [
@@ -70,6 +72,76 @@
             {
               "title": "Review Test",
               "file": "sections/unit-a1-1-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "Nouns and Verbs",
+          "sections": [
+            {
+              "title": "The Gender of Nouns",
+              "file": "sections/gender-of-nouns-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Być and the Pronouns",
+              "file": "sections/byc-and-the-pronouns.json",
+              "draft": true
+            },
+            {
+              "title": "Verbs in -am, -asz",
+              "file": "sections/verbs-in-am.json",
+              "draft": true
+            },
+            {
+              "title": "Verbs in -ę, -isz and in -ę, -esz",
+              "file": "sections/verbs-in-e.json",
+              "draft": true
+            },
+            {
+              "title": "Adjectives and Questions",
+              "file": "sections/adjectives-and-questions-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-a1-2-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "The Accusative and the Instrumental",
+          "sections": [
+            {
+              "title": "The Accusative of Nouns",
+              "file": "sections/accusative-of-nouns-pl.json",
+              "draft": true
+            },
+            {
+              "title": "The Accusative of Adjectives and Pronouns",
+              "file": "sections/accusative-of-adjectives-and-pronouns.json",
+              "draft": true
+            },
+            {
+              "title": "Chcieć, Móc, Musieć, and the Infinitive",
+              "file": "sections/chciec-moc-musiec.json",
+              "draft": true
+            },
+            {
+              "title": "The Instrumental after z and with być",
+              "file": "sections/instrumental-after-z.json",
+              "draft": true
+            },
+            {
+              "title": "The Instrumental for Means and Interests",
+              "file": "sections/instrumental-for-means.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-a1-3-review.json",
               "draft": true
             }
           ]

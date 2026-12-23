@@ -19,3 +19,6 @@ Polish marks the sex of the subject in the past tense, in the conditional, and i
 
 ## Answers
 Polish word order is free and the subject pronoun is usually left out. Where a word can move or be left out, list every natural version: both sexes, with and without the pronoun, and both kinds of verb where the English allows both. No exercise asks for the gender, plural, case form, or past stem of a word that has not been taught.
+
+## Before the genitive is taught
+A verb with *nie* takes its object in the genitive. Until A1, Unit 4, has taught it, no exercise negates a verb that has a noun object, and every open task tells the learner not to.

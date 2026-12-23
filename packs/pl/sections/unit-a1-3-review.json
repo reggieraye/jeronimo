@@ -1,0 +1,749 @@
+{
+  "id": "unit-a1-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the accusative and the instrumental",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the word or words in parentheses in the accusative. Some of them do not change.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ewa je ___. (zupa)",
+                  "answers": [
+                    "zupę",
+                    "Ewa je zupę.",
+                    "Zupę"
+                  ],
+                  "items": [
+                    "pl.noun.zupa",
+                    "pl.rule.accusative-feminine",
+                    "pl.rule.jesc-present"
+                  ]
+                },
+                {
+                  "prompt": "Piotr ma ___. (pies)",
+                  "answers": [
+                    "psa",
+                    "Piotr ma psa.",
+                    "Psa"
+                  ],
+                  "items": [
+                    "pl.noun.pies",
+                    "pl.rule.accusative-lost-vowel"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci piją ___. (mleko)",
+                  "answers": [
+                    "mleko",
+                    "Dzieci piją mleko.",
+                    "Mleko"
+                  ],
+                  "items": [
+                    "pl.rule.accusative-unchanged",
+                    "pl.rule.pic-present"
+                  ]
+                },
+                {
+                  "prompt": "Tomek kocha ___. (dziadek)",
+                  "answers": [
+                    "dziadka",
+                    "Tomek kocha dziadka.",
+                    "Dziadka"
+                  ],
+                  "items": [
+                    "pl.verb.kochac",
+                    "pl.rule.accusative-people-and-animals",
+                    "pl.rule.accusative-lost-vowel"
+                  ]
+                },
+                {
+                  "prompt": "Anna nosi ___. (czerwona sukienka)",
+                  "answers": [
+                    "czerwoną sukienkę",
+                    "Anna nosi czerwoną sukienkę.",
+                    "Czerwoną sukienkę"
+                  ],
+                  "items": [
+                    "pl.word.czerwony",
+                    "pl.noun.sukienka",
+                    "pl.verb.nosic",
+                    "pl.rule.accusative-adjective-feminine"
+                  ]
+                },
+                {
+                  "prompt": "Marek ma ___. (czarny kot)",
+                  "answers": [
+                    "czarnego kota",
+                    "Marek ma czarnego kota.",
+                    "Czarnego kota"
+                  ],
+                  "items": [
+                    "pl.word.czarny",
+                    "pl.noun.kot",
+                    "pl.rule.accusative-adjective-masculine-person"
+                  ]
+                },
+                {
+                  "prompt": "Zofia lubi ___. (ta kurtka)",
+                  "answers": [
+                    "tę kurtkę",
+                    "Zofia lubi tę kurtkę.",
+                    "Tę kurtkę"
+                  ],
+                  "items": [
+                    "pl.noun.kurtka",
+                    "pl.rule.accusative-adjective-feminine"
+                  ]
+                },
+                {
+                  "prompt": "To jest Ola. Marek bardzo ___ lubi. (ona)",
+                  "answers": [
+                    "ją",
+                    "To jest Ola. Marek bardzo ją lubi.",
+                    "Ją"
+                  ],
+                  "items": [
+                    "pl.rule.accusative-pronouns"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Choose the verb that fits, and write it in the form that fits the person.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ola ___ pływać, ale dzisiaj jest chora. (umieć, znać)",
+                  "answers": [
+                    "umie",
+                    "Ola umie pływać, ale dzisiaj jest chora.",
+                    "Umie"
+                  ],
+                  "items": [
+                    "pl.verb.umiec",
+                    "pl.verb.plywac",
+                    "pl.rule.verbs-in-em",
+                    "pl.rule.umiec-and-moc"
+                  ]
+                },
+                {
+                  "prompt": "Ja ___ Marka, ale nie wiem, gdzie on mieszka. (znać, wiedzieć)",
+                  "answers": [
+                    "znam",
+                    "Ja znam Marka, ale nie wiem, gdzie on mieszka.",
+                    "Znam"
+                  ],
+                  "items": [
+                    "pl.verb.znac",
+                    "pl.rule.znac-and-wiedziec"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci nie ___, gdzie jest kot. (znać, wiedzieć)",
+                  "answers": [
+                    "wiedzą",
+                    "Dzieci nie wiedzą, gdzie jest kot.",
+                    "Wiedzą"
+                  ],
+                  "items": [
+                    "pl.verb.wiedziec",
+                    "pl.rule.verbs-in-em",
+                    "pl.rule.znac-and-wiedziec"
+                  ]
+                },
+                {
+                  "prompt": "Piotr jest chory i ___ odpoczywać. (musieć, wiedzieć)",
+                  "answers": [
+                    "musi",
+                    "Piotr jest chory i musi odpoczywać.",
+                    "Musi"
+                  ],
+                  "items": [
+                    "pl.verb.musiec",
+                    "pl.verb.odpoczywac",
+                    "pl.rule.chciec-moc-musiec",
+                    "pl.rule.verb-with-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "My nie ___ przyjść w sobotę. (móc, znać)",
+                  "answers": [
+                    "możemy",
+                    "My nie możemy przyjść w sobotę.",
+                    "Możemy"
+                  ],
+                  "items": [
+                    "pl.verb.moc",
+                    "pl.verb.przyjsc",
+                    "pl.rule.chciec-moc-musiec",
+                    "pl.rule.verb-with-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "Czy wy ___ kawę z mlekiem? (chcieć, móc)",
+                  "answers": [
+                    "chcecie",
+                    "Czy wy chcecie kawę z mlekiem?",
+                    "Chcecie"
+                  ],
+                  "items": [
+                    "pl.verb.chciec",
+                    "pl.rule.chciec-moc-musiec"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the word or words in parentheses in the instrumental.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ewa jest ___. (lekarka)",
+                  "answers": [
+                    "lekarką",
+                    "Ewa jest lekarką.",
+                    "Lekarką"
+                  ],
+                  "items": [
+                    "pl.noun.lekarka",
+                    "pl.rule.noun-after-byc",
+                    "pl.rule.instrumental-feminine"
+                  ]
+                },
+                {
+                  "prompt": "Piotr mieszka z ___. (ojciec)",
+                  "answers": [
+                    "ojcem",
+                    "Piotr mieszka z ojcem.",
+                    "Ojcem"
+                  ],
+                  "items": [
+                    "pl.rule.instrumental-masculine-neuter"
+                  ]
+                },
+                {
+                  "prompt": "Anna rozmawia z ___. (wysoki mężczyzna)",
+                  "answers": [
+                    "wysokim mężczyzną",
+                    "Anna rozmawia z wysokim mężczyzną.",
+                    "Wysokim mężczyzną"
+                  ],
+                  "items": [
+                    "pl.rule.instrumental-adjectives",
+                    "pl.rule.instrumental-feminine"
+                  ]
+                },
+                {
+                  "prompt": "To jest Ola. Marek pracuje z ___. (ona)",
+                  "answers": [
+                    "nią",
+                    "To jest Ola. Marek pracuje z nią.",
+                    "Nią"
+                  ],
+                  "items": [
+                    "pl.rule.z-with-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "Tomek jest ___. (dobry kierowca)",
+                  "answers": [
+                    "dobrym kierowcą",
+                    "Tomek jest dobrym kierowcą.",
+                    "Dobrym kierowcą"
+                  ],
+                  "items": [
+                    "pl.noun.kierowca",
+                    "pl.rule.noun-after-byc",
+                    "pl.rule.instrumental-adjectives"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. These sentences have no *z*. Write the word or words in parentheses in the instrumental.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Zofia podróżuje do pracy ___. (tramwaj)",
+                  "answers": [
+                    "tramwajem",
+                    "Zofia podróżuje do pracy tramwajem.",
+                    "Tramwajem"
+                  ],
+                  "items": [
+                    "pl.noun.tramwaj",
+                    "pl.chunk.do-pracy",
+                    "pl.rule.travel-by"
+                  ]
+                },
+                {
+                  "prompt": "Marek płaci ___. (karta)",
+                  "answers": [
+                    "kartą",
+                    "Marek płaci kartą.",
+                    "Kartą"
+                  ],
+                  "items": [
+                    "pl.noun.karta",
+                    "pl.rule.instrumental-of-means"
+                  ]
+                },
+                {
+                  "prompt": "Ola interesuje się ___. (polska literatura)",
+                  "answers": [
+                    "polską literaturą",
+                    "Ola interesuje się polską literaturą.",
+                    "Polską literaturą"
+                  ],
+                  "items": [
+                    "pl.noun.literatura",
+                    "pl.verb.interesowac-sie",
+                    "pl.rule.interesowac-sie-instrumental",
+                    "pl.rule.instrumental-adjectives"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci piszą ___. (ołówek)",
+                  "answers": [
+                    "ołówkiem",
+                    "Dzieci piszą ołówkiem.",
+                    "Ołówkiem"
+                  ],
+                  "items": [
+                    "pl.noun.olowek",
+                    "pl.rule.instrumental-of-means"
+                  ]
+                },
+                {
+                  "prompt": "Tomek je ___ i widelcem. (nóż)",
+                  "answers": [
+                    "nożem",
+                    "Tomek je nożem i widelcem.",
+                    "Nożem"
+                  ],
+                  "items": [
+                    "pl.noun.noz",
+                    "pl.noun.widelec",
+                    "pl.rule.instrumental-of-means"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into Polish.",
+              "prompts": [
+                {
+                  "prompt": "For breakfast I eat bread with butter and drink black coffee.",
+                  "answers": [
+                    "Na śniadanie jem chleb z masłem i piję czarną kawę.",
+                    "Jem chleb z masłem i piję czarną kawę na śniadanie.",
+                    "Jem na śniadanie chleb z masłem i piję czarną kawę.",
+                    "Na śniadanie ja jem chleb z masłem i piję czarną kawę.",
+                    "Ja na śniadanie jem chleb z masłem i piję czarną kawę.",
+                    "Ja jem na śniadanie chleb z masłem i piję czarną kawę."
+                  ],
+                  "items": [
+                    "pl.chunk.na-sniadanie",
+                    "pl.noun.maslo",
+                    "pl.word.czarny",
+                    "pl.rule.jesc-present",
+                    "pl.rule.pic-present",
+                    "pl.rule.accusative-adjective-feminine",
+                    "pl.rule.instrumental-masculine-neuter"
+                  ]
+                },
+                {
+                  "prompt": "Do you know my brother?",
+                  "answers": [
+                    "Znasz mojego brata?",
+                    "Czy znasz mojego brata?",
+                    "Ty znasz mojego brata?",
+                    "Czy ty znasz mojego brata?",
+                    "Znacie mojego brata?",
+                    "Czy znacie mojego brata?",
+                    "Wy znacie mojego brata?",
+                    "Czy wy znacie mojego brata?"
+                  ],
+                  "items": [
+                    "pl.verb.znac",
+                    "pl.rule.znac-and-wiedziec",
+                    "pl.rule.accusative-adjective-masculine-person",
+                    "pl.rule.accusative-people-and-animals"
+                  ]
+                },
+                {
+                  "prompt": "I want to come, but I have to work.",
+                  "answers": [
+                    "Chcę przyjść, ale muszę pracować.",
+                    "Ja chcę przyjść, ale muszę pracować."
+                  ],
+                  "items": [
+                    "pl.verb.chciec",
+                    "pl.verb.musiec",
+                    "pl.verb.przyjsc",
+                    "pl.rule.chciec-moc-musiec",
+                    "pl.rule.verb-with-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "My wife is a lawyer.",
+                  "answers": [
+                    "Moja żona jest prawniczką.",
+                    "Żona jest prawniczką.",
+                    "Moja żona jest prawnikiem.",
+                    "Żona jest prawnikiem.",
+                    "Moja żona to prawniczka.",
+                    "Moja żona to prawnik."
+                  ],
+                  "items": [
+                    "pl.noun.zona",
+                    "pl.noun.prawniczka",
+                    "pl.rule.noun-after-byc",
+                    "pl.rule.instrumental-feminine"
+                  ]
+                },
+                {
+                  "prompt": "We travel to work by bus.",
+                  "answers": [
+                    "Podróżujemy do pracy autobusem.",
+                    "Podróżujemy autobusem do pracy.",
+                    "Do pracy podróżujemy autobusem.",
+                    "My podróżujemy do pracy autobusem.",
+                    "My podróżujemy autobusem do pracy.",
+                    "My do pracy podróżujemy autobusem.",
+                    "Jeździmy do pracy autobusem.",
+                    "Jeździmy autobusem do pracy.",
+                    "Do pracy jeździmy autobusem.",
+                    "My jeździmy do pracy autobusem.",
+                    "My jeździmy autobusem do pracy."
+                  ],
+                  "items": [
+                    "pl.noun.autobus",
+                    "pl.chunk.do-pracy",
+                    "pl.rule.travel-by",
+                    "pl.rule.instrumental-of-means"
+                  ]
+                },
+                {
+                  "prompt": "Today I am meeting a friend at the movie theater. (The friend is a woman.)",
+                  "answers": [
+                    "Dzisiaj spotykam się z koleżanką w kinie.",
+                    "Dzisiaj spotykam się w kinie z koleżanką.",
+                    "Dzisiaj się spotykam z koleżanką w kinie.",
+                    "Dzisiaj się spotykam w kinie z koleżanką.",
+                    "Dziś spotykam się z koleżanką w kinie.",
+                    "Dziś spotykam się w kinie z koleżanką.",
+                    "Dziś się spotykam z koleżanką w kinie.",
+                    "Dziś się spotykam w kinie z koleżanką.",
+                    "Ja dzisiaj spotykam się z koleżanką w kinie.",
+                    "Ja dzisiaj spotykam się w kinie z koleżanką.",
+                    "Ja się dzisiaj spotykam z koleżanką w kinie.",
+                    "Ja się dzisiaj spotykam w kinie z koleżanką.",
+                    "Spotykam się dzisiaj z koleżanką w kinie.",
+                    "Spotykam się dziś z koleżanką w kinie.",
+                    "Spotykam się z koleżanką dzisiaj w kinie.",
+                    "Spotykam się z koleżanką dziś w kinie.",
+                    "Spotykam się dzisiaj w kinie z koleżanką.",
+                    "Spotykam się dziś w kinie z koleżanką.",
+                    "Spotykam się z koleżanką w kinie dzisiaj.",
+                    "Spotykam się z koleżanką w kinie dziś.",
+                    "Dzisiaj spotykam się z kolegą w kinie.",
+                    "Dzisiaj spotykam się w kinie z kolegą.",
+                    "Dzisiaj się spotykam z kolegą w kinie.",
+                    "Dzisiaj się spotykam w kinie z kolegą.",
+                    "Dziś spotykam się z kolegą w kinie.",
+                    "Dziś spotykam się w kinie z kolegą.",
+                    "Dziś się spotykam z kolegą w kinie.",
+                    "Dziś się spotykam w kinie z kolegą.",
+                    "Ja dzisiaj spotykam się z kolegą w kinie.",
+                    "Ja dzisiaj spotykam się w kinie z kolegą.",
+                    "Ja się dzisiaj spotykam z kolegą w kinie.",
+                    "Ja się dzisiaj spotykam w kinie z kolegą.",
+                    "Spotykam się dzisiaj z kolegą w kinie.",
+                    "Spotykam się dziś z kolegą w kinie.",
+                    "Spotykam się z kolegą dzisiaj w kinie.",
+                    "Spotykam się z kolegą dziś w kinie.",
+                    "Spotykam się dzisiaj w kinie z kolegą.",
+                    "Spotykam się dziś w kinie z kolegą.",
+                    "Spotykam się z kolegą w kinie dzisiaj.",
+                    "Spotykam się z kolegą w kinie dziś.",
+                    "Dzisiaj spotykam się z przyjaciółką w kinie.",
+                    "Dzisiaj spotykam się w kinie z przyjaciółką.",
+                    "Dzisiaj się spotykam z przyjaciółką w kinie.",
+                    "Dzisiaj się spotykam w kinie z przyjaciółką.",
+                    "Dziś spotykam się z przyjaciółką w kinie.",
+                    "Dziś spotykam się w kinie z przyjaciółką.",
+                    "Dziś się spotykam z przyjaciółką w kinie.",
+                    "Dziś się spotykam w kinie z przyjaciółką.",
+                    "Ja dzisiaj spotykam się z przyjaciółką w kinie.",
+                    "Ja dzisiaj spotykam się w kinie z przyjaciółką.",
+                    "Ja się dzisiaj spotykam z przyjaciółką w kinie.",
+                    "Ja się dzisiaj spotykam w kinie z przyjaciółką.",
+                    "Spotykam się dzisiaj z przyjaciółką w kinie.",
+                    "Spotykam się dziś z przyjaciółką w kinie.",
+                    "Spotykam się z przyjaciółką dzisiaj w kinie.",
+                    "Spotykam się z przyjaciółką dziś w kinie.",
+                    "Spotykam się dzisiaj w kinie z przyjaciółką.",
+                    "Spotykam się dziś w kinie z przyjaciółką.",
+                    "Spotykam się z przyjaciółką w kinie dzisiaj.",
+                    "Spotykam się z przyjaciółką w kinie dziś.",
+                    "Dzisiaj spotykam się z przyjacielem w kinie.",
+                    "Dzisiaj spotykam się w kinie z przyjacielem.",
+                    "Dzisiaj się spotykam z przyjacielem w kinie.",
+                    "Dzisiaj się spotykam w kinie z przyjacielem.",
+                    "Dziś spotykam się z przyjacielem w kinie.",
+                    "Dziś spotykam się w kinie z przyjacielem.",
+                    "Dziś się spotykam z przyjacielem w kinie.",
+                    "Dziś się spotykam w kinie z przyjacielem.",
+                    "Ja dzisiaj spotykam się z przyjacielem w kinie.",
+                    "Ja dzisiaj spotykam się w kinie z przyjacielem.",
+                    "Ja się dzisiaj spotykam z przyjacielem w kinie.",
+                    "Ja się dzisiaj spotykam w kinie z przyjacielem.",
+                    "Spotykam się dzisiaj z przyjacielem w kinie.",
+                    "Spotykam się dziś z przyjacielem w kinie.",
+                    "Spotykam się z przyjacielem dzisiaj w kinie.",
+                    "Spotykam się z przyjacielem dziś w kinie.",
+                    "Spotykam się dzisiaj w kinie z przyjacielem.",
+                    "Spotykam się dziś w kinie z przyjacielem.",
+                    "Spotykam się z przyjacielem w kinie dzisiaj.",
+                    "Spotykam się z przyjacielem w kinie dziś."
+                  ],
+                  "items": [
+                    "pl.verb.spotykac-sie",
+                    "pl.chunk.w-kinie",
+                    "pl.rule.spotykac-sie-z",
+                    "pl.rule.sie-second-place",
+                    "pl.rule.instrumental-feminine"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Mój brat ma dużego psa i małego kota.",
+                  "target": true,
+                  "answers": [
+                    "My brother has a big dog and a small cat.",
+                    "My brother has a big dog and a little cat.",
+                    "My brother has a large dog and a small cat.",
+                    "My brother has a large dog and a little cat."
+                  ],
+                  "items": [
+                    "pl.noun.pies",
+                    "pl.noun.kot",
+                    "pl.rule.accusative-adjective-masculine-person",
+                    "pl.rule.accusative-lost-vowel"
+                  ]
+                },
+                {
+                  "prompt": "To jest moja koleżanka. Znasz ją?",
+                  "target": true,
+                  "answers": [
+                    "This is my friend. Do you know her?",
+                    "This is my colleague. Do you know her?",
+                    "This is my coworker. Do you know her?",
+                    "That is my friend. Do you know her?",
+                    "That is my colleague. Do you know her?",
+                    "That is my coworker. Do you know her?",
+                    "She is my friend. Do you know her?",
+                    "She is my colleague. Do you know her?",
+                    "She is my coworker. Do you know her?",
+                    "This is a friend of mine. Do you know her?",
+                    "This is a colleague of mine. Do you know her?"
+                  ],
+                  "items": [
+                    "pl.verb.znac",
+                    "pl.rule.accusative-pronouns",
+                    "pl.rule.znac-and-wiedziec"
+                  ]
+                },
+                {
+                  "prompt": "Umiem prowadzić samochód, ale dzisiaj nie mogę.",
+                  "target": true,
+                  "answers": [
+                    "I know how to drive a car, but today I cannot.",
+                    "I know how to drive a car, but today I can't.",
+                    "I know how to drive a car, but I cannot today.",
+                    "I know how to drive a car, but I can't today.",
+                    "I know how to drive a car, but today I am not able to.",
+                    "I know how to drive a car, but today I'm not able to.",
+                    "I know how to drive a car, but not today.",
+                    "I can drive a car, but today I cannot.",
+                    "I can drive a car, but today I can't.",
+                    "I can drive a car, but I cannot today.",
+                    "I can drive a car, but I can't today.",
+                    "I can drive a car, but today I am not able to.",
+                    "I can drive a car, but today I'm not able to.",
+                    "I can drive a car, but not today.",
+                    "I know how to drive, but today I cannot.",
+                    "I know how to drive, but today I can't.",
+                    "I know how to drive, but I cannot today.",
+                    "I know how to drive, but I can't today.",
+                    "I know how to drive, but today I am not able to.",
+                    "I know how to drive, but today I'm not able to.",
+                    "I know how to drive, but not today.",
+                    "I can drive, but today I cannot.",
+                    "I can drive, but today I can't.",
+                    "I can drive, but I cannot today.",
+                    "I can drive, but I can't today.",
+                    "I can drive, but today I am not able to.",
+                    "I can drive, but today I'm not able to.",
+                    "I can drive, but not today."
+                  ],
+                  "items": [
+                    "pl.verb.umiec",
+                    "pl.verb.moc",
+                    "pl.verb.prowadzic",
+                    "pl.noun.samochod",
+                    "pl.rule.umiec-and-moc"
+                  ]
+                },
+                {
+                  "prompt": "Mój mąż jest lekarzem i pracuje razem z moją siostrą.",
+                  "target": true,
+                  "answers": [
+                    "My husband is a doctor and works together with my sister.",
+                    "My husband is a doctor and works with my sister.",
+                    "My husband is a doctor and works alongside my sister.",
+                    "My husband is a doctor and he works together with my sister.",
+                    "My husband is a doctor and he works with my sister.",
+                    "My husband is a doctor and he works alongside my sister.",
+                    "My husband is a physician and works together with my sister.",
+                    "My husband is a physician and works with my sister.",
+                    "My husband is a physician and works alongside my sister.",
+                    "My husband is a physician and he works together with my sister.",
+                    "My husband is a physician and he works with my sister.",
+                    "My husband is a physician and he works alongside my sister."
+                  ],
+                  "items": [
+                    "pl.noun.maz",
+                    "pl.noun.lekarz",
+                    "pl.word.razem",
+                    "pl.rule.noun-after-byc",
+                    "pl.rule.instrumental-adjectives",
+                    "pl.rule.instrumental-feminine"
+                  ]
+                },
+                {
+                  "prompt": "Interesuję się muzyką i teatrem, a mój syn interesuje się sportem.",
+                  "target": true,
+                  "answers": [
+                    "I am interested in music and theater, and my son is interested in sports.",
+                    "I am interested in music and theater, and my son is interested in sport.",
+                    "I am interested in music and theater, but my son is interested in sports.",
+                    "I am interested in music and theater, but my son is interested in sport.",
+                    "I am interested in music and theater, while my son is interested in sports.",
+                    "I am interested in music and theater, while my son is interested in sport.",
+                    "I am interested in music and theater, whereas my son is interested in sports.",
+                    "I am interested in music and theater, whereas my son is interested in sport.",
+                    "I am interested in music and the theater, and my son is interested in sports.",
+                    "I am interested in music and the theater, and my son is interested in sport.",
+                    "I am interested in music and the theater, but my son is interested in sports.",
+                    "I am interested in music and the theater, but my son is interested in sport.",
+                    "I am interested in music and the theater, while my son is interested in sports.",
+                    "I am interested in music and the theater, while my son is interested in sport.",
+                    "I am interested in music and the theater, whereas my son is interested in sports.",
+                    "I am interested in music and the theater, whereas my son is interested in sport.",
+                    "I'm interested in music and theater, and my son is interested in sports.",
+                    "I'm interested in music and theater, and my son is interested in sport.",
+                    "I'm interested in music and theater, but my son is interested in sports.",
+                    "I'm interested in music and theater, but my son is interested in sport.",
+                    "I'm interested in music and theater, while my son is interested in sports.",
+                    "I'm interested in music and theater, while my son is interested in sport.",
+                    "I'm interested in music and theater, whereas my son is interested in sports.",
+                    "I'm interested in music and theater, whereas my son is interested in sport.",
+                    "I'm interested in music and the theater, and my son is interested in sports.",
+                    "I'm interested in music and the theater, and my son is interested in sport.",
+                    "I'm interested in music and the theater, but my son is interested in sports.",
+                    "I'm interested in music and the theater, but my son is interested in sport.",
+                    "I'm interested in music and the theater, while my son is interested in sports.",
+                    "I'm interested in music and the theater, while my son is interested in sport.",
+                    "I'm interested in music and the theater, whereas my son is interested in sports.",
+                    "I'm interested in music and the theater, whereas my son is interested in sport."
+                  ],
+                  "items": [
+                    "pl.verb.interesowac-sie",
+                    "pl.noun.muzyka",
+                    "pl.noun.teatr",
+                    "pl.noun.sport",
+                    "pl.rule.interesowac-sie-instrumental"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Na śniadanie jem jajko i piję sok.",
+                "Mam czerwoną kurtkę i czarną czapkę.",
+                "Nie wiem, czy mogę przyjść w sobotę.",
+                "Mój brat jest lekarzem i mieszka z żoną.",
+                "Zofia podróżuje do pracy samochodem.",
+                "Interesujemy się historią i polską literaturą."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": "Write eight sentences in Polish about yourself. Say what you eat and what you drink for breakfast. Say what you do for a living, with *Jestem* and the form that fits you, such as *lekarką* or *lekarzem*. Say whom you live with or work with, with *z*. Say one thing that you know how to do, and one thing that you want to do or have to do. Say what you are interested in, and how you travel to work. Keep to the present tense, and do not put *nie* before a verb that has an object.",
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.accusative-feminine",
+                    "pl.rule.accusative-unchanged",
+                    "pl.rule.jesc-present",
+                    "pl.rule.noun-after-byc",
+                    "pl.rule.instrumental-feminine",
+                    "pl.rule.instrumental-masculine-neuter",
+                    "pl.rule.verb-with-infinitive",
+                    "pl.rule.umiec-and-moc",
+                    "pl.rule.interesowac-sie-instrumental",
+                    "pl.rule.travel-by"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
