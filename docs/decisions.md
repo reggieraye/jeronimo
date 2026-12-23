@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
+- Every section of every language keeps within 20% of one norm for its size, and a test holds it. `docs/course.md`, "Writing a section".
+- One author's brief serves every language, `tools/briefs/author.md`, with a short supplement for each language.
+- Spanish is not built today. Polish comes first, through C1. `docs/outlines/sequence-polish.md`.
 - The Mandarin tile is Thomas Daniell's view of the Dutch Folly Fort at Canton, cropped to the fort and the boats before it.
 - Reggie asked for the whole Polish course to be built through C1 without stopping for approval of each unit. Every unit stays a draft until he has read it.
 - The first lesson of every course opens with a welcome of about five sentences, in Reggie's voice. `docs/course.md`, "Writing a section".

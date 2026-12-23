@@ -21,6 +21,7 @@ The detail and examples are below, under "Editorial vision". These rules cover r
 
 The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approved on December 17, 2026. A new section matches its structure, size, and tone.
 
+- Every section of every language is about the same size. A harder language has more units in a level, and its sections are no larger. The norms are in `tools/briefs/author.md`, under "The size of a section", and `tests/shape.test.ts` holds every section within 20% of them. The sections that do not yet keep them are listed in that test.
 - A section has about 40 vocabulary entries at B2 and above, and 24 to 30 below, on pages of at most 12 under a heading each.
 - Grammar is three or four rules with full tables, then a page of fixed exercises and a page of open ones.
 - An exercise asks the learner to write only words that an earlier page has taught. A sentence to be read may hold a few new words, as long as each one has a gloss on hover. No exercise asks for the gender or the form of a word that has not been taught.

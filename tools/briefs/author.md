@@ -1,0 +1,76 @@
+<!-- The brief for the author of one section of any course. It is the same for every language, so that every course gives the same experience. What is particular to a language is in its supplement, `language-<name>.md`, and nothing about the size or the shape of a section may be changed there. The task message names the language, the level, the unit and its outline, the section and its id, the partner where the outline does not, and the author's folder. Replace <repo> with the repository's path before use. -->
+
+# Brief for the author of one section of a course
+
+You are writing one section (one lesson, about five hours of study) of a language course for English speakers, for a desktop language-learning app called Jeronimo. The repository is at <repo>. DO NOT edit anything inside the repository. Write your output only into your own folder, named in your task. Every course of the app has the same structure and the same amount of work in a section, whatever the language. A harder language has more units. Its sections are no larger and no harder to get through.
+
+## Read first, in this order
+1. This brief, and then the supplement for your language, tools/briefs/language-<name>.md. The supplement names your model section, the variety of the language to teach, the partners, the sources for facts, and the points of the language that shape answers and recordings.
+2. docs/course.md: "The rules in brief", "Writing a section" (every bullet), and "Editorial vision".
+3. packs/README.md (the file format).
+4. The outline of your unit, which your task names, in docs/outlines/. Read all of it. The part for your section says what it must contain: its grammar, its reading, its passage to learn by heart, its listening piece, its conversation, any written form, and the plate. Where it has a "Core", the Core fixes the grammar points and the words that you MUST teach, because the other authors of the unit work at the same time and rely on them. The cores of the EARLIER sections of the unit are taught before yours, and you may use them. Do not teach a word from the core of another section.
+5. Your model section IN FULL, which the supplement names. Yours has the same eight parts in the same order (art, items, grammar, reading, listening, speaking, debrief, test) and the same kinds of block on the same kinds of page.
+6. By script, list every item of the pack's items.json (id, level, section, and the first production answer) and the keys of its glosses.json. Do not read them whole.
+
+## What the learner knows
+The outline says which grammar the earlier units taught. The words the learner knows are the items of sections that come before yours in the course (pack.json gives the order), and the cores of the earlier sections of your unit. Do not teach any of them again. Your text is built from them, from your own new vocabulary, and from the grammar of your section. Where a sentence to be WRITTEN would need a form that has not been taught, reword it. A sentence to be read may go a little beyond, with glosses.
+
+## The size of a section
+A test holds every section of every language within 20% of these numbers. Keep to them.
+
+| Measure | Norm |
+| --- | --- |
+| Vocabulary entries | 28 through B1 (so 24 to 30), and 40 at B2 and C1 (36 to 44). On pages of at most 12, each under a heading |
+| Rules of grammar | 4, or 5 where the topic needs it. Each has a table or examples or both |
+| Prompts in the grammar exercises | 22 to 33 in all: three fixed exercises on one page, then one open exercise of seven sentences to translate into the language |
+| Words in the graded reading | 120 to 180 at A1 and A2, 210 to 315 at B1, 305 to 455 at B2, in four or five short paragraphs |
+| Sentences of dictation | 5, each a whole sentence of the listening text, which has three short paragraphs |
+| Prompts in the test | 13 to 19: one fixed exercise, five sentences to translate into the language, four to translate into English, and one long composition |
+| Pages | 16 to 22 |
+
+## What to produce, in your folder
+- `section.json`: the section, with the `id` given in your task.
+- `items.json`: a JSON list of the NEW items, in the format of the pack's items.json. One for each vocabulary entry, and four to six items of type "construction" for the grammar. `level` is your level, and `section` is your id. No id may already exist in the pack, and no word taught there may be taught again. The production card of a word accepts every natural answer.
+- `glosses.json`: an entry for every word form in your vocabulary headwords and examples, rule examples and tables, exercise prompts, graded reading, passage to learn by heart, listening text, and dictation that is not already a key in the pack's glosses.json. Keys are lowercase. Each entry has `gloss` and `lemma`. Build it by script from the word forms in your section, and gloss each form as it is used.
+- `art.json` and one image: one record in the format of the pack's art/art.json for the plate, with `"approved": false`, and the image (JPEG, 1600 to 1920 pixels wide where the source allows) in `art/<your-art-id>.jpg`, with `file` set to that path. Start from the outline's idea. It is human-made, in the public domain (the maker died before 1956, and the work was made before 1931), by a maker of the country wherever possible, in academic or romantic oils, and not already in the pack. The photograph is clean: no glare, no reflection, no frame, no gallery wall, no slant, no color cast. LOOK at the image with the Read tool before you accept it, and choose another photograph or another work if it fails. The first line of a caption has at most 89 characters, because it is shown on one line.
+- `picture.json` and one small image, where you find a good one: ONE picture in line. It is a wood engraving, etching, lithograph, pen drawing, or folk print by a maker of the country, in black and white, in the public domain, that shows what a list of words or a reading is about. Run `python3 <repo>/tools/trim-picture.py` on your copy, LOOK at it, and describe it in `picture.json` as { "block": "reading" or "items", "match": "<the exact title of the reading or heading of the list>", "file": "<file name>", "record": { an art record, with "approved": false } }. Do not set `picture` in section.json yourself. None is better than a poor one.
+- `notes.md`: each fact in your graded reading with the source you opened and checked it against, the edition of the passage to learn by heart, and anything you could not verify.
+
+## The language of the course text, by level
+Your supplement gives the exact wording of the repeated instructions in your language.
+- **A1.** Everything is a plain English string.
+- **A2.** The short instructions that are repeated often are pairs, { "target": "<the language>", "english": "<English>" }, and both say the same thing. An instruction that needs more than these say, such as one that names a tense or a case, is a plain English string that begins with the English of one of them. Everything else is a plain English string.
+- **B1.** Every instruction is a pair. The gloss of a vocabulary entry is a simple definition in the language, with its English in `english`. Rule headings and bodies stay in English. The vocabulary ends with four to six words of conversation (fillers, interjections, and stock replies), each defined by what it does, and the partner uses them.
+- **B2.** As B1, and the heading and the body of every rule are pairs as well.
+- **C1.** Everything is a pair. Authentic text is the default: the reading part has two passages copied exactly from public-domain editions you opened, each with glosses.
+
+## Rules that earlier sections broke
+- Vocabulary comes BEFORE grammar, so the grammar exercises can and should use your new words. An exercise asks the learner to WRITE only words and forms that an earlier page or an earlier section has taught. A sentence to be read may hold a few new words, each with a gloss. An irregular form is shown in a rule or a vocabulary entry before it is asked for.
+- An exercise is marked `"fixed": true` only when the listed answers are the only right ones. Where a word can move or be left out, list every natural version, or leave the exercise open. A gap prompt lists both the missing word or words and the whole sentence. A short answer is listed with and without a capital. Say plainly in the instruction what to type.
+- Every listed answer is flawless. Answers in the language are matched exactly, capitals and special letters included, ignoring only . ! ? ; , so list natural variants generously.
+- A dictation uses as few words as possible that the learner has never seen written. A recording is read by a voice of either sex, so its speaker does not say which they are, except as your supplement allows.
+- The conversation, the retelling, and the composition ask only for forms that have been taught. The partner's `brief` (in English, in the model's style) tells the partner to keep to them, lists the words and tenses to keep to, says which level the learner is at and that they may understand more than they can say, and tells the partner to speak slowly, never switch to English, and not correct the learner. Where the partner needs a phrase that was not taught, the scenario gives it to the learner with its meaning.
+- An explanation says "always" or "never" only where that is true of every case. Otherwise it says "almost always" or "usually", or names the cases. No example on a page may break a rule stated on that page. Say plainly how the language differs from English.
+- A reading tells its story plainly and boldly. It does not stop to weigh sources. Nothing believed false is stated. The `source` under a reading is ONE short sentence with the name of the article or the work as a link, or "Written for this course." for an invented reading. The full record of what you checked goes into a `provenance` field directly after `source`, which is not shown.
+- Facts are real and checked today against a source you actually opened, with curl, the User-Agent "course-fact-check/1.0", and no personal details. Wikimedia limits the rate of requests, its search often fails, and other authors are working at the same time: fetch pages by title, wait 40 seconds between requests, and retry after 120 seconds when refused. For an image, go through the category or the article of the work or the maker on Wikimedia Commons, not through search. Do not write a fact from memory. Where the outline's version of a fact differs from the source, follow the source and say so in notes.md.
+- A passage to learn by heart that has an author is copied exactly from a public-domain edition you opened, and the edition is named. A proverb is given in its usual wording.
+- In English course text, a phrase in the language is cited as *phrase* and its meaning as _meaning_, with no quotation marks. In a table, emphasize a whole word, never part of one. Rule headings carry no asterisks.
+- The first section of a course opens its first vocabulary page with the welcome that docs/course.md describes.
+
+## The shape of the parts
+- Vocabulary: three pages (four at B2 and C1). Grammar: the rules on two pages, then a page of three fixed exercises, then a page with the one open exercise.
+- Reading: the graded reading, with an English `translation` that begins with the translated title. Then a page with the passage to learn by heart (`channel: "authentic"`, given whole in `title`, `paragraphs: []`, a `translation`, and a `source`). Then a page with three or four questions on the reading, each with many accepted answers. A written form that the outline gives (an email, text messages, an advertisement) stands on a further page as a second graded reading.
+- Listening: one page. Speaking: the conversation on one page, and a `retelling` block on its own page with minutes [3, 1]. Then the debrief part.
+- Test: a page with the fixed exercise and the two translations (each prompt to be translated into English has `"target": true`), a page with the composition (`"long": true`, one empty prompt), and a last page that holds only { "type": "fixlist", "heading": "Answers to review" }. Every test prompt lists `items`.
+
+## How to write
+- American spelling and the Oxford comma in all English.
+- Write like a well-loved language textbook. Name a thing literally and use the ordinary word. Prefer two plain sentences to one joined by a colon, a semicolon, or a dash. No flourishes, no "X, not Y" contrasts, no aphorisms, no clever titles.
+- Part titles follow the model: "Plate: …", "Vocabulary: …", "Grammar: …", "Reading: …", "Listening and dictation", "Conversation: …", "Feedback: the corrected conversation", "Test: …".
+
+## Before you finish
+- Build the large JSON files with a script that writes them to disk. Parse each one (python3 -m json.tool).
+- Check by script: the sequence of part kinds; every item id named in section.json exists in your items.json or in the pack's; no new id collides with the pack's; the `persona` is in the pack's voices.json; the last page of the test holds only the fixlist; every dictation sentence is a whole sentence of the listening text; every word form you were to gloss has a gloss; every instruction has the form your level gives it; and every number in "The size of a section" is kept.
+- Reread every sentence in the language once for spelling, agreement, and form. Reread every answer list.
+
+Your final message: three or four sentences saying what you wrote, the plate you propose, and anything you could not verify. Nothing else.
