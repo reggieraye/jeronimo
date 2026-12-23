@@ -24,7 +24,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 - **Graded reading:** the map of Poland in its records. Rysy is the highest peak, the Vistula is the longest river, Śniardwy is the largest lake, and Hańcza is the deepest. Warsaw is the largest city, and since 2022 it has had the tallest building in the European Union. Kraków is older, and its people say that it is more beautiful. The figures will be checked.
 - **To learn by heart:** *Lepszy wróbel w garści niż gołąb na dachu*, the proverb.
-- **Listening, long-tail:** a ranger in the Białowieża Forest speaks about the European bison, the heaviest land animal in Europe. It is faster than it looks and shyer than a visitor hopes. The last wild one was shot after the First World War, and the herd of today descends from a few animals kept in zoos. A blade of the grass that it eats goes into each bottle of a well-known vodka. The details will be checked.
+- **Listening, long-tail:** a ranger in the marshes of the Biebrza speaks about the elk, the largest animal of the Polish marshes. She compares it with the deer and the bison: which is taller, which is heavier, which runs faster, and which is the most dangerous to meet on a road at night. The details will be checked.
 - **Conversation:** with Piotr, who is from Kraków and is sure that Kraków is better than Warsaw in every way. That quarrel is as old as the two cities. Take the side of Warsaw, or of your own town.
 - **Written form:** two listings for a room to rent in Kraków, and a message to a friend that compares them.
 - **First idea for the plate:** Władysław Podkowiński, *Ulica Nowy Świat w Warszawie w dzień letni* (1892). The second choice is Bernardo Bellotto, *Widok Warszawy od strony Pragi* (1770), by the Italian who was court painter in Warsaw.
@@ -71,12 +71,12 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 ### 4. *Że*, *Bo*, *Więc*, and *Chociaż*
 
-- **Graded reading:** Nicolaus Copernicus. He was born in Toruń in 1473 and spent most of his life as a canon of the cathedral at Frombork, where he was also a doctor and an administrator. Everyone believed that the sun went around the earth, because that is what one sees. Copernicus held that the earth goes around the sun, although he could not prove it. He waited some thirty years to print his book, and it came out in 1543, the year he died. The details will be checked.
-- **To learn by heart:** the couplet on Copernicus by Jan Nepomucen Kamiński, *Wstrzymał Słońce, ruszył Ziemię, polskie wydało go plemię*, copied from a source that will be named.
+- **Graded reading:** Ignacy Łukasiewicz and the kerosene lamp. He was a pharmacist in Lwów, and in 1853 he distilled kerosene from crude oil and built a lamp that burned it. That year surgeons at the city hospital operated at night by its light. He then dug one of the first oil wells in the world at Bóbrka, and although he grew rich, he gave much of his money away. The details will be checked.
+- **To learn by heart:** *Potrzeba jest matką wynalazków*, the proverb.
 - **Listening:** two friends argue about whether one of them should take a job abroad. Each gives reasons, and each grants the other a point.
 - **Conversation:** with Agnieszka. She thinks that life is better in a small town, and you are to disagree, or to agree with reasons of your own. Say what you think and why, and grant her what is true in her view.
 - **Written form, long-tail:** an anonymous letter from a blackmailer who cannot spell. He writes *rz* for *ż* and *u* for *ó*, he knows that you know, and he wants a modest sum, because times are hard. The learner corrects his spelling and writes a reply. The letter is invented and says so.
-- **First idea for the plate:** Jan Matejko, *Astronom Kopernik, czyli rozmowa z Bogiem* (1873). The second choice is Wojciech Gerson, *Kopernik wykładający astronomię w Rzymie* (1876).
+- **First idea for the plate:** Aleksander Gierymski, *W altanie* (1882). The second choice is Władysław Podkowiński, *Łubin w słońcu* (1891).
 
 #### Core
 
@@ -89,7 +89,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 ### 5. Verbs in *się*, and *swój*
 
 - **Graded reading:** "Latarnik" by Henryk Sienkiewicz, retold. An old Pole named Skawiński has fought and wandered over half the world, and at last he finds rest as the keeper of a lighthouse near Panama. One day a parcel of Polish books comes. He opens *Pan Tadeusz*, reads the first lines, and weeps for his country. He reads until night and forgets to light his lamp. A boat runs aground, and he loses his post. The learner knows those first lines by heart from Unit 1. The story was published in 1881, and the retelling will be checked against the text.
-- **To learn by heart:** the last line of Aleksander Fredro's fable "Paweł i Gaweł", *Wolnoć, Tomku, w swoim domku*, copied from a public-domain edition.
+- **To learn by heart:** *Mądry Polak po szkodzie*, the proverb, which goes back to a poem by Jan Kochanowski.
 - **Listening:** three voice messages from one friend, who is worried in the first, in a hurry in the second, and glad in the third.
 - **Conversation:** with Piotr, who asks how you are getting on in Poland after three months. Say what you are glad of, what worries you, what you have gotten used to, and what you miss from home.
 - **Written form:** text messages between two people who are late for each other. *Spóźnię się! Nie denerwuj się.*
@@ -110,6 +110,6 @@ Two towns and two people to compare in writing, pairs of sentences to join with 
 ## Balance
 
 - The twenty-first century is in the tallest building and the listings for a room in Lesson 1, the woman from Chicago in Lesson 2, the banknote of 2017 in Lesson 3, and the text messages in Lesson 5.
-- The long-tail pieces are the bison in Lesson 1, the matchmaker in Lesson 3, and the blackmailer in Lesson 4.
+- The long-tail pieces are the elk in Lesson 1, the matchmaker in Lesson 3, and the blackmailer in Lesson 4.
 - Conrad in Lesson 2 and the lighthouse keeper in Lesson 5 are Poles who lived abroad, and the woman in the listening of Lesson 2 grew up as the first reader did.
-- The kings, Copernicus, Sienkiewicz, and Fredro are what an educated Pole knows.
+- The kings, Łukasiewicz, Sienkiewicz, and Fredro are what an educated Pole knows.

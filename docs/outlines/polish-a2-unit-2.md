@@ -16,7 +16,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 | 2 | The Future of Perfective Verbs | The present forms of a perfective verb mean the future (*zrobię*, *napiszę*, *kupię*). Irregular forms (*dam*, *powiem*, *wezmę*, *pójdę*, *pojadę*) | Promises, errands, and the anthem |
 | 3 | Choosing the Kind of Verb in the Future | *Będę robić* for what will be going on or will be repeated. *Zrobię* for what will be done once and finished. The words that point to each | A legend, waiting, and being on time |
 | 4 | *Jeśli*, *Kiedy*, and *Zanim* | The future in both halves of the sentence (*Jeśli będzie padać, zostaniemy w domu*). *Kiedy* with the future. *Zanim* with a perfective verb | Luck, bad luck, and superstitions |
-| 5 | The Imperative | *Czytaj*, *rób*, *weź*, *idź*, *bądź*. The forms in *-cie* and *-my*. *Niech pan*, *niech pani*. *Nie* with the imperfective verb (*nie rób tego*) | Recipes, the milk bar, and directions |
+| 5 | The Imperative | *Czytaj*, *rób*, *weź*, *idź*, *bądź*. The forms in *-cie* and *-my*. *Niech pan*, *niech pani*. *Nie* with the imperfective verb (*nie rób tego*) | Recipes, driving, and directions |
 
 ## What the learner reads, hears, and talks about
 
@@ -89,10 +89,10 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 - **Graded reading:** Jan Kochanowski at Czarnolas. The greatest Polish poet before Mickiewicz left the royal court and lived on his estate at Czarnolas, where he wrote under a linden tree. In one short poem the tree itself speaks, and it tells a guest to sit down and rest. The details will be checked.
 - **To learn by heart:** the first line of Kochanowski's "Na lipę", *Gościu, siądź pod mym liściem, a odpoczni sobie!*, copied from a public-domain edition. The old form *odpoczni* is glossed.
-- **Listening:** directions in the street, from the main square to a milk bar.
-- **Conversation, long-tail:** with Zofia, who works the window of a milk bar, the cheap canteen that has fed Poles since before the war. She gives orders all day and gives them to you. Order at the cash desk, find out where to collect your food, and ask her how she makes her potato pancakes.
+- **Listening:** directions in the street, from the main square to a driving school.
+- **Conversation, long-tail:** with Zofia, a driving instructor in Warsaw, on your first lesson in her small car. She gives orders all the time: turn left, go straight, stop, do not look at the telephone. Do what she says, ask her to say an order again, and then give her directions to your street.
 - **Written form:** a recipe for potato pancakes, written as orders.
-- **First idea for the plate:** Józef Mehoffer, *Dziwny ogród* (1903), an oil of a garden in summer. The second choice is Jan Stanisławski, *Topole nad wodą* (1900).
+- **First idea for the plate:** Jan Stanisławski, *Topole nad wodą* (1900). The second choice is Władysław Podkowiński, *Sad w Chrzęsnem* (1894).
 
 #### Core
 
@@ -108,7 +108,7 @@ A set of plans to complete in the future with the right kind of verb, sentences 
 
 ## Balance
 
-- The twenty-first century is in the text messages with the parcel locker in Lesson 2, the station announcement in Lesson 3, and the milk bar of today in Lesson 5.
-- The long-tail pieces are the superstitions in Lesson 4 and the milk bar in Lesson 5.
+- The twenty-first century is in the text messages with the parcel locker in Lesson 2, the station announcement in Lesson 3, and the driving lesson in Lesson 5.
+- The long-tail pieces are the superstitions in Lesson 4 and the driving instructor in Lesson 5.
 - The emigrant's letter in Lesson 1 and the anthem written in Italy in Lesson 2 are for a learner whose family left Poland, and for every other learner they are Polish history.
 - Kochanowski, the anthem, and the legend of Giewont are what an educated Pole knows.

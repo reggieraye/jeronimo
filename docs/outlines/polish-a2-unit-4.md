@@ -40,7 +40,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 - **Graded reading:** ration cards and lines. In the 1980s a Pole could buy meat, sugar, butter, and much else only with a card that named the amount for the month. People stood in line for hours, and a line had its own rules and its own list of names. The cards ended in 1989. The amounts and the dates will be checked.
 - **To learn by heart:** *Gdzie kucharek sześć, tam nie ma co jeść*, the proverb.
-- **Listening, long-tail:** noon in Poznań. Every day at twelve, two metal goats come out of the tower of the town hall and knock their heads together twelve times, and a crowd of tourists counts aloud. The legend of the cook and the burned roast is told. The details will be checked.
+- **Listening, long-tail:** the storks of Żywkowo, a village in the north of Poland that has more storks than people. A guide counts the nests, the pairs, and the young for a group of visitors. The details will be checked.
 - **Conversation:** with Piotr, who keeps a stall at the Stary Kleparz market in Kraków. Buy fruit and vegetables for a party of twelve, by the kilogram, the jar, and the piece. He is out of several things.
 - **Written form:** a shopping list sent as a text message, and an order from an online grocery with its quantities.
 - **First idea for the plate:** Józef Pankiewicz, *Targ na jarzyny na placu za Żelazną Bramą* (1888). The second choice is Józef Chełmoński, *Targ na konie w Bałcie* (1879).
@@ -89,11 +89,11 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 ### 5. Counting People
 
-- **Graded reading:** Lech, Czech, and Rus. The legend says that three brothers went looking for land. Rus went east and Czech went south. Lech saw a white eagle on its nest against the red of the evening sky, and he stayed and built a town, which he called Gniezno. The white eagle on red is the arms of Poland. It is a legend and is told as one. The version to follow will be checked.
+- **Graded reading:** the three bards. Poles call Mickiewicz, Słowacki, and Krasiński *trzej wieszcze*. All three wrote abroad, when there was no Poland on the map, and none of the three ever saw Warsaw free. Two of them now lie at Wawel beside the kings. The details will be checked.
 - **To learn by heart:** *Gdzie dwóch się bije, tam trzeci korzysta*, the proverb.
 - **Listening:** a guide counts her group onto a bus. There are two men from Chicago, three women from Toronto, a couple with two children, and five students.
-- **Conversation, long-tail:** with Agnieszka, a guide in Wrocław, where hundreds of small bronze dwarfs stand in the streets. The first was put up in memory of the Orange Alternative, which painted dwarfs on walls in the 1980s to mock the government. Your group has scattered to hunt for them. Tell her how many people you came with, how many are missing, and how many dwarfs each has found. The details will be checked.
-- **First idea for the plate:** Leon Wyczółkowski, *Rybacy brodzący* (1891), an oil of two fishermen. The second choice is Aleksander Gierymski, *Piaskarze* (1887).
+- **Conversation, long-tail:** with Agnieszka, a guide at the castle of Malbork, the largest brick castle in the world, which the Teutonic Knights built. Your group has scattered through its courtyards. Tell her how many people you came with, how many are missing, and where each pair was last seen. The details will be checked.
+- **First idea for the plate:** Leon Wyczółkowski, *Rybacy brodzący* (1891), an oil of two fishermen. The second choice is Józef Brandt, *Wyjazd z Wilanowa Jana III i Marysieńki* (1897).
 
 #### Core
 
@@ -110,6 +110,6 @@ A passage about a family and its guests to complete with plural forms in every c
 ## Balance
 
 - The twenty-first century is in the online grocery order in Lesson 2, the wedding plans in Lesson 3, the news and the social media post in Lesson 4, and the tour of Wrocław in Lesson 5.
-- The long-tail pieces are the goats of Poznań in Lesson 2 and the dwarfs of Wrocław in Lesson 5.
+- The long-tail pieces are the storks of Żywkowo in Lesson 2 and the lost group at Malbork in Lesson 5.
 - The photographs from Chicago in Lesson 1 are for a learner whose family emigrated. Radio Free Europe in Lesson 4 is a story of Poles abroad speaking to Poles at home.
-- The Union of Lublin, the ration cards, *Wesele*, and Lech and the white eagle are what an educated Pole knows.
+- The Union of Lublin, the ration cards, *Wesele*, and the three bards are what an educated Pole knows.

@@ -41,7 +41,7 @@ How a unit is written now:
 5. One walk-through of the unit on the cheaper model, with `tools/audit-brief.md`. Fix what it finds, and put anything general into the brief.
 6. `tools/art-review-page.py`, from number 48.
 
-Before the A2 authors start, change these pieces in the A2 outlines, because A1 has now used their subjects: the milk bar (A2, Unit 2, Lesson 5), the dwarfs of Wrocław and the legend of Lech (A2, Unit 4, Lesson 5), the goats of Poznań and the ration cards of 1981 (A2, Unit 4), and Copernicus (A2, Unit 5).
+The A2 outlines were changed on December 22 where A1 had used their subjects (the milk bar, the dwarfs of Wrocław, Lech, the goats of Poznań, Wieliczka, and Copernicus). The ration cards of the 1980s stay as a reading in A2, Unit 4, though a conversation in A1, Unit 4, is set in a store of 1981.
 
 After Polish: build the Mac app for Reggie's mother. Telling her how to open an unsigned app is a last resort.
 

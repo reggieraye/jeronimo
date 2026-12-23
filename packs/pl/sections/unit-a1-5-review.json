@@ -1,0 +1,945 @@
+{
+  "id": "unit-a1-5-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: numbers, time, and the plural",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the words in parentheses in the plural.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Zofia ma ___. (niebieskie oko)",
+                  "answers": [
+                    "niebieskie oczy",
+                    "Zofia ma niebieskie oczy.",
+                    "Niebieskie oczy"
+                  ],
+                  "items": [
+                    "pl.noun.oko",
+                    "pl.word.niebieski",
+                    "pl.rule.irregular-plurals",
+                    "pl.rule.adjective-plural-in-e"
+                  ]
+                },
+                {
+                  "prompt": "Babcia ma ___. (zimna ręka)",
+                  "answers": [
+                    "zimne ręce",
+                    "Babcia ma zimne ręce.",
+                    "Zimne ręce"
+                  ],
+                  "items": [
+                    "pl.noun.reka",
+                    "pl.word.zimny",
+                    "pl.rule.irregular-plurals",
+                    "pl.rule.adjective-plural-in-e"
+                  ]
+                },
+                {
+                  "prompt": "___ są duże. (ten pokój)",
+                  "answers": [
+                    "Te pokoje",
+                    "Te pokoje są duże.",
+                    "te pokoje"
+                  ],
+                  "items": [
+                    "pl.noun.pokoj",
+                    "pl.rule.plural-in-e",
+                    "pl.rule.adjective-plural-in-e"
+                  ]
+                },
+                {
+                  "prompt": "Ten pokój ma ___. (wysokie okno)",
+                  "answers": [
+                    "wysokie okna",
+                    "Ten pokój ma wysokie okna.",
+                    "Wysokie okna"
+                  ],
+                  "items": [
+                    "pl.noun.okno",
+                    "pl.word.wysoki",
+                    "pl.rule.plural-neuter-in-a",
+                    "pl.rule.adjective-plural-in-e"
+                  ]
+                },
+                {
+                  "prompt": "Gdzie są ___? (moja książka)",
+                  "answers": [
+                    "moje książki",
+                    "Gdzie są moje książki?",
+                    "Moje książki"
+                  ],
+                  "items": [
+                    "pl.noun.ksiazka",
+                    "pl.rule.plural-in-y-and-i",
+                    "pl.rule.adjective-plural-in-e"
+                  ]
+                },
+                {
+                  "prompt": "Ewa kupuje ___. (świeża bułka)",
+                  "answers": [
+                    "świeże bułki",
+                    "Ewa kupuje świeże bułki.",
+                    "Świeże bułki"
+                  ],
+                  "items": [
+                    "pl.noun.bulka",
+                    "pl.word.swiezy",
+                    "pl.verb.kupowac",
+                    "pl.rule.accusative-plural-nouns",
+                    "pl.rule.accusative-plural-adjectives"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the noun in parentheses in the plural, in the form that the number or the words before the gap call for.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Na stole są dwie ___. (butelka)",
+                  "answers": [
+                    "butelki",
+                    "Na stole są dwie butelki.",
+                    "Butelki"
+                  ],
+                  "items": [
+                    "pl.noun.butelka",
+                    "pl.rule.jeden-and-dwa",
+                    "pl.rule.two-three-four-nominative-plural"
+                  ]
+                },
+                {
+                  "prompt": "W tym hotelu jest dwanaście ___. (pokój)",
+                  "answers": [
+                    "pokoi",
+                    "W tym hotelu jest dwanaście pokoi.",
+                    "Pokoi"
+                  ],
+                  "items": [
+                    "pl.noun.pokoj",
+                    "pl.noun.hotel",
+                    "pl.rule.five-and-above-genitive-plural",
+                    "pl.rule.genitive-plural-masculine"
+                  ]
+                },
+                {
+                  "prompt": "Tydzień ma siedem ___. (dzień)",
+                  "answers": [
+                    "dni",
+                    "Tydzień ma siedem dni.",
+                    "Dni"
+                  ],
+                  "items": [
+                    "pl.noun.dzien",
+                    "pl.noun.tydzien",
+                    "pl.rule.five-and-above-genitive-plural",
+                    "pl.rule.genitive-plural-masculine"
+                  ]
+                },
+                {
+                  "prompt": "Marek ma dwadzieścia dwa ___. (rok)",
+                  "answers": [
+                    "lata",
+                    "Marek ma dwadzieścia dwa lata.",
+                    "Lata"
+                  ],
+                  "items": [
+                    "pl.noun.rok",
+                    "pl.rule.saying-your-age",
+                    "pl.rule.two-three-four-nominative-plural"
+                  ]
+                },
+                {
+                  "prompt": "Anna ma kilka ___. (książka)",
+                  "answers": [
+                    "książek",
+                    "Anna ma kilka książek.",
+                    "Książek"
+                  ],
+                  "items": [
+                    "pl.noun.ksiazka",
+                    "pl.word.kilka",
+                    "pl.rule.five-and-above-genitive-plural",
+                    "pl.rule.genitive-plural-feminine-neuter"
+                  ]
+                },
+                {
+                  "prompt": "Agnieszka waży kilo ___. (pomidor)",
+                  "answers": [
+                    "pomidorów",
+                    "Agnieszka waży kilo pomidorów.",
+                    "Pomidorów"
+                  ],
+                  "items": [
+                    "pl.noun.pomidor",
+                    "pl.noun.kilo",
+                    "pl.verb.wazyc",
+                    "pl.rule.measure-with-genitive",
+                    "pl.rule.genitive-plural-masculine"
+                  ]
+                },
+                {
+                  "prompt": "Dzisiaj na targu nie ma ___. (jagoda)",
+                  "answers": [
+                    "jagód",
+                    "Dzisiaj na targu nie ma jagód.",
+                    "Jagód"
+                  ],
+                  "items": [
+                    "pl.noun.jagoda",
+                    "pl.noun.targ",
+                    "pl.chunk.nie-ma",
+                    "pl.rule.measure-with-genitive"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the hour in parentheses in words, in the form that the sentence needs. After *wpół do*, write the hour that is coming.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Anna wstaje o ___ rano. (7:00)",
+                  "answers": [
+                    "siódmej",
+                    "Anna wstaje o siódmej rano.",
+                    "Siódmej"
+                  ],
+                  "items": [
+                    "pl.verb.wstawac",
+                    "pl.word.rano",
+                    "pl.rule.at-an-hour"
+                  ]
+                },
+                {
+                  "prompt": "Która godzina? Jest ___. (4:00)",
+                  "answers": [
+                    "czwarta",
+                    "Która godzina? Jest czwarta.",
+                    "Czwarta"
+                  ],
+                  "items": [
+                    "pl.chunk.ktora-godzina",
+                    "pl.rule.hour-is-ordinal"
+                  ]
+                },
+                {
+                  "prompt": "Marek pracuje od dziewiątej do ___. (5:00)",
+                  "answers": [
+                    "piątej",
+                    "Marek pracuje od dziewiątej do piątej.",
+                    "Piątej"
+                  ],
+                  "items": [
+                    "pl.rule.from-until-an-hour",
+                    "pl.verb.pracowac"
+                  ]
+                },
+                {
+                  "prompt": "Jest wpół do ___. (11:30)",
+                  "answers": [
+                    "dwunastej",
+                    "Jest wpół do dwunastej.",
+                    "Dwunastej"
+                  ],
+                  "items": [
+                    "pl.chunk.wpol-do",
+                    "pl.rule.half-past-wpol-do"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci kładą się o wpół do ___. (8:30)",
+                  "answers": [
+                    "dziewiątej",
+                    "Dzieci kładą się o wpół do dziewiątej.",
+                    "Dziewiątej"
+                  ],
+                  "items": [
+                    "pl.chunk.wpol-do",
+                    "pl.rule.half-past-wpol-do",
+                    "pl.verb.klasc-sie",
+                    "pl.rule.at-an-hour"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. It is said to a friend. Say it politely to the person named in parentheses, with *pan*, *pani*, or *państwo* in the form that fits. Write the whole question.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mówisz po angielsku? (to a woman)",
+                  "answers": [
+                    "Czy pani mówi po angielsku?",
+                    "Czy mówi pani po angielsku?",
+                    "Mówi pani po angielsku?",
+                    "Pani mówi po angielsku?"
+                  ],
+                  "items": [
+                    "pl.word.pani",
+                    "pl.verb.mowic",
+                    "pl.rule.pan-pani-third-person"
+                  ]
+                },
+                {
+                  "prompt": "Macie rezerwację? (to a couple)",
+                  "answers": [
+                    "Czy państwo mają rezerwację?",
+                    "Czy mają państwo rezerwację?",
+                    "Mają państwo rezerwację?",
+                    "Państwo mają rezerwację?"
+                  ],
+                  "items": [
+                    "pl.word.panstwo",
+                    "pl.noun.rezerwacja",
+                    "pl.rule.pan-pani-third-person"
+                  ]
+                },
+                {
+                  "prompt": "Możesz powtórzyć? (to a man)",
+                  "answers": [
+                    "Czy może pan powtórzyć?",
+                    "Czy pan może powtórzyć?",
+                    "Może pan powtórzyć?",
+                    "Pan może powtórzyć?"
+                  ],
+                  "items": [
+                    "pl.word.pan",
+                    "pl.chunk.prosze-powtorzyc",
+                    "pl.rule.czy-moze-pan"
+                  ]
+                },
+                {
+                  "prompt": "Czy to jest twój paszport? (to a man)",
+                  "answers": [
+                    "Czy to jest pana paszport?",
+                    "Czy to pana paszport?",
+                    "To jest pana paszport?",
+                    "To pana paszport?"
+                  ],
+                  "items": [
+                    "pl.noun.paszport",
+                    "pl.rule.cases-of-pan-and-pani"
+                  ]
+                },
+                {
+                  "prompt": "Boli cię głowa? (to a woman)",
+                  "answers": [
+                    "Boli panią głowa?",
+                    "Czy boli panią głowa?",
+                    "Czy panią boli głowa?",
+                    "Panią boli głowa?",
+                    "Głowa panią boli?",
+                    "Czy głowa panią boli?"
+                  ],
+                  "items": [
+                    "pl.verb.bolec",
+                    "pl.noun.glowa",
+                    "pl.rule.cases-of-pan-and-pani",
+                    "pl.rule.boli-and-bola"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into Polish.",
+              "prompts": [
+                {
+                  "prompt": "Her hair is long and dark.",
+                  "answers": [
+                    "Jej włosy są długie i ciemne.",
+                    "Jej włosy są ciemne i długie.",
+                    "Włosy ma długie i ciemne.",
+                    "Włosy ma ciemne i długie.",
+                    "Ona ma włosy długie i ciemne.",
+                    "Ona ma włosy ciemne i długie.",
+                    "Ma włosy długie i ciemne.",
+                    "Ma włosy ciemne i długie.",
+                    "Ona ma długie i ciemne włosy.",
+                    "Ona ma długie, ciemne włosy.",
+                    "Ona ma ciemne i długie włosy.",
+                    "Ma długie i ciemne włosy.",
+                    "Ma długie, ciemne włosy.",
+                    "Ona ma długie ciemne włosy.",
+                    "Ma długie ciemne włosy."
+                  ],
+                  "items": [
+                    "pl.noun.wlosy",
+                    "pl.word.dlugi",
+                    "pl.word.ciemny",
+                    "pl.rule.nouns-with-only-a-plural",
+                    "pl.rule.adjective-plural-in-e"
+                  ]
+                },
+                {
+                  "prompt": "My sister is thirty-two years old.",
+                  "answers": [
+                    "Moja siostra ma trzydzieści dwa lata.",
+                    "Moja siostra ma 32 lata.",
+                    "Siostra ma trzydzieści dwa lata.",
+                    "Siostra ma 32 lata."
+                  ],
+                  "items": [
+                    "pl.noun.siostra",
+                    "pl.noun.rok",
+                    "pl.rule.saying-your-age",
+                    "pl.rule.two-three-four-nominative-plural"
+                  ]
+                },
+                {
+                  "prompt": "On Friday I finish work at half past four.",
+                  "answers": [
+                    "W piątek kończę pracę o wpół do piątej.",
+                    "W piątek o wpół do piątej kończę pracę.",
+                    "Kończę pracę w piątek o wpół do piątej.",
+                    "W piątek pracę kończę o wpół do piątej.",
+                    "Ja w piątek kończę pracę o wpół do piątej.",
+                    "W piątek ja kończę pracę o wpół do piątej.",
+                    "W piątek kończę pracę o czwartej trzydzieści.",
+                    "W piątek o czwartej trzydzieści kończę pracę.",
+                    "Kończę pracę w piątek o czwartej trzydzieści.",
+                    "W piątek pracę kończę o czwartej trzydzieści.",
+                    "Ja w piątek kończę pracę o czwartej trzydzieści.",
+                    "W piątek ja kończę pracę o czwartej trzydzieści.",
+                    "W piątek kończę pracę o 4:30.",
+                    "W piątek o 4:30 kończę pracę.",
+                    "Kończę pracę w piątek o 4:30.",
+                    "W piątek pracę kończę o 4:30.",
+                    "Ja w piątek kończę pracę o 4:30.",
+                    "W piątek ja kończę pracę o 4:30.",
+                    "W piątek kończę pracę o 16:30.",
+                    "W piątek o 16:30 kończę pracę.",
+                    "Kończę pracę w piątek o 16:30.",
+                    "W piątek pracę kończę o 16:30.",
+                    "Ja w piątek kończę pracę o 16:30.",
+                    "W piątek ja kończę pracę o 16:30.",
+                    "W piątek kończę pracę o szesnastej trzydzieści.",
+                    "W piątek o szesnastej trzydzieści kończę pracę.",
+                    "Kończę pracę w piątek o szesnastej trzydzieści.",
+                    "W piątek pracę kończę o szesnastej trzydzieści.",
+                    "Ja w piątek kończę pracę o szesnastej trzydzieści.",
+                    "W piątek ja kończę pracę o szesnastej trzydzieści."
+                  ],
+                  "items": [
+                    "pl.verb.konczyc",
+                    "pl.noun.praca",
+                    "pl.chunk.wpol-do",
+                    "pl.rule.half-past-wpol-do",
+                    "pl.rule.on-a-day",
+                    "pl.rule.at-an-hour"
+                  ]
+                },
+                {
+                  "prompt": "I would like to pay by card.",
+                  "answers": [
+                    "Chciałbym zapłacić kartą.",
+                    "Chciałbym płacić kartą.",
+                    "Chciałabym zapłacić kartą.",
+                    "Chciałabym płacić kartą."
+                  ],
+                  "items": [
+                    "pl.chunk.chcialbym",
+                    "pl.noun.karta",
+                    "pl.verb.placic"
+                  ]
+                },
+                {
+                  "prompt": "I like these gloves, but they are too expensive.",
+                  "answers": [
+                    "Lubię te rękawiczki, ale są za drogie.",
+                    "Lubię te rękawiczki, ale one są za drogie.",
+                    "Ja lubię te rękawiczki, ale są za drogie.",
+                    "Ja lubię te rękawiczki, ale one są za drogie.",
+                    "Te rękawiczki lubię, ale są za drogie.",
+                    "Te rękawiczki lubię, ale one są za drogie."
+                  ],
+                  "items": [
+                    "pl.noun.rekawiczka",
+                    "pl.word.drogi",
+                    "pl.word.za-too",
+                    "pl.rule.accusative-plural-nouns",
+                    "pl.rule.za-before-adjective"
+                  ]
+                },
+                {
+                  "prompt": "A kilo of pears and five lemons, please.",
+                  "answers": [
+                    "Poproszę kilo gruszek i pięć cytryn.",
+                    "Poproszę kilogram gruszek i pięć cytryn.",
+                    "Proszę kilo gruszek i pięć cytryn.",
+                    "Proszę kilogram gruszek i pięć cytryn.",
+                    "Kilo gruszek i pięć cytryn, proszę.",
+                    "Kilo gruszek i pięć cytryn, poproszę.",
+                    "Kilogram gruszek i pięć cytryn, proszę.",
+                    "Kilogram gruszek i pięć cytryn, poproszę.",
+                    "Chciałbym kilo gruszek i pięć cytryn.",
+                    "Chciałbym kilogram gruszek i pięć cytryn.",
+                    "Chciałabym kilo gruszek i pięć cytryn.",
+                    "Chciałabym kilogram gruszek i pięć cytryn."
+                  ],
+                  "items": [
+                    "pl.noun.gruszka",
+                    "pl.noun.cytryna",
+                    "pl.noun.kilo",
+                    "pl.chunk.poprosze",
+                    "pl.rule.measure-with-genitive",
+                    "pl.rule.five-and-above-genitive-plural",
+                    "pl.rule.genitive-plural-feminine-neuter"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Te drzwi są zamknięte, a okna są otwarte.",
+                  "target": true,
+                  "answers": [
+                    "This door is closed, and the windows are open.",
+                    "This door is closed, but the windows are open.",
+                    "This door is closed and the windows are open.",
+                    "This door is closed but the windows are open.",
+                    "This door is closed, while the windows are open.",
+                    "The door is closed, and the windows are open.",
+                    "The door is closed, but the windows are open.",
+                    "The door is closed and the windows are open.",
+                    "The door is closed but the windows are open.",
+                    "The door is closed, while the windows are open.",
+                    "These doors are closed, and the windows are open.",
+                    "These doors are closed, but the windows are open.",
+                    "These doors are closed and the windows are open.",
+                    "These doors are closed but the windows are open.",
+                    "These doors are closed, while the windows are open.",
+                    "The doors are closed, and the windows are open.",
+                    "The doors are closed, but the windows are open.",
+                    "The doors are closed and the windows are open.",
+                    "The doors are closed but the windows are open.",
+                    "The doors are closed, while the windows are open.",
+                    "This door is shut, and the windows are open.",
+                    "This door is shut, but the windows are open.",
+                    "This door is shut and the windows are open.",
+                    "This door is shut but the windows are open.",
+                    "This door is shut, while the windows are open.",
+                    "The door is shut, and the windows are open.",
+                    "The door is shut, but the windows are open.",
+                    "The door is shut and the windows are open.",
+                    "The door is shut but the windows are open.",
+                    "The door is shut, while the windows are open.",
+                    "These doors are shut, and the windows are open.",
+                    "These doors are shut, but the windows are open.",
+                    "These doors are shut and the windows are open.",
+                    "These doors are shut but the windows are open.",
+                    "These doors are shut, while the windows are open.",
+                    "The doors are shut, and the windows are open.",
+                    "The doors are shut, but the windows are open.",
+                    "The doors are shut and the windows are open.",
+                    "The doors are shut but the windows are open.",
+                    "The doors are shut, while the windows are open."
+                  ],
+                  "items": [
+                    "pl.noun.drzwi",
+                    "pl.noun.okno",
+                    "pl.word.zamkniety",
+                    "pl.word.otwarty",
+                    "pl.rule.nouns-with-only-a-plural",
+                    "pl.rule.plural-neuter-in-a"
+                  ]
+                },
+                {
+                  "prompt": "W tym hotelu jest ponad dwieście pokoi.",
+                  "target": true,
+                  "answers": [
+                    "There are over two hundred rooms in this hotel.",
+                    "There are over 200 rooms in this hotel.",
+                    "There are more than two hundred rooms in this hotel.",
+                    "There are more than 200 rooms in this hotel.",
+                    "This hotel has over two hundred rooms.",
+                    "This hotel has over 200 rooms.",
+                    "This hotel has more than two hundred rooms.",
+                    "This hotel has more than 200 rooms.",
+                    "The hotel has over two hundred rooms.",
+                    "The hotel has over 200 rooms.",
+                    "The hotel has more than two hundred rooms.",
+                    "The hotel has more than 200 rooms.",
+                    "In this hotel, there are over two hundred rooms.",
+                    "In this hotel, there are over 200 rooms.",
+                    "In this hotel, there are more than two hundred rooms.",
+                    "In this hotel, there are more than 200 rooms.",
+                    "In this hotel there are over two hundred rooms.",
+                    "In this hotel there are over 200 rooms.",
+                    "In this hotel there are more than two hundred rooms.",
+                    "In this hotel there are more than 200 rooms."
+                  ],
+                  "items": [
+                    "pl.word.ponad",
+                    "pl.word.dwiescie",
+                    "pl.noun.hotel",
+                    "pl.rule.five-and-above-genitive-plural",
+                    "pl.rule.genitive-plural-masculine"
+                  ]
+                },
+                {
+                  "prompt": "Zwykle wstaję o wpół do siódmej i wychodzę z domu przed ósmą.",
+                  "target": true,
+                  "answers": [
+                    "I usually get up at half past six and leave home before eight.",
+                    "I usually get up at half past six and leave home before eight o'clock.",
+                    "I usually get up at half past six and leave home before 8:00.",
+                    "I usually get up at half past six and leave the house before eight.",
+                    "I usually get up at half past six and leave the house before eight o'clock.",
+                    "I usually get up at half past six and leave the house before 8:00.",
+                    "I usually get up at half past six and I leave home before eight.",
+                    "I usually get up at half past six and I leave home before eight o'clock.",
+                    "I usually get up at half past six and I leave home before 8:00.",
+                    "I usually get up at half past six and I leave the house before eight.",
+                    "I usually get up at half past six and I leave the house before eight o'clock.",
+                    "I usually get up at half past six and I leave the house before 8:00.",
+                    "I usually get up at half past six, and I leave home before eight.",
+                    "I usually get up at half past six, and I leave home before eight o'clock.",
+                    "I usually get up at half past six, and I leave home before 8:00.",
+                    "I usually get up at half past six, and I leave the house before eight.",
+                    "I usually get up at half past six, and I leave the house before eight o'clock.",
+                    "I usually get up at half past six, and I leave the house before 8:00.",
+                    "I usually get up at six thirty and leave home before eight.",
+                    "I usually get up at six thirty and leave home before eight o'clock.",
+                    "I usually get up at six thirty and leave home before 8:00.",
+                    "I usually get up at six thirty and leave the house before eight.",
+                    "I usually get up at six thirty and leave the house before eight o'clock.",
+                    "I usually get up at six thirty and leave the house before 8:00.",
+                    "I usually get up at six thirty and I leave home before eight.",
+                    "I usually get up at six thirty and I leave home before eight o'clock.",
+                    "I usually get up at six thirty and I leave home before 8:00.",
+                    "I usually get up at six thirty and I leave the house before eight.",
+                    "I usually get up at six thirty and I leave the house before eight o'clock.",
+                    "I usually get up at six thirty and I leave the house before 8:00.",
+                    "I usually get up at six thirty, and I leave home before eight.",
+                    "I usually get up at six thirty, and I leave home before eight o'clock.",
+                    "I usually get up at six thirty, and I leave home before 8:00.",
+                    "I usually get up at six thirty, and I leave the house before eight.",
+                    "I usually get up at six thirty, and I leave the house before eight o'clock.",
+                    "I usually get up at six thirty, and I leave the house before 8:00.",
+                    "I usually get up at 6:30 and leave home before eight.",
+                    "I usually get up at 6:30 and leave home before eight o'clock.",
+                    "I usually get up at 6:30 and leave home before 8:00.",
+                    "I usually get up at 6:30 and leave the house before eight.",
+                    "I usually get up at 6:30 and leave the house before eight o'clock.",
+                    "I usually get up at 6:30 and leave the house before 8:00.",
+                    "I usually get up at 6:30 and I leave home before eight.",
+                    "I usually get up at 6:30 and I leave home before eight o'clock.",
+                    "I usually get up at 6:30 and I leave home before 8:00.",
+                    "I usually get up at 6:30 and I leave the house before eight.",
+                    "I usually get up at 6:30 and I leave the house before eight o'clock.",
+                    "I usually get up at 6:30 and I leave the house before 8:00.",
+                    "I usually get up at 6:30, and I leave home before eight.",
+                    "I usually get up at 6:30, and I leave home before eight o'clock.",
+                    "I usually get up at 6:30, and I leave home before 8:00.",
+                    "I usually get up at 6:30, and I leave the house before eight.",
+                    "I usually get up at 6:30, and I leave the house before eight o'clock.",
+                    "I usually get up at 6:30, and I leave the house before 8:00.",
+                    "Usually I get up at half past six and leave home before eight.",
+                    "Usually I get up at half past six and leave home before eight o'clock.",
+                    "Usually I get up at half past six and leave home before 8:00.",
+                    "Usually I get up at half past six and leave the house before eight.",
+                    "Usually I get up at half past six and leave the house before eight o'clock.",
+                    "Usually I get up at half past six and leave the house before 8:00.",
+                    "Usually I get up at half past six and I leave home before eight.",
+                    "Usually I get up at half past six and I leave home before eight o'clock.",
+                    "Usually I get up at half past six and I leave home before 8:00.",
+                    "Usually I get up at half past six and I leave the house before eight.",
+                    "Usually I get up at half past six and I leave the house before eight o'clock.",
+                    "Usually I get up at half past six and I leave the house before 8:00.",
+                    "Usually I get up at half past six, and I leave home before eight.",
+                    "Usually I get up at half past six, and I leave home before eight o'clock.",
+                    "Usually I get up at half past six, and I leave home before 8:00.",
+                    "Usually I get up at half past six, and I leave the house before eight.",
+                    "Usually I get up at half past six, and I leave the house before eight o'clock.",
+                    "Usually I get up at half past six, and I leave the house before 8:00.",
+                    "Usually I get up at six thirty and leave home before eight.",
+                    "Usually I get up at six thirty and leave home before eight o'clock.",
+                    "Usually I get up at six thirty and leave home before 8:00.",
+                    "Usually I get up at six thirty and leave the house before eight.",
+                    "Usually I get up at six thirty and leave the house before eight o'clock.",
+                    "Usually I get up at six thirty and leave the house before 8:00.",
+                    "Usually I get up at six thirty and I leave home before eight.",
+                    "Usually I get up at six thirty and I leave home before eight o'clock.",
+                    "Usually I get up at six thirty and I leave home before 8:00.",
+                    "Usually I get up at six thirty and I leave the house before eight.",
+                    "Usually I get up at six thirty and I leave the house before eight o'clock.",
+                    "Usually I get up at six thirty and I leave the house before 8:00.",
+                    "Usually I get up at six thirty, and I leave home before eight.",
+                    "Usually I get up at six thirty, and I leave home before eight o'clock.",
+                    "Usually I get up at six thirty, and I leave home before 8:00.",
+                    "Usually I get up at six thirty, and I leave the house before eight.",
+                    "Usually I get up at six thirty, and I leave the house before eight o'clock.",
+                    "Usually I get up at six thirty, and I leave the house before 8:00.",
+                    "Usually I get up at 6:30 and leave home before eight.",
+                    "Usually I get up at 6:30 and leave home before eight o'clock.",
+                    "Usually I get up at 6:30 and leave home before 8:00.",
+                    "Usually I get up at 6:30 and leave the house before eight.",
+                    "Usually I get up at 6:30 and leave the house before eight o'clock.",
+                    "Usually I get up at 6:30 and leave the house before 8:00.",
+                    "Usually I get up at 6:30 and I leave home before eight.",
+                    "Usually I get up at 6:30 and I leave home before eight o'clock.",
+                    "Usually I get up at 6:30 and I leave home before 8:00.",
+                    "Usually I get up at 6:30 and I leave the house before eight.",
+                    "Usually I get up at 6:30 and I leave the house before eight o'clock.",
+                    "Usually I get up at 6:30 and I leave the house before 8:00.",
+                    "Usually I get up at 6:30, and I leave home before eight.",
+                    "Usually I get up at 6:30, and I leave home before eight o'clock.",
+                    "Usually I get up at 6:30, and I leave home before 8:00.",
+                    "Usually I get up at 6:30, and I leave the house before eight.",
+                    "Usually I get up at 6:30, and I leave the house before eight o'clock.",
+                    "Usually I get up at 6:30, and I leave the house before 8:00.",
+                    "Usually, I get up at half past six and leave home before eight.",
+                    "Usually, I get up at half past six and leave home before eight o'clock.",
+                    "Usually, I get up at half past six and leave home before 8:00.",
+                    "Usually, I get up at half past six and leave the house before eight.",
+                    "Usually, I get up at half past six and leave the house before eight o'clock.",
+                    "Usually, I get up at half past six and leave the house before 8:00.",
+                    "Usually, I get up at half past six and I leave home before eight.",
+                    "Usually, I get up at half past six and I leave home before eight o'clock.",
+                    "Usually, I get up at half past six and I leave home before 8:00.",
+                    "Usually, I get up at half past six and I leave the house before eight.",
+                    "Usually, I get up at half past six and I leave the house before eight o'clock.",
+                    "Usually, I get up at half past six and I leave the house before 8:00.",
+                    "Usually, I get up at half past six, and I leave home before eight.",
+                    "Usually, I get up at half past six, and I leave home before eight o'clock.",
+                    "Usually, I get up at half past six, and I leave home before 8:00.",
+                    "Usually, I get up at half past six, and I leave the house before eight.",
+                    "Usually, I get up at half past six, and I leave the house before eight o'clock.",
+                    "Usually, I get up at half past six, and I leave the house before 8:00.",
+                    "Usually, I get up at six thirty and leave home before eight.",
+                    "Usually, I get up at six thirty and leave home before eight o'clock.",
+                    "Usually, I get up at six thirty and leave home before 8:00.",
+                    "Usually, I get up at six thirty and leave the house before eight.",
+                    "Usually, I get up at six thirty and leave the house before eight o'clock.",
+                    "Usually, I get up at six thirty and leave the house before 8:00.",
+                    "Usually, I get up at six thirty and I leave home before eight.",
+                    "Usually, I get up at six thirty and I leave home before eight o'clock.",
+                    "Usually, I get up at six thirty and I leave home before 8:00.",
+                    "Usually, I get up at six thirty and I leave the house before eight.",
+                    "Usually, I get up at six thirty and I leave the house before eight o'clock.",
+                    "Usually, I get up at six thirty and I leave the house before 8:00.",
+                    "Usually, I get up at six thirty, and I leave home before eight.",
+                    "Usually, I get up at six thirty, and I leave home before eight o'clock.",
+                    "Usually, I get up at six thirty, and I leave home before 8:00.",
+                    "Usually, I get up at six thirty, and I leave the house before eight.",
+                    "Usually, I get up at six thirty, and I leave the house before eight o'clock.",
+                    "Usually, I get up at six thirty, and I leave the house before 8:00.",
+                    "Usually, I get up at 6:30 and leave home before eight.",
+                    "Usually, I get up at 6:30 and leave home before eight o'clock.",
+                    "Usually, I get up at 6:30 and leave home before 8:00.",
+                    "Usually, I get up at 6:30 and leave the house before eight.",
+                    "Usually, I get up at 6:30 and leave the house before eight o'clock.",
+                    "Usually, I get up at 6:30 and leave the house before 8:00.",
+                    "Usually, I get up at 6:30 and I leave home before eight.",
+                    "Usually, I get up at 6:30 and I leave home before eight o'clock.",
+                    "Usually, I get up at 6:30 and I leave home before 8:00.",
+                    "Usually, I get up at 6:30 and I leave the house before eight.",
+                    "Usually, I get up at 6:30 and I leave the house before eight o'clock.",
+                    "Usually, I get up at 6:30 and I leave the house before 8:00.",
+                    "Usually, I get up at 6:30, and I leave home before eight.",
+                    "Usually, I get up at 6:30, and I leave home before eight o'clock.",
+                    "Usually, I get up at 6:30, and I leave home before 8:00.",
+                    "Usually, I get up at 6:30, and I leave the house before eight.",
+                    "Usually, I get up at 6:30, and I leave the house before eight o'clock.",
+                    "Usually, I get up at 6:30, and I leave the house before 8:00."
+                  ],
+                  "items": [
+                    "pl.word.zwykle",
+                    "pl.verb.wstawac",
+                    "pl.verb.wychodzic",
+                    "pl.chunk.wpol-do",
+                    "pl.word.przed",
+                    "pl.rule.half-past-wpol-do",
+                    "pl.rule.po-and-przed"
+                  ]
+                },
+                {
+                  "prompt": "Proszę usiąść. Co panią boli?",
+                  "target": true,
+                  "answers": [
+                    "Please sit down. What is hurting you?",
+                    "Please sit down. What hurts?",
+                    "Please sit down. What hurts you?",
+                    "Please sit down. Where does it hurt?",
+                    "Please sit down. What's hurting you?",
+                    "Please sit down. What is hurting?",
+                    "Please take a seat. What is hurting you?",
+                    "Please take a seat. What hurts?",
+                    "Please take a seat. What hurts you?",
+                    "Please take a seat. Where does it hurt?",
+                    "Please take a seat. What's hurting you?",
+                    "Please take a seat. What is hurting?",
+                    "Please have a seat. What is hurting you?",
+                    "Please have a seat. What hurts?",
+                    "Please have a seat. What hurts you?",
+                    "Please have a seat. Where does it hurt?",
+                    "Please have a seat. What's hurting you?",
+                    "Please have a seat. What is hurting?",
+                    "Sit down, please. What is hurting you?",
+                    "Sit down, please. What hurts?",
+                    "Sit down, please. What hurts you?",
+                    "Sit down, please. Where does it hurt?",
+                    "Sit down, please. What's hurting you?",
+                    "Sit down, please. What is hurting?",
+                    "Take a seat, please. What is hurting you?",
+                    "Take a seat, please. What hurts?",
+                    "Take a seat, please. What hurts you?",
+                    "Take a seat, please. Where does it hurt?",
+                    "Take a seat, please. What's hurting you?",
+                    "Take a seat, please. What is hurting?",
+                    "Have a seat, please. What is hurting you?",
+                    "Have a seat, please. What hurts?",
+                    "Have a seat, please. What hurts you?",
+                    "Have a seat, please. Where does it hurt?",
+                    "Have a seat, please. What's hurting you?",
+                    "Have a seat, please. What is hurting?",
+                    "Please be seated. What is hurting you?",
+                    "Please be seated. What hurts?",
+                    "Please be seated. What hurts you?",
+                    "Please be seated. Where does it hurt?",
+                    "Please be seated. What's hurting you?",
+                    "Please be seated. What is hurting?"
+                  ],
+                  "items": [
+                    "pl.chunk.prosze-usiasc",
+                    "pl.verb.bolec",
+                    "pl.rule.prosze-with-infinitive",
+                    "pl.rule.cases-of-pan-and-pani",
+                    "pl.rule.boli-and-bola"
+                  ]
+                },
+                {
+                  "prompt": "Na targu nie ma dziś truskawek, więc kupuję jagody.",
+                  "target": true,
+                  "answers": [
+                    "There are no strawberries at the market today, so I am buying blueberries.",
+                    "There are no strawberries at the market today, so I'm buying blueberries.",
+                    "There are no strawberries at the market today, so I buy blueberries.",
+                    "There are no strawberries at the market today, so I am getting blueberries.",
+                    "There are no strawberries at the market today, so I'm getting blueberries.",
+                    "There are no strawberries in the market today, so I am buying blueberries.",
+                    "There are no strawberries in the market today, so I'm buying blueberries.",
+                    "There are no strawberries in the market today, so I buy blueberries.",
+                    "There are no strawberries in the market today, so I am getting blueberries.",
+                    "There are no strawberries in the market today, so I'm getting blueberries.",
+                    "There are no strawberries today at the market, so I am buying blueberries.",
+                    "There are no strawberries today at the market, so I'm buying blueberries.",
+                    "There are no strawberries today at the market, so I buy blueberries.",
+                    "There are no strawberries today at the market, so I am getting blueberries.",
+                    "There are no strawberries today at the market, so I'm getting blueberries.",
+                    "Today there are no strawberries at the market, so I am buying blueberries.",
+                    "Today there are no strawberries at the market, so I'm buying blueberries.",
+                    "Today there are no strawberries at the market, so I buy blueberries.",
+                    "Today there are no strawberries at the market, so I am getting blueberries.",
+                    "Today there are no strawberries at the market, so I'm getting blueberries.",
+                    "Today, there are no strawberries at the market, so I am buying blueberries.",
+                    "Today, there are no strawberries at the market, so I'm buying blueberries.",
+                    "Today, there are no strawberries at the market, so I buy blueberries.",
+                    "Today, there are no strawberries at the market, so I am getting blueberries.",
+                    "Today, there are no strawberries at the market, so I'm getting blueberries.",
+                    "There aren't any strawberries at the market today, so I am buying blueberries.",
+                    "There aren't any strawberries at the market today, so I'm buying blueberries.",
+                    "There aren't any strawberries at the market today, so I buy blueberries.",
+                    "There aren't any strawberries at the market today, so I am getting blueberries.",
+                    "There aren't any strawberries at the market today, so I'm getting blueberries.",
+                    "The market has no strawberries today, so I am buying blueberries.",
+                    "The market has no strawberries today, so I'm buying blueberries.",
+                    "The market has no strawberries today, so I buy blueberries.",
+                    "The market has no strawberries today, so I am getting blueberries.",
+                    "The market has no strawberries today, so I'm getting blueberries.",
+                    "There are no strawberries at the market, so I am buying blueberries.",
+                    "There are no strawberries at the market, so I'm buying blueberries.",
+                    "There are no strawberries at the market, so I buy blueberries.",
+                    "There are no strawberries at the market, so I am getting blueberries.",
+                    "There are no strawberries at the market, so I'm getting blueberries."
+                  ],
+                  "items": [
+                    "pl.noun.targ",
+                    "pl.noun.truskawka",
+                    "pl.noun.jagoda",
+                    "pl.chunk.nie-ma",
+                    "pl.verb.kupowac",
+                    "pl.rule.accusative-plural-nouns"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the numbers as words.",
+              "text": [],
+              "dictation": [
+                "Moja córka ma brązowe oczy i ciemne włosy.",
+                "Mój brat ma dwadzieścia pięć lat i dwie córki.",
+                "Wstaję o siódmej i zaczynam pracę o dziewiątej.",
+                "Przepraszam, czy może pani powtórzyć pytanie?",
+                "Poproszę kilo pomidorów i pięć bułek.",
+                "Te spodnie są za duże, więc ich nie kupuję."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": "Write eight sentences in Polish about one day of your week, on which you work or study and then go shopping. Say how old you are. Say at what time you get up and at what time you leave home, and use *wpół do* once. Say from what time until what time you work or study. Say what you buy after work, with one thing by the piece and one by the kilogram. Say what one thing costs, and say that one thing is too expensive, with *za*. Write one polite question that you ask the seller, with *Czy mogę …?*, *Czy może pan …?*, or *Czy może pani …?* Say at what time you go to bed. Keep to the present tense. If you write that you are busy, write the form that fits you, *zajęta* or *zajęty*. You may use these words and phrases: *Mam … lat*, *Mam … lata*, *w poniedziałek*, *w sobotę*, *wstaję*, *wychodzę z domu*, *pracuję*, *studiuję*, *zaczynam pracę*, *kończę pracę*, *od ósmej do czwartej*, *o siódmej*, *o wpół do ósmej*, *rano*, *po południu*, *wieczorem*, *po pracy*, *idę do sklepu*, *idę na targ*, *kupuję*, *chleb*, *ser*, *dwie bułki*, *pięć bułek*, *kilo jabłek*, *pół kilo pomidorów*, *kilo gruszek*, *kosztuje*, *kosztują*, *złote*, *złotych*, *za drogi*, *za drogie*, *Czy mogę zapłacić kartą?*, *Czy może pan pomóc?*, *płacę kartą*, *płacę gotówką*, *wracam do domu*, and *kładę się*.",
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.saying-your-age",
+                    "pl.rule.at-an-hour",
+                    "pl.rule.half-past-wpol-do",
+                    "pl.rule.from-until-an-hour",
+                    "pl.rule.po-and-przed",
+                    "pl.rule.accusative-plural-nouns",
+                    "pl.rule.measure-with-genitive",
+                    "pl.rule.five-and-above-genitive-plural",
+                    "pl.rule.ile-kosztuja",
+                    "pl.rule.za-before-adjective",
+                    "pl.rule.czy-moge",
+                    "pl.rule.czy-moze-pan"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

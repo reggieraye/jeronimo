@@ -24,7 +24,8 @@ for folder in folders:
         picture['section'] = section['id']
         # An author may have kept the picture in a folder of its own.
         name = os.path.basename(picture['file'])
-        shutil.copy(f"{folder}/{picture['file']}", f"{out}/{name}")
+        source = next(s for s in (f"{folder}/{picture['file']}", f'{folder}/art/{name}', f'{folder}/{name}') if os.path.exists(s))
+        shutil.copy(source, f'{out}/{name}')
         picture['file'] = name
         pictures.append(picture)
 json.dump(pictures, open(f'{out}/pictures.json', 'w'), ensure_ascii=False, indent=2)

@@ -71,7 +71,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 ### 4. *Trzeba*, *Można*, *Wolno*, and *Warto*
 
-- **Graded reading:** the salt mine at Wieliczka. Salt has been mined there since the thirteenth century, and for hundreds of years it paid for a large part of the king's treasury. The legend says that Princess Kinga of Hungary threw her ring into a mine at home, and that the miners found it in the first block of salt at Wieliczka. A visitor must go down hundreds of steps. Below there is a chapel cut from salt, where one can hear a concert. The details will be checked.
+- **Graded reading:** the road to Morskie Oko in the Tatra mountains. The lake lies in the national park, and one cannot drive to it. A visitor must walk nine kilometers or ride in a wagon drawn by horses. In the park one may not leave the path, feed the animals, or swim in the lake. It is worth starting early, because thousands come on a summer day. The details will be checked.
 - **To learn by heart:** the first four lines of Kochanowski's "Na zdrowie", which begin *Ślachetne zdrowie*, copied from a public-domain edition.
 - **Listening:** a doctor tells a patient with the flu what must be done, what may be done, and what is not allowed.
 - **Conversation, long-tail:** with Zofia, a friend who has picked mushrooms every fall since she was a child. You have come back from the forest with a full basket, and she looks through it. Find out which ones may be eaten, which must be thrown away, and what one is never allowed to do with a mushroom one does not know. Poles pick mushrooms by the million, and the public health stations check a basket free of charge. That will be checked.
@@ -88,7 +88,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 ### 5. Wishes and Holidays
 
 - **Graded reading, long-tail:** Easter in Poland. On Holy Saturday families carry a small basket of food to church to be blessed, with bread, eggs, sausage, salt, and a lamb made of sugar. On Easter Monday, which is called *śmigus-dyngus*, people pour water over one another, and a stranger in the street is fair game. The custom is very old. The details will be checked.
-- **To learn by heart:** *Sto lat*, the song that Poles sing on a birthday, on a name day, and at a wedding. It is traditional and has no known author.
+- **To learn by heart:** the first two lines of the carol *Wśród nocnej ciszy*, copied from a public-domain hymnal or songbook that is named.
 - **Listening:** three voice messages left on a name day, from a grandmother, from a friend, and from a colleague at work.
 - **Conversation:** with Marek, on his name day. Many Poles keep the day of the saint whose name they bear, and some keep it with more care than a birthday. Arrive with flowers, give him your wishes, and ask how his family keeps Christmas Eve and Easter.
 - **Written form:** a card of good wishes for a name day and one for Christmas, and the same wishes as a text message.
@@ -111,4 +111,4 @@ Sentences to complete with the dative of a pronoun or a noun, sentences to rebui
 - The twenty-first century is in the visit to the museum in Lesson 1, the message of thanks in Lesson 3, the doctor's office in Lesson 4, and the voice messages and text messages of Lesson 5.
 - The long-tail pieces are the basket of mushrooms in Lesson 4 and the water of Easter Monday in Lesson 5.
 - Kościuszko in America is for a learner from the United States, and Słowacki's line was written by a Pole far from home.
-- Leonardo's painting in Kraków, Gdańsk, Kościuszko, Wieliczka, and Kochanowski are what an educated Pole knows.
+- Leonardo's painting in Kraków, Gdańsk, Kościuszko, the Tatras, and Kochanowski are what an educated Pole knows.
