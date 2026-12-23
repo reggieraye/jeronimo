@@ -146,7 +146,7 @@
                 },
                 {
                   "headword": "pod",
-                  "gloss": "under. It takes the instrumental",
+                  "gloss": "under. When it says where a thing is, it takes the instrumental",
                   "example": "Pies śpi pod stołem.",
                   "exampleGloss": "The dog is sleeping under the table."
                 },
@@ -262,7 +262,7 @@
               "body": [
                 "Six perfective verbs are needed again and again in sentences like these. Their futures are irregular, so learn them as forms.",
                 "*Wyjść*, *wejść*, and *przyjść* are *iść* with a prefix. Their futures go like *pójdę*, which you learned in the second lesson of this unit. The table gives *wyjść*. *Wejść* has *wejdę*, *wejdziesz*, and *wejdą*, and *przyjść* has *przyjdę*, *przyjdziesz*, and *przyjdą*.",
-                "*Przyjechać* is *jechać* with a prefix, and its future goes like *pojadę*. *Wyjechać*, which means _to leave by vehicle_, goes the same way: *wyjadę*, *wyjedziesz*, and *wyjadą*.",
+                "*Przyjechać* is *jechać* with a prefix, and its future goes like *pojadę*. *Wyjechać*, which means _to leave by vehicle_, goes the same way. It has *wyjadę*, *wyjedziesz*, and *wyjadą*.",
                 "*Usiąść* means _to sit down_, and *zostać* means _to stay_. Their futures are in the table.",
                 "The futures of the other perfective verbs of this lesson are given in the vocabulary. They are *przyniosę*, *zamknę*, *dotknę*, *rozbiję*, and *podam*."
               ],
@@ -478,7 +478,7 @@
           "blocks": [
             {
               "type": "exercise",
-              "instruction": "Fill in the gap. Write the verb in brackets in the future. Where the brackets name a person, as in *(rozbić, ty)*, write the form for that person.",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the future. Where the parentheses name a person, as in *(rozbić, ty)*, write the form for that person.",
               "fixed": true,
               "prompts": [
                 {
@@ -549,7 +549,7 @@
             },
             {
               "type": "exercise",
-              "instruction": "Write the sentence again. Make one sentence of the two. Begin with the word in brackets, keep the two halves in the same order, and put a comma between them.",
+              "instruction": "Write the sentence again. Make one sentence of the two. Begin with the word in parentheses, keep the two halves in the same order, and put a comma between them.",
               "fixed": true,
               "prompts": [
                 {
@@ -623,7 +623,7 @@
                   ]
                 },
                 {
-                  "prompt": "Kiedy babcia ___ ciasto, zjemy je razem. (piec, upiec)",
+                  "prompt": "Kiedy babcia ___ ciasto, zjemy je razem. (piec, upiec: upiekę, upieczesz)",
                   "answers": [
                     "upiecze",
                     "Kiedy babcia upiecze ciasto, zjemy je razem.",
@@ -1687,7 +1687,7 @@
           "blocks": [
             {
               "type": "exercise",
-              "instruction": "Fill in the gap. Write the verb in brackets in the future. Where the brackets name a person, as in *(wrócić, ja)*, write the form for that person.",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the future. Where the parentheses name a person, as in *(wrócić, ja)*, write the form for that person.",
               "fixed": true,
               "prompts": [
                 {
@@ -1859,7 +1859,13 @@
                     "Będzie mieć pecha, jeżeli Anna rozbije lustro.",
                     "Będzie miała pecha, jeżeli Anna rozbije lustro.",
                     "Będzie mieć pecha, jak Anna rozbije lustro.",
-                    "Będzie miała pecha, jak Anna rozbije lustro."
+                    "Będzie miała pecha, jak Anna rozbije lustro.",
+                    "Anna będzie mieć pecha, jeśli rozbije lustro.",
+                    "Anna będzie miała pecha, jeśli rozbije lustro.",
+                    "Anna będzie mieć pecha, jeżeli rozbije lustro.",
+                    "Anna będzie miała pecha, jeżeli rozbije lustro.",
+                    "Anna będzie mieć pecha, jak rozbije lustro.",
+                    "Anna będzie miała pecha, jak rozbije lustro."
                   ],
                   "items": [
                     "pl.word.jesli",
@@ -2306,7 +2312,15 @@
                     "Before you take a seat, you've got to shut the door.",
                     "Before you take a seat, you've got to shut the door",
                     "Before you take a seat, you've got to shut the doors.",
-                    "Before you take a seat, you've got to shut the doors"
+                    "Before you take a seat, you've got to shut the doors",
+                    "You have to close the door before you sit down.",
+                    "You have to shut the door before you sit down.",
+                    "You must close the door before you sit down.",
+                    "You must shut the door before you sit down.",
+                    "You need to close the door before you sit down.",
+                    "You need to shut the door before you sit down.",
+                    "You will have to close the door before you sit down.",
+                    "You will have to shut the door before you sit down."
                   ],
                   "items": [
                     "pl.word.zanim",
@@ -3068,7 +3082,55 @@
                     "Once we get to Cracow, I am going to call Mother.",
                     "Once we get to Cracow, I am going to call Mother",
                     "Once we get to Cracow, I am going to call mom.",
-                    "Once we get to Cracow, I am going to call mom"
+                    "Once we get to Cracow, I am going to call mom",
+                    "I will call Mom when we get to Kraków.",
+                    "I will call Mom when we get to Krakow.",
+                    "I will call Mom when we arrive in Kraków.",
+                    "I will call Mom when we arrive in Krakow.",
+                    "I will call my mom when we get to Kraków.",
+                    "I will call my mom when we get to Krakow.",
+                    "I will call my mom when we arrive in Kraków.",
+                    "I will call my mom when we arrive in Krakow.",
+                    "I will call my mother when we get to Kraków.",
+                    "I will call my mother when we get to Krakow.",
+                    "I will call my mother when we arrive in Kraków.",
+                    "I will call my mother when we arrive in Krakow.",
+                    "I'll call Mom when we get to Kraków.",
+                    "I'll call Mom when we get to Krakow.",
+                    "I'll call Mom when we arrive in Kraków.",
+                    "I'll call Mom when we arrive in Krakow.",
+                    "I'll call my mom when we get to Kraków.",
+                    "I'll call my mom when we get to Krakow.",
+                    "I'll call my mom when we arrive in Kraków.",
+                    "I'll call my mom when we arrive in Krakow.",
+                    "I'll call my mother when we get to Kraków.",
+                    "I'll call my mother when we get to Krakow.",
+                    "I'll call my mother when we arrive in Kraków.",
+                    "I'll call my mother when we arrive in Krakow.",
+                    "I’ll call Mom when we get to Kraków.",
+                    "I’ll call Mom when we get to Krakow.",
+                    "I’ll call Mom when we arrive in Kraków.",
+                    "I’ll call Mom when we arrive in Krakow.",
+                    "I’ll call my mom when we get to Kraków.",
+                    "I’ll call my mom when we get to Krakow.",
+                    "I’ll call my mom when we arrive in Kraków.",
+                    "I’ll call my mom when we arrive in Krakow.",
+                    "I’ll call my mother when we get to Kraków.",
+                    "I’ll call my mother when we get to Krakow.",
+                    "I’ll call my mother when we arrive in Kraków.",
+                    "I’ll call my mother when we arrive in Krakow.",
+                    "I am going to call Mom when we get to Kraków.",
+                    "I am going to call Mom when we get to Krakow.",
+                    "I am going to call Mom when we arrive in Kraków.",
+                    "I am going to call Mom when we arrive in Krakow.",
+                    "I am going to call my mom when we get to Kraków.",
+                    "I am going to call my mom when we get to Krakow.",
+                    "I am going to call my mom when we arrive in Kraków.",
+                    "I am going to call my mom when we arrive in Krakow.",
+                    "I am going to call my mother when we get to Kraków.",
+                    "I am going to call my mother when we get to Krakow.",
+                    "I am going to call my mother when we arrive in Kraków.",
+                    "I am going to call my mother when we arrive in Krakow."
                   ],
                   "items": [
                     "pl.verb.przyjechac",

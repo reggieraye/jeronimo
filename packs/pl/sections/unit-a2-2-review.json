@@ -1,0 +1,790 @@
+{
+  "id": "unit-a2-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the future and giving orders",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the future. For *być*, write one word. For another verb, write a form of *będę* with the infinitive or with the past form. Where the parentheses name a person, as in *(być, my)*, write the form for that person.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "W przyszłym roku Ola ___ w Gdańsku. (mieszkać)",
+                  "answers": [
+                    "będzie mieszkać",
+                    "W przyszłym roku Ola będzie mieszkać w Gdańsku.",
+                    "Będzie mieszkać",
+                    "będzie mieszkała",
+                    "W przyszłym roku Ola będzie mieszkała w Gdańsku.",
+                    "Będzie mieszkała"
+                  ],
+                  "items": [
+                    "pl.verb.mieszkac",
+                    "pl.chunk.w-przyszlym-roku",
+                    "pl.rule.future-with-infinitive",
+                    "pl.rule.future-with-past-form"
+                  ]
+                },
+                {
+                  "prompt": "Za tydzień rodzice ___ nad morzem. (być)",
+                  "answers": [
+                    "będą",
+                    "Za tydzień rodzice będą nad morzem.",
+                    "Będą"
+                  ],
+                  "items": [
+                    "pl.rule.future-of-byc",
+                    "pl.chunk.za-tydzien",
+                    "pl.rule.za-and-w-przyszlym"
+                  ]
+                },
+                {
+                  "prompt": "Tomek ___ dużo pracować. (musieć)",
+                  "answers": [
+                    "będzie musiał",
+                    "Tomek będzie musiał dużo pracować.",
+                    "Będzie musiał",
+                    "będzie musieć",
+                    "Tomek będzie musieć dużo pracować.",
+                    "Będzie musieć"
+                  ],
+                  "items": [
+                    "pl.rule.future-of-moc-musiec-chciec",
+                    "pl.verb.musiec",
+                    "pl.verb.pracowac"
+                  ]
+                },
+                {
+                  "prompt": "Ola i jej siostra Ewa ___ na nowe mieszkanie. (oszczędzać)",
+                  "answers": [
+                    "będą oszczędzać",
+                    "Ola i jej siostra Ewa będą oszczędzać na nowe mieszkanie.",
+                    "Będą oszczędzać",
+                    "będą oszczędzały",
+                    "Ola i jej siostra Ewa będą oszczędzały na nowe mieszkanie.",
+                    "Będą oszczędzały"
+                  ],
+                  "items": [
+                    "pl.verb.oszczedzac",
+                    "pl.rule.future-with-infinitive",
+                    "pl.rule.future-with-past-form"
+                  ]
+                },
+                {
+                  "prompt": "Jutro nie ___ w domu. (być, my)",
+                  "answers": [
+                    "będziemy",
+                    "Jutro nie będziemy w domu.",
+                    "Będziemy"
+                  ],
+                  "items": [
+                    "pl.rule.future-of-byc",
+                    "pl.word.jutro"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The eight sentences tell the plans of Marta, her brother Tomek, and their family. Choose the verb that fits, and write it in the future. For an imperfective verb, write *będzie* with the infinitive or with the past form.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Najpierw Marta ___ list do babci, a potem od razu pójdzie z listem na pocztę. (pisać, napisać)",
+                  "answers": [
+                    "napisze",
+                    "Najpierw Marta napisze list do babci, a potem od razu pójdzie z listem na pocztę.",
+                    "Napisze"
+                  ],
+                  "items": [
+                    "pl.verb.pisac",
+                    "pl.rule.future-steps-of-a-plan",
+                    "pl.rule.perfective-future",
+                    "pl.word.najpierw"
+                  ]
+                },
+                {
+                  "prompt": "Na poczcie Marta ___ list i odbierze paczkę. (wysyłać, wysłać)",
+                  "answers": [
+                    "wyśle",
+                    "Na poczcie Marta wyśle list i odbierze paczkę.",
+                    "Wyśle"
+                  ],
+                  "items": [
+                    "pl.verb.wysylac",
+                    "pl.rule.irregular-perfective-futures",
+                    "pl.rule.future-steps-of-a-plan",
+                    "pl.noun.paczka"
+                  ]
+                },
+                {
+                  "prompt": "Po południu Marta długo ___ książkę. (czytać, przeczytać)",
+                  "answers": [
+                    "będzie czytać",
+                    "Po południu Marta długo będzie czytać książkę.",
+                    "Będzie czytać",
+                    "będzie czytała",
+                    "Po południu Marta długo będzie czytała książkę.",
+                    "Będzie czytała"
+                  ],
+                  "items": [
+                    "pl.verb.czytac",
+                    "pl.word.dlugo",
+                    "pl.rule.future-imperfective-lasting"
+                  ]
+                },
+                {
+                  "prompt": "W końcu Tomek ___ rower i pojedzie rowerem do sklepu. (naprawiać, naprawić)",
+                  "answers": [
+                    "naprawi",
+                    "W końcu Tomek naprawi rower i pojedzie rowerem do sklepu.",
+                    "Naprawi"
+                  ],
+                  "items": [
+                    "pl.verb.naprawiac",
+                    "pl.chunk.w-koncu",
+                    "pl.rule.future-perfective-once",
+                    "pl.rule.pojde-and-pojade"
+                  ]
+                },
+                {
+                  "prompt": "W sklepie Tomek ___ chleb i od razu wróci do domu. (kupować, kupić)",
+                  "answers": [
+                    "kupi",
+                    "W sklepie Tomek kupi chleb i od razu wróci do domu.",
+                    "Kupi"
+                  ],
+                  "items": [
+                    "pl.verb.kupowac",
+                    "pl.chunk.od-razu",
+                    "pl.rule.future-steps-of-a-plan",
+                    "pl.verb.wracac"
+                  ]
+                },
+                {
+                  "prompt": "Wieczorem babcia przez godzinę ___ legendy o rycerzach. (opowiadać, opowiedzieć)",
+                  "answers": [
+                    "będzie opowiadać",
+                    "Wieczorem babcia przez godzinę będzie opowiadać legendy o rycerzach.",
+                    "Będzie opowiadać",
+                    "będzie opowiadała",
+                    "Wieczorem babcia przez godzinę będzie opowiadała legendy o rycerzach.",
+                    "Będzie opowiadała"
+                  ],
+                  "items": [
+                    "pl.verb.opowiadac",
+                    "pl.word.przez",
+                    "pl.noun.legenda",
+                    "pl.noun.rycerz",
+                    "pl.rule.future-imperfective-lasting"
+                  ]
+                },
+                {
+                  "prompt": "W przyszłym tygodniu Tomek codziennie ___ do babci. (dzwonić, zadzwonić)",
+                  "answers": [
+                    "będzie dzwonić",
+                    "W przyszłym tygodniu Tomek codziennie będzie dzwonić do babci.",
+                    "Będzie dzwonić",
+                    "będzie dzwonił",
+                    "W przyszłym tygodniu Tomek codziennie będzie dzwonił do babci.",
+                    "Będzie dzwonił"
+                  ],
+                  "items": [
+                    "pl.verb.dzwonic",
+                    "pl.word.codziennie",
+                    "pl.rule.future-imperfective-repeated"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci będą czekać, aż mama ___ z pracy. (wracać, wrócić)",
+                  "answers": [
+                    "wróci",
+                    "Dzieci będą czekać, aż mama wróci z pracy.",
+                    "Wróci"
+                  ],
+                  "items": [
+                    "pl.verb.wracac",
+                    "pl.word.az",
+                    "pl.rule.az-with-perfective",
+                    "pl.verb.czekac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the future. For an imperfective verb, write *będzie* with the infinitive or with the past form. Where the parentheses name a person, as in *(rozbić, ty)*, write the form for that person.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Jeśli jutro ___ deszcz, Ewa zostanie w domu. (padać)",
+                  "answers": [
+                    "będzie padać",
+                    "Jeśli jutro będzie padać deszcz, Ewa zostanie w domu.",
+                    "Będzie padać",
+                    "będzie padał",
+                    "Jeśli jutro będzie padał deszcz, Ewa zostanie w domu.",
+                    "Będzie padał"
+                  ],
+                  "items": [
+                    "pl.word.jesli",
+                    "pl.verb.padac",
+                    "pl.verb.zostac",
+                    "pl.rule.jesli-future-in-both-halves",
+                    "pl.rule.kind-of-verb-in-each-half"
+                  ]
+                },
+                {
+                  "prompt": "Kiedy ___ do Warszawy, zadzwonimy do babci. (przyjechać, my)",
+                  "answers": [
+                    "przyjedziemy",
+                    "Kiedy przyjedziemy do Warszawy, zadzwonimy do babci.",
+                    "Przyjedziemy"
+                  ],
+                  "items": [
+                    "pl.word.kiedy",
+                    "pl.verb.przyjechac",
+                    "pl.rule.kiedy-with-the-future",
+                    "pl.rule.futures-wyjde-usiade-zostane"
+                  ]
+                },
+                {
+                  "prompt": "Zanim Marek ___ z domu, zamknie okno. (wyjść)",
+                  "answers": [
+                    "wyjdzie",
+                    "Zanim Marek wyjdzie z domu, zamknie okno.",
+                    "Wyjdzie"
+                  ],
+                  "items": [
+                    "pl.word.zanim",
+                    "pl.verb.wyjsc",
+                    "pl.verb.zamknac",
+                    "pl.rule.zanim-with-a-perfective-verb",
+                    "pl.rule.futures-wyjde-usiade-zostane"
+                  ]
+                },
+                {
+                  "prompt": "Jeśli ___ lustro, będziesz mieć pecha. (rozbić, ty)",
+                  "answers": [
+                    "rozbijesz",
+                    "Jeśli rozbijesz lustro, będziesz mieć pecha.",
+                    "Rozbijesz"
+                  ],
+                  "items": [
+                    "pl.word.jesli",
+                    "pl.verb.rozbijac",
+                    "pl.noun.lustro",
+                    "pl.noun.pech",
+                    "pl.rule.jesli-future-in-both-halves"
+                  ]
+                },
+                {
+                  "prompt": "Kiedy goście ___, podamy obiad. (usiąść)",
+                  "answers": [
+                    "usiądą",
+                    "Kiedy goście usiądą, podamy obiad.",
+                    "Usiądą"
+                  ],
+                  "items": [
+                    "pl.word.kiedy",
+                    "pl.verb.siadac",
+                    "pl.verb.podawac",
+                    "pl.rule.kiedy-with-the-future",
+                    "pl.rule.futures-wyjde-usiade-zostane"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The six sentences are a recipe for potato pancakes. Turn the recipe into orders to a friend. Write the imperative for *ty* of the verb in parentheses.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Najpierw ___ cztery duże ziemniaki. (wziąć)",
+                  "answers": [
+                    "weź",
+                    "Najpierw weź cztery duże ziemniaki.",
+                    "Weź"
+                  ],
+                  "items": [
+                    "pl.verb.wziac",
+                    "pl.noun.ziemniak",
+                    "pl.rule.imperative-irregular"
+                  ]
+                },
+                {
+                  "prompt": "___ cebulę. (pokroić)",
+                  "answers": [
+                    "Pokrój",
+                    "Pokrój cebulę.",
+                    "pokrój"
+                  ],
+                  "items": [
+                    "pl.verb.kroic",
+                    "pl.noun.cebula",
+                    "pl.rule.imperative-for-ty"
+                  ]
+                },
+                {
+                  "prompt": "___ jajko, sól i pieprz. (dodać)",
+                  "answers": [
+                    "Dodaj",
+                    "Dodaj jajko, sól i pieprz.",
+                    "dodaj"
+                  ],
+                  "items": [
+                    "pl.verb.dodawac",
+                    "pl.noun.pieprz",
+                    "pl.rule.imperative-irregular"
+                  ]
+                },
+                {
+                  "prompt": "___ wszystko w misce. (wymieszać)",
+                  "answers": [
+                    "Wymieszaj",
+                    "Wymieszaj wszystko w misce.",
+                    "wymieszaj"
+                  ],
+                  "items": [
+                    "pl.verb.mieszac",
+                    "pl.noun.miska",
+                    "pl.rule.imperative-for-ty"
+                  ]
+                },
+                {
+                  "prompt": "___ placki na oleju. (usmażyć)",
+                  "answers": [
+                    "Usmaż",
+                    "Usmaż placki na oleju.",
+                    "usmaż"
+                  ],
+                  "items": [
+                    "pl.verb.smazyc",
+                    "pl.noun.placek",
+                    "pl.noun.olej",
+                    "pl.rule.imperative-for-ty"
+                  ]
+                },
+                {
+                  "prompt": "Nie ___ placków za długo. (smażyć)",
+                  "answers": [
+                    "smaż",
+                    "Nie smaż placków za długo.",
+                    "Smaż"
+                  ],
+                  "items": [
+                    "pl.verb.smazyc",
+                    "pl.noun.placek",
+                    "pl.rule.imperative-with-nie"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "Next year we will be living in Kraków.",
+                  "answers": [
+                    "W przyszłym roku będziemy mieszkać w Krakowie.",
+                    "W przyszłym roku będziemy mieszkali w Krakowie.",
+                    "W przyszłym roku będziemy mieszkały w Krakowie.",
+                    "W przyszłym roku my będziemy mieszkać w Krakowie.",
+                    "W przyszłym roku my będziemy mieszkali w Krakowie.",
+                    "W przyszłym roku my będziemy mieszkały w Krakowie.",
+                    "Będziemy mieszkać w Krakowie w przyszłym roku.",
+                    "Będziemy mieszkali w Krakowie w przyszłym roku.",
+                    "Będziemy mieszkały w Krakowie w przyszłym roku.",
+                    "W przyszłym roku będziemy w Krakowie mieszkać.",
+                    "W przyszłym roku będziemy w Krakowie mieszkali.",
+                    "W przyszłym roku będziemy w Krakowie mieszkały.",
+                    "Za rok będziemy mieszkać w Krakowie.",
+                    "Za rok będziemy mieszkali w Krakowie.",
+                    "Za rok będziemy mieszkały w Krakowie."
+                  ],
+                  "items": [
+                    "pl.chunk.w-przyszlym-roku",
+                    "pl.verb.mieszkac",
+                    "pl.rule.future-with-infinitive",
+                    "pl.rule.future-with-past-form"
+                  ]
+                },
+                {
+                  "prompt": "I hope that Anna will pick up the parcel tomorrow.",
+                  "answers": [
+                    "Mam nadzieję, że Anna jutro odbierze paczkę.",
+                    "Mam nadzieję, że Anna odbierze jutro paczkę.",
+                    "Mam nadzieję, że Anna odbierze paczkę jutro.",
+                    "Mam nadzieję, że jutro Anna odbierze paczkę."
+                  ],
+                  "items": [
+                    "pl.noun.nadzieja",
+                    "pl.rule.mam-zamiar-and-mam-nadzieje",
+                    "pl.verb.odbierac",
+                    "pl.noun.paczka",
+                    "pl.rule.irregular-perfective-futures"
+                  ]
+                },
+                {
+                  "prompt": "I will call every day, and on Saturday I will write a letter.",
+                  "answers": [
+                    "Będę dzwonić codziennie, a w sobotę napiszę list.",
+                    "Będę dzwonić codziennie i w sobotę napiszę list.",
+                    "Będę dzwonił codziennie, a w sobotę napiszę list.",
+                    "Będę dzwonił codziennie i w sobotę napiszę list.",
+                    "Będę dzwoniła codziennie, a w sobotę napiszę list.",
+                    "Będę dzwoniła codziennie i w sobotę napiszę list.",
+                    "Codziennie będę dzwonić, a w sobotę napiszę list.",
+                    "Codziennie będę dzwonić i w sobotę napiszę list.",
+                    "Codziennie będę dzwonił, a w sobotę napiszę list.",
+                    "Codziennie będę dzwonił i w sobotę napiszę list.",
+                    "Codziennie będę dzwoniła, a w sobotę napiszę list.",
+                    "Codziennie będę dzwoniła i w sobotę napiszę list.",
+                    "Będę codziennie dzwonić, a w sobotę napiszę list.",
+                    "Będę codziennie dzwonić i w sobotę napiszę list.",
+                    "Będę codziennie dzwonił, a w sobotę napiszę list.",
+                    "Będę codziennie dzwonił i w sobotę napiszę list.",
+                    "Będę codziennie dzwoniła, a w sobotę napiszę list.",
+                    "Będę codziennie dzwoniła i w sobotę napiszę list.",
+                    "Będę dzwonić codziennie i napiszę list w sobotę.",
+                    "Będę dzwonił codziennie i napiszę list w sobotę.",
+                    "Będę dzwoniła codziennie i napiszę list w sobotę.",
+                    "Codziennie będę dzwonić i napiszę list w sobotę.",
+                    "Codziennie będę dzwonił i napiszę list w sobotę.",
+                    "Codziennie będę dzwoniła i napiszę list w sobotę.",
+                    "Będę codziennie dzwonić i napiszę list w sobotę.",
+                    "Będę codziennie dzwonił i napiszę list w sobotę.",
+                    "Będę codziennie dzwoniła i napiszę list w sobotę."
+                  ],
+                  "items": [
+                    "pl.verb.dzwonic",
+                    "pl.word.codziennie",
+                    "pl.rule.future-imperfective-repeated",
+                    "pl.verb.pisac",
+                    "pl.rule.future-perfective-once",
+                    "pl.rule.future-with-past-form"
+                  ]
+                },
+                {
+                  "prompt": "If the train is late, we will wait at the station.",
+                  "answers": [
+                    "Jeśli pociąg się spóźni, poczekamy na dworcu.",
+                    "Jeśli pociąg się spóźni, będziemy czekać na dworcu.",
+                    "Jeśli pociąg się spóźni, będziemy czekali na dworcu.",
+                    "Jeśli pociąg się spóźni, będziemy czekały na dworcu.",
+                    "Jeśli pociąg spóźni się, poczekamy na dworcu.",
+                    "Jeśli pociąg spóźni się, będziemy czekać na dworcu.",
+                    "Jeśli pociąg spóźni się, będziemy czekali na dworcu.",
+                    "Jeśli pociąg spóźni się, będziemy czekały na dworcu.",
+                    "Jeżeli pociąg się spóźni, poczekamy na dworcu.",
+                    "Jeżeli pociąg się spóźni, będziemy czekać na dworcu.",
+                    "Jeżeli pociąg się spóźni, będziemy czekali na dworcu.",
+                    "Jeżeli pociąg się spóźni, będziemy czekały na dworcu.",
+                    "Jeżeli pociąg spóźni się, poczekamy na dworcu.",
+                    "Jeżeli pociąg spóźni się, będziemy czekać na dworcu.",
+                    "Jeżeli pociąg spóźni się, będziemy czekali na dworcu.",
+                    "Jeżeli pociąg spóźni się, będziemy czekały na dworcu.",
+                    "Poczekamy na dworcu, jeśli pociąg się spóźni.",
+                    "Poczekamy na dworcu, jeśli pociąg spóźni się.",
+                    "Poczekamy na dworcu, jeżeli pociąg się spóźni.",
+                    "Poczekamy na dworcu, jeżeli pociąg spóźni się.",
+                    "Będziemy czekać na dworcu, jeśli pociąg się spóźni.",
+                    "Będziemy czekać na dworcu, jeśli pociąg spóźni się.",
+                    "Będziemy czekać na dworcu, jeżeli pociąg się spóźni.",
+                    "Będziemy czekać na dworcu, jeżeli pociąg spóźni się.",
+                    "Będziemy czekali na dworcu, jeśli pociąg się spóźni.",
+                    "Będziemy czekali na dworcu, jeśli pociąg spóźni się.",
+                    "Będziemy czekali na dworcu, jeżeli pociąg się spóźni.",
+                    "Będziemy czekali na dworcu, jeżeli pociąg spóźni się.",
+                    "Będziemy czekały na dworcu, jeśli pociąg się spóźni.",
+                    "Będziemy czekały na dworcu, jeśli pociąg spóźni się.",
+                    "Będziemy czekały na dworcu, jeżeli pociąg się spóźni.",
+                    "Będziemy czekały na dworcu, jeżeli pociąg spóźni się."
+                  ],
+                  "items": [
+                    "pl.word.jesli",
+                    "pl.verb.spoznic-sie",
+                    "pl.verb.poczekac",
+                    "pl.noun.dworzec",
+                    "pl.rule.jesli-future-in-both-halves"
+                  ]
+                },
+                {
+                  "prompt": "Before you sit down, close the door. (To a friend whom you call ty.)",
+                  "answers": [
+                    "Zanim usiądziesz, zamknij drzwi.",
+                    "Zamknij drzwi, zanim usiądziesz."
+                  ],
+                  "items": [
+                    "pl.word.zanim",
+                    "pl.verb.siadac",
+                    "pl.verb.zamknac",
+                    "pl.rule.zanim-with-a-perfective-verb",
+                    "pl.rule.imperative-for-ty"
+                  ]
+                },
+                {
+                  "prompt": "Go straight ahead, and turn left at the intersection. (To a friend on foot, whom you call ty.)",
+                  "answers": [
+                    "Idź prosto i skręć w lewo na skrzyżowaniu.",
+                    "Idź prosto i na skrzyżowaniu skręć w lewo.",
+                    "Idź prosto, a potem skręć w lewo na skrzyżowaniu.",
+                    "Idź prosto, a potem na skrzyżowaniu skręć w lewo.",
+                    "Idź prosto i potem skręć w lewo na skrzyżowaniu.",
+                    "Idź prosto i potem na skrzyżowaniu skręć w lewo.",
+                    "Idź prosto, potem skręć w lewo na skrzyżowaniu.",
+                    "Idź prosto, potem na skrzyżowaniu skręć w lewo.",
+                    "Idź prosto, a na skrzyżowaniu skręć w lewo."
+                  ],
+                  "items": [
+                    "pl.word.prosto",
+                    "pl.verb.skrecac",
+                    "pl.chunk.w-lewo",
+                    "pl.noun.skrzyzowanie",
+                    "pl.rule.imperative-irregular",
+                    "pl.rule.imperative-for-ty"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Pojutrze będziemy musieli długo czekać na pociąg.",
+                  "target": true,
+                  "answers": [
+                    "The day after tomorrow, we will have to wait a long time for the train.",
+                    "The day after tomorrow, we will have to wait for the train for a long time.",
+                    "The day after tomorrow, we will have to wait for the train a long time.",
+                    "The day after tomorrow, we will have to wait long for the train.",
+                    "The day after tomorrow, we will need to wait a long time for the train.",
+                    "The day after tomorrow, we will need to wait for the train for a long time.",
+                    "The day after tomorrow, we will need to wait for the train a long time.",
+                    "The day after tomorrow, we will need to wait long for the train.",
+                    "The day after tomorrow, we'll have to wait a long time for the train.",
+                    "The day after tomorrow, we'll have to wait for the train for a long time.",
+                    "The day after tomorrow, we'll have to wait for the train a long time.",
+                    "The day after tomorrow, we'll have to wait long for the train.",
+                    "The day after tomorrow, we'll need to wait a long time for the train.",
+                    "The day after tomorrow, we'll need to wait for the train for a long time.",
+                    "The day after tomorrow, we'll need to wait for the train a long time.",
+                    "The day after tomorrow, we'll need to wait long for the train.",
+                    "We will have to wait a long time for the train the day after tomorrow.",
+                    "We will have to wait for the train for a long time the day after tomorrow.",
+                    "We will have to wait for the train a long time the day after tomorrow.",
+                    "We will have to wait long for the train the day after tomorrow.",
+                    "We will need to wait a long time for the train the day after tomorrow.",
+                    "We will need to wait for the train for a long time the day after tomorrow.",
+                    "We will need to wait for the train a long time the day after tomorrow.",
+                    "We will need to wait long for the train the day after tomorrow.",
+                    "We'll have to wait a long time for the train the day after tomorrow.",
+                    "We'll have to wait for the train for a long time the day after tomorrow.",
+                    "We'll have to wait for the train a long time the day after tomorrow.",
+                    "We'll have to wait long for the train the day after tomorrow.",
+                    "We'll need to wait a long time for the train the day after tomorrow.",
+                    "We'll need to wait for the train for a long time the day after tomorrow.",
+                    "We'll need to wait for the train a long time the day after tomorrow.",
+                    "We'll need to wait long for the train the day after tomorrow."
+                  ],
+                  "items": [
+                    "pl.word.pojutrze",
+                    "pl.rule.future-of-moc-musiec-chciec",
+                    "pl.word.dlugo",
+                    "pl.verb.czekac"
+                  ]
+                },
+                {
+                  "prompt": "Obiecuję, że w piątek oddam książkę.",
+                  "target": true,
+                  "answers": [
+                    "I promise that I will give the book back on Friday.",
+                    "I promise that I will give back the book on Friday.",
+                    "I promise that I will return the book on Friday.",
+                    "I promise that I'll give the book back on Friday.",
+                    "I promise that I'll give back the book on Friday.",
+                    "I promise that I'll return the book on Friday.",
+                    "I promise I will give the book back on Friday.",
+                    "I promise I will give back the book on Friday.",
+                    "I promise I will return the book on Friday.",
+                    "I promise I'll give the book back on Friday.",
+                    "I promise I'll give back the book on Friday.",
+                    "I promise I'll return the book on Friday.",
+                    "I promise that on Friday I will give the book back.",
+                    "I promise that on Friday I will give back the book.",
+                    "I promise that on Friday I will return the book.",
+                    "I promise that on Friday I'll give the book back.",
+                    "I promise that on Friday I'll give back the book.",
+                    "I promise that on Friday I'll return the book.",
+                    "I promise on Friday I will give the book back.",
+                    "I promise on Friday I will give back the book.",
+                    "I promise on Friday I will return the book.",
+                    "I promise on Friday I'll give the book back.",
+                    "I promise on Friday I'll give back the book.",
+                    "I promise on Friday I'll return the book."
+                  ],
+                  "items": [
+                    "pl.verb.obiecywac",
+                    "pl.verb.oddawac",
+                    "pl.rule.future-of-dac",
+                    "pl.rule.perfective-future"
+                  ]
+                },
+                {
+                  "prompt": "Będę na ciebie czekać, aż wrócisz.",
+                  "target": true,
+                  "answers": [
+                    "I will wait for you until you come back.",
+                    "I will wait for you until you return.",
+                    "I will wait for you until you get back.",
+                    "I will wait for you until you are back.",
+                    "I will be waiting for you until you come back.",
+                    "I will be waiting for you until you return.",
+                    "I will be waiting for you until you get back.",
+                    "I will be waiting for you until you are back.",
+                    "I'll wait for you until you come back.",
+                    "I'll wait for you until you return.",
+                    "I'll wait for you until you get back.",
+                    "I'll wait for you until you are back.",
+                    "I'll be waiting for you until you come back.",
+                    "I'll be waiting for you until you return.",
+                    "I'll be waiting for you until you get back.",
+                    "I'll be waiting for you until you are back."
+                  ],
+                  "items": [
+                    "pl.verb.czekac",
+                    "pl.word.az",
+                    "pl.rule.az-with-perfective",
+                    "pl.verb.wracac",
+                    "pl.rule.future-imperfective-lasting"
+                  ]
+                },
+                {
+                  "prompt": "Jeśli zobaczysz kominiarza, będziesz mieć szczęście.",
+                  "target": true,
+                  "answers": [
+                    "If you see a chimney sweep, you will be lucky.",
+                    "If you see a chimney sweep, you will have good luck.",
+                    "If you see a chimney sweep, you will have luck.",
+                    "If you see a chimney sweep, you'll be lucky.",
+                    "If you see a chimney sweep, you'll have good luck.",
+                    "If you see a chimney sweep, you'll have luck.",
+                    "You will be lucky if you see a chimney sweep.",
+                    "You will have good luck if you see a chimney sweep.",
+                    "You will have luck if you see a chimney sweep.",
+                    "You'll be lucky if you see a chimney sweep.",
+                    "You'll have good luck if you see a chimney sweep.",
+                    "You'll have luck if you see a chimney sweep."
+                  ],
+                  "items": [
+                    "pl.word.jesli",
+                    "pl.noun.kominiarz",
+                    "pl.noun.szczescie",
+                    "pl.rule.jesli-future-in-both-halves"
+                  ]
+                },
+                {
+                  "prompt": "Niech pan skręci w prawo i zatrzyma się na rogu.",
+                  "target": true,
+                  "answers": [
+                    "Please turn right and stop at the corner.",
+                    "Turn right and stop at the corner.",
+                    "Turn right and stop at the corner, please.",
+                    "Please turn right and stop on the corner.",
+                    "Turn right and stop on the corner.",
+                    "Turn right and stop on the corner, please.",
+                    "Please turn to the right and stop at the corner.",
+                    "Turn to the right and stop at the corner.",
+                    "Turn to the right and stop at the corner, please.",
+                    "Please turn to the right and stop on the corner.",
+                    "Turn to the right and stop on the corner.",
+                    "Turn to the right and stop on the corner, please."
+                  ],
+                  "items": [
+                    "pl.rule.niech-pan-niech-pani",
+                    "pl.verb.skrecac",
+                    "pl.chunk.w-prawo",
+                    "pl.verb.zatrzymywac-sie",
+                    "pl.noun.rog"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "W przyszłym roku będę pracowała za granicą.",
+                "Jutro odbiorę paczkę i wyślę list do babci.",
+                "Będziemy czekać na peronie, aż pociąg odjedzie.",
+                "Jeśli rozbijesz lustro, będziesz mieć pecha.",
+                "Zanim wyjdziesz z domu, zamknij wszystkie okna.",
+                "Skręć w lewo i idź prosto do skrzyżowania."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in Polish about what you will do next week. Say what you will be doing every day or for a long time, with the imperfective future, such as *będę pracować*. Say which jobs you will get done, with perfective verbs, such as *kupię*, *wyślę*, *odbiorę*, *zadzwonię*, *ugotuję*, and *pójdę*. Write one sentence with *jeśli*, one with *kiedy*, and one with *zanim*, and put the future in both halves of each. End with one order to a friend, such as *Zadzwoń do mnie w sobotę!* After *będę*, use only imperfective verbs, such as *pracować*, *uczyć się*, *czytać*, *gotować*, *sprzątać*, and *odpoczywać*. You may use *w przyszłym tygodniu*, *w poniedziałek*, *we wtorek*, *w sobotę*, *codziennie*, *cały dzień*, *wieczorem*, *najpierw*, *potem*, *w pracy*, *w domu*, *do sklepu*, and *na pocztę*. Write the forms that fit you, such as *będę pracowała* or *będę pracował*, or the form with the infinitive, *będę pracować*.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.future-with-infinitive",
+                    "pl.rule.future-with-past-form",
+                    "pl.rule.perfective-future",
+                    "pl.rule.future-imperfective-repeated",
+                    "pl.rule.future-perfective-once",
+                    "pl.rule.jesli-future-in-both-halves",
+                    "pl.rule.kiedy-with-the-future",
+                    "pl.rule.zanim-with-a-perfective-verb",
+                    "pl.rule.imperative-for-ty"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
