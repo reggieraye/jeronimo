@@ -38,13 +38,15 @@
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Zofia|Agnieszka|Anna|Maria|Katarzyna|Małgorzata|Ewa|Magda|Ola|Kasia|Basia|Joanna|Monika|Hanna|Julia)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+(łam|łabym)(?!\\p{L})",
       "[Jj]estem (Polką|Amerykanką|studentką|nauczycielką|lekarką|zmęczona|gotowa|pewna|zadowolona|chora)(?!\\p{L})",
-      "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}a(?!\\p{L})"
+      "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}a(?!\\p{L})",
+      "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})"
     ],
     "male": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+(łem|łbym)(?!\\p{L})",
       "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})",
-      "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})"
+      "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})",
+      "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})"
     ]
   },
   "course": [
@@ -252,6 +254,36 @@
             {
               "title": "Review Test",
               "file": "sections/unit-a2-1-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "The Future and Giving Orders",
+          "sections": [
+            {
+              "title": "The Future of być and of Imperfective Verbs",
+              "file": "sections/future-of-byc-and-imperfective.json",
+              "draft": true
+            },
+            {
+              "title": "The Future of Perfective Verbs",
+              "file": "sections/future-of-perfective-verbs.json",
+              "draft": true
+            },
+            {
+              "title": "Choosing the Kind of Verb in the Future",
+              "file": "sections/choosing-the-kind-of-verb-in-the-future.json",
+              "draft": true
+            },
+            {
+              "title": "Jeśli, Kiedy, and Zanim",
+              "file": "sections/jesli-kiedy-zanim.json",
+              "draft": true
+            },
+            {
+              "title": "The Imperative",
+              "file": "sections/imperative-pl.json",
               "draft": true
             }
           ]
