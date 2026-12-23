@@ -1,14 +1,14 @@
 # Spanish, Level C1, Unit 1: Finer Points of Mood and Register
 
-A draft outline. Nothing in it has been written yet. It replaces the list of sections that now stands at C1 in `packs/es/pack.json`. The pack changes when this unit is written.
+A draft outline. Nothing in it has been written yet. It replaces the list of lessons that now stands at C1 in `packs/es/pack.json`. The pack changes when this unit is written.
 
 ## Where the unit stands
 
 The learner comes from B2 able to use every tense of the subjunctive, to make conditions with *si*, to report speech, and to read authentic text. The grammar still to learn is small in size and large in effect. This unit teaches the constructions that separate a careful speaker from a fluent one. By the end the learner can set a condition without *si*, concede a point and hold their ground, describe a person or thing that may not exist, say that something happened to them without taking the blame, and choose among *tú*, *usted*, and *vos*.
 
-Everything in the unit is in Spanish, as at every C1, with the English version for the learner who has chosen it. There is no graded reading. Each section has an authentic passage, and a piece of journalism that is linked and discussed.
+Everything in the unit is in Spanish, as at every C1, with the English version for the learner who has chosen it. There is no graded reading. Each lesson has an authentic passage, and a piece of journalism that is linked and discussed.
 
-| | Section | Grammar | Vocabulary, about 40 items |
+| | Lesson | Grammar | Vocabulary, about 40 items |
 | --- | --- | --- | --- |
 | 1 | Conditions without *Si* | *De haberlo sabido*. *Con tal de que*, *siempre que*, *a menos que*, *salvo que*, and *a no ser que*. *Como no vengas* as a warning | Contracts, rent, and promises. Connectors of formal argument |
 | 2 | Concessions | *Aunque llueve* and *aunque llueva*. *Por más que*, *por mucho que*, and *por muy caro que sea*. *A pesar de que*. *Digan lo que digan*, *sea como sea* | Offices, paperwork, insisting, and giving in |
@@ -30,7 +30,7 @@ Everything in the unit is in Spanish, as at every C1, with the English version f
 ### 2. Concessions
 
 - **Authentic passage:** from Mariano José de Larra, "Vuelva usted mañana" (1833), in which a foreigner tries to get something done in Madrid.
-- **Linked and discussed:** a recent article on the difficulty of getting an appointment at a government office in Spain or Mexico, chosen when the section is written.
+- **Linked and discussed:** a recent article on the difficulty of getting an appointment at a government office in Spain or Mexico, chosen when the lesson is written.
 - **Listening:** a call to a telephone company's help line.
 - **Conversation, long-tail:** with Javier, a clerk at a window in Madrid. You need one stamp on one form. He has a reason why not for each thing you try. Keep going, however many reasons he has.
 - **Written form:** a formal complaint by email.
@@ -69,6 +69,6 @@ Translation into Spanish of sentences that call for each construction, a dictati
 
 ## Balance
 
-- Every section has something from the twenty-first century, in its linked article or its written form.
+- Every lesson has something from the twenty-first century, in its linked article or its written form.
 - Two pieces are long-tail: the clerk at the window, and Zinder.
 - Three authentic passages are from Spain and two are from Latin America. The conversations are with speakers from Mexico, Spain, Colombia, and Argentina, since listening at C1 covers them all.

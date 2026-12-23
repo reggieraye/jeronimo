@@ -1,14 +1,14 @@
 # German, Level A2, Unit 1: Telling a Story
 
-The unit was written on December 22, 2026, and is a draft until Reggie approves it. Where a source differed from this outline, the unit follows the source. The gate at Bornholmer Straße was opened against orders. Wilhelm Voigt put his uniform together from several dealers. Section 5 says how each river and lake is measured, and names no largest lake for Austria.
+The unit was written on December 22, 2026, and is a draft until Reggie approves it. Where a source differed from this outline, the unit follows the source. The gate at Bornholmer Straße was opened against orders. Wilhelm Voigt put his uniform together from several dealers. Lesson 5 says how each river and lake is measured, and names no largest lake for Austria.
 
 ## Where the unit stands
 
 The learner comes from A1 able to use the present tense, the accusative and the dative, the modal verbs, separable verbs, the perfect tense, and subordinate clauses with *weil* and *dass*. This unit teaches the simple past, which is the tense of written stories, and the grammar a story needs around it. By the end the learner can read a fairy tale in the original, tell one, say what happened before and after something else, talk about themselves with reflexive verbs, and compare one thing with another.
 
-German has two past tenses that mean the same. People speak in the perfect and write stories in the simple past, except that *war*, *hatte*, and the modal verbs are simple past in speech too. Section 1 therefore teaches the forms the learner will say every day, and Section 2 the forms they will mostly read.
+German has two past tenses that mean the same. People speak in the perfect and write stories in the simple past, except that *war*, *hatte*, and the modal verbs are simple past in speech too. Lesson 1 therefore teaches the forms the learner will say every day, and Lesson 2 the forms they will mostly read.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Simple Past of *sein*, *haben*, and the Modal Verbs | *War*, *hatte*, *konnte*, *musste*, *wollte*, *durfte*, *sollte*. When speech uses these and when it uses the perfect | Childhood, school, rules, and borders |
 | 2 | The Simple Past of Other Verbs | Regular verbs (*machte*). Strong verbs and their three principal parts (*gehen*, *ging*, *gegangen*). Mixed verbs (*brachte*, *wusste*). The simple past as the tense of written stories | Animals, the forest, the house, and music |
@@ -66,7 +66,7 @@ A story to complete in the simple past, translation both ways, a dictation, and 
 
 ## Balance
 
-- Sections 4 and 5 have something from the twenty-first century: the text messages and the advertisements. Section 1 is from 1989.
+- Lessons 4 and 5 have something from the twenty-first century: the text messages and the advertisements. Lesson 1 is from 1989.
 - The long-tail piece is the questioning about the Captain of Köpenick.
-- Three sections rest on the Grimms' tales, which the course gives as the graded and authentic reading for this level.
+- Three lessons rest on the Grimms' tales, which the course gives as the graded and authentic reading for this level.
 - Short instructions that are repeated often are in German, as at every A2. Everything else is explained in English.

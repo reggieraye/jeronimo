@@ -1,6 +1,6 @@
 # Jeronimo courses
 
-How a course is built, what it is about, and how a section is written. Read this before writing or changing any content in `packs/`. The format of the files is in `packs/README.md`.
+How a course is built, what it is about, and how a lesson is written. Read this before writing or changing any content in `packs/`. The format of the files is in `packs/README.md`.
 
 ## The rules in brief
 
@@ -10,19 +10,21 @@ The detail and examples are below, under "Editorial vision". These rules cover r
 - The content teaches the culture along with the language, from its historical high points to the present day.
 - Most of it is traditional and serious: the greatest writers, and the events, places, and works that educated people in that culture know.
 - At least a quarter of it belongs to the twenty-first century. Everyday written forms, such as emails and text messages, carry much of this share and are part of every course.
-- About 15% is long-tail: unexpected, funny, and not found in standard textbooks. It is still anchored in the language's own culture wherever it can be, and it still calls for the section's grammar and vocabulary.
+- About 15% is long-tail: unexpected, funny, and not found in standard textbooks. It is still anchored in the language's own culture wherever it can be, and it still calls for the lesson's grammar and vocabulary.
 - Nothing is overtly sexual, partisan, or occult. Politics and dictators are fair subjects as history and as satire. A course does not campaign.
 - From B1 the course teaches the vulgar words a learner needs in order to follow ordinary speech. It uses them sparingly, and leaves out the strongest.
 - Facts are real and can be checked. Folklore is the actual folklore of a named people or place, with its source. Invented scenes are plainly invented, and no invented words are presented as a real quotation.
 - A figure from the past may be played in conversation. A living person may be discussed and is not played.
 - A writer still in copyright, such as Borges, is discussed, and linked where the text is online. The text itself is not copied in.
 
-## Writing a section
+## Writing a lesson
 
-The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approved on December 17, 2026. A new section matches its structure, size, and tone.
+A lesson is one grammar topic, about five hours of work. Lessons make up units, and units make up levels. In the pack files and the code a lesson is called a `section`: the folder is `sections/`, an author writes `section.json`, and an item names its `section`.
 
-- Every section of every language is about the same size. A harder language has more units in a level, and its sections are no larger. The norms are in `tools/briefs/author.md`, under "The size of a section", and `tests/shape.test.ts` holds every section within 20% of them. The sections that do not yet keep them are listed in that test.
-- A section has about 40 vocabulary entries at B2 and above, and 24 to 30 below, on pages of at most 12 under a heading each.
+The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approved on December 17, 2026. A new lesson matches its structure, size, and tone.
+
+- Every lesson of every language is about the same size. A harder language has more units in a level, and its lessons are no larger. The norms are in `tools/briefs/author.md`, under "The size of a lesson", and `tests/shape.test.ts` holds every lesson within 20% of them. The lessons that do not yet keep them are listed in that test.
+- A lesson has about 40 vocabulary entries at B2 and above, and 24 to 30 below, on pages of at most 12 under a heading each.
 - Grammar is three or four rules with full tables, then a page of fixed exercises and a page of open ones.
 - An exercise asks the learner to write only words that an earlier page has taught. A sentence to be read may hold a few new words, as long as each one has a gloss on hover. No exercise asks for the gender or the form of a word that has not been taught.
 - An exercise is marked fixed only when the listed answers are the only right ones. Where the order of the words is free, or a word may be left out, every right version is listed, or the exercise is left open for grading. A gap can be answered with the missing words or with the whole sentence.
@@ -35,14 +37,14 @@ The model is `packs/es/sections/imperfect-subjunctive.json`, which Reggie approv
 - In English course text, a phrase in the language is cited as *phrase*, and its meaning as _meaning_. Quotation marks of the language are used only inside text in the language.
 - The graded reading rests on real events, checked, with the source named under it. The authentic passage is copied exactly from a public-domain edition that was opened, never from memory.
 - The conversation is followed by a retelling, told in three minutes and then in one.
-- From B1, the vocabulary of a section ends with four to six words of conversation: fillers, interjections, and stock replies, such as _pues_, _o sea_, _órale_, and _¿a poco?_ in Mexican Spanish. Each is defined by what it does, since none is literal, and each has an example. They are items like any other, the partner uses them, and the feedback says which the learner used. They belong to the accent the learner chose.
+- From B1, the vocabulary of a lesson ends with four to six words of conversation: fillers, interjections, and stock replies, such as _pues_, _o sea_, _órale_, and _¿a poco?_ in Mexican Spanish. Each is defined by what it does, since none is literal, and each has an example. They are items like any other, the partner uses them, and the feedback says which the learner used. They belong to the accent the learner chose.
 - The first lesson of a course opens with a welcome, before the first list of words. It is about five sentences under the heading "Welcome". It greets the learner in the language, says what the course holds, and says that the first page is vocabulary and that a click on a word says it. It is written warmly, in Reggie's voice. The model is the first lesson of Polish.
 - The first line of a caption has at most 89 characters, so that it keeps to one line under its picture.
 - The last page of the test holds its result and nothing else.
 - Every answer listed is flawless, and the natural variants are listed too, because an unlisted right answer costs a call to a model.
 - A recording is read by a voice of either sex, so its speaker never says which they are.
-- A new section is marked `draft` in the course until Reggie has approved it, and its artwork is marked unapproved until he has chosen it.
-- Sections can be written in parallel by several authors, each in a folder of their own, and merged afterward. Every one is proofread before it is merged.
+- A new lesson is marked `draft` in the course until Reggie has approved it, and its artwork is marked unapproved until he has chosen it.
+- Lessons can be written in parallel by several authors, each in a folder of their own, and merged afterward. Every one is proofread before it is merged.
 - Before a new unit is shown to Reggie, a fresh reader plays a learner through it page by page and reports where a learner is stuck, misled, or marked wrong unfairly. The faults are fixed first. The `audit-course` skill describes how.
 
 ## How a course is built
@@ -77,19 +79,19 @@ t^{*} = S_i \, \frac{\ln r}{\ln 0.9}
 
 t\* is the wait before the next review. r is the target retention: the recall probability at which a review is due. On breaks r is 0.9, so the wait equals S\_i. During the school year r is 0.8, so the wait is about 2.1 times S\_i and the review load roughly halves.
 
-### Levels, units, and sections
+### Levels, units, and lessons
 
-A course is divided three ways, as a textbook series is. The level says how far the learner has come. The unit and the section say what is being studied now.
+A course is divided three ways, as a textbook series is. The level says how far the learner has come. The unit and the lesson say what is being studied now.
 
 | Division | What it is | Size |
 | --- | --- | --- |
 | Level | One of the five levels A1, A2, B1, B2, and C1. These are the levels on the tile's progress bar | Several months of daily study |
-| Unit | A run of about five sections on related grammar, closed by a review test | About 25 hours, so about a month at 60 minutes a day |
-| Section | One grammar topic, described below | About 5 hours, so 5 days at 60 minutes |
+| Unit | A run of about five lessons on related grammar, closed by a review test | About 25 hours, so about a month at 60 minutes a day |
+| Lesson | One grammar topic, described below | About 5 hours, so 5 days at 60 minutes |
 
 The size of a unit is fixed, and so is what a learner can do at the end of each level. The number of units in a level is not fixed. It depends on the language, and is set when the level is outlined. German needs more units at A1 and A2 than Spanish does, because its genders, cases, and word order come early. Spanish needs more at B1 and B2, where its verbs are hardest. A language that is harder for English speakers, such as Arabic, has more units at every level. The figures below are a starting estimate from vocabulary alone. The units of Spanish and German are listed in `docs/outlines/sequence.md`.
 
-| Level | New items | Sections | Units | Test at the end of the level |
+| Level | New items | Lessons | Units | Test at the end of the level |
 | --- | --- | --- | --- | --- |
 | A1 | 1,000 | 25 | 5 | Dictation and a 10-minute conversation on prepared topics |
 | A2 | 1,000 | 25 | 5 | 15-minute conversation on prepared topics |
@@ -101,16 +103,16 @@ The method changes with the level. In A1 and A2 the 2,000 most frequent word fam
 
 Each course opens with an introduction to sounds and spelling, which is the first unit of A1. It trains the sound contrasts with many voices and teaches the script, about 300 words, and survival chunks. It takes about 20 hours and ends with a dictation of simple sentences at 90%. It is a unit like any other, and is not a level of its own.
 
-### Section
+### Lesson
 
-A section is the unit of the course: one grammar topic, about 40 new items, two readings, one listening piece, one conversation scenario, and one test. It is about 5 hours of work, so 5 days at 60 minutes.
+A lesson is the unit of the course: one grammar topic, about 40 new items, two readings, one listening piece, one conversation scenario, and one test. It is about 5 hours of work, so 5 days at 60 minutes.
 
 1. Header art.
 2. New items. Each is met in a sentence. The words come before the grammar, so that the exercises on the grammar can use them.
-3. Grammar. The rule is stated outright with full paradigm tables, then drilled with open-ended exercises: translate into the language, transform sentences, write paradigms from memory. The section's items enter the review queue once both parts have been read.
+3. Grammar. The rule is stated outright with full paradigm tables, then drilled with open-ended exercises: translate into the language, transform sentences, write paradigms from memory. The lesson's items enter the review queue once both parts have been read.
 4. Reading. One graded text, then one short authentic passage with marginal glosses, which can be set to learn by heart.
 5. Listening. The audio of a reading, followed by dictation.
-6. Speaking. A conversation scenario built to force the section's items, then a retelling of the same story twice, in 3 minutes and in 1. The retelling is recorded for the learner to hear, and is not corrected, sent, or kept.
+6. Speaking. A conversation scenario built to force the lesson's items, then a retelling of the same story twice, in 3 minutes and in 1. The retelling is recorded for the learner to hear, and is not corrected, sent, or kept.
 7. Debrief. The transcript with errors tagged; every error becomes a review item.
 8. Test. Translation both ways, dictation, a short composition, and spoken answers, graded against a rubric. The pass mark is 85%, and failed items return to the queue.
 
@@ -124,7 +126,7 @@ c is coverage. n is the number of running words in the text. k is how many of th
 
 ### The review test of a unit
 
-A unit closes with a review test, which stands as the last line of the unit in the contents. It is a test and nothing else: it has no plate, no grammar, and no new words. It draws on every section of the unit, and it is taken, graded, and taken again like the test of a section. Passing it moves the learner on to the next unit.
+A unit closes with a review test, which stands as the last line of the unit in the contents. It is a test and nothing else: it has no plate, no grammar, and no new words. It draws on every lesson of the unit, and it is taken, graded, and taken again like the test of a lesson. Passing it moves the learner on to the next unit.
 
 - It is passed at the learner's own threshold. A test may ask for more, and never for less. The test of the German unit on sounds asks for 90%.
 - It may hold a dictation, whose sentences count like any other answer.
@@ -170,7 +172,7 @@ Each part begins easy and stops once two levels in a row are missed or a task is
 
 Each skill gets a level from A1 to C1 and a few sentences of feedback that say what is sound and what to work on. The level is the one to study next, which is the first whose tasks the learner cannot yet do. A level counts as known when 70% of its tasks are right, and one level missed between two that are known is taken for a slip. In writing and speaking, the translated and repeated sentences give one level and the language model gives another to the message and the conversation, and the two are averaged. These levels appear at the end of the test and afterward on the Scores page.
 
-The learner begins at the first unit of the level of the weakest skill, but never more than one level below the next weakest. For example, a learner at C1 in reading and B2 in listening and writing, but A2 in speaking, begins at B1. The weakest skill decides because every section calls on all four. The limit is there because a learner with one weak skill would be bored by a course far below the others.
+The learner begins at the first unit of the level of the weakest skill, but never more than one level below the next weakest. For example, a learner at C1 in reading and B2 in listening and writing, but A2 in speaking, begins at B1. The weakest skill decides because every lesson calls on all four. The limit is there because a learner with one weak skill would be bored by a course far below the others.
 
 The learner can begin elsewhere if the result seems wrong, and can take the test at any time from Settings, where each language has one line for it. Errors made in the test become review items, which are first offered the day after.
 
@@ -186,7 +188,7 @@ The course passes gradually from English into the language being learned. Adults
 | B2 | Explanations of grammar, and the explanations given with corrections |
 | C1 | Everything in the course |
 
-Settings holds one choice, "Language of the course text". It offers the gradual change, which is the default, or English throughout. There is no control for this on the pages of a section. Glosses on hover stay in English at every level. The pages outside a course stay in English.
+Settings holds one choice, "Language of the course text". It offers the gradual change, which is the default, or English throughout. There is no control for this on the pages of a lesson. Glosses on hover stay in English at every level. The pages outside a course stay in English.
 
 The packs therefore carry both versions of this text wherever a level calls for it.
 
@@ -194,7 +196,7 @@ The packs therefore carry both versions of this text wherever a level calls for 
 
 A learner cannot shift a course toward vocabulary, conversation, or any other part of it. Sliders that would do this were considered on December 15, 2026, and left out for now.
 
-- The parts of a section depend on one another. The reading uses the section's vocabulary, the conversation calls for its grammar, and the test covers all of it. With less of one part, the others stop working.
+- The parts of a lesson depend on one another. The reading uses the lesson's vocabulary, the conversation calls for its grammar, and the test covers all of it. With less of one part, the others stop working.
 - Placement means the same thing for everyone only if everyone at a level has covered the same ground.
 - Learners tend to turn down the skill they are weakest in, which is the one that holds them back.
 - The app already adapts to each learner in ways that rest on evidence. Placement sets the starting point, the scheduler spaces reviews by what is being forgotten, and every error in conversation becomes a review.
@@ -203,29 +205,29 @@ The choices that remain are the regional variant, the minutes a day, the strictn
 
 ### The learner's place
 
-A learner has one place in each course: the section to study next. Everything the app shows about progress follows from it, so there is nothing else to keep in step.
+A learner has one place in each course: the lesson to study next. Everything the app shows about progress follows from it, so there is nothing else to keep in step.
 
-- A section before the place carries a check, whether it was finished or skipped. A section after it carries none.
+- A lesson before the place carries a check, whether it was finished or skipped. A lesson after it carries none.
 - The Continue button stands at the place.
-- The bar on the tile is filled up to the place. A level is a fifth of the bar, and each of its sections is an equal share of that fifth. The bar moves page by page through the section at the place.
+- The bar on the tile is filled up to the place. A level is a fifth of the bar, and each of its lessons is an equal share of that fifth. The bar moves page by page through the lesson at the place.
 
 Four things move the place.
 
 | What happens | Where the place goes |
 | --- | --- |
-| The placement test is taken | The first section of the level where the learner begins |
-| The learner is new to the language | The first section of A1 |
-| A learner with no place yet goes on from the first page of a section | That section |
-| The learner presses "Move my place here" in a section | That section, whether it is earlier or later |
-| The learner passes the test of the section at the place | The next section |
+| The placement test is taken | The first lesson of the level where the learner begins |
+| The learner is new to the language | The first lesson of A1 |
+| A learner with no place yet goes on from the first page of a lesson | That lesson |
+| The learner presses "Move my place here" in a lesson | That lesson, whether it is earlier or later |
+| The learner passes the test of the lesson at the place | The next lesson |
 
 Moving the place earlier removes the checks after it. It deletes nothing. Answers, scores, conversations, and reviews are all kept.
 
-Any written section can be opened from the contents, wherever the place is, and everything in it works. Opening one does not move the place, and neither does passing its test. This lets a teacher or a curious learner look around freely.
+Any written lesson can be opened from the contents, wherever the place is, and everything in it works. Opening one does not move the place, and neither does passing its test. This lets a teacher or a curious learner look around freely.
 
-Only the section at the place adds to the reviews. What is already in the reviews stays there when the place moves, because it can still be forgotten. Anything before the place counts as known when the app decides whether an item is ready to be taught, so a learner who begins at B1 is not left waiting for items from A1. Skipped items are not themselves added to the reviews.
+Only the lesson at the place adds to the reviews. What is already in the reviews stays there when the place moves, because it can still be forgotten. Anything before the place counts as known when the app decides whether an item is ready to be taught, so a learner who begins at B1 is not left waiting for items from A1. Skipped items are not themselves added to the reviews.
 
-A learner who has begun too far ahead fails the test and does not advance. The app says nothing about it beyond the usual result. The contents are always open, and an earlier section is two clicks away.
+A learner who has begun too far ahead fails the test and does not advance. The app says nothing about it beyond the usual result. The contents are always open, and an earlier lesson is two clicks away.
 
 This replaces an earlier measure of progress, which counted the items the learner would remember for 30 days. The bar can now go down, but only when the learner moves back on purpose.
 
@@ -257,7 +259,7 @@ The long tail gives a course its flavor. These examples set the tone and are not
 - The joke that Bielefeld does not exist.
 - The ghost of Konrad Adenauer boasting of his legislation and begging for your approval.
 
-A long-tail scene is played straight and does its work. It calls for the section's grammar and vocabulary as any other scene does, it is anchored in the culture wherever it can be, and the learner never has to find it funny in order to complete it.
+A long-tail scene is played straight and does its work. It calls for the lesson's grammar and vocabulary as any other scene does, it is anchored in the culture wherever it can be, and the learner never has to find it funny in order to complete it.
 
 Limits:
 
@@ -272,7 +274,7 @@ Limits:
 - A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
 - A writer still in copyright is discussed, and linked where the text is online. Borges, who died in 1986, is one. The text is not copied in.
 
-The shares are counted over a level and not within each section. When the packs are written, each reading, conversation, and listening piece records its period and whether it is long-tail, so that a test can report the shares.
+The shares are counted over a level and not within each lesson. When the packs are written, each reading, conversation, and listening piece records its period and whether it is long-tail, so that a test can report the shares.
 
 ### Readings by level
 
@@ -286,7 +288,7 @@ Conversation scenarios and listening use contemporary speech (interviews, film d
 
 ### Artwork
 
-No image ships without Reggie's approval. A course shows the best art of its culture. Where the rights in a work cannot be settled, the work may still be used, and its file is kept in the pack's `art/held/` folder, which is not committed to the public repository. A work plainly still in copyright is linked and not copied. For each section Claude proposes five candidates from named sources and Reggie picks one. Every image has a record: first caption line (what it is), second caption line (book or collection), maker, year, source address, and the basis for its public-domain status.
+No image ships without Reggie's approval. A course shows the best art of its culture. Where the rights in a work cannot be settled, the work may still be used, and its file is kept in the pack's `art/held/` folder, which is not committed to the public repository. A work plainly still in copyright is linked and not copied. For each lesson Claude proposes five candidates from named sources and Reggie picks one. Every image has a record: first caption line (what it is), second caption line (book or collection), maker, year, source address, and the basis for its public-domain status.
 
 | Language | Starting sources |
 | --- | --- |
@@ -322,7 +324,7 @@ Conversation is turn-based voice: the learner holds a key to speak, the partner 
 | Grammar exercise or review | Immediately |
 | Pronunciation drill | Immediately, per sound |
 | Conversation | After it ends |
-| Section test | After submission, against the rubric |
+| Lesson test | After submission, against the rubric |
 
 ### Grading open answers
 

@@ -8,7 +8,7 @@ Jeronimo is born of my frustration with the state of language learning apps, whi
 
 The languages currently offered are Spanish, French, Italian, German, Russian, Polish, Ukrainian, Mandarin, and Arabic. If your target language is not offered, I have built a way for you to connect your AI to Jeronimo, enabling the former to build the course inside the latter in accordance with Jeronimo’s learning design principles.
 
-![The first page of a section in Jeronimo](site/assets/app.png)
+![The first page of a lesson in Jeronimo](site/assets/app.png)
 
 ## Learning Design
 

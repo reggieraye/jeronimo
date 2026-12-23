@@ -6,9 +6,9 @@ A draft outline. Nothing in it has been written yet.
 
 The learner comes from A2 able to tell a story in both past tenses, to use every case, and to build subordinate clauses. This unit teaches the subjunctive that German calls *Konjunktiv II*, and the sentences that need it. By the end the learner can ask for something politely, give advice, say what they would do if things were otherwise, say what they would have done, and say that someone is acting as if something were true.
 
-The order is fixed by the grammar. Section 1 teaches the forms that are used most. Each later section uses the ones before it.
+The order is fixed by the grammar. Lesson 1 teaches the forms that are used most. Each later lesson uses the ones before it.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | Polite Requests | *Wäre*, *hätte*, *könnte*, *dürfte*, and *würde* with the infinitive. *Könnten Sie mir helfen?* *Ich hätte gern*. *Würden Sie bitte …?* | The hotel, service, complaints, and courtesy |
 | 2 | Wishes and Advice | *Ich wünschte, ich hätte mehr Zeit*. *Wenn ich doch nur …!* *An deiner Stelle würde ich*. *Du solltest* | Decisions, work, worries, and encouragement |
@@ -16,7 +16,7 @@ The order is fixed by the grammar. Section 1 teaches the forms that are used mos
 | 4 | The Unreal Past | *Hätte gemacht* and *wäre gegangen*. *Wenn er geblieben wäre*. *Ich hätte anrufen sollen* and *ich hätte kommen können* | Chance, plans that fail, and history |
 | 5 | *Als ob*, and the Forms without *würde* | *Er tut so, als ob er alles wüsste*. *Als wäre nichts passiert*. The forms *käme*, *ginge*, *gäbe*, *wüsste*, and *bräuchte*, to use, and the rarer ones, to recognize | Boasting, lying, and tall tales |
 
-Each section also teaches four to six words of conversation, as every section does from B1, such as *na ja*, *genau*, *ach so*, and *eben*. Instructions and simple definitions are in German.
+Each lesson also teaches four to six words of conversation, as every lesson does from B1, such as *na ja*, *genau*, *ach so*, and *eben*. Instructions and simple definitions are in German.
 
 ## What the learner reads, hears, and talks about
 
@@ -70,6 +70,6 @@ Translation both ways, sentences to change from real to unreal, a dictation, a p
 
 ## Balance
 
-- Four of the five sections have something from the twenty-first century: the email, the forum, the offer of 2019, and the saying.
+- Four of the five lessons have something from the twenty-first century: the email, the forum, the offer of 2019, and the saying.
 - Two pieces are long-tail, and both concern Bielefeld.
 - The unit reaches from 1778 to 2019, and has one piece from the Nazi years, told as history.

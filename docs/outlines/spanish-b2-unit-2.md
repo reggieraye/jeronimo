@@ -6,9 +6,9 @@ The outline from which the unit is written.
 
 The learner has finished Unit 1 and can use the imperfect and the pluperfect subjunctive, make unreal conditions, state regrets, and report speech. From B1 the learner knows the future, the conditional, the pluperfect, and the present perfect subjunctive. This unit teaches what the perfect tenses do beyond the past, and how Spanish guesses. By the end the learner can say what will have happened by a certain time, guess at what is or was the case, thank and blame someone for what they did, say how sure they are, and choose the right tense of the subjunctive after any main verb.
 
-Sections 1 and 2 teach the tenses. Sections 3 and 4 teach the other ways to look back and to guess. Section 5 gathers every tense of the subjunctive into one table, and so reviews Unit 1 as well.
+Lessons 1 and 2 teach the tenses. Lessons 3 and 4 teach the other ways to look back and to guess. Lesson 5 gathers every tense of the subjunctive into one table, and so reviews Unit 1 as well.
 
-| | Section | Grammar | Vocabulary, about 40 items |
+| | Lesson | Grammar | Vocabulary, about 40 items |
 | --- | --- | --- | --- |
 | 1 | The Future Perfect | *Habré terminado*. *Para el viernes*, *dentro de un año*, *de aquí a diez años*. *Cuando llegues, ya habré salido* | Numbers, growth, and decline. Deadlines and plans |
 | 2 | The Future and the Conditional for Supposition | *Serán las tres*. *Estará en casa*. *Habrá salido*. *Serían las diez cuando llegó*. *¿Quién sería?* | Mystery, traces, and the desert. Guessing and evidence |
@@ -16,7 +16,7 @@ Sections 1 and 2 teach the tenses. Sections 3 and 4 teach the other ways to look
 | 4 | *Deber de*, *Poder*, and Other Ways to Guess | *Debe de estar enfermo* and *debe estudiar*. *Tiene que haber sido él*. *Puede que venga*. *A lo mejor*, *seguramente*, *igual*, and *capaz que*, each with its mood | Electricity, breakdowns, and repairs. Certainty and doubt |
 | 5 | The Sequence of Tenses | Which subjunctive follows which main verb: *espero que venga*, *espero que haya venido*, *esperaba que viniera*, *esperaba que hubiera venido*. The cases that break the pattern | The sea, ships, and hunger. Hope, fear, and waiting |
 
-Each section also teaches four to six words of conversation. The grammar is explained in Spanish, with the English version beside it.
+Each lesson also teaches four to six words of conversation. The grammar is explained in Spanish, with the English version beside it.
 
 ## What the learner reads, hears, and talks about
 
@@ -66,7 +66,7 @@ Sentences to complete in the right tense, translation both ways, a dictation, a 
 
 ## Balance
 
-- Sections 1 and 4 rest on the twenty-first century, and every section has a written form from it.
+- Lessons 1 and 4 rest on the twenty-first century, and every lesson has a written form from it.
 - Two pieces are long-tail: the Nazca lines, and the neighbor nobody has seen.
 - Three readings concern Latin America and two concern Spain. One conversation is with a speaker from Spain.
 - The authentic passages run from 1522 to 1871: Elcano, Cervantes, Quevedo, Sor Juana, and Bécquer.

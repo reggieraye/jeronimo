@@ -8,9 +8,9 @@ At A2 the short instructions that are repeated often are in Polish. Everything e
 
 ## What the learner knows on arriving
 
-A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. A1 Unit 2 taught the gender of nouns, *być* and the pronouns, *nie* and *czy*, the present tense of the three groups of verbs, and adjectives and possessives in the nominative. A1 Unit 3 taught the accusative, the verbs *chcieć*, *móc*, and *musieć* with the infinitive, and the instrumental, with a first group of verbs in *się*. A1 Unit 4 taught the genitive, the verbs *iść* and *jechać*, the locative, and the possessives, with a first meeting with *swój*. A1 Unit 5 taught the nominative plural, the numbers with the genitive plural, the clock, *pan* and *pani*, and the accusative plural of everything except men. A2 Unit 1 taught the past tense, verbs as imperfective and perfective pairs, going and coming in the past, expressions of time, and the irregular past forms. A2 Unit 2 taught the future of both kinds of verb, sentences with *jeśli*, *kiedy*, and *zanim*, and the imperative. A2 Unit 3 taught the dative singular, the verbs that take it, *trzeba*, *można*, *wolno*, and *warto*, and wishes. A2 Unit 4 taught the plural of men in the nominative and the accusative, the genitive plural in full, the dative, instrumental, and locative plural, and the numbers for counting people. Within this unit, each section may use the grammar of the sections before it.
+A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. A1 Unit 2 taught the gender of nouns, *być* and the pronouns, *nie* and *czy*, the present tense of the three groups of verbs, and adjectives and possessives in the nominative. A1 Unit 3 taught the accusative, the verbs *chcieć*, *móc*, and *musieć* with the infinitive, and the instrumental, with a first group of verbs in *się*. A1 Unit 4 taught the genitive, the verbs *iść* and *jechać*, the locative, and the possessives, with a first meeting with *swój*. A1 Unit 5 taught the nominative plural, the numbers with the genitive plural, the clock, *pan* and *pani*, and the accusative plural of everything except men. A2 Unit 1 taught the past tense, verbs as imperfective and perfective pairs, going and coming in the past, expressions of time, and the irregular past forms. A2 Unit 2 taught the future of both kinds of verb, sentences with *jeśli*, *kiedy*, and *zanim*, and the imperative. A2 Unit 3 taught the dative singular, the verbs that take it, *trzeba*, *można*, *wolno*, and *warto*, and wishes. A2 Unit 4 taught the plural of men in the nominative and the accusative, the genitive plural in full, the dative, instrumental, and locative plural, and the numbers for counting people. Within this unit, each lesson may use the grammar of the lessons before it.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Comparative and the Superlative | *-szy* and *-ejszy* (*starszy*, *ładniejszy*). *Wyższy*, *krótszy*, *lżejszy*. *Lepszy*, *gorszy*, *większy*, *mniejszy*. *Bardziej*. *Naj-*. *Niż* and *od* | Nature, animals, and the map of Poland |
 | 2 | Adverbs | Adverbs in *-o* and in *-e* (*szybko*, *dobrze*). Their comparative in *-ej* (*szybciej*, *lepiej*). *Po polsku*. The adjective beside the adverb | Speaking a language well and badly |
@@ -67,7 +67,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 **Words (21):** *wygląd* (looks, appearance); *charakter, charaktery* (character); *broda, brody* (a beard, a chin); *wąsy* (a mustache, plural); *łysy* (bald); *szczupły* (slim); *przystojny* (handsome); *siwy* (gray-haired); *uśmiech, uśmiechy* (a smile); *uśmiechać się, uśmiechnąć się* (to smile); *poważny* (serious); *nieśmiały* (shy); *odważny* (brave); *mądry* (wise, clever); *leniwy* (lazy); *pracowity* (hardworking); *uczciwy* (honest); *dumny* (proud); *uparty* (stubborn); *skąpy* (stingy); *banknot, banknoty* (a banknote).
 
-**Forms for a man and a woman.** Every adjective in the list has a form for a man and one for a woman (*uparty*, *uparta*), and the learner describes themselves with the one that fits. *Przystojny* is said of a man. Of a woman one says *ładna* or *piękna*, and the section says so. *Który* and *która* follow the person spoken of. Every exercise accepts both.
+**Forms for a man and a woman.** Every adjective in the list has a form for a man and one for a woman (*uparty*, *uparta*), and the learner describes themselves with the one that fits. *Przystojny* is said of a man. Of a woman one says *ładna* or *piękna*, and the lesson says so. *Który* and *która* follow the person spoken of. Every exercise accepts both.
 
 ### 4. *Że*, *Bo*, *Więc*, and *Chociaż*
 
@@ -84,7 +84,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 **Words (22):** *sądzić* (to think, to judge); *zgadzać się, zgodzić się* (to agree); *mieć rację* (to be right); *zdanie, zdania* (an opinion, a sentence, with *moim zdaniem*); *opinia, opinie* (an opinion, a review); *powód, powody* (a reason); *przykład, przykłady* (an example, with *na przykład*); *prawda* (the truth); *argument, argumenty* (an argument for a view); *dyskusja, dyskusje* (a discussion); *temat, tematy* (a subject); *rozwiązanie, rozwiązania* (a solution); *decyzja, decyzje* (a decision); *decydować, zdecydować* (to decide); *przekonywać, przekonać* (to convince); *wątpić, zwątpić* (to doubt); *mylić się, pomylić się* (to be wrong); *oczywiście* (of course); *naprawdę* (really); *według* (according to); *jednak* (however); *dlatego* (that is why).
 
-**Forms for a man and a woman.** The past tense marks the speaker in reported speech (*powiedziałem, że*; *powiedziałam, że*). The blackmailer's letter addresses the learner as *Szanowny Panie* or *Szanowna Pani*, which the scenario chooses and the section gives as set openings. Every exercise accepts both.
+**Forms for a man and a woman.** The past tense marks the speaker in reported speech (*powiedziałem, że*; *powiedziałam, że*). The blackmailer's letter addresses the learner as *Szanowny Panie* or *Szanowna Pani*, which the scenario chooses and the lesson gives as set openings. Every exercise accepts both.
 
 ### 5. Verbs in *się*, and *swój*
 
@@ -109,7 +109,7 @@ Two towns and two people to compare in writing, pairs of sentences to join with 
 
 ## Balance
 
-- The twenty-first century is in the tallest building and the listings for a room in Section 1, the woman from Chicago in Section 2, the banknote of 2017 in Section 3, and the text messages in Section 5.
-- The long-tail pieces are the bison in Section 1, the matchmaker in Section 3, and the blackmailer in Section 4.
-- Conrad in Section 2 and the lighthouse keeper in Section 5 are Poles who lived abroad, and the woman in the listening of Section 2 grew up as the first reader did.
+- The twenty-first century is in the tallest building and the listings for a room in Lesson 1, the woman from Chicago in Lesson 2, the banknote of 2017 in Lesson 3, and the text messages in Lesson 5.
+- The long-tail pieces are the bison in Lesson 1, the matchmaker in Lesson 3, and the blackmailer in Lesson 4.
+- Conrad in Lesson 2 and the lighthouse keeper in Lesson 5 are Poles who lived abroad, and the woman in the listening of Lesson 2 grew up as the first reader did.
 - The kings, Copernicus, Sienkiewicz, and Fredro are what an educated Pole knows.

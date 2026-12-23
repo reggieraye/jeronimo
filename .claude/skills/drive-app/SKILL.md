@@ -30,7 +30,7 @@ npx electron . --remote-debugging-port=9333 --user-data-dir="$SCRATCH/drive-data
 
 Lists that open, such as the list of languages, need `press`. Ordinary buttons also answer `element.click()`.
 
-`tools/drive/walk.js` presses Continue through a section and prints one line a page. It stops where Continue changes nothing or is missing.
+`tools/drive/walk.js` presses Continue through a lesson and prints one line a page. It stops where Continue changes nothing or is missing.
 
 ## Cautions
 

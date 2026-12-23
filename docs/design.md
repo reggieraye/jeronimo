@@ -14,10 +14,10 @@ The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, 
 - Italics only for a word that is mentioned and not used; never for headings. No small capitals.
 - A heading is never smaller than the text under it. The groups on the Settings page take the heading role.
 - Strong weight is for headings, labels, and cited forms of the language. Instructions and attributions are never bold. Every attribution (a source, a speaker, a persona and accent, a caption) is set the same way, as a note.
-- A course is divided into levels (A1 to C1), units, and sections, and the app always shows where the learner is among them. Name them the same way everywhere: "Level A1", "Unit 2: Nouns and Verbs", and "Level A1, Unit 2" for a section's place. In the contents of a course a level takes the heading role, a unit is text size and strong, and a section is text size and plain. The next section is marked by the Continue button on its row. A section behind the learner, finished or placed out of, carries a check in the language's ink and stays open for reference.
-- The names of units are titles, in title case, like the names of sections.
-- Section and page titles are in title case ("The Gender of Nouns"). Headings inside a part, outline entries, and labels are in sentence case.
-- One text column, flush left. Only the plate that opens a section is centered.
+- A course is divided into levels (A1 to C1), units, and lessons, and the app always shows where the learner is among them. Name them the same way everywhere: "Level A1", "Unit 2: Nouns and Verbs", and "Level A1, Unit 2" for a lesson's place. In the contents of a course a level takes the heading role, a unit is text size and strong, and a lesson is text size and plain. The next lesson is marked by the Continue button on its row. A lesson behind the learner, finished or placed out of, carries a check in the language's ink and stays open for reference.
+- The names of units are titles, in title case, like the names of lessons.
+- Lesson and page titles are in title case ("The Gender of Nouns"). Headings inside a part, outline entries, and labels are in sentence case.
+- One text column, flush left. Only the plate that opens a lesson is centered.
 - A page may scroll when its content belongs together in one piece; do not break a chunk up to fit the window. Use the window's empty space generously.
 - Write like a mainstream, well-loved language textbook, and avoid the mannerisms of machine-written text. This applies to everything a learner reads and to the project's documents.
   - Name a thing literally. "Feedback: the corrected conversation", not "Debrief: the conversation, corrected". "The plural of nouns", not "Plurals are learned, not derived".
@@ -35,14 +35,14 @@ The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, 
 - The portrait of a conversation partner is a print or a drawing in line. The face is turned to the learner, or nearly so, and both eyes are seen. A portrait in profile is never used, because nobody holds a conversation from the side.
 - The figure in a portrait looks awake. It is either very serious or a little comic, in the manner of the engraved heads in Monty Python's animations, or of the Victorian figures on a Trader Joe's label. A face that looks grim, ill, or lifeless is not used.
 - Where a photograph of a public-domain work is under an open license that asks for credit, the credit is the last sentence of the caption.
-- A section may hold one or two small pictures besides its plate. A picture stands over a list of words or before a reading, and it shows what the words or the text are about. It is a print or a drawing in line, in black and white, so that it is not taken for a plate. It keeps the left edge of the text and is at most 560 pixels wide, with its caption under it as a note. Its paper is dropped, so that the lines stand on the page. A picture never stands beside the text. The file of a picture ends where its ink ends, with no margin of paper, because the page lines a picture up by the edges of its file.
+- A lesson may hold one or two small pictures besides its plate. A picture stands over a list of words or before a reading, and it shows what the words or the text are about. It is a print or a drawing in line, in black and white, so that it is not taken for a plate. It keeps the left edge of the text and is at most 560 pixels wide, with its caption under it as a note. Its paper is dropped, so that the lines stand on the page. A picture never stands beside the text. The file of a picture ends where its ink ends, with no margin of paper, because the page lines a picture up by the edges of its file.
 - Pictures of single objects are used only as a set drawn in one manner, shown at sizes that agree with one another and standing on one line.
 - A plate must look like the work itself. A photograph that shows glare, a reflection, a frame, a gallery wall, a slant, or a color cast is not used, however good the work is. Where no clean photograph can be had, another work is chosen.
 - A recording does not name its speaker, unless speakers from different countries are heard together.
 - A correction is marked in the learner's own answer: the wrong words struck out in the quiet color, and the right ones written in after them, strong and in the complementary color.
 - The logotype is Reggie's own drawing, `src/renderer/src/assets/jeronimo.png`. It holds only a shape, which the ink of the page fills.
-- Choosing the artwork that opens a section:
-  - Prefer a work that matches the subject of the section, even allusively or metaphorically.
+- Choosing the artwork that opens a lesson:
+  - Prefer a work that matches the subject of the lesson, even allusively or metaphorically.
   - Prefer a work made in the region of the language, or by someone from it.
   - Prefer a horizontal work, which fits the window better.
   - Draw on the master works that museums and Wikimedia Commons have released openly.
@@ -63,7 +63,7 @@ The aim is that the look of a piece of text tells the reader what kind of text i
 - **Two weights:** plain and strong.
 - **Two faces:** Source Serif 4 for everything that is read; IBM Plex Sans for labels and buttons, in sentence case.
 - **Three colors of text:** full, quiet, and faint. The language's ink is kept for the logotype and for things that are clicked.
-- **One alignment:** a single text column, flush left. Only the plate that opens a section is centered.
+- **One alignment:** a single text column, flush left. Only the plate that opens a lesson is centered.
 
 ## Roles
 
@@ -71,7 +71,7 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 
 | Role | What it is | Setting |
 | --- | --- | --- |
-| Title | The name of a section, or of a page outside a language, in title case. At most one per page | Serif, 40, plain |
+| Title | The name of a lesson, or of a page outside a language, in title case. At most one per page | Serif, 40, plain |
 | Heading | Names what follows it inside a part: a grammar rule, a reading. Also names a group of settings, and a level in the contents of a course | Serif, 26, strong |
 | Unit | The number and name of a unit in the contents of a course: "Unit 2: Nouns and Verbs" | Serif, 20, strong |
 | Passage | A line of the language given whole to be learned by heart | Serif, 26, plain |
@@ -83,8 +83,8 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 | Note | Any attribution (a source, a speaker, a persona and accent, a caption), or a remark about the app itself | Serif, 15, plain, quiet color |
 | Field name | Names a setting or a field of a form | Serif, 20, strong. Beside its value, plain and quiet |
 | Label | Names a column of a table; also the text of a button | Sans, 15, strong |
-| Outline | In the left column: the section's level, unit, and lesson, the section's name, then its eight parts | Serif, 15 |
-| Contents entry | The name of a section in the contents of a course | Serif, 20, plain. Faint when the section is still ahead |
+| Outline | In the left column: the lesson's level, unit, and lesson, the lesson's name, then its eight parts | Serif, 15 |
+| Contents entry | The name of a lesson in the contents of a course | Serif, 20, plain. Faint when the lesson is still ahead |
 
 The logotype is a drawing and sits outside the system.
 
@@ -99,11 +99,11 @@ The logotype is a drawing and sits outside the system.
 - **Size follows importance.** A heading is never smaller than the text under it, and the name of a field is never smaller than its value. Within one size, weight and the quiet color do the ranking.
 - **A caption stands below its picture,** as a note of one line. It does not appear on hover.
 - **Attributions all look alike.** Who said it, who wrote it, and where it comes from are all notes: small, plain, and quiet.
-- **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A section's place is "Level A1, Unit 2". The names of units and sections are titles, in title case.
-- **In the contents, the next section is marked by the Continue button on its row,** not by weight or color. Sections behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Sections ahead are faint.
+- **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A lesson's place is "Level A1, Unit 2". The names of units and lessons are titles, in title case.
+- **In the contents, the next lesson is marked by the Continue button on its row,** not by weight or color. Lessons behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Lessons ahead are faint.
 - **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
 - **The outline says where you are.** The part being read is strong, parts already met are plain, and parts ahead are faint. Every part is a link. The body carries no second copy of the part's name.
-- **Nothing is centered for effect.** The plate that opens a section is centered, with the section's title under it, and so is the portrait of a conversation partner. Everything else keeps one left edge.
+- **Nothing is centered for effect.** The plate that opens a lesson is centered, with the lesson's title under it, and so is the portrait of a conversation partner. Everything else keeps one left edge.
 
 ## Writing rules that go with it
 
@@ -149,7 +149,7 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 | block | 64 | One block of a page and the next |
 
 - Blocks on a page are 64 pixels apart; lines inside a block are 20 apart.
-- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the section, a measure and a half from each, and the parts begin the same distance below the name. Two measures separate the place from the logotype.
+- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the lesson, a measure and a half from each, and the parts begin the same distance below the name. Two measures separate the place from the logotype.
 - A source stands 48 pixels clear of the text it credits.
 - Every page begins at the same height, whether it is short or long. A long page scrolls; content that belongs together is not broken up to fit.
 - **Near and far.** Things that belong together stand at most half as far apart as the groups they form. A word and its buttons are a label apart, and one word stands an item from the next. Short rows of one kind, such as pairs of words to tell apart, stand an edge apart.

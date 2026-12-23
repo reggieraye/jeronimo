@@ -6,7 +6,7 @@ The outline from which the unit is written.
 
 The learner has finished Unit 3 and can use the nominative and the accusative, the present tense, the modal verbs, separable verbs, and the imperative. This unit teaches the third case. By the end the learner can say to whom something is given, with whom and by what means something is done, how they are, what they like and what fits them, and where a thing is or is put.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Dative Case | *Dem*, *der*, *dem*, and *den* with *‑n*. *Einem* and *einer*. The prepositions *aus*, *bei*, *mit*, *nach*, *seit*, *von*, and *zu*, with *zum*, *zur*, *vom*, and *beim*. The person who receives: *Ich gebe dem Kind einen Apfel* | Giving, presents, celebrations, and people |
 | 2 | Dative Pronouns and Verbs | *Mir*, *dir*, *ihm*, *ihr*, *uns*, *euch*, and *ihnen*. *Helfen*, *danken*, *gefallen*, *gehören*, *passen*, and *schmecken*. *Wie geht es dir?* *Mir ist kalt* | Clothes, colors, and how one feels |

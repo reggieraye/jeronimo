@@ -4,7 +4,7 @@ The learner comes from A1 able to use the present tense, the nominative, the acc
 
 Polish marks the sex of the speaker in the past tense, so a woman says *byłam* and a man says *byłem*. Every exercise accepts both, and every recording is read by a speaker whose sex its text fits.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Past Tense | *Być* in the past (*byłem*, *byłam*, *był*, *była*, *było*, *byliśmy*, *byłyśmy*). The past of regular verbs from the infinitive (*robić*, *robiłem*, *robiłam*). The two plurals, *-li* for groups with a man and *-ły* for all others | Childhood, home, and school |
 | 2 | The Two Kinds of Verb | Imperfective and perfective verbs as pairs (*robić* and *zrobić*, *pisać* and *napisać*, *czytać* and *przeczytać*, *kupować* and *kupić*). What was going on or was repeated, against what was done and finished. No present tense for a perfective verb | The working day, the kitchen, and errands |

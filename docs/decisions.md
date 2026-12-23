@@ -4,68 +4,69 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 22, 2026
 
-- Every section of every language keeps within 20% of one norm for its size, and a test holds it. `docs/course.md`, "Writing a section".
+- A lesson is the word for what the documents used to call a section. Lessons make up units, and units make up levels. The files and the code keep the name `section`.
+- Every lesson of every language keeps within 20% of one norm for its size, and a test holds it. `docs/course.md`, "Writing a lesson".
 - One author's brief serves every language, `tools/briefs/author.md`, with a short supplement for each language.
 - Spanish is not built today. Polish comes first, through C1. `docs/outlines/sequence-polish.md`.
 - The Mandarin tile is Thomas Daniell's view of the Dutch Folly Fort at Canton, cropped to the fort and the boats before it.
 - Reggie asked for the whole Polish course to be built through C1 without stopping for approval of each unit. Every unit stays a draft until he has read it.
-- The first lesson of every course opens with a welcome of about five sentences, in Reggie's voice. `docs/course.md`, "Writing a section".
+- The first lesson of every course opens with a welcome of about five sentences, in Reggie's voice. `docs/course.md`, "Writing a lesson".
 - The first line of a caption keeps to one line, which is 89 characters at most, measured in the caption's own type. A test holds it.
-- The button at the learner's place says Begin until the learner has opened a section of the course. `docs/brief.md`, "Screens".
+- The button at the learner's place says Begin until the learner has opened a lesson of the course. `docs/brief.md`, "Screens".
 - Before a language with progress is removed, one line says the progress will be deleted and offers the download. `docs/brief.md`, "Screens".
 - A Swiss accent is enough for Swiss German. A speaker with no voice chosen at the learner's provider takes that provider's voice only if it is of the speaker's own accent. Otherwise the speaker keeps the voice chosen by ear, through the relay.
 - The recordings of a list of words are made while the learner reads the list.
-- Reggie approved the ten artworks of Polish A2, Unit 1, and the picture for the first section of A1: five plates and five pictures in line.
-- The line by Jan Brzechwa, *W Szczebrzeszynie chrząszcz brzmi w trzcinie*, stays in the third section of Polish A1, with his name.
+- Reggie approved the ten artworks of Polish A2, Unit 1, and the picture for the first lesson of A1: five plates and five pictures in line.
+- The line by Jan Brzechwa, *W Szczebrzeszynie chrząszcz brzmi w trzcinie*, stays in the third lesson of Polish A1, with his name.
 - Reggie heard the voices. The Polish voices are fine.
 - The tiles keep one look. Each is an oil in the same manner as the others, whatever the painter's country, so the Mandarin tile changes from the Song handscroll to an oil of China. `docs/design.md`, "Settled rules".
 - The About text carries a line that links to a form for feedback, at the end of "Learning Design", on the website, in the app, and in the README.
 - The app will tell a learner when a newer version exists, with one line, "Update" and "Later", and three steps. It is built in phase 9. `docs/brief.md`, "Build phases".
 - Telling people how to open an unsigned app is a last resort. The README does not mention it, and the GitHub page is not shared until Apple approves the account or the app is further along.
 - The early mockups are in `docs/archive/mockups/`.
-- The README holds the text of the About page, then a short Install section and the license. `README.md`.
+- The README holds the text of the About page, then a short Install lesson and the license. `README.md`.
 - Where the build stands is kept in `docs/status.md`, rewritten at the end of every session. The brief no longer holds it.
-- The method of writing a unit is the `write-unit` skill, with its briefs and scripts in `tools/`. The rules for a section stay in `docs/course.md` and are not repeated in `CLAUDE.md`.
-- Reggie approved the eleven pictures in line for the German sections, and the three plates and two pictures of Polish A1, Unit 1.
+- The method of writing a unit is the `write-unit` skill, with its briefs and scripts in `tools/`. The rules for a lesson stay in `docs/course.md` and are not repeated in `CLAUDE.md`.
+- Reggie approved the eleven pictures in line for the German lessons, and the three plates and two pictures of Polish A1, Unit 1.
 - Reggie approved the portraits of the four Polish partners: Modrzejewska for Zofia, Grocholska for Agnieszka, Korzeniowski for Marek, and Lipiński for Piotr.
-- Reggie approved the twelve pictures in line for the Spanish sections, the Polish tile, and the three French plates and the French tile.
+- Reggie approved the twelve pictures in line for the Spanish lessons, the Polish tile, and the three French plates and the French tile.
 - The users at launch are Reggie, for all nine languages, with Spanish and German first, Andrea for Spanish, and Reggie's mother for Polish. `docs/brief.md`, "What it is".
 - Polish is built next, as a Christmas present for Reggie's mother. `docs/brief.md`, "Where the build stands".
 - The documents keep no lists of open questions. Claude raises a pending decision in conversation. The two lists in the brief and the design document are removed.
 - A course shows the best art of its culture. Artwork whose rights cannot be settled may be used, and is kept in `art/held/`, out of the public repository. Bilibin needs no such care, because his illustrations are in the public domain. `docs/course.md`, "Artwork".
-- A reading is told plainly and boldly. Where sources differ, it commits to one version. `docs/course.md`, "Writing a section".
+- A reading is told plainly and boldly. Where sources differ, it commits to one version. `docs/course.md`, "Writing a lesson".
 - The credit under a reading is one short sentence with a link and no underline. The full record moves to `provenance`. `packs/README.md`, "The credit under a reading".
-- Every section is to have one or two pictures in line, as decided earlier today. Two searches were started for the German and Spanish sections.
+- Every lesson is to have one or two pictures in line, as decided earlier today. Two searches were started for the German and Spanish lessons.
 - In the corrected conversation, a word that was said wrongly is said rightly when it is clicked. It has no button.
 - A gap is drawn as one line. The contents column is 620 pixels wide.
 - Reggie approved German A2, Unit 1, and its five plates.
-- German A2, Unit 1, is written as a draft: five sections and a review test. It was proofread and walked through before Reggie saw it. `docs/outlines/german-a2-unit-1.md`.
-- At A2 only the short repeated instructions are in the language. A longer instruction that names a tense stays in English. `docs/course.md`, "Writing a section".
+- German A2, Unit 1, is written as a draft: five lessons and a review test. It was proofread and walked through before Reggie saw it. `docs/outlines/german-a2-unit-1.md`.
+- At A2 only the short repeated instructions are in the language. A longer instruction that names a tense stays in English. `docs/course.md`, "Writing a lesson".
 - In the contents, only the level being studied is laid out. The other levels are one line each, and open on a click. `docs/brief.md`, "Screens".
-- Reggie approved Spanish A1, Unit 1, the object pronouns section as rewritten for A2, and four plates: Goya, Meléndez, Sorolla, and the new photograph of Sor Juana.
-- Spanish A1, Unit 1, is written as a draft: three sections on sounds and a review test. It was proofread and then walked through by a fresh reader before Reggie saw it. `docs/outlines/spanish-a1-unit-1.md`.
+- Reggie approved Spanish A1, Unit 1, the object pronouns lesson as rewritten for A2, and four plates: Goya, Meléndez, Sorolla, and the new photograph of Sor Juana.
+- Spanish A1, Unit 1, is written as a draft: three lessons on sounds and a review test. It was proofread and then walked through by a fresh reader before Reggie saw it. `docs/outlines/spanish-a1-unit-1.md`.
 - The plate of Sor Juana now uses a clean photograph in the public domain, and awaits approval.
 - "About Jeronimo" in the app's menu shows Reggie's page about the app, without the download button. `docs/brief.md`, "Screens".
 - Reggie approved German A1, Units 3 to 5, and Spanish B2, Unit 2. Phase 8 begins with Spanish A1, Unit 1, written one unit at a time.
 - Vulgar words are taught from B1, sparingly, in scenes where a real speaker would use them, and in a table that says how strong each is. The strongest are left out. `docs/course.md`, "Editorial vision", "Limits".
-- The Spanish section on object pronouns moves from C1 to A2, Unit 1. Its readings were written for C1, so it is a draft again until they are rewritten for A2. `packs/es/pack.json`.
-- A rule that says "usually" names its common exception, where an exercise depends on it. `docs/course.md`, "Writing a section".
+- The Spanish lesson on object pronouns moves from C1 to A2, Unit 1. Its readings were written for C1, so it is a draft again until they are rewritten for A2. `packs/es/pack.json`.
+- A rule that says "usually" names its common exception, where an exercise depends on it. `docs/course.md`, "Writing a lesson".
 - A loose translation of an example is allowed. Harder languages often need one.
 - Tests that cost money are welcome, up to 10 dollars a day. Each is aimed at a question. Nothing is tested wholesale.
-- Tests have two fixed places in the build. A learner walk-through is run on every new unit before Reggie sees it, and a click-through of the app is run before every release and after any change to how a section is moved through. `docs/course.md`, "Writing a section", and `docs/brief.md`, phase 7.
+- Tests have two fixed places in the build. A learner walk-through is run on every new unit before Reggie sees it, and a click-through of the app is run before every release and after any change to how a lesson is moved through. `docs/course.md`, "Writing a lesson", and `docs/brief.md`, phase 7.
 - A test is handed in by a button that reads "Finish the test". A test with nothing written in it is not graded, and its answers are not shown.
 - The conversation and its feedback are checked off in the left column only when a conversation was held.
 - No pictures of furniture are shown. No set from one hand could be found, and the rule asks for one. `docs/design.md`, "Settled rules".
-- Small pictures in line are added inside lessons, one or two to a section, over a list of words or before a reading. A picture stands over the text and never beside it. `docs/design.md`, "Settled rules", and `packs/README.md`, "Pictures".
+- Small pictures in line are added inside lessons, one or two to a lesson, over a list of words or before a reading. A picture stands over the text and never beside it. `docs/design.md`, "Settled rules", and `packs/README.md`, "Pictures".
 - Every picture is trimmed to the edges of its ink before it is added, so that it lines up with the left edge of the text. `tools/trim-picture.py` does this. `docs/design.md`, "Settled rules".
 - Reggie approved three wood engravings after Ludwig Richter: the wolf and the kids, wind and rain, and the Evening Song. The pictures of furniture wait for a better matched set.
 - Anna's picture is Amalie Neumann, after Franz Krüger, and Klara's is Wilhelmine Schröder-Devrient, by August Weger. The housemaid and the self-portrait by Kollwitz are removed.
-- A gap can be answered with the missing words or with the whole sentence, and a short answer is accepted with or without a capital. This was applied to every fixed exercise in the German, Spanish, and French sections.
-- In every section the vocabulary comes before the grammar, so that exercises use words already taught. A few new words may stand in a sentence to be read, as long as each has a gloss on hover. `docs/course.md`, "Section" and "Writing a section".
-- Where more than one answer is right, every right version is accepted, or the exercise is graded as an open one. `docs/course.md`, "Writing a section".
-- A dictation keeps words never seen in writing to a minimum. One is allowed where its spelling follows from its sound and its meaning is plain. `docs/course.md`, "Writing a section".
-- Conversations, retellings, and compositions ask only for forms already taught. `docs/course.md`, "Writing a section".
-- An explanation says "always" or "never" only where that is true of every case, and "almost always" where it is not. `docs/course.md`, "Writing a section".
+- A gap can be answered with the missing words or with the whole sentence, and a short answer is accepted with or without a capital. This was applied to every fixed exercise in the German, Spanish, and French lessons.
+- In every lesson the vocabulary comes before the grammar, so that exercises use words already taught. A few new words may stand in a sentence to be read, as long as each has a gloss on hover. `docs/course.md`, "Section" and "Writing a lesson".
+- Where more than one answer is right, every right version is accepted, or the exercise is graded as an open one. `docs/course.md`, "Writing a lesson".
+- A dictation keeps words never seen in writing to a minimum. One is allowed where its spelling follows from its sound and its meaning is plain. `docs/course.md`, "Writing a lesson".
+- Conversations, retellings, and compositions ask only for forms already taught. `docs/course.md`, "Writing a lesson".
+- An explanation says "always" or "never" only where that is true of every case, and "almost always" where it is not. `docs/course.md`, "Writing a lesson".
 - No letters are added to the interface for typing ä, ö, ü, and ß. On a Mac, a note says which key to hold down, the first three times such a letter is needed. Windows is still to be solved. `docs/brief.md`, "Screens".
 - These rules come from an audit of German A1 by learner walk-throughs, run on December 22, 2026.
 - A portrait of a conversation partner faces the learner, or nearly so, and is never in profile. The figure is very serious or a little comic, and never grim or lifeless. `docs/design.md`, "Settled rules".
@@ -77,7 +78,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 21, 2026
 
-- German A1 has five units and 16 sections, as outlined. `docs/outlines/german-a1-unit-4.md` and `docs/outlines/german-a1-unit-5.md`.
+- German A1 has five units and 16 lessons, as outlined. `docs/outlines/german-a1-unit-4.md` and `docs/outlines/german-a1-unit-5.md`.
 - While the release waits for Apple, the courses are extended along Reggie's own path: German A1 to the end of the level, and Spanish B2, Unit 2.
 - Every word in a vocabulary list is said when it is clicked, at every level. It has no button. `docs/brief.md`, "Screens".
 - Each pair of sounds has a "Hear both" button, which says the two words in turn before the learner chooses. `packs/README.md`, "Sounds".
@@ -90,27 +91,27 @@ What Reggie has decided, newest first. Each line says what was decided and where
 - On a page that teaches sounds, the learner hears and says words with the sound before choosing which of two words was played. This holds for every language. `packs/README.md`, "Sounds".
 - Spanish B2, Unit 1, and German A1, Unit 1, are approved, each with its review test. Their artwork is not yet chosen.
 - German A1, Unit 2, is written after them, beginning with "The Gender of Nouns" brought up to the model.
-- A unit is roughly the same size in every level and every language. A learner's proficiency at the end of a level is roughly the same in every language. The number of units in a level follows from the language and from no fixed target, so a language that is harder for English speakers, such as Arabic, has more units. `docs/course.md`, "Levels, units, and sections".
+- A unit is roughly the same size in every level and every language. A learner's proficiency at the end of a level is roughly the same in every language. The number of units in a level follows from the language and from no fixed target, so a language that is harder for English speakers, such as Arabic, has more units. `docs/course.md`, "Levels, units, and lessons".
 - Claude decides the sequence of each course. It follows respected textbooks and the published inventories for each level, and is checked against the themes of the College Board's AP courses. The units of Spanish and German are listed in `docs/outlines/sequence.md`.
 - An outline carries no questions for Reggie. Claude settles them, and raises only an urgent decision in conversation.
 - A standard religious text may be used as a reading.
-- In Spanish, the sections listed at C1 are replaced, and "Direct and Indirect Object Pronouns" moves to A2, Unit 1. In A2 and B1, the first unit keeps to one subject. The pack changes as each unit is written. `docs/outlines/`.
+- In Spanish, the lessons listed at C1 are replaced, and "Direct and Indirect Object Pronouns" moves to A2, Unit 1. In A2 and B1, the first unit keeps to one subject. The pack changes as each unit is written. `docs/outlines/`.
 - Phase 6 ends with Reggie's own two units, Spanish B2, Unit 1, and German A1, Unit 1. The first unit at each of the other eight levels moves to phase 8, and is outlined now. `docs/brief.md`, "Build phases", and `docs/outlines/`.
 
-- A unit's review test is a section with a test and nothing else, listed last in its unit. Reading aloud in it is practice and does not count. `docs/course.md`, "The review test of a unit".
+- A unit's review test is a lesson with a test and nothing else, listed last in its unit. Reading aloud in it is practice and does not count. `docs/course.md`, "The review test of a unit".
 - The German review test on sounds is passed at 90%, as outlined. Any test may ask for more than the learner's threshold.
 
 - The look was refined by four rules: one frame on every screen, nothing shifts, near and far, and three kinds of control. `docs/design.md`, "The frame", "Controls", and "Space".
 - The logotype has one size on every screen but the page of profiles. The large logotype on the landing page is gone.
 - The left menu shows a check beside each part the learner has gone past. Its three lines of place carry no colons, and the lesson's name is at the size of the text.
 
-- The left menu of a section can be closed and opened, with a button beside the logotype. It begins with three lines (Level, Unit of how many, Lesson of how many), then the rule, then the name of the lesson at the size of the parts. `docs/brief.md`, `docs/design.md`.
-- Any part of a section can be opened from the left menu, including parts not yet reached. Opening one does not count as progress, and the parts between stay faint.
+- The left menu of a lesson can be closed and opened, with a button beside the logotype. It begins with three lines (Level, Unit of how many, Lesson of how many), then the rule, then the name of the lesson at the size of the parts. `docs/brief.md`, `docs/design.md`.
+- Any part of a lesson can be opened from the left menu, including parts not yet reached. Opening one does not count as progress, and the parts between stay faint.
 - A word or sentence is said with one press. "Hold to speak" is there from the start, and "Say it" is gone.
 - The conversation partner has no caption and no line naming the persona and accent.
 - On a language's contents page the logotype stays at the top while the page scrolls, with the Settings link at the top right.
 
-- The first German unit, Sounds and Spelling, is approved as outlined, with about 25 words a section. `docs/outlines/german-a1-unit-1.md`.
+- The first German unit, Sounds and Spelling, is approved as outlined, with about 25 words a lesson. `docs/outlines/german-a1-unit-1.md`.
 - Two kinds of page teach sounds: telling two words apart, and saying a word and having it judged. Every language's first unit uses them.
 - "The Gender of Nouns" is brought up to the model after the first German unit.
 
@@ -119,7 +120,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 - The download page names all nine languages and the way to add another. Both will be true before the app is made public, and the page is not published until then.
 - The relay lives in the same Vercel project as the download page, in `site/api/`. It serves Claude and Azure Speech, counts what each installation uses, and stops on February 1, 2027. `docs/brief.md`, "Services and the relay".
 - A learner who relied on the free period is told once, when it ends, what Reggie paid for them and what to do. The class code and the keys locked inside the app are gone.
-- From B1, every section teaches a few fillers and interjections with its conversation, and the partner uses them. `docs/course.md`, "Writing a section".
+- From B1, every lesson teaches a few fillers and interjections with its conversation, and the partner uses them. `docs/course.md`, "Writing a lesson".
 - No photographs. Pictures are artwork only. Small drawings of everyday things may be shared by every course. `docs/design.md`.
 - Dropdowns are drawn by the app in the type of the page.
 - Size follows importance. The name of a field is set at text size, strong, and is never smaller than its value. `docs/design.md`.
@@ -139,9 +140,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 - A story is retold twice after a conversation, in 3 minutes and in 1. The retellings are not corrected, sent, or kept. `docs/course.md`.
 - "Begin here" is gone. A learner with no place begins by pressing Continue, and one reading elsewhere can press "Move my place here".
 - Every distance on a page is one of ten named spaces. `docs/design.md`, "Space".
-- The first section of Spanish B2 is the model for every section. `docs/course.md`, "Writing a section".
-- Si clauses are taught at B2. The C1 section in their place covers finer points.
-- A section at B2 has about 40 vocabulary entries.
+- The first lesson of Spanish B2 is the model for every lesson. `docs/course.md`, "Writing a lesson".
+- Si clauses are taught at B2. The C1 lesson in their place covers finer points.
+- A lesson at B2 has about 40 vocabulary entries.
 - From B2 the grammar is explained in the language, with one setting to keep everything in English. `docs/course.md`, "The language of the course text".
 
 ## December 16, 2026
@@ -162,4 +163,4 @@ What Reggie has decided, newest first. Each line says what was decided and where
 ## December 14, 2026
 
 - The app is named Jeronimo. The code is under PolyForm Noncommercial 1.0.0, and the packs under a share-alike Creative Commons license.
-- One part of a section to a screen. Mac first, then Windows.
+- One part of a lesson to a screen. Mac first, then Windows.

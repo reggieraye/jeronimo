@@ -6,9 +6,9 @@ A draft outline. Nothing in it has been written yet.
 
 The learner comes from B2 able to use the passive, reported speech, and every form of the subjunctive, and to read authentic text. Spoken German and written German are further apart than spoken and written English. A learner at this level usually writes too much as they speak, and speaks too much as they read. This unit teaches the means of each. By the end the learner can color a sentence with the small words that Germans use in speech, say how sure they are, read and write the noun-heavy style of offices and universities, and choose between *du* and *Sie* without a mistake.
 
-Sections 1 and 2 belong to speech, Sections 3 and 4 to writing, and Section 5 to the choice between them. Everything in the unit is in German, as at every C1, with the English version for the learner who has chosen it. There is no graded reading. Each section has an authentic passage, and a piece of journalism that is linked and discussed.
+Lessons 1 and 2 belong to speech, Lessons 3 and 4 to writing, and Lesson 5 to the choice between them. Everything in the unit is in German, as at every C1, with the English version for the learner who has chosen it. There is no graded reading. Each lesson has an authentic passage, and a piece of journalism that is linked and discussed.
 
-| | Section | Grammar | Vocabulary, about 40 items |
+| | Lesson | Grammar | Vocabulary, about 40 items |
 | --- | --- | --- | --- |
 | 1 | Modal Particles | *Ja*, *doch*, *mal*, *halt*, *eben*, *wohl*, *schon*, *denn*, and *eigentlich*. What each adds to a statement, a question, and a command. Where they stand, and that they carry no stress | Moods, annoyance, persuasion, and everyday talk |
 | 2 | Modal Verbs for Supposition | *Das muss er gewesen sein*. *Das dürfte stimmen*. *Das könnte sein*. *Das kann nicht sein*. *Er wird wohl zu Hause sein*. The scale from certain to impossible | Crime, evidence, motive, and alibi |
@@ -48,7 +48,7 @@ Sections 1 and 2 belong to speech, Sections 3 and 4 to writing, and Section 5 to
 ### 4. Verbs Joined to a Noun
 
 - **Authentic passage:** Articles 1 to 5 of the *Grundgesetz* (1949). The text of a law is free of copyright in Germany.
-- **Linked and discussed:** a report on a recent debate in the Bundestag, chosen when the section is written.
+- **Linked and discussed:** a report on a recent debate in the Bundestag, chosen when the lesson is written.
 - **Listening:** two short speeches for and against a motion, both invented.
 - **Conversation, long-tail:** with the ghost of Konrad Adenauer, who was chancellor from 1949 to 1963. He lists the laws he brought in and the decisions he took, and he badly wants you to approve. The voice does not imitate his.
 - **Written form:** the central paragraph of a letter of application.
@@ -69,6 +69,6 @@ Sentences to rewrite from the spoken style to the written and back, translation 
 
 ## Balance
 
-- Every section has something from the twenty-first century, in its linked article or its written form.
+- Every lesson has something from the twenty-first century, in its linked article or its written form.
 - Two pieces are long-tail: the evening with *Tatort*, and the ghost of Adenauer.
-- Austria and Switzerland are heard in Sections 1 and 5, since listening in the other varieties is open from B1.
+- Austria and Switzerland are heard in Lessons 1 and 5, since listening in the other varieties is open from B1.

@@ -3,7 +3,7 @@
 # German
 
 - **The variety.** The standard German of Germany. Austria and Switzerland are heard from B1.
-- **The pack** is packs/de/. **The model section** is packs/de/sections/simple-past.json. For a section of the first unit, on sounds, it is packs/de/sections/consonants.json.
+- **The pack** is packs/de/. **The model lesson** is packs/de/sections/simple-past.json. For a lesson of the first unit, on sounds, it is packs/de/sections/consonants.json.
 - **Partners:** Anna, Lukas, Klara, and Felix. The partner's brief names *du* or *Sie*.
 - **Sources for facts:** German Wikipedia at https://de.wikipedia.org/w/index.php?title=TITLE&action=raw and German Wikisource at https://de.wikisource.org/w/index.php?title=TITLE&action=raw. Makers for pictures in line: Ludwig Richter, Wilhelm Busch, Adolph Menzel, Moritz von Schwind, the *Münchener Bilderbogen*, *Die Gartenlaube*, and *Fliegende Blätter*.
 - **Ids** look like `de.noun.wald`, `de.verb.erinnern`, `de.word.frueher`, `de.chunk.es-war-einmal`, and `de.rule.short-name`, with ä, ö, ü, and ß written ae, oe, ue, and ss.

@@ -10,15 +10,15 @@ The course text is in English throughout, as at every A1.
 
 ## What the learner knows on arriving
 
-Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. Unit 2 taught the three genders, *być* and the pronouns, the present tense of the three large classes of verb, and the adjective in the nominative with *jaki*, *mój*, *twój*, and *gdzie*. Unit 3 taught the accusative singular of nouns, adjectives, and pronouns, with *jeść* and *pić*, then *chcieć*, *móc*, and *musieć* with the infinitive, with *umieć*, *wiedzieć*, and *znać*, then the instrumental singular after *z*, after *być*, for the means, and after *interesować się*, with verbs in *się*. Within this unit, each section may use the grammar of the sections before it.
+Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. Unit 2 taught the three genders, *być* and the pronouns, the present tense of the three large classes of verb, and the adjective in the nominative with *jaki*, *mój*, *twój*, and *gdzie*. Unit 3 taught the accusative singular of nouns, adjectives, and pronouns, with *jeść* and *pić*, then *chcieć*, *móc*, and *musieć* with the infinitive, with *umieć*, *wiedzieć*, and *znać*, then the instrumental singular after *z*, after *być*, for the means, and after *interesować się*, with verbs in *się*. Within this unit, each lesson may use the grammar of the lessons before it.
 
 ## Three rules for every author of this unit
 
 - **Only the singular is taught.** The genitive plural begins in Unit 5. *Rodzice* has only a plural, and its genitive *rodziców* is given whole.
-- **The phrases of place from Unit 2 are now explained.** Section 4 returns to *w domu*, *w Polsce*, *w Ameryce*, *w pracy*, *w szkole*, and *w biurze*, and shows the rule behind each.
+- **The phrases of place from Unit 2 are now explained.** Lesson 4 returns to *w domu*, *w Polsce*, *w Ameryce*, *w pracy*, *w szkole*, and *w biurze*, and shows the rule behind each.
 - **Some words already have items.** *Z* and *bez* are items of Unit 1, where they were taught in whole phrases. *Dokąd*, *sąsiad*, *list*, *góra*, *zamek*, *zostać*, and the verbs *chodzić* and *jeździć* belong to A2 Unit 1, which was written first. This unit asks _where to_ with *gdzie*, as people do in speech (*Gdzie idziesz?*), and makes no item for any of those words.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Genitive after *nie ma* and after *nie* | The genitive singular of nouns, adjectives, and pronouns. *Jest* and *nie ma*. The object of a negated verb. *Nic* and *nikt* | What a household has and lacks |
 | 2 | The Genitive for Possession and after Prepositions | *Dom brata*, *książka Anny*. *Czyj*. *Do*, *od*, *z*, *u*, *bez*, and *dla* | Relatives, presents, and things one carries |
@@ -218,7 +218,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - **Conversation:** with Marek, the neighbor from the floor below, who stands at your door late in the evening. He complains about the noise from your apartment. Say what is yours and what is his, hers, and theirs, and make peace.
 - **Written form:** a note left on a neighbor's door, and the answer. The greeting *Drodzy Sąsiedzi* is given whole.
 - **First idea for the plate:** Aleksander Gierymski, *Gate in the Old Town in Warsaw* (1883). Second choice: a view of a Warsaw street by Marcin Zaleski.
-- **Forms for a man and a woman:** none arise. *Jego* and *jej* follow the sex of the owner, and the section drills that.
+- **Forms for a man and a woman:** none arise. *Jego* and *jej* follow the sex of the owner, and the lesson drills that.
 
 #### Core
 
@@ -260,7 +260,7 @@ Sentences to deny, sentences to complete with the genitive and the locative, a c
 ## Balance
 
 - Four readings are traditional: the people of *Pan Tadeusz*, the walk to Częstochowa, Wieliczka, and Fredro's fable.
-- The twenty-first century has the voice message about the rented apartment, the text messages of Section 3, the voice message and the note of Section 5, and the bison as they are today.
+- The twenty-first century has the voice message about the rented apartment, the text messages of Lesson 3, the voice message and the note of Lesson 5, and the bison as they are today.
 - The long-tail pieces are the bison and their vodka, and the ghost of Queen Bona.
 - The store of 1981 is history, and it takes no side.
 - Family life and the church year are in the presents from America, the first of November, and the walk to Częstochowa.

@@ -3,8 +3,8 @@
 # Polish
 
 - **The variety.** The standard Polish of Poland. The first reader is an American woman who grew up hearing some Polish and speaks some, and who is learning to read and write it.
-- **The pack** is packs/pl/. **The model section** is packs/pl/sections/two-kinds-of-verb.json. For a section of the first unit, on sounds, it is packs/pl/sections/hard-and-soft-consonants.json.
-- **Partners:** Zofia, Marek, Agnieszka, and Piotr. They say *ty* at A1 and A2, except where a section teaches *pan* and *pani*.
+- **The pack** is packs/pl/. **The model lesson** is packs/pl/sections/two-kinds-of-verb.json. For a lesson of the first unit, on sounds, it is packs/pl/sections/hard-and-soft-consonants.json.
+- **Partners:** Zofia, Marek, Agnieszka, and Piotr. They say *ty* at A1 and A2, except where a lesson teaches *pan* and *pani*.
 - **Sources for facts:** Polish Wikipedia at https://pl.wikipedia.org/w/index.php?title=TITLE&action=raw and Polish Wikisource at https://pl.wikisource.org/w/index.php?title=TITLE&action=raw. Makers for pictures in line: Norblin, Orłowski, Kossak, Andriolli, Kostrzewski, Wyspiański, and the engravings of *Tygodnik Illustrowany* and *Kłosy*.
 - **Ids** look like `pl.noun.wies`, `pl.verb.mieszkac`, `pl.word.wtedy`, `pl.chunk.rok-temu`, and `pl.rule.short-name`, with every Polish letter written plain (a for ą, l for ł, z for ż and ź).
 - **Headwords.** A noun is one item with its plural, as "wieś, wsie". Before A2 a verb is headed with its infinitive alone, and its entry gives the forms of the present that the rules do not give. From A2, Unit 1, on, a verb with a pair is one entry headed with both kinds, the imperfective first, as "pisać, napisać".
@@ -12,7 +12,7 @@
 - **Words of conversation from B1:** such as *no*, *właśnie*, *no nie*, *serio?*, and *daj spokój*.
 
 ## The sex of the speaker
-Polish marks the sex of the subject in the past tense, in the conditional, and in adjectives and some nouns said of oneself (*jestem zmęczona*, *jestem zmęczony*; *jestem Polką*, *jestem Polakiem*). Wherever a section meets this, these rules hold.
+Polish marks the sex of the subject in the past tense, in the conditional, and in adjectives and some nouns said of oneself (*jestem zmęczona*, *jestem zmęczony*; *jestem Polką*, *jestem Polakiem*). Wherever a lesson meets this, these rules hold.
 - Wherever the learner writes a first-person or second-person form of this kind from an English prompt, list both forms in `answers`, for example "Byłem w domu." and "Byłam w domu.". The same holds for "we" (*byliśmy*, *byłyśmy*) and for plural "you" and "they", unless the prompt names the group. In a fixed exercise, either the prompt settles the sex (a named subject, or "(a woman speaks)") or both are listed. Say on an early grammar page that the learner writes the form that fits them, and that the app accepts both.
 - A recording is read by a voice chosen by the first form in its text that says the speaker is a woman or a man: a past form in *-łam* or *-łem*, or one of the patterns under `speakerCues` in packs/pl/pack.json. So a listening text told in the first person keeps to one sex throughout, and puts such a form in its first sentence. Each dictation sentence is read alone, so a first-person dictation sentence carries its own form. List in notes.md any word your texts use that should be added to those patterns.
 - The conversation partner does not know whether the learner is a woman or a man. The `brief` tells the partner to listen for the learner's own forms and to use the matching ones, and until then to ask in ways that need no such form. The scenario and the composition tell the learner to use the forms that fit them.

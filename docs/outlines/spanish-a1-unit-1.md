@@ -6,9 +6,9 @@ The unit was written on December 22, 2026, and is a draft until Reggie approves 
 
 The learner knows no Spanish. By the end of the unit they can pronounce any Spanish word they see, put the stress in the right place, write down a simple sentence they hear, greet someone, give their name and where they are from, count to a hundred, order at a taco stand, and spell their name. Unit 2 begins the grammar.
 
-The unit follows the German one on sounds, which Reggie approved. Each section teaches about 25 everyday words and phrases chosen to carry its sounds, and ends in a real conversation. It uses the two kinds of page built for sounds: telling two words apart, and saying a word and having it judged.
+The unit follows the German one on sounds, which Reggie approved. Each lesson teaches about 25 everyday words and phrases chosen to carry its sounds, and ends in a real conversation. It uses the two kinds of page built for sounds: telling two words apart, and saying a word and having it judged.
 
-| | Section | Sounds and spelling | Vocabulary, about 25 items |
+| | Lesson | Sounds and spelling | Vocabulary, about 25 items |
 | --- | --- | --- | --- |
 | 1 | The Vowels and Stress | The five vowels, which never change their sound. Two vowels in one syllable (*bueno*, *siete*, *aire*). Where the stress falls, and what the written accent shows (*papa* and *papá*, *esta* and *está*) | Greetings and leave-takings, names and where one is from, the numbers 0 to 12 |
 | 2 | The Consonants | The silent *h*. *b* and *v*, which are one sound. *c*, *z*, and *s*. *g* and *j*. *ll* and *y*. *ñ*. *r* and *rr* (*pero* and *perro*). *qu*, *gu*, and *gü*. The soft *d* between vowels | At the taco stand, please and thank you, the numbers 13 to 100, prices |
@@ -18,7 +18,7 @@ The unit follows the German one on sounds, which Reggie approved. Each section t
 
 ### 1. The Vowels and Stress
 
-- **Graded reading:** two people meet at a bus station in Oaxaca and exchange names and cities. It is invented, and uses only the section's words.
+- **Graded reading:** two people meet at a bus station in Oaxaca and exchange names and cities. It is invented, and uses only the lesson's words.
 - **To learn by heart:** *A, e, i, o, u, el burro sabe más que tú*, the children's rhyme, which has all five vowels.
 - **Listening:** the names of cities, which are then written down with their accents: *México*, *Bogotá*, *Lima*, *Quito*, *Buenos Aires*, *Sevilla*.
 - **Conversation:** with Valeria, at the bus station. Greet her, say your name and where you are from, and ask the same of her.
@@ -47,6 +47,6 @@ A dictation of ten simple sentences, passed at 90%, and reading ten sentences al
 
 ## Balance
 
-- Sections 1 and 2 each have something from the twenty-first century or near it: the text message, and the keyboards of 1991.
+- Lessons 1 and 2 each have something from the twenty-first century or near it: the text message, and the keyboards of 1991.
 - The long-tail piece is the story of the letter *ñ*.
 - Everything is explained in English, as at every A1.

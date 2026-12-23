@@ -10,15 +10,15 @@ The course text is in English throughout, as at every A1.
 
 ## What the learner knows on arriving
 
-Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. Unit 2 taught the three genders with *to jest* and *ten*, *ta*, *to*, then *być* and the pronouns with *nie*, *czy*, *kto*, and *co*, then the present tense of verbs in *-am*, *-asz*, in *-ę*, *-isz*, and in *-ę*, *-esz*, with *lubić* and an infinitive, and last the adjective in the nominative with *jaki*, *mój*, *twój*, and *gdzie*. Within this unit, each section may use the grammar of the sections before it.
+Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. Unit 2 taught the three genders with *to jest* and *ten*, *ta*, *to*, then *być* and the pronouns with *nie*, *czy*, *kto*, and *co*, then the present tense of verbs in *-am*, *-asz*, in *-ę*, *-isz*, and in *-ę*, *-esz*, with *lubić* and an infinitive, and last the adjective in the nominative with *jaki*, *mój*, *twój*, and *gdzie*. Within this unit, each lesson may use the grammar of the lessons before it.
 
 ## Three rules for every author of this unit
 
 - **No verb with an object is negated.** *Nie piję kawy* takes the genitive, which Unit 4 teaches. A sentence may deny with *nie* where there is no noun object: *Nie chcę. Nie mogę przyjść. Nie jestem lekarzem.* The instrumental stays after *nie jestem*.
 - **Only the singular is taught.** The plural of each noun is listed so that the item can hold it, and it is asked for in Unit 5.
-- **Some verbs already have items.** *Jeść*, *pić*, *widzieć*, *grać*, *gotować*, *płacić*, and *myć* are items of A2 Unit 1 in `packs/pl/items.json`, which was written first. A section here that needs one teaches its present tense in full on a grammar page and makes no second item for it. None of them is in a core list below.
+- **Some verbs already have items.** *Jeść*, *pić*, *widzieć*, *grać*, *gotować*, *płacić*, and *myć* are items of A2 Unit 1 in `packs/pl/items.json`, which was written first. A lesson here that needs one teaches its present tense in full on a grammar page and makes no second item for it. None of them is in a core list below.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Accusative of Nouns | The accusative singular in each gender. Masculine nouns for people and animals. *Jeść* and *pić* in the present | Food, drink, breakfast, and pets |
 | 2 | The Accusative of Adjectives and Pronouns | *Dobrą kawę*, *dobrego brata*. *Tę*, *moją*, *mojego*. *Mnie*, *cię*, *go*, *ją*, *je*, *nas*, *was*, *ich*. *Kogo* | Colors, clothes, hot and cold |
@@ -129,7 +129,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 
 - *Chcieć*: *chcę*, *chcesz*, *chce*, *chcemy*, *chcecie*, *chcą*. *Móc*: *mogę*, *możesz*, *może*, *możemy*, *możecie*, *mogą*. *Musieć*: *muszę*, *musisz*, *musi*, *musimy*, *musicie*, *muszą*.
 - Each takes an infinitive: *Chcę spać. Możesz przyjść? Muszę pracować.* *Chcieć* also takes a noun in the accusative: *Chcę kawę.* The infinitive usually ends in *-ć*, and a few end in *-c*: *móc*.
-- A fourth class of verb, in *-em*, *-esz*: *umiem*, *umiesz*, *umie*, *umiemy*, *umiecie*, *umieją*. The same for *rozumieć*. *Wiedzieć* differs in the last form: *wiem*, *wiesz*, *wie*, *wiemy*, *wiecie*, *wiedzą*. *Jeść* from Section 1 belongs here.
+- A fourth class of verb, in *-em*, *-esz*: *umiem*, *umiesz*, *umie*, *umiemy*, *umiecie*, *umieją*. The same for *rozumieć*. *Wiedzieć* differs in the last form: *wiem*, *wiesz*, *wie*, *wiemy*, *wiecie*, *wiedzą*. *Jeść* from Lesson 1 belongs here.
 - *Umieć* is to have learned how. *Móc* is to be able or allowed now. *Umiem pływać, ale dzisiaj nie mogę.*
 - *Znać* is regular (*znam*, *znasz*). It takes a person, a place, or a thing in the accusative: *Znam Marka. Znam Kraków.* *Wiedzieć* takes a clause: *Wiem, gdzie on mieszka. Nie wiem, czy ona jest w domu. Nie wiem.*
 - *Że* and *bo* are needed by the reading and the conversation. They are glossed where they stand, and A2 Unit 5 teaches them. No item is made for either.
@@ -216,11 +216,11 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 
 #### Core
 
-- The instrumental with no preposition names the means: *Podróżuję pociągiem. Piszę długopisem. Jem nożem i widelcem. Płacę kartą.* The forms are those of Section 4: *autobusem*, *tramwajem*, *samochodem*, *rowerem*, *metrem*, *taksówką*, *ołówkiem*, *gotówką*.
-- *Jechać* is taught in Unit 4. In this section a person travels with *podróżować* (*podróżuję*, *podróżujesz*).
+- The instrumental with no preposition names the means: *Podróżuję pociągiem. Piszę długopisem. Jem nożem i widelcem. Płacę kartą.* The forms are those of Lesson 4: *autobusem*, *tramwajem*, *samochodem*, *rowerem*, *metrem*, *taksówką*, *ołówkiem*, *gotówką*.
+- *Jechać* is taught in Unit 4. In this lesson a person travels with *podróżować* (*podróżuję*, *podróżujesz*).
 - *Interesować się* takes the instrumental: *Interesuję się muzyką, historią, literaturą, nauką, sportem, teatrem i kinem.* *Czym się interesujesz?*
 - Verbs with *się*: *interesuję się*, *zajmuję się*, *spotykam się*, *ubieram się*, and *nazywam się* from Unit 2. *Się* is the same in every person. It cannot begin a sentence, and it likes the second place: *Czym się interesujesz? Dzisiaj się spotykamy.*
-- *Spotykać się z* takes the instrumental of Section 4: *Spotykam się z koleżanką.*
+- *Spotykać się z* takes the instrumental of Lesson 4: *Spotykam się z koleżanką.*
 - *Zajmować się* takes the instrumental as well, and says what a person does: *Czym się zajmujesz? Zajmuję się domem.*
 
 | Polish | English |
@@ -255,6 +255,6 @@ Sentences to complete with the accusative and the instrumental, sentences to com
 ## Balance
 
 - Four readings are traditional: Lech and the white eagle, Kopernik, Paderewski, and Heweliusz.
-- The twenty-first century has the meeting at the airport with its text messages, the voice messages of Section 3, the winter swimmers, and the profiles and text messages of Section 5.
+- The twenty-first century has the meeting at the airport with its text messages, the voice messages of Lesson 3, the winter swimmers, and the profiles and text messages of Lesson 5.
 - The long-tail pieces are the milk bar and the club of winter swimmers.
-- Family life is in the aunt's Sunday dinner and the wedding. Paderewski's years in America tie the reading of Section 4 to the first reader's own country.
+- Family life is in the aunt's Sunday dinner and the wedding. Paderewski's years in America tie the reading of Lesson 4 to the first reader's own country.

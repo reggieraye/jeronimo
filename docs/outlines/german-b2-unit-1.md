@@ -6,9 +6,9 @@ A draft outline. Nothing in it has been written yet.
 
 The learner comes from B1 able to use *Konjunktiv II*, relative clauses, and every tense, and to follow ordinary speech. This unit teaches the grammar of newspapers, offices, and formal reports. By the end the learner can say what was done without saying who did it, read a notice or a set of house rules, report what someone said without vouching for it, pass on a rumor, and take apart the long phrases that German newspapers put before a noun.
 
-Sections 1 and 2 teach the passive. Sections 3 and 4 teach reported speech. Section 5 teaches the construction that uses both. The grammar is explained in German, as at every B2, with the English version for the learner who has chosen it.
+Lessons 1 and 2 teach the passive. Lessons 3 and 4 teach reported speech. Lesson 5 teaches the construction that uses both. The grammar is explained in German, as at every B2, with the English version for the learner who has chosen it.
 
-| | Section | Grammar | Vocabulary, about 40 items |
+| | Lesson | Grammar | Vocabulary, about 40 items |
 | --- | --- | --- | --- |
 | 1 | The Passive with *werden* | *Wird gebaut*, *wurde gebaut*, *ist gebaut worden*. The passive with a modal verb (*muss gebaut werden*). *Von* and *durch*. The passive with no subject (*Hier wird gearbeitet*) | Building, planning, costs, and delays |
 | 2 | The Passive of State, and Other Ways to Say It | *Die Tür ist geschlossen*. *Man*. *Sich lassen* (*das lässt sich reparieren*). *Sein* with *zu* (*die Tür ist zu schließen*). Adjectives in *-bar* | The apartment house, rules, waste, and neighbors |
@@ -16,7 +16,7 @@ Sections 1 and 2 teach the passive. Sections 3 and 4 teach reported speech. Sect
 | 4 | Reported Questions and Commands, and Hearsay | *Er fragte, ob sie komme*. *Sie sagte, er solle warten*. *Sollen* and *wollen* for what is claimed (*Er soll reich sein*. *Er will nichts gewusst haben*) | Rumor, origins, crime, and mystery |
 | 5 | Participles before the Noun | *Der von der Polizei gesuchte Mann*. Present and past participles as adjectives. Turning the phrase into a relative clause, and back | The news, the law, and compound nouns |
 
-Each section also teaches four to six words of conversation, such as *angeblich*, *na ja*, *sozusagen*, and *von wegen*.
+Each lesson also teaches four to six words of conversation, such as *angeblich*, *na ja*, *sozusagen*, and *von wegen*.
 
 ## What the learner reads, hears, and talks about
 
@@ -42,13 +42,13 @@ Each section also teaches four to six words of conversation, such as *angeblich*
 - **Graded reading:** the Hitler diaries. In April 1983 the magazine *Stern* announced that it had found them, and said that history would have to be rewritten. They were forged, and the paper was too new. The details will be checked.
 - **Authentic passage:** from Heinrich von Kleist, "Das Bettelweib von Locarno" (1810) or one of his anecdotes. Kleist wrote for a newspaper, and his sentences report what was said.
 - **Listening:** a news bulletin that reports three statements.
-- **Conversation:** with Lukas, who missed the meeting at work. Tell him who said what. The section notes what speech uses where writing uses *Konjunktiv I*.
+- **Conversation:** with Lukas, who missed the meeting at work. Tell him who said what. The lesson notes what speech uses where writing uses *Konjunktiv I*.
 - **Written form:** the minutes of the same meeting.
 - **First idea for the artwork:** a nineteenth-century print of a newspaper reader or a printing press.
 
 ### 4. Reported Questions and Commands, and Hearsay
 
-- **Graded reading, long-tail:** Kaspar Hauser, a boy of about sixteen who appeared in a square in Nuremberg in May 1828 and could barely speak. He was said to have grown up alone in a dark room, and was rumored to be a prince of Baden. His gravestone in Ansbach calls him the riddle of his time. Recent tests of his DNA will be reported as they stand when the section is written.
+- **Graded reading, long-tail:** Kaspar Hauser, a boy of about sixteen who appeared in a square in Nuremberg in May 1828 and could barely speak. He was said to have grown up alone in a dark room, and was rumored to be a prince of Baden. His gravestone in Ansbach calls him the riddle of his time. Recent tests of his DNA will be reported as they stand when the lesson is written.
 - **Authentic passage:** from Anselm von Feuerbach, *Kaspar Hauser* (1832), the account by the judge who examined him.
 - **Listening:** a guide in Ansbach tells visitors what is known and what is only said.
 - **Conversation:** with Anna, about the new neighbor on the third floor. Each of you has heard something, and neither of you knows anything.
@@ -69,6 +69,6 @@ Sentences to turn from active to passive and from direct speech to reported spee
 
 ## Balance
 
-- Four of the five sections have something from the twenty-first century: the airport, the bottle deposit, the tests of Hauser's DNA, and the law of 2013.
+- Four of the five lessons have something from the twenty-first century: the airport, the bottle deposit, the tests of Hauser's DNA, and the law of 2013.
 - Two pieces are long-tail: the note on the door, and Kaspar Hauser.
 - The authentic passages run from 1810 to 1915 and take in Heine, Kafka, Kleist, and Thomas Mann.

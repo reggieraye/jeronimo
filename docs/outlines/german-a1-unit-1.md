@@ -4,11 +4,11 @@ A draft outline for Reggie to approve. Nothing in it has been written yet.
 
 ## Where the unit stands
 
-The learner knows no German. By the end of the unit they can pronounce any German word they see, write down a simple sentence they hear, greet someone, give their name and where they are from, count to a hundred, order at a bakery, and spell their name. Unit 2, "Nouns and Verbs", begins the grammar, and its first section is already written.
+The learner knows no German. By the end of the unit they can pronounce any German word they see, write down a simple sentence they hear, greet someone, give their name and where they are from, count to a hundred, order at a bakery, and spell their name. Unit 2, "Nouns and Verbs", begins the grammar, and its first lesson is already written.
 
-A unit on sounds would be dry if it taught only sounds. Each section therefore teaches about 25 everyday words and phrases chosen to carry its sounds, and ends in a real conversation.
+A unit on sounds would be dry if it taught only sounds. Each lesson therefore teaches about 25 everyday words and phrases chosen to carry its sounds, and ends in a real conversation.
 
-| | Section | Sounds and spelling | Vocabulary, about 25 items |
+| | Lesson | Sounds and spelling | Vocabulary, about 25 items |
 | --- | --- | --- | --- |
 | 1 | The Vowels and the Umlauts | Long and short vowels, and how the spelling shows which (*Staat* and *Stadt*). The umlauts *ä*, *ö*, and *ü*. The pairs *ei* and *ie*, and *au*, *eu*, and *äu* | Greetings and leave-takings, names and where one is from, the numbers 0 to 12 |
 | 2 | The Consonants | The two sounds of *ch* (*ich* and *ach*). *r*, *z*, *w* and *v*, *j*, *s* and *ß*, *sch*, *sp* and *st*, *pf* | At the bakery, please and thank you, the numbers 13 to 100, prices |
@@ -18,8 +18,8 @@ A unit on sounds would be dry if it taught only sounds. Each section therefore t
 
 ### 1. The Vowels and the Umlauts
 
-- **Graded reading:** two people meet on a train and exchange names and cities. It is invented, and uses only the section's words.
-- **To learn by heart:** *Übung macht den Meister*, the proverb, which has three of the section's sounds.
+- **Graded reading:** two people meet on a train and exchange names and cities. It is invented, and uses only the lesson's words.
+- **To learn by heart:** *Übung macht den Meister*, the proverb, which has three of the lesson's sounds.
 - **Listening:** the names of German cities, which are then written down: *München*, *Köln*, *Düsseldorf*, *Leipzig*, *Wien*.
 - **Conversation:** with Anna, on a train. Greet her, say your name and where you are from, and ask the same of her.
 - **Written form:** a text message that says one is running late. *Bin gleich da. Bis später!*
@@ -47,7 +47,7 @@ A dictation of ten simple sentences, passed at 90%, and reading ten sentences al
 
 ## Balance
 
-- Sections 1 and 3 each have something from the twenty-first century: the text message and the new spelling list.
+- Lessons 1 and 3 each have something from the twenty-first century: the text message and the new spelling list.
 - The long-tail piece is the bread register.
 - Everything is explained in English, as at every A1.
 
@@ -56,6 +56,6 @@ A dictation of ten simple sentences, passed at 90%, and reading ten sentences al
 1. **Two new kinds of page.** Sounds cannot be taught with the pages the app has now. I recommend building two, which every language's first unit would then use:
    - **Telling sounds apart.** The learner hears a word and chooses which of two it was, such as *Staat* or *Stadt*.
    - **Saying a word.** The learner sees and hears a word, says it, and is told which sound was off. This uses the pronunciation scoring the app already has.
-2. **Size.** I recommend about 25 words and phrases a section here, against 40 at B2, because the sounds are the main work.
-3. **The section already written.** "The Gender of Nouns" in Unit 2 was the first section ever built, and has 15 words and no retelling. I recommend bringing it up to the model after this unit, and not before.
-4. **The speaking model.** These recordings use the voices of Germany. A learner who chose Austria or Switzerland would hear those voices, and the sections would note where their sounds differ, such as the Swiss *ss* for *ß*.
+2. **Size.** I recommend about 25 words and phrases a lesson here, against 40 at B2, because the sounds are the main work.
+3. **The lesson already written.** "The Gender of Nouns" in Unit 2 was the first lesson ever built, and has 15 words and no retelling. I recommend bringing it up to the model after this unit, and not before.
+4. **The speaking model.** These recordings use the voices of Germany. A learner who chose Austria or Switzerland would hear those voices, and the lessons would note where their sounds differ, such as the Swiss *ss* for *ß*.

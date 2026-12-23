@@ -4,7 +4,7 @@
 
 Write the placement test of the Polish course in the language-learning app at <repo>. Create ONE file, <scratch>/pl-a1/place/placement.json, and edit nothing in the repository.
 
-Read first: packs/README.md, "The placement test"; docs/course.md, the section "Placement"; and packs/de/placement.json and packs/es/placement.json IN FULL. They are your models: your file has exactly the same keys and shape (`words`, `invented`, `passages`, `recordings`, `dictation`, `translations`, `message`, `repeats`, `conversation`), the same number of entries at each of the five levels A1 to C1, and tasks of the same size.
+Read first: packs/README.md, "The placement test"; docs/course.md, the part "Placement"; and packs/de/placement.json and packs/es/placement.json IN FULL. They are your models: your file has exactly the same keys and shape (`words`, `invented`, `passages`, `recordings`, `dictation`, `translations`, `message`, `repeats`, `conversation`), the same number of entries at each of the five levels A1 to C1, and tasks of the same size.
 
 What each part must be, in Polish:
 - `words`: eight real Polish words at each level, chosen by frequency and by the level at which a learner meets them (A1: the commonest words of daily life; C1: educated vocabulary). `invented`: words that look Polish and do not exist; check each against what you know of the dictionary, and avoid anything that is a real word, a name, or a regional form.

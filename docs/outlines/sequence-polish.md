@@ -1,6 +1,6 @@
 # The sequence of units, Polish
 
-Every unit of the Polish course, in order, with the sections of each unit through B2. Reggie asked on December 22, 2026, for the whole course to be built through C1. The order of the units is settled. A unit is about five sections and a review test. Each unit is settled in detail when its outline is written, in `docs/outlines/polish-<level>-unit-<n>.md`.
+Every unit of the Polish course, in order, with the lessons of each unit through B2. Reggie asked on December 22, 2026, for the whole course to be built through C1. The order of the units is settled. A unit is about five lessons and a review test. Each unit is settled in detail when its outline is written, in `docs/outlines/polish-<level>-unit-<n>.md`.
 
 The grammar of each level follows the standards that the Polish state sets for its certificate examinations in Polish as a foreign language, from A1 to C1. They were followed from memory, and each unit is checked against them when it is outlined.
 
@@ -8,7 +8,7 @@ Polish differs from German and Spanish in what is hard. It has seven cases and n
 
 ## A1
 
-| Unit | Title | Sections |
+| Unit | Title | Lessons |
 | --- | --- | --- |
 | 1 | Sounds and Spelling | The Vowels and Stress. The Hard and the Soft Consonants. Clusters, Voicing, and the Alphabet |
 | 2 | Nouns and Verbs | The Gender of Nouns (*to jest*, *ten*, *ta*, *to*, and no articles). *Być* and the Pronouns (with *nie*, *czy*, *kto*, and *co*). Verbs in *-am*, *-asz* (*mieszkać*, *czytać*, *mieć*). Verbs in *-ę*, *-isz* and in *-ę*, *-esz* (*mówić*, *robić*, *pisać*, *pracować*). Adjectives and Questions (*jaki*, *jaka*, *jakie*, *mój*, *twój*, *gdzie*) |
@@ -18,7 +18,7 @@ Polish differs from German and Spanish in what is hard. It has seven cases and n
 
 ## A2
 
-| Unit | Title | Sections |
+| Unit | Title | Lessons |
 | --- | --- | --- |
 | 1 | Telling What Happened | The Past Tense. The Two Kinds of Verb. Going and Coming in the Past. Saying When. Irregular Pasts and Telling a Story |
 | 2 | The Future and Giving Orders | The Future of *być* and of Imperfective Verbs. The Future of Perfective Verbs. Choosing the Kind of Verb in the Future. *Jeśli*, *Kiedy*, and *Zanim*. The Imperative |
@@ -28,7 +28,7 @@ Polish differs from German and Spanish in what is hard. It has seven cases and n
 
 ## B1
 
-| Unit | Title | Sections |
+| Unit | Title | Lessons |
 | --- | --- | --- |
 | 1 | Wishes and Conditions: the Conditional | The Conditional (*zrobiłbym*, *chciałabym*). Polite Requests. *Gdyby* and Unreal Conditions. *Żeby* after Wishing and Asking. Advice and Regret |
 | 2 | Verbs of Motion with Prefixes | *Przy-* and *Wy-*. *W-* and *Od-*. *Prze-*, *Do-*, and *Ob-*. Carrying and Taking (*nieść*, *wieźć*, *prowadzić*). Flying, Running, and Sailing |
@@ -41,7 +41,7 @@ Polish differs from German and Spanish in what is hard. It has seven cases and n
 
 ## B2
 
-| Unit | Title | Sections |
+| Unit | Title | Lessons |
 | --- | --- | --- |
 | 1 | Reported Speech | Reporting Statements (*że*). Reporting Questions (*czy*). Reporting Orders (*żeby*). Hearsay (*podobno*, *rzekomo*, *mieć* with the infinitive). The Sequence of Tenses, Which Polish Lacks |
 | 2 | Hypotheses and the Past Conditional | The Past Conditional. *Jakby*, *Jak gdyby*, and *Oby*. Mixed Conditions. Supposing and Doubting. Regret and Reproach |
@@ -54,7 +54,7 @@ Polish differs from German and Spanish in what is hard. It has seven cases and n
 
 ## C1
 
-At C1 the course is in Polish throughout, and a section has two readings from real texts. Each unit has five sections.
+At C1 the course is in Polish throughout, and a lesson has two readings from real texts. Each unit has five lessons.
 
 | Unit | Title | What it holds |
 | --- | --- | --- |

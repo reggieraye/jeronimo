@@ -1,6 +1,6 @@
 # The sequence of units, Spanish and German
 
-Every unit of both courses, in order. The order of the units is settled. The number in each level is provisional. It now follows the estimate in `docs/course.md` of five at A1 and A2, eight at B1 and B2, and fifteen at C1, and it is counted again for each language when the level is outlined. A unit is about five sections and a review test, and takes about a month at 60 minutes a day.
+Every unit of both courses, in order. The order of the units is settled. The number in each level is provisional. It now follows the estimate in `docs/course.md` of five at A1 and A2, eight at B1 and B2, and fifteen at C1, and it is counted again for each language when the level is outlined. A unit is about five lessons and a review test, and takes about a month at 60 minutes a day.
 
 Only the first unit of each level has an outline. The other titles say what each unit will teach, and each is settled when its outline is written.
 

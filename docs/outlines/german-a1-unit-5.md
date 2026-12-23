@@ -6,7 +6,7 @@ The outline from which the unit is written. It closes level A1.
 
 The learner has finished Unit 4 and can use three cases, the present tense, the modal verbs, separable verbs, and the imperative. This unit teaches the tense in which Germans speak about the past, the words for what belongs to whom, and the first sentences with a second clause. By the end the learner can say what they did and where they went, describe a person, and give a reason, an opinion, and a condition.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Perfect Tense | *Haben* with the past participle at the end of the sentence. Regular participles (*gemacht*) and strong ones (*geschrieben*). Verbs with no *ge‑* (*studiert*, *bezahlt*), and separable verbs (*eingekauft*) | Books, writing, collecting, and words for past time |
 | 2 | The Perfect with *sein*, and *war* and *hatte* | *Ich bin gegangen*. Which verbs take *sein*. *War* and *hatte*, which speech prefers to the perfect | Travel, the road, the weather, and vehicles |

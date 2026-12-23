@@ -1,14 +1,14 @@
 # Spanish, Level B2, Unit 1: The Past Subjunctive
 
-Approved on December 16, 2026, with the four recommendations at the end. Section 1 is written and awaits approval.
+Approved on December 16, 2026, with the four recommendations at the end. Lesson 1 is written and awaits approval.
 
 ## Where the unit stands
 
 The learner comes from B1 able to use the present subjunctive after verbs of wanting, doubt, and feeling, to tell a story in the preterite and the imperfect, and to form the future, the conditional, and the pluperfect. This unit teaches the imperfect and the pluperfect subjunctive and the sentences that need them. By the end the learner can say what would happen, what would have happened, what they regret, and what someone else said.
 
-The order is fixed by the grammar. Section 1 teaches the forms. Each later section uses the ones before it.
+The order is fixed by the grammar. Lesson 1 teaches the forms. Each later lesson uses the ones before it.
 
-| | Section | Grammar | Vocabulary, about 40 items |
+| | Lesson | Grammar | Vocabulary, about 40 items |
 | --- | --- | --- | --- |
 | 1 | The Imperfect Subjunctive | The forms in *-ra*, built from the preterite (*vinieron*, *viniera*), and the forms in *-se* for recognition. Use after a past verb of wanting, asking, doubt, or feeling: *quería que vinieras* | Asking, advising, allowing, and forbidding. Forests, insects, and seasons |
 | 2 | Unreal Conditions | *Si tuviera tiempo, iría*. The contrast with *si tengo tiempo, voy*. Why the conditional never follows *si* in these sentences | Money, luck, and plans |
@@ -62,14 +62,14 @@ The order is fixed by the grammar. Section 1 teaches the forms. Each later secti
 
 ## Balance
 
-- Three of the five sections (2, 4, and 5) have something plainly from the twenty-first century. Three readings concern Latin America, and two concern Spain.
+- Three of the five lessons (2, 4, and 5) have something plainly from the twenty-first century. Three readings concern Latin America, and two concern Spain.
 - Two pieces are long-tail: the bank robbery and the painting at Borja.
-- The sources for each event are cited in the section. Every old text is copied from a public-domain edition and checked against it, and the passage is chosen then.
-- For the artwork, five candidates will be proposed for each section when it is written. The ideas above are only a direction.
+- The sources for each event are cited in the lesson. Every old text is copied from a public-domain edition and checked against it, and the passage is chosen then.
+- For the artwork, five candidates will be proposed for each lesson when it is written. The ideas above are only a direction.
 
 ## Decisions, as approved
 
-1. **Overlap with C1.** The C1 unit drafted earlier lists "Si Clauses and the Sequence of Tenses". That grammar belongs at B2. I recommend teaching it here and changing the C1 section to finer points, such as *de haberlo sabido* and *por más que insista*.
-2. **Size.** The spec calls for about 40 new items in a section, and the two written so far have about 12. I recommend 40 here, on several pages of vocabulary. This is the first section that would take the full five hours.
-3. **The language of explanation.** At B2 the grammar is explained in Spanish, with a setting that keeps everything in English. I recommend building the setting with Section 1 and writing both versions from the start.
-4. **The test at the end of a unit.** The spec closes every unit with a review test, and the app has no place for one yet. I recommend adding it as a last line in the unit, after Section 5 is approved.
+1. **Overlap with C1.** The C1 unit drafted earlier lists "Si Clauses and the Sequence of Tenses". That grammar belongs at B2. I recommend teaching it here and changing the C1 lesson to finer points, such as *de haberlo sabido* and *por más que insista*.
+2. **Size.** The spec calls for about 40 new items in a lesson, and the two written so far have about 12. I recommend 40 here, on several pages of vocabulary. This is the first lesson that would take the full five hours.
+3. **The language of explanation.** At B2 the grammar is explained in Spanish, with a setting that keeps everything in English. I recommend building the setting with Lesson 1 and writing both versions from the start.
+4. **The test at the end of a unit.** The spec closes every unit with a review test, and the app has no place for one yet. I recommend adding it as a last line in the unit, after Lesson 5 is approved.

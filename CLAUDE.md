@@ -9,7 +9,7 @@ Jeronimo is a desktop language-learning app. Reggie Raye directs, and Claude bui
 | Any work | `docs/brief.md`: what is being built. `docs/status.md`: where the build stands, what is unfinished, and the next step |
 | Anything a learner sees, and any prose | `docs/design.md`: the look, the type, the spacing, and the writing rules |
 | Any content in `packs/` | `docs/course.md` and `packs/README.md` |
-| Writing a unit | The `write-unit` skill, and "Writing a section" in `docs/course.md` |
+| Writing a unit | The `write-unit` skill, and "Writing a lesson" in `docs/course.md` |
 | Reopening a question | `docs/decisions.md`: what was decided, and when |
 
 `docs/archive/` holds the original specification. It is history, and the documents above win.

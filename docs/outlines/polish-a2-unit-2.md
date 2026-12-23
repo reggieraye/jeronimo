@@ -8,9 +8,9 @@ At A2 the short instructions that are repeated often are in Polish. Everything e
 
 ## What the learner knows on arriving
 
-A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. A1 Unit 2 taught the gender of nouns, *być* and the pronouns, *nie* and *czy*, the present tense of the three groups of verbs, and adjectives and possessives in the nominative. A1 Unit 3 taught the accusative of nouns, adjectives, and pronouns, the verbs *chcieć*, *móc*, and *musieć* with the infinitive, and the instrumental. A1 Unit 4 taught the genitive after *nie ma*, after *nie*, for possession, and after prepositions, the verbs *iść* and *jechać*, the locative, and the possessives. A1 Unit 5 taught the nominative plural, the numbers with the genitive plural, the clock, *pan* and *pani*, and the accusative plural of everything except men. A2 Unit 1 taught the past tense, verbs as imperfective and perfective pairs, going and coming in the past, expressions of time, and the irregular past forms. Within this unit, each section may use the grammar of the sections before it.
+A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. A1 Unit 2 taught the gender of nouns, *być* and the pronouns, *nie* and *czy*, the present tense of the three groups of verbs, and adjectives and possessives in the nominative. A1 Unit 3 taught the accusative of nouns, adjectives, and pronouns, the verbs *chcieć*, *móc*, and *musieć* with the infinitive, and the instrumental. A1 Unit 4 taught the genitive after *nie ma*, after *nie*, for possession, and after prepositions, the verbs *iść* and *jechać*, the locative, and the possessives. A1 Unit 5 taught the nominative plural, the numbers with the genitive plural, the clock, *pan* and *pani*, and the accusative plural of everything except men. A2 Unit 1 taught the past tense, verbs as imperfective and perfective pairs, going and coming in the past, expressions of time, and the irregular past forms. Within this unit, each lesson may use the grammar of the lessons before it.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Future of *być* and of Imperfective Verbs | *Będę*, *będziesz*, *będzie*, *będziemy*, *będziecie*, *będą*. The future of an imperfective verb with the infinitive (*będę pracować*) and with the past form (*będę pracował*, *będę pracowała*) | Plans, hopes, and a working life |
 | 2 | The Future of Perfective Verbs | The present forms of a perfective verb mean the future (*zrobię*, *napiszę*, *kupię*). Irregular forms (*dam*, *powiem*, *wezmę*, *pójdę*, *pojadę*) | Promises, errands, and the anthem |
@@ -79,7 +79,7 @@ A1 Unit 1 taught sounds, greetings, numbers to 100, the bakery, the family, the 
 
 #### Core
 
-**Grammar.** A condition in the future has the future in both halves of the sentence, where English has the present in one: *Jeśli będzie padać, zostaniemy w domu*. *Jeżeli* means the same as *jeśli*. *Kiedy* with the future says when a thing will happen (*Kiedy wrócę, zadzwonię*), and speech often says *jak* in its place. *Zanim* is followed by a perfective verb in the future (*Zanim wyjdę, zamknę okno*). A comma always stands between the two halves, and either half may come first. The kind of verb is chosen in each half by the rule of Section 3. The perfective futures *wyjdę*, *przyjdę*, *przyjadę*, *wejdę*, *usiądę*, and *zostanę* are taught as forms.
+**Grammar.** A condition in the future has the future in both halves of the sentence, where English has the present in one: *Jeśli będzie padać, zostaniemy w domu*. *Jeżeli* means the same as *jeśli*. *Kiedy* with the future says when a thing will happen (*Kiedy wrócę, zadzwonię*), and speech often says *jak* in its place. *Zanim* is followed by a perfective verb in the future (*Zanim wyjdę, zamknę okno*). A comma always stands between the two halves, and either half may come first. The kind of verb is chosen in each half by the rule of Lesson 3. The perfective futures *wyjdę*, *przyjdę*, *przyjadę*, *wejdę*, *usiądę*, and *zostanę* are taught as forms.
 
 **Words (20):** *szczęście* (luck, happiness); *pech* (bad luck); *przesąd, przesądy* (a superstition); *próg, progi* (a threshold); *lustro, lustra* (a mirror); *drabina, drabiny* (a ladder); *kominiarz, kominiarze* (a chimney sweep); *guzik, guziki* (a button); *kłótnia, kłótnie* (a quarrel); *przynosić, przynieść* (to bring); *wierzyć, uwierzyć* (to believe, with *w* and the accusative); *rozbijać, rozbić* (to break, to smash); *dotykać, dotknąć* (to touch); *liczyć, policzyć* (to count); *siadać, usiąść* (to sit down); *witać się, przywitać się* (to greet one another); *żegnać się, pożegnać się* (to say goodbye); *zdarzać się, zdarzyć się* (to happen); *na szczęście* (luckily); *niestety* (unfortunately).
 
@@ -108,7 +108,7 @@ A set of plans to complete in the future with the right kind of verb, sentences 
 
 ## Balance
 
-- The twenty-first century is in the text messages with the parcel locker in Section 2, the station announcement in Section 3, and the milk bar of today in Section 5.
-- The long-tail pieces are the superstitions in Section 4 and the milk bar in Section 5.
-- The emigrant's letter in Section 1 and the anthem written in Italy in Section 2 are for a learner whose family left Poland, and for every other learner they are Polish history.
+- The twenty-first century is in the text messages with the parcel locker in Lesson 2, the station announcement in Lesson 3, and the milk bar of today in Lesson 5.
+- The long-tail pieces are the superstitions in Lesson 4 and the milk bar in Lesson 5.
+- The emigrant's letter in Lesson 1 and the anthem written in Italy in Lesson 2 are for a learner whose family left Poland, and for every other learner they are Polish history.
 - Kochanowski, the anthem, and the legend of Giewont are what an educated Pole knows.

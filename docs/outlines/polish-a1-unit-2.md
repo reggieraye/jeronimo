@@ -10,15 +10,15 @@ The course text is in English throughout, as at every A1.
 
 ## What the learner knows on arriving
 
-Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone. It taught no grammar. The learner knows a few whole phrases whose grammar has not been explained: *Mam na imię …*, *Jestem z …*, *Poproszę …*, *Ile kosztuje?*, and the question with *czy*. Within this unit, each section may use the grammar of the sections before it.
+Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone. It taught no grammar. The learner knows a few whole phrases whose grammar has not been explained: *Mam na imię …*, *Jestem z …*, *Poproszę …*, *Ile kosztuje?*, and the question with *czy*. Within this unit, each lesson may use the grammar of the lessons before it.
 
 ## Three rules for every author of this unit
 
 - **Only the nominative is taught.** A verb may take an object only where the object keeps its dictionary form. That means a masculine noun for a thing (*mam telefon*, *oglądam film*), a neuter noun (*mam mieszkanie*), or an infinitive (*lubię czytać*). No exercise asks for a feminine noun or a masculine noun for a person or an animal as an object. No exercise negates a verb that has an object, because that calls for the genitive of Unit 4.
 - **A few phrases of place are given whole.** *W domu*, *w Polsce*, *w Ameryce*, *w Krakowie*, *w Warszawie*, *w Chicago*, *w pracy*, *w szkole*, and *w biurze* are taught as phrases, with a line saying that Unit 4 explains their endings. No exercise asks the learner to build another.
-- **Six verbs already have items.** *Mieszkać*, *czytać*, *robić*, and *pisać* are the models of Sections 3 and 4, and *grać* and *śpiewać* are useful beside them. A2 Unit 1 was written first, and its items for these verbs are in `packs/pl/items.json`. The section teaches each of them in full on its grammar pages and makes no second item for it. None of them is in a core list below.
+- **Six verbs already have items.** *Mieszkać*, *czytać*, *robić*, and *pisać* are the models of Lessons 3 and 4, and *grać* and *śpiewać* are useful beside them. A2 Unit 1 was written first, and its items for these verbs are in `packs/pl/items.json`. The lesson teaches each of them in full on its grammar pages and makes no second item for it. None of them is in a core list below.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Gender of Nouns | Masculine, feminine, and neuter by the ending. *To jest*. *Ten*, *ta*, *to*. No articles | The home, its rooms, and its furniture |
 | 2 | *Być* and the Pronouns | *Jestem*, *jesteś*, *jest*, *jesteśmy*, *jesteście*, *są*. The pronouns, and when they are left out. *Nie*, *czy*, *kto*, and *co* | People, countries, and how one is |
@@ -36,7 +36,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - **Conversation:** with Piotr, who is handing over the apartment you have rented in Kraków. He shows you the rooms. Ask what each thing is, and say what you see.
 - **Written form:** an advertisement for an apartment, of the kind found on a Polish website, which lists its rooms and furniture.
 - **First idea for the plate:** Jan Matejko, *Self-Portrait* (1892). Second choice: Józef Mehoffer, *May Sun* (*Słońce majowe*, 1911).
-- **Forms for a man and a woman:** none arise. *Mężczyzna* is masculine although it ends in *-a*, and the section says so.
+- **Forms for a man and a woman:** none arise. *Mężczyzna* is masculine although it ends in *-a*, and the lesson says so.
 
 #### Core
 
@@ -44,7 +44,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - Two common exceptions. A noun in *-a* for a man is masculine: *tata*, *mężczyzna*. A few nouns that end in a consonant are feminine: *noc*, *rzecz*.
 - Polish has no word for _the_ or _a_. *To jest dom* means _this is a house_ and _this is the house_. *To jest* does not change with the gender of the noun.
 - *Ten*, *ta*, and *to* before a noun: *ten dom*, *ta lampa*, *to okno*. *Ten tata* and *ten mężczyzna* follow the sex and not the ending.
-- *Co to jest?* is asked whole. *Kto* and *co* are taught in Section 2.
+- *Co to jest?* is asked whole. *Kto* and *co* are taught in Lesson 2.
 - The gender of every noun of Unit 1 is sorted on a page of its own (*chleb*, *bułka*, *mleko*, *miasto*, *pociąg*, *siostra*, *brat*).
 
 | Polish | English |
@@ -88,7 +88,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - *Nie* stands before the verb: *Nie jestem z Polski.*
 - A question is asked with *czy* or with the voice alone, as Unit 1 taught: *Czy jesteś z Polski?*
 - *Kto to jest?* for a person and *Co to jest?* for a thing. *To jest Marek. To Polak.*
-- **A limit.** After *jestem* a noun takes the instrumental, which Unit 3 teaches (*Jestem Amerykanką*). In this section a noun for a person follows *to* or *to jest*, and *jestem* is followed by an adjective, by *z …*, by a name, or by *tu*, *tam*, and *w domu*. No exercise asks for *Jestem* with a noun.
+- **A limit.** After *jestem* a noun takes the instrumental, which Unit 3 teaches (*Jestem Amerykanką*). In this lesson a noun for a person follows *to* or *to jest*, and *jestem* is followed by an adjective, by *z …*, by a name, or by *tu*, *tam*, and *w domu*. No exercise asks for *Jestem* with a noun.
 
 | Polish | English |
 | --- | --- |
@@ -130,7 +130,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - *Mieć*, which has the same endings: *mam*, *masz*, *ma*, *mamy*, *macie*, *mają*. It explains *Mam na imię …* from Unit 1.
 - One present tense. *Czytam* means _I read_ and _I am reading_.
 - A verb with *się*: *nazywam się*, *nazywasz się*, *nazywa się*. *Się* does not change, and it never begins a sentence. *Jak się nazywasz?* is taught whole.
-- The objects in this section are *telefon*, *czas*, *dom*, *mieszkanie*, *film*, *adres*, and other masculine nouns for things and neuter nouns. *Czekam* and *rozmawiam* are used without an object.
+- The objects in this lesson are *telefon*, *czas*, *dom*, *mieszkanie*, *film*, *adres*, and other masculine nouns for things and neuter nouns. *Czekam* and *rozmawiam* are used without an object.
 
 | Polish | English |
 | --- | --- |
@@ -163,7 +163,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - **Conversation:** with Agnieszka, who runs the school and must put you in a class. She asks what languages you speak, whether you work or study, and what you like to do. Ask her about the school.
 - **Written form:** text messages between two friends. *Co robisz? Pracuję. A ty?*
 - **First idea for the plate:** Władysław Podkowiński, *Nowy Świat Street in Warsaw on a Summer Day* (1892). Second choice: Olga Boznańska, *Interior of the Studio in Kraków* (1906).
-- **Forms for a man and a woman:** none arise in the present tense, and the section says that the present is the same for both.
+- **Forms for a man and a woman:** none arise in the present tense, and the lesson says that the present is the same for both.
 
 #### Core
 
@@ -252,4 +252,4 @@ Nouns to sort by gender, verbs to put into the present, adjectives to make agree
 - Four readings are traditional: Matejko's house, the six famous Poles, the Poles of Chicago, and Zamenhof.
 - The twenty-first century has the advertisement for an apartment, the video call, the courier, the text messages, and the dwarfs of Wrocław.
 - The long-tail pieces are the courier with the parcel and the dwarfs of Wrocław.
-- Family life is in the name-day party, and Polish life in America is in the reading of Section 3.
+- Family life is in the name-day party, and Polish life in America is in the reading of Lesson 3.

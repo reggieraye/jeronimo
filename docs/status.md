@@ -11,20 +11,20 @@ Last written on December 22, 2026.
 
 | Course | Written and approved | Draft |
 | --- | --- | --- |
-| German | A1, all five units (16 sections). A2, Unit 1 (5 sections) | None |
-| Spanish | A1, Unit 1 (3 sections). A2, Unit 1: the section on object pronouns. B2, Units 1 and 2 (10 sections) | A2, "The Preterite and the Imperfect", and B1, "The Present Subjunctive", both written for a class on December 17 |
-| Polish | The placement test. The four partners' portraits | A1, Unit 1 (3 sections and the review test) and A2, Unit 1 (5 sections and the review test). Both are proofread and walked through, and wait for Reggie to read them and approve them |
-| French | Three plates and the tile | Three sections written for a class on December 17 |
+| German | A1, all five units (16 lessons). A2, Unit 1 (5 lessons) | None |
+| Spanish | A1, Unit 1 (3 lessons). A2, Unit 1: the lesson on object pronouns. B2, Units 1 and 2 (10 lessons) | A2, "The Preterite and the Imperfect", and B1, "The Present Subjunctive", both written for a class on December 17 |
+| Polish | The placement test. The four partners' portraits | A1, Unit 1 (3 lessons and the review test) and A2, Unit 1 (5 lessons and the review test). Both are proofread and walked through, and wait for Reggie to read them and approve them |
+| French | Three plates and the tile | Three lessons written for a class on December 17 |
 
 - **Every reading** in German, Spanish, and French has a one-line credit with a link, and its full record in `provenance`.
-- **Pictures in line** stand in most German and Spanish sections. All artwork in the Polish pack is approved. The Mandarin tile is approved.
+- **Pictures in line** stand in most German and Spanish lessons. All artwork in the Polish pack is approved. The Mandarin tile is approved.
 - **The last round of December 22 is not committed**: the welcome, the captions, Begin, the removal line, the Swiss voices, the quicker playback, and the Mandarin tile. Reggie has been asked.
 
 ## The next step
 
 Polish, which is a Christmas present for Reggie's mother. She speaks some Polish and uses a Mac.
 
-1. Reggie reads Polish A1, Unit 1, and A2, Unit 1, in the app, and approves or returns them. Their artwork is approved, and the sections are still marked `draft`. On approval, clear the marks.
+1. Reggie reads Polish A1, Unit 1, and A2, Unit 1, in the app, and approves or returns them. Their artwork is approved, and the lessons are still marked `draft`. On approval, clear the marks.
 2. Build the Mac app for her. Telling her how to open an unsigned app is a last resort, and the step is now "Open Anyway" in System Settings, under Privacy & Security. A right-click no longer works.
 3. Polish A1, Units 2 to 5, are not written. The A2 unit assumes an ordinary A1 course. A learner who finishes A1, Unit 1, has nothing to go on to until they are written, or until she moves her place to A2.
 
@@ -38,8 +38,8 @@ Polish, which is a Christmas present for Reggie's mother. She speaks some Polish
 - **Recordings.** Units written since December 21 have no bundled recordings. Each is made on first use. `npm run recordings` needs keys.
 - **Typing note.** It covers the Mac only. Windows has no long press.
 - **Four facts told from memory** in the Spanish readings: Sodeto's 120 million euros, the fresco's 57,000 visitors in its first year, the Portuguese operator's denial, and why Sor Juana stopped writing.
-- **Two Spanish B2 sections and two German sections have no picture in line:** "The Future Perfect", "Supposition", "Clauses of Time", and "Dative Pronouns and Verbs". The Spanish A2 and B1 sections have none either.
-- **The Lilienstein etching** now stands in the German section on the comparative. A reading about a walk has not been written.
+- **Two Spanish B2 lessons and two German lessons have no picture in line:** "The Future Perfect", "Supposition", "Clauses of Time", and "Dative Pronouns and Verbs". The Spanish A2 and B1 lessons have none either.
+- **The Lilienstein etching** now stands in the German lesson on the comparative. A reading about a walk has not been written.
 - **Sequence.** `docs/outlines/sequence.md` lists German and Spanish only. Polish has outlines for A1, Unit 1, and A2, Unit 1.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
 - **Not seen in the app.** The welcome, the Begin button, the line before a language is removed, and the quicker playback of words are tested, and Claude has not looked at them in the running app.

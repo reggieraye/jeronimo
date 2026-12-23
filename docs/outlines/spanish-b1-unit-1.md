@@ -1,14 +1,14 @@
 # Spanish, Level B1, Unit 1: Wishes, Feelings, and Doubts
 
-A draft outline. Section 1 is written as a draft.
+A draft outline. Lesson 1 is written as a draft.
 
 ## Where the unit stands
 
 The learner comes from A2 able to tell a story in the preterite and the imperfect, to use the present perfect, and to use the object pronouns. This unit teaches the present subjunctive and the sentences that need it. By the end the learner can say what they want someone to do, tell someone to do it, say how they feel about what others do, doubt what they are told, and talk about what will happen when something else does.
 
-Section 1 teaches the forms and shows every use briefly. Each later section takes one use and practices it fully. The B2 unit on the past subjunctive rests on all five.
+Lesson 1 teaches the forms and shows every use briefly. Each later lesson takes one use and practices it fully. The B2 unit on the past subjunctive rests on all five.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Present Subjunctive | The forms, built from the *yo* form. Changes in the stem and in spelling. Six irregular verbs. The uses in brief. One subject or two: *quiero mudarme* and *quiero que te mudes* | Sharing an apartment, household tasks, and feelings |
 | 2 | Commands | *Usted* and *ustedes* commands, which are the subjunctive. *Tú* commands, affirmative and negative (*ven*, *no vengas*). Where the pronouns go (*dímelo*, *no me lo digas*) | Emergencies, the street, and instructions |
@@ -16,13 +16,13 @@ Section 1 teaches the forms and shows every use briefly. Each later section take
 | 4 | Doubt and Possibility | *Creo que es* and *no creo que sea*. *Dudo que*, *es posible que*, *puede que*. *Quizá* and *tal vez*. *A lo mejor*, which takes the indicative | Belief, evidence, and rumor |
 | 5 | When, Until, and So That | *Cuando llegues* and *cuando llegaste*. *En cuanto*, *hasta que*, *antes de que*, and *después de que*. *Para que* | Plans, arrivals, and building |
 
-Each section also teaches four to six words of conversation, as every section does from B1. Instructions and simple definitions are in Spanish.
+Each lesson also teaches four to six words of conversation, as every lesson does from B1. Instructions and simple definitions are in Spanish.
 
 ## What the learner reads, hears, and talks about
 
 ### 1. The Present Subjunctive
 
-This section is written. Its pieces are listed so that the others do not repeat them.
+This lesson is written. Its pieces are listed so that the others do not repeat them.
 
 - **Graded reading:** the letter that Mexican children write to the Three Kings.
 - **Authentic passage:** Don Quixote's advice to Sancho, from part II, chapter 43.
@@ -58,7 +58,7 @@ This section is written. Its pieces are listed so that the others do not repeat 
 
 ### 5. When, Until, and So That
 
-- **Graded reading:** the Sagrada Familia in Barcelona. Building began in 1882, Gaudí died in 1926, and the work has gone on ever since. The reading says what is finished and what will happen when the rest is. Where the building stands will be checked on the day the section is written.
+- **Graded reading:** the Sagrada Familia in Barcelona. Building began in 1882, Gaudí died in 1926, and the work has gone on ever since. The reading says what is finished and what will happen when the rest is. Where the building stands will be checked on the day the lesson is written.
 - **Authentic passage:** the last stanza of Antonio Machado, "Retrato", from *Campos de Castilla* (1912): *Y cuando llegue el día del último viaje*.
 - **Listening:** a voice message with the plans for a friend's visit.
 - **Conversation:** with Carmen, who lives in Barcelona. Plan your visit together, and say what you will do when you arrive, before you leave, and until the money runs out.
@@ -71,6 +71,6 @@ Translation both ways, sentences to complete in the indicative or the subjunctiv
 
 ## Balance
 
-- Four of the five sections have something from the twenty-first century: the drills, the parade, the group chat, and the building in Barcelona.
+- Four of the five lessons have something from the twenty-first century: the drills, the parade, the group chat, and the building in Barcelona.
 - Two pieces are long-tail: the blackmailer and the chupacabras.
-- Four sections concern Latin America and one concerns Spain. The conversation in Section 5 is with a speaker from Spain.
+- Four lessons concern Latin America and one concerns Spain. The conversation in Lesson 5 is with a speaker from Spain.

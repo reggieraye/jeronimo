@@ -1,14 +1,14 @@
 # Spanish, Level A2, Unit 1: Telling What Happened
 
-A draft outline. Section 1 is written as a draft. Section 5 is written and approved. It stands in C1 for now, and moves here when this unit is written.
+A draft outline. Lesson 1 is written as a draft. Lesson 5 is written and approved. It stands in C1 for now, and moves here when this unit is written.
 
 ## Where the unit stands
 
 The learner comes from A1 able to use the present tense of regular and common irregular verbs, *ser* and *estar*, *gustar*, the near future with *ir a*, and about 1,000 words. This unit teaches the past. By the end the learner can tell a story from beginning to end, say when things happened and for how long, say what they have and have not done, and use *lo*, *la*, *le*, and *se* in place of nouns.
 
-Section 1 gives the two past tenses and the choice between them. Sections 2 to 4 fill in what a story needs. Section 5 teaches the pronouns that every story is full of.
+Lesson 1 gives the two past tenses and the choice between them. Lessons 2 to 4 fill in what a story needs. Lesson 5 teaches the pronouns that every story is full of.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Preterite and the Imperfect | The regular forms of both tenses. Six irregular verbs. Which tense to use: *llovía cuando salimos* | Telling a story, time, and rescue |
 | 2 | Irregular Preterites | The strong stems (*tuve*, *hice*, *dije*, *vine*, *puse*, *supe*). Verbs in *-ir* that change their vowel (*pidió*, *durmió*). Changes in spelling (*busqué*, *llegué*, *leyó*) | The weekend, errands, and money |
@@ -20,7 +20,7 @@ Section 1 gives the two past tenses and the choice between them. Sections 2 to 4
 
 ### 1. The Preterite and the Imperfect
 
-This section is written. Its pieces are listed so that the others do not repeat them.
+This lesson is written. Its pieces are listed so that the others do not repeat them.
 
 - **Graded reading:** the rescue of the 33 miners in Chile in 2010.
 - **To learn by heart:** the first lines of José Martí's *Versos sencillos* (1891).
@@ -31,7 +31,7 @@ This section is written. Its pieces are listed so that the others do not repeat 
 ### 2. Irregular Preterites
 
 - **Graded reading:** Ratón Pérez, the mouse who takes children's teeth and leaves a coin. Luis Coloma wrote the story in 1894 for the boy king Alfonso XIII, who had lost a tooth. The details will be checked.
-- **To learn by heart:** *Quien fue a Sevilla perdió su silla*, the proverb, which has two of the section's verbs.
+- **To learn by heart:** *Quien fue a Sevilla perdió su silla*, the proverb, which has two of the lesson's verbs.
 - **Listening:** someone remembers what the mouse brought when they were small, and what they did with it.
 - **Conversation:** with Valeria, about last weekend. Say where you went, what you did, whom you saw, and what you had to do.
 - **First idea for the artwork:** an illustration from an early edition of Coloma's story, if one in the public domain can be found.
@@ -55,7 +55,7 @@ This section is written. Its pieces are listed so that the others do not repeat 
 
 ### 5. Direct and Indirect Object Pronouns
 
-This section is written and approved, and now stands in C1. It has about 12 words, and is brought up to 24 to 30 when it moves. Its pieces are listed here.
+This lesson is written and approved, and now stands in C1. It has about 12 words, and is brought up to 24 to 30 when it moves. Its pieces are listed here.
 
 - **Graded reading:** "El paraguas", an invented story of an umbrella that is lent and lent again.
 - **To learn by heart:** the first sentence of *Don Quijote* (1605).
@@ -69,7 +69,7 @@ A story to complete in the right tenses, translation both ways, a dictation, and
 
 ## Balance
 
-- Sections 1, 3, and 4 have something from the twenty-first century or near it: the miners, the email, and the eclipse.
+- Lessons 1, 3, and 4 have something from the twenty-first century or near it: the miners, the email, and the eclipse.
 - The long-tail piece is the object in the sky over Mexico City.
 - Four pieces concern Latin America, and two concern Spain.
 - Short instructions that are repeated often are in Spanish, as at every A2. Everything else is explained in English.

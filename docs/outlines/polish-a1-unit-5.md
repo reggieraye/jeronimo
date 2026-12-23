@@ -10,15 +10,15 @@ The course text is in English throughout, as at every A1.
 
 ## What the learner knows on arriving
 
-Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. Unit 2 taught the three genders, *być* and the pronouns, the present tense of the three large classes of verb, and the adjective in the nominative with *jaki*, *mój*, *twój*, and *gdzie*. Unit 3 taught the accusative singular with *jeść* and *pić*, then *chcieć*, *móc*, and *musieć* with the infinitive, with *umieć*, *wiedzieć*, and *znać*, then the instrumental singular after *z*, after *być*, and for the means, with verbs in *się*. Unit 4 taught the genitive singular after *nie ma*, after a negated verb, for possession, and after *do*, *od*, *z*, *u*, *bez*, and *dla*, then *iść* and *jechać* with *do* and *na*, then the locative singular after *w*, *na*, and *o*, and last the possessives *jego*, *jej*, *ich*, *nasz*, *wasz*, and *swój*. Within this unit, each section may use the grammar of the sections before it.
+Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the bakery, the family, the days of the week, and the telephone, and no grammar. Unit 2 taught the three genders, *być* and the pronouns, the present tense of the three large classes of verb, and the adjective in the nominative with *jaki*, *mój*, *twój*, and *gdzie*. Unit 3 taught the accusative singular with *jeść* and *pić*, then *chcieć*, *móc*, and *musieć* with the infinitive, with *umieć*, *wiedzieć*, and *znać*, then the instrumental singular after *z*, after *być*, and for the means, with verbs in *się*. Unit 4 taught the genitive singular after *nie ma*, after a negated verb, for possession, and after *do*, *od*, *z*, *u*, *bez*, and *dla*, then *iść* and *jechać* with *do* and *na*, then the locative singular after *w*, *na*, and *o*, and last the possessives *jego*, *jej*, *ich*, *nasz*, *wasz*, and *swój*. Within this unit, each lesson may use the grammar of the lessons before it.
 
 ## Three rules for every author of this unit
 
-- **The plural of men is left to A2 Unit 4.** Polish has one plural for groups of men (*Polacy*, *dobrzy lekarze*, *widzę studentów*) and another for everything else. This unit teaches the second. Each section names the first in one line and asks for none of its forms. No exercise asks for the plural of a noun for a man, with or without a number.
+- **The plural of men is left to A2 Unit 4.** Polish has one plural for groups of men (*Polacy*, *dobrzy lekarze*, *widzę studentów*) and another for everything else. This unit teaches the second. Each lesson names the first in one line and asks for none of its forms. No exercise asks for the plural of a noun for a man, with or without a number.
 - **The plural is taught in three cases.** They are the nominative, the genitive after a number or a word of quantity, and the accusative. The other cases of the plural belong to A2 Unit 4.
-- **Some words already have items.** *Rok* with its plural *lata*, *kupować*, *płacić*, *spać*, *wracać*, *kończyć*, *obiad*, *kolacja*, *zakupy*, *często*, *zawsze*, *nigdy*, and *codziennie* are items of A2 Unit 1 in `packs/pl/items.json`, which was written first. A section here that needs one of the verbs teaches its present tense on a grammar page, glosses the other words where they stand, and makes no second item. None of them is in a core list below.
+- **Some words already have items.** *Rok* with its plural *lata*, *kupować*, *płacić*, *spać*, *wracać*, *kończyć*, *obiad*, *kolacja*, *zakupy*, *często*, *zawsze*, *nigdy*, and *codziennie* are items of A2 Unit 1 in `packs/pl/items.json`, which was written first. A lesson here that needs one of the verbs teaches its present tense on a grammar page, glosses the other words where they stand, and makes no second item. None of them is in a core list below.
 
-| | Section | Grammar | Vocabulary, 24 to 30 items |
+| | Lesson | Grammar | Vocabulary, 24 to 30 items |
 | --- | --- | --- | --- |
 | 1 | The Plural of Nouns and Adjectives | The nominative plural in *-y*, *-i*, *-e*, and *-a*. Irregular plurals. Nouns with only a plural. Adjectives in *-e*. *Te*, and *są* | The body and the face |
 | 2 | Numbers and the Genitive Plural | *Jeden*, *jedna*, *jedno*, and *dwa*, *dwie*. The nominative plural after 2, 3, and 4. The genitive plural after 5 and above, and after *ile*, *dużo*, *mało*, and *kilka*. The hundreds | Amounts, prices, age, and spans of time |
@@ -35,7 +35,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - **Listening:** someone goes through old family photographs and says what each person looks like.
 - **Conversation, long-tail:** with Agnieszka, a police officer in Wrocław who draws faces from a witness's words. One of the city's bronze dwarfs has been carried off, and you can see the thief from your window. She asks about his eyes, hair, ears, nose, and hands, and reads the description back to you wrong. The scenario gives the opening lines.
 - **First idea for the plate:** Jan Matejko, *Stańczyk* (1862). Second choice: Olga Boznańska, *Portrait of Paul Nauen* (1893).
-- **Forms for a man and a woman:** none arise for the speaker. The section names the plural of men (*ci dobrzy lekarze*) and leaves it to A2 Unit 4.
+- **Forms for a man and a woman:** none arise for the speaker. The lesson names the plural of men (*ci dobrzy lekarze*) and leaves it to A2 Unit 4.
 
 #### Core
 
@@ -45,7 +45,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - Irregular plurals that will be asked for: *ręka*, *ręce*, and *oko*, *oczy*, *ucho*, *uszy*, *ząb*, *zęby*, *dziecko*, *dzieci*, *człowiek*, *ludzie*, *pies*, *psy*, *dzień*, *dni*, *brat*, *bracia*.
 - Nouns with only a plural: *drzwi*, *okulary*, *włosy*, *usta*, *plecy*, *schody*, *rodzice*.
 - The adjective takes *-e* for every noun taught here: *dobre*, *duże*, *nowe*, *wysokie*, *niebieskie*, *moje*, *twoje*, *nasze*. *Ten*, *ta*, and *to* give *te*. *Jaki* gives *jakie*.
-- *Są* with a plural, and *one* for the things: *Te okna są duże. One są nowe.* *Ma niebieskie oczy i długie włosy* uses the accusative plural, which Section 5 shows to be the same.
+- *Są* with a plural, and *one* for the things: *Te okna są duże. One są nowe.* *Ma niebieskie oczy i długie włosy* uses the accusative plural, which Lesson 5 shows to be the same.
 
 | Polish | English |
 | --- | --- |
@@ -173,7 +173,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - **Listening:** a guest arrives at the desk of a hotel in Gdańsk and is asked for a name, a passport, and a signature.
 - **Conversation:** with Marek, a doctor at a clinic in Kraków. You have fallen ill on your trip. Say what hurts and since when, answer his questions, and ask what you must do and whether the pharmacy is open. Both of you say *pan* or *pani*.
 - **First idea for the plate:** Henryk Rodakowski, *Portrait of the Artist's Mother* (1853). Second choice: a portrait of a lady by Józef Simmler.
-- **Forms for a man and a woman:** this section has the most. A man says *chciałbym* and a woman says *chciałabym*. A man is *chory* and *zdrowy*, and a woman is *chora* and *zdrowa*. The learner is addressed as *pan* or as *pani*, and the conversation asks at its start which it should be. Every exercise accepts both.
+- **Forms for a man and a woman:** this lesson has the most. A man says *chciałbym* and a woman says *chciałabym*. A man is *chory* and *zdrowy*, and a woman is *chora* and *zdrowa*. The learner is addressed as *pan* or as *pani*, and the conversation asks at its start which it should be. Every exercise accepts both.
 
 #### Core
 
@@ -221,7 +221,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - **Conversation:** with Agnieszka, who keeps a stall at the Stary Kleparz market in Kraków. Buy fruit and vegetables by the piece and by the kilogram, ask the prices, find something too expensive, and pay. She has her own ideas about what you need.
 - **Written form:** text messages sent from the store. *Nie ma gruszek. Kupuję banany?*
 - **First idea for the plate:** Józef Pankiewicz, *Vegetable Market on the Square behind the Iron Gate* (1888). Second choice: Aleksander Gierymski, *Jewish Woman Selling Lemons* (1881).
-- **Forms for a man and a woman:** none arise for the speaker. The section says in one line that the object has another form when it is a group of men (*Widzę studentów*), and that A2 Unit 4 teaches it.
+- **Forms for a man and a woman:** none arise for the speaker. The lesson says in one line that the object has another form when it is a group of men (*Widzę studentów*), and that A2 Unit 4 teaches it.
 
 #### Core
 
@@ -229,7 +229,7 @@ Unit 1 taught the sounds and the spelling, greetings, the numbers to 100, the ba
 - The adjective is in *-e*, as in the nominative plural: *Kupuję czerwone jabłka. Mam nowe buty.* So are *te*, *moje*, and *jakie*.
 - *Je* stands for them: *Lubię te buty. Kupuję je.*
 - A number from 5 and a word of quantity still take the genitive plural: *Kupuję pięć bułek. Poproszę kilo jabłek, pół kilo gruszek i dwa kilo ziemniaków.* A substance is in the genitive singular: *kilo cukru*, *litr mleka*, *butelka wody*, *kawałek sera*.
-- The genitive plural of the words of this section: *pomidorów*, *bananów*, *butów*, and *sałat*, *cytryn*, *jagód*, *marchewek*, *gruszek*, *skarpetek*, *rękawiczek*. *Pomarańcza* gives *pomarańczy*. *Spodnie* gives *spodni*, and *pieniądze* gives *pieniędzy*.
+- The genitive plural of the words of this lesson: *pomidorów*, *bananów*, *butów*, and *sałat*, *cytryn*, *jagód*, *marchewek*, *gruszek*, *skarpetek*, *rękawiczek*. *Pomarańcza* gives *pomarańczy*. *Spodnie* gives *spodni*, and *pieniądze* gives *pieniędzy*.
 - *Ile kosztuje ten ser? Ile kosztują te buty?* The verb is plural with a plural noun.
 - *Ważyć*: *ważę*, *ważysz*, *waży*. *Ile to waży?*
 - *Za* before an adjective is _too_: *za drogi*, *za mały*, *za duże*.
@@ -268,6 +268,6 @@ Nouns and adjectives to put into the plural, numbers to join to their nouns, tim
 ## Balance
 
 - Four readings are traditional: the altar of Wit Stwosz, the partitions, the custom of *pan* and *ty*, and the Cloth Hall.
-- The twenty-first century has the text messages of Sections 3 and 5, the voice message with the shopping list, the hotel desk, and the clinic.
+- The twenty-first century has the text messages of Lessons 3 and 5, the voice message with the shopping list, the hotel desk, and the clinic.
 - The long-tail pieces are the theft of the dwarf and the goats of Poznań.
 - Family life is in the old photographs, the cousin's son, and the song *Sto lat*.

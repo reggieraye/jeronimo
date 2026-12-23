@@ -2,7 +2,7 @@
 
 # Task: short source lines, and readings told plainly
 
-You are editing the readings of a language course in <repo>. Your task names the section files you may edit (JSON in packs/<language>/sections/). Edit only those files. Read packs/README.md first for the format.
+You are editing the readings of a language course in <repo>. Your task names the lesson files you may edit (JSON in packs/<language>/sections/). Edit only those files. Read packs/README.md first for the format.
 
 The director of the course, Reggie, read the readings and said two things. Both apply to every `reading` block in your files.
 
@@ -25,11 +25,11 @@ For every reading block:
 
 He wrote: "It's no fun to read pussyfooting, tentative stories. You have a license to be bold, to entertain. This is a language learning app, not an encyclopedia." Where a fact is disputed between sources, "try to find the fact online if you can, and if it's not available, just commit to one version of the story."
 
-Read every graded reading (and its `translation`, its questions, and the listening text of the same section where it tells the same story). Find the places where the text hedges, declines to say, or stops the story to explain a measurement or a doubt. Typical signs: "the article says", "it is said", "by his own account", "according to", "some say … others say", "it depends on how you measure", "nobody knows", a claim avoided where a plain one is commonly made, a name or number left out because sources differ. Compare with the old source line and with `provenance`: a remark there often shows what the text was softened to avoid.
+Read every graded reading (and its `translation`, its questions, and the listening text of the same lesson where it tells the same story). Find the places where the text hedges, declines to say, or stops the story to explain a measurement or a doubt. Typical signs: "the article says", "it is said", "by his own account", "according to", "some say … others say", "it depends on how you measure", "nobody knows", a claim avoided where a plain one is commonly made, a name or number left out because sources differ. Compare with the old source line and with `provenance`: a remark there often shows what the text was softened to avoid.
 
 Rewrite those sentences so that the story is told straight:
 - Commit to the version that is most commonly told and best supported. You may check online (curl with the User-Agent "course-fact-check/1.0", no personal details; Wikipedia at https://<lang>.wikipedia.org/w/index.php?title=TITLE&action=raw; wait 20 seconds between requests and retry after 60 when refused). Do not state anything you believe to be false. A real surprise in the facts (for example, a gate opened against orders) is good storytelling: keep it.
-- Keep the level: use only words the section already uses or teaches, the same tenses, and about the same length. Where you need a new word, add its gloss to the scratch file named in your task (same format as packs/<language>/glosses.json: lowercase key, `gloss`, `lemma`).
+- Keep the level: use only words the lesson already uses or teaches, the same tenses, and about the same length. Where you need a new word, add its gloss to the scratch file named in your task (same format as packs/<language>/glosses.json: lowercase key, `gloss`, `lemma`).
 - Keep the `translation` in step, and fix any question or accepted answer that the change touches.
 - A reading that already tells its story plainly is left alone. Do not rewrite for taste.
 
