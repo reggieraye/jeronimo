@@ -27,10 +27,11 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 | Units | Where they stand |
 | --- | --- |
 | A1, Unit 1. A2, Unit 1 | Proofread, walked through, and their art approved. Still drafts |
-| A1, Units 2 and 3 | Written, merged, proofread, given review tests, and walked through. Their art is not yet on the review page |
-| A1, Units 4 and 5 | Being written by ten authors, in the scratch folders `a1u4` and `a1u5`. Eight were cut off by a usage limit on the evening of December 22 and resumed. A lesson not finished there must be written again |
-| A2, Units 2 to 5 | Outlined. Not written |
-| B1, B2, and C1 | In the sequence only. Each unit needs an outline first |
+| A1, Units 2 to 5 | Written, merged, proofread, given review tests, and walked through. Their art is on the review page, numbers 48 to 74, and not yet approved |
+| A2, Units 2 and 3 | Being written by ten authors, in the scratch folders `a2u2` and `a2u3` |
+| A2, Units 4 and 5 | Outlined. Not written |
+| B1 | Being outlined by two agents, Units 1 to 4 and Units 5 to 8 |
+| B2 and C1 | In the sequence only. Each unit needs an outline first |
 
 How a unit is written now:
 
@@ -39,7 +40,7 @@ How a unit is written now:
 3. `tools/merge-sections.py`, then `tools/add-unit.py`, then `tools/place-pictures.py`, then `npm test`. The size test may ask for a lesson to be trimmed.
 4. One proofreader for each lesson, with `tools/briefs/proofread-polish.md`, and one writer of the review test. Install the test with `tools/add-review.py`.
 5. One walk-through of the unit on the cheaper model, with `tools/audit-brief.md`. Fix what it finds, and put anything general into the brief.
-6. `tools/art-review-page.py`, from number 48.
+6. `tools/art-review-page.py`, from number 75.
 
 The A2 outlines were changed on December 22 where A1 had used their subjects (the milk bar, the dwarfs of Wrocław, Lech, the goats of Poznań, Wieliczka, and Copernicus). The ration cards of the 1980s stay as a reading in A2, Unit 4, though a conversation in A1, Unit 4, is set in a store of 1981.
 
@@ -60,6 +61,8 @@ After Polish: build the Mac app for Reggie's mother. Telling her how to open an 
 - **Sequence.** `docs/outlines/sequence.md` lists German and Spanish only. Polish has outlines for A1, Unit 1, and A2, Unit 1.
 - **The download before a removal.** Reggie did a few Polish exercises, downloaded his data, and saw Spanish in the file. The download is the whole profile by design, with every language. To check once Polish is written: that the Polish answers were in it too. If the line before a removal should offer one language alone, that is a new feature.
 - **The picture-trimming tool.** Three authors report that `tools/trim-picture.py` announces a crop and leaves the file as it was, and that it takes a pale sky for blank paper. To look at.
+- **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart, "Okulary" in the lesson on the plural and "Lokomotywa" in the lesson on the locative. He died in 1953, so the poems are free in Poland and may still be protected in the United States. Reggie has not yet decided.
+- **Four plates to look at.** Numbers 66 and 72 on the review page are small files, 64 is cut at the sides, and 67 was cropped by its author.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
 - **Not seen in the app.** The welcome, the Begin button, the line before a language is removed, and the quicker playback of words are tested, and Claude has not looked at them in the running app.
 - **French has no A1.** Its first lesson will need the welcome when it is written.
