@@ -1,0 +1,996 @@
+{
+  "id": "unit-a2-5-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: comparing and joining",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The sentences compare three cities and two sisters. Write the comparative or the superlative of the word in parentheses, in the form that the sentence needs. A sentence with *niż* or *od* needs the comparative, and the others need the superlative.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Gdańsk jest ___ od Krakowa. (mały)",
+                  "answers": [
+                    "mniejszy",
+                    "Gdańsk jest mniejszy od Krakowa.",
+                    "Mniejszy"
+                  ],
+                  "items": [
+                    "pl.rule.irregular-comparatives",
+                    "pl.rule.niz-and-od",
+                    "pl.word.maly"
+                  ]
+                },
+                {
+                  "prompt": "Ulice w centrum Warszawy są ___ niż w centrum Krakowa. (szeroki)",
+                  "answers": [
+                    "szersze",
+                    "Ulice w centrum Warszawy są szersze niż w centrum Krakowa.",
+                    "Szersze"
+                  ],
+                  "items": [
+                    "pl.rule.comparative-of-ki-adjectives",
+                    "pl.rule.niz-and-od",
+                    "pl.word.szeroki",
+                    "pl.noun.ulica",
+                    "pl.noun.centrum"
+                  ]
+                },
+                {
+                  "prompt": "W Warszawie stoi ___ wieżowiec w Polsce. (wysoki)",
+                  "answers": [
+                    "najwyższy",
+                    "W Warszawie stoi najwyższy wieżowiec w Polsce.",
+                    "Najwyższy"
+                  ],
+                  "items": [
+                    "pl.rule.superlative-naj",
+                    "pl.word.wysoki",
+                    "pl.noun.wiezowiec"
+                  ]
+                },
+                {
+                  "prompt": "Marta i Ola są siostrami. Marta jest trochę ___ od Oli. (niski)",
+                  "answers": [
+                    "niższa",
+                    "Marta i Ola są siostrami. Marta jest trochę niższa od Oli.",
+                    "Marta jest trochę niższa od Oli.",
+                    "Niższa"
+                  ],
+                  "items": [
+                    "pl.rule.comparative-of-ki-adjectives",
+                    "pl.rule.niz-and-od",
+                    "pl.word.niski",
+                    "pl.word.troche"
+                  ]
+                },
+                {
+                  "prompt": "Marta mówi po angielsku ___ niż Ola. (dobrze)",
+                  "answers": [
+                    "lepiej",
+                    "Marta mówi po angielsku lepiej niż Ola.",
+                    "Lepiej"
+                  ],
+                  "items": [
+                    "pl.rule.lepiej-and-gorzej",
+                    "pl.word.dobrze"
+                  ]
+                },
+                {
+                  "prompt": "Ola wstaje ___ niż Marta. (wcześnie)",
+                  "answers": [
+                    "wcześniej",
+                    "Ola wstaje wcześniej niż Marta.",
+                    "Wcześniej"
+                  ],
+                  "items": [
+                    "pl.rule.adverb-comparative",
+                    "pl.word.wczesnie",
+                    "pl.verb.wstawac"
+                  ]
+                },
+                {
+                  "prompt": "Ola śpiewa ___ ze wszystkich dzieci w szkole. (głośno)",
+                  "answers": [
+                    "najgłośniej",
+                    "Ola śpiewa najgłośniej ze wszystkich dzieci w szkole.",
+                    "Najgłośniej"
+                  ],
+                  "items": [
+                    "pl.rule.lepiej-and-gorzej",
+                    "pl.rule.adverb-comparative",
+                    "pl.word.glosno",
+                    "pl.verb.spiewac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Join the two sentences into one with the form of *który* that fits. Keep the first sentence as it is, and leave out the words that are said twice.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "To jest nauczycielka. Ta nauczycielka poprawia nasze błędy.",
+                  "answers": [
+                    "To jest nauczycielka, która poprawia nasze błędy.",
+                    "To jest nauczycielka, która nasze błędy poprawia."
+                  ],
+                  "items": [
+                    "pl.rule.ktory-gender-and-number",
+                    "pl.noun.nauczycielka",
+                    "pl.verb.poprawiac",
+                    "pl.noun.blad"
+                  ]
+                },
+                {
+                  "prompt": "W hotelu mieszkają turyści. Ci turyści mówią po niemiecku.",
+                  "answers": [
+                    "W hotelu mieszkają turyści, którzy mówią po niemiecku.",
+                    "W hotelu mieszkają turyści, którzy po niemiecku mówią."
+                  ],
+                  "items": [
+                    "pl.rule.ktorzy-for-men",
+                    "pl.noun.turysta",
+                    "pl.verb.mowic"
+                  ]
+                },
+                {
+                  "prompt": "Marta szuka słownika. Ten słownik leżał na stole.",
+                  "answers": [
+                    "Marta szuka słownika, który leżał na stole.",
+                    "Marta szuka słownika, który na stole leżał."
+                  ],
+                  "items": [
+                    "pl.rule.ktory-case",
+                    "pl.rule.ktory-gender-and-number",
+                    "pl.verb.szukac",
+                    "pl.noun.slownik"
+                  ]
+                },
+                {
+                  "prompt": "To jest kandydat. Tego kandydata wybrała Ewa.",
+                  "answers": [
+                    "To jest kandydat, którego wybrała Ewa.",
+                    "To jest kandydat, którego Ewa wybrała."
+                  ],
+                  "items": [
+                    "pl.rule.ktory-case",
+                    "pl.noun.kandydat",
+                    "pl.verb.wybierac"
+                  ]
+                },
+                {
+                  "prompt": "To jest tłumaczka. Z tą tłumaczką pracuje mój brat.",
+                  "answers": [
+                    "To jest tłumaczka, z którą pracuje mój brat.",
+                    "To jest tłumaczka, z którą mój brat pracuje."
+                  ],
+                  "items": [
+                    "pl.rule.ktory-after-preposition",
+                    "pl.noun.tlumacz",
+                    "pl.verb.pracowac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Make one sentence of the two. Put *że*, *bo*, *więc*, or *chociaż* between them, whichever fits the meaning. Use each word once, and keep every other word as it stands.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Wydaje mi się. To jest dobra decyzja.",
+                  "answers": [
+                    "Wydaje mi się, że to jest dobra decyzja."
+                  ],
+                  "items": [
+                    "pl.rule.ze-after-saying-and-thinking",
+                    "pl.rule.wydaje-mi-sie-ze",
+                    "pl.noun.decyzja"
+                  ]
+                },
+                {
+                  "prompt": "Marta nie kupiła tych butów. Były za drogie.",
+                  "answers": [
+                    "Marta nie kupiła tych butów, bo były za drogie."
+                  ],
+                  "items": [
+                    "pl.rule.bo-and-poniewaz",
+                    "pl.word.bo",
+                    "pl.verb.kupowac",
+                    "pl.noun.but"
+                  ]
+                },
+                {
+                  "prompt": "Autobus nie przyjechał. Ewa wróciła do domu pieszo.",
+                  "answers": [
+                    "Autobus nie przyjechał, więc Ewa wróciła do domu pieszo."
+                  ],
+                  "items": [
+                    "pl.rule.wiec-and-dlatego",
+                    "pl.word.wiec",
+                    "pl.noun.autobus",
+                    "pl.verb.wracac",
+                    "pl.word.pieszo"
+                  ]
+                },
+                {
+                  "prompt": "Dziadek codziennie pracuje w ogrodzie. Jest już bardzo stary.",
+                  "answers": [
+                    "Dziadek codziennie pracuje w ogrodzie, chociaż jest już bardzo stary."
+                  ],
+                  "items": [
+                    "pl.rule.chociaz-grants-a-point",
+                    "pl.word.chociaz",
+                    "pl.word.codziennie",
+                    "pl.noun.ogrod"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *swój* in the right form, or write *jego*, *jej*, or *ich*. The words in parentheses say whose it is.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ola mieszka teraz w Chicago i tęskni za ___ rodziną. (rodzina Oli)",
+                  "answers": [
+                    "swoją",
+                    "Ola mieszka teraz w Chicago i tęskni za swoją rodziną.",
+                    "Swoją",
+                    "swą",
+                    "Ola mieszka teraz w Chicago i tęskni za swą rodziną.",
+                    "Swą"
+                  ],
+                  "items": [
+                    "pl.rule.swoj-beside-jego-jej",
+                    "pl.rule.tesknic-za",
+                    "pl.verb.tesknic",
+                    "pl.noun.rodzina"
+                  ]
+                },
+                {
+                  "prompt": "Marek ma dużego psa. Ewa boi się ___ psa. (pies Marka)",
+                  "answers": [
+                    "jego",
+                    "Marek ma dużego psa. Ewa boi się jego psa.",
+                    "Ewa boi się jego psa.",
+                    "Jego"
+                  ],
+                  "items": [
+                    "pl.rule.swoj-beside-jego-jej",
+                    "pl.rule.bac-sie-genitive",
+                    "pl.verb.bac-sie",
+                    "pl.noun.pies"
+                  ]
+                },
+                {
+                  "prompt": "Adam cieszy się ze ___ nowej pracy. (praca Adama)",
+                  "answers": [
+                    "swojej",
+                    "Adam cieszy się ze swojej nowej pracy.",
+                    "Swojej",
+                    "swej",
+                    "Adam cieszy się ze swej nowej pracy.",
+                    "Swej"
+                  ],
+                  "items": [
+                    "pl.rule.swoj-beside-jego-jej",
+                    "pl.rule.cieszyc-sie-z",
+                    "pl.verb.cieszyc-sie",
+                    "pl.noun.praca"
+                  ]
+                },
+                {
+                  "prompt": "Rodzice martwią się o ___ dzieci. (dzieci tych rodziców)",
+                  "answers": [
+                    "swoje",
+                    "Rodzice martwią się o swoje dzieci.",
+                    "Swoje",
+                    "swe",
+                    "Rodzice martwią się o swe dzieci.",
+                    "Swe"
+                  ],
+                  "items": [
+                    "pl.rule.swoj-beside-jego-jej",
+                    "pl.rule.martwic-sie-o",
+                    "pl.verb.martwic-sie",
+                    "pl.noun.dziecko"
+                  ]
+                },
+                {
+                  "prompt": "Ewa ma brata. Marta zakochała się w ___ bracie. (brat Ewy)",
+                  "answers": [
+                    "jej",
+                    "Ewa ma brata. Marta zakochała się w jej bracie.",
+                    "Marta zakochała się w jej bracie.",
+                    "Jej"
+                  ],
+                  "items": [
+                    "pl.rule.swoj-beside-jego-jej",
+                    "pl.verb.zakochiwac-sie",
+                    "pl.noun.brat"
+                  ]
+                },
+                {
+                  "prompt": "Ola i Tomek mają małego syna. Babcia często bawi się z ___ synem. (syn Oli i Tomka)",
+                  "answers": [
+                    "ich",
+                    "Ola i Tomek mają małego syna. Babcia często bawi się z ich synem.",
+                    "Babcia często bawi się z ich synem.",
+                    "Ich"
+                  ],
+                  "items": [
+                    "pl.rule.swoj-beside-jego-jej",
+                    "pl.verb.bawic-sie",
+                    "pl.noun.syn"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "My brother is taller than I am, but I am stronger.",
+                  "answers": [
+                    "Mój brat jest wyższy niż ja, ale ja jestem silniejszy.",
+                    "Mój brat jest wyższy niż ja, ale ja jestem silniejsza.",
+                    "Mój brat jest wyższy niż ja, ale jestem silniejszy.",
+                    "Mój brat jest wyższy niż ja, ale jestem silniejsza.",
+                    "Mój brat jest wyższy ode mnie, ale ja jestem silniejszy.",
+                    "Mój brat jest wyższy ode mnie, ale ja jestem silniejsza.",
+                    "Mój brat jest wyższy ode mnie, ale jestem silniejszy.",
+                    "Mój brat jest wyższy ode mnie, ale jestem silniejsza.",
+                    "Brat jest wyższy niż ja, ale ja jestem silniejszy.",
+                    "Brat jest wyższy niż ja, ale ja jestem silniejsza.",
+                    "Brat jest wyższy niż ja, ale jestem silniejszy.",
+                    "Brat jest wyższy niż ja, ale jestem silniejsza.",
+                    "Brat jest wyższy ode mnie, ale ja jestem silniejszy.",
+                    "Brat jest wyższy ode mnie, ale ja jestem silniejsza.",
+                    "Brat jest wyższy ode mnie, ale jestem silniejszy.",
+                    "Brat jest wyższy ode mnie, ale jestem silniejsza."
+                  ],
+                  "items": [
+                    "pl.rule.comparative-of-ki-adjectives",
+                    "pl.rule.comparative-szy-and-ejszy",
+                    "pl.rule.niz-and-od",
+                    "pl.word.wysoki",
+                    "pl.word.silny"
+                  ]
+                },
+                {
+                  "prompt": "Please speak more slowly, because I do not understand everything.",
+                  "answers": [
+                    "Proszę mówić wolniej, bo nie wszystko rozumiem.",
+                    "Proszę mówić wolniej, bo nie rozumiem wszystkiego.",
+                    "Proszę mówić wolniej, ponieważ nie wszystko rozumiem.",
+                    "Proszę mówić wolniej, ponieważ nie rozumiem wszystkiego.",
+                    "Proszę mówić wolniej, dlatego że nie wszystko rozumiem.",
+                    "Proszę mówić wolniej, dlatego że nie rozumiem wszystkiego.",
+                    "Proszę, mów wolniej, bo nie wszystko rozumiem.",
+                    "Proszę, mów wolniej, bo nie rozumiem wszystkiego.",
+                    "Proszę, mów wolniej, ponieważ nie wszystko rozumiem.",
+                    "Proszę, mów wolniej, ponieważ nie rozumiem wszystkiego.",
+                    "Proszę, mów wolniej, dlatego że nie wszystko rozumiem.",
+                    "Proszę, mów wolniej, dlatego że nie rozumiem wszystkiego.",
+                    "Proszę, mówcie wolniej, bo nie wszystko rozumiem.",
+                    "Proszę, mówcie wolniej, bo nie rozumiem wszystkiego.",
+                    "Proszę, mówcie wolniej, ponieważ nie wszystko rozumiem.",
+                    "Proszę, mówcie wolniej, ponieważ nie rozumiem wszystkiego.",
+                    "Proszę, mówcie wolniej, dlatego że nie wszystko rozumiem.",
+                    "Proszę, mówcie wolniej, dlatego że nie rozumiem wszystkiego.",
+                    "Proszę, niech pan mówi wolniej, bo nie wszystko rozumiem.",
+                    "Proszę, niech pan mówi wolniej, bo nie rozumiem wszystkiego.",
+                    "Proszę, niech pan mówi wolniej, ponieważ nie wszystko rozumiem.",
+                    "Proszę, niech pan mówi wolniej, ponieważ nie rozumiem wszystkiego.",
+                    "Proszę, niech pan mówi wolniej, dlatego że nie wszystko rozumiem.",
+                    "Proszę, niech pan mówi wolniej, dlatego że nie rozumiem wszystkiego.",
+                    "Proszę, niech pani mówi wolniej, bo nie wszystko rozumiem.",
+                    "Proszę, niech pani mówi wolniej, bo nie rozumiem wszystkiego.",
+                    "Proszę, niech pani mówi wolniej, ponieważ nie wszystko rozumiem.",
+                    "Proszę, niech pani mówi wolniej, ponieważ nie rozumiem wszystkiego.",
+                    "Proszę, niech pani mówi wolniej, dlatego że nie wszystko rozumiem.",
+                    "Proszę, niech pani mówi wolniej, dlatego że nie rozumiem wszystkiego."
+                  ],
+                  "items": [
+                    "pl.rule.adverb-comparative",
+                    "pl.word.powoli",
+                    "pl.rule.prosze-with-infinitive",
+                    "pl.rule.bo-and-poniewaz",
+                    "pl.verb.rozumiec",
+                    "pl.word.wszystko"
+                  ]
+                },
+                {
+                  "prompt": "The woman I work with is very shy.",
+                  "answers": [
+                    "Kobieta, z którą pracuję, jest bardzo nieśmiała.",
+                    "Kobieta, z którą ja pracuję, jest bardzo nieśmiała.",
+                    "Pani, z którą pracuję, jest bardzo nieśmiała.",
+                    "Pani, z którą ja pracuję, jest bardzo nieśmiała.",
+                    "Ta kobieta, z którą pracuję, jest bardzo nieśmiała.",
+                    "Ta kobieta, z którą ja pracuję, jest bardzo nieśmiała.",
+                    "Ta pani, z którą pracuję, jest bardzo nieśmiała.",
+                    "Ta pani, z którą ja pracuję, jest bardzo nieśmiała."
+                  ],
+                  "items": [
+                    "pl.rule.ktory-after-preposition",
+                    "pl.rule.ktory-never-left-out",
+                    "pl.word.niesmialy",
+                    "pl.verb.pracowac",
+                    "pl.noun.kobieta"
+                  ]
+                },
+                {
+                  "prompt": "Tomek said that he was afraid of the exam.",
+                  "answers": [
+                    "Tomek powiedział, że boi się egzaminu.",
+                    "Tomek powiedział, że się boi egzaminu.",
+                    "Tomek powiedział, że boi się tego egzaminu.",
+                    "Tomek powiedział, że się boi tego egzaminu.",
+                    "Tomek mówił, że boi się egzaminu.",
+                    "Tomek mówił, że się boi egzaminu.",
+                    "Tomek mówił, że boi się tego egzaminu.",
+                    "Tomek mówił, że się boi tego egzaminu."
+                  ],
+                  "items": [
+                    "pl.rule.reported-speech-keeps-tense",
+                    "pl.rule.ze-after-saying-and-thinking",
+                    "pl.verb.bac-sie",
+                    "pl.rule.bac-sie-genitive",
+                    "pl.noun.egzamin",
+                    "pl.verb.powiedziec"
+                  ]
+                },
+                {
+                  "prompt": "Grandma worries about me, although I feel very well.",
+                  "answers": [
+                    "Babcia martwi się o mnie, chociaż czuję się bardzo dobrze.",
+                    "Babcia martwi się o mnie, chociaż bardzo dobrze się czuję.",
+                    "Babcia martwi się o mnie, choć czuję się bardzo dobrze.",
+                    "Babcia martwi się o mnie, choć bardzo dobrze się czuję.",
+                    "Babcia się o mnie martwi, chociaż czuję się bardzo dobrze.",
+                    "Babcia się o mnie martwi, chociaż bardzo dobrze się czuję.",
+                    "Babcia się o mnie martwi, choć czuję się bardzo dobrze.",
+                    "Babcia się o mnie martwi, choć bardzo dobrze się czuję.",
+                    "Moja babcia martwi się o mnie, chociaż czuję się bardzo dobrze.",
+                    "Moja babcia martwi się o mnie, chociaż bardzo dobrze się czuję.",
+                    "Moja babcia martwi się o mnie, choć czuję się bardzo dobrze.",
+                    "Moja babcia martwi się o mnie, choć bardzo dobrze się czuję.",
+                    "Moja babcia się o mnie martwi, chociaż czuję się bardzo dobrze.",
+                    "Moja babcia się o mnie martwi, chociaż bardzo dobrze się czuję.",
+                    "Moja babcia się o mnie martwi, choć czuję się bardzo dobrze.",
+                    "Moja babcia się o mnie martwi, choć bardzo dobrze się czuję.",
+                    "Chociaż czuję się bardzo dobrze, babcia martwi się o mnie.",
+                    "Chociaż czuję się bardzo dobrze, babcia się o mnie martwi.",
+                    "Chociaż czuję się bardzo dobrze, moja babcia martwi się o mnie.",
+                    "Chociaż czuję się bardzo dobrze, moja babcia się o mnie martwi.",
+                    "Chociaż bardzo dobrze się czuję, babcia martwi się o mnie.",
+                    "Chociaż bardzo dobrze się czuję, babcia się o mnie martwi.",
+                    "Chociaż bardzo dobrze się czuję, moja babcia martwi się o mnie.",
+                    "Chociaż bardzo dobrze się czuję, moja babcia się o mnie martwi.",
+                    "Choć czuję się bardzo dobrze, babcia martwi się o mnie.",
+                    "Choć czuję się bardzo dobrze, babcia się o mnie martwi.",
+                    "Choć czuję się bardzo dobrze, moja babcia martwi się o mnie.",
+                    "Choć czuję się bardzo dobrze, moja babcia się o mnie martwi.",
+                    "Choć bardzo dobrze się czuję, babcia martwi się o mnie.",
+                    "Choć bardzo dobrze się czuję, babcia się o mnie martwi.",
+                    "Choć bardzo dobrze się czuję, moja babcia martwi się o mnie.",
+                    "Choć bardzo dobrze się czuję, moja babcia się o mnie martwi."
+                  ],
+                  "items": [
+                    "pl.rule.chociaz-grants-a-point",
+                    "pl.verb.martwic-sie",
+                    "pl.rule.martwic-sie-o",
+                    "pl.verb.czuc-sie",
+                    "pl.rule.adverb-or-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Kraków is one of the most beautiful cities in Poland.",
+                  "answers": [
+                    "Kraków to jedno z najpiękniejszych miast w Polsce.",
+                    "Kraków to jedno z najpiękniejszych miast Polski.",
+                    "Kraków to jedno z najpiękniejszych polskich miast.",
+                    "Kraków to jedno z najładniejszych miast w Polsce.",
+                    "Kraków to jedno z najładniejszych miast Polski.",
+                    "Kraków to jedno z najładniejszych polskich miast.",
+                    "Kraków to jest jedno z najpiękniejszych miast w Polsce.",
+                    "Kraków to jest jedno z najpiękniejszych miast Polski.",
+                    "Kraków to jest jedno z najpiękniejszych polskich miast.",
+                    "Kraków to jest jedno z najładniejszych miast w Polsce.",
+                    "Kraków to jest jedno z najładniejszych miast Polski.",
+                    "Kraków to jest jedno z najładniejszych polskich miast.",
+                    "Kraków jest jednym z najpiękniejszych miast w Polsce.",
+                    "Kraków jest jednym z najpiękniejszych miast Polski.",
+                    "Kraków jest jednym z najpiękniejszych polskich miast.",
+                    "Kraków jest jednym z najładniejszych miast w Polsce.",
+                    "Kraków jest jednym z najładniejszych miast Polski.",
+                    "Kraków jest jednym z najładniejszych polskich miast."
+                  ],
+                  "items": [
+                    "pl.rule.superlative-naj",
+                    "pl.rule.comparative-szy-and-ejszy",
+                    "pl.word.piekny",
+                    "pl.noun.miasto"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Żubr to największe dzikie zwierzę w Polsce.",
+                  "target": true,
+                  "answers": [
+                    "The bison is the largest wild animal in Poland.",
+                    "The bison is the biggest wild animal in Poland.",
+                    "The bison is Poland's largest wild animal.",
+                    "The bison is Poland's biggest wild animal.",
+                    "The European bison is the largest wild animal in Poland.",
+                    "The European bison is the biggest wild animal in Poland.",
+                    "The European bison is Poland's largest wild animal.",
+                    "The European bison is Poland's biggest wild animal.",
+                    "The wisent is the largest wild animal in Poland.",
+                    "The wisent is the biggest wild animal in Poland.",
+                    "The wisent is Poland's largest wild animal.",
+                    "The wisent is Poland's biggest wild animal."
+                  ],
+                  "items": [
+                    "pl.rule.superlative-naj",
+                    "pl.rule.irregular-comparatives",
+                    "pl.noun.zubr",
+                    "pl.word.dziki",
+                    "pl.noun.zwierze"
+                  ]
+                },
+                {
+                  "prompt": "Ola coraz lepiej mówi po niemiecku, ale wciąż robi dużo błędów.",
+                  "target": true,
+                  "answers": [
+                    "Ola speaks German better and better, but she still makes a lot of mistakes.",
+                    "Ola speaks German better and better, but she still makes a lot of errors.",
+                    "Ola speaks German better and better, but she still makes many mistakes.",
+                    "Ola speaks German better and better, but she still makes many errors.",
+                    "Ola speaks German better and better, but she still makes lots of mistakes.",
+                    "Ola speaks German better and better, but she still makes lots of errors.",
+                    "Ola speaks German better and better, but still makes a lot of mistakes.",
+                    "Ola speaks German better and better, but still makes a lot of errors.",
+                    "Ola speaks German better and better, but still makes many mistakes.",
+                    "Ola speaks German better and better, but still makes many errors.",
+                    "Ola speaks German better and better, but still makes lots of mistakes.",
+                    "Ola speaks German better and better, but still makes lots of errors.",
+                    "Ola speaks German better and better, but she is still making a lot of mistakes.",
+                    "Ola speaks German better and better, but she is still making a lot of errors.",
+                    "Ola speaks German better and better, but she is still making many mistakes.",
+                    "Ola speaks German better and better, but she is still making many errors.",
+                    "Ola speaks German better and better, but she is still making lots of mistakes.",
+                    "Ola speaks German better and better, but she is still making lots of errors.",
+                    "Ola speaks German better and better, but she's still making a lot of mistakes.",
+                    "Ola speaks German better and better, but she's still making a lot of errors.",
+                    "Ola speaks German better and better, but she's still making many mistakes.",
+                    "Ola speaks German better and better, but she's still making many errors.",
+                    "Ola speaks German better and better, but she's still making lots of mistakes.",
+                    "Ola speaks German better and better, but she's still making lots of errors.",
+                    "Ola is speaking German better and better, but she still makes a lot of mistakes.",
+                    "Ola is speaking German better and better, but she still makes a lot of errors.",
+                    "Ola is speaking German better and better, but she still makes many mistakes.",
+                    "Ola is speaking German better and better, but she still makes many errors.",
+                    "Ola is speaking German better and better, but she still makes lots of mistakes.",
+                    "Ola is speaking German better and better, but she still makes lots of errors.",
+                    "Ola is speaking German better and better, but still makes a lot of mistakes.",
+                    "Ola is speaking German better and better, but still makes a lot of errors.",
+                    "Ola is speaking German better and better, but still makes many mistakes.",
+                    "Ola is speaking German better and better, but still makes many errors.",
+                    "Ola is speaking German better and better, but still makes lots of mistakes.",
+                    "Ola is speaking German better and better, but still makes lots of errors.",
+                    "Ola is speaking German better and better, but she is still making a lot of mistakes.",
+                    "Ola is speaking German better and better, but she is still making a lot of errors.",
+                    "Ola is speaking German better and better, but she is still making many mistakes.",
+                    "Ola is speaking German better and better, but she is still making many errors.",
+                    "Ola is speaking German better and better, but she is still making lots of mistakes.",
+                    "Ola is speaking German better and better, but she is still making lots of errors.",
+                    "Ola is speaking German better and better, but she's still making a lot of mistakes.",
+                    "Ola is speaking German better and better, but she's still making a lot of errors.",
+                    "Ola is speaking German better and better, but she's still making many mistakes.",
+                    "Ola is speaking German better and better, but she's still making many errors.",
+                    "Ola is speaking German better and better, but she's still making lots of mistakes.",
+                    "Ola is speaking German better and better, but she's still making lots of errors.",
+                    "Ola speaks better and better German, but she still makes a lot of mistakes.",
+                    "Ola speaks better and better German, but she still makes a lot of errors.",
+                    "Ola speaks better and better German, but she still makes many mistakes.",
+                    "Ola speaks better and better German, but she still makes many errors.",
+                    "Ola speaks better and better German, but she still makes lots of mistakes.",
+                    "Ola speaks better and better German, but she still makes lots of errors.",
+                    "Ola speaks better and better German, but still makes a lot of mistakes.",
+                    "Ola speaks better and better German, but still makes a lot of errors.",
+                    "Ola speaks better and better German, but still makes many mistakes.",
+                    "Ola speaks better and better German, but still makes many errors.",
+                    "Ola speaks better and better German, but still makes lots of mistakes.",
+                    "Ola speaks better and better German, but still makes lots of errors.",
+                    "Ola speaks better and better German, but she is still making a lot of mistakes.",
+                    "Ola speaks better and better German, but she is still making a lot of errors.",
+                    "Ola speaks better and better German, but she is still making many mistakes.",
+                    "Ola speaks better and better German, but she is still making many errors.",
+                    "Ola speaks better and better German, but she is still making lots of mistakes.",
+                    "Ola speaks better and better German, but she is still making lots of errors.",
+                    "Ola speaks better and better German, but she's still making a lot of mistakes.",
+                    "Ola speaks better and better German, but she's still making a lot of errors.",
+                    "Ola speaks better and better German, but she's still making many mistakes.",
+                    "Ola speaks better and better German, but she's still making many errors.",
+                    "Ola speaks better and better German, but she's still making lots of mistakes.",
+                    "Ola speaks better and better German, but she's still making lots of errors.",
+                    "Ola is getting better and better at speaking German, but she still makes a lot of mistakes.",
+                    "Ola is getting better and better at speaking German, but she still makes a lot of errors.",
+                    "Ola is getting better and better at speaking German, but she still makes many mistakes.",
+                    "Ola is getting better and better at speaking German, but she still makes many errors.",
+                    "Ola is getting better and better at speaking German, but she still makes lots of mistakes.",
+                    "Ola is getting better and better at speaking German, but she still makes lots of errors.",
+                    "Ola is getting better and better at speaking German, but still makes a lot of mistakes.",
+                    "Ola is getting better and better at speaking German, but still makes a lot of errors.",
+                    "Ola is getting better and better at speaking German, but still makes many mistakes.",
+                    "Ola is getting better and better at speaking German, but still makes many errors.",
+                    "Ola is getting better and better at speaking German, but still makes lots of mistakes.",
+                    "Ola is getting better and better at speaking German, but still makes lots of errors.",
+                    "Ola is getting better and better at speaking German, but she is still making a lot of mistakes.",
+                    "Ola is getting better and better at speaking German, but she is still making a lot of errors.",
+                    "Ola is getting better and better at speaking German, but she is still making many mistakes.",
+                    "Ola is getting better and better at speaking German, but she is still making many errors.",
+                    "Ola is getting better and better at speaking German, but she is still making lots of mistakes.",
+                    "Ola is getting better and better at speaking German, but she is still making lots of errors.",
+                    "Ola is getting better and better at speaking German, but she's still making a lot of mistakes.",
+                    "Ola is getting better and better at speaking German, but she's still making a lot of errors.",
+                    "Ola is getting better and better at speaking German, but she's still making many mistakes.",
+                    "Ola is getting better and better at speaking German, but she's still making many errors.",
+                    "Ola is getting better and better at speaking German, but she's still making lots of mistakes.",
+                    "Ola is getting better and better at speaking German, but she's still making lots of errors.",
+                    "Ola's German is getting better and better, but she still makes a lot of mistakes.",
+                    "Ola's German is getting better and better, but she still makes a lot of errors.",
+                    "Ola's German is getting better and better, but she still makes many mistakes.",
+                    "Ola's German is getting better and better, but she still makes many errors.",
+                    "Ola's German is getting better and better, but she still makes lots of mistakes.",
+                    "Ola's German is getting better and better, but she still makes lots of errors.",
+                    "Ola's German is getting better and better, but she is still making a lot of mistakes.",
+                    "Ola's German is getting better and better, but she is still making a lot of errors.",
+                    "Ola's German is getting better and better, but she is still making many mistakes.",
+                    "Ola's German is getting better and better, but she is still making many errors.",
+                    "Ola's German is getting better and better, but she is still making lots of mistakes.",
+                    "Ola's German is getting better and better, but she is still making lots of errors.",
+                    "Ola's German is getting better and better, but she's still making a lot of mistakes.",
+                    "Ola's German is getting better and better, but she's still making a lot of errors.",
+                    "Ola's German is getting better and better, but she's still making many mistakes.",
+                    "Ola's German is getting better and better, but she's still making many errors.",
+                    "Ola's German is getting better and better, but she's still making lots of mistakes.",
+                    "Ola's German is getting better and better, but she's still making lots of errors."
+                  ],
+                  "items": [
+                    "pl.rule.coraz-with-comparative",
+                    "pl.word.coraz",
+                    "pl.rule.lepiej-and-gorzej",
+                    "pl.word.wciaz",
+                    "pl.noun.blad"
+                  ]
+                },
+                {
+                  "prompt": "Pan, na którego czekamy, jest łysy i nosi okulary.",
+                  "target": true,
+                  "answers": [
+                    "The man we are waiting for is bald and wears glasses.",
+                    "The man we are waiting for is bald and is wearing glasses.",
+                    "The man we are waiting for is bald and has glasses.",
+                    "The man we're waiting for is bald and wears glasses.",
+                    "The man we're waiting for is bald and is wearing glasses.",
+                    "The man we're waiting for is bald and has glasses.",
+                    "The man that we are waiting for is bald and wears glasses.",
+                    "The man that we are waiting for is bald and is wearing glasses.",
+                    "The man that we are waiting for is bald and has glasses.",
+                    "The man that we're waiting for is bald and wears glasses.",
+                    "The man that we're waiting for is bald and is wearing glasses.",
+                    "The man that we're waiting for is bald and has glasses.",
+                    "The man who we are waiting for is bald and wears glasses.",
+                    "The man who we are waiting for is bald and is wearing glasses.",
+                    "The man who we are waiting for is bald and has glasses.",
+                    "The man who we're waiting for is bald and wears glasses.",
+                    "The man who we're waiting for is bald and is wearing glasses.",
+                    "The man who we're waiting for is bald and has glasses.",
+                    "The man whom we are waiting for is bald and wears glasses.",
+                    "The man whom we are waiting for is bald and is wearing glasses.",
+                    "The man whom we are waiting for is bald and has glasses.",
+                    "The man whom we're waiting for is bald and wears glasses.",
+                    "The man whom we're waiting for is bald and is wearing glasses.",
+                    "The man whom we're waiting for is bald and has glasses.",
+                    "The man for whom we are waiting is bald and wears glasses.",
+                    "The man for whom we are waiting is bald and is wearing glasses.",
+                    "The man for whom we are waiting is bald and has glasses.",
+                    "The man for whom we're waiting is bald and wears glasses.",
+                    "The man for whom we're waiting is bald and is wearing glasses.",
+                    "The man for whom we're waiting is bald and has glasses.",
+                    "The gentleman we are waiting for is bald and wears glasses.",
+                    "The gentleman we are waiting for is bald and is wearing glasses.",
+                    "The gentleman we are waiting for is bald and has glasses.",
+                    "The gentleman we're waiting for is bald and wears glasses.",
+                    "The gentleman we're waiting for is bald and is wearing glasses.",
+                    "The gentleman we're waiting for is bald and has glasses.",
+                    "The gentleman that we are waiting for is bald and wears glasses.",
+                    "The gentleman that we are waiting for is bald and is wearing glasses.",
+                    "The gentleman that we are waiting for is bald and has glasses.",
+                    "The gentleman that we're waiting for is bald and wears glasses.",
+                    "The gentleman that we're waiting for is bald and is wearing glasses.",
+                    "The gentleman that we're waiting for is bald and has glasses.",
+                    "The gentleman who we are waiting for is bald and wears glasses.",
+                    "The gentleman who we are waiting for is bald and is wearing glasses.",
+                    "The gentleman who we are waiting for is bald and has glasses.",
+                    "The gentleman who we're waiting for is bald and wears glasses.",
+                    "The gentleman who we're waiting for is bald and is wearing glasses.",
+                    "The gentleman who we're waiting for is bald and has glasses.",
+                    "The gentleman whom we are waiting for is bald and wears glasses.",
+                    "The gentleman whom we are waiting for is bald and is wearing glasses.",
+                    "The gentleman whom we are waiting for is bald and has glasses.",
+                    "The gentleman whom we're waiting for is bald and wears glasses.",
+                    "The gentleman whom we're waiting for is bald and is wearing glasses.",
+                    "The gentleman whom we're waiting for is bald and has glasses.",
+                    "The gentleman for whom we are waiting is bald and wears glasses.",
+                    "The gentleman for whom we are waiting is bald and is wearing glasses.",
+                    "The gentleman for whom we are waiting is bald and has glasses.",
+                    "The gentleman for whom we're waiting is bald and wears glasses.",
+                    "The gentleman for whom we're waiting is bald and is wearing glasses.",
+                    "The gentleman for whom we're waiting is bald and has glasses."
+                  ],
+                  "items": [
+                    "pl.rule.ktory-after-preposition",
+                    "pl.verb.czekac",
+                    "pl.word.lysy",
+                    "pl.verb.nosic",
+                    "pl.noun.okulary"
+                  ]
+                },
+                {
+                  "prompt": "Moim zdaniem nie masz racji, ale rozumiem twoje powody.",
+                  "target": true,
+                  "answers": [
+                    "In my opinion, you are not right, but I understand your reasons.",
+                    "In my opinion, you are not right, but I can understand your reasons.",
+                    "In my opinion, you're not right, but I understand your reasons.",
+                    "In my opinion, you're not right, but I can understand your reasons.",
+                    "In my opinion, you aren't right, but I understand your reasons.",
+                    "In my opinion, you aren't right, but I can understand your reasons.",
+                    "In my opinion, you are wrong, but I understand your reasons.",
+                    "In my opinion, you are wrong, but I can understand your reasons.",
+                    "In my opinion, you're wrong, but I understand your reasons.",
+                    "In my opinion, you're wrong, but I can understand your reasons.",
+                    "In my view, you are not right, but I understand your reasons.",
+                    "In my view, you are not right, but I can understand your reasons.",
+                    "In my view, you're not right, but I understand your reasons.",
+                    "In my view, you're not right, but I can understand your reasons.",
+                    "In my view, you aren't right, but I understand your reasons.",
+                    "In my view, you aren't right, but I can understand your reasons.",
+                    "In my view, you are wrong, but I understand your reasons.",
+                    "In my view, you are wrong, but I can understand your reasons.",
+                    "In my view, you're wrong, but I understand your reasons.",
+                    "In my view, you're wrong, but I can understand your reasons."
+                  ],
+                  "items": [
+                    "pl.chunk.moim-zdaniem",
+                    "pl.chunk.miec-racje",
+                    "pl.verb.rozumiec",
+                    "pl.noun.powod"
+                  ]
+                },
+                {
+                  "prompt": "Marek kupił sobie nowy rower i bardzo się z niego cieszy.",
+                  "target": true,
+                  "answers": [
+                    "Marek bought himself a new bicycle and is very glad about it.",
+                    "Marek bought himself a new bicycle and is very happy about it.",
+                    "Marek bought himself a new bicycle and is very happy with it.",
+                    "Marek bought himself a new bicycle and is very pleased with it.",
+                    "Marek bought himself a new bicycle and is very pleased about it.",
+                    "Marek bought himself a new bicycle and he is very glad about it.",
+                    "Marek bought himself a new bicycle and he is very happy about it.",
+                    "Marek bought himself a new bicycle and he is very happy with it.",
+                    "Marek bought himself a new bicycle and he is very pleased with it.",
+                    "Marek bought himself a new bicycle and he is very pleased about it.",
+                    "Marek bought himself a new bicycle and he's very glad about it.",
+                    "Marek bought himself a new bicycle and he's very happy about it.",
+                    "Marek bought himself a new bicycle and he's very happy with it.",
+                    "Marek bought himself a new bicycle and he's very pleased with it.",
+                    "Marek bought himself a new bicycle and he's very pleased about it.",
+                    "Marek bought himself a new bike and is very glad about it.",
+                    "Marek bought himself a new bike and is very happy about it.",
+                    "Marek bought himself a new bike and is very happy with it.",
+                    "Marek bought himself a new bike and is very pleased with it.",
+                    "Marek bought himself a new bike and is very pleased about it.",
+                    "Marek bought himself a new bike and he is very glad about it.",
+                    "Marek bought himself a new bike and he is very happy about it.",
+                    "Marek bought himself a new bike and he is very happy with it.",
+                    "Marek bought himself a new bike and he is very pleased with it.",
+                    "Marek bought himself a new bike and he is very pleased about it.",
+                    "Marek bought himself a new bike and he's very glad about it.",
+                    "Marek bought himself a new bike and he's very happy about it.",
+                    "Marek bought himself a new bike and he's very happy with it.",
+                    "Marek bought himself a new bike and he's very pleased with it.",
+                    "Marek bought himself a new bike and he's very pleased about it.",
+                    "Marek bought a new bicycle for himself and is very glad about it.",
+                    "Marek bought a new bicycle for himself and is very happy about it.",
+                    "Marek bought a new bicycle for himself and is very happy with it.",
+                    "Marek bought a new bicycle for himself and is very pleased with it.",
+                    "Marek bought a new bicycle for himself and is very pleased about it.",
+                    "Marek bought a new bicycle for himself and he is very glad about it.",
+                    "Marek bought a new bicycle for himself and he is very happy about it.",
+                    "Marek bought a new bicycle for himself and he is very happy with it.",
+                    "Marek bought a new bicycle for himself and he is very pleased with it.",
+                    "Marek bought a new bicycle for himself and he is very pleased about it.",
+                    "Marek bought a new bicycle for himself and he's very glad about it.",
+                    "Marek bought a new bicycle for himself and he's very happy about it.",
+                    "Marek bought a new bicycle for himself and he's very happy with it.",
+                    "Marek bought a new bicycle for himself and he's very pleased with it.",
+                    "Marek bought a new bicycle for himself and he's very pleased about it.",
+                    "Marek bought a new bike for himself and is very glad about it.",
+                    "Marek bought a new bike for himself and is very happy about it.",
+                    "Marek bought a new bike for himself and is very happy with it.",
+                    "Marek bought a new bike for himself and is very pleased with it.",
+                    "Marek bought a new bike for himself and is very pleased about it.",
+                    "Marek bought a new bike for himself and he is very glad about it.",
+                    "Marek bought a new bike for himself and he is very happy about it.",
+                    "Marek bought a new bike for himself and he is very happy with it.",
+                    "Marek bought a new bike for himself and he is very pleased with it.",
+                    "Marek bought a new bike for himself and he is very pleased about it.",
+                    "Marek bought a new bike for himself and he's very glad about it.",
+                    "Marek bought a new bike for himself and he's very happy about it.",
+                    "Marek bought a new bike for himself and he's very happy with it.",
+                    "Marek bought a new bike for himself and he's very pleased with it.",
+                    "Marek bought a new bike for himself and he's very pleased about it.",
+                    "Marek has bought himself a new bicycle and is very glad about it.",
+                    "Marek has bought himself a new bicycle and is very happy about it.",
+                    "Marek has bought himself a new bicycle and is very happy with it.",
+                    "Marek has bought himself a new bicycle and is very pleased with it.",
+                    "Marek has bought himself a new bicycle and is very pleased about it.",
+                    "Marek has bought himself a new bicycle and he is very glad about it.",
+                    "Marek has bought himself a new bicycle and he is very happy about it.",
+                    "Marek has bought himself a new bicycle and he is very happy with it.",
+                    "Marek has bought himself a new bicycle and he is very pleased with it.",
+                    "Marek has bought himself a new bicycle and he is very pleased about it.",
+                    "Marek has bought himself a new bicycle and he's very glad about it.",
+                    "Marek has bought himself a new bicycle and he's very happy about it.",
+                    "Marek has bought himself a new bicycle and he's very happy with it.",
+                    "Marek has bought himself a new bicycle and he's very pleased with it.",
+                    "Marek has bought himself a new bicycle and he's very pleased about it.",
+                    "Marek has bought himself a new bike and is very glad about it.",
+                    "Marek has bought himself a new bike and is very happy about it.",
+                    "Marek has bought himself a new bike and is very happy with it.",
+                    "Marek has bought himself a new bike and is very pleased with it.",
+                    "Marek has bought himself a new bike and is very pleased about it.",
+                    "Marek has bought himself a new bike and he is very glad about it.",
+                    "Marek has bought himself a new bike and he is very happy about it.",
+                    "Marek has bought himself a new bike and he is very happy with it.",
+                    "Marek has bought himself a new bike and he is very pleased with it.",
+                    "Marek has bought himself a new bike and he is very pleased about it.",
+                    "Marek has bought himself a new bike and he's very glad about it.",
+                    "Marek has bought himself a new bike and he's very happy about it.",
+                    "Marek has bought himself a new bike and he's very happy with it.",
+                    "Marek has bought himself a new bike and he's very pleased with it.",
+                    "Marek has bought himself a new bike and he's very pleased about it.",
+                    "Marek has bought a new bicycle for himself and is very glad about it.",
+                    "Marek has bought a new bicycle for himself and is very happy about it.",
+                    "Marek has bought a new bicycle for himself and is very happy with it.",
+                    "Marek has bought a new bicycle for himself and is very pleased with it.",
+                    "Marek has bought a new bicycle for himself and is very pleased about it.",
+                    "Marek has bought a new bicycle for himself and he is very glad about it.",
+                    "Marek has bought a new bicycle for himself and he is very happy about it.",
+                    "Marek has bought a new bicycle for himself and he is very happy with it.",
+                    "Marek has bought a new bicycle for himself and he is very pleased with it.",
+                    "Marek has bought a new bicycle for himself and he is very pleased about it.",
+                    "Marek has bought a new bicycle for himself and he's very glad about it.",
+                    "Marek has bought a new bicycle for himself and he's very happy about it.",
+                    "Marek has bought a new bicycle for himself and he's very happy with it.",
+                    "Marek has bought a new bicycle for himself and he's very pleased with it.",
+                    "Marek has bought a new bicycle for himself and he's very pleased about it.",
+                    "Marek has bought a new bike for himself and is very glad about it.",
+                    "Marek has bought a new bike for himself and is very happy about it.",
+                    "Marek has bought a new bike for himself and is very happy with it.",
+                    "Marek has bought a new bike for himself and is very pleased with it.",
+                    "Marek has bought a new bike for himself and is very pleased about it.",
+                    "Marek has bought a new bike for himself and he is very glad about it.",
+                    "Marek has bought a new bike for himself and he is very happy about it.",
+                    "Marek has bought a new bike for himself and he is very happy with it.",
+                    "Marek has bought a new bike for himself and he is very pleased with it.",
+                    "Marek has bought a new bike for himself and he is very pleased about it.",
+                    "Marek has bought a new bike for himself and he's very glad about it.",
+                    "Marek has bought a new bike for himself and he's very happy about it.",
+                    "Marek has bought a new bike for himself and he's very happy with it.",
+                    "Marek has bought a new bike for himself and he's very pleased with it.",
+                    "Marek has bought a new bike for himself and he's very pleased about it."
+                  ],
+                  "items": [
+                    "pl.rule.siebie-after-prepositions",
+                    "pl.word.siebie",
+                    "pl.verb.cieszyc-sie",
+                    "pl.rule.cieszyc-sie-z",
+                    "pl.noun.rower"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Moja młodsza siostra jest wyższa ode mnie.",
+                "Proszę powtórzyć to trochę głośniej i wyraźniej.",
+                "Dom, w którym mieszka mój wujek, jest bardzo stary.",
+                "Ponieważ padał deszcz, wróciłam do domu wcześniej.",
+                "Nie martw się, szybko przyzwyczaisz się do nowej pracy.",
+                "Bałem się, że spóźnię się na pociąg."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in Polish that compare two towns you know, and say in which of them life is better. Use at least three comparatives of adjectives, as in *Moje miasto jest mniejsze niż Warszawa*, and one superlative with *naj-*. Use the comparative of one adverb, such as *szybciej*, *taniej*, or *częściej*, as in *Autobusy jeżdżą tam częściej*. Give your opinion with *moim zdaniem* or *uważam, że*, and give your reason with *bo* or *ponieważ*. Say something good about the other town, with *chociaż* or *to prawda, ale*. Describe one person who lives in one of the towns, in a sentence with *który* or *która*. Say how you feel in one of the towns, with a verb such as *cieszę się, że*, *boję się*, or *tęsknię za*. You may use *miasto*, *wieś*, *ulica*, *dom*, *mieszkanie*, *park*, *rzeka*, *sklep*, *praca*, *ludzie*, *życie*, *duży*, *mały*, *stary*, *nowy*, *ładny*, *drogi*, *tani*, *głośny*, *spokojny*, *mieszkać*, and *pracować*. Where a form shows whether you are a woman or a man, such as *mieszkałam* or *mieszkałem*, write the form that fits you.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.comparative-szy-and-ejszy",
+                    "pl.rule.irregular-comparatives",
+                    "pl.rule.niz-and-od",
+                    "pl.rule.superlative-naj",
+                    "pl.rule.adverb-comparative",
+                    "pl.rule.ktory-gender-and-number",
+                    "pl.chunk.moim-zdaniem",
+                    "pl.rule.ze-after-saying-and-thinking",
+                    "pl.rule.bo-and-poniewaz",
+                    "pl.rule.chociaz-grants-a-point",
+                    "pl.rule.cieszyc-sie-z"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
