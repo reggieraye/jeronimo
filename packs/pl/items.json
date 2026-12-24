@@ -79487,5 +79487,5355 @@
         ]
       }
     }
+  },
+  {
+    "id": "pl.noun.konto",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "konto, konta",
+        "promptIsTarget": true,
+        "answers": [
+          "account",
+          "an account",
+          "bank account",
+          "a bank account",
+          "accounts"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "account (at a bank)",
+        "answers": [
+          "konto, konta",
+          "Konto, konta",
+          "konto",
+          "Konto",
+          "konto bankowe",
+          "Konto bankowe",
+          "konto w banku",
+          "Konto w banku"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.doradca",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "doradca, doradcy",
+        "promptIsTarget": true,
+        "answers": [
+          "adviser",
+          "an adviser",
+          "advisor",
+          "an advisor",
+          "advisers",
+          "advisors",
+          "consultant",
+          "a consultant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "adviser",
+        "answers": [
+          "doradca, doradcy",
+          "Doradca, doradcy",
+          "doradca",
+          "Doradca",
+          "doradczyni",
+          "Doradczyni",
+          "doradczyni, doradczynie",
+          "Doradczyni, doradczynie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.oszczednosci",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oszczędności",
+        "promptIsTarget": true,
+        "answers": [
+          "savings",
+          "my savings",
+          "money saved"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "savings (money)",
+        "answers": [
+          "oszczędności",
+          "Oszczędności"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wplacac",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wpłacać, wpłacić",
+        "promptIsTarget": true,
+        "answers": [
+          "to pay in",
+          "pay in",
+          "to deposit",
+          "deposit",
+          "to pay in, to deposit",
+          "to pay into an account"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to pay in, to deposit",
+        "answers": [
+          "wpłacać, wpłacić",
+          "Wpłacać, wpłacić",
+          "wpłacać i wpłacić",
+          "Wpłacać i wpłacić",
+          "wpłacać/wpłacić",
+          "Wpłacać/wpłacić",
+          "wpłacać / wpłacić",
+          "Wpłacać / wpłacić",
+          "wpłacać – wpłacić",
+          "Wpłacać – wpłacić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wyplacac",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wypłacać, wypłacić",
+        "promptIsTarget": true,
+        "answers": [
+          "to withdraw",
+          "withdraw",
+          "to pay out",
+          "to take out",
+          "to take money out",
+          "to withdraw money"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to withdraw (money)",
+        "answers": [
+          "wypłacać, wypłacić",
+          "Wypłacać, wypłacić",
+          "wypłacać i wypłacić",
+          "Wypłacać i wypłacić",
+          "wypłacać/wypłacić",
+          "Wypłacać/wypłacić",
+          "wypłacać / wypłacić",
+          "Wypłacać / wypłacić",
+          "wypłacać – wypłacić",
+          "Wypłacać – wypłacić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.bankomat",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bankomat, bankomaty",
+        "promptIsTarget": true,
+        "answers": [
+          "cash machine",
+          "a cash machine",
+          "ATM",
+          "an ATM",
+          "cash machines",
+          "ATMs",
+          "cashpoint"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "cash machine, ATM",
+        "answers": [
+          "bankomat, bankomaty",
+          "Bankomat, bankomaty",
+          "bankomat",
+          "Bankomat"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.przelew",
+    "type": "word",
+    "level": "B1",
+    "rank": 2500,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przelew, przelewy",
+        "promptIsTarget": true,
+        "answers": [
+          "transfer",
+          "a transfer",
+          "bank transfer",
+          "a bank transfer",
+          "money transfer",
+          "transfers"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "transfer (of money, from account to account)",
+        "answers": [
+          "przelew, przelewy",
+          "Przelew, przelewy",
+          "przelew",
+          "Przelew",
+          "przelew bankowy",
+          "Przelew bankowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kwota",
+    "type": "word",
+    "level": "B1",
+    "rank": 1800,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kwota, kwoty",
+        "promptIsTarget": true,
+        "answers": [
+          "sum",
+          "a sum",
+          "amount",
+          "an amount",
+          "sum of money",
+          "a sum of money",
+          "amount of money",
+          "an amount of money",
+          "sum, amount of money"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "sum, amount of money",
+        "answers": [
+          "kwota, kwoty",
+          "Kwota, kwoty",
+          "kwota",
+          "Kwota",
+          "suma",
+          "Suma",
+          "suma, sumy",
+          "Suma, sumy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.cyfra",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cyfra, cyfry",
+        "promptIsTarget": true,
+        "answers": [
+          "digit",
+          "a digit",
+          "figure",
+          "a figure",
+          "digits",
+          "figures",
+          "numeral",
+          "a numeral"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "digit",
+        "answers": [
+          "cyfra, cyfry",
+          "Cyfra, cyfry",
+          "cyfra",
+          "Cyfra"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kredyt",
+    "type": "word",
+    "level": "B1",
+    "rank": 1100,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kredyt, kredyty",
+        "promptIsTarget": true,
+        "answers": [
+          "loan",
+          "a loan",
+          "bank loan",
+          "a bank loan",
+          "credit",
+          "loans",
+          "loan from a bank",
+          "a loan from a bank",
+          "mortgage"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "loan (from a bank)",
+        "answers": [
+          "kredyt, kredyty",
+          "Kredyt, kredyty",
+          "kredyt",
+          "Kredyt",
+          "pożyczka",
+          "Pożyczka",
+          "pożyczka, pożyczki",
+          "Pożyczka, pożyczki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pozyczka",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pożyczka, pożyczki",
+        "promptIsTarget": true,
+        "answers": [
+          "loan",
+          "a loan",
+          "loans"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "loan (perhaps from a friend; from the verb “pożyczać”)",
+        "answers": [
+          "pożyczka, pożyczki",
+          "Pożyczka, pożyczki",
+          "pożyczka",
+          "Pożyczka",
+          "kredyt",
+          "Kredyt",
+          "kredyt, kredyty",
+          "Kredyt, kredyty"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.dlug",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dług, długi",
+        "promptIsTarget": true,
+        "answers": [
+          "debt",
+          "a debt",
+          "debts"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "debt",
+        "answers": [
+          "dług, długi",
+          "Dług, długi",
+          "dług",
+          "Dług"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rata",
+    "type": "word",
+    "level": "B1",
+    "rank": 2200,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rata, raty",
+        "promptIsTarget": true,
+        "answers": [
+          "installment",
+          "an installment",
+          "instalment",
+          "an instalment",
+          "installments",
+          "monthly payment",
+          "a monthly payment",
+          "payment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "installment",
+        "answers": [
+          "rata, raty",
+          "Rata, raty",
+          "rata",
+          "Rata"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wydawac",
+    "type": "word",
+    "level": "B1",
+    "rank": 800,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wydawać, wydać",
+        "promptIsTarget": true,
+        "answers": [
+          "to spend",
+          "spend",
+          "to spend money",
+          "to spend (money)",
+          "to publish",
+          "to give out",
+          "to give change"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to spend (money)",
+        "answers": [
+          "wydawać, wydać",
+          "Wydawać, wydać",
+          "wydawać i wydać",
+          "Wydawać i wydać",
+          "wydawać/wydać",
+          "Wydawać/wydać",
+          "wydawać / wydać",
+          "Wydawać / wydać",
+          "wydawać – wydać",
+          "Wydawać – wydać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.stac-mnie-na-to",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1500,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stać mnie na to",
+        "promptIsTarget": true,
+        "answers": [
+          "I can afford it",
+          "I can afford that",
+          "I can afford this",
+          "can afford it",
+          "to be able to afford it",
+          "I have enough money for it"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I can afford it",
+        "answers": [
+          "stać mnie na to",
+          "Stać mnie na to",
+          "mnie na to stać",
+          "Mnie na to stać",
+          "mnie stać na to",
+          "Mnie stać na to",
+          "na to mnie stać",
+          "Na to mnie stać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.zamozny",
+    "type": "word",
+    "level": "B1",
+    "rank": 3500,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zamożny",
+        "promptIsTarget": true,
+        "answers": [
+          "well-off",
+          "well off",
+          "wealthy",
+          "prosperous",
+          "affluent",
+          "rich",
+          "well-to-do"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "well-off (it says a little less than “rich”)",
+        "answers": [
+          "zamożny",
+          "Zamożny",
+          "zamożna",
+          "Zamożna",
+          "zamożne",
+          "Zamożne",
+          "bogaty",
+          "Bogaty",
+          "bogata",
+          "Bogata"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.ubogi",
+    "type": "word",
+    "level": "B1",
+    "rank": 2900,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ubogi",
+        "promptIsTarget": true,
+        "answers": [
+          "poor",
+          "needy",
+          "poor, needy",
+          "impoverished"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "poor, needy (the word of books and newspapers)",
+        "answers": [
+          "ubogi",
+          "Ubogi",
+          "uboga",
+          "Uboga",
+          "ubogie",
+          "Ubogie",
+          "biedny",
+          "Biedny",
+          "biedna",
+          "Biedna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.waluta",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "waluta, waluty",
+        "promptIsTarget": true,
+        "answers": [
+          "currency",
+          "a currency",
+          "currencies",
+          "foreign currency"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "currency",
+        "answers": [
+          "waluta, waluty",
+          "Waluta, waluty",
+          "waluta",
+          "Waluta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wymieniac",
+    "type": "word",
+    "level": "B1",
+    "rank": 1200,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wymieniać, wymienić",
+        "promptIsTarget": true,
+        "answers": [
+          "to exchange",
+          "exchange",
+          "to change",
+          "to swap",
+          "to replace",
+          "to exchange, to change",
+          "to mention",
+          "to list"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to exchange (dollars for zlotys)",
+        "answers": [
+          "wymieniać, wymienić",
+          "Wymieniać, wymienić",
+          "wymieniać i wymienić",
+          "Wymieniać i wymienić",
+          "wymieniać/wymienić",
+          "Wymieniać/wymienić",
+          "wymieniać / wymienić",
+          "Wymieniać / wymienić",
+          "wymieniać – wymienić",
+          "Wymieniać – wymienić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.moneta",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "moneta, monety",
+        "promptIsTarget": true,
+        "answers": [
+          "coin",
+          "a coin",
+          "coins"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "coin",
+        "answers": [
+          "moneta, monety",
+          "Moneta, monety",
+          "moneta",
+          "Moneta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wartosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 600,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wartość, wartości",
+        "promptIsTarget": true,
+        "answers": [
+          "value",
+          "a value",
+          "worth",
+          "values"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "value",
+        "answers": [
+          "wartość, wartości",
+          "Wartość, wartości",
+          "wartość",
+          "Wartość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.inflacja",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "inflacja",
+        "promptIsTarget": true,
+        "answers": [
+          "inflation",
+          "the inflation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "inflation",
+        "answers": [
+          "inflacja",
+          "Inflacja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.drozec",
+    "type": "word",
+    "level": "B1",
+    "rank": 2800,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "drożeć, zdrożeć",
+        "promptIsTarget": true,
+        "answers": [
+          "to become more expensive",
+          "to get more expensive",
+          "to grow dearer",
+          "to go up in price",
+          "to rise in price",
+          "to go up",
+          "to become dearer",
+          "to get dearer"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to become more expensive (one word)",
+        "answers": [
+          "drożeć, zdrożeć",
+          "Drożeć, zdrożeć",
+          "drożeć i zdrożeć",
+          "Drożeć i zdrożeć",
+          "drożeć/zdrożeć",
+          "Drożeć/zdrożeć",
+          "drożeć / zdrożeć",
+          "Drożeć / zdrożeć",
+          "drożeć – zdrożeć",
+          "Drożeć – zdrożeć",
+          "drożeć, podrożeć",
+          "Drożeć, podrożeć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pi-razy-drzwi",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4800,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pi razy drzwi",
+        "promptIsTarget": true,
+        "answers": [
+          "roughly",
+          "approximately",
+          "more or less",
+          "at a rough guess",
+          "about",
+          "give or take",
+          "ballpark"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "roughly (among friends, with a door in it)",
+        "answers": [
+          "pi razy drzwi",
+          "Pi razy drzwi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.na-oko",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3700,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "na oko",
+        "promptIsTarget": true,
+        "answers": [
+          "at a guess",
+          "by eye",
+          "by the look of it",
+          "from the look of it",
+          "at a glance",
+          "roughly",
+          "to judge by eye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "at a guess, by eye",
+        "answers": [
+          "na oko",
+          "Na oko"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.z-grubsza",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3900,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "z grubsza",
+        "promptIsTarget": true,
+        "answers": [
+          "roughly",
+          "in outline",
+          "broadly",
+          "more or less",
+          "roughly, in outline",
+          "roughly speaking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "roughly, in outline (from the word “gruby”)",
+        "answers": [
+          "z grubsza",
+          "Z grubsza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.plus-minus",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3300,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "plus minus",
+        "promptIsTarget": true,
+        "answers": [
+          "give or take",
+          "plus or minus",
+          "about",
+          "more or less",
+          "roughly",
+          "approximately"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "give or take (with two signs from arithmetic)",
+        "answers": [
+          "plus minus",
+          "Plus minus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.lekko-liczac",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4500,
+    "section": "cases-of-the-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lekko licząc",
+        "promptIsTarget": true,
+        "answers": [
+          "at the very least",
+          "at a low estimate",
+          "at least",
+          "at a conservative estimate",
+          "easily",
+          "conservatively"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "at the very least, at a low estimate (it ends in the form from “liczyć”)",
+        "answers": [
+          "lekko licząc",
+          "Lekko licząc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.two-three-four-in-the-cases",
+    "type": "construction",
+    "level": "B1",
+    "rank": 420,
+    "section": "cases-of-the-numbers",
+    "requires": [
+      "pl.rule.dwaj-and-dwoch",
+      "pl.rule.instrumental-plural"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I live with three friends. (All of them are women.)",
+        "answers": [
+          "Mieszkam z trzema koleżankami.",
+          "Mieszkam z trzema przyjaciółkami.",
+          "Ja mieszkam z trzema koleżankami.",
+          "Ja mieszkam z trzema przyjaciółkami."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.five-and-above-in-u-and-oma",
+    "type": "construction",
+    "level": "B1",
+    "rank": 440,
+    "section": "cases-of-the-numbers",
+    "requires": [
+      "pl.rule.five-men-and-more"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "After ten days she came back.",
+        "answers": [
+          "Po dziesięciu dniach wróciła.",
+          "Po dziesięciu dniach ona wróciła.",
+          "Po dziesięciu dniach przyszła.",
+          "Po dziesięciu dniach przyjechała.",
+          "Wróciła po dziesięciu dniach.",
+          "Ona wróciła po dziesięciu dniach.",
+          "Przyjechała po dziesięciu dniach."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.number-and-noun-in-one-case",
+    "type": "construction",
+    "level": "B1",
+    "rank": 430,
+    "section": "cases-of-the-numbers",
+    "requires": [
+      "pl.rule.five-and-above-genitive-plural",
+      "pl.rule.locative-plural"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "We are talking about five people.",
+        "answers": [
+          "Rozmawiamy o pięciu osobach.",
+          "Rozmawiamy o pięciu ludziach.",
+          "Mówimy o pięciu osobach.",
+          "Mówimy o pięciu ludziach.",
+          "My rozmawiamy o pięciu osobach.",
+          "My rozmawiamy o pięciu ludziach.",
+          "My mówimy o pięciu osobach.",
+          "My mówimy o pięciu ludziach."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.long-numbers-in-the-cases",
+    "type": "construction",
+    "level": "B1",
+    "rank": 900,
+    "section": "cases-of-the-numbers",
+    "requires": [
+      "pl.rule.five-men-and-more"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Grandpa told a story about twenty-five soldiers.",
+        "answers": [
+          "Dziadek opowiedział historię o dwudziestu pięciu żołnierzach.",
+          "Dziadek opowiedział o dwudziestu pięciu żołnierzach.",
+          "Dziadek opowiadał historię o dwudziestu pięciu żołnierzach.",
+          "Dziadek opowiadał o dwudziestu pięciu żołnierzach.",
+          "Mój dziadek opowiedział historię o dwudziestu pięciu żołnierzach.",
+          "Mój dziadek opowiedział o dwudziestu pięciu żołnierzach.",
+          "Mój dziadek opowiadał historię o dwudziestu pięciu żołnierzach.",
+          "Mój dziadek opowiadał o dwudziestu pięciu żołnierzach."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.tysiac-and-milion-as-nouns",
+    "type": "construction",
+    "level": "B1",
+    "rank": 700,
+    "section": "cases-of-the-numbers",
+    "requires": [
+      "pl.noun.tysiac",
+      "pl.noun.milion"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I am looking for a computer for up to two thousand zlotys.",
+        "answers": [
+          "Szukam komputera do dwóch tysięcy złotych.",
+          "Szukam komputera do dwóch tysięcy zł.",
+          "Ja szukam komputera do dwóch tysięcy złotych.",
+          "Ja szukam komputera do dwóch tysięcy zł."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.ilu-kilku-wielu",
+    "type": "construction",
+    "level": "B1",
+    "rank": 500,
+    "section": "cases-of-the-numbers",
+    "requires": [
+      "pl.word.kilka",
+      "pl.rule.instrumental-plural"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "She talked with many people.",
+        "answers": [
+          "Rozmawiała z wieloma osobami.",
+          "Rozmawiała z wieloma ludźmi.",
+          "Rozmawiała z wielu osobami.",
+          "Rozmawiała z wielu ludźmi.",
+          "Ona rozmawiała z wieloma osobami.",
+          "Ona rozmawiała z wieloma ludźmi.",
+          "Ona rozmawiała z wielu osobami.",
+          "Ona rozmawiała z wielu ludźmi.",
+          "Porozmawiała z wieloma osobami.",
+          "Porozmawiała z wieloma ludźmi.",
+          "Porozmawiała z wielu osobami.",
+          "Porozmawiała z wielu ludźmi."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.data",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "data, daty",
+        "promptIsTarget": true,
+        "answers": [
+          "date",
+          "a date",
+          "the date",
+          "date, dates",
+          "date (in the calendar)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "date, dates (in the calendar)",
+        "answers": [
+          "data, daty",
+          "data",
+          "data – daty",
+          "data / daty",
+          "data/daty",
+          "Data, daty",
+          "Data"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.epoka",
+    "type": "word",
+    "level": "B1",
+    "rank": 2200,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "epoka, epoki",
+        "promptIsTarget": true,
+        "answers": [
+          "age",
+          "era",
+          "an age",
+          "an era",
+          "epoch",
+          "an epoch",
+          "period",
+          "age, era",
+          "age, ages"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "age, ages (in history); era",
+        "answers": [
+          "epoka, epoki",
+          "epoka",
+          "epoka – epoki",
+          "epoka / epoki",
+          "epoka/epoki",
+          "Epoka, epoki",
+          "Epoka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.sredniowiecze",
+    "type": "word",
+    "level": "B1",
+    "rank": 3600,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "średniowiecze",
+        "promptIsTarget": true,
+        "answers": [
+          "the Middle Ages",
+          "Middle Ages",
+          "the middle ages",
+          "the medieval period"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the Middle Ages",
+        "answers": [
+          "średniowiecze",
+          "Średniowiecze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.stulecie",
+    "type": "word",
+    "level": "B1",
+    "rank": 3000,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stulecie, stulecia",
+        "promptIsTarget": true,
+        "answers": [
+          "century",
+          "a century",
+          "century, centuries",
+          "a hundred years",
+          "hundredth anniversary",
+          "centenary"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "century, centuries (the word made from sto and lata)",
+        "answers": [
+          "stulecie, stulecia",
+          "stulecie",
+          "stulecie – stulecia",
+          "stulecie / stulecia",
+          "stulecie/stulecia",
+          "Stulecie, stulecia",
+          "Stulecie",
+          "wiek, wieki",
+          "wiek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.tysiaclecie",
+    "type": "word",
+    "level": "B1",
+    "rank": 4600,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tysiąclecie, tysiąclecia",
+        "promptIsTarget": true,
+        "answers": [
+          "millennium",
+          "a millennium",
+          "millennium, millennia",
+          "a thousand years",
+          "thousandth anniversary"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "millennium, millennia",
+        "answers": [
+          "tysiąclecie, tysiąclecia",
+          "tysiąclecie",
+          "tysiąclecie – tysiąclecia",
+          "tysiąclecie / tysiąclecia",
+          "tysiąclecie/tysiąclecia",
+          "Tysiąclecie, tysiąclecia",
+          "Tysiąclecie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.przelom",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przełom, przełomy",
+        "promptIsTarget": true,
+        "answers": [
+          "turning point",
+          "a turning point",
+          "breakthrough",
+          "a breakthrough",
+          "turn (of the century)",
+          "turning point, turning points"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "turning point, turning points; the turn (of a century)",
+        "answers": [
+          "przełom, przełomy",
+          "przełom",
+          "przełom – przełomy",
+          "przełom / przełomy",
+          "przełom/przełomy",
+          "Przełom, przełomy",
+          "Przełom"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wydarzenie",
+    "type": "word",
+    "level": "B1",
+    "rank": 1100,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wydarzenie, wydarzenia",
+        "promptIsTarget": true,
+        "answers": [
+          "event",
+          "an event",
+          "event, events",
+          "occurrence"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "event, events",
+        "answers": [
+          "wydarzenie, wydarzenia",
+          "wydarzenie",
+          "wydarzenie – wydarzenia",
+          "wydarzenie / wydarzenia",
+          "wydarzenie/wydarzenia",
+          "Wydarzenie, wydarzenia",
+          "Wydarzenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.odbywac-sie",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odbywać się, odbyć się",
+        "promptIsTarget": true,
+        "answers": [
+          "to take place",
+          "to be held",
+          "to happen",
+          "to take place, to be held"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to take place, to be held",
+        "answers": [
+          "odbywać się, odbyć się",
+          "odbywać się i odbyć się",
+          "odbywać się/odbyć się",
+          "odbywać się / odbyć się",
+          "odbywać się – odbyć się",
+          "Odbywać się, odbyć się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.historyk",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "historyk, historycy",
+        "promptIsTarget": true,
+        "answers": [
+          "historian",
+          "a historian",
+          "historian, historians",
+          "a historian (a man)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "historian, historians",
+        "answers": [
+          "historyk, historycy",
+          "historyk",
+          "historyk – historycy",
+          "historyk / historycy",
+          "historyk/historycy",
+          "Historyk, historycy",
+          "Historyk",
+          "historyczka, historyczki",
+          "historyczka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kronikarz",
+    "type": "word",
+    "level": "B1",
+    "rank": 7800,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.noun.kronika"
+    ],
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kronikarz, kronikarze",
+        "promptIsTarget": true,
+        "answers": [
+          "chronicler",
+          "a chronicler",
+          "chronicler, chroniclers",
+          "a chronicler (a man)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "chronicler, chroniclers",
+        "answers": [
+          "kronikarz, kronikarze",
+          "kronikarz",
+          "kronikarz – kronikarze",
+          "kronikarz / kronikarze",
+          "kronikarz/kronikarze",
+          "Kronikarz, kronikarze",
+          "Kronikarz",
+          "kronikarka, kronikarki",
+          "kronikarka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ksiaze",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "książę, książęta",
+        "promptIsTarget": true,
+        "answers": [
+          "prince",
+          "duke",
+          "a prince",
+          "a duke",
+          "prince, duke",
+          "prince, princes",
+          "duke, dukes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "prince, princes; duke, dukes",
+        "answers": [
+          "książę, książęta",
+          "książę",
+          "książę – książęta",
+          "książę / książęta",
+          "książę/książęta",
+          "Książę, książęta",
+          "Książę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.panowac",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "panować",
+        "promptIsTarget": true,
+        "answers": [
+          "to reign",
+          "to rule",
+          "to prevail",
+          "to reign, to rule"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to reign",
+        "answers": [
+          "panować",
+          "Panować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.koronacja",
+    "type": "word",
+    "level": "B1",
+    "rank": 6200,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.noun.korona"
+    ],
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "koronacja, koronacje",
+        "promptIsTarget": true,
+        "answers": [
+          "coronation",
+          "a coronation",
+          "coronation, coronations",
+          "crowning"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "coronation, coronations",
+        "answers": [
+          "koronacja, koronacje",
+          "koronacja",
+          "koronacja – koronacje",
+          "koronacja / koronacje",
+          "koronacja/koronacje",
+          "Koronacja, koronacje",
+          "Koronacja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.chrzest",
+    "type": "word",
+    "level": "B1",
+    "rank": 3300,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chrzest",
+        "promptIsTarget": true,
+        "answers": [
+          "baptism",
+          "a baptism",
+          "christening",
+          "a christening",
+          "baptism, christening"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "baptism, christening",
+        "answers": [
+          "chrzest",
+          "Chrzest",
+          "chrzest, chrzty",
+          "chrzciny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.sojusz",
+    "type": "word",
+    "level": "B1",
+    "rank": 2500,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sojusz, sojusze",
+        "promptIsTarget": true,
+        "answers": [
+          "alliance",
+          "an alliance",
+          "alliance, alliances",
+          "pact"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "alliance, alliances",
+        "answers": [
+          "sojusz, sojusze",
+          "sojusz",
+          "sojusz – sojusze",
+          "sojusz / sojusze",
+          "sojusz/sojusze",
+          "Sojusz, sojusze",
+          "Sojusz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rozbior",
+    "type": "word",
+    "level": "B1",
+    "rank": 5200,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rozbiór, rozbiory",
+        "promptIsTarget": true,
+        "answers": [
+          "partition",
+          "a partition",
+          "partition, partitions",
+          "partition (of a country)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "partition, partitions (of a country)",
+        "answers": [
+          "rozbiór, rozbiory",
+          "rozbiór",
+          "rozbiór – rozbiory",
+          "rozbiór / rozbiory",
+          "rozbiór/rozbiory",
+          "Rozbiór, rozbiory",
+          "Rozbiór"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.niepodleglosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niepodległość",
+        "promptIsTarget": true,
+        "answers": [
+          "independence",
+          "the independence",
+          "national independence"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "independence (of a country)",
+        "answers": [
+          "niepodległość",
+          "Niepodległość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zakon",
+    "type": "word",
+    "level": "B1",
+    "rank": 3800,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zakon, zakony",
+        "promptIsTarget": true,
+        "answers": [
+          "religious order",
+          "a religious order",
+          "order",
+          "an order",
+          "order (of monks or knights)",
+          "order, orders",
+          "monastic order"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "religious order, religious orders",
+        "answers": [
+          "zakon, zakony",
+          "zakon",
+          "zakon – zakony",
+          "zakon / zakony",
+          "zakon/zakony",
+          "Zakon, zakony",
+          "Zakon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.krzyzak",
+    "type": "word",
+    "level": "B1",
+    "rank": 7000,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.noun.zakon"
+    ],
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Krzyżak, Krzyżacy",
+        "promptIsTarget": true,
+        "answers": [
+          "Teutonic Knight",
+          "a Teutonic Knight",
+          "Teutonic knight",
+          "a Teutonic knight",
+          "Teutonic Knight, Teutonic Knights",
+          "Teutonic Knights"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "Teutonic Knight, Teutonic Knights",
+        "answers": [
+          "Krzyżak, Krzyżacy",
+          "Krzyżak",
+          "Krzyżak – Krzyżacy",
+          "Krzyżak / Krzyżacy",
+          "Krzyżak/Krzyżacy",
+          "krzyżak, krzyżacy",
+          "krzyżak"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zbroja",
+    "type": "word",
+    "level": "B1",
+    "rank": 6800,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zbroja, zbroje",
+        "promptIsTarget": true,
+        "answers": [
+          "suit of armor",
+          "a suit of armor",
+          "armor",
+          "suit of armor, suits of armor",
+          "armour"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "suit of armor, suits of armor",
+        "answers": [
+          "zbroja, zbroje",
+          "zbroja",
+          "zbroja – zbroje",
+          "zbroja / zbroje",
+          "zbroja/zbroje",
+          "Zbroja, zbroje",
+          "Zbroja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zwyciezac",
+    "type": "word",
+    "level": "B1",
+    "rank": 2900,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zwyciężać, zwyciężyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to win",
+          "to be victorious",
+          "to triumph",
+          "to win, to be victorious",
+          "to defeat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to be victorious",
+        "answers": [
+          "zwyciężać, zwyciężyć",
+          "zwyciężać i zwyciężyć",
+          "zwyciężać/zwyciężyć",
+          "zwyciężać / zwyciężyć",
+          "zwyciężać – zwyciężyć",
+          "Zwyciężać, zwyciężyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.pokonywac",
+    "type": "word",
+    "level": "B1",
+    "rank": 1800,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pokonywać, pokonać",
+        "promptIsTarget": true,
+        "answers": [
+          "to defeat",
+          "to overcome",
+          "to beat",
+          "to conquer",
+          "to defeat, to overcome"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to defeat, to overcome",
+        "answers": [
+          "pokonywać, pokonać",
+          "pokonywać i pokonać",
+          "pokonywać/pokonać",
+          "pokonywać / pokonać",
+          "pokonywać – pokonać",
+          "Pokonywać, pokonać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.inscenizacja",
+    "type": "word",
+    "level": "B1",
+    "rank": 6500,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "inscenizacja, inscenizacje",
+        "promptIsTarget": true,
+        "answers": [
+          "reenactment",
+          "a reenactment",
+          "re-enactment",
+          "staging",
+          "a staging",
+          "reenactment, reenactments",
+          "production"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "reenactment, reenactments (of a battle)",
+        "answers": [
+          "inscenizacja, inscenizacje",
+          "inscenizacja",
+          "inscenizacja – inscenizacje",
+          "inscenizacja / inscenizacje",
+          "inscenizacja/inscenizacje",
+          "Inscenizacja, inscenizacje",
+          "Inscenizacja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.o-ile-pamietam",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4200,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "o ile pamiętam",
+        "promptIsTarget": true,
+        "answers": [
+          "as far as I remember",
+          "as far as I recall",
+          "as far as I can remember",
+          "as I recall",
+          "if I remember correctly",
+          "if I remember rightly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "as far as I remember",
+        "answers": [
+          "o ile pamiętam",
+          "O ile pamiętam"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zdaje-sie",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2600,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zdaje się",
+        "promptIsTarget": true,
+        "answers": [
+          "it seems",
+          "I think",
+          "it seems, I think",
+          "it appears",
+          "it would seem",
+          "apparently"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "it seems, I think (you do not know it for certain)",
+        "answers": [
+          "zdaje się",
+          "Zdaje się",
+          "zdaje się, że",
+          "wydaje się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.bodajze",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 6900,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bodajże",
+        "promptIsTarget": true,
+        "answers": [
+          "if I am not wrong",
+          "I believe",
+          "I think",
+          "if I’m not wrong",
+          "if I'm not wrong",
+          "probably",
+          "if I remember correctly",
+          "I believe, if I am not wrong"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I believe, if I am not wrong (one word, before a date or a number)",
+        "answers": [
+          "bodajże",
+          "Bodajże",
+          "bodaj"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.jesli-sie-nie-myle",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4500,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jeśli się nie mylę",
+        "promptIsTarget": true,
+        "answers": [
+          "if I am not mistaken",
+          "if I’m not mistaken",
+          "if I'm not mistaken",
+          "if I am not wrong",
+          "if I’m not wrong",
+          "if I'm not wrong"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "if I am not mistaken",
+        "answers": [
+          "jeśli się nie mylę",
+          "Jeśli się nie mylę",
+          "jeżeli się nie mylę",
+          "o ile się nie mylę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ach-tak",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3700,
+    "section": "dates-and-years",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ach tak",
+        "promptIsTarget": true,
+        "answers": [
+          "oh, I see",
+          "oh I see",
+          "ah yes",
+          "ah, yes",
+          "oh yes",
+          "oh, yes",
+          "I see"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "oh, I see",
+        "answers": [
+          "ach tak",
+          "Ach tak",
+          "ach, tak"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.long-ordinals",
+    "type": "construction",
+    "level": "B1",
+    "rank": 900,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.noun.rocznica"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "This is the hundredth anniversary of the battle.",
+        "answers": [
+          "To jest setna rocznica bitwy.",
+          "To setna rocznica bitwy.",
+          "To jest setna rocznica tej bitwy.",
+          "To setna rocznica tej bitwy.",
+          "Jest to setna rocznica bitwy."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.naming-the-day-and-dating",
+    "type": "construction",
+    "level": "B1",
+    "rank": 760,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.rule.genitive-of-a-date"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Today is July 21. (Write the date in words.)",
+        "answers": [
+          "Dziś jest dwudziesty pierwszy lipca.",
+          "Dzisiaj jest dwudziesty pierwszy lipca.",
+          "Jest dziś dwudziesty pierwszy lipca.",
+          "Jest dzisiaj dwudziesty pierwszy lipca.",
+          "Dziś mamy dwudziesty pierwszy lipca.",
+          "Dzisiaj mamy dwudziesty pierwszy lipca."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.year-after-a-day",
+    "type": "construction",
+    "level": "B1",
+    "rank": 980,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.rule.the-year",
+      "pl.verb.odbywac-sie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The battle took place on July 15, 1410. (Write the date in words.)",
+        "answers": [
+          "Bitwa odbyła się piętnastego lipca tysiąc czterysta dziesiątego roku.",
+          "Ta bitwa odbyła się piętnastego lipca tysiąc czterysta dziesiątego roku.",
+          "Bitwa się odbyła piętnastego lipca tysiąc czterysta dziesiątego roku.",
+          "Bitwa miała miejsce piętnastego lipca tysiąc czterysta dziesiątego roku.",
+          "Piętnastego lipca tysiąc czterysta dziesiątego roku odbyła się bitwa."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.decades-with-lata",
+    "type": "construction",
+    "level": "B1",
+    "rank": 1050,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.rule.the-year"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "My parents met in the 1980s.",
+        "answers": [
+          "Moi rodzice poznali się w latach osiemdziesiątych.",
+          "Moi rodzice poznali się w latach 80.",
+          "Rodzice poznali się w latach osiemdziesiątych.",
+          "Rodzice poznali się w latach 80.",
+          "Moi rodzice się poznali w latach osiemdziesiątych.",
+          "Moi rodzice się poznali w latach 80.",
+          "Rodzice się poznali w latach osiemdziesiątych.",
+          "Rodzice się poznali w latach 80.",
+          "W latach osiemdziesiątych poznali się moi rodzice.",
+          "W latach osiemdziesiątych moi rodzice się poznali.",
+          "W latach 80. poznali się moi rodzice.",
+          "W latach 80. moi rodzice się poznali."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.centuries-with-wiek",
+    "type": "construction",
+    "level": "B1",
+    "rank": 1000,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.noun.wiek"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "This castle was built in the fifteenth century.",
+        "answers": [
+          "Ten zamek zbudowano w piętnastym wieku.",
+          "Ten zamek zbudowano w XV wieku.",
+          "Ten zamek zbudowano w XV w.",
+          "Ten zamek zbudowano w piętnastym stuleciu.",
+          "Ten zamek został zbudowany w piętnastym wieku.",
+          "Ten zamek został zbudowany w XV wieku.",
+          "Ten zamek został zbudowany w XV w.",
+          "Ten zamek został zbudowany w piętnastym stuleciu.",
+          "Ten zamek był zbudowany w piętnastym wieku.",
+          "Ten zamek był zbudowany w XV wieku.",
+          "Ten zamek był zbudowany w XV w.",
+          "Ten zamek był zbudowany w piętnastym stuleciu.",
+          "Ten zamek wybudowano w piętnastym wieku.",
+          "Ten zamek wybudowano w XV wieku.",
+          "Ten zamek wybudowano w XV w.",
+          "Ten zamek wybudowano w piętnastym stuleciu.",
+          "Ten zamek wzniesiono w piętnastym wieku.",
+          "Ten zamek wzniesiono w XV wieku.",
+          "Ten zamek wzniesiono w XV w.",
+          "Ten zamek wzniesiono w piętnastym stuleciu.",
+          "W piętnastym wieku zbudowano ten zamek.",
+          "W XV wieku zbudowano ten zamek."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.from-one-year-to-another",
+    "type": "construction",
+    "level": "B1",
+    "rank": 1150,
+    "section": "dates-and-years",
+    "requires": [
+      "pl.rule.year-after-a-day"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The king reigned from 1386 to 1434.",
+        "answers": [
+          "Król panował od tysiąc trzysta osiemdziesiątego szóstego do tysiąc czterysta trzydziestego czwartego roku.",
+          "Król panował od tysiąc trzysta osiemdziesiątego szóstego roku do tysiąc czterysta trzydziestego czwartego roku.",
+          "Król panował od 1386 do 1434 roku.",
+          "Król panował od 1386 roku do 1434 roku.",
+          "Król panował od 1386 do 1434 r.",
+          "Król panował od roku 1386 do 1434.",
+          "Król panował od roku 1386 do roku 1434.",
+          "Ten król panował od tysiąc trzysta osiemdziesiątego szóstego do tysiąc czterysta trzydziestego czwartego roku.",
+          "Ten król panował od tysiąc trzysta osiemdziesiątego szóstego roku do tysiąc czterysta trzydziestego czwartego roku.",
+          "Ten król panował od 1386 do 1434 roku.",
+          "Ten król panował od 1386 roku do 1434 roku.",
+          "Ten król panował od 1386 do 1434 r.",
+          "Ten król panował od roku 1386 do 1434.",
+          "Ten król panował od roku 1386 do roku 1434.",
+          "Król rządził od tysiąc trzysta osiemdziesiątego szóstego do tysiąc czterysta trzydziestego czwartego roku.",
+          "Król rządził od tysiąc trzysta osiemdziesiątego szóstego roku do tysiąc czterysta trzydziestego czwartego roku.",
+          "Król rządził od 1386 do 1434 roku.",
+          "Król rządził od 1386 roku do 1434 roku.",
+          "Król rządził od 1386 do 1434 r.",
+          "Król rządził od roku 1386 do 1434.",
+          "Król rządził od roku 1386 do roku 1434.",
+          "Ten król rządził od tysiąc trzysta osiemdziesiątego szóstego do tysiąc czterysta trzydziestego czwartego roku.",
+          "Ten król rządził od tysiąc trzysta osiemdziesiątego szóstego roku do tysiąc czterysta trzydziestego czwartego roku.",
+          "Ten król rządził od 1386 do 1434 roku.",
+          "Ten król rządził od 1386 roku do 1434 roku.",
+          "Ten król rządził od 1386 do 1434 r.",
+          "Ten król rządził od roku 1386 do 1434.",
+          "Ten król rządził od roku 1386 do roku 1434.",
+          "Od tysiąc trzysta osiemdziesiątego szóstego do tysiąc czterysta trzydziestego czwartego roku panował król.",
+          "Od tysiąc trzysta osiemdziesiątego szóstego do tysiąc czterysta trzydziestego czwartego roku panował ten król.",
+          "Od 1386 do 1434 roku panował król.",
+          "Od 1386 do 1434 roku panował ten król."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.dlugosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "długość",
+        "promptIsTarget": true,
+        "answers": [
+          "length",
+          "the length"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "length",
+        "answers": [
+          "długość",
+          "Długość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.szerokosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "szerokość",
+        "promptIsTarget": true,
+        "answers": [
+          "width",
+          "the width",
+          "breadth"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "width",
+        "answers": [
+          "szerokość",
+          "Szerokość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wysokosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 700,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wysokość",
+        "promptIsTarget": true,
+        "answers": [
+          "height",
+          "height of a thing",
+          "the height"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "height (of a thing)",
+        "answers": [
+          "wysokość",
+          "Wysokość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.glebokosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 2900,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "głębokość",
+        "promptIsTarget": true,
+        "answers": [
+          "depth",
+          "the depth"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "depth",
+        "answers": [
+          "głębokość",
+          "Głębokość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.odleglosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 1400,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odległość, odległości",
+        "promptIsTarget": true,
+        "answers": [
+          "distance",
+          "a distance",
+          "the distance"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "distance",
+        "answers": [
+          "odległość, odległości",
+          "odległość",
+          "Odległość, odległości",
+          "Odległość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.powierzchnia",
+    "type": "word",
+    "level": "B1",
+    "rank": 1100,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "powierzchnia, powierzchnie",
+        "promptIsTarget": true,
+        "answers": [
+          "area; surface",
+          "area",
+          "surface",
+          "area, surface",
+          "surface, area",
+          "floor space"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "area (of a room or a field); surface",
+        "answers": [
+          "powierzchnia, powierzchnie",
+          "powierzchnia",
+          "Powierzchnia, powierzchnie",
+          "Powierzchnia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.kwadratowy",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kwadratowy",
+        "promptIsTarget": true,
+        "answers": [
+          "square"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "square (an adjective)",
+        "answers": [
+          "kwadratowy",
+          "Kwadratowy",
+          "kwadratowa",
+          "kwadratowe",
+          "kwadratowy, kwadratowa, kwadratowe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.waski",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wąski",
+        "promptIsTarget": true,
+        "answers": [
+          "narrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "narrow",
+        "answers": [
+          "wąski",
+          "Wąski",
+          "wąska",
+          "wąskie",
+          "wąski, wąska, wąskie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.siegac",
+    "type": "word",
+    "level": "B1",
+    "rank": 1200,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sięgać, sięgnąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to reach",
+          "to reach, to come up to",
+          "to come up to",
+          "reach",
+          "to reach for",
+          "to extend to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to reach, to come up to (both verbs of the pair)",
+        "answers": [
+          "sięgać, sięgnąć",
+          "sięgać i sięgnąć",
+          "sięgać/sięgnąć",
+          "sięgać / sięgnąć",
+          "sięgać – sięgnąć",
+          "Sięgać, sięgnąć",
+          "Sięgać i sięgnąć",
+          "Sięgać/sięgnąć",
+          "Sięgać / sięgnąć",
+          "Sięgać – sięgnąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.mierzyc",
+    "type": "word",
+    "level": "B1",
+    "rank": 1800,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mierzyć, zmierzyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to measure",
+          "measure",
+          "to try on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to measure (both verbs of the pair)",
+        "answers": [
+          "mierzyć, zmierzyć",
+          "mierzyć i zmierzyć",
+          "mierzyć/zmierzyć",
+          "mierzyć / zmierzyć",
+          "mierzyć – zmierzyć",
+          "Mierzyć, zmierzyć",
+          "Mierzyć i zmierzyć",
+          "Mierzyć/zmierzyć",
+          "Mierzyć / zmierzyć",
+          "Mierzyć – zmierzyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.miara",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "miara, miary",
+        "promptIsTarget": true,
+        "answers": [
+          "measure",
+          "a measure",
+          "unit of measurement",
+          "unit",
+          "a unit of measurement"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "measure, unit of measurement",
+        "answers": [
+          "miara, miary",
+          "miara",
+          "Miara, miary",
+          "Miara"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ilosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 800,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ilość, ilości",
+        "promptIsTarget": true,
+        "answers": [
+          "amount",
+          "quantity",
+          "amount, quantity",
+          "an amount",
+          "a quantity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "amount, quantity",
+        "answers": [
+          "ilość, ilości",
+          "ilość",
+          "Ilość, ilości",
+          "Ilość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.centymetr",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "centymetr, centymetry",
+        "promptIsTarget": true,
+        "answers": [
+          "centimeter",
+          "a centimeter",
+          "centimetre"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "centimeter",
+        "answers": [
+          "centymetr, centymetry",
+          "centymetr",
+          "Centymetr, centymetry",
+          "Centymetr"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.cal",
+    "type": "word",
+    "level": "B1",
+    "rank": 4800,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cal, cale",
+        "promptIsTarget": true,
+        "answers": [
+          "inch",
+          "an inch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "inch",
+        "answers": [
+          "cal, cale",
+          "cal",
+          "Cal, cale",
+          "Cal"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.gram",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gram, gramy",
+        "promptIsTarget": true,
+        "answers": [
+          "gram",
+          "a gram"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "gram",
+        "answers": [
+          "gram, gramy",
+          "gram",
+          "Gram, gramy",
+          "Gram"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.tuzin",
+    "type": "word",
+    "level": "B1",
+    "rank": 5200,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tuzin, tuziny",
+        "promptIsTarget": true,
+        "answers": [
+          "dozen",
+          "a dozen"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "dozen",
+        "answers": [
+          "tuzin, tuziny",
+          "tuzin",
+          "Tuzin, tuziny",
+          "Tuzin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lokiec",
+    "type": "word",
+    "level": "B1",
+    "rank": 2800,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "łokieć, łokcie",
+        "promptIsTarget": true,
+        "answers": [
+          "elbow; ell",
+          "elbow",
+          "ell",
+          "an elbow",
+          "elbow, ell",
+          "an ell"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "elbow; an old measure of length",
+        "answers": [
+          "łokieć, łokcie",
+          "łokieć",
+          "Łokieć, łokcie",
+          "Łokieć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.stopa",
+    "type": "word",
+    "level": "B1",
+    "rank": 1000,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stopa, stopy",
+        "promptIsTarget": true,
+        "answers": [
+          "foot",
+          "a foot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "foot (of the body, and as a measure)",
+        "answers": [
+          "stopa, stopy",
+          "stopa",
+          "Stopa, stopy",
+          "Stopa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.temperatura",
+    "type": "word",
+    "level": "B1",
+    "rank": 950,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "temperatura, temperatury",
+        "promptIsTarget": true,
+        "answers": [
+          "temperature",
+          "a temperature",
+          "the temperature"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "temperature",
+        "answers": [
+          "temperatura, temperatury",
+          "temperatura",
+          "Temperatura, temperatury",
+          "Temperatura"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.ponizej",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "poniżej",
+        "promptIsTarget": true,
+        "answers": [
+          "below",
+          "under",
+          "beneath"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "below",
+        "answers": [
+          "poniżej",
+          "Poniżej"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.orac",
+    "type": "word",
+    "level": "B1",
+    "rank": 4600,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "orać, zaorać",
+        "promptIsTarget": true,
+        "answers": [
+          "to plow",
+          "plow",
+          "to plough"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to plow (both verbs of the pair)",
+        "answers": [
+          "orać, zaorać",
+          "orać i zaorać",
+          "orać/zaorać",
+          "orać / zaorać",
+          "orać – zaorać",
+          "Orać, zaorać",
+          "Orać i zaorać",
+          "Orać/zaorać",
+          "Orać / zaorać",
+          "Orać – zaorać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.antyk",
+    "type": "word",
+    "level": "B1",
+    "rank": 4900,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "antyk, antyki",
+        "promptIsTarget": true,
+        "answers": [
+          "antique",
+          "an antique",
+          "an antique piece"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "antique",
+        "answers": [
+          "antyk, antyki",
+          "antyk",
+          "Antyk, antyki",
+          "Antyk"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.drewniany",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "drewniany",
+        "promptIsTarget": true,
+        "answers": [
+          "wooden",
+          "made of wood"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "wooden",
+        "answers": [
+          "drewniany",
+          "Drewniany",
+          "drewniana",
+          "drewniane",
+          "drewniany, drewniana, drewniane"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.niech-bedzie",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4300,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niech będzie",
+        "promptIsTarget": true,
+        "answers": [
+          "all right then, so be it",
+          "all right then",
+          "so be it",
+          "all right",
+          "OK then",
+          "very well",
+          "very well then"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "all right then, so be it",
+        "answers": [
+          "niech będzie",
+          "Niech będzie",
+          "Niech będzie!",
+          "no dobrze, niech będzie",
+          "No dobrze, niech będzie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.stoi",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4400,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stoi",
+        "promptIsTarget": true,
+        "answers": [
+          "it's a deal",
+          "it’s a deal",
+          "deal",
+          "done",
+          "it's a deal!",
+          "it’s a deal!",
+          "you've got a deal",
+          "you’ve got a deal",
+          "agreed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "it’s a deal (colloquial, one word)",
+        "answers": [
+          "stoi",
+          "Stoi",
+          "Stoi!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ostatnie-slowo",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4200,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ostatnie słowo",
+        "promptIsTarget": true,
+        "answers": [
+          "last word, final offer",
+          "last word",
+          "final offer",
+          "my last word",
+          "my final offer",
+          "final word",
+          "the last word"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "last word, final offer",
+        "answers": [
+          "ostatnie słowo",
+          "Ostatnie słowo",
+          "moje ostatnie słowo",
+          "to moje ostatnie słowo",
+          "To moje ostatnie słowo",
+          "To jest moje ostatnie słowo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dobre-sobie",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 5100,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dobre sobie",
+        "promptIsTarget": true,
+        "answers": [
+          "that's a good one",
+          "that’s a good one",
+          "that's a good one!",
+          "that’s a good one!",
+          "that is a good one",
+          "that's rich",
+          "that’s rich",
+          "you must be joking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "that’s a good one (said of a thing that is hard to believe)",
+        "answers": [
+          "dobre sobie",
+          "Dobre sobie",
+          "Dobre sobie!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.gdzie-tam",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4700,
+    "section": "age-measure-and-money",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gdzie tam",
+        "promptIsTarget": true,
+        "answers": [
+          "not at all, far from it",
+          "not at all",
+          "far from it",
+          "nothing of the kind",
+          "no way",
+          "of course not"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "not at all, far from it (the other person is quite wrong)",
+        "answers": [
+          "gdzie tam",
+          "Gdzie tam",
+          "Gdzie tam!",
+          "a gdzie tam",
+          "A gdzie tam"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.verb-after-a-number-in-the-past",
+    "type": "construction",
+    "level": "B1",
+    "rank": 300,
+    "section": "age-measure-and-money",
+    "requires": [
+      "pl.noun.rok",
+      "pl.verb.mijac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Six years have passed.",
+        "answers": [
+          "Minęło sześć lat.",
+          "Sześć lat minęło.",
+          "Upłynęło sześć lat.",
+          "Już minęło sześć lat.",
+          "Minęło już sześć lat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.age-with-w-wieku-and-letni",
+    "type": "construction",
+    "level": "B1",
+    "rank": 420,
+    "section": "age-measure-and-money",
+    "requires": [
+      "pl.noun.wiek"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "a twenty-year-old student (a woman)",
+        "answers": [
+          "dwudziestoletnia studentka",
+          "Dwudziestoletnia studentka",
+          "studentka w wieku dwudziestu lat",
+          "Studentka w wieku dwudziestu lat",
+          "studentka, która ma dwadzieścia lat"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.difference-with-o",
+    "type": "construction",
+    "level": "B1",
+    "rank": 410,
+    "section": "age-measure-and-money",
+    "requires": [
+      "pl.word.stary",
+      "pl.noun.rok"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "My brother is five years older than me.",
+        "answers": [
+          "Mój brat jest o pięć lat starszy ode mnie.",
+          "Mój brat jest ode mnie o pięć lat starszy.",
+          "Mój brat jest ode mnie starszy o pięć lat.",
+          "Mój brat jest starszy ode mnie o pięć lat.",
+          "Mój brat jest starszy o pięć lat ode mnie.",
+          "Mój brat jest o pięć lat starszy niż ja.",
+          "Mój brat jest starszy niż ja o pięć lat.",
+          "Brat jest o pięć lat starszy ode mnie.",
+          "Brat jest ode mnie o pięć lat starszy.",
+          "Brat jest starszy ode mnie o pięć lat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.measure-with-miec-and-genitive",
+    "type": "construction",
+    "level": "B1",
+    "rank": 400,
+    "section": "age-measure-and-money",
+    "requires": [
+      "pl.noun.szerokosc",
+      "pl.noun.metr"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The window is two meters wide.",
+        "answers": [
+          "Okno ma dwa metry szerokości.",
+          "To okno ma dwa metry szerokości.",
+          "Okno jest szerokie na dwa metry.",
+          "To okno jest szerokie na dwa metry.",
+          "Szerokość okna to dwa metry.",
+          "Okno ma szerokość dwóch metrów."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.distance-and-degrees",
+    "type": "construction",
+    "level": "B1",
+    "rank": 430,
+    "section": "age-measure-and-money",
+    "requires": [
+      "pl.noun.stopien",
+      "pl.word.ponizej"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "It is six degrees below zero.",
+        "answers": [
+          "Jest sześć stopni poniżej zera.",
+          "Jest minus sześć stopni.",
+          "Mamy sześć stopni poniżej zera.",
+          "Mamy minus sześć stopni.",
+          "Jest sześć stopni mrozu.",
+          "Jest minus sześć."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.prices-with-po-and-za",
+    "type": "construction",
+    "level": "B1",
+    "rank": 440,
+    "section": "age-measure-and-money",
+    "requires": [
+      "pl.noun.zloty",
+      "pl.noun.kilo"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The pears cost six zlotys a kilo.",
+        "answers": [
+          "Gruszki są po sześć złotych za kilo.",
+          "Gruszki kosztują sześć złotych za kilo.",
+          "Gruszki są po sześć złotych kilo.",
+          "Te gruszki są po sześć złotych za kilo.",
+          "Te gruszki kosztują sześć złotych za kilo.",
+          "Gruszki są po sześć złotych za kilogram.",
+          "Gruszki kosztują sześć złotych za kilogram.",
+          "Kilo gruszek kosztuje sześć złotych.",
+          "Kilogram gruszek kosztuje sześć złotych.",
+          "Gruszki kosztują po sześć złotych za kilo."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.czesc",
+    "type": "word",
+    "level": "B1",
+    "rank": 300,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "część, części",
+        "promptIsTarget": true,
+        "answers": [
+          "part",
+          "a part",
+          "piece",
+          "parts",
+          "portion"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "part (of a whole)",
+        "answers": [
+          "część, części",
+          "część",
+          "Część, części",
+          "Część"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.calosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "całość",
+        "promptIsTarget": true,
+        "answers": [
+          "the whole",
+          "whole",
+          "a whole",
+          "the whole thing",
+          "entirety",
+          "the entirety"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the whole, the whole thing (a noun)",
+        "answers": [
+          "całość",
+          "Całość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.polowa",
+    "type": "word",
+    "level": "B1",
+    "rank": 700,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "połowa, połowy",
+        "promptIsTarget": true,
+        "answers": [
+          "half",
+          "a half",
+          "one half",
+          "the half",
+          "halves"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a half (a noun with a plural)",
+        "answers": [
+          "połowa, połowy",
+          "połowa",
+          "Połowa, połowy",
+          "Połowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.cwierc",
+    "type": "word",
+    "level": "B1",
+    "rank": 3800,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ćwierć, ćwierci",
+        "promptIsTarget": true,
+        "answers": [
+          "a quarter",
+          "quarter",
+          "one quarter",
+          "a fourth",
+          "quarters"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a quarter (as in a quarter of a century)",
+        "answers": [
+          "ćwierć, ćwierci",
+          "ćwierć",
+          "Ćwierć, ćwierci",
+          "Ćwierć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.poltora",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "półtora, półtorej",
+        "promptIsTarget": true,
+        "answers": [
+          "one and a half",
+          "one and a half, a … and a half",
+          "a … and a half",
+          "1.5",
+          "1 1/2",
+          "one and a half (masculine and neuter, then feminine)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "one and a half (the form for rok, and then the form for godzina)",
+        "answers": [
+          "półtora, półtorej",
+          "półtora i półtorej",
+          "półtora/półtorej",
+          "półtora / półtorej",
+          "Półtora, półtorej",
+          "Półtora i półtorej",
+          "Półtora/półtorej",
+          "Półtora / półtorej"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.procent",
+    "type": "word",
+    "level": "B1",
+    "rank": 800,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "procent",
+        "promptIsTarget": true,
+        "answers": [
+          "percent",
+          "a percent",
+          "per cent",
+          "percentage"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "percent",
+        "answers": [
+          "procent",
+          "Procent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.dzielic",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dzielić, podzielić",
+        "promptIsTarget": true,
+        "answers": [
+          "to divide",
+          "to divide, to share",
+          "divide",
+          "to share",
+          "to split",
+          "to divide up",
+          "to split up"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to divide (a thing into parts)",
+        "answers": [
+          "dzielić, podzielić",
+          "dzielić i podzielić",
+          "dzielić/podzielić",
+          "dzielić / podzielić",
+          "dzielić – podzielić",
+          "Dzielić, podzielić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.po-rowno",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 5000,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "po równo",
+        "promptIsTarget": true,
+        "answers": [
+          "equally",
+          "in equal parts",
+          "evenly",
+          "in equal shares"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "equally, in equal parts",
+        "answers": [
+          "po równo",
+          "Po równo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ludnosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 1600,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ludność",
+        "promptIsTarget": true,
+        "answers": [
+          "population",
+          "the population",
+          "the people",
+          "inhabitants"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the population (of a country or a town)",
+        "answers": [
+          "ludność",
+          "Ludność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.mniejszosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 2900,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mniejszość, mniejszości",
+        "promptIsTarget": true,
+        "answers": [
+          "minority",
+          "a minority",
+          "the minority",
+          "minorities"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a minority",
+        "answers": [
+          "mniejszość, mniejszości",
+          "mniejszość",
+          "Mniejszość, mniejszości",
+          "Mniejszość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.spis",
+    "type": "word",
+    "level": "B1",
+    "rank": 3400,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "spis, spisy",
+        "promptIsTarget": true,
+        "answers": [
+          "list",
+          "a list",
+          "census",
+          "a census",
+          "list, census",
+          "a census, a list",
+          "inventory"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a census, a list",
+        "answers": [
+          "spis, spisy",
+          "spis",
+          "Spis, spisy",
+          "Spis"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.statystyka",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "statystyka, statystyki",
+        "promptIsTarget": true,
+        "answers": [
+          "statistics",
+          "a statistic",
+          "statistic",
+          "the statistics"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "statistics (feminine, singular and plural)",
+        "answers": [
+          "statystyka, statystyki",
+          "statystyka",
+          "Statystyka, statystyki",
+          "Statystyka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ankieta",
+    "type": "word",
+    "level": "B1",
+    "rank": 2800,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ankieta, ankiety",
+        "promptIsTarget": true,
+        "answers": [
+          "survey",
+          "a survey",
+          "questionnaire",
+          "a questionnaire",
+          "poll",
+          "a survey, a questionnaire",
+          "a poll"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a survey, a questionnaire",
+        "answers": [
+          "ankieta, ankiety",
+          "ankieta",
+          "Ankieta, ankiety",
+          "Ankieta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.dane",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dane",
+        "promptIsTarget": true,
+        "answers": [
+          "data",
+          "the data",
+          "figures",
+          "facts and figures"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "data (a plural noun)",
+        "answers": [
+          "dane",
+          "Dane"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wykres",
+    "type": "word",
+    "level": "B1",
+    "rank": 3000,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wykres, wykresy",
+        "promptIsTarget": true,
+        "answers": [
+          "chart",
+          "a chart",
+          "graph",
+          "a graph",
+          "diagram",
+          "a chart, a graph"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a chart, a graph",
+        "answers": [
+          "wykres, wykresy",
+          "wykres",
+          "Wykres, wykresy",
+          "Wykres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.rosnac",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rosnąć, wzrosnąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to grow",
+          "to rise",
+          "to increase",
+          "to grow, to rise",
+          "to go up",
+          "grow",
+          "rise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to grow, to rise (of numbers)",
+        "answers": [
+          "rosnąć, wzrosnąć",
+          "rosnąć i wzrosnąć",
+          "rosnąć/wzrosnąć",
+          "rosnąć / wzrosnąć",
+          "rosnąć – wzrosnąć",
+          "Rosnąć, wzrosnąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.spadac",
+    "type": "word",
+    "level": "B1",
+    "rank": 1200,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "spadać, spaść",
+        "promptIsTarget": true,
+        "answers": [
+          "to fall",
+          "to drop",
+          "to go down",
+          "to fall, to drop",
+          "to decrease",
+          "fall",
+          "to fall down"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to fall, to drop",
+        "answers": [
+          "spadać, spaść",
+          "spadać i spaść",
+          "spadać/spaść",
+          "spadać / spaść",
+          "spadać – spaść",
+          "Spadać, spaść"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.porownywac",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "porównywać, porównać",
+        "promptIsTarget": true,
+        "answers": [
+          "to compare",
+          "compare"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to compare",
+        "answers": [
+          "porównywać, porównać",
+          "porównywać i porównać",
+          "porównywać/porównać",
+          "porównywać / porównać",
+          "porównywać – porównać",
+          "Porównywać, porównać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.gospodarstwo-domowe",
+    "type": "word",
+    "level": "B1",
+    "rank": 3600,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gospodarstwo domowe, gospodarstwa domowe",
+        "promptIsTarget": true,
+        "answers": [
+          "household",
+          "a household",
+          "households"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a household",
+        "answers": [
+          "gospodarstwo domowe, gospodarstwa domowe",
+          "gospodarstwo domowe",
+          "Gospodarstwo domowe, gospodarstwa domowe",
+          "Gospodarstwo domowe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.czworo",
+    "type": "word",
+    "level": "B1",
+    "rank": 3500,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "czworo",
+        "promptIsTarget": true,
+        "answers": [
+          "four, of children and of men and women together",
+          "four",
+          "four (of children)",
+          "four, of children",
+          "four, of a mixed group",
+          "four children"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "four, of children and of men and women together",
+        "answers": [
+          "czworo",
+          "Czworo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nozyczki",
+    "type": "word",
+    "level": "B1",
+    "rank": 6000,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nożyczki",
+        "promptIsTarget": true,
+        "answers": [
+          "scissors",
+          "a pair of scissors",
+          "the scissors"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "scissors (a plural noun)",
+        "answers": [
+          "nożyczki",
+          "Nożyczki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.skrzypce",
+    "type": "word",
+    "level": "B1",
+    "rank": 4800,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "skrzypce",
+        "promptIsTarget": true,
+        "answers": [
+          "violin",
+          "a violin",
+          "the violin",
+          "fiddle",
+          "a fiddle",
+          "violins"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "violin (a plural noun)",
+        "answers": [
+          "skrzypce",
+          "Skrzypce"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.smieci",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "śmieci",
+        "promptIsTarget": true,
+        "answers": [
+          "trash",
+          "garbage",
+          "rubbish",
+          "litter",
+          "the trash",
+          "waste",
+          "the garbage"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "trash, garbage (a plural noun)",
+        "answers": [
+          "śmieci",
+          "śmieć, śmieci",
+          "Śmieci",
+          "Śmieć, śmieci"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.koniec-koncow",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 5200,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "koniec końców",
+        "promptIsTarget": true,
+        "answers": [
+          "in the end",
+          "when all is said and done",
+          "after all",
+          "in the final analysis",
+          "finally",
+          "at the end of the day"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in the end, when all is said and done",
+        "answers": [
+          "koniec końców",
+          "Koniec końców"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.generalnie",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2500,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "generalnie",
+        "promptIsTarget": true,
+        "answers": [
+          "on the whole",
+          "generally",
+          "in general",
+          "basically"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "on the whole (one word, colloquial)",
+        "answers": [
+          "generalnie",
+          "Generalnie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ogolnie-rzecz-biorac",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4500,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ogólnie rzecz biorąc",
+        "promptIsTarget": true,
+        "answers": [
+          "generally speaking",
+          "on the whole",
+          "in general",
+          "all things considered"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "generally speaking (three words)",
+        "answers": [
+          "ogólnie rzecz biorąc",
+          "ogólnie biorąc",
+          "ogólnie mówiąc",
+          "Ogólnie rzecz biorąc",
+          "Ogólnie biorąc",
+          "Ogólnie mówiąc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.tak-naprawde",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 900,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tak naprawdę",
+        "promptIsTarget": true,
+        "answers": [
+          "really",
+          "in fact",
+          "actually",
+          "in reality",
+          "the truth is"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "really, in fact (two words)",
+        "answers": [
+          "tak naprawdę",
+          "Tak naprawdę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-gruncie-rzeczy",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3300,
+    "section": "fractions-and-collective-numbers",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w gruncie rzeczy",
+        "promptIsTarget": true,
+        "answers": [
+          "at bottom",
+          "basically",
+          "in essence",
+          "at heart",
+          "essentially",
+          "in fact",
+          "deep down"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "at bottom, at heart",
+        "answers": [
+          "w gruncie rzeczy",
+          "W gruncie rzeczy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.half-and-one-and-a-half",
+    "type": "construction",
+    "level": "B1",
+    "rank": 620,
+    "section": "fractions-and-collective-numbers",
+    "requires": [
+      "pl.word.poltora",
+      "pl.word.pol"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The first movie lasted an hour and a half, and the second lasted half an hour.",
+        "answers": [
+          "Pierwszy film trwał półtorej godziny, a drugi pół godziny.",
+          "Pierwszy film trwał półtorej godziny, a drugi trwał pół godziny.",
+          "Pierwszy film trwał półtorej godziny, a drugi film pół godziny.",
+          "Pierwszy film trwał półtorej godziny, a drugi film trwał pół godziny."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.fractions-with-genitive",
+    "type": "construction",
+    "level": "B1",
+    "rank": 621,
+    "section": "fractions-and-collective-numbers",
+    "requires": [
+      "pl.noun.czesc",
+      "pl.noun.ludnosc"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Two thirds of the population live in cities.",
+        "answers": [
+          "Dwie trzecie ludności mieszka w miastach.",
+          "W miastach mieszka dwie trzecie ludności.",
+          "Dwie trzecie ludności żyje w miastach.",
+          "Dwie trzecie ludności mieszkają w miastach.",
+          "Dwie trzecie mieszkańców mieszka w miastach.",
+          "Dwie trzecie mieszkańców żyje w miastach."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.verb-after-a-fraction",
+    "type": "construction",
+    "level": "B1",
+    "rank": 622,
+    "section": "fractions-and-collective-numbers",
+    "requires": [
+      "pl.noun.procent",
+      "pl.noun.ankieta"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Sixty percent of the women answered.",
+        "answers": [
+          "Sześćdziesiąt procent kobiet odpowiedziało.",
+          "Odpowiedziało sześćdziesiąt procent kobiet.",
+          "60 procent kobiet odpowiedziało.",
+          "60% kobiet odpowiedziało.",
+          "Odpowiedziało 60 procent kobiet.",
+          "Odpowiedziało 60% kobiet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.collective-numbers-in-the-cases",
+    "type": "construction",
+    "level": "B1",
+    "rank": 623,
+    "section": "fractions-and-collective-numbers",
+    "requires": [
+      "pl.word.czworo",
+      "pl.word.troje"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Four children slept here. She is the mother of three children.",
+        "answers": [
+          "Tutaj spało czworo dzieci. Ona jest matką trojga dzieci.",
+          "Tutaj spało czworo dzieci. Jest matką trojga dzieci.",
+          "Tu spało czworo dzieci. Ona jest matką trojga dzieci.",
+          "Tu spało czworo dzieci. Jest matką trojga dzieci.",
+          "Czworo dzieci spało tutaj. Ona jest matką trojga dzieci.",
+          "Czworo dzieci spało tutaj. Jest matką trojga dzieci.",
+          "Czworo dzieci spało tu. Ona jest matką trojga dzieci.",
+          "Czworo dzieci spało tu. Jest matką trojga dzieci."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.collective-with-plural-only-nouns",
+    "type": "construction",
+    "level": "B1",
+    "rank": 624,
+    "section": "fractions-and-collective-numbers",
+    "requires": [
+      "pl.noun.drzwi",
+      "pl.noun.nozyczki"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "This room has two doors.",
+        "answers": [
+          "Ten pokój ma dwoje drzwi.",
+          "W tym pokoju jest dwoje drzwi.",
+          "W tym pokoju są dwie pary drzwi.",
+          "Ten pokój ma dwie pary drzwi."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.dwaj-dwie-dwoje-and-both",
+    "type": "construction",
+    "level": "B1",
+    "rank": 625,
+    "section": "fractions-and-collective-numbers",
+    "requires": [
+      "pl.word.oboje",
+      "pl.word.obie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Both sisters work, and both parents work.",
+        "answers": [
+          "Obie siostry pracują i oboje rodzice pracują.",
+          "Obie siostry pracują, a oboje rodzice też pracują.",
+          "Obie siostry pracują i oboje rodzice też pracują.",
+          "Obie siostry pracują, i oboje rodzice pracują.",
+          "Pracują obie siostry i oboje rodzice.",
+          "Pracują obie siostry i pracują oboje rodzice."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.mlodosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "młodość",
+        "promptIsTarget": true,
+        "answers": [
+          "youth",
+          "the time when one is young",
+          "young years",
+          "one’s youth"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "youth (the time of life)",
+        "answers": [
+          "młodość",
+          "Młodość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.mlodziez",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "młodzież",
+        "promptIsTarget": true,
+        "answers": [
+          "young people",
+          "the young",
+          "youth",
+          "the youth",
+          "teenagers"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "young people (one word)",
+        "answers": [
+          "młodzież",
+          "Młodzież",
+          "młodzi ludzie",
+          "młodzi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nastolatek",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nastolatek, nastolatki",
+        "promptIsTarget": true,
+        "answers": [
+          "teenager",
+          "a teenager",
+          "teenage boy",
+          "teenagers",
+          "a teenage boy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "teenager",
+        "answers": [
+          "nastolatek, nastolatki",
+          "nastolatek i nastolatki",
+          "nastolatek/nastolatki",
+          "nastolatek / nastolatki",
+          "nastolatek – nastolatki",
+          "Nastolatek, nastolatki",
+          "nastolatek",
+          "Nastolatek",
+          "nastolatek, nastolatkowie",
+          "nastolatka",
+          "nastolatka, nastolatki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rowiesnik",
+    "type": "word",
+    "level": "B1",
+    "rank": 3400,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rówieśnik, rówieśnicy",
+        "promptIsTarget": true,
+        "answers": [
+          "person of one’s own age",
+          "a person of one’s own age",
+          "peer",
+          "a peer",
+          "person of the same age",
+          "contemporary",
+          "someone of the same age"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a person of one’s own age, a peer",
+        "answers": [
+          "rówieśnik, rówieśnicy",
+          "rówieśnik i rówieśnicy",
+          "rówieśnik/rówieśnicy",
+          "rówieśnik / rówieśnicy",
+          "rówieśnik – rówieśnicy",
+          "Rówieśnik, rówieśnicy",
+          "rówieśnik",
+          "Rówieśnik",
+          "rówieśnica",
+          "rówieśnica, rówieśnice",
+          "rówieśniczka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.dorastac",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dorastać, dorosnąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to grow up",
+          "grow up",
+          "to become an adult"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to grow up (both verbs of the pair)",
+        "answers": [
+          "dorastać, dorosnąć",
+          "dorastać i dorosnąć",
+          "dorastać/dorosnąć",
+          "dorastać / dorosnąć",
+          "dorastać – dorosnąć",
+          "Dorastać, dorosnąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wychowywac",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wychowywać, wychować",
+        "promptIsTarget": true,
+        "answers": [
+          "to bring up",
+          "to raise",
+          "to bring up, to raise",
+          "bring up",
+          "raise",
+          "to raise a child",
+          "to rear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to bring up, to raise a child (both verbs of the pair)",
+        "answers": [
+          "wychowywać, wychować",
+          "wychowywać i wychować",
+          "wychowywać/wychować",
+          "wychowywać / wychować",
+          "wychowywać – wychować",
+          "Wychowywać, wychować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.pelnoletni",
+    "type": "word",
+    "level": "B1",
+    "rank": 4200,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pełnoletni",
+        "promptIsTarget": true,
+        "answers": [
+          "of age",
+          "legally an adult",
+          "adult",
+          "an adult",
+          "of legal age"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "of age, legally an adult (not dorosły)",
+        "answers": [
+          "pełnoletni",
+          "Pełnoletni",
+          "pełnoletni, pełnoletnia, pełnoletnie",
+          "pełnoletni, pełnoletnia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.emeryt",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "emeryt, emeryci",
+        "promptIsTarget": true,
+        "answers": [
+          "pensioner",
+          "a pensioner",
+          "retired person",
+          "retiree",
+          "pensioner, retired person",
+          "a retired person",
+          "a retiree",
+          "senior citizen"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "pensioner, retired person",
+        "answers": [
+          "emeryt, emeryci",
+          "emeryt i emeryci",
+          "emeryt/emeryci",
+          "emeryt / emeryci",
+          "emeryt – emeryci",
+          "Emeryt, emeryci",
+          "emeryt",
+          "Emeryt",
+          "emerytka",
+          "emerytka, emerytki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.starosc",
+    "type": "word",
+    "level": "B1",
+    "rank": 2200,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "starość",
+        "promptIsTarget": true,
+        "answers": [
+          "old age",
+          "age"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "old age",
+        "answers": [
+          "starość",
+          "Starość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.przeprowadzka",
+    "type": "word",
+    "level": "B1",
+    "rank": 3600,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przeprowadzka, przeprowadzki",
+        "promptIsTarget": true,
+        "answers": [
+          "move",
+          "a move",
+          "move, change of home",
+          "change of home",
+          "moving",
+          "moving house",
+          "a change of home",
+          "moves"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a move, a change of home",
+        "answers": [
+          "przeprowadzka, przeprowadzki",
+          "przeprowadzka i przeprowadzki",
+          "przeprowadzka/przeprowadzki",
+          "przeprowadzka / przeprowadzki",
+          "przeprowadzka – przeprowadzki",
+          "Przeprowadzka, przeprowadzki",
+          "przeprowadzka",
+          "Przeprowadzka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lokator",
+    "type": "word",
+    "level": "B1",
+    "rank": 3500,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lokator, lokatorzy",
+        "promptIsTarget": true,
+        "answers": [
+          "tenant",
+          "a tenant",
+          "resident",
+          "tenant, resident",
+          "tenants",
+          "a resident",
+          "occupant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tenant, resident of a building",
+        "answers": [
+          "lokator, lokatorzy",
+          "lokator i lokatorzy",
+          "lokator/lokatorzy",
+          "lokator / lokatorzy",
+          "lokator – lokatorzy",
+          "Lokator, lokatorzy",
+          "lokator",
+          "Lokator",
+          "lokatorka",
+          "lokatorka, lokatorki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zyciorys",
+    "type": "word",
+    "level": "B1",
+    "rank": 3300,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "życiorys, życiorysy",
+        "promptIsTarget": true,
+        "answers": [
+          "résumé",
+          "resume",
+          "a résumé",
+          "CV",
+          "life story",
+          "life",
+          "biography",
+          "life story, résumé",
+          "curriculum vitae"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "résumé, a life told in brief",
+        "answers": [
+          "życiorys, życiorysy",
+          "życiorys i życiorysy",
+          "życiorys/życiorysy",
+          "życiorys / życiorysy",
+          "życiorys – życiorysy",
+          "Życiorys, życiorysy",
+          "życiorys",
+          "Życiorys",
+          "CV",
+          "cv",
+          "curriculum vitae"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wyksztalcenie",
+    "type": "word",
+    "level": "B1",
+    "rank": 1800,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wykształcenie",
+        "promptIsTarget": true,
+        "answers": [
+          "education",
+          "an education",
+          "schooling",
+          "qualifications"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "education (the schooling that a person has had; not edukacja)",
+        "answers": [
+          "wykształcenie",
+          "Wykształcenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.kolejny",
+    "type": "word",
+    "level": "B1",
+    "rank": 400,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kolejny",
+        "promptIsTarget": true,
+        "answers": [
+          "one more",
+          "another",
+          "next",
+          "one more, another",
+          "the next in a row",
+          "successive",
+          "yet another",
+          "subsequent"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "one more, another, the next in a row",
+        "answers": [
+          "kolejny",
+          "Kolejny",
+          "kolejny, kolejna, kolejne",
+          "kolejny, kolejna",
+          "następny",
+          "jeszcze jeden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.nastepny",
+    "type": "word",
+    "level": "B1",
+    "rank": 500,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "następny",
+        "promptIsTarget": true,
+        "answers": [
+          "next",
+          "the next",
+          "following",
+          "the following",
+          "next, following"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "next, following",
+        "answers": [
+          "następny",
+          "Następny",
+          "następny, następna, następne",
+          "następny, następna",
+          "kolejny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dawny",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dawny",
+        "promptIsTarget": true,
+        "answers": [
+          "former",
+          "of long ago",
+          "former, of long ago",
+          "old",
+          "past",
+          "ancient",
+          "one-time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "former, of long ago",
+        "answers": [
+          "dawny",
+          "Dawny",
+          "dawny, dawna, dawne",
+          "dawny, dawna",
+          "były"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kadencja",
+    "type": "word",
+    "level": "B1",
+    "rank": 2900,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kadencja, kadencje",
+        "promptIsTarget": true,
+        "answers": [
+          "term of office",
+          "a term of office",
+          "term",
+          "a term",
+          "terms of office"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "term of office",
+        "answers": [
+          "kadencja, kadencje",
+          "kadencja i kadencje",
+          "kadencja/kadencje",
+          "kadencja / kadencje",
+          "kadencja – kadencje",
+          "Kadencja, kadencje",
+          "kadencja",
+          "Kadencja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.obrady",
+    "type": "word",
+    "level": "B1",
+    "rank": 2800,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "obrady",
+        "promptIsTarget": true,
+        "answers": [
+          "proceedings",
+          "sitting",
+          "proceedings, sitting",
+          "deliberations",
+          "debate",
+          "debates",
+          "session",
+          "a sitting",
+          "meeting"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "proceedings, a sitting (plural only)",
+        "answers": [
+          "obrady",
+          "Obrady"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.sprzeciw",
+    "type": "word",
+    "level": "B1",
+    "rank": 2500,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sprzeciw",
+        "promptIsTarget": true,
+        "answers": [
+          "objection",
+          "an objection",
+          "opposition",
+          "protest"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "objection",
+        "answers": [
+          "sprzeciw",
+          "Sprzeciw",
+          "sprzeciw, sprzeciwy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.sprzeciwiac-sie",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sprzeciwiać się, sprzeciwić się",
+        "promptIsTarget": true,
+        "answers": [
+          "to object",
+          "to oppose",
+          "to object, to oppose",
+          "object",
+          "oppose",
+          "to object to",
+          "to be against",
+          "to resist"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to object, to oppose (both verbs of the pair)",
+        "answers": [
+          "sprzeciwiać się, sprzeciwić się",
+          "sprzeciwiać się i sprzeciwić się",
+          "sprzeciwiać się/sprzeciwić się",
+          "sprzeciwiać się / sprzeciwić się",
+          "sprzeciwiać się – sprzeciwić się",
+          "Sprzeciwiać się, sprzeciwić się",
+          "sprzeciwiać/sprzeciwić się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zrywac",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zrywać, zerwać",
+        "promptIsTarget": true,
+        "answers": [
+          "to break off",
+          "break off",
+          "to pick",
+          "to break up",
+          "to tear off",
+          "to sever",
+          "to break",
+          "to terminate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. Write both verbs of the pair, the imperfective first.",
+        "prompt": "to break off (talks, an agreement) (both verbs of the pair)",
+        "answers": [
+          "zrywać, zerwać",
+          "zrywać i zerwać",
+          "zrywać/zerwać",
+          "zrywać / zerwać",
+          "zrywać – zerwać",
+          "Zrywać, zerwać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.upadek",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "upadek, upadki",
+        "promptIsTarget": true,
+        "answers": [
+          "fall",
+          "a fall",
+          "the fall",
+          "downfall",
+          "collapse",
+          "decline"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a fall, downfall",
+        "answers": [
+          "upadek, upadki",
+          "upadek i upadki",
+          "upadek/upadki",
+          "upadek / upadki",
+          "upadek – upadki",
+          "Upadek, upadki",
+          "upadek",
+          "Upadek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lapowka",
+    "type": "word",
+    "level": "B1",
+    "rank": 3800,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "łapówka, łapówki",
+        "promptIsTarget": true,
+        "answers": [
+          "bribe",
+          "a bribe",
+          "bribes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bribe",
+        "answers": [
+          "łapówka, łapówki",
+          "łapówka i łapówki",
+          "łapówka/łapówki",
+          "łapówka / łapówki",
+          "łapówka – łapówki",
+          "Łapówka, łapówki",
+          "łapówka",
+          "Łapówka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.szmat-czasu",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 5200,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "szmat czasu",
+        "promptIsTarget": true,
+        "answers": [
+          "a long time",
+          "a long time, ages",
+          "ages",
+          "a long stretch of time",
+          "a very long time",
+          "quite a while"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "a long stretch of time (two words, colloquial)",
+        "answers": [
+          "szmat czasu",
+          "Szmat czasu",
+          "to szmat czasu",
+          "To szmat czasu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.przy-okazji",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2300,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przy okazji",
+        "promptIsTarget": true,
+        "answers": [
+          "while I'm at it",
+          "while I’m at it",
+          "while you're at it",
+          "while you’re at it",
+          "while we are at it",
+          "while we're at it",
+          "while we’re at it",
+          "at the same time",
+          "by the way",
+          "incidentally",
+          "on the occasion",
+          "when the opportunity arises"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "while I’m at it, at the same time (two words)",
+        "answers": [
+          "przy okazji",
+          "Przy okazji"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.skoro-o-tym-mowa",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4100,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "skoro o tym mowa",
+        "promptIsTarget": true,
+        "answers": [
+          "since we're on the subject",
+          "since we’re on the subject",
+          "since we are on the subject",
+          "while we're on the subject",
+          "while we’re on the subject",
+          "while we are on the subject",
+          "speaking of which",
+          "since we are talking about it",
+          "since we're talking about it",
+          "since we’re talking about it"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "since we’re on the subject (begin with skoro)",
+        "answers": [
+          "skoro o tym mowa",
+          "Skoro o tym mowa",
+          "skoro już o tym mowa",
+          "Skoro już o tym mowa",
+          "skoro o tym mówimy",
+          "Skoro o tym mówimy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nawiasem-mowiac",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3900,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nawiasem mówiąc",
+        "promptIsTarget": true,
+        "answers": [
+          "by the way",
+          "in passing",
+          "by the way, in passing",
+          "incidentally",
+          "parenthetically"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "by the way, in passing (with mówiąc)",
+        "answers": [
+          "nawiasem mówiąc",
+          "Nawiasem mówiąc",
+          "tak nawiasem mówiąc",
+          "Tak nawiasem mówiąc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wracajac-do-tematu",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 4000,
+    "section": "rok-and-lata-raz-and-razy",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wracając do tematu",
+        "promptIsTarget": true,
+        "answers": [
+          "to come back to the point",
+          "coming back to the point",
+          "to get back to the point",
+          "getting back to the subject",
+          "returning to the subject",
+          "back to the subject",
+          "to return to the subject",
+          "to get back to the subject",
+          "coming back to the subject",
+          "going back to the topic"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to come back to the point (three words)",
+        "answers": [
+          "wracając do tematu",
+          "Wracając do tematu",
+          "ale wracając do tematu",
+          "Ale wracając do tematu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.rok-and-lata",
+    "type": "construction",
+    "level": "B1",
+    "rank": 425,
+    "section": "rok-and-lata-raz-and-razy",
+    "requires": [
+      "pl.noun.rok"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Two years are longer than a year and a half.",
+        "answers": [
+          "Dwa lata to więcej niż półtora roku.",
+          "Dwa lata są dłuższe niż półtora roku.",
+          "Dwa lata trwają dłużej niż półtora roku.",
+          "Dwa lata to dłużej niż półtora roku."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.set-phrases-with-rok",
+    "type": "construction",
+    "level": "B1",
+    "rank": 427,
+    "section": "rok-and-lata-raz-and-razy",
+    "requires": [
+      "pl.noun.rok"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Every year we go to the mountains.",
+        "answers": [
+          "Co roku jeździmy w góry.",
+          "Jeździmy w góry co roku.",
+          "Co rok jeździmy w góry.",
+          "Każdego roku jeździmy w góry.",
+          "My co roku jeździmy w góry.",
+          "Jeździmy co roku w góry."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.counting-with-razy",
+    "type": "construction",
+    "level": "B1",
+    "rank": 429,
+    "section": "rok-and-lata-raz-and-razy",
+    "requires": [
+      "pl.noun.raz"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I call my mother twice a week.",
+        "answers": [
+          "Dzwonię do mamy dwa razy w tygodniu.",
+          "Dwa razy w tygodniu dzwonię do mamy.",
+          "Dzwonię dwa razy w tygodniu do mamy.",
+          "Dzwonię do matki dwa razy w tygodniu.",
+          "Dzwonię do mojej mamy dwa razy w tygodniu.",
+          "Dzwonię do swojej mamy dwa razy w tygodniu.",
+          "Dzwonię do mamy dwa razy na tydzień.",
+          "Ja dzwonię do mamy dwa razy w tygodniu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.razy-in-a-comparison",
+    "type": "construction",
+    "level": "B1",
+    "rank": 431,
+    "section": "rok-and-lata-raz-and-razy",
+    "requires": [
+      "pl.noun.raz",
+      "pl.rule.niz-and-od"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "This house is twice as old as ours.",
+        "answers": [
+          "Ten dom jest dwa razy starszy niż nasz.",
+          "Ten dom jest dwa razy starszy od naszego.",
+          "Ten dom jest dwukrotnie starszy niż nasz.",
+          "Ten dom jest dwukrotnie starszy od naszego."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.set-phrases-with-raz",
+    "type": "construction",
+    "level": "B1",
+    "rank": 433,
+    "section": "rok-and-lata-raz-and-razy",
+    "requires": [
+      "pl.noun.raz"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Next time I will pay.",
+        "answers": [
+          "Następnym razem ja zapłacę.",
+          "Następnym razem zapłacę ja.",
+          "Następnym razem zapłacę.",
+          "Następnym razem ja płacę.",
+          "Następnym razem płacę ja.",
+          "Ja zapłacę następnym razem.",
+          "Zapłacę następnym razem."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.other-nouns-of-time",
+    "type": "construction",
+    "level": "B1",
+    "rank": 435,
+    "section": "rok-and-lata-raz-and-razy",
+    "requires": [
+      "pl.noun.miesiac",
+      "pl.noun.tydzien"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The course lasted five months and two weeks.",
+        "answers": [
+          "Kurs trwał pięć miesięcy i dwa tygodnie.",
+          "Ten kurs trwał pięć miesięcy i dwa tygodnie."
+        ]
+      }
+    }
   }
 ]

@@ -1,0 +1,1184 @@
+{
+  "id": "unit-b1-7-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: numbers in full",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Sześć zdań to jedna historia. Napisz liczbę z nawiasu słowami, a po niej słowo, które stoi obok. Zmień je tak, żeby pasowały do zdania. Możesz napisać tylko te słowa albo całe zdanie.",
+                "english": "Fill in the gap. The six sentences tell one story. Write the number in parentheses in words, and after it the word that stands beside it. Change them so that they fit the sentence. You can write only those words or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ewa i Adam oszczędzają na dom od ___. (7, rok)",
+                  "answers": [
+                    "siedmiu lat",
+                    "Ewa i Adam oszczędzają na dom od siedmiu lat.",
+                    "Siedmiu lat"
+                  ],
+                  "items": [
+                    "pl.rule.number-and-noun-in-one-case",
+                    "pl.rule.five-and-above-in-u-and-oma",
+                    "pl.rule.rok-and-lata"
+                  ]
+                },
+                {
+                  "prompt": "Mają pieniądze na ___. (3, konto)",
+                  "answers": [
+                    "trzech kontach",
+                    "Mają pieniądze na trzech kontach.",
+                    "Trzech kontach"
+                  ],
+                  "items": [
+                    "pl.rule.two-three-four-in-the-cases",
+                    "pl.noun.konto"
+                  ]
+                },
+                {
+                  "prompt": "Szukają domu do ___. (400 000, złoty)",
+                  "answers": [
+                    "czterystu tysięcy złotych",
+                    "Szukają domu do czterystu tysięcy złotych.",
+                    "Czterystu tysięcy złotych"
+                  ],
+                  "items": [
+                    "pl.rule.long-numbers-in-the-cases",
+                    "pl.rule.tysiac-and-milion-as-nouns"
+                  ]
+                },
+                {
+                  "prompt": "Ewa rozmawiała o kredycie z ___ z pracy. (5, koleżanka)",
+                  "answers": [
+                    "pięcioma koleżankami",
+                    "Ewa rozmawiała o kredycie z pięcioma koleżankami z pracy.",
+                    "Pięcioma koleżankami",
+                    "pięciu koleżankami",
+                    "Ewa rozmawiała o kredycie z pięciu koleżankami z pracy.",
+                    "Pięciu koleżankami"
+                  ],
+                  "items": [
+                    "pl.rule.five-and-above-in-u-and-oma",
+                    "pl.rule.number-and-noun-in-one-case",
+                    "pl.noun.kredyt"
+                  ]
+                },
+                {
+                  "prompt": "Nowy dom bardzo się podoba ich ___. (2, córka)",
+                  "answers": [
+                    "dwóm córkom",
+                    "Nowy dom bardzo się podoba ich dwóm córkom.",
+                    "Dwóm córkom",
+                    "dwu córkom",
+                    "Nowy dom bardzo się podoba ich dwu córkom.",
+                    "Dwu córkom"
+                  ],
+                  "items": [
+                    "pl.rule.two-three-four-in-the-cases",
+                    "pl.verb.podobac-sie"
+                  ]
+                },
+                {
+                  "prompt": "W końcu Ewa i Adam wzięli kredyt na ___. (20, rok)",
+                  "answers": [
+                    "dwadzieścia lat",
+                    "W końcu Ewa i Adam wzięli kredyt na dwadzieścia lat.",
+                    "Dwadzieścia lat"
+                  ],
+                  "items": [
+                    "pl.rule.number-and-noun-in-one-case",
+                    "pl.rule.rok-and-lata",
+                    "pl.noun.kredyt"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Pięć zdań to życie jednej kobiety. Napisz słowami to, co stoi w nawiasie, w formie, która pasuje do zdania. Napisz cały rok, a nie tylko dwie ostatnie cyfry. Możesz napisać tylko te słowa albo całe zdanie.",
+                "english": "Fill in the gap. The five sentences tell the life of one woman. Write in words what stands in parentheses, in the form that fits the sentence. Write the whole year, not only its last two digits. You can write only those words or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Maria Skłodowska-Curie urodziła się ___ roku. (7 listopada 1867)",
+                  "answers": [
+                    "siódmego listopada tysiąc osiemset sześćdziesiątego siódmego",
+                    "Maria Skłodowska-Curie urodziła się siódmego listopada tysiąc osiemset sześćdziesiątego siódmego roku.",
+                    "Siódmego listopada tysiąc osiemset sześćdziesiątego siódmego"
+                  ],
+                  "items": [
+                    "pl.rule.year-after-a-day",
+                    "pl.rule.naming-the-day-and-dating",
+                    "pl.rule.long-ordinals"
+                  ]
+                },
+                {
+                  "prompt": "Pierwszą Nagrodę Nobla dostała w ___ roku. (1903)",
+                  "answers": [
+                    "tysiąc dziewięćset trzecim",
+                    "Pierwszą Nagrodę Nobla dostała w tysiąc dziewięćset trzecim roku.",
+                    "Tysiąc dziewięćset trzecim"
+                  ],
+                  "items": [
+                    "pl.rule.the-year",
+                    "pl.rule.long-ordinals",
+                    "pl.noun.nagroda"
+                  ]
+                },
+                {
+                  "prompt": "W latach ___ była dwa razy w Ameryce. (20.)",
+                  "answers": [
+                    "dwudziestych",
+                    "W latach dwudziestych była dwa razy w Ameryce.",
+                    "Dwudziestych",
+                    "dwudziestych dwudziestego wieku",
+                    "W latach dwudziestych dwudziestego wieku była dwa razy w Ameryce.",
+                    "Dwudziestych dwudziestego wieku"
+                  ],
+                  "items": [
+                    "pl.rule.decades-with-lata"
+                  ]
+                },
+                {
+                  "prompt": "Umarła w lipcu ___ roku. (1934)",
+                  "answers": [
+                    "tysiąc dziewięćset trzydziestego czwartego",
+                    "Umarła w lipcu tysiąc dziewięćset trzydziestego czwartego roku.",
+                    "Tysiąc dziewięćset trzydziestego czwartego"
+                  ],
+                  "items": [
+                    "pl.rule.year-after-a-day",
+                    "pl.rule.long-ordinals",
+                    "pl.verb.umrzec"
+                  ]
+                },
+                {
+                  "prompt": "Żyła więc na przełomie ___ wieku. (XIX i XX)",
+                  "answers": [
+                    "dziewiętnastego i dwudziestego",
+                    "Żyła więc na przełomie dziewiętnastego i dwudziestego wieku.",
+                    "Dziewiętnastego i dwudziestego"
+                  ],
+                  "items": [
+                    "pl.rule.centuries-with-wiek",
+                    "pl.noun.przelom"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Zofia sprzedaje na targu antyki. Napisz słowami to, co stoi w nawiasie. Zamiast „m”, „cm”, „kg” albo „zł” też napisz słowo. Możesz napisać tylko te słowa albo całe zdanie.",
+                "english": "Fill in the gap. Zofia sells antiques at the market. Write in words what stands in parentheses. In place of *m*, *cm*, *kg*, or *zł*, write a word too. You can write only those words or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Drewniany stół ma ___ długości. (2 m)",
+                  "answers": [
+                    "dwa metry",
+                    "Drewniany stół ma dwa metry długości.",
+                    "Dwa metry"
+                  ],
+                  "items": [
+                    "pl.rule.measure-with-miec-and-genitive",
+                    "pl.noun.dlugosc",
+                    "pl.word.drewniany"
+                  ]
+                },
+                {
+                  "prompt": "Stare skrzypce mają ___ długości. (59 cm)",
+                  "answers": [
+                    "pięćdziesiąt dziewięć centymetrów",
+                    "Stare skrzypce mają pięćdziesiąt dziewięć centymetrów długości.",
+                    "Pięćdziesiąt dziewięć centymetrów"
+                  ],
+                  "items": [
+                    "pl.rule.measure-with-miec-and-genitive",
+                    "pl.noun.centymetr",
+                    "pl.noun.skrzypce"
+                  ]
+                },
+                {
+                  "prompt": "Lustro waży ___. (12 kg)",
+                  "answers": [
+                    "dwanaście kilogramów",
+                    "Lustro waży dwanaście kilogramów.",
+                    "Dwanaście kilogramów",
+                    "dwanaście kilo",
+                    "Lustro waży dwanaście kilo.",
+                    "Dwanaście kilo"
+                  ],
+                  "items": [
+                    "pl.noun.kilogram",
+                    "pl.verb.wazyc"
+                  ]
+                },
+                {
+                  "prompt": "Krzesła są po ___. (121 zł)",
+                  "answers": [
+                    "sto dwadzieścia jeden złotych",
+                    "Krzesła są po sto dwadzieścia jeden złotych.",
+                    "Sto dwadzieścia jeden złotych"
+                  ],
+                  "items": [
+                    "pl.rule.prices-with-po-and-za",
+                    "pl.noun.krzeslo"
+                  ]
+                },
+                {
+                  "prompt": "W sobotę Zofia sprzedała ___ swoich antyków. (2/3)",
+                  "answers": [
+                    "dwie trzecie",
+                    "W sobotę Zofia sprzedała dwie trzecie swoich antyków.",
+                    "Dwie trzecie"
+                  ],
+                  "items": [
+                    "pl.rule.fractions-with-genitive",
+                    "pl.noun.antyk"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Siedem zdań mówi o jednym bloku. Napisz jedno z tych słów: „dwaj”, „dwie”, „dwoje”, „dwóch”, „półtora”, „raz”, „razy”. Każde słowo pasuje tylko raz. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap. The seven sentences are about one apartment building. Write one of these words: *dwaj*, *dwie*, *dwoje*, *dwóch*, *półtora*, *raz*, *razy*. Each word fits only once. You can write the one word or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Na parterze mieszkają ___ studenci z Gdańska.",
+                  "answers": [
+                    "dwaj",
+                    "Na parterze mieszkają dwaj studenci z Gdańska.",
+                    "Dwaj"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-dwie-dwoje-and-both",
+                    "pl.noun.student"
+                  ]
+                },
+                {
+                  "prompt": "Na pierwszym piętrze mieszka ___ emerytów, Jan i Stefan.",
+                  "answers": [
+                    "dwóch",
+                    "Na pierwszym piętrze mieszka dwóch emerytów, Jan i Stefan.",
+                    "Dwóch"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-dwie-dwoje-and-both",
+                    "pl.noun.emeryt"
+                  ]
+                },
+                {
+                  "prompt": "Na drugim piętrze mieszkają ___ lekarki.",
+                  "answers": [
+                    "dwie",
+                    "Na drugim piętrze mieszkają dwie lekarki.",
+                    "Dwie"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-dwie-dwoje-and-both",
+                    "pl.noun.pietro"
+                  ]
+                },
+                {
+                  "prompt": "Na trzecim piętrze mieszka ___ ludzi, matka i jej syn.",
+                  "answers": [
+                    "dwoje",
+                    "Na trzecim piętrze mieszka dwoje ludzi, matka i jej syn.",
+                    "Dwoje"
+                  ],
+                  "items": [
+                    "pl.rule.dwaj-dwie-dwoje-and-both",
+                    "pl.rule.collective-numbers-in-the-cases"
+                  ]
+                },
+                {
+                  "prompt": "Na nową windę lokatorzy czekali ___ roku.",
+                  "answers": [
+                    "półtora",
+                    "Na nową windę lokatorzy czekali półtora roku.",
+                    "Półtora"
+                  ],
+                  "items": [
+                    "pl.word.poltora",
+                    "pl.rule.half-and-one-and-a-half",
+                    "pl.noun.lokator"
+                  ]
+                },
+                {
+                  "prompt": "W czerwcu po ___ pierwszy odbyło się spotkanie wszystkich lokatorów.",
+                  "answers": [
+                    "raz",
+                    "W czerwcu po raz pierwszy odbyło się spotkanie wszystkich lokatorów.",
+                    "Raz"
+                  ],
+                  "items": [
+                    "pl.rule.set-phrases-with-raz",
+                    "pl.verb.odbywac-sie"
+                  ]
+                },
+                {
+                  "prompt": "Teraz lokatorzy chcą się spotykać dwa ___ w roku.",
+                  "answers": [
+                    "razy",
+                    "Teraz lokatorzy chcą się spotykać dwa razy w roku.",
+                    "Razy"
+                  ],
+                  "items": [
+                    "pl.rule.counting-with-razy"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski. Napisz liczby i daty słowami.",
+                "english": "Translate into Polish. Write the numbers and the dates in words."
+              },
+              "prompts": [
+                {
+                  "prompt": "I can’t afford a car for thirty thousand zlotys.",
+                  "answers": [
+                    "Nie stać mnie na samochód za trzydzieści tysięcy złotych.",
+                    "Nie stać mnie na auto za trzydzieści tysięcy złotych.",
+                    "Mnie nie stać na samochód za trzydzieści tysięcy złotych.",
+                    "Mnie nie stać na auto za trzydzieści tysięcy złotych.",
+                    "Nie mogę sobie pozwolić na samochód za trzydzieści tysięcy złotych.",
+                    "Nie mogę sobie pozwolić na auto za trzydzieści tysięcy złotych.",
+                    "Na samochód za trzydzieści tysięcy złotych mnie nie stać.",
+                    "Na samochód za trzydzieści tysięcy złotych nie stać mnie.",
+                    "Na auto za trzydzieści tysięcy złotych mnie nie stać.",
+                    "Na auto za trzydzieści tysięcy złotych nie stać mnie."
+                  ],
+                  "items": [
+                    "pl.chunk.stac-mnie-na-to",
+                    "pl.rule.number-and-noun-in-one-case"
+                  ]
+                },
+                {
+                  "prompt": "My grandmother was born on May 3, 1950.",
+                  "answers": [
+                    "Moja babcia urodziła się trzeciego maja tysiąc dziewięćset pięćdziesiątego roku.",
+                    "Moja babcia się urodziła trzeciego maja tysiąc dziewięćset pięćdziesiątego roku.",
+                    "Babcia urodziła się trzeciego maja tysiąc dziewięćset pięćdziesiątego roku.",
+                    "Babcia się urodziła trzeciego maja tysiąc dziewięćset pięćdziesiątego roku.",
+                    "Trzeciego maja tysiąc dziewięćset pięćdziesiątego roku urodziła się moja babcia.",
+                    "Trzeciego maja tysiąc dziewięćset pięćdziesiątego roku urodziła się babcia.",
+                    "Moja babcia trzeciego maja tysiąc dziewięćset pięćdziesiątego roku się urodziła.",
+                    "Babcia trzeciego maja tysiąc dziewięćset pięćdziesiątego roku się urodziła."
+                  ],
+                  "items": [
+                    "pl.rule.year-after-a-day",
+                    "pl.rule.naming-the-day-and-dating"
+                  ]
+                },
+                {
+                  "prompt": "The bridge is twenty-four meters long.",
+                  "answers": [
+                    "Most ma dwadzieścia cztery metry długości.",
+                    "Most ma długość dwudziestu czterech metrów.",
+                    "Most jest długi na dwadzieścia cztery metry.",
+                    "Most ma dwadzieścia cztery metry.",
+                    "Ten most ma dwadzieścia cztery metry długości.",
+                    "Ten most ma długość dwudziestu czterech metrów.",
+                    "Ten most jest długi na dwadzieścia cztery metry.",
+                    "Ten most ma dwadzieścia cztery metry."
+                  ],
+                  "items": [
+                    "pl.rule.measure-with-miec-and-genitive",
+                    "pl.noun.dlugosc"
+                  ]
+                },
+                {
+                  "prompt": "Sixty percent of the inhabitants answered the survey.",
+                  "answers": [
+                    "Sześćdziesiąt procent mieszkańców odpowiedziało na ankietę.",
+                    "Sześćdziesiąt procent mieszkańców odpowiedziało na tę ankietę.",
+                    "Sześćdziesiąt procent mieszkańców wypełniło ankietę.",
+                    "Sześćdziesiąt procent mieszkańców wypełniło tę ankietę.",
+                    "Na ankietę odpowiedziało sześćdziesiąt procent mieszkańców.",
+                    "Na tę ankietę odpowiedziało sześćdziesiąt procent mieszkańców.",
+                    "Ankietę wypełniło sześćdziesiąt procent mieszkańców."
+                  ],
+                  "items": [
+                    "pl.rule.verb-after-a-fraction",
+                    "pl.noun.procent",
+                    "pl.noun.ankieta"
+                  ]
+                },
+                {
+                  "prompt": "Ten years have passed since the wedding.",
+                  "answers": [
+                    "Od ślubu minęło dziesięć lat.",
+                    "Od ślubu minęło już dziesięć lat.",
+                    "Od ślubu upłynęło dziesięć lat.",
+                    "Od ślubu upłynęło już dziesięć lat.",
+                    "Od wesela minęło dziesięć lat.",
+                    "Od wesela minęło już dziesięć lat.",
+                    "Od wesela upłynęło dziesięć lat.",
+                    "Od wesela upłynęło już dziesięć lat.",
+                    "Od ślubu dziesięć lat minęło.",
+                    "Od ślubu już dziesięć lat minęło.",
+                    "Od wesela dziesięć lat minęło.",
+                    "Od wesela już dziesięć lat minęło.",
+                    "Minęło dziesięć lat od ślubu.",
+                    "Minęło dziesięć lat od wesela.",
+                    "Minęło już dziesięć lat od ślubu.",
+                    "Minęło już dziesięć lat od wesela.",
+                    "Upłynęło dziesięć lat od ślubu.",
+                    "Upłynęło dziesięć lat od wesela.",
+                    "Upłynęło już dziesięć lat od ślubu.",
+                    "Upłynęło już dziesięć lat od wesela.",
+                    "Dziesięć lat minęło od ślubu.",
+                    "Dziesięć lat minęło od wesela.",
+                    "Dziesięć lat minęło już od ślubu.",
+                    "Dziesięć lat minęło już od wesela."
+                  ],
+                  "items": [
+                    "pl.rule.verb-after-a-number-in-the-past",
+                    "pl.rule.rok-and-lata"
+                  ]
+                },
+                {
+                  "prompt": "She has changed her job five times.",
+                  "answers": [
+                    "Zmieniła pracę pięć razy.",
+                    "Zmieniła już pracę pięć razy.",
+                    "Ona zmieniła pracę pięć razy.",
+                    "Ona zmieniła już pracę pięć razy.",
+                    "Zmieniała pracę pięć razy.",
+                    "Zmieniała już pracę pięć razy.",
+                    "Ona zmieniała pracę pięć razy.",
+                    "Ona zmieniała już pracę pięć razy.",
+                    "Zmieniła pięć razy pracę.",
+                    "Zmieniła już pięć razy pracę.",
+                    "Ona zmieniła pięć razy pracę.",
+                    "Ona zmieniła już pięć razy pracę.",
+                    "Zmieniała pięć razy pracę.",
+                    "Zmieniała już pięć razy pracę.",
+                    "Ona zmieniała pięć razy pracę.",
+                    "Ona zmieniała już pięć razy pracę.",
+                    "Pięć razy zmieniła pracę.",
+                    "Pięć razy zmieniała pracę.",
+                    "Już pięć razy zmieniła pracę.",
+                    "Już pięć razy zmieniała pracę.",
+                    "Ona pięć razy zmieniła pracę.",
+                    "Ona pięć razy zmieniała pracę.",
+                    "Ona już pięć razy zmieniła pracę.",
+                    "Ona już pięć razy zmieniała pracę."
+                  ],
+                  "items": [
+                    "pl.rule.counting-with-razy",
+                    "pl.verb.zmieniac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Lekko licząc, wydaliśmy na remont czterdzieści tysięcy złotych.",
+                  "answers": [
+                    "At the very least, we spent forty thousand zlotys on the repairs.",
+                    "At the very least, we spent forty thousand zlotys on the renovation.",
+                    "At the very least, we spent forty thousand zlotys on repairs.",
+                    "At the very least, we spent forty thousand zlotys on renovations.",
+                    "At the very least, we spent forty thousand zlotys on the renovations.",
+                    "At the very least, we spent forty thousand zlotys on renovating.",
+                    "At the very least, we spent forty thousand złotys on the repairs.",
+                    "At the very least, we spent forty thousand złotys on the renovation.",
+                    "At the very least, we spent forty thousand złotys on repairs.",
+                    "At the very least, we spent forty thousand złotys on renovations.",
+                    "At the very least, we spent forty thousand złotys on the renovations.",
+                    "At the very least, we spent forty thousand złotys on renovating.",
+                    "At the very least, we spent forty thousand zloty on the repairs.",
+                    "At the very least, we spent forty thousand zloty on the renovation.",
+                    "At the very least, we spent forty thousand zloty on repairs.",
+                    "At the very least, we spent forty thousand zloty on renovations.",
+                    "At the very least, we spent forty thousand zloty on the renovations.",
+                    "At the very least, we spent forty thousand zloty on renovating.",
+                    "At the very least, we spent forty thousand złoty on the repairs.",
+                    "At the very least, we spent forty thousand złoty on the renovation.",
+                    "At the very least, we spent forty thousand złoty on repairs.",
+                    "At the very least, we spent forty thousand złoty on renovations.",
+                    "At the very least, we spent forty thousand złoty on the renovations.",
+                    "At the very least, we spent forty thousand złoty on renovating.",
+                    "At the very least, we spent 40,000 zlotys on the repairs.",
+                    "At the very least, we spent 40,000 zlotys on the renovation.",
+                    "At the very least, we spent 40,000 zlotys on repairs.",
+                    "At the very least, we spent 40,000 zlotys on renovations.",
+                    "At the very least, we spent 40,000 zlotys on the renovations.",
+                    "At the very least, we spent 40,000 zlotys on renovating.",
+                    "At the very least, we spent 40,000 złotys on the repairs.",
+                    "At the very least, we spent 40,000 złotys on the renovation.",
+                    "At the very least, we spent 40,000 złotys on repairs.",
+                    "At the very least, we spent 40,000 złotys on renovations.",
+                    "At the very least, we spent 40,000 złotys on the renovations.",
+                    "At the very least, we spent 40,000 złotys on renovating.",
+                    "At the very least, we spent 40,000 zloty on the repairs.",
+                    "At the very least, we spent 40,000 zloty on the renovation.",
+                    "At the very least, we spent 40,000 zloty on repairs.",
+                    "At the very least, we spent 40,000 zloty on renovations.",
+                    "At the very least, we spent 40,000 zloty on the renovations.",
+                    "At the very least, we spent 40,000 zloty on renovating.",
+                    "At the very least, we spent 40,000 złoty on the repairs.",
+                    "At the very least, we spent 40,000 złoty on the renovation.",
+                    "At the very least, we spent 40,000 złoty on repairs.",
+                    "At the very least, we spent 40,000 złoty on renovations.",
+                    "At the very least, we spent 40,000 złoty on the renovations.",
+                    "At the very least, we spent 40,000 złoty on renovating.",
+                    "At a low estimate, we spent forty thousand zlotys on the repairs.",
+                    "At a low estimate, we spent forty thousand zlotys on the renovation.",
+                    "At a low estimate, we spent forty thousand zlotys on repairs.",
+                    "At a low estimate, we spent forty thousand zlotys on renovations.",
+                    "At a low estimate, we spent forty thousand zlotys on the renovations.",
+                    "At a low estimate, we spent forty thousand zlotys on renovating.",
+                    "At a low estimate, we spent forty thousand złotys on the repairs.",
+                    "At a low estimate, we spent forty thousand złotys on the renovation.",
+                    "At a low estimate, we spent forty thousand złotys on repairs.",
+                    "At a low estimate, we spent forty thousand złotys on renovations.",
+                    "At a low estimate, we spent forty thousand złotys on the renovations.",
+                    "At a low estimate, we spent forty thousand złotys on renovating.",
+                    "At a low estimate, we spent forty thousand zloty on the repairs.",
+                    "At a low estimate, we spent forty thousand zloty on the renovation.",
+                    "At a low estimate, we spent forty thousand zloty on repairs.",
+                    "At a low estimate, we spent forty thousand zloty on renovations.",
+                    "At a low estimate, we spent forty thousand zloty on the renovations.",
+                    "At a low estimate, we spent forty thousand zloty on renovating.",
+                    "At a low estimate, we spent forty thousand złoty on the repairs.",
+                    "At a low estimate, we spent forty thousand złoty on the renovation.",
+                    "At a low estimate, we spent forty thousand złoty on repairs.",
+                    "At a low estimate, we spent forty thousand złoty on renovations.",
+                    "At a low estimate, we spent forty thousand złoty on the renovations.",
+                    "At a low estimate, we spent forty thousand złoty on renovating.",
+                    "At a low estimate, we spent 40,000 zlotys on the repairs.",
+                    "At a low estimate, we spent 40,000 zlotys on the renovation.",
+                    "At a low estimate, we spent 40,000 zlotys on repairs.",
+                    "At a low estimate, we spent 40,000 zlotys on renovations.",
+                    "At a low estimate, we spent 40,000 zlotys on the renovations.",
+                    "At a low estimate, we spent 40,000 zlotys on renovating.",
+                    "At a low estimate, we spent 40,000 złotys on the repairs.",
+                    "At a low estimate, we spent 40,000 złotys on the renovation.",
+                    "At a low estimate, we spent 40,000 złotys on repairs.",
+                    "At a low estimate, we spent 40,000 złotys on renovations.",
+                    "At a low estimate, we spent 40,000 złotys on the renovations.",
+                    "At a low estimate, we spent 40,000 złotys on renovating.",
+                    "At a low estimate, we spent 40,000 zloty on the repairs.",
+                    "At a low estimate, we spent 40,000 zloty on the renovation.",
+                    "At a low estimate, we spent 40,000 zloty on repairs.",
+                    "At a low estimate, we spent 40,000 zloty on renovations.",
+                    "At a low estimate, we spent 40,000 zloty on the renovations.",
+                    "At a low estimate, we spent 40,000 zloty on renovating.",
+                    "At a low estimate, we spent 40,000 złoty on the repairs.",
+                    "At a low estimate, we spent 40,000 złoty on the renovation.",
+                    "At a low estimate, we spent 40,000 złoty on repairs.",
+                    "At a low estimate, we spent 40,000 złoty on renovations.",
+                    "At a low estimate, we spent 40,000 złoty on the renovations.",
+                    "At a low estimate, we spent 40,000 złoty on renovating.",
+                    "At a conservative estimate, we spent forty thousand zlotys on the repairs.",
+                    "At a conservative estimate, we spent forty thousand zlotys on the renovation.",
+                    "At a conservative estimate, we spent forty thousand zlotys on repairs.",
+                    "At a conservative estimate, we spent forty thousand zlotys on renovations.",
+                    "At a conservative estimate, we spent forty thousand zlotys on the renovations.",
+                    "At a conservative estimate, we spent forty thousand zlotys on renovating.",
+                    "At a conservative estimate, we spent forty thousand złotys on the repairs.",
+                    "At a conservative estimate, we spent forty thousand złotys on the renovation.",
+                    "At a conservative estimate, we spent forty thousand złotys on repairs.",
+                    "At a conservative estimate, we spent forty thousand złotys on renovations.",
+                    "At a conservative estimate, we spent forty thousand złotys on the renovations.",
+                    "At a conservative estimate, we spent forty thousand złotys on renovating.",
+                    "At a conservative estimate, we spent forty thousand zloty on the repairs.",
+                    "At a conservative estimate, we spent forty thousand zloty on the renovation.",
+                    "At a conservative estimate, we spent forty thousand zloty on repairs.",
+                    "At a conservative estimate, we spent forty thousand zloty on renovations.",
+                    "At a conservative estimate, we spent forty thousand zloty on the renovations.",
+                    "At a conservative estimate, we spent forty thousand zloty on renovating.",
+                    "At a conservative estimate, we spent forty thousand złoty on the repairs.",
+                    "At a conservative estimate, we spent forty thousand złoty on the renovation.",
+                    "At a conservative estimate, we spent forty thousand złoty on repairs.",
+                    "At a conservative estimate, we spent forty thousand złoty on renovations.",
+                    "At a conservative estimate, we spent forty thousand złoty on the renovations.",
+                    "At a conservative estimate, we spent forty thousand złoty on renovating.",
+                    "At a conservative estimate, we spent 40,000 zlotys on the repairs.",
+                    "At a conservative estimate, we spent 40,000 zlotys on the renovation.",
+                    "At a conservative estimate, we spent 40,000 zlotys on repairs.",
+                    "At a conservative estimate, we spent 40,000 zlotys on renovations.",
+                    "At a conservative estimate, we spent 40,000 zlotys on the renovations.",
+                    "At a conservative estimate, we spent 40,000 zlotys on renovating.",
+                    "At a conservative estimate, we spent 40,000 złotys on the repairs.",
+                    "At a conservative estimate, we spent 40,000 złotys on the renovation.",
+                    "At a conservative estimate, we spent 40,000 złotys on repairs.",
+                    "At a conservative estimate, we spent 40,000 złotys on renovations.",
+                    "At a conservative estimate, we spent 40,000 złotys on the renovations.",
+                    "At a conservative estimate, we spent 40,000 złotys on renovating.",
+                    "At a conservative estimate, we spent 40,000 zloty on the repairs.",
+                    "At a conservative estimate, we spent 40,000 zloty on the renovation.",
+                    "At a conservative estimate, we spent 40,000 zloty on repairs.",
+                    "At a conservative estimate, we spent 40,000 zloty on renovations.",
+                    "At a conservative estimate, we spent 40,000 zloty on the renovations.",
+                    "At a conservative estimate, we spent 40,000 zloty on renovating.",
+                    "At a conservative estimate, we spent 40,000 złoty on the repairs.",
+                    "At a conservative estimate, we spent 40,000 złoty on the renovation.",
+                    "At a conservative estimate, we spent 40,000 złoty on repairs.",
+                    "At a conservative estimate, we spent 40,000 złoty on renovations.",
+                    "At a conservative estimate, we spent 40,000 złoty on the renovations.",
+                    "At a conservative estimate, we spent 40,000 złoty on renovating.",
+                    "At least, we spent forty thousand zlotys on the repairs.",
+                    "At least, we spent forty thousand zlotys on the renovation.",
+                    "At least, we spent forty thousand zlotys on repairs.",
+                    "At least, we spent forty thousand zlotys on renovations.",
+                    "At least, we spent forty thousand zlotys on the renovations.",
+                    "At least, we spent forty thousand zlotys on renovating.",
+                    "At least, we spent forty thousand złotys on the repairs.",
+                    "At least, we spent forty thousand złotys on the renovation.",
+                    "At least, we spent forty thousand złotys on repairs.",
+                    "At least, we spent forty thousand złotys on renovations.",
+                    "At least, we spent forty thousand złotys on the renovations.",
+                    "At least, we spent forty thousand złotys on renovating.",
+                    "At least, we spent forty thousand zloty on the repairs.",
+                    "At least, we spent forty thousand zloty on the renovation.",
+                    "At least, we spent forty thousand zloty on repairs.",
+                    "At least, we spent forty thousand zloty on renovations.",
+                    "At least, we spent forty thousand zloty on the renovations.",
+                    "At least, we spent forty thousand zloty on renovating.",
+                    "At least, we spent forty thousand złoty on the repairs.",
+                    "At least, we spent forty thousand złoty on the renovation.",
+                    "At least, we spent forty thousand złoty on repairs.",
+                    "At least, we spent forty thousand złoty on renovations.",
+                    "At least, we spent forty thousand złoty on the renovations.",
+                    "At least, we spent forty thousand złoty on renovating.",
+                    "At least, we spent 40,000 zlotys on the repairs.",
+                    "At least, we spent 40,000 zlotys on the renovation.",
+                    "At least, we spent 40,000 zlotys on repairs.",
+                    "At least, we spent 40,000 zlotys on renovations.",
+                    "At least, we spent 40,000 zlotys on the renovations.",
+                    "At least, we spent 40,000 zlotys on renovating.",
+                    "At least, we spent 40,000 złotys on the repairs.",
+                    "At least, we spent 40,000 złotys on the renovation.",
+                    "At least, we spent 40,000 złotys on repairs.",
+                    "At least, we spent 40,000 złotys on renovations.",
+                    "At least, we spent 40,000 złotys on the renovations.",
+                    "At least, we spent 40,000 złotys on renovating.",
+                    "At least, we spent 40,000 zloty on the repairs.",
+                    "At least, we spent 40,000 zloty on the renovation.",
+                    "At least, we spent 40,000 zloty on repairs.",
+                    "At least, we spent 40,000 zloty on renovations.",
+                    "At least, we spent 40,000 zloty on the renovations.",
+                    "At least, we spent 40,000 zloty on renovating.",
+                    "At least, we spent 40,000 złoty on the repairs.",
+                    "At least, we spent 40,000 złoty on the renovation.",
+                    "At least, we spent 40,000 złoty on repairs.",
+                    "At least, we spent 40,000 złoty on renovations.",
+                    "At least, we spent 40,000 złoty on the renovations.",
+                    "At least, we spent 40,000 złoty on renovating.",
+                    "We spent at the very least forty thousand zlotys on the repairs.",
+                    "We spent at the very least forty thousand zlotys on the renovation.",
+                    "We spent at the very least forty thousand zlotys on repairs.",
+                    "We spent at the very least forty thousand zlotys on renovations.",
+                    "We spent at the very least forty thousand zlotys on the renovations.",
+                    "We spent at the very least forty thousand zlotys on renovating.",
+                    "We spent at the very least forty thousand złotys on the repairs.",
+                    "We spent at the very least forty thousand złotys on the renovation.",
+                    "We spent at the very least forty thousand złotys on repairs.",
+                    "We spent at the very least forty thousand złotys on renovations.",
+                    "We spent at the very least forty thousand złotys on the renovations.",
+                    "We spent at the very least forty thousand złotys on renovating.",
+                    "We spent at the very least forty thousand zloty on the repairs.",
+                    "We spent at the very least forty thousand zloty on the renovation.",
+                    "We spent at the very least forty thousand zloty on repairs.",
+                    "We spent at the very least forty thousand zloty on renovations.",
+                    "We spent at the very least forty thousand zloty on the renovations.",
+                    "We spent at the very least forty thousand zloty on renovating.",
+                    "We spent at the very least forty thousand złoty on the repairs.",
+                    "We spent at the very least forty thousand złoty on the renovation.",
+                    "We spent at the very least forty thousand złoty on repairs.",
+                    "We spent at the very least forty thousand złoty on renovations.",
+                    "We spent at the very least forty thousand złoty on the renovations.",
+                    "We spent at the very least forty thousand złoty on renovating.",
+                    "We spent at the very least 40,000 zlotys on the repairs.",
+                    "We spent at the very least 40,000 zlotys on the renovation.",
+                    "We spent at the very least 40,000 zlotys on repairs.",
+                    "We spent at the very least 40,000 zlotys on renovations.",
+                    "We spent at the very least 40,000 zlotys on the renovations.",
+                    "We spent at the very least 40,000 zlotys on renovating.",
+                    "We spent at the very least 40,000 złotys on the repairs.",
+                    "We spent at the very least 40,000 złotys on the renovation.",
+                    "We spent at the very least 40,000 złotys on repairs.",
+                    "We spent at the very least 40,000 złotys on renovations.",
+                    "We spent at the very least 40,000 złotys on the renovations.",
+                    "We spent at the very least 40,000 złotys on renovating.",
+                    "We spent at the very least 40,000 zloty on the repairs.",
+                    "We spent at the very least 40,000 zloty on the renovation.",
+                    "We spent at the very least 40,000 zloty on repairs.",
+                    "We spent at the very least 40,000 zloty on renovations.",
+                    "We spent at the very least 40,000 zloty on the renovations.",
+                    "We spent at the very least 40,000 zloty on renovating.",
+                    "We spent at the very least 40,000 złoty on the repairs.",
+                    "We spent at the very least 40,000 złoty on the renovation.",
+                    "We spent at the very least 40,000 złoty on repairs.",
+                    "We spent at the very least 40,000 złoty on renovations.",
+                    "We spent at the very least 40,000 złoty on the renovations.",
+                    "We spent at the very least 40,000 złoty on renovating.",
+                    "We spent at least forty thousand zlotys on the repairs.",
+                    "We spent at least forty thousand zlotys on the renovation.",
+                    "We spent at least forty thousand zlotys on repairs.",
+                    "We spent at least forty thousand zlotys on renovations.",
+                    "We spent at least forty thousand zlotys on the renovations.",
+                    "We spent at least forty thousand zlotys on renovating.",
+                    "We spent at least forty thousand złotys on the repairs.",
+                    "We spent at least forty thousand złotys on the renovation.",
+                    "We spent at least forty thousand złotys on repairs.",
+                    "We spent at least forty thousand złotys on renovations.",
+                    "We spent at least forty thousand złotys on the renovations.",
+                    "We spent at least forty thousand złotys on renovating.",
+                    "We spent at least forty thousand zloty on the repairs.",
+                    "We spent at least forty thousand zloty on the renovation.",
+                    "We spent at least forty thousand zloty on repairs.",
+                    "We spent at least forty thousand zloty on renovations.",
+                    "We spent at least forty thousand zloty on the renovations.",
+                    "We spent at least forty thousand zloty on renovating.",
+                    "We spent at least forty thousand złoty on the repairs.",
+                    "We spent at least forty thousand złoty on the renovation.",
+                    "We spent at least forty thousand złoty on repairs.",
+                    "We spent at least forty thousand złoty on renovations.",
+                    "We spent at least forty thousand złoty on the renovations.",
+                    "We spent at least forty thousand złoty on renovating.",
+                    "We spent at least 40,000 zlotys on the repairs.",
+                    "We spent at least 40,000 zlotys on the renovation.",
+                    "We spent at least 40,000 zlotys on repairs.",
+                    "We spent at least 40,000 zlotys on renovations.",
+                    "We spent at least 40,000 zlotys on the renovations.",
+                    "We spent at least 40,000 zlotys on renovating.",
+                    "We spent at least 40,000 złotys on the repairs.",
+                    "We spent at least 40,000 złotys on the renovation.",
+                    "We spent at least 40,000 złotys on repairs.",
+                    "We spent at least 40,000 złotys on renovations.",
+                    "We spent at least 40,000 złotys on the renovations.",
+                    "We spent at least 40,000 złotys on renovating.",
+                    "We spent at least 40,000 zloty on the repairs.",
+                    "We spent at least 40,000 zloty on the renovation.",
+                    "We spent at least 40,000 zloty on repairs.",
+                    "We spent at least 40,000 zloty on renovations.",
+                    "We spent at least 40,000 zloty on the renovations.",
+                    "We spent at least 40,000 zloty on renovating.",
+                    "We spent at least 40,000 złoty on the repairs.",
+                    "We spent at least 40,000 złoty on the renovation.",
+                    "We spent at least 40,000 złoty on repairs.",
+                    "We spent at least 40,000 złoty on renovations.",
+                    "We spent at least 40,000 złoty on the renovations.",
+                    "We spent at least 40,000 złoty on renovating."
+                  ],
+                  "items": [
+                    "pl.chunk.lekko-liczac",
+                    "pl.verb.wydawac"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "O ile pamiętam, ten król panował w czternastym wieku.",
+                  "answers": [
+                    "As far as I remember, this king reigned in the fourteenth century.",
+                    "As far as I remember, this king reigned in the 14th century.",
+                    "As far as I remember, this king ruled in the fourteenth century.",
+                    "As far as I remember, this king ruled in the 14th century.",
+                    "As far as I remember, that king reigned in the fourteenth century.",
+                    "As far as I remember, that king reigned in the 14th century.",
+                    "As far as I remember, that king ruled in the fourteenth century.",
+                    "As far as I remember, that king ruled in the 14th century.",
+                    "As far as I can remember, this king reigned in the fourteenth century.",
+                    "As far as I can remember, this king reigned in the 14th century.",
+                    "As far as I can remember, this king ruled in the fourteenth century.",
+                    "As far as I can remember, this king ruled in the 14th century.",
+                    "As far as I can remember, that king reigned in the fourteenth century.",
+                    "As far as I can remember, that king reigned in the 14th century.",
+                    "As far as I can remember, that king ruled in the fourteenth century.",
+                    "As far as I can remember, that king ruled in the 14th century.",
+                    "As far as I recall, this king reigned in the fourteenth century.",
+                    "As far as I recall, this king reigned in the 14th century.",
+                    "As far as I recall, this king ruled in the fourteenth century.",
+                    "As far as I recall, this king ruled in the 14th century.",
+                    "As far as I recall, that king reigned in the fourteenth century.",
+                    "As far as I recall, that king reigned in the 14th century.",
+                    "As far as I recall, that king ruled in the fourteenth century.",
+                    "As far as I recall, that king ruled in the 14th century.",
+                    "If I remember correctly, this king reigned in the fourteenth century.",
+                    "If I remember correctly, this king reigned in the 14th century.",
+                    "If I remember correctly, this king ruled in the fourteenth century.",
+                    "If I remember correctly, this king ruled in the 14th century.",
+                    "If I remember correctly, that king reigned in the fourteenth century.",
+                    "If I remember correctly, that king reigned in the 14th century.",
+                    "If I remember correctly, that king ruled in the fourteenth century.",
+                    "If I remember correctly, that king ruled in the 14th century.",
+                    "If I remember right, this king reigned in the fourteenth century.",
+                    "If I remember right, this king reigned in the 14th century.",
+                    "If I remember right, this king ruled in the fourteenth century.",
+                    "If I remember right, this king ruled in the 14th century.",
+                    "If I remember right, that king reigned in the fourteenth century.",
+                    "If I remember right, that king reigned in the 14th century.",
+                    "If I remember right, that king ruled in the fourteenth century.",
+                    "If I remember right, that king ruled in the 14th century.",
+                    "This king reigned in the fourteenth century, as far as I remember.",
+                    "This king reigned in the fourteenth century, as far as I can remember.",
+                    "This king reigned in the fourteenth century, as far as I recall.",
+                    "This king reigned in the fourteenth century, if I remember correctly.",
+                    "This king reigned in the 14th century, as far as I remember.",
+                    "This king reigned in the 14th century, as far as I can remember.",
+                    "This king reigned in the 14th century, as far as I recall.",
+                    "This king reigned in the 14th century, if I remember correctly.",
+                    "This king ruled in the fourteenth century, as far as I remember.",
+                    "This king ruled in the fourteenth century, as far as I can remember.",
+                    "This king ruled in the fourteenth century, as far as I recall.",
+                    "This king ruled in the fourteenth century, if I remember correctly.",
+                    "This king ruled in the 14th century, as far as I remember.",
+                    "This king ruled in the 14th century, as far as I can remember.",
+                    "This king ruled in the 14th century, as far as I recall.",
+                    "This king ruled in the 14th century, if I remember correctly.",
+                    "That king reigned in the fourteenth century, as far as I remember.",
+                    "That king reigned in the fourteenth century, as far as I can remember.",
+                    "That king reigned in the fourteenth century, as far as I recall.",
+                    "That king reigned in the fourteenth century, if I remember correctly.",
+                    "That king reigned in the 14th century, as far as I remember.",
+                    "That king reigned in the 14th century, as far as I can remember.",
+                    "That king reigned in the 14th century, as far as I recall.",
+                    "That king reigned in the 14th century, if I remember correctly.",
+                    "That king ruled in the fourteenth century, as far as I remember.",
+                    "That king ruled in the fourteenth century, as far as I can remember.",
+                    "That king ruled in the fourteenth century, as far as I recall.",
+                    "That king ruled in the fourteenth century, if I remember correctly.",
+                    "That king ruled in the 14th century, as far as I remember.",
+                    "That king ruled in the 14th century, as far as I can remember.",
+                    "That king ruled in the 14th century, as far as I recall.",
+                    "That king ruled in the 14th century, if I remember correctly."
+                  ],
+                  "items": [
+                    "pl.chunk.o-ile-pamietam",
+                    "pl.verb.panowac",
+                    "pl.rule.centuries-with-wiek"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "W styczniu było tu dwadzieścia stopni poniżej zera.",
+                  "answers": [
+                    "In January it was twenty degrees below zero here.",
+                    "In January it was twenty below zero here.",
+                    "In January it was twenty below here.",
+                    "In January it was 20 degrees below zero here.",
+                    "In January it was 20 below zero here.",
+                    "In January it was 20 below here.",
+                    "In January, it was twenty degrees below zero here.",
+                    "In January, it was twenty below zero here.",
+                    "In January, it was twenty below here.",
+                    "In January, it was 20 degrees below zero here.",
+                    "In January, it was 20 below zero here.",
+                    "In January, it was 20 below here.",
+                    "It was twenty degrees below zero here in January.",
+                    "It was twenty below zero here in January.",
+                    "It was twenty below here in January.",
+                    "It was 20 degrees below zero here in January.",
+                    "It was 20 below zero here in January.",
+                    "It was 20 below here in January.",
+                    "In January it was minus twenty degrees here.",
+                    "In January it was minus twenty here.",
+                    "In January it was minus 20 degrees here.",
+                    "In January it was minus 20 here.",
+                    "In January, it was minus twenty degrees here.",
+                    "In January, it was minus twenty here.",
+                    "In January, it was minus 20 degrees here.",
+                    "In January, it was minus 20 here.",
+                    "It was minus twenty degrees here in January.",
+                    "It was minus twenty here in January.",
+                    "It was minus 20 degrees here in January.",
+                    "It was minus 20 here in January.",
+                    "In January, it was minus twenty degrees Celsius here.",
+                    "In January, it was minus 20 degrees Celsius here.",
+                    "In January it was minus twenty degrees Celsius here.",
+                    "In January it was minus 20 degrees Celsius here."
+                  ],
+                  "items": [
+                    "pl.rule.distance-and-degrees",
+                    "pl.word.ponizej"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Jedna trzecia lokatorów ma dzieci, a dwoje gra na skrzypcach.",
+                  "answers": [
+                    "A third of the tenants have children, and two play the violin.",
+                    "A third of the tenants have children, and two play violin.",
+                    "A third of the tenants have children, and two of them play the violin.",
+                    "A third of the tenants have children, and two of them play violin.",
+                    "A third of the tenants have children, while two play the violin.",
+                    "A third of the tenants have children, while two play violin.",
+                    "A third of the tenants have children, while two of them play the violin.",
+                    "A third of the tenants have children, while two of them play violin.",
+                    "A third of tenants have children, and two play the violin.",
+                    "A third of tenants have children, and two play violin.",
+                    "A third of tenants have children, and two of them play the violin.",
+                    "A third of tenants have children, and two of them play violin.",
+                    "A third of tenants have children, while two play the violin.",
+                    "A third of tenants have children, while two play violin.",
+                    "A third of tenants have children, while two of them play the violin.",
+                    "A third of tenants have children, while two of them play violin.",
+                    "A third of the residents have children, and two play the violin.",
+                    "A third of the residents have children, and two play violin.",
+                    "A third of the residents have children, and two of them play the violin.",
+                    "A third of the residents have children, and two of them play violin.",
+                    "A third of the residents have children, while two play the violin.",
+                    "A third of the residents have children, while two play violin.",
+                    "A third of the residents have children, while two of them play the violin.",
+                    "A third of the residents have children, while two of them play violin.",
+                    "A third of residents have children, and two play the violin.",
+                    "A third of residents have children, and two play violin.",
+                    "A third of residents have children, and two of them play the violin.",
+                    "A third of residents have children, and two of them play violin.",
+                    "A third of residents have children, while two play the violin.",
+                    "A third of residents have children, while two play violin.",
+                    "A third of residents have children, while two of them play the violin.",
+                    "A third of residents have children, while two of them play violin.",
+                    "One third of the tenants have children, and two play the violin.",
+                    "One third of the tenants have children, and two play violin.",
+                    "One third of the tenants have children, and two of them play the violin.",
+                    "One third of the tenants have children, and two of them play violin.",
+                    "One third of the tenants have children, while two play the violin.",
+                    "One third of the tenants have children, while two play violin.",
+                    "One third of the tenants have children, while two of them play the violin.",
+                    "One third of the tenants have children, while two of them play violin.",
+                    "One third of tenants have children, and two play the violin.",
+                    "One third of tenants have children, and two play violin.",
+                    "One third of tenants have children, and two of them play the violin.",
+                    "One third of tenants have children, and two of them play violin.",
+                    "One third of tenants have children, while two play the violin.",
+                    "One third of tenants have children, while two play violin.",
+                    "One third of tenants have children, while two of them play the violin.",
+                    "One third of tenants have children, while two of them play violin.",
+                    "One third of the residents have children, and two play the violin.",
+                    "One third of the residents have children, and two play violin.",
+                    "One third of the residents have children, and two of them play the violin.",
+                    "One third of the residents have children, and two of them play violin.",
+                    "One third of the residents have children, while two play the violin.",
+                    "One third of the residents have children, while two play violin.",
+                    "One third of the residents have children, while two of them play the violin.",
+                    "One third of the residents have children, while two of them play violin.",
+                    "One third of residents have children, and two play the violin.",
+                    "One third of residents have children, and two play violin.",
+                    "One third of residents have children, and two of them play the violin.",
+                    "One third of residents have children, and two of them play violin.",
+                    "One third of residents have children, while two play the violin.",
+                    "One third of residents have children, while two play violin.",
+                    "One third of residents have children, while two of them play the violin.",
+                    "One third of residents have children, while two of them play violin.",
+                    "One-third of the tenants have children, and two play the violin.",
+                    "One-third of the tenants have children, and two play violin.",
+                    "One-third of the tenants have children, and two of them play the violin.",
+                    "One-third of the tenants have children, and two of them play violin.",
+                    "One-third of the tenants have children, while two play the violin.",
+                    "One-third of the tenants have children, while two play violin.",
+                    "One-third of the tenants have children, while two of them play the violin.",
+                    "One-third of the tenants have children, while two of them play violin.",
+                    "One-third of tenants have children, and two play the violin.",
+                    "One-third of tenants have children, and two play violin.",
+                    "One-third of tenants have children, and two of them play the violin.",
+                    "One-third of tenants have children, and two of them play violin.",
+                    "One-third of tenants have children, while two play the violin.",
+                    "One-third of tenants have children, while two play violin.",
+                    "One-third of tenants have children, while two of them play the violin.",
+                    "One-third of tenants have children, while two of them play violin.",
+                    "One-third of the residents have children, and two play the violin.",
+                    "One-third of the residents have children, and two play violin.",
+                    "One-third of the residents have children, and two of them play the violin.",
+                    "One-third of the residents have children, and two of them play violin.",
+                    "One-third of the residents have children, while two play the violin.",
+                    "One-third of the residents have children, while two play violin.",
+                    "One-third of the residents have children, while two of them play the violin.",
+                    "One-third of the residents have children, while two of them play violin.",
+                    "One-third of residents have children, and two play the violin.",
+                    "One-third of residents have children, and two play violin.",
+                    "One-third of residents have children, and two of them play the violin.",
+                    "One-third of residents have children, and two of them play violin.",
+                    "One-third of residents have children, while two play the violin.",
+                    "One-third of residents have children, while two play violin.",
+                    "One-third of residents have children, while two of them play the violin.",
+                    "One-third of residents have children, while two of them play violin."
+                  ],
+                  "items": [
+                    "pl.rule.fractions-with-genitive",
+                    "pl.rule.collective-numbers-in-the-cases",
+                    "pl.noun.lokator",
+                    "pl.noun.skrzypce"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "W razie potrzeby dzwoń do mnie, nawet dwa razy dziennie.",
+                  "answers": [
+                    "If need be, call me, even twice a day.",
+                    "If need be, call me, even two times a day.",
+                    "If need be, phone me, even twice a day.",
+                    "If need be, phone me, even two times a day.",
+                    "If need be, ring me, even twice a day.",
+                    "If need be, ring me, even two times a day.",
+                    "If need be, give me a call, even twice a day.",
+                    "If need be, give me a call, even two times a day.",
+                    "If necessary, call me, even twice a day.",
+                    "If necessary, call me, even two times a day.",
+                    "If necessary, phone me, even twice a day.",
+                    "If necessary, phone me, even two times a day.",
+                    "If necessary, ring me, even twice a day.",
+                    "If necessary, ring me, even two times a day.",
+                    "If necessary, give me a call, even twice a day.",
+                    "If necessary, give me a call, even two times a day.",
+                    "If needed, call me, even twice a day.",
+                    "If needed, call me, even two times a day.",
+                    "If needed, phone me, even twice a day.",
+                    "If needed, phone me, even two times a day.",
+                    "If needed, ring me, even twice a day.",
+                    "If needed, ring me, even two times a day.",
+                    "If needed, give me a call, even twice a day.",
+                    "If needed, give me a call, even two times a day.",
+                    "In case of need, call me, even twice a day.",
+                    "In case of need, call me, even two times a day.",
+                    "In case of need, phone me, even twice a day.",
+                    "In case of need, phone me, even two times a day.",
+                    "In case of need, ring me, even twice a day.",
+                    "In case of need, ring me, even two times a day.",
+                    "In case of need, give me a call, even twice a day.",
+                    "In case of need, give me a call, even two times a day.",
+                    "If you need to, call me, even twice a day.",
+                    "If you need to, call me, even two times a day.",
+                    "If you need to, phone me, even twice a day.",
+                    "If you need to, phone me, even two times a day.",
+                    "If you need to, ring me, even twice a day.",
+                    "If you need to, ring me, even two times a day.",
+                    "If you need to, give me a call, even twice a day.",
+                    "If you need to, give me a call, even two times a day.",
+                    "Call me if need be, even twice a day.",
+                    "Call me if need be, even two times a day.",
+                    "Call me if necessary, even twice a day.",
+                    "Call me if necessary, even two times a day.",
+                    "Call me if needed, even twice a day.",
+                    "Call me if needed, even two times a day.",
+                    "Call me in case of need, even twice a day.",
+                    "Call me in case of need, even two times a day.",
+                    "Call me if you need to, even twice a day.",
+                    "Call me if you need to, even two times a day.",
+                    "Phone me if need be, even twice a day.",
+                    "Phone me if need be, even two times a day.",
+                    "Phone me if necessary, even twice a day.",
+                    "Phone me if necessary, even two times a day.",
+                    "Phone me if needed, even twice a day.",
+                    "Phone me if needed, even two times a day.",
+                    "Phone me in case of need, even twice a day.",
+                    "Phone me in case of need, even two times a day.",
+                    "Phone me if you need to, even twice a day.",
+                    "Phone me if you need to, even two times a day.",
+                    "Ring me if need be, even twice a day.",
+                    "Ring me if need be, even two times a day.",
+                    "Ring me if necessary, even twice a day.",
+                    "Ring me if necessary, even two times a day.",
+                    "Ring me if needed, even twice a day.",
+                    "Ring me if needed, even two times a day.",
+                    "Ring me in case of need, even twice a day.",
+                    "Ring me in case of need, even two times a day.",
+                    "Ring me if you need to, even twice a day.",
+                    "Ring me if you need to, even two times a day."
+                  ],
+                  "items": [
+                    "pl.rule.set-phrases-with-raz",
+                    "pl.rule.counting-with-razy",
+                    "pl.noun.potrzeba"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz. Napisz liczby słowami.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the numbers as words."
+              },
+              "text": [],
+              "dictation": [
+                "Kredyt trzeba oddać w ciągu piętnastu lat.",
+                "Zamek zbudowano w tysiąc trzysta sześćdziesiątym roku.",
+                "Wystawa jest otwarta do trzydziestego pierwszego sierpnia.",
+                "Truskawki były po czternaście złotych za kilo.",
+                "Trzy czwarte młodzieży uczy się angielskiego.",
+                "Autobus jeździ tu tylko dwa razy dziennie."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Opowiedz o swoim życiu w liczbach. Napisz osiem zdań. Napisz, kiedy się urodziłaś albo urodziłeś, i podaj dzień, miesiąc i rok. Napisz, ile dzieci było w twojej rodzinie, kto jest starszy i o ile lat. Napisz, gdzie mieszkałaś albo mieszkałeś w jakichś latach, na przykład „w latach dziewięćdziesiątych”. Napisz też, od ilu lat mieszkasz tam, gdzie teraz, ile metrów albo ile pokoi ma twój dom lub twoje mieszkanie, na co wydajesz połowę albo jedną trzecią pieniędzy i co robisz raz w tygodniu albo co roku. Napisz wszystkie liczby i daty słowami. Używaj form, które do ciebie pasują. Możesz też napisać o osobie, którą znasz.",
+                "english": "Tell the story of your life in numbers. Write eight sentences. Write when you were born, and give the day, the month, and the year. Write how many children there were in your family, who is older, and by how many years. Write where you lived in a certain decade, for example *w latach dziewięćdziesiątych*. Write also for how many years you have lived where you live now, how many meters or how many rooms your house or your apartment has, what you spend a half or a third of your money on, and what you do once a week or every year. Write all the numbers and dates in words. Use the forms that fit you. You can also write about a person you know."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.year-after-a-day",
+                    "pl.rule.naming-the-day-and-dating",
+                    "pl.rule.decades-with-lata",
+                    "pl.rule.difference-with-o",
+                    "pl.rule.collective-numbers-in-the-cases",
+                    "pl.rule.rok-and-lata",
+                    "pl.rule.five-and-above-in-u-and-oma",
+                    "pl.rule.fractions-with-genitive",
+                    "pl.rule.counting-with-razy",
+                    "pl.rule.set-phrases-with-rok"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

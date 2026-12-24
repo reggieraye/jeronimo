@@ -2,7 +2,7 @@
 
 Where the build stands, what is unfinished, and the next step. Rewrite this at the end of every session. Decisions are in `docs/decisions.md`, and this document does not repeat them.
 
-Last written on December 23, 2026.
+Last written on December 24, 2026.
 
 ## Where things stand
 
@@ -26,9 +26,10 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 6 | Written, merged, proofread, given review tests, and walked through. All are drafts. Sixteen units, 78 lessons |
-| B1, Unit 7 | Five authors were writing on the evening of December 23. Their folders are `.drafts/b1u7/s1` to `s5` |
-| B1, Unit 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 7 | Written, merged, proofread, given review tests, and walked through. All are drafts. Seventeen units, 83 lessons |
+| B1, Unit 8 | Lessons 1, 2, 4, and 5 are written and NOT merged, in `.drafts/b1u8/`. Lesson 3 was still being written on December 24 |
+| B2, Unit 1 | Five authors were writing on December 24. Their folders are `.drafts/b2u1/s1` to `s5` |
+| B2, Units 2 to 8 | Outlined in `docs/outlines/`. Not written |
 | C1 | All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check. Not written |
 
 ### To take up the work
@@ -53,7 +54,7 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 
 ### Waiting for Reggie
 
-- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 154, for A1, Units 2 to 5, A2, Units 2 to 5, and B1, Units 1 to 6. He has not answered on any of them.
+- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 162, for A1, Units 2 to 5, A2, Units 2 to 5, and B1, Units 1 to 7. He has not answered on any of them.
 - **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart. See "Unfinished".
 - **Vulgar words.** The outline of B1, Unit 8, plans a table of sixteen that includes *kurwa*, *wkurwiać*, and *pierdolić* for recognition only. Claude thinks they belong, since a learner hears them constantly. Nothing is written from that outline yet.
 - **The units themselves.** He has read parts of Polish A1 in the app and has approved no unit.
@@ -83,6 +84,7 @@ After Polish: build the Mac app for his mother. Then design mockups for search, 
 - **Not verified in Polish B1, Unit 4.** Each lesson's `provenance` says what was not checked. The story of Wojtek the bear carrying crates at Monte Cassino is told as fact, and the English Wikipedia says it has been debated. The artists of two pictures in line, the dentist and the standing bear, are unknown. The plate of the lesson on the instrumental is 1,200 pixels wide. Two statements on the vocative rest on a proofreader's memory of the handbooks: a surname after *panie* stays in the nominative, and a first name alone is often left in the nominative in speech.
 - **Not verified in Polish B1, Unit 5.** Each lesson's `provenance` says what was not checked. The proverb *Dobry towar sam się chwali* is given from memory, where the outline had *Dobre się samo chwali*, and no dictionary of proverbs was opened. That the driver of the black Volga was never found rests on an extract of one article. The plate of the lesson on *być* and *zostać* is by the German painter Adolph Menzel, and shows the ironworks at Königshütte, now Chorzów. Two plates are small: Gierymski's winter town is 1,122 pixels wide, and Peszka's Kołłątaj is 1,066.
 - **Not verified in Polish B1, Unit 6.** Each lesson's `provenance` says what was not checked. The rules on headlines and set phrases of the news were written from knowledge, and a proofreader found them accurate. Two prints are given to Franciszek Kostrzewski on the strength of the initials F.K. and their category on Wikimedia Commons. The passage *Nauczając, uczymy się* stands where the outline had a proverb for which no source was found. The hot tea after the winter swim has no source.
+- **Not verified in Polish B1, Unit 7.** Each lesson's `provenance` says what was not checked. The reading on Grunwald puts the loss of Gdańsk in 1309, and the town itself fell in November 1308. Two proverbs and a Gospel verse were seen only as extracts of Wikisource. The American dates in a conversation were not looked up. One row of the census table, on people under 18, is not in the provenance.
 - **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
