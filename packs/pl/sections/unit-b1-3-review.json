@@ -1,0 +1,1305 @@
+{
+  "id": "unit-b1-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the two kinds of verb in depth",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Napisz drugi czasownik tej pary. Te czasowniki są nowe, ale ich pary są zbudowane tak samo jak pary, które znasz.",
+                "english": "Fill in the gap. Write the other verb of the pair. These verbs are new, but their pairs are built in the same way as pairs that you know."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___, odpisać (to write back)",
+                  "answers": [
+                    "odpisywać",
+                    "odpisywać, odpisać",
+                    "Odpisywać",
+                    "Odpisywać, odpisać"
+                  ],
+                  "items": [
+                    "pl.rule.suffix-ywac",
+                    "pl.verb.zapisywac"
+                  ]
+                },
+                {
+                  "prompt": "___, podkreślić (to underline)",
+                  "answers": [
+                    "podkreślać",
+                    "podkreślać, podkreślić",
+                    "Podkreślać",
+                    "Podkreślać, podkreślić"
+                  ],
+                  "items": [
+                    "pl.rule.suffix-ac",
+                    "pl.verb.skreslac"
+                  ]
+                },
+                {
+                  "prompt": "___, mrugnąć (to wink)",
+                  "answers": [
+                    "mrugać",
+                    "mrugać, mrugnąć",
+                    "Mrugać",
+                    "Mrugać, mrugnąć"
+                  ],
+                  "items": [
+                    "pl.rule.nac-one-short-act",
+                    "pl.verb.kichac"
+                  ]
+                },
+                {
+                  "prompt": "odkładać, ___ (to put away)",
+                  "answers": [
+                    "odłożyć",
+                    "odkładać, odłożyć",
+                    "Odłożyć",
+                    "Odkładać, odłożyć"
+                  ],
+                  "items": [
+                    "pl.rule.pairs-by-heart",
+                    "pl.verb.wkladac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Sześć zdań to jedna historia. Wybierz czasownik, który pasuje, i napisz go w czasie przeszłym.",
+                "english": "Fill in the gap. The six sentences tell one story. Choose the verb that fits, and write it in the past tense."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Kiedyś Marta zwykle ___ o jedenastej wieczorem. (zasypiać, zasnąć)",
+                  "answers": [
+                    "zasypiała",
+                    "Kiedyś Marta zwykle zasypiała o jedenastej wieczorem.",
+                    "Zasypiała"
+                  ],
+                  "items": [
+                    "pl.verb.zasypiac",
+                    "pl.rule.habit-or-single-act-past"
+                  ]
+                },
+                {
+                  "prompt": "Ale w zeszły wtorek Marta długo pracowała i ___ dopiero o trzeciej w nocy. (zasypiać, zasnąć)",
+                  "answers": [
+                    "zasnęła",
+                    "Ale w zeszły wtorek Marta długo pracowała i zasnęła dopiero o trzeciej w nocy.",
+                    "Zasnęła"
+                  ],
+                  "items": [
+                    "pl.verb.zasypiac",
+                    "pl.rule.habit-or-single-act-past"
+                  ]
+                },
+                {
+                  "prompt": "W środę rano budzik zadzwonił, ale Marta od razu go ___ i spała dalej. (wyłączać, wyłączyć)",
+                  "answers": [
+                    "wyłączyła",
+                    "W środę rano budzik zadzwonił, ale Marta od razu go wyłączyła i spała dalej.",
+                    "Wyłączyła"
+                  ],
+                  "items": [
+                    "pl.verb.wylaczac",
+                    "pl.noun.budzik",
+                    "pl.rule.chain-of-finished-acts"
+                  ]
+                },
+                {
+                  "prompt": "O dziewiątej Marta wciąż ___ się w łazience, kiedy nagle ktoś zapukał do drzwi. (czesać, uczesać)",
+                  "answers": [
+                    "czesała",
+                    "O dziewiątej Marta wciąż czesała się w łazience, kiedy nagle ktoś zapukał do drzwi.",
+                    "Czesała",
+                    "czesała się",
+                    "Czesała się"
+                  ],
+                  "items": [
+                    "pl.verb.czesac-sie",
+                    "pl.rule.act-interrupted"
+                  ]
+                },
+                {
+                  "prompt": "To był kolega z pracy z ważnym formularzem. Marta szybko ___ formularz i wróciła do łazienki. (podpisywać, podpisać)",
+                  "answers": [
+                    "podpisała",
+                    "To był kolega z pracy z ważnym formularzem. Marta szybko podpisała formularz i wróciła do łazienki.",
+                    "Podpisała"
+                  ],
+                  "items": [
+                    "pl.verb.podpisywac",
+                    "pl.noun.formularz",
+                    "pl.rule.suffix-ywac",
+                    "pl.rule.chain-of-finished-acts"
+                  ]
+                },
+                {
+                  "prompt": "Wieczorem Marta zadzwoniła do babci, która zawsze ___, że człowiek musi się wyspać. (mawiać, powiedzieć)",
+                  "answers": [
+                    "mawiała",
+                    "Wieczorem Marta zadzwoniła do babci, która zawsze mawiała, że człowiek musi się wyspać.",
+                    "Mawiała"
+                  ],
+                  "items": [
+                    "pl.verb.mawiac",
+                    "pl.rule.verbs-of-habit"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Napisz zdanie jeszcze raz i dodaj „nie”. Zmień czasownik i formę innych słów, kiedy trzeba. Na przykład: „Zamknij okno.” – „Nie zamykaj okna.”",
+                "english": "Write the sentence again, and add *nie*. Change the verb and the form of other words where you need to. For example, *Zamknij okno* becomes *Nie zamykaj okna*."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Włącz komputer w biurze.",
+                  "answers": [
+                    "Nie włączaj komputera w biurze.",
+                    "Nie włączaj w biurze komputera.",
+                    "W biurze nie włączaj komputera."
+                  ],
+                  "items": [
+                    "pl.verb.wlaczac",
+                    "pl.rule.order-and-prohibition"
+                  ]
+                },
+                {
+                  "prompt": "Otwórz list od sąsiada.",
+                  "answers": [
+                    "Nie otwieraj listu od sąsiada.",
+                    "Listu od sąsiada nie otwieraj."
+                  ],
+                  "items": [
+                    "pl.verb.otwierac",
+                    "pl.rule.order-and-prohibition"
+                  ]
+                },
+                {
+                  "prompt": "Niech pani zgasi lampę.",
+                  "answers": [
+                    "Niech pani nie gasi lampy.",
+                    "Niech pani lampy nie gasi."
+                  ],
+                  "items": [
+                    "pl.verb.gasic",
+                    "pl.noun.lampa",
+                    "pl.rule.order-and-prohibition"
+                  ]
+                },
+                {
+                  "prompt": "Musisz podlać kwiaty.",
+                  "answers": [
+                    "Nie musisz podlewać kwiatów.",
+                    "Nie musisz kwiatów podlewać.",
+                    "Kwiatów nie musisz podlewać."
+                  ],
+                  "items": [
+                    "pl.verb.podlewac",
+                    "pl.rule.nie-with-imperfective-infinitive"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Osiem zdań to jedna historia. Wybierz czasownik, który pasuje, i napisz go w formie, którą widzisz w nawiasie. Dwa rozkazy to ostrzeżenia dla osoby, której mówisz „ty”.",
+                "english": "Fill in the gap. The eight sentences tell one story. Choose the verb that fits, and write it in the form that is named in parentheses. *Czas przeszły* is the past, *czas przyszły* is the future, and *rozkaz* is an order. The two orders are warnings to a person whom you call *ty*."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Dwa lata temu Tomek ___ Olę w pociągu do Gdyni. (znać, poznać; czas przeszły)",
+                  "answers": [
+                    "poznał",
+                    "Dwa lata temu Tomek poznał Olę w pociągu do Gdyni.",
+                    "Poznał"
+                  ],
+                  "items": [
+                    "pl.verb.poznac",
+                    "pl.rule.znac-and-poznac"
+                  ]
+                },
+                {
+                  "prompt": "Ola była wesoła i miła, więc Tomek od razu ją ___. (lubić, polubić; czas przeszły)",
+                  "answers": [
+                    "polubił",
+                    "Ola była wesoła i miła, więc Tomek od razu ją polubił.",
+                    "Polubił"
+                  ],
+                  "items": [
+                    "pl.verb.polubic",
+                    "pl.rule.verbs-only-perfective"
+                  ]
+                },
+                {
+                  "prompt": "Po miesiącu Tomek ___ od jej brata, że Ola pięknie śpiewa. (wiedzieć, dowiedzieć się; czas przeszły)",
+                  "answers": [
+                    "dowiedział się",
+                    "Po miesiącu Tomek dowiedział się od jej brata, że Ola pięknie śpiewa.",
+                    "Dowiedział się",
+                    "się dowiedział",
+                    "Po miesiącu Tomek się dowiedział od jej brata, że Ola pięknie śpiewa.",
+                    "Się dowiedział"
+                  ],
+                  "items": [
+                    "pl.verb.dowiadywac-sie",
+                    "pl.rule.znac-and-poznac"
+                  ]
+                },
+                {
+                  "prompt": "Potem Tomek ___ chodzić na jej koncerty, bo lubił słuchać, jak Ola śpiewa. (zacząć, przestać; czas przeszły)",
+                  "answers": [
+                    "zaczął",
+                    "Potem Tomek zaczął chodzić na jej koncerty, bo lubił słuchać, jak Ola śpiewa.",
+                    "Zaczął"
+                  ],
+                  "items": [
+                    "pl.verb.zaczac",
+                    "pl.rule.beginning-verb-with-imperfective"
+                  ]
+                },
+                {
+                  "prompt": "Na początku Tomek i Ola często się kłócili, ale w końcu ___ się kłócić. (przestawać, przestać; czas przeszły)",
+                  "answers": [
+                    "przestali",
+                    "Na początku Tomek i Ola często się kłócili, ale w końcu przestali się kłócić.",
+                    "Przestali",
+                    "przestali się",
+                    "Przestali się"
+                  ],
+                  "items": [
+                    "pl.verb.przestawac",
+                    "pl.rule.beginning-verb-with-imperfective"
+                  ]
+                },
+                {
+                  "prompt": "Dzisiaj Ola śpiewa w teatrze i mówi do Tomka: „Tu jest twój bilet, tylko go nie ___!” (gubić, zgubić; rozkaz)",
+                  "answers": [
+                    "zgub",
+                    "Dzisiaj Ola śpiewa w teatrze i mówi do Tomka: „Tu jest twój bilet, tylko go nie zgub!”",
+                    "Dzisiaj Ola śpiewa w teatrze i mówi do Tomka: \"Tu jest twój bilet, tylko go nie zgub!\"",
+                    "Dzisiaj Ola śpiewa w teatrze i mówi do Tomka: “Tu jest twój bilet, tylko go nie zgub!”",
+                    "Zgub"
+                  ],
+                  "items": [
+                    "pl.rule.warning-with-perfective"
+                  ]
+                },
+                {
+                  "prompt": "Koncert ___ o dziesiątej, a potem Tomek ugotuje dla Oli zupę. (kończyć się, skończyć się; czas przyszły)",
+                  "answers": [
+                    "skończy się",
+                    "Koncert skończy się o dziesiątej, a potem Tomek ugotuje dla Oli zupę.",
+                    "Skończy się",
+                    "się skończy",
+                    "Koncert się skończy o dziesiątej, a potem Tomek ugotuje dla Oli zupę.",
+                    "Się skończy"
+                  ],
+                  "items": [
+                    "pl.verb.konczyc",
+                    "pl.rule.zaczyna-sie-for-a-thing"
+                  ]
+                },
+                {
+                  "prompt": "Tomek na pewno powie Oli: „Zupa jest gorąca, tylko się nie ___!” (parzyć, oparzyć; rozkaz)",
+                  "answers": [
+                    "oparz",
+                    "Tomek na pewno powie Oli: „Zupa jest gorąca, tylko się nie oparz!”",
+                    "Tomek na pewno powie Oli: \"Zupa jest gorąca, tylko się nie oparz!\"",
+                    "Tomek na pewno powie Oli: “Zupa jest gorąca, tylko się nie oparz!”",
+                    "Oparz"
+                  ],
+                  "items": [
+                    "pl.verb.parzyc-sie",
+                    "pl.rule.warning-with-perfective"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "Grandpa put on his glasses and signed the form.",
+                  "answers": [
+                    "Dziadek włożył okulary i podpisał formularz.",
+                    "Dziadek włożył okulary i podpisał ten formularz.",
+                    "Dziadek włożył swoje okulary i podpisał formularz.",
+                    "Dziadek włożył swoje okulary i podpisał ten formularz.",
+                    "Dziadek założył okulary i podpisał formularz.",
+                    "Dziadek założył okulary i podpisał ten formularz.",
+                    "Dziadek założył swoje okulary i podpisał formularz.",
+                    "Dziadek założył swoje okulary i podpisał ten formularz.",
+                    "Mój dziadek włożył okulary i podpisał formularz.",
+                    "Mój dziadek włożył okulary i podpisał ten formularz.",
+                    "Mój dziadek włożył swoje okulary i podpisał formularz.",
+                    "Mój dziadek włożył swoje okulary i podpisał ten formularz.",
+                    "Mój dziadek założył okulary i podpisał formularz.",
+                    "Mój dziadek założył okulary i podpisał ten formularz.",
+                    "Mój dziadek założył swoje okulary i podpisał formularz.",
+                    "Mój dziadek założył swoje okulary i podpisał ten formularz."
+                  ],
+                  "items": [
+                    "pl.verb.wkladac",
+                    "pl.verb.podpisywac",
+                    "pl.noun.formularz",
+                    "pl.rule.pairs-by-heart"
+                  ]
+                },
+                {
+                  "prompt": "I got up at six every day, but once I overslept.",
+                  "answers": [
+                    "Codziennie wstawałam o szóstej, ale raz zaspałam.",
+                    "Codziennie wstawałam o szóstej, ale zaspałam raz.",
+                    "Codziennie wstawałam o szóstej, ale jeden raz zaspałam.",
+                    "Codziennie wstawałam o szóstej, ale pewnego dnia zaspałam.",
+                    "Codziennie wstawałam o szóstej, ale kiedyś zaspałam.",
+                    "Wstawałam codziennie o szóstej, ale raz zaspałam.",
+                    "Wstawałam codziennie o szóstej, ale zaspałam raz.",
+                    "Wstawałam codziennie o szóstej, ale jeden raz zaspałam.",
+                    "Wstawałam codziennie o szóstej, ale pewnego dnia zaspałam.",
+                    "Wstawałam codziennie o szóstej, ale kiedyś zaspałam.",
+                    "Wstawałam o szóstej codziennie, ale raz zaspałam.",
+                    "Wstawałam o szóstej codziennie, ale zaspałam raz.",
+                    "Wstawałam o szóstej codziennie, ale jeden raz zaspałam.",
+                    "Wstawałam o szóstej codziennie, ale pewnego dnia zaspałam.",
+                    "Wstawałam o szóstej codziennie, ale kiedyś zaspałam.",
+                    "Codziennie o szóstej wstawałam, ale raz zaspałam.",
+                    "Codziennie o szóstej wstawałam, ale zaspałam raz.",
+                    "Codziennie o szóstej wstawałam, ale jeden raz zaspałam.",
+                    "Codziennie o szóstej wstawałam, ale pewnego dnia zaspałam.",
+                    "Codziennie o szóstej wstawałam, ale kiedyś zaspałam.",
+                    "Każdego dnia wstawałam o szóstej, ale raz zaspałam.",
+                    "Każdego dnia wstawałam o szóstej, ale zaspałam raz.",
+                    "Każdego dnia wstawałam o szóstej, ale jeden raz zaspałam.",
+                    "Każdego dnia wstawałam o szóstej, ale pewnego dnia zaspałam.",
+                    "Każdego dnia wstawałam o szóstej, ale kiedyś zaspałam.",
+                    "Wstawałam każdego dnia o szóstej, ale raz zaspałam.",
+                    "Wstawałam każdego dnia o szóstej, ale zaspałam raz.",
+                    "Wstawałam każdego dnia o szóstej, ale jeden raz zaspałam.",
+                    "Wstawałam każdego dnia o szóstej, ale pewnego dnia zaspałam.",
+                    "Wstawałam każdego dnia o szóstej, ale kiedyś zaspałam.",
+                    "Wstawałam o szóstej każdego dnia, ale raz zaspałam.",
+                    "Wstawałam o szóstej każdego dnia, ale zaspałam raz.",
+                    "Wstawałam o szóstej każdego dnia, ale jeden raz zaspałam.",
+                    "Wstawałam o szóstej każdego dnia, ale pewnego dnia zaspałam.",
+                    "Wstawałam o szóstej każdego dnia, ale kiedyś zaspałam.",
+                    "Ja codziennie wstawałam o szóstej, ale raz zaspałam.",
+                    "Ja codziennie wstawałam o szóstej, ale zaspałam raz.",
+                    "Ja codziennie wstawałam o szóstej, ale jeden raz zaspałam.",
+                    "Ja codziennie wstawałam o szóstej, ale pewnego dnia zaspałam.",
+                    "Ja codziennie wstawałam o szóstej, ale kiedyś zaspałam.",
+                    "Codziennie wstawałem o szóstej, ale raz zaspałem.",
+                    "Codziennie wstawałem o szóstej, ale zaspałem raz.",
+                    "Codziennie wstawałem o szóstej, ale jeden raz zaspałem.",
+                    "Codziennie wstawałem o szóstej, ale pewnego dnia zaspałem.",
+                    "Codziennie wstawałem o szóstej, ale kiedyś zaspałem.",
+                    "Wstawałem codziennie o szóstej, ale raz zaspałem.",
+                    "Wstawałem codziennie o szóstej, ale zaspałem raz.",
+                    "Wstawałem codziennie o szóstej, ale jeden raz zaspałem.",
+                    "Wstawałem codziennie o szóstej, ale pewnego dnia zaspałem.",
+                    "Wstawałem codziennie o szóstej, ale kiedyś zaspałem.",
+                    "Wstawałem o szóstej codziennie, ale raz zaspałem.",
+                    "Wstawałem o szóstej codziennie, ale zaspałem raz.",
+                    "Wstawałem o szóstej codziennie, ale jeden raz zaspałem.",
+                    "Wstawałem o szóstej codziennie, ale pewnego dnia zaspałem.",
+                    "Wstawałem o szóstej codziennie, ale kiedyś zaspałem.",
+                    "Codziennie o szóstej wstawałem, ale raz zaspałem.",
+                    "Codziennie o szóstej wstawałem, ale zaspałem raz.",
+                    "Codziennie o szóstej wstawałem, ale jeden raz zaspałem.",
+                    "Codziennie o szóstej wstawałem, ale pewnego dnia zaspałem.",
+                    "Codziennie o szóstej wstawałem, ale kiedyś zaspałem.",
+                    "Każdego dnia wstawałem o szóstej, ale raz zaspałem.",
+                    "Każdego dnia wstawałem o szóstej, ale zaspałem raz.",
+                    "Każdego dnia wstawałem o szóstej, ale jeden raz zaspałem.",
+                    "Każdego dnia wstawałem o szóstej, ale pewnego dnia zaspałem.",
+                    "Każdego dnia wstawałem o szóstej, ale kiedyś zaspałem.",
+                    "Wstawałem każdego dnia o szóstej, ale raz zaspałem.",
+                    "Wstawałem każdego dnia o szóstej, ale zaspałem raz.",
+                    "Wstawałem każdego dnia o szóstej, ale jeden raz zaspałem.",
+                    "Wstawałem każdego dnia o szóstej, ale pewnego dnia zaspałem.",
+                    "Wstawałem każdego dnia o szóstej, ale kiedyś zaspałem.",
+                    "Wstawałem o szóstej każdego dnia, ale raz zaspałem.",
+                    "Wstawałem o szóstej każdego dnia, ale zaspałem raz.",
+                    "Wstawałem o szóstej każdego dnia, ale jeden raz zaspałem.",
+                    "Wstawałem o szóstej każdego dnia, ale pewnego dnia zaspałem.",
+                    "Wstawałem o szóstej każdego dnia, ale kiedyś zaspałem.",
+                    "Ja codziennie wstawałem o szóstej, ale raz zaspałem.",
+                    "Ja codziennie wstawałem o szóstej, ale zaspałem raz.",
+                    "Ja codziennie wstawałem o szóstej, ale jeden raz zaspałem.",
+                    "Ja codziennie wstawałem o szóstej, ale pewnego dnia zaspałem.",
+                    "Ja codziennie wstawałem o szóstej, ale kiedyś zaspałem."
+                  ],
+                  "items": [
+                    "pl.verb.zaspac",
+                    "pl.rule.habit-or-single-act-past"
+                  ]
+                },
+                {
+                  "prompt": "Do not touch the iron, and do not burn yourself! (Warn a friend.)",
+                  "answers": [
+                    "Nie dotykaj żelazka i nie oparz się!",
+                    "Nie dotykaj żelazka i się nie oparz!",
+                    "Nie dotykaj żelazka, nie oparz się!",
+                    "Nie dotykaj żelazka i nie poparz się!",
+                    "Nie dotykaj żelazka i się nie poparz!",
+                    "Nie dotykaj żelazka, nie poparz się!",
+                    "Nie ruszaj żelazka i nie oparz się!",
+                    "Nie ruszaj żelazka i się nie oparz!",
+                    "Nie ruszaj żelazka, nie oparz się!",
+                    "Nie ruszaj żelazka i nie poparz się!",
+                    "Nie ruszaj żelazka i się nie poparz!",
+                    "Nie ruszaj żelazka, nie poparz się!"
+                  ],
+                  "items": [
+                    "pl.verb.dotykac",
+                    "pl.noun.zelazko",
+                    "pl.verb.parzyc-sie",
+                    "pl.rule.order-and-prohibition",
+                    "pl.rule.warning-with-perfective"
+                  ]
+                },
+                {
+                  "prompt": "It stopped raining, and the children began to play.",
+                  "answers": [
+                    "Przestało padać i dzieci zaczęły się bawić.",
+                    "Przestało padać i dzieci zaczęły bawić się.",
+                    "Przestało padać, a dzieci zaczęły się bawić.",
+                    "Przestało padać, a dzieci zaczęły bawić się.",
+                    "Deszcz przestał padać i dzieci zaczęły się bawić.",
+                    "Deszcz przestał padać i dzieci zaczęły bawić się.",
+                    "Deszcz przestał padać, a dzieci zaczęły się bawić.",
+                    "Deszcz przestał padać, a dzieci zaczęły bawić się.",
+                    "Przestał padać deszcz i dzieci zaczęły się bawić.",
+                    "Przestał padać deszcz i dzieci zaczęły bawić się.",
+                    "Przestał padać deszcz, a dzieci zaczęły się bawić.",
+                    "Przestał padać deszcz, a dzieci zaczęły bawić się."
+                  ],
+                  "items": [
+                    "pl.verb.przestawac",
+                    "pl.verb.zaczac",
+                    "pl.rule.beginning-verb-with-imperfective"
+                  ]
+                },
+                {
+                  "prompt": "Marek quit smoking, but his brother still smokes.",
+                  "answers": [
+                    "Marek rzucił palenie, ale jego brat nadal pali.",
+                    "Marek rzucił palenie, ale jego brat dalej pali.",
+                    "Marek rzucił palenie, ale jego brat wciąż pali.",
+                    "Marek rzucił palenie, ale jego brat ciągle pali.",
+                    "Marek rzucił palenie, ale jego brat jeszcze pali.",
+                    "Marek rzucił palenie, a jego brat nadal pali.",
+                    "Marek rzucił palenie, a jego brat dalej pali.",
+                    "Marek rzucił palenie, a jego brat wciąż pali.",
+                    "Marek rzucił palenie, a jego brat ciągle pali.",
+                    "Marek rzucił palenie, a jego brat jeszcze pali.",
+                    "Marek przestał palić, ale jego brat nadal pali.",
+                    "Marek przestał palić, ale jego brat dalej pali.",
+                    "Marek przestał palić, ale jego brat wciąż pali.",
+                    "Marek przestał palić, ale jego brat ciągle pali.",
+                    "Marek przestał palić, ale jego brat jeszcze pali.",
+                    "Marek przestał palić, a jego brat nadal pali.",
+                    "Marek przestał palić, a jego brat dalej pali.",
+                    "Marek przestał palić, a jego brat wciąż pali.",
+                    "Marek przestał palić, a jego brat ciągle pali.",
+                    "Marek przestał palić, a jego brat jeszcze pali.",
+                    "Marek rzucił papierosy, ale jego brat nadal pali.",
+                    "Marek rzucił papierosy, ale jego brat dalej pali.",
+                    "Marek rzucił papierosy, ale jego brat wciąż pali.",
+                    "Marek rzucił papierosy, ale jego brat ciągle pali.",
+                    "Marek rzucił papierosy, ale jego brat jeszcze pali.",
+                    "Marek rzucił papierosy, a jego brat nadal pali.",
+                    "Marek rzucił papierosy, a jego brat dalej pali.",
+                    "Marek rzucił papierosy, a jego brat wciąż pali.",
+                    "Marek rzucił papierosy, a jego brat ciągle pali.",
+                    "Marek rzucił papierosy, a jego brat jeszcze pali."
+                  ],
+                  "items": [
+                    "pl.verb.rzucac",
+                    "pl.verb.palic",
+                    "pl.word.nadal",
+                    "pl.rule.nadal-and-juz-nie"
+                  ]
+                },
+                {
+                  "prompt": "I met Ewa at school, and we have known each other for ten years.",
+                  "answers": [
+                    "Poznałam Ewę w szkole i znamy się od dziesięciu lat.",
+                    "Poznałam Ewę w szkole i znamy się już od dziesięciu lat.",
+                    "Poznałam Ewę w szkole i znamy się dziesięć lat.",
+                    "Poznałam Ewę w szkole i znamy się już dziesięć lat.",
+                    "Poznałam Ewę w szkole i od dziesięciu lat się znamy.",
+                    "Poznałam Ewę w szkole i już od dziesięciu lat się znamy.",
+                    "Poznałam Ewę w szkole, a znamy się od dziesięciu lat.",
+                    "Poznałam Ewę w szkole, a znamy się już od dziesięciu lat.",
+                    "Poznałam Ewę w szkole, a znamy się dziesięć lat.",
+                    "Poznałam Ewę w szkole, a znamy się już dziesięć lat.",
+                    "Poznałam Ewę w szkole, a od dziesięciu lat się znamy.",
+                    "Poznałam Ewę w szkole, a już od dziesięciu lat się znamy.",
+                    "Ewę poznałam w szkole i znamy się od dziesięciu lat.",
+                    "Ewę poznałam w szkole i znamy się już od dziesięciu lat.",
+                    "Ewę poznałam w szkole i znamy się dziesięć lat.",
+                    "Ewę poznałam w szkole i znamy się już dziesięć lat.",
+                    "Ewę poznałam w szkole i od dziesięciu lat się znamy.",
+                    "Ewę poznałam w szkole i już od dziesięciu lat się znamy.",
+                    "Ewę poznałam w szkole, a znamy się od dziesięciu lat.",
+                    "Ewę poznałam w szkole, a znamy się już od dziesięciu lat.",
+                    "Ewę poznałam w szkole, a znamy się dziesięć lat.",
+                    "Ewę poznałam w szkole, a znamy się już dziesięć lat.",
+                    "Ewę poznałam w szkole, a od dziesięciu lat się znamy.",
+                    "Ewę poznałam w szkole, a już od dziesięciu lat się znamy.",
+                    "W szkole poznałam Ewę i znamy się od dziesięciu lat.",
+                    "W szkole poznałam Ewę i znamy się już od dziesięciu lat.",
+                    "W szkole poznałam Ewę i znamy się dziesięć lat.",
+                    "W szkole poznałam Ewę i znamy się już dziesięć lat.",
+                    "W szkole poznałam Ewę i od dziesięciu lat się znamy.",
+                    "W szkole poznałam Ewę i już od dziesięciu lat się znamy.",
+                    "W szkole poznałam Ewę, a znamy się od dziesięciu lat.",
+                    "W szkole poznałam Ewę, a znamy się już od dziesięciu lat.",
+                    "W szkole poznałam Ewę, a znamy się dziesięć lat.",
+                    "W szkole poznałam Ewę, a znamy się już dziesięć lat.",
+                    "W szkole poznałam Ewę, a od dziesięciu lat się znamy.",
+                    "W szkole poznałam Ewę, a już od dziesięciu lat się znamy.",
+                    "Ja poznałam Ewę w szkole i znamy się od dziesięciu lat.",
+                    "Ja poznałam Ewę w szkole i znamy się już od dziesięciu lat.",
+                    "Ja poznałam Ewę w szkole i znamy się dziesięć lat.",
+                    "Ja poznałam Ewę w szkole i znamy się już dziesięć lat.",
+                    "Ja poznałam Ewę w szkole i od dziesięciu lat się znamy.",
+                    "Ja poznałam Ewę w szkole i już od dziesięciu lat się znamy.",
+                    "Ja poznałam Ewę w szkole, a znamy się od dziesięciu lat.",
+                    "Ja poznałam Ewę w szkole, a znamy się już od dziesięciu lat.",
+                    "Ja poznałam Ewę w szkole, a znamy się dziesięć lat.",
+                    "Ja poznałam Ewę w szkole, a znamy się już dziesięć lat.",
+                    "Ja poznałam Ewę w szkole, a od dziesięciu lat się znamy.",
+                    "Ja poznałam Ewę w szkole, a już od dziesięciu lat się znamy.",
+                    "Poznałem Ewę w szkole i znamy się od dziesięciu lat.",
+                    "Poznałem Ewę w szkole i znamy się już od dziesięciu lat.",
+                    "Poznałem Ewę w szkole i znamy się dziesięć lat.",
+                    "Poznałem Ewę w szkole i znamy się już dziesięć lat.",
+                    "Poznałem Ewę w szkole i od dziesięciu lat się znamy.",
+                    "Poznałem Ewę w szkole i już od dziesięciu lat się znamy.",
+                    "Poznałem Ewę w szkole, a znamy się od dziesięciu lat.",
+                    "Poznałem Ewę w szkole, a znamy się już od dziesięciu lat.",
+                    "Poznałem Ewę w szkole, a znamy się dziesięć lat.",
+                    "Poznałem Ewę w szkole, a znamy się już dziesięć lat.",
+                    "Poznałem Ewę w szkole, a od dziesięciu lat się znamy.",
+                    "Poznałem Ewę w szkole, a już od dziesięciu lat się znamy.",
+                    "Ewę poznałem w szkole i znamy się od dziesięciu lat.",
+                    "Ewę poznałem w szkole i znamy się już od dziesięciu lat.",
+                    "Ewę poznałem w szkole i znamy się dziesięć lat.",
+                    "Ewę poznałem w szkole i znamy się już dziesięć lat.",
+                    "Ewę poznałem w szkole i od dziesięciu lat się znamy.",
+                    "Ewę poznałem w szkole i już od dziesięciu lat się znamy.",
+                    "Ewę poznałem w szkole, a znamy się od dziesięciu lat.",
+                    "Ewę poznałem w szkole, a znamy się już od dziesięciu lat.",
+                    "Ewę poznałem w szkole, a znamy się dziesięć lat.",
+                    "Ewę poznałem w szkole, a znamy się już dziesięć lat.",
+                    "Ewę poznałem w szkole, a od dziesięciu lat się znamy.",
+                    "Ewę poznałem w szkole, a już od dziesięciu lat się znamy.",
+                    "W szkole poznałem Ewę i znamy się od dziesięciu lat.",
+                    "W szkole poznałem Ewę i znamy się już od dziesięciu lat.",
+                    "W szkole poznałem Ewę i znamy się dziesięć lat.",
+                    "W szkole poznałem Ewę i znamy się już dziesięć lat.",
+                    "W szkole poznałem Ewę i od dziesięciu lat się znamy.",
+                    "W szkole poznałem Ewę i już od dziesięciu lat się znamy.",
+                    "W szkole poznałem Ewę, a znamy się od dziesięciu lat.",
+                    "W szkole poznałem Ewę, a znamy się już od dziesięciu lat.",
+                    "W szkole poznałem Ewę, a znamy się dziesięć lat.",
+                    "W szkole poznałem Ewę, a znamy się już dziesięć lat.",
+                    "W szkole poznałem Ewę, a od dziesięciu lat się znamy.",
+                    "W szkole poznałem Ewę, a już od dziesięciu lat się znamy.",
+                    "Ja poznałem Ewę w szkole i znamy się od dziesięciu lat.",
+                    "Ja poznałem Ewę w szkole i znamy się już od dziesięciu lat.",
+                    "Ja poznałem Ewę w szkole i znamy się dziesięć lat.",
+                    "Ja poznałem Ewę w szkole i znamy się już dziesięć lat.",
+                    "Ja poznałem Ewę w szkole i od dziesięciu lat się znamy.",
+                    "Ja poznałem Ewę w szkole i już od dziesięciu lat się znamy.",
+                    "Ja poznałem Ewę w szkole, a znamy się od dziesięciu lat.",
+                    "Ja poznałem Ewę w szkole, a znamy się już od dziesięciu lat.",
+                    "Ja poznałem Ewę w szkole, a znamy się dziesięć lat.",
+                    "Ja poznałem Ewę w szkole, a znamy się już dziesięć lat.",
+                    "Ja poznałem Ewę w szkole, a od dziesięciu lat się znamy.",
+                    "Ja poznałem Ewę w szkole, a już od dziesięciu lat się znamy."
+                  ],
+                  "items": [
+                    "pl.verb.poznac",
+                    "pl.verb.znac",
+                    "pl.rule.znac-and-poznac",
+                    "pl.rule.znamy-sie-od"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Zakonnik zapisywał w kronice wszystko, co widział.",
+                  "answers": [
+                    "The monk wrote down in the chronicle everything he saw.",
+                    "The monk wrote down in the chronicle everything that he saw.",
+                    "The monk wrote down in the chronicle all that he saw.",
+                    "The monk wrote down in a chronicle everything he saw.",
+                    "The monk wrote down in a chronicle everything that he saw.",
+                    "The monk wrote down in a chronicle all that he saw.",
+                    "The monk used to write down in the chronicle everything he saw.",
+                    "The monk used to write down in the chronicle everything that he saw.",
+                    "The monk used to write down in the chronicle all that he saw.",
+                    "The monk used to write down in a chronicle everything he saw.",
+                    "The monk used to write down in a chronicle everything that he saw.",
+                    "The monk used to write down in a chronicle all that he saw.",
+                    "The monk would write down in the chronicle everything he saw.",
+                    "The monk would write down in the chronicle everything that he saw.",
+                    "The monk would write down in the chronicle all that he saw.",
+                    "The monk would write down in a chronicle everything he saw.",
+                    "The monk would write down in a chronicle everything that he saw.",
+                    "The monk would write down in a chronicle all that he saw.",
+                    "The monk was writing down in the chronicle everything he saw.",
+                    "The monk was writing down in the chronicle everything that he saw.",
+                    "The monk was writing down in the chronicle all that he saw.",
+                    "The monk was writing down in a chronicle everything he saw.",
+                    "The monk was writing down in a chronicle everything that he saw.",
+                    "The monk was writing down in a chronicle all that he saw.",
+                    "The monk recorded in the chronicle everything he saw.",
+                    "The monk recorded in the chronicle everything that he saw.",
+                    "The monk recorded in the chronicle all that he saw.",
+                    "The monk recorded in a chronicle everything he saw.",
+                    "The monk recorded in a chronicle everything that he saw.",
+                    "The monk recorded in a chronicle all that he saw.",
+                    "The monk used to record in the chronicle everything he saw.",
+                    "The monk used to record in the chronicle everything that he saw.",
+                    "The monk used to record in the chronicle all that he saw.",
+                    "The monk used to record in a chronicle everything he saw.",
+                    "The monk used to record in a chronicle everything that he saw.",
+                    "The monk used to record in a chronicle all that he saw.",
+                    "The monk would record in the chronicle everything he saw.",
+                    "The monk would record in the chronicle everything that he saw.",
+                    "The monk would record in the chronicle all that he saw.",
+                    "The monk would record in a chronicle everything he saw.",
+                    "The monk would record in a chronicle everything that he saw.",
+                    "The monk would record in a chronicle all that he saw.",
+                    "The monk noted in the chronicle everything he saw.",
+                    "The monk noted in the chronicle everything that he saw.",
+                    "The monk noted in the chronicle all that he saw.",
+                    "The monk noted in a chronicle everything he saw.",
+                    "The monk noted in a chronicle everything that he saw.",
+                    "The monk noted in a chronicle all that he saw.",
+                    "The monk noted down in the chronicle everything he saw.",
+                    "The monk noted down in the chronicle everything that he saw.",
+                    "The monk noted down in the chronicle all that he saw.",
+                    "The monk noted down in a chronicle everything he saw.",
+                    "The monk noted down in a chronicle everything that he saw.",
+                    "The monk noted down in a chronicle all that he saw.",
+                    "A monk wrote down in the chronicle everything he saw.",
+                    "A monk wrote down in the chronicle everything that he saw.",
+                    "A monk wrote down in the chronicle all that he saw.",
+                    "A monk wrote down in a chronicle everything he saw.",
+                    "A monk wrote down in a chronicle everything that he saw.",
+                    "A monk wrote down in a chronicle all that he saw.",
+                    "A monk used to write down in the chronicle everything he saw.",
+                    "A monk used to write down in the chronicle everything that he saw.",
+                    "A monk used to write down in the chronicle all that he saw.",
+                    "A monk used to write down in a chronicle everything he saw.",
+                    "A monk used to write down in a chronicle everything that he saw.",
+                    "A monk used to write down in a chronicle all that he saw.",
+                    "A monk would write down in the chronicle everything he saw.",
+                    "A monk would write down in the chronicle everything that he saw.",
+                    "A monk would write down in the chronicle all that he saw.",
+                    "A monk would write down in a chronicle everything he saw.",
+                    "A monk would write down in a chronicle everything that he saw.",
+                    "A monk would write down in a chronicle all that he saw.",
+                    "A monk was writing down in the chronicle everything he saw.",
+                    "A monk was writing down in the chronicle everything that he saw.",
+                    "A monk was writing down in the chronicle all that he saw.",
+                    "A monk was writing down in a chronicle everything he saw.",
+                    "A monk was writing down in a chronicle everything that he saw.",
+                    "A monk was writing down in a chronicle all that he saw.",
+                    "A monk recorded in the chronicle everything he saw.",
+                    "A monk recorded in the chronicle everything that he saw.",
+                    "A monk recorded in the chronicle all that he saw.",
+                    "A monk recorded in a chronicle everything he saw.",
+                    "A monk recorded in a chronicle everything that he saw.",
+                    "A monk recorded in a chronicle all that he saw.",
+                    "A monk used to record in the chronicle everything he saw.",
+                    "A monk used to record in the chronicle everything that he saw.",
+                    "A monk used to record in the chronicle all that he saw.",
+                    "A monk used to record in a chronicle everything he saw.",
+                    "A monk used to record in a chronicle everything that he saw.",
+                    "A monk used to record in a chronicle all that he saw.",
+                    "A monk would record in the chronicle everything he saw.",
+                    "A monk would record in the chronicle everything that he saw.",
+                    "A monk would record in the chronicle all that he saw.",
+                    "A monk would record in a chronicle everything he saw.",
+                    "A monk would record in a chronicle everything that he saw.",
+                    "A monk would record in a chronicle all that he saw.",
+                    "A monk noted in the chronicle everything he saw.",
+                    "A monk noted in the chronicle everything that he saw.",
+                    "A monk noted in the chronicle all that he saw.",
+                    "A monk noted in a chronicle everything he saw.",
+                    "A monk noted in a chronicle everything that he saw.",
+                    "A monk noted in a chronicle all that he saw.",
+                    "A monk noted down in the chronicle everything he saw.",
+                    "A monk noted down in the chronicle everything that he saw.",
+                    "A monk noted down in the chronicle all that he saw.",
+                    "A monk noted down in a chronicle everything he saw.",
+                    "A monk noted down in a chronicle everything that he saw.",
+                    "A monk noted down in a chronicle all that he saw.",
+                    "The monk wrote down everything he saw in the chronicle.",
+                    "The monk wrote down everything he saw in a chronicle.",
+                    "The monk wrote down everything that he saw in the chronicle.",
+                    "The monk wrote down everything that he saw in a chronicle.",
+                    "The monk wrote down all that he saw in the chronicle.",
+                    "The monk wrote down all that he saw in a chronicle.",
+                    "The monk used to write down everything he saw in the chronicle.",
+                    "The monk used to write down everything he saw in a chronicle.",
+                    "The monk used to write down everything that he saw in the chronicle.",
+                    "The monk used to write down everything that he saw in a chronicle.",
+                    "The monk used to write down all that he saw in the chronicle.",
+                    "The monk used to write down all that he saw in a chronicle.",
+                    "The monk would write down everything he saw in the chronicle.",
+                    "The monk would write down everything he saw in a chronicle.",
+                    "The monk would write down everything that he saw in the chronicle.",
+                    "The monk would write down everything that he saw in a chronicle.",
+                    "The monk would write down all that he saw in the chronicle.",
+                    "The monk would write down all that he saw in a chronicle.",
+                    "The monk was writing down everything he saw in the chronicle.",
+                    "The monk was writing down everything he saw in a chronicle.",
+                    "The monk was writing down everything that he saw in the chronicle.",
+                    "The monk was writing down everything that he saw in a chronicle.",
+                    "The monk was writing down all that he saw in the chronicle.",
+                    "The monk was writing down all that he saw in a chronicle.",
+                    "The monk recorded everything he saw in the chronicle.",
+                    "The monk recorded everything he saw in a chronicle.",
+                    "The monk recorded everything that he saw in the chronicle.",
+                    "The monk recorded everything that he saw in a chronicle.",
+                    "The monk recorded all that he saw in the chronicle.",
+                    "The monk recorded all that he saw in a chronicle.",
+                    "The monk used to record everything he saw in the chronicle.",
+                    "The monk used to record everything he saw in a chronicle.",
+                    "The monk used to record everything that he saw in the chronicle.",
+                    "The monk used to record everything that he saw in a chronicle.",
+                    "The monk used to record all that he saw in the chronicle.",
+                    "The monk used to record all that he saw in a chronicle.",
+                    "The monk would record everything he saw in the chronicle.",
+                    "The monk would record everything he saw in a chronicle.",
+                    "The monk would record everything that he saw in the chronicle.",
+                    "The monk would record everything that he saw in a chronicle.",
+                    "The monk would record all that he saw in the chronicle.",
+                    "The monk would record all that he saw in a chronicle.",
+                    "The monk noted everything he saw in the chronicle.",
+                    "The monk noted everything he saw in a chronicle.",
+                    "The monk noted everything that he saw in the chronicle.",
+                    "The monk noted everything that he saw in a chronicle.",
+                    "The monk noted all that he saw in the chronicle.",
+                    "The monk noted all that he saw in a chronicle.",
+                    "The monk noted down everything he saw in the chronicle.",
+                    "The monk noted down everything he saw in a chronicle.",
+                    "The monk noted down everything that he saw in the chronicle.",
+                    "The monk noted down everything that he saw in a chronicle.",
+                    "The monk noted down all that he saw in the chronicle.",
+                    "The monk noted down all that he saw in a chronicle.",
+                    "A monk wrote down everything he saw in the chronicle.",
+                    "A monk wrote down everything he saw in a chronicle.",
+                    "A monk wrote down everything that he saw in the chronicle.",
+                    "A monk wrote down everything that he saw in a chronicle.",
+                    "A monk wrote down all that he saw in the chronicle.",
+                    "A monk wrote down all that he saw in a chronicle.",
+                    "A monk used to write down everything he saw in the chronicle.",
+                    "A monk used to write down everything he saw in a chronicle.",
+                    "A monk used to write down everything that he saw in the chronicle.",
+                    "A monk used to write down everything that he saw in a chronicle.",
+                    "A monk used to write down all that he saw in the chronicle.",
+                    "A monk used to write down all that he saw in a chronicle.",
+                    "A monk would write down everything he saw in the chronicle.",
+                    "A monk would write down everything he saw in a chronicle.",
+                    "A monk would write down everything that he saw in the chronicle.",
+                    "A monk would write down everything that he saw in a chronicle.",
+                    "A monk would write down all that he saw in the chronicle.",
+                    "A monk would write down all that he saw in a chronicle.",
+                    "A monk was writing down everything he saw in the chronicle.",
+                    "A monk was writing down everything he saw in a chronicle.",
+                    "A monk was writing down everything that he saw in the chronicle.",
+                    "A monk was writing down everything that he saw in a chronicle.",
+                    "A monk was writing down all that he saw in the chronicle.",
+                    "A monk was writing down all that he saw in a chronicle.",
+                    "A monk recorded everything he saw in the chronicle.",
+                    "A monk recorded everything he saw in a chronicle.",
+                    "A monk recorded everything that he saw in the chronicle.",
+                    "A monk recorded everything that he saw in a chronicle.",
+                    "A monk recorded all that he saw in the chronicle.",
+                    "A monk recorded all that he saw in a chronicle.",
+                    "A monk used to record everything he saw in the chronicle.",
+                    "A monk used to record everything he saw in a chronicle.",
+                    "A monk used to record everything that he saw in the chronicle.",
+                    "A monk used to record everything that he saw in a chronicle.",
+                    "A monk used to record all that he saw in the chronicle.",
+                    "A monk used to record all that he saw in a chronicle.",
+                    "A monk would record everything he saw in the chronicle.",
+                    "A monk would record everything he saw in a chronicle.",
+                    "A monk would record everything that he saw in the chronicle.",
+                    "A monk would record everything that he saw in a chronicle.",
+                    "A monk would record all that he saw in the chronicle.",
+                    "A monk would record all that he saw in a chronicle.",
+                    "A monk noted everything he saw in the chronicle.",
+                    "A monk noted everything he saw in a chronicle.",
+                    "A monk noted everything that he saw in the chronicle.",
+                    "A monk noted everything that he saw in a chronicle.",
+                    "A monk noted all that he saw in the chronicle.",
+                    "A monk noted all that he saw in a chronicle.",
+                    "A monk noted down everything he saw in the chronicle.",
+                    "A monk noted down everything he saw in a chronicle.",
+                    "A monk noted down everything that he saw in the chronicle.",
+                    "A monk noted down everything that he saw in a chronicle.",
+                    "A monk noted down all that he saw in the chronicle.",
+                    "A monk noted down all that he saw in a chronicle."
+                  ],
+                  "items": [
+                    "pl.noun.zakonnik",
+                    "pl.verb.zapisywac",
+                    "pl.noun.kronika"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Wczoraj zaspałam i nie zdążyłam się uczesać.",
+                  "answers": [
+                    "Yesterday I overslept and did not have time to comb my hair.",
+                    "Yesterday I overslept and did not have time to do my hair.",
+                    "Yesterday I overslept and did not have time to brush my hair.",
+                    "Yesterday I overslept and didn't have time to comb my hair.",
+                    "Yesterday I overslept and didn't have time to do my hair.",
+                    "Yesterday I overslept and didn't have time to brush my hair.",
+                    "Yesterday I overslept and had no time to comb my hair.",
+                    "Yesterday I overslept and had no time to do my hair.",
+                    "Yesterday I overslept and had no time to brush my hair.",
+                    "Yesterday I overslept and did not manage to comb my hair.",
+                    "Yesterday I overslept and did not manage to do my hair.",
+                    "Yesterday I overslept and did not manage to brush my hair.",
+                    "Yesterday I overslept and didn't manage to comb my hair.",
+                    "Yesterday I overslept and didn't manage to do my hair.",
+                    "Yesterday I overslept and didn't manage to brush my hair.",
+                    "Yesterday I overslept and did not get to comb my hair.",
+                    "Yesterday I overslept and did not get to do my hair.",
+                    "Yesterday I overslept and did not get to brush my hair.",
+                    "Yesterday I overslept and didn't get to comb my hair.",
+                    "Yesterday I overslept and didn't get to do my hair.",
+                    "Yesterday I overslept and didn't get to brush my hair.",
+                    "Yesterday I overslept and was not able to comb my hair.",
+                    "Yesterday I overslept and was not able to do my hair.",
+                    "Yesterday I overslept and was not able to brush my hair.",
+                    "Yesterday I overslept and wasn't able to comb my hair.",
+                    "Yesterday I overslept and wasn't able to do my hair.",
+                    "Yesterday I overslept and wasn't able to brush my hair.",
+                    "I overslept yesterday and did not have time to comb my hair.",
+                    "I overslept yesterday and did not have time to do my hair.",
+                    "I overslept yesterday and did not have time to brush my hair.",
+                    "I overslept yesterday and didn't have time to comb my hair.",
+                    "I overslept yesterday and didn't have time to do my hair.",
+                    "I overslept yesterday and didn't have time to brush my hair.",
+                    "I overslept yesterday and had no time to comb my hair.",
+                    "I overslept yesterday and had no time to do my hair.",
+                    "I overslept yesterday and had no time to brush my hair.",
+                    "I overslept yesterday and did not manage to comb my hair.",
+                    "I overslept yesterday and did not manage to do my hair.",
+                    "I overslept yesterday and did not manage to brush my hair.",
+                    "I overslept yesterday and didn't manage to comb my hair.",
+                    "I overslept yesterday and didn't manage to do my hair.",
+                    "I overslept yesterday and didn't manage to brush my hair.",
+                    "I overslept yesterday and did not get to comb my hair.",
+                    "I overslept yesterday and did not get to do my hair.",
+                    "I overslept yesterday and did not get to brush my hair.",
+                    "I overslept yesterday and didn't get to comb my hair.",
+                    "I overslept yesterday and didn't get to do my hair.",
+                    "I overslept yesterday and didn't get to brush my hair.",
+                    "I overslept yesterday and was not able to comb my hair.",
+                    "I overslept yesterday and was not able to do my hair.",
+                    "I overslept yesterday and was not able to brush my hair.",
+                    "I overslept yesterday and wasn't able to comb my hair.",
+                    "I overslept yesterday and wasn't able to do my hair.",
+                    "I overslept yesterday and wasn't able to brush my hair."
+                  ],
+                  "items": [
+                    "pl.verb.zaspac",
+                    "pl.verb.zdazyc",
+                    "pl.verb.czesac-sie",
+                    "pl.rule.verbs-only-perfective"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Proszę nie deptać trawnika i nie karmić gołębi.",
+                  "answers": [
+                    "Please do not trample the lawn or feed the pigeons.",
+                    "Please do not trample the lawn or feed pigeons.",
+                    "Please do not trample the lawn and do not feed the pigeons.",
+                    "Please do not trample the lawn and don't feed the pigeons.",
+                    "Please do not trample the lawn and do not feed pigeons.",
+                    "Please do not trample the lawn and don't feed pigeons.",
+                    "Please do not trample the lawn and please do not feed the pigeons.",
+                    "Please do not trample the lawn and please don't feed the pigeons.",
+                    "Please do not trample the grass or feed the pigeons.",
+                    "Please do not trample the grass or feed pigeons.",
+                    "Please do not trample the grass and do not feed the pigeons.",
+                    "Please do not trample the grass and don't feed the pigeons.",
+                    "Please do not trample the grass and do not feed pigeons.",
+                    "Please do not trample the grass and don't feed pigeons.",
+                    "Please do not trample the grass and please do not feed the pigeons.",
+                    "Please do not trample the grass and please don't feed the pigeons.",
+                    "Please do not trample on the lawn or feed the pigeons.",
+                    "Please do not trample on the lawn or feed pigeons.",
+                    "Please do not trample on the lawn and do not feed the pigeons.",
+                    "Please do not trample on the lawn and don't feed the pigeons.",
+                    "Please do not trample on the lawn and do not feed pigeons.",
+                    "Please do not trample on the lawn and don't feed pigeons.",
+                    "Please do not trample on the lawn and please do not feed the pigeons.",
+                    "Please do not trample on the lawn and please don't feed the pigeons.",
+                    "Please do not trample on the grass or feed the pigeons.",
+                    "Please do not trample on the grass or feed pigeons.",
+                    "Please do not trample on the grass and do not feed the pigeons.",
+                    "Please do not trample on the grass and don't feed the pigeons.",
+                    "Please do not trample on the grass and do not feed pigeons.",
+                    "Please do not trample on the grass and don't feed pigeons.",
+                    "Please do not trample on the grass and please do not feed the pigeons.",
+                    "Please do not trample on the grass and please don't feed the pigeons.",
+                    "Please do not walk on the lawn or feed the pigeons.",
+                    "Please do not walk on the lawn or feed pigeons.",
+                    "Please do not walk on the lawn and do not feed the pigeons.",
+                    "Please do not walk on the lawn and don't feed the pigeons.",
+                    "Please do not walk on the lawn and do not feed pigeons.",
+                    "Please do not walk on the lawn and don't feed pigeons.",
+                    "Please do not walk on the lawn and please do not feed the pigeons.",
+                    "Please do not walk on the lawn and please don't feed the pigeons.",
+                    "Please do not walk on the grass or feed the pigeons.",
+                    "Please do not walk on the grass or feed pigeons.",
+                    "Please do not walk on the grass and do not feed the pigeons.",
+                    "Please do not walk on the grass and don't feed the pigeons.",
+                    "Please do not walk on the grass and do not feed pigeons.",
+                    "Please do not walk on the grass and don't feed pigeons.",
+                    "Please do not walk on the grass and please do not feed the pigeons.",
+                    "Please do not walk on the grass and please don't feed the pigeons.",
+                    "Please do not step on the lawn or feed the pigeons.",
+                    "Please do not step on the lawn or feed pigeons.",
+                    "Please do not step on the lawn and do not feed the pigeons.",
+                    "Please do not step on the lawn and don't feed the pigeons.",
+                    "Please do not step on the lawn and do not feed pigeons.",
+                    "Please do not step on the lawn and don't feed pigeons.",
+                    "Please do not step on the lawn and please do not feed the pigeons.",
+                    "Please do not step on the lawn and please don't feed the pigeons.",
+                    "Please do not step on the grass or feed the pigeons.",
+                    "Please do not step on the grass or feed pigeons.",
+                    "Please do not step on the grass and do not feed the pigeons.",
+                    "Please do not step on the grass and don't feed the pigeons.",
+                    "Please do not step on the grass and do not feed pigeons.",
+                    "Please do not step on the grass and don't feed pigeons.",
+                    "Please do not step on the grass and please do not feed the pigeons.",
+                    "Please do not step on the grass and please don't feed the pigeons.",
+                    "Please do not tread on the lawn or feed the pigeons.",
+                    "Please do not tread on the lawn or feed pigeons.",
+                    "Please do not tread on the lawn and do not feed the pigeons.",
+                    "Please do not tread on the lawn and don't feed the pigeons.",
+                    "Please do not tread on the lawn and do not feed pigeons.",
+                    "Please do not tread on the lawn and don't feed pigeons.",
+                    "Please do not tread on the lawn and please do not feed the pigeons.",
+                    "Please do not tread on the lawn and please don't feed the pigeons.",
+                    "Please do not tread on the grass or feed the pigeons.",
+                    "Please do not tread on the grass or feed pigeons.",
+                    "Please do not tread on the grass and do not feed the pigeons.",
+                    "Please do not tread on the grass and don't feed the pigeons.",
+                    "Please do not tread on the grass and do not feed pigeons.",
+                    "Please do not tread on the grass and don't feed pigeons.",
+                    "Please do not tread on the grass and please do not feed the pigeons.",
+                    "Please do not tread on the grass and please don't feed the pigeons.",
+                    "Please don't trample the lawn or feed the pigeons.",
+                    "Please don't trample the lawn or feed pigeons.",
+                    "Please don't trample the lawn and do not feed the pigeons.",
+                    "Please don't trample the lawn and don't feed the pigeons.",
+                    "Please don't trample the lawn and do not feed pigeons.",
+                    "Please don't trample the lawn and don't feed pigeons.",
+                    "Please don't trample the lawn and please do not feed the pigeons.",
+                    "Please don't trample the lawn and please don't feed the pigeons.",
+                    "Please don't trample the grass or feed the pigeons.",
+                    "Please don't trample the grass or feed pigeons.",
+                    "Please don't trample the grass and do not feed the pigeons.",
+                    "Please don't trample the grass and don't feed the pigeons.",
+                    "Please don't trample the grass and do not feed pigeons.",
+                    "Please don't trample the grass and don't feed pigeons.",
+                    "Please don't trample the grass and please do not feed the pigeons.",
+                    "Please don't trample the grass and please don't feed the pigeons.",
+                    "Please don't trample on the lawn or feed the pigeons.",
+                    "Please don't trample on the lawn or feed pigeons.",
+                    "Please don't trample on the lawn and do not feed the pigeons.",
+                    "Please don't trample on the lawn and don't feed the pigeons.",
+                    "Please don't trample on the lawn and do not feed pigeons.",
+                    "Please don't trample on the lawn and don't feed pigeons.",
+                    "Please don't trample on the lawn and please do not feed the pigeons.",
+                    "Please don't trample on the lawn and please don't feed the pigeons.",
+                    "Please don't trample on the grass or feed the pigeons.",
+                    "Please don't trample on the grass or feed pigeons.",
+                    "Please don't trample on the grass and do not feed the pigeons.",
+                    "Please don't trample on the grass and don't feed the pigeons.",
+                    "Please don't trample on the grass and do not feed pigeons.",
+                    "Please don't trample on the grass and don't feed pigeons.",
+                    "Please don't trample on the grass and please do not feed the pigeons.",
+                    "Please don't trample on the grass and please don't feed the pigeons.",
+                    "Please don't walk on the lawn or feed the pigeons.",
+                    "Please don't walk on the lawn or feed pigeons.",
+                    "Please don't walk on the lawn and do not feed the pigeons.",
+                    "Please don't walk on the lawn and don't feed the pigeons.",
+                    "Please don't walk on the lawn and do not feed pigeons.",
+                    "Please don't walk on the lawn and don't feed pigeons.",
+                    "Please don't walk on the lawn and please do not feed the pigeons.",
+                    "Please don't walk on the lawn and please don't feed the pigeons.",
+                    "Please don't walk on the grass or feed the pigeons.",
+                    "Please don't walk on the grass or feed pigeons.",
+                    "Please don't walk on the grass and do not feed the pigeons.",
+                    "Please don't walk on the grass and don't feed the pigeons.",
+                    "Please don't walk on the grass and do not feed pigeons.",
+                    "Please don't walk on the grass and don't feed pigeons.",
+                    "Please don't walk on the grass and please do not feed the pigeons.",
+                    "Please don't walk on the grass and please don't feed the pigeons.",
+                    "Please don't step on the lawn or feed the pigeons.",
+                    "Please don't step on the lawn or feed pigeons.",
+                    "Please don't step on the lawn and do not feed the pigeons.",
+                    "Please don't step on the lawn and don't feed the pigeons.",
+                    "Please don't step on the lawn and do not feed pigeons.",
+                    "Please don't step on the lawn and don't feed pigeons.",
+                    "Please don't step on the lawn and please do not feed the pigeons.",
+                    "Please don't step on the lawn and please don't feed the pigeons.",
+                    "Please don't step on the grass or feed the pigeons.",
+                    "Please don't step on the grass or feed pigeons.",
+                    "Please don't step on the grass and do not feed the pigeons.",
+                    "Please don't step on the grass and don't feed the pigeons.",
+                    "Please don't step on the grass and do not feed pigeons.",
+                    "Please don't step on the grass and don't feed pigeons.",
+                    "Please don't step on the grass and please do not feed the pigeons.",
+                    "Please don't step on the grass and please don't feed the pigeons.",
+                    "Please don't tread on the lawn or feed the pigeons.",
+                    "Please don't tread on the lawn or feed pigeons.",
+                    "Please don't tread on the lawn and do not feed the pigeons.",
+                    "Please don't tread on the lawn and don't feed the pigeons.",
+                    "Please don't tread on the lawn and do not feed pigeons.",
+                    "Please don't tread on the lawn and don't feed pigeons.",
+                    "Please don't tread on the lawn and please do not feed the pigeons.",
+                    "Please don't tread on the lawn and please don't feed the pigeons.",
+                    "Please don't tread on the grass or feed the pigeons.",
+                    "Please don't tread on the grass or feed pigeons.",
+                    "Please don't tread on the grass and do not feed the pigeons.",
+                    "Please don't tread on the grass and don't feed the pigeons.",
+                    "Please don't tread on the grass and do not feed pigeons.",
+                    "Please don't tread on the grass and don't feed pigeons.",
+                    "Please don't tread on the grass and please do not feed the pigeons.",
+                    "Please don't tread on the grass and please don't feed the pigeons."
+                  ],
+                  "items": [
+                    "pl.verb.deptac",
+                    "pl.noun.trawnik",
+                    "pl.verb.karmic",
+                    "pl.noun.golab",
+                    "pl.rule.nie-with-imperfective-infinitive"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Powstanie wybuchło w sierpniu i trwało dwa miesiące.",
+                  "answers": [
+                    "The uprising broke out in August and lasted two months.",
+                    "The uprising broke out in August and lasted for two months.",
+                    "The uprising broke out in August and went on for two months.",
+                    "The uprising broke out in August and continued for two months.",
+                    "The uprising began in August and lasted two months.",
+                    "The uprising began in August and lasted for two months.",
+                    "The uprising began in August and went on for two months.",
+                    "The uprising began in August and continued for two months.",
+                    "The uprising started in August and lasted two months.",
+                    "The uprising started in August and lasted for two months.",
+                    "The uprising started in August and went on for two months.",
+                    "The uprising started in August and continued for two months.",
+                    "The uprising erupted in August and lasted two months.",
+                    "The uprising erupted in August and lasted for two months.",
+                    "The uprising erupted in August and went on for two months.",
+                    "The uprising erupted in August and continued for two months.",
+                    "An uprising broke out in August and lasted two months.",
+                    "An uprising broke out in August and lasted for two months.",
+                    "An uprising broke out in August and went on for two months.",
+                    "An uprising broke out in August and continued for two months.",
+                    "An uprising began in August and lasted two months.",
+                    "An uprising began in August and lasted for two months.",
+                    "An uprising began in August and went on for two months.",
+                    "An uprising began in August and continued for two months.",
+                    "An uprising started in August and lasted two months.",
+                    "An uprising started in August and lasted for two months.",
+                    "An uprising started in August and went on for two months.",
+                    "An uprising started in August and continued for two months.",
+                    "An uprising erupted in August and lasted two months.",
+                    "An uprising erupted in August and lasted for two months.",
+                    "An uprising erupted in August and went on for two months.",
+                    "An uprising erupted in August and continued for two months."
+                  ],
+                  "items": [
+                    "pl.noun.powstanie",
+                    "pl.verb.wybuchac",
+                    "pl.verb.trwac"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Między nami mówiąc, Ola zdradziła moją tajemnicę.",
+                  "answers": [
+                    "Between you and me, Ola gave away my secret.",
+                    "Between you and me, Ola gave my secret away.",
+                    "Between you and me, Ola has given away my secret.",
+                    "Between you and me, Ola has given my secret away.",
+                    "Between you and me, Ola betrayed my secret.",
+                    "Between you and me, Ola has betrayed my secret.",
+                    "Between you and me, Ola revealed my secret.",
+                    "Between you and me, Ola has revealed my secret.",
+                    "Between you and me, Ola told my secret.",
+                    "Between you and me, Ola let out my secret.",
+                    "Just between you and me, Ola gave away my secret.",
+                    "Just between you and me, Ola gave my secret away.",
+                    "Just between you and me, Ola has given away my secret.",
+                    "Just between you and me, Ola has given my secret away.",
+                    "Just between you and me, Ola betrayed my secret.",
+                    "Just between you and me, Ola has betrayed my secret.",
+                    "Just between you and me, Ola revealed my secret.",
+                    "Just between you and me, Ola has revealed my secret.",
+                    "Just between you and me, Ola told my secret.",
+                    "Just between you and me, Ola let out my secret.",
+                    "Between us, Ola gave away my secret.",
+                    "Between us, Ola gave my secret away.",
+                    "Between us, Ola has given away my secret.",
+                    "Between us, Ola has given my secret away.",
+                    "Between us, Ola betrayed my secret.",
+                    "Between us, Ola has betrayed my secret.",
+                    "Between us, Ola revealed my secret.",
+                    "Between us, Ola has revealed my secret.",
+                    "Between us, Ola told my secret.",
+                    "Between us, Ola let out my secret.",
+                    "Just between us, Ola gave away my secret.",
+                    "Just between us, Ola gave my secret away.",
+                    "Just between us, Ola has given away my secret.",
+                    "Just between us, Ola has given my secret away.",
+                    "Just between us, Ola betrayed my secret.",
+                    "Just between us, Ola has betrayed my secret.",
+                    "Just between us, Ola revealed my secret.",
+                    "Just between us, Ola has revealed my secret.",
+                    "Just between us, Ola told my secret.",
+                    "Just between us, Ola let out my secret.",
+                    "Between ourselves, Ola gave away my secret.",
+                    "Between ourselves, Ola gave my secret away.",
+                    "Between ourselves, Ola has given away my secret.",
+                    "Between ourselves, Ola has given my secret away.",
+                    "Between ourselves, Ola betrayed my secret.",
+                    "Between ourselves, Ola has betrayed my secret.",
+                    "Between ourselves, Ola revealed my secret.",
+                    "Between ourselves, Ola has revealed my secret.",
+                    "Between ourselves, Ola told my secret.",
+                    "Between ourselves, Ola let out my secret."
+                  ],
+                  "items": [
+                    "pl.chunk.miedzy-nami-mowiac",
+                    "pl.verb.zdradzac",
+                    "pl.noun.tajemnica"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Notatki kładę na biurku, a klucze wkładam do torebki.",
+                "Od czasu do czasu zasypiałem w pociągu i jechałem za daleko.",
+                "Wchodź, siadaj i nie zdejmuj butów.",
+                "Dziecko przestało płakać i od razu zasnęło.",
+                "Nadal nie dokończyłam listu do babci.",
+                "Policja aresztowała dyrektora, a my dowiedzieliśmy się o tym z gazety."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Napisz osiem zdań o tym, jak poznałeś albo poznałaś przyjaciela lub przyjaciółkę. Najpierw napisz o dniu, kiedy się poznaliście: gdzie byliście, co robiłeś albo robiłaś, kiedy zaczęliście rozmawiać, i czy od razu polubiłeś albo polubiłaś tę osobę. Potem napisz, co wtedy często robiliście razem. Napisz też, od kiedy się znacie, co nadal robicie razem i co przestaliście robić. Na końcu napisz jedno zdanie do tej osoby. Zaproś ją albo ostrzeż, na przykład „Wchodź i siadaj!” albo „Nie zgub mojej książki!”. Użyj co najmniej sześciu czasowników z tych pięciu lekcji. Używaj form, które do ciebie pasują.",
+                "english": "Write eight sentences about how you met a friend, a man or a woman. First write about the day when you met. Say where you were, what you were doing when you began to talk, and whether you liked this person at once. Then write what you often did together at that time. Write too how long you have known each other, what you still do together, and what you have stopped doing. At the end, write one sentence to this person. Invite your friend or warn your friend, for example with *Wchodź i siadaj!* or *Nie zgub mojej książki!* Use at least six verbs from these five lessons. Use the forms that fit you."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.verb.poznac",
+                    "pl.verb.polubic",
+                    "pl.verb.znac",
+                    "pl.verb.zaczac",
+                    "pl.verb.przestawac",
+                    "pl.word.nadal",
+                    "pl.rule.znac-and-poznac",
+                    "pl.rule.znamy-sie-od",
+                    "pl.rule.habit-or-single-act-past",
+                    "pl.rule.act-interrupted",
+                    "pl.rule.beginning-verb-with-imperfective",
+                    "pl.rule.warning-with-perfective",
+                    "pl.rule.order-that-invites"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

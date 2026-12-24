@@ -26,10 +26,11 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 and 2 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twelve units, 58 lessons |
-| B1, Unit 3 | Five authors were started on December 23. Their folders are `.drafts/b1u3/s1` to `s5` |
-| B1, Units 4 to 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
-| C1 | An agent was started on December 23 to outline Units 1 to 5. Units 6 to 15 need outlines |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 3 | Written, merged, proofread, given review tests, and walked through. All are drafts. Thirteen units, 63 lessons |
+| B1, Unit 4 | Its lessons are in `.drafts/b1u4/s1` to `s5`, not merged. Lesson 2 was still being written on the evening of December 23 |
+| B1, Unit 5 | Five authors were started and stopped by the usage limit near their beginning. Their folders are `.drafts/b1u5/s1` to `s5` |
+| B1, Units 6 to 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
+| C1 | Units 1 to 5 are outlined. An agent was started on December 23 to outline Units 6 to 10. Units 11 to 15 need outlines |
 
 ### To take up the work
 
@@ -43,7 +44,7 @@ The `write-unit` skill has the order of work, and the model and effort to pass f
 
 1. One agent outlines a few units at once, with `tools/briefs/outline-polish-units.md`. Each outline fixes a "Core" of grammar and words for every lesson, so that authors can work at once and two units can be written together. Only C1 is not yet outlined.
 2. One author for each lesson, with `tools/briefs/author.md` and `tools/briefs/language-polish.md`. An author of a unit whose earlier unit is not merged yet is told to read that unit's outline for its words.
-3. `tools/merge-sections.py`, then `tools/add-unit.py`, then `tools/place-pictures.py`, then `npm test`. The size test may ask for a lesson to be trimmed.
+3. `tools/merge-sections.py`, then `tools/add-unit.py`, then `tools/place-pictures.py`, then `tools/widen-glosses.py` with the glosses that the authors' notes ask to have widened, then `npm test`. The size test may ask for a lesson to be trimmed.
 4. One proofreader for each lesson, with `tools/briefs/proofread-polish.md`, and one writer of the review test, with `tools/briefs/review-test-polish.md`. Install the test with `tools/add-review.py`.
 5. One walk-through of the unit, with `tools/audit-brief.md`. Fix what it finds, and put anything general into the brief.
 6. `tools/art-review-page.py`, and update the page "Jeronimo: New Art for Review".
@@ -53,7 +54,7 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 
 ### Waiting for Reggie
 
-- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 115, for A1, Units 2 to 5, A2, Units 2 to 5, and B1, Units 1 and 2. He has not answered on any of them.
+- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 124, for A1, Units 2 to 5, A2, Units 2 to 5, and B1, Units 1 to 3. He has not answered on any of them.
 - **Tuwim.** Two A1 lessons have lines of Julian Tuwim to learn by heart. See "Unfinished".
 - **Vulgar words.** The outline of B1, Unit 8, plans a table of sixteen that includes *kurwa*, *wkurwiać*, and *pierdolić* for recognition only. Claude thinks they belong, since a learner hears them constantly. Nothing is written from that outline yet.
 - **The units themselves.** He has read parts of Polish A1 in the app and has approved no unit.
@@ -79,6 +80,7 @@ After Polish: build the Mac app for his mother. Then design mockups for search, 
 - **Plates to look at.** On the review page, Gierymski's gate, Pankiewicz's vegetable market, and Kostrzewski's mushroom picking are small files. Gerson's Gdańsk is cut at the sides, Fałat's bear hunt was cropped by its author, and Matejko's "Union of Lublin" is a visitor's photograph with strong colors.
 - **Titles without glosses.** Titles of readings now show glosses on hover. About ten title words in Spanish and ten in French have no gloss yet.
 - **Not verified in Polish B1, Units 1 and 2.** Each lesson's `provenance` says what was not checked. A proofreader gave *Warszawiacy* a capital in the lesson on advice and regret, by the spelling rules of 2026, and no source could be opened for it. Whether the cubes with Canaletto's pictures still stand on Krakowskie Przedmieście is not checked. The plate of the lesson on *gdyby* is by Jerzy Kossak, who died in 1955. It is free in Poland since January 1, 2026, and is dated 1923 or 1928 by hand. The plate of the lesson on *przy-* and *wy-* is 1,400 pixels wide and shows the port of Hamburg, and the lesson is about Gdynia. The plate of the lesson on carrying is 806 pixels wide.
+- **Not verified in Polish B1, Unit 3.** Each lesson's `provenance` says what was not checked. The lesson on beginning and ending gives two lines of Krzysztof Kamil Baczyński, who died in 1944, to learn by heart. His term in Poland ended before 1996, so the lines should be free in the United States too, and no lawyer has checked this. No dictionary could be opened for the kind of verb of *kazać* and *koronować*. The year in which the engraver Michał Starkman died is not known. Three details of the reading on Barbara Radziwiłłówna rest on the English Wikipedia alone.
 - **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
