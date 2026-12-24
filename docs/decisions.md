@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 24, 2026
 
+- The same holds for every work that is free in Poland: it may be quoted briefly in the Polish course, even where it is still protected in the United States. Reggie's words: "Poland's sequence should be built from the best that Poland has to offer." The two passages of Witold Pilecki's report of 1945 in B2, Unit 3, stay. `docs/course.md`, "Editorial vision".
 - Lines of Julian Tuwim and of Konstanty Ildefons Gałczyński may be copied into the Polish course, from any poem of theirs. Both died in 1953, so they are free in Poland, and their poems published from 1931 on are still protected in the United States. Reggie accepts that, since the two are beloved and their estates have no history of suing. `docs/course.md`, "Editorial vision".
 
 ## December 23, 2026
