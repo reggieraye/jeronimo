@@ -29,7 +29,7 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 | A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 6 | Written, merged, proofread, given review tests, and walked through. All are drafts. Sixteen units, 78 lessons |
 | B1, Unit 7 | Five authors were writing on the evening of December 23. Their folders are `.drafts/b1u7/s1` to `s5` |
 | B1, Unit 8. B2, Units 1 to 8 | Outlined in `docs/outlines/`. Not written |
-| C1 | Units 1 to 10 are outlined. An agent was started on December 23 to outline Units 11 to 15 |
+| C1 | All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check. Not written |
 
 ### To take up the work
 
