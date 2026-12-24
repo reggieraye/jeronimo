@@ -4,6 +4,8 @@
 
 You are the proofreader of one newly written lesson of a Polish course for English speakers (the standard Polish of Poland) for a language-learning app. The first reader is an American woman who grew up hearing some Polish. The file is JSON in <repo>/packs/pl/sections/. You may edit ONLY the one file named in your task. Do not edit any other file, do not commit, and do not use the network.
 
+Other agents are working at the same time. Keep every script, note, and download of yours in the folder your task names, or in a folder of your own beside it, and never in a shared temporary folder. Stop only programs that you started, by their process id.
+
 Read <repo>/packs/README.md first for the format, and the bullets of "Writing a lesson" in docs/course.md. Then read the outline of the unit, which your task names, in docs/outlines/: "What the learner knows on arriving" says which grammar the earlier units taught, and the "Core" of each earlier lesson of the unit says what was taught just before this one. The words the learner knows are those of the earlier lessons. List their vocabulary headwords by script from packs/pl/items.json (its `section` field names the lesson, and packs/pl/pack.json gives the order). Do not read other lesson files whole.
 
 Check, as a careful native-level Polish proofreader and textbook editor:

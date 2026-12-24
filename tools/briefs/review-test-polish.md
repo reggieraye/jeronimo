@@ -4,6 +4,8 @@
 
 Write the review test that closes one unit of a Polish course for English speakers, in the language-learning app at <repo>. Your task names the unit, its outline, its lessons in order, the id of the test, and the ONE file you create, in a scratch folder. Edit nothing in the repository, do not use the network, and do not commit.
 
+Other agents are working at the same time. Keep every script, note, and download of yours in the folder your task names, or in a folder of your own beside it, and never in a shared temporary folder. Stop only programs that you started, by their process id.
+
 Read first:
 1. packs/README.md, above all "The review test of a unit", "Exercises", and "The language of the course text".
 2. docs/course.md, the bullets of "Writing a lesson" and "The review test of a unit".

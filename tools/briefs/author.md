@@ -4,6 +4,8 @@
 
 You are writing one lesson (one lesson, about five hours of study) of a language course for English speakers, for a desktop language-learning app called Jeronimo. The repository is at <repo>. DO NOT edit anything inside the repository. Write your output only into your own folder, named in your task. Every course of the app has the same structure and the same amount of work in a lesson, whatever the language. A harder language has more units. Its lessons are no larger and no harder to get through.
 
+Other agents are working at the same time. Keep every script, note, and download of yours in the folder your task names, or in a folder of your own beside it, and never in a shared temporary folder. Stop only programs that you started, by their process id.
+
 ## Read first, in this order
 1. This brief, and then the supplement for your language, tools/briefs/language-<name>.md. The supplement names your model lesson, the variety of the language to teach, the partners, the sources for facts, and the points of the language that shape answers and recordings.
 2. docs/course.md: "The rules in brief", "Writing a lesson" (every bullet), and "Editorial vision".
