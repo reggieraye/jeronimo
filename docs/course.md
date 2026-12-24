@@ -274,6 +274,7 @@ Limits:
 - Invented scenes are plainly invented. No invented words are presented as a real quotation.
 - A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
 - A writer still in copyright is discussed, and linked where the text is online. Borges, who died in 1986, is one. The text is not copied in.
+- Julian Tuwim and Konstanty Ildefons Gałczyński are the exception, by Reggie's decision of December 24, 2026. Both died in 1953 and are free in Poland, and some of their poems are still protected in the United States. A few lines of any poem of theirs may be given to learn by heart, copied exactly, with a credit and a link.
 
 The shares are counted over a level and not within each lesson. When the packs are written, each reading, conversation, and listening piece records its period and whether it is long-tail, so that a test can report the shares.
 

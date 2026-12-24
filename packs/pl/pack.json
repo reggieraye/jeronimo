@@ -42,7 +42,7 @@
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinn(am|yśmy)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+łyśmy(?!\\p{L})",
-      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
+      "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo])?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
       "[Cc]iekawa jestem(?!\\p{L})"
     ],
     "male": [
@@ -52,7 +52,7 @@
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})",
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinienem(?!\\p{L})",
-      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
+      "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo])?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
       "[Cc]iekaw jestem(?!\\p{L})"
     ]
   },
@@ -731,6 +731,41 @@
             {
               "title": "Review Test",
               "file": "sections/unit-b2-1-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "Hypotheses and the Past Conditional",
+          "sections": [
+            {
+              "title": "The Past Conditional",
+              "file": "sections/past-conditional-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Jakby, Jak gdyby, and Oby",
+              "file": "sections/jakby-and-oby.json",
+              "draft": true
+            },
+            {
+              "title": "Mixed Conditions",
+              "file": "sections/mixed-conditions-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Supposing and Doubting",
+              "file": "sections/supposing-and-doubting.json",
+              "draft": true
+            },
+            {
+              "title": "Regret and Reproach",
+              "file": "sections/regret-and-reproach.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b2-2-review.json",
               "draft": true
             }
           ]

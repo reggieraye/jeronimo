@@ -2,6 +2,10 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 24, 2026
+
+- Lines of Julian Tuwim and of Konstanty Ildefons Gałczyński may be copied into the Polish course, from any poem of theirs. Both died in 1953, so they are free in Poland, and their poems published from 1931 on are still protected in the United States. Reggie accepts that, since the two are beloved and their estates have no history of suing. `docs/course.md`, "Editorial vision".
+
 ## December 23, 2026
 
 - Search is wanted: a learner types a word or a grammar term and is taken to the lesson or the page. The next step is design mockups that show the range of content to be indexed. They wait until Polish is finished. `docs/status.md`, "The next step".
