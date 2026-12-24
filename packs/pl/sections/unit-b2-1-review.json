@@ -1,0 +1,1209 @@
+{
+  "id": "unit-b2-1-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: reported speech",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Sześć zdań to jedna historia. Z pałacu zniknął obraz i policjantka przesłuchuje strażnika. Wybierz jedno słowo z tej listy: „czy”, „dlaczego”, „jeśli”, „według”, „że”, „żeby”. Użyj każdego słowa tylko raz. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap. The six sentences tell one story. A painting has disappeared from a palace, and a policewoman is questioning the guard. Choose one word from this list: *czy*, *dlaczego*, *jeśli*, *według*, *że*, *żeby*. Use each word only once. You can write the one word or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Strażnik oświadczył policjantce, ___ w nocy nie słyszał żadnego hałasu.",
+                  "answers": [
+                    "że",
+                    "Strażnik oświadczył policjantce, że w nocy nie słyszał żadnego hałasu.",
+                    "Że"
+                  ],
+                  "items": [
+                    "pl.rule.reported-statement-with-ze",
+                    "pl.verb.oswiadczac",
+                    "pl.noun.straznik"
+                  ]
+                },
+                {
+                  "prompt": "Policjantka zapytała go, ___ brama była w nocy zamknięta, czy otwarta.",
+                  "answers": [
+                    "czy",
+                    "Policjantka zapytała go, czy brama była w nocy zamknięta, czy otwarta.",
+                    "Czy"
+                  ],
+                  "items": [
+                    "pl.rule.reported-question-czy",
+                    "pl.noun.brama"
+                  ]
+                },
+                {
+                  "prompt": "Chciała też wiedzieć, ___ zadzwonił na policję dopiero rano. Może spał?",
+                  "answers": [
+                    "dlaczego",
+                    "Chciała też wiedzieć, dlaczego zadzwonił na policję dopiero rano. Może spał?",
+                    "Dlaczego"
+                  ],
+                  "items": [
+                    "pl.rule.reported-question-word"
+                  ]
+                },
+                {
+                  "prompt": "___ strażnika obraz wisiał na ścianie jeszcze o północy.",
+                  "answers": [
+                    "Według",
+                    "Według strażnika obraz wisiał na ścianie jeszcze o północy.",
+                    "według"
+                  ],
+                  "items": [
+                    "pl.rule.naming-the-source"
+                  ]
+                },
+                {
+                  "prompt": "Policjantka poprosiła go, ___ nikomu nie opowiadał o kradzieży.",
+                  "answers": [
+                    "żeby",
+                    "Policjantka poprosiła go, żeby nikomu nie opowiadał o kradzieży.",
+                    "Żeby"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-reports-an-order",
+                    "pl.rule.prosic-zeby-or-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "Dyrektor pałacu mówi, że strażnik straci pracę, ___ obraz się nie znajdzie.",
+                  "answers": [
+                    "jeśli",
+                    "Dyrektor pałacu mówi, że strażnik straci pracę, jeśli obraz się nie znajdzie.",
+                    "Jeśli"
+                  ],
+                  "items": [
+                    "pl.rule.reported-question-czy",
+                    "pl.verb.tracic"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Dwa tygodnie temu reporterka Ola rozmawiała ze swoim redaktorem. Dzisiaj o tym opowiadasz. Przekaż ich słowa dalej. Zacznij od słów w nawiasie, a potem użyj „że”, „czy”, „żeby” albo słowa pytającego. Zmień słowo „jutro” i nie dodawaj nowych słów.",
+                "english": "Two weeks ago the reporter Ola talked with her editor. Today you are telling about it. Pass their words on. Begin with the words in parentheses, and then use *że*, *czy*, *żeby*, or a question word. Change the word *jutro*, and do not add new words."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ola: „Mój reportaż jest już gotowy”. (Ola oznajmiła)",
+                  "answers": [
+                    "Ola oznajmiła, że jej reportaż jest już gotowy.",
+                    "Ola oznajmiła, że jej reportaż już jest gotowy.",
+                    "że jej reportaż jest już gotowy",
+                    "że jej reportaż już jest gotowy"
+                  ],
+                  "items": [
+                    "pl.rule.reported-statement-with-ze",
+                    "pl.verb.oznajmiac",
+                    "pl.noun.reportaz"
+                  ]
+                },
+                {
+                  "prompt": "Redaktor: „Ile masz zdjęć?” (Redaktor zapytał Olę)",
+                  "answers": [
+                    "Redaktor zapytał Olę, ile ma zdjęć.",
+                    "Redaktor zapytał Olę, ile zdjęć ma.",
+                    "Redaktor zapytał Olę, ile ona ma zdjęć.",
+                    "Redaktor zapytał Olę, ile zdjęć ona ma.",
+                    "ile ma zdjęć",
+                    "ile zdjęć ma",
+                    "ile ona ma zdjęć",
+                    "ile zdjęć ona ma"
+                  ],
+                  "items": [
+                    "pl.rule.reported-question-word",
+                    "pl.noun.redaktor"
+                  ]
+                },
+                {
+                  "prompt": "Redaktor: „Znasz nazwisko świadka?” (Redaktor zapytał Olę)",
+                  "answers": [
+                    "Redaktor zapytał Olę, czy zna nazwisko świadka.",
+                    "Redaktor zapytał Olę, czy ona zna nazwisko świadka.",
+                    "Redaktor zapytał Olę, czy nazwisko świadka zna.",
+                    "czy zna nazwisko świadka",
+                    "czy ona zna nazwisko świadka",
+                    "czy nazwisko świadka zna"
+                  ],
+                  "items": [
+                    "pl.rule.reported-question-czy",
+                    "pl.rule.whole-conversation-reported"
+                  ]
+                },
+                {
+                  "prompt": "Redaktor: „Pokaż mi najlepsze zdjęcie”. (Redaktor poprosił Olę)",
+                  "answers": [
+                    "Redaktor poprosił Olę, żeby pokazała mu najlepsze zdjęcie.",
+                    "Redaktor poprosił Olę, żeby mu pokazała najlepsze zdjęcie.",
+                    "Redaktor poprosił Olę, żeby najlepsze zdjęcie mu pokazała.",
+                    "Redaktor poprosił Olę, aby pokazała mu najlepsze zdjęcie.",
+                    "Redaktor poprosił Olę, aby mu pokazała najlepsze zdjęcie.",
+                    "żeby pokazała mu najlepsze zdjęcie",
+                    "żeby mu pokazała najlepsze zdjęcie",
+                    "żeby najlepsze zdjęcie mu pokazała",
+                    "aby pokazała mu najlepsze zdjęcie",
+                    "aby mu pokazała najlepsze zdjęcie"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-reports-an-order",
+                    "pl.rule.prosic-zeby-or-a-noun",
+                    "pl.verb.pokazywac"
+                  ]
+                },
+                {
+                  "prompt": "Ola: „Zadzwonię do świadka jutro”. (Ola obiecała)",
+                  "answers": [
+                    "Ola obiecała, że zadzwoni do świadka następnego dnia.",
+                    "Ola obiecała, że zadzwoni następnego dnia do świadka.",
+                    "Ola obiecała, że następnego dnia zadzwoni do świadka.",
+                    "Ola obiecała, że następnego dnia do świadka zadzwoni.",
+                    "Ola obiecała, że do świadka zadzwoni następnego dnia.",
+                    "Ola obiecała, że zadzwoni do świadka nazajutrz.",
+                    "Ola obiecała, że zadzwoni nazajutrz do świadka.",
+                    "Ola obiecała, że nazajutrz zadzwoni do świadka.",
+                    "Ola obiecała, że nazajutrz do świadka zadzwoni.",
+                    "Ola obiecała, że do świadka zadzwoni nazajutrz.",
+                    "Ola obiecała, że zadzwoni do świadka na drugi dzień.",
+                    "Ola obiecała, że zadzwoni na drugi dzień do świadka.",
+                    "Ola obiecała, że na drugi dzień zadzwoni do świadka.",
+                    "Ola obiecała, że na drugi dzień do świadka zadzwoni.",
+                    "Ola obiecała, że do świadka zadzwoni na drugi dzień.",
+                    "Ola obiecała, że zadzwoni do świadka dzień później.",
+                    "Ola obiecała, że zadzwoni dzień później do świadka.",
+                    "Ola obiecała, że dzień później zadzwoni do świadka.",
+                    "Ola obiecała, że dzień później do świadka zadzwoni.",
+                    "Ola obiecała, że do świadka zadzwoni dzień później.",
+                    "Ola obiecała, że zadzwoni do świadka kolejnego dnia.",
+                    "Ola obiecała, że zadzwoni kolejnego dnia do świadka.",
+                    "Ola obiecała, że kolejnego dnia zadzwoni do świadka.",
+                    "Ola obiecała, że kolejnego dnia do świadka zadzwoni.",
+                    "Ola obiecała, że do świadka zadzwoni kolejnego dnia.",
+                    "że zadzwoni do świadka następnego dnia",
+                    "że zadzwoni następnego dnia do świadka",
+                    "że następnego dnia zadzwoni do świadka",
+                    "że następnego dnia do świadka zadzwoni",
+                    "że do świadka zadzwoni następnego dnia",
+                    "że zadzwoni do świadka nazajutrz",
+                    "że zadzwoni nazajutrz do świadka",
+                    "że nazajutrz zadzwoni do świadka",
+                    "że nazajutrz do świadka zadzwoni",
+                    "że do świadka zadzwoni nazajutrz",
+                    "że zadzwoni do świadka na drugi dzień",
+                    "że zadzwoni na drugi dzień do świadka",
+                    "że na drugi dzień zadzwoni do świadka",
+                    "że na drugi dzień do świadka zadzwoni",
+                    "że do świadka zadzwoni na drugi dzień",
+                    "że zadzwoni do świadka dzień później",
+                    "że zadzwoni dzień później do świadka",
+                    "że dzień później zadzwoni do świadka",
+                    "że dzień później do świadka zadzwoni",
+                    "że do świadka zadzwoni dzień później",
+                    "że zadzwoni do świadka kolejnego dnia",
+                    "że zadzwoni kolejnego dnia do świadka",
+                    "że kolejnego dnia zadzwoni do świadka",
+                    "że kolejnego dnia do świadka zadzwoni",
+                    "że do świadka zadzwoni kolejnego dnia",
+                    "Ola obiecała zadzwonić do świadka następnego dnia.",
+                    "Ola obiecała zadzwonić następnego dnia do świadka.",
+                    "Ola obiecała zadzwonić do świadka nazajutrz.",
+                    "Ola obiecała zadzwonić nazajutrz do świadka.",
+                    "Ola obiecała zadzwonić do świadka na drugi dzień.",
+                    "Ola obiecała zadzwonić na drugi dzień do świadka.",
+                    "Ola obiecała zadzwonić do świadka dzień później.",
+                    "Ola obiecała zadzwonić dzień później do świadka.",
+                    "Ola obiecała zadzwonić do świadka kolejnego dnia.",
+                    "Ola obiecała zadzwonić kolejnego dnia do świadka."
+                  ],
+                  "items": [
+                    "pl.rule.obiecac-and-the-future",
+                    "pl.rule.tense-of-the-speaker-kept",
+                    "pl.rule.reported-words-of-time-and-place"
+                  ]
+                },
+                {
+                  "prompt": "Ola: „Nie pokazuj nikomu moich zdjęć”. (Ola poprosiła redaktora)",
+                  "answers": [
+                    "Ola poprosiła redaktora, żeby nie pokazywał nikomu jej zdjęć.",
+                    "Ola poprosiła redaktora, żeby nikomu nie pokazywał jej zdjęć.",
+                    "Ola poprosiła redaktora, żeby nie pokazywał jej zdjęć nikomu.",
+                    "Ola poprosiła redaktora, żeby jej zdjęć nikomu nie pokazywał.",
+                    "Ola poprosiła redaktora, żeby nikomu jej zdjęć nie pokazywał.",
+                    "Ola poprosiła redaktora, żeby jej zdjęć nie pokazywał nikomu.",
+                    "Ola poprosiła redaktora, aby nie pokazywał nikomu jej zdjęć.",
+                    "Ola poprosiła redaktora, aby nikomu nie pokazywał jej zdjęć.",
+                    "Ola poprosiła redaktora, aby nie pokazywał jej zdjęć nikomu.",
+                    "Ola poprosiła redaktora, aby jej zdjęć nikomu nie pokazywał.",
+                    "Ola poprosiła redaktora, aby nikomu jej zdjęć nie pokazywał.",
+                    "Ola poprosiła redaktora, aby jej zdjęć nie pokazywał nikomu.",
+                    "żeby nie pokazywał nikomu jej zdjęć",
+                    "żeby nikomu nie pokazywał jej zdjęć",
+                    "żeby nie pokazywał jej zdjęć nikomu",
+                    "żeby jej zdjęć nikomu nie pokazywał",
+                    "żeby nikomu jej zdjęć nie pokazywał",
+                    "żeby jej zdjęć nie pokazywał nikomu",
+                    "aby nie pokazywał nikomu jej zdjęć",
+                    "aby nikomu nie pokazywał jej zdjęć",
+                    "aby nie pokazywał jej zdjęć nikomu",
+                    "aby jej zdjęć nikomu nie pokazywał",
+                    "aby nikomu jej zdjęć nie pokazywał",
+                    "aby jej zdjęć nie pokazywał nikomu"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-nie-and-niech",
+                    "pl.rule.prosic-zeby-or-a-noun",
+                    "pl.verb.pokazywac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Twój kolega z gazety napisał wiadomość o królu, ale nikt jej nie potwierdził. Napisz ją ostrożnie. Zamiast czasownika z pierwszego zdania użyj w drugim zdaniu czasownika „mieć” z bezokolicznikiem, na przykład „ma być” albo „miał być”. Możesz napisać tylko brakujące słowa albo całe drugie zdanie.",
+                "english": "Fill in the gap. Your colleague at the newspaper has written a news item about a king, but no one has confirmed it. Write it with care. In place of the verb of the first sentence, use in the second sentence the verb *mieć* with an infinitive, for example *ma być* or *miał być*. You can write only the missing words or the whole second sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„W naszym hotelu mieszka prawdziwy król”. – W naszym hotelu ___ prawdziwy król.",
+                  "answers": [
+                    "ma mieszkać",
+                    "W naszym hotelu ma mieszkać prawdziwy król.",
+                    "Ma mieszkać"
+                  ],
+                  "items": [
+                    "pl.rule.ma-byc-hearsay",
+                    "pl.noun.krol"
+                  ]
+                },
+                {
+                  "prompt": "„Król przypłynął do Gdańska w przebraniu turysty”. – Król ___ do Gdańska w przebraniu turysty.",
+                  "answers": [
+                    "miał przypłynąć",
+                    "Król miał przypłynąć do Gdańska w przebraniu turysty.",
+                    "Miał przypłynąć"
+                  ],
+                  "items": [
+                    "pl.rule.mial-byc-hearsay",
+                    "pl.noun.przebranie",
+                    "pl.verb.przyplywac"
+                  ]
+                },
+                {
+                  "prompt": "„Królowa zgubiła na plaży koronę”. – Królowa ___ na plaży koronę.",
+                  "answers": [
+                    "miała zgubić",
+                    "Królowa miała zgubić na plaży koronę.",
+                    "Miała zgubić",
+                    "Królowa miała zgubić koronę na plaży."
+                  ],
+                  "items": [
+                    "pl.rule.mial-byc-hearsay",
+                    "pl.noun.krolowa",
+                    "pl.noun.korona"
+                  ]
+                },
+                {
+                  "prompt": "„Kelnerzy słyszeli, jak król śpiewa w windzie”. – Kelnerzy ___, jak król śpiewa w windzie.",
+                  "answers": [
+                    "mieli słyszeć",
+                    "Kelnerzy mieli słyszeć, jak król śpiewa w windzie.",
+                    "Mieli słyszeć"
+                  ],
+                  "items": [
+                    "pl.rule.mial-byc-hearsay",
+                    "pl.rule.ze-and-jak-after-seeing",
+                    "pl.noun.kelner"
+                  ]
+                },
+                {
+                  "prompt": "„W sobotę przyjadą po niego strażnicy”. – W sobotę ___ po niego strażnicy.",
+                  "answers": [
+                    "mają przyjechać",
+                    "W sobotę mają przyjechać po niego strażnicy.",
+                    "Mają przyjechać",
+                    "W sobotę mają po niego przyjechać strażnicy.",
+                    "W sobotę strażnicy mają po niego przyjechać."
+                  ],
+                  "items": [
+                    "pl.rule.ma-byc-hearsay",
+                    "pl.noun.straznik",
+                    "pl.verb.przyjechac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Uzupełnij lukę. Winda się zatrzymała, a w windzie jest pani Ewa. Rozmawia przez telefon ze strażakiem. Najpierw przeczytaj, co ktoś powiedział. Potem napisz jego własne słowa. Weź pierwszy czasownik, który stoi po „że” albo po „żeby”, i napisz go w odpowiedniej formie. Możesz napisać jedno słowo albo całe drugie zdanie.",
+                "english": "Fill in the gap. The elevator has stopped, and Ms. Ewa is in it. She is talking on the telephone with a firefighter, a man. First read what someone said. Then write the person’s own words. Take the first verb that stands after *że* or after *żeby*, and write it in the right form. You can write the one word or the whole second sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Pani Ewa powiedziała, że od godziny siedzi w windzie. – „Od godziny ___ w windzie”.",
+                  "answers": [
+                    "siedzę",
+                    "Od godziny siedzę w windzie.",
+                    "Siedzę",
+                    "„Od godziny siedzę w windzie”.",
+                    "„Od godziny siedzę w windzie.”"
+                  ],
+                  "items": [
+                    "pl.rule.tense-of-the-speaker-kept",
+                    "pl.verb.siedziec",
+                    "pl.noun.winda"
+                  ]
+                },
+                {
+                  "prompt": "Strażak obiecał, że zaraz przyjedzie. – „Zaraz ___”.",
+                  "answers": [
+                    "przyjadę",
+                    "Zaraz przyjadę.",
+                    "Przyjadę",
+                    "„Zaraz przyjadę”.",
+                    "„Zaraz przyjadę.”"
+                  ],
+                  "items": [
+                    "pl.rule.tense-of-the-speaker-kept",
+                    "pl.rule.obiecac-and-the-future",
+                    "pl.noun.strazak"
+                  ]
+                },
+                {
+                  "prompt": "Strażak poprosił panią Ewę, żeby podała mu adres. – „Niech pani ___ mi adres”.",
+                  "answers": [
+                    "poda",
+                    "Niech pani poda mi adres.",
+                    "Poda",
+                    "„Niech pani poda mi adres”.",
+                    "„Niech pani poda mi adres.”"
+                  ],
+                  "items": [
+                    "pl.rule.zeby-nie-and-niech",
+                    "pl.rule.whole-conversation-reported",
+                    "pl.noun.adres"
+                  ]
+                },
+                {
+                  "prompt": "Pani Ewa przyznała, że sama zatrzymała windę, bo dzieci w domu hałasują. – „Sama ___ windę, bo dzieci w domu hałasują”.",
+                  "answers": [
+                    "zatrzymałam",
+                    "Sama zatrzymałam windę, bo dzieci w domu hałasują.",
+                    "Zatrzymałam",
+                    "„Sama zatrzymałam windę, bo dzieci w domu hałasują”.",
+                    "„Sama zatrzymałam windę, bo dzieci w domu hałasują.”"
+                  ],
+                  "items": [
+                    "pl.verb.przyznawac",
+                    "pl.rule.tense-of-the-speaker-kept",
+                    "pl.verb.zatrzymywac"
+                  ]
+                },
+                {
+                  "prompt": "Pani Ewa obiecała, że następnego dnia pójdzie do domu po schodach. – „Jutro ___ do domu po schodach”.",
+                  "answers": [
+                    "pójdę",
+                    "Jutro pójdę do domu po schodach.",
+                    "Pójdę",
+                    "„Jutro pójdę do domu po schodach”.",
+                    "„Jutro pójdę do domu po schodach.”"
+                  ],
+                  "items": [
+                    "pl.rule.reported-words-of-time-and-place",
+                    "pl.rule.tense-of-the-speaker-kept",
+                    "pl.noun.schody"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The guard assured the reporter that no one had seen the courier. (The guard is a man, and the reporter is a woman.)",
+                  "answers": [
+                    "Strażnik zapewnił reporterkę, że nikt nie widział kuriera.",
+                    "Strażnik zapewnił reporterkę, że nikt nie widział tego kuriera.",
+                    "Strażnik zapewnił reporterkę, że nikt kuriera nie widział.",
+                    "Strażnik zapewnił reporterkę, że kuriera nikt nie widział.",
+                    "Strażnik zapewnił reporterkę, że nikt nie widział kurierki.",
+                    "Strażnik zapewnił dziennikarkę, że nikt nie widział kuriera.",
+                    "Strażnik zapewnił dziennikarkę, że nikt nie widział tego kuriera.",
+                    "Strażnik zapewnił dziennikarkę, że nikt kuriera nie widział.",
+                    "Strażnik zapewnił dziennikarkę, że kuriera nikt nie widział.",
+                    "Strażnik zapewnił dziennikarkę, że nikt nie widział kurierki.",
+                    "Strażnik zapewniał reporterkę, że nikt nie widział kuriera.",
+                    "Strażnik zapewniał reporterkę, że nikt nie widział tego kuriera.",
+                    "Strażnik zapewniał reporterkę, że nikt kuriera nie widział.",
+                    "Strażnik zapewniał reporterkę, że kuriera nikt nie widział.",
+                    "Strażnik zapewniał reporterkę, że nikt nie widział kurierki.",
+                    "Strażnik zapewniał dziennikarkę, że nikt nie widział kuriera.",
+                    "Strażnik zapewniał dziennikarkę, że nikt nie widział tego kuriera.",
+                    "Strażnik zapewniał dziennikarkę, że nikt kuriera nie widział.",
+                    "Strażnik zapewniał dziennikarkę, że kuriera nikt nie widział.",
+                    "Strażnik zapewniał dziennikarkę, że nikt nie widział kurierki."
+                  ],
+                  "items": [
+                    "pl.verb.zapewniac",
+                    "pl.rule.verbs-of-saying-and-cases",
+                    "pl.noun.straznik",
+                    "pl.noun.reporter",
+                    "pl.noun.kurier"
+                  ]
+                },
+                {
+                  "prompt": "He asked me where I lived and whether I liked my job.",
+                  "answers": [
+                    "Zapytał mnie, gdzie mieszkam i czy lubię swoją pracę.",
+                    "Zapytał mnie, gdzie mieszkam i czy lubię moją pracę.",
+                    "Zapytał mnie, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "Zapytał mnie, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "Zapytał mnie, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "Zapytał mnie, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "Zapytał, gdzie mieszkam i czy lubię swoją pracę.",
+                    "Zapytał, gdzie mieszkam i czy lubię moją pracę.",
+                    "Zapytał, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "Zapytał, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "Zapytał, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "Zapytał, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "Spytał mnie, gdzie mieszkam i czy lubię swoją pracę.",
+                    "Spytał mnie, gdzie mieszkam i czy lubię moją pracę.",
+                    "Spytał mnie, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "Spytał mnie, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "Spytał mnie, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "Spytał mnie, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "Spytał, gdzie mieszkam i czy lubię swoją pracę.",
+                    "Spytał, gdzie mieszkam i czy lubię moją pracę.",
+                    "Spytał, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "Spytał, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "Spytał, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "Spytał, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "Pytał mnie, gdzie mieszkam i czy lubię swoją pracę.",
+                    "Pytał mnie, gdzie mieszkam i czy lubię moją pracę.",
+                    "Pytał mnie, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "Pytał mnie, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "Pytał mnie, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "Pytał mnie, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "Pytał, gdzie mieszkam i czy lubię swoją pracę.",
+                    "Pytał, gdzie mieszkam i czy lubię moją pracę.",
+                    "Pytał, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "Pytał, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "Pytał, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "Pytał, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "On zapytał mnie, gdzie mieszkam i czy lubię swoją pracę.",
+                    "On zapytał mnie, gdzie mieszkam i czy lubię moją pracę.",
+                    "On zapytał mnie, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "On zapytał mnie, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "On zapytał mnie, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "On zapytał mnie, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "On zapytał, gdzie mieszkam i czy lubię swoją pracę.",
+                    "On zapytał, gdzie mieszkam i czy lubię moją pracę.",
+                    "On zapytał, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "On zapytał, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "On zapytał, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "On zapytał, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "On spytał mnie, gdzie mieszkam i czy lubię swoją pracę.",
+                    "On spytał mnie, gdzie mieszkam i czy lubię moją pracę.",
+                    "On spytał mnie, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "On spytał mnie, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "On spytał mnie, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "On spytał mnie, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "On spytał, gdzie mieszkam i czy lubię swoją pracę.",
+                    "On spytał, gdzie mieszkam i czy lubię moją pracę.",
+                    "On spytał, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "On spytał, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "On spytał, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "On spytał, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "On pytał mnie, gdzie mieszkam i czy lubię swoją pracę.",
+                    "On pytał mnie, gdzie mieszkam i czy lubię moją pracę.",
+                    "On pytał mnie, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "On pytał mnie, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "On pytał mnie, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "On pytał mnie, gdzie mieszkam oraz czy podoba mi się moja praca.",
+                    "On pytał, gdzie mieszkam i czy lubię swoją pracę.",
+                    "On pytał, gdzie mieszkam i czy lubię moją pracę.",
+                    "On pytał, gdzie mieszkam i czy podoba mi się moja praca.",
+                    "On pytał, gdzie mieszkam oraz czy lubię swoją pracę.",
+                    "On pytał, gdzie mieszkam oraz czy lubię moją pracę.",
+                    "On pytał, gdzie mieszkam oraz czy podoba mi się moja praca."
+                  ],
+                  "items": [
+                    "pl.rule.reported-question-word",
+                    "pl.rule.reported-question-czy",
+                    "pl.rule.tense-of-the-speaker-kept"
+                  ]
+                },
+                {
+                  "prompt": "The composer asked his sister not to publish his letters. (The composer is a man.)",
+                  "answers": [
+                    "Kompozytor poprosił siostrę, żeby nie publikowała jego listów.",
+                    "Kompozytor poprosił siostrę, żeby jego listów nie publikowała.",
+                    "Kompozytor poprosił siostrę, żeby nie wydawała jego listów.",
+                    "Kompozytor poprosił siostrę, aby nie publikowała jego listów.",
+                    "Kompozytor poprosił siostrę, aby jego listów nie publikowała.",
+                    "Kompozytor poprosił siostrę, aby nie wydawała jego listów.",
+                    "Kompozytor poprosił swoją siostrę, żeby nie publikowała jego listów.",
+                    "Kompozytor poprosił swoją siostrę, żeby jego listów nie publikowała.",
+                    "Kompozytor poprosił swoją siostrę, żeby nie wydawała jego listów.",
+                    "Kompozytor poprosił swoją siostrę, aby nie publikowała jego listów.",
+                    "Kompozytor poprosił swoją siostrę, aby jego listów nie publikowała.",
+                    "Kompozytor poprosił swoją siostrę, aby nie wydawała jego listów.",
+                    "Kompozytor prosił siostrę, żeby nie publikowała jego listów.",
+                    "Kompozytor prosił siostrę, żeby jego listów nie publikowała.",
+                    "Kompozytor prosił siostrę, żeby nie wydawała jego listów.",
+                    "Kompozytor prosił siostrę, aby nie publikowała jego listów.",
+                    "Kompozytor prosił siostrę, aby jego listów nie publikowała.",
+                    "Kompozytor prosił siostrę, aby nie wydawała jego listów.",
+                    "Kompozytor prosił swoją siostrę, żeby nie publikowała jego listów.",
+                    "Kompozytor prosił swoją siostrę, żeby jego listów nie publikowała.",
+                    "Kompozytor prosił swoją siostrę, żeby nie wydawała jego listów.",
+                    "Kompozytor prosił swoją siostrę, aby nie publikowała jego listów.",
+                    "Kompozytor prosił swoją siostrę, aby jego listów nie publikowała.",
+                    "Kompozytor prosił swoją siostrę, aby nie wydawała jego listów."
+                  ],
+                  "items": [
+                    "pl.rule.prosic-zeby-or-a-noun",
+                    "pl.rule.zeby-nie-and-niech",
+                    "pl.noun.kompozytor",
+                    "pl.verb.publikowac"
+                  ]
+                },
+                {
+                  "prompt": "The alleged expert made up the whole story about the train. (The expert is a man. Use *rzekomy*.)",
+                  "answers": [
+                    "Rzekomy ekspert zmyślił całą historię o pociągu.",
+                    "Rzekomy ekspert zmyślił całą historię o tym pociągu.",
+                    "Rzekomy ekspert zmyślił całą tę historię o pociągu.",
+                    "Rzekomy ekspert zmyślił całą tę historię o tym pociągu.",
+                    "Rzekomy ekspert wymyślił całą historię o pociągu.",
+                    "Rzekomy ekspert wymyślił całą historię o tym pociągu.",
+                    "Rzekomy ekspert wymyślił całą tę historię o pociągu.",
+                    "Rzekomy ekspert wymyślił całą tę historię o tym pociągu."
+                  ],
+                  "items": [
+                    "pl.word.rzekomy",
+                    "pl.rule.rzekomo-and-jakoby",
+                    "pl.noun.ekspert",
+                    "pl.verb.zmyslac"
+                  ]
+                },
+                {
+                  "prompt": "I thought that you were at home and that you were reading the newspaper. (You are talking to a friend.)",
+                  "answers": [
+                    "Myślałem, że jesteś w domu i że czytasz gazetę.",
+                    "Myślałem, że jesteś w domu i że czytasz tę gazetę.",
+                    "Myślałem, że jesteś w domu i czytasz gazetę.",
+                    "Myślałem, że jesteś w domu i czytasz tę gazetę.",
+                    "Myślałam, że jesteś w domu i że czytasz gazetę.",
+                    "Myślałam, że jesteś w domu i że czytasz tę gazetę.",
+                    "Myślałam, że jesteś w domu i czytasz gazetę.",
+                    "Myślałam, że jesteś w domu i czytasz tę gazetę.",
+                    "Ja myślałem, że jesteś w domu i że czytasz gazetę.",
+                    "Ja myślałem, że jesteś w domu i że czytasz tę gazetę.",
+                    "Ja myślałem, że jesteś w domu i czytasz gazetę.",
+                    "Ja myślałem, że jesteś w domu i czytasz tę gazetę.",
+                    "Ja myślałam, że jesteś w domu i że czytasz gazetę.",
+                    "Ja myślałam, że jesteś w domu i że czytasz tę gazetę.",
+                    "Ja myślałam, że jesteś w domu i czytasz gazetę.",
+                    "Ja myślałam, że jesteś w domu i czytasz tę gazetę."
+                  ],
+                  "items": [
+                    "pl.rule.tense-after-thinking-and-knowing"
+                  ]
+                },
+                {
+                  "prompt": "They promised that they would call the next day, but they did not keep their word.",
+                  "answers": [
+                    "Obiecali, że zadzwonią następnego dnia, ale nie dotrzymali słowa.",
+                    "Obiecali, że zadzwonią następnego dnia, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że zadzwonią nazajutrz, ale nie dotrzymali słowa.",
+                    "Obiecali, że zadzwonią nazajutrz, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że zadzwonią na drugi dzień, ale nie dotrzymali słowa.",
+                    "Obiecali, że zadzwonią na drugi dzień, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że zadzwonią dzień później, ale nie dotrzymali słowa.",
+                    "Obiecali, że zadzwonią dzień później, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że zadzwonią kolejnego dnia, ale nie dotrzymali słowa.",
+                    "Obiecali, że zadzwonią kolejnego dnia, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że następnego dnia zadzwonią, ale nie dotrzymali słowa.",
+                    "Obiecali, że następnego dnia zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że nazajutrz zadzwonią, ale nie dotrzymali słowa.",
+                    "Obiecali, że nazajutrz zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że na drugi dzień zadzwonią, ale nie dotrzymali słowa.",
+                    "Obiecali, że na drugi dzień zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że dzień później zadzwonią, ale nie dotrzymali słowa.",
+                    "Obiecali, że dzień później zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Obiecali, że kolejnego dnia zadzwonią, ale nie dotrzymali słowa.",
+                    "Obiecali, że kolejnego dnia zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że zadzwonią następnego dnia, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że zadzwonią następnego dnia, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że zadzwonią nazajutrz, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że zadzwonią nazajutrz, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że zadzwonią na drugi dzień, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że zadzwonią na drugi dzień, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że zadzwonią dzień później, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że zadzwonią dzień później, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że zadzwonią kolejnego dnia, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że zadzwonią kolejnego dnia, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że następnego dnia zadzwonią, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że następnego dnia zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że nazajutrz zadzwonią, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że nazajutrz zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że na drugi dzień zadzwonią, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że na drugi dzień zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że dzień później zadzwonią, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że dzień później zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Oni obiecali, że kolejnego dnia zadzwonią, ale nie dotrzymali słowa.",
+                    "Oni obiecali, że kolejnego dnia zadzwonią, ale nie dotrzymali obietnicy.",
+                    "Obiecali zadzwonić następnego dnia, ale nie dotrzymali słowa.",
+                    "Obiecali zadzwonić następnego dnia, ale nie dotrzymali obietnicy.",
+                    "Obiecali zadzwonić nazajutrz, ale nie dotrzymali słowa.",
+                    "Obiecali zadzwonić nazajutrz, ale nie dotrzymali obietnicy.",
+                    "Obiecali zadzwonić na drugi dzień, ale nie dotrzymali słowa.",
+                    "Obiecali zadzwonić na drugi dzień, ale nie dotrzymali obietnicy.",
+                    "Obiecali zadzwonić dzień później, ale nie dotrzymali słowa.",
+                    "Obiecali zadzwonić dzień później, ale nie dotrzymali obietnicy.",
+                    "Obiecali zadzwonić kolejnego dnia, ale nie dotrzymali słowa.",
+                    "Obiecali zadzwonić kolejnego dnia, ale nie dotrzymali obietnicy.",
+                    "Obiecały, że zadzwonią następnego dnia, ale nie dotrzymały słowa.",
+                    "Obiecały, że zadzwonią następnego dnia, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że zadzwonią nazajutrz, ale nie dotrzymały słowa.",
+                    "Obiecały, że zadzwonią nazajutrz, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że zadzwonią na drugi dzień, ale nie dotrzymały słowa.",
+                    "Obiecały, że zadzwonią na drugi dzień, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że zadzwonią dzień później, ale nie dotrzymały słowa.",
+                    "Obiecały, że zadzwonią dzień później, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że zadzwonią kolejnego dnia, ale nie dotrzymały słowa.",
+                    "Obiecały, że zadzwonią kolejnego dnia, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że następnego dnia zadzwonią, ale nie dotrzymały słowa.",
+                    "Obiecały, że następnego dnia zadzwonią, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że nazajutrz zadzwonią, ale nie dotrzymały słowa.",
+                    "Obiecały, że nazajutrz zadzwonią, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że na drugi dzień zadzwonią, ale nie dotrzymały słowa.",
+                    "Obiecały, że na drugi dzień zadzwonią, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że dzień później zadzwonią, ale nie dotrzymały słowa.",
+                    "Obiecały, że dzień później zadzwonią, ale nie dotrzymały obietnicy.",
+                    "Obiecały, że kolejnego dnia zadzwonią, ale nie dotrzymały słowa.",
+                    "Obiecały, że kolejnego dnia zadzwonią, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że zadzwonią następnego dnia, ale nie dotrzymały słowa.",
+                    "One obiecały, że zadzwonią następnego dnia, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że zadzwonią nazajutrz, ale nie dotrzymały słowa.",
+                    "One obiecały, że zadzwonią nazajutrz, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że zadzwonią na drugi dzień, ale nie dotrzymały słowa.",
+                    "One obiecały, że zadzwonią na drugi dzień, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że zadzwonią dzień później, ale nie dotrzymały słowa.",
+                    "One obiecały, że zadzwonią dzień później, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że zadzwonią kolejnego dnia, ale nie dotrzymały słowa.",
+                    "One obiecały, że zadzwonią kolejnego dnia, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że następnego dnia zadzwonią, ale nie dotrzymały słowa.",
+                    "One obiecały, że następnego dnia zadzwonią, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że nazajutrz zadzwonią, ale nie dotrzymały słowa.",
+                    "One obiecały, że nazajutrz zadzwonią, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że na drugi dzień zadzwonią, ale nie dotrzymały słowa.",
+                    "One obiecały, że na drugi dzień zadzwonią, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że dzień później zadzwonią, ale nie dotrzymały słowa.",
+                    "One obiecały, że dzień później zadzwonią, ale nie dotrzymały obietnicy.",
+                    "One obiecały, że kolejnego dnia zadzwonią, ale nie dotrzymały słowa.",
+                    "One obiecały, że kolejnego dnia zadzwonią, ale nie dotrzymały obietnicy.",
+                    "Obiecały zadzwonić następnego dnia, ale nie dotrzymały słowa.",
+                    "Obiecały zadzwonić następnego dnia, ale nie dotrzymały obietnicy.",
+                    "Obiecały zadzwonić nazajutrz, ale nie dotrzymały słowa.",
+                    "Obiecały zadzwonić nazajutrz, ale nie dotrzymały obietnicy.",
+                    "Obiecały zadzwonić na drugi dzień, ale nie dotrzymały słowa.",
+                    "Obiecały zadzwonić na drugi dzień, ale nie dotrzymały obietnicy.",
+                    "Obiecały zadzwonić dzień później, ale nie dotrzymały słowa.",
+                    "Obiecały zadzwonić dzień później, ale nie dotrzymały obietnicy.",
+                    "Obiecały zadzwonić kolejnego dnia, ale nie dotrzymały słowa.",
+                    "Obiecały zadzwonić kolejnego dnia, ale nie dotrzymały obietnicy."
+                  ],
+                  "items": [
+                    "pl.rule.obiecac-and-the-future",
+                    "pl.verb.dotrzymywac",
+                    "pl.rule.reported-words-of-time-and-place"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Według naocznego świadka kurier miał na sobie mundur strażnika.",
+                  "answers": [
+                    "According to an eyewitness, the courier was wearing a guard’s uniform.",
+                    "According to an eyewitness, the courier was wearing the guard’s uniform.",
+                    "According to an eyewitness, the courier was wearing the uniform of a guard.",
+                    "According to an eyewitness, the courier was wearing a guard uniform.",
+                    "According to an eyewitness, the courier wore a guard’s uniform.",
+                    "According to an eyewitness, the courier wore the guard’s uniform.",
+                    "According to an eyewitness, the courier wore the uniform of a guard.",
+                    "According to an eyewitness, the courier wore a guard uniform.",
+                    "According to an eyewitness, the courier had on a guard’s uniform.",
+                    "According to an eyewitness, the courier had on the guard’s uniform.",
+                    "According to an eyewitness, the courier had on the uniform of a guard.",
+                    "According to an eyewitness, the courier had on a guard uniform.",
+                    "According to the eyewitness, the courier was wearing a guard’s uniform.",
+                    "According to the eyewitness, the courier was wearing the guard’s uniform.",
+                    "According to the eyewitness, the courier was wearing the uniform of a guard.",
+                    "According to the eyewitness, the courier was wearing a guard uniform.",
+                    "According to the eyewitness, the courier wore a guard’s uniform.",
+                    "According to the eyewitness, the courier wore the guard’s uniform.",
+                    "According to the eyewitness, the courier wore the uniform of a guard.",
+                    "According to the eyewitness, the courier wore a guard uniform.",
+                    "According to the eyewitness, the courier had on a guard’s uniform.",
+                    "According to the eyewitness, the courier had on the guard’s uniform.",
+                    "According to the eyewitness, the courier had on the uniform of a guard.",
+                    "According to the eyewitness, the courier had on a guard uniform.",
+                    "The courier was wearing a guard’s uniform according to an eyewitness.",
+                    "The courier was wearing a guard’s uniform according to the eyewitness.",
+                    "The courier was wearing the guard’s uniform according to an eyewitness.",
+                    "The courier was wearing the guard’s uniform according to the eyewitness.",
+                    "The courier wore a guard’s uniform according to an eyewitness.",
+                    "The courier wore a guard’s uniform according to the eyewitness.",
+                    "The courier wore the guard’s uniform according to an eyewitness.",
+                    "The courier wore the guard’s uniform according to the eyewitness."
+                  ],
+                  "items": [
+                    "pl.rule.naming-the-source",
+                    "pl.noun.naoczny-swiadek",
+                    "pl.noun.kurier",
+                    "pl.noun.mundur"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Nie mam pojęcia, jak wypełnić ten długi kwestionariusz.",
+                  "answers": [
+                    "I have no idea how to fill out this long questionnaire.",
+                    "I have no idea how to fill out that long questionnaire.",
+                    "I have no idea how to fill in this long questionnaire.",
+                    "I have no idea how to fill in that long questionnaire.",
+                    "I have no idea how to complete this long questionnaire.",
+                    "I have no idea how to complete that long questionnaire.",
+                    "I have no idea how I should fill out this long questionnaire.",
+                    "I have no idea how I should fill out that long questionnaire.",
+                    "I have no idea how I should fill in this long questionnaire.",
+                    "I have no idea how I should fill in that long questionnaire.",
+                    "I have no idea how I should complete this long questionnaire.",
+                    "I have no idea how I should complete that long questionnaire.",
+                    "I have no idea how I’m supposed to fill out this long questionnaire.",
+                    "I have no idea how I’m supposed to fill out that long questionnaire.",
+                    "I have no idea how I’m supposed to fill in this long questionnaire.",
+                    "I have no idea how I’m supposed to fill in that long questionnaire.",
+                    "I have no idea how I’m supposed to complete this long questionnaire.",
+                    "I have no idea how I’m supposed to complete that long questionnaire.",
+                    "I have no idea how I am supposed to fill out this long questionnaire.",
+                    "I have no idea how I am supposed to fill out that long questionnaire.",
+                    "I have no idea how I am supposed to fill in this long questionnaire.",
+                    "I have no idea how I am supposed to fill in that long questionnaire.",
+                    "I have no idea how I am supposed to complete this long questionnaire.",
+                    "I have no idea how I am supposed to complete that long questionnaire.",
+                    "I’ve no idea how to fill out this long questionnaire.",
+                    "I’ve no idea how to fill out that long questionnaire.",
+                    "I’ve no idea how to fill in this long questionnaire.",
+                    "I’ve no idea how to fill in that long questionnaire.",
+                    "I’ve no idea how to complete this long questionnaire.",
+                    "I’ve no idea how to complete that long questionnaire.",
+                    "I’ve no idea how I should fill out this long questionnaire.",
+                    "I’ve no idea how I should fill out that long questionnaire.",
+                    "I’ve no idea how I should fill in this long questionnaire.",
+                    "I’ve no idea how I should fill in that long questionnaire.",
+                    "I’ve no idea how I should complete this long questionnaire.",
+                    "I’ve no idea how I should complete that long questionnaire.",
+                    "I’ve no idea how I’m supposed to fill out this long questionnaire.",
+                    "I’ve no idea how I’m supposed to fill out that long questionnaire.",
+                    "I’ve no idea how I’m supposed to fill in this long questionnaire.",
+                    "I’ve no idea how I’m supposed to fill in that long questionnaire.",
+                    "I’ve no idea how I’m supposed to complete this long questionnaire.",
+                    "I’ve no idea how I’m supposed to complete that long questionnaire.",
+                    "I’ve no idea how I am supposed to fill out this long questionnaire.",
+                    "I’ve no idea how I am supposed to fill out that long questionnaire.",
+                    "I’ve no idea how I am supposed to fill in this long questionnaire.",
+                    "I’ve no idea how I am supposed to fill in that long questionnaire.",
+                    "I’ve no idea how I am supposed to complete this long questionnaire.",
+                    "I’ve no idea how I am supposed to complete that long questionnaire.",
+                    "I don’t have any idea how to fill out this long questionnaire.",
+                    "I don’t have any idea how to fill out that long questionnaire.",
+                    "I don’t have any idea how to fill in this long questionnaire.",
+                    "I don’t have any idea how to fill in that long questionnaire.",
+                    "I don’t have any idea how to complete this long questionnaire.",
+                    "I don’t have any idea how to complete that long questionnaire.",
+                    "I don’t have any idea how I should fill out this long questionnaire.",
+                    "I don’t have any idea how I should fill out that long questionnaire.",
+                    "I don’t have any idea how I should fill in this long questionnaire.",
+                    "I don’t have any idea how I should fill in that long questionnaire.",
+                    "I don’t have any idea how I should complete this long questionnaire.",
+                    "I don’t have any idea how I should complete that long questionnaire.",
+                    "I don’t have any idea how I’m supposed to fill out this long questionnaire.",
+                    "I don’t have any idea how I’m supposed to fill out that long questionnaire.",
+                    "I don’t have any idea how I’m supposed to fill in this long questionnaire.",
+                    "I don’t have any idea how I’m supposed to fill in that long questionnaire.",
+                    "I don’t have any idea how I’m supposed to complete this long questionnaire.",
+                    "I don’t have any idea how I’m supposed to complete that long questionnaire.",
+                    "I don’t have any idea how I am supposed to fill out this long questionnaire.",
+                    "I don’t have any idea how I am supposed to fill out that long questionnaire.",
+                    "I don’t have any idea how I am supposed to fill in this long questionnaire.",
+                    "I don’t have any idea how I am supposed to fill in that long questionnaire.",
+                    "I don’t have any idea how I am supposed to complete this long questionnaire.",
+                    "I don’t have any idea how I am supposed to complete that long questionnaire.",
+                    "I do not have any idea how to fill out this long questionnaire.",
+                    "I do not have any idea how to fill out that long questionnaire.",
+                    "I do not have any idea how to fill in this long questionnaire.",
+                    "I do not have any idea how to fill in that long questionnaire.",
+                    "I do not have any idea how to complete this long questionnaire.",
+                    "I do not have any idea how to complete that long questionnaire.",
+                    "I do not have any idea how I should fill out this long questionnaire.",
+                    "I do not have any idea how I should fill out that long questionnaire.",
+                    "I do not have any idea how I should fill in this long questionnaire.",
+                    "I do not have any idea how I should fill in that long questionnaire.",
+                    "I do not have any idea how I should complete this long questionnaire.",
+                    "I do not have any idea how I should complete that long questionnaire.",
+                    "I do not have any idea how I’m supposed to fill out this long questionnaire.",
+                    "I do not have any idea how I’m supposed to fill out that long questionnaire.",
+                    "I do not have any idea how I’m supposed to fill in this long questionnaire.",
+                    "I do not have any idea how I’m supposed to fill in that long questionnaire.",
+                    "I do not have any idea how I’m supposed to complete this long questionnaire.",
+                    "I do not have any idea how I’m supposed to complete that long questionnaire.",
+                    "I do not have any idea how I am supposed to fill out this long questionnaire.",
+                    "I do not have any idea how I am supposed to fill out that long questionnaire.",
+                    "I do not have any idea how I am supposed to fill in this long questionnaire.",
+                    "I do not have any idea how I am supposed to fill in that long questionnaire.",
+                    "I do not have any idea how I am supposed to complete this long questionnaire.",
+                    "I do not have any idea how I am supposed to complete that long questionnaire."
+                  ],
+                  "items": [
+                    "pl.rule.question-word-infinitive",
+                    "pl.chunk.pojecia-nie-mam",
+                    "pl.noun.kwestionariusz"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Celnik kazał nam otworzyć walizki i pokazać paszporty.",
+                  "answers": [
+                    "The customs officer told us to open our suitcases and show our passports.",
+                    "The customs officer told us to open our suitcases and show the passports.",
+                    "The customs officer told us to open our suitcases and show him our passports.",
+                    "The customs officer told us to open our suitcases and to show our passports.",
+                    "The customs officer told us to open our suitcases and to show the passports.",
+                    "The customs officer told us to open our suitcases and to show him our passports.",
+                    "The customs officer told us to open the suitcases and show our passports.",
+                    "The customs officer told us to open the suitcases and show the passports.",
+                    "The customs officer told us to open the suitcases and show him our passports.",
+                    "The customs officer told us to open the suitcases and to show our passports.",
+                    "The customs officer told us to open the suitcases and to show the passports.",
+                    "The customs officer told us to open the suitcases and to show him our passports.",
+                    "The customs officer told us to open our bags and show our passports.",
+                    "The customs officer told us to open our bags and show the passports.",
+                    "The customs officer told us to open our bags and show him our passports.",
+                    "The customs officer told us to open our bags and to show our passports.",
+                    "The customs officer told us to open our bags and to show the passports.",
+                    "The customs officer told us to open our bags and to show him our passports.",
+                    "The customs officer ordered us to open our suitcases and show our passports.",
+                    "The customs officer ordered us to open our suitcases and show the passports.",
+                    "The customs officer ordered us to open our suitcases and show him our passports.",
+                    "The customs officer ordered us to open our suitcases and to show our passports.",
+                    "The customs officer ordered us to open our suitcases and to show the passports.",
+                    "The customs officer ordered us to open our suitcases and to show him our passports.",
+                    "The customs officer ordered us to open the suitcases and show our passports.",
+                    "The customs officer ordered us to open the suitcases and show the passports.",
+                    "The customs officer ordered us to open the suitcases and show him our passports.",
+                    "The customs officer ordered us to open the suitcases and to show our passports.",
+                    "The customs officer ordered us to open the suitcases and to show the passports.",
+                    "The customs officer ordered us to open the suitcases and to show him our passports.",
+                    "The customs officer ordered us to open our bags and show our passports.",
+                    "The customs officer ordered us to open our bags and show the passports.",
+                    "The customs officer ordered us to open our bags and show him our passports.",
+                    "The customs officer ordered us to open our bags and to show our passports.",
+                    "The customs officer ordered us to open our bags and to show the passports.",
+                    "The customs officer ordered us to open our bags and to show him our passports.",
+                    "A customs officer told us to open our suitcases and show our passports.",
+                    "A customs officer told us to open our suitcases and show the passports.",
+                    "A customs officer told us to open our suitcases and show him our passports.",
+                    "A customs officer told us to open our suitcases and to show our passports.",
+                    "A customs officer told us to open our suitcases and to show the passports.",
+                    "A customs officer told us to open our suitcases and to show him our passports.",
+                    "A customs officer told us to open the suitcases and show our passports.",
+                    "A customs officer told us to open the suitcases and show the passports.",
+                    "A customs officer told us to open the suitcases and show him our passports.",
+                    "A customs officer told us to open the suitcases and to show our passports.",
+                    "A customs officer told us to open the suitcases and to show the passports.",
+                    "A customs officer told us to open the suitcases and to show him our passports.",
+                    "A customs officer told us to open our bags and show our passports.",
+                    "A customs officer told us to open our bags and show the passports.",
+                    "A customs officer told us to open our bags and show him our passports.",
+                    "A customs officer told us to open our bags and to show our passports.",
+                    "A customs officer told us to open our bags and to show the passports.",
+                    "A customs officer told us to open our bags and to show him our passports.",
+                    "A customs officer ordered us to open our suitcases and show our passports.",
+                    "A customs officer ordered us to open our suitcases and show the passports.",
+                    "A customs officer ordered us to open our suitcases and show him our passports.",
+                    "A customs officer ordered us to open our suitcases and to show our passports.",
+                    "A customs officer ordered us to open our suitcases and to show the passports.",
+                    "A customs officer ordered us to open our suitcases and to show him our passports.",
+                    "A customs officer ordered us to open the suitcases and show our passports.",
+                    "A customs officer ordered us to open the suitcases and show the passports.",
+                    "A customs officer ordered us to open the suitcases and show him our passports.",
+                    "A customs officer ordered us to open the suitcases and to show our passports.",
+                    "A customs officer ordered us to open the suitcases and to show the passports.",
+                    "A customs officer ordered us to open the suitcases and to show him our passports.",
+                    "A customs officer ordered us to open our bags and show our passports.",
+                    "A customs officer ordered us to open our bags and show the passports.",
+                    "A customs officer ordered us to open our bags and show him our passports.",
+                    "A customs officer ordered us to open our bags and to show our passports.",
+                    "A customs officer ordered us to open our bags and to show the passports.",
+                    "A customs officer ordered us to open our bags and to show him our passports.",
+                    "The customs officer made us open our suitcases and show our passports.",
+                    "The customs officer made us open our suitcases and show the passports.",
+                    "The customs officer made us open our suitcases and show him our passports.",
+                    "The customs officer made us open the suitcases and show our passports.",
+                    "The customs officer made us open the suitcases and show the passports.",
+                    "The customs officer made us open the suitcases and show him our passports.",
+                    "The customs officer made us open our bags and show our passports.",
+                    "The customs officer made us open our bags and show the passports.",
+                    "The customs officer made us open our bags and show him our passports.",
+                    "The customs officer had us open our suitcases and show our passports.",
+                    "The customs officer had us open our suitcases and show the passports.",
+                    "The customs officer had us open our suitcases and show him our passports.",
+                    "The customs officer had us open the suitcases and show our passports.",
+                    "The customs officer had us open the suitcases and show the passports.",
+                    "The customs officer had us open the suitcases and show him our passports.",
+                    "The customs officer had us open our bags and show our passports.",
+                    "The customs officer had us open our bags and show the passports.",
+                    "The customs officer had us open our bags and show him our passports.",
+                    "A customs officer made us open our suitcases and show our passports.",
+                    "A customs officer made us open our suitcases and show the passports.",
+                    "A customs officer made us open our suitcases and show him our passports.",
+                    "A customs officer made us open the suitcases and show our passports.",
+                    "A customs officer made us open the suitcases and show the passports.",
+                    "A customs officer made us open the suitcases and show him our passports.",
+                    "A customs officer made us open our bags and show our passports.",
+                    "A customs officer made us open our bags and show the passports.",
+                    "A customs officer made us open our bags and show him our passports.",
+                    "A customs officer had us open our suitcases and show our passports.",
+                    "A customs officer had us open our suitcases and show the passports.",
+                    "A customs officer had us open our suitcases and show him our passports.",
+                    "A customs officer had us open the suitcases and show our passports.",
+                    "A customs officer had us open the suitcases and show the passports.",
+                    "A customs officer had us open the suitcases and show him our passports.",
+                    "A customs officer had us open our bags and show our passports.",
+                    "A customs officer had us open our bags and show the passports.",
+                    "A customs officer had us open our bags and show him our passports."
+                  ],
+                  "items": [
+                    "pl.verb.kazac",
+                    "pl.rule.kazac-and-the-infinitive",
+                    "pl.noun.celnik"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Dyrektor zaprzeczył, jakoby fabryka miała być zamknięta.",
+                  "answers": [
+                    "The director denied that the factory was to be closed.",
+                    "The director denied that the factory was to be closed down.",
+                    "The director denied that the factory was to be shut down.",
+                    "The director denied that the factory was going to be closed.",
+                    "The director denied that the factory was going to be closed down.",
+                    "The director denied that the factory was going to be shut down.",
+                    "The director denied that the factory was supposed to be closed.",
+                    "The director denied that the factory was supposed to be closed down.",
+                    "The director denied that the factory was supposed to be shut down.",
+                    "The director denied that the factory was said to be closed.",
+                    "The director denied that the factory was said to be closed down.",
+                    "The director denied that the factory was said to be shut down.",
+                    "The director denied that the factory would be closed.",
+                    "The director denied that the factory would be closed down.",
+                    "The director denied that the factory would be shut down.",
+                    "The manager denied that the factory was to be closed.",
+                    "The manager denied that the factory was to be closed down.",
+                    "The manager denied that the factory was to be shut down.",
+                    "The manager denied that the factory was going to be closed.",
+                    "The manager denied that the factory was going to be closed down.",
+                    "The manager denied that the factory was going to be shut down.",
+                    "The manager denied that the factory was supposed to be closed.",
+                    "The manager denied that the factory was supposed to be closed down.",
+                    "The manager denied that the factory was supposed to be shut down.",
+                    "The manager denied that the factory was said to be closed.",
+                    "The manager denied that the factory was said to be closed down.",
+                    "The manager denied that the factory was said to be shut down.",
+                    "The manager denied that the factory would be closed.",
+                    "The manager denied that the factory would be closed down.",
+                    "The manager denied that the factory would be shut down."
+                  ],
+                  "items": [
+                    "pl.word.jakoby",
+                    "pl.rule.rzekomo-and-jakoby",
+                    "pl.verb.zaprzeczac"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Okazało się, że cenzor czyta nasze listy i że nikt o tym nie wie.",
+                  "answers": [
+                    "It turned out that the censor was reading our letters and that no one knew about it.",
+                    "It turned out that the censor was reading our letters and that no one knew about that.",
+                    "It turned out that the censor was reading our letters and that no one knew about this.",
+                    "It turned out that the censor was reading our letters and that no one knew it.",
+                    "It turned out that the censor was reading our letters and that nobody knew about it.",
+                    "It turned out that the censor was reading our letters and that nobody knew about that.",
+                    "It turned out that the censor was reading our letters and that nobody knew about this.",
+                    "It turned out that the censor was reading our letters and that nobody knew it.",
+                    "It turned out that the censor was reading our letters and no one knew about it.",
+                    "It turned out that the censor was reading our letters and no one knew about that.",
+                    "It turned out that the censor was reading our letters and no one knew about this.",
+                    "It turned out that the censor was reading our letters and no one knew it.",
+                    "It turned out that the censor was reading our letters and nobody knew about it.",
+                    "It turned out that the censor was reading our letters and nobody knew about that.",
+                    "It turned out that the censor was reading our letters and nobody knew about this.",
+                    "It turned out that the censor was reading our letters and nobody knew it.",
+                    "It turned out that a censor was reading our letters and that no one knew about it.",
+                    "It turned out that a censor was reading our letters and that no one knew about that.",
+                    "It turned out that a censor was reading our letters and that no one knew about this.",
+                    "It turned out that a censor was reading our letters and that no one knew it.",
+                    "It turned out that a censor was reading our letters and that nobody knew about it.",
+                    "It turned out that a censor was reading our letters and that nobody knew about that.",
+                    "It turned out that a censor was reading our letters and that nobody knew about this.",
+                    "It turned out that a censor was reading our letters and that nobody knew it.",
+                    "It turned out that a censor was reading our letters and no one knew about it.",
+                    "It turned out that a censor was reading our letters and no one knew about that.",
+                    "It turned out that a censor was reading our letters and no one knew about this.",
+                    "It turned out that a censor was reading our letters and no one knew it.",
+                    "It turned out that a censor was reading our letters and nobody knew about it.",
+                    "It turned out that a censor was reading our letters and nobody knew about that.",
+                    "It turned out that a censor was reading our letters and nobody knew about this.",
+                    "It turned out that a censor was reading our letters and nobody knew it.",
+                    "It turned out the censor was reading our letters and that no one knew about it.",
+                    "It turned out the censor was reading our letters and that no one knew about that.",
+                    "It turned out the censor was reading our letters and that no one knew about this.",
+                    "It turned out the censor was reading our letters and that no one knew it.",
+                    "It turned out the censor was reading our letters and that nobody knew about it.",
+                    "It turned out the censor was reading our letters and that nobody knew about that.",
+                    "It turned out the censor was reading our letters and that nobody knew about this.",
+                    "It turned out the censor was reading our letters and that nobody knew it.",
+                    "It turned out the censor was reading our letters and no one knew about it.",
+                    "It turned out the censor was reading our letters and no one knew about that.",
+                    "It turned out the censor was reading our letters and no one knew about this.",
+                    "It turned out the censor was reading our letters and no one knew it.",
+                    "It turned out the censor was reading our letters and nobody knew about it.",
+                    "It turned out the censor was reading our letters and nobody knew about that.",
+                    "It turned out the censor was reading our letters and nobody knew about this.",
+                    "It turned out the censor was reading our letters and nobody knew it.",
+                    "It turned out a censor was reading our letters and that no one knew about it.",
+                    "It turned out a censor was reading our letters and that no one knew about that.",
+                    "It turned out a censor was reading our letters and that no one knew about this.",
+                    "It turned out a censor was reading our letters and that no one knew it.",
+                    "It turned out a censor was reading our letters and that nobody knew about it.",
+                    "It turned out a censor was reading our letters and that nobody knew about that.",
+                    "It turned out a censor was reading our letters and that nobody knew about this.",
+                    "It turned out a censor was reading our letters and that nobody knew it.",
+                    "It turned out a censor was reading our letters and no one knew about it.",
+                    "It turned out a censor was reading our letters and no one knew about that.",
+                    "It turned out a censor was reading our letters and no one knew about this.",
+                    "It turned out a censor was reading our letters and no one knew it.",
+                    "It turned out a censor was reading our letters and nobody knew about it.",
+                    "It turned out a censor was reading our letters and nobody knew about that.",
+                    "It turned out a censor was reading our letters and nobody knew about this.",
+                    "It turned out a censor was reading our letters and nobody knew it."
+                  ],
+                  "items": [
+                    "pl.rule.tense-after-thinking-and-knowing",
+                    "pl.noun.cenzor"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Posłuchaj każdego zdania i napisz je. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Rzecznik miasta oświadczył, że pod zamkiem jest stary tunel.",
+                "Reporterka zapytała, kto zbudował ten tunel i dokąd on prowadzi.",
+                "Według nieoficjalnych informacji w tunelu ma leżeć złoto.",
+                "Policja poprosiła turystów, żeby nie wchodzili do środka.",
+                "Dyrektorka muzeum zapowiedziała, że eksperci otworzą tunel następnego dnia.",
+                "Nazajutrz okazało się, że rzekomy skarb to stara łopata."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Jesteś reporterką albo reporterem. We wtorek 10 marca byłaś albo byłeś w muzeum. Oto twoje notatki. Strażniczka powiedziała: „Pracuję tutaj od dwudziestu lat”. „Wczoraj w nocy słyszałam, jak ktoś śpiewa”. „Nie wiem, kto to był”. „Jutro zostanę tutaj na całą noc”. Potem zapytała: „Kto jeszcze ma klucze?” Na koniec poprosiła: „Proszę nie pisać, jak się nazywam”. Mieszkańcy ulicy mówią: „W nocy śpiewa tam znany aktor”. Dyrektor muzeum powiedział: „To nieprawda”. Dwa tygodnie później napisz o tym artykuł. Daj mu nagłówek i napisz dziesięć zdań. Nie cytuj, tylko przekaż te słowa dalej po „że”, „czy”, „żeby” albo po słowie pytającym. Zmień słowa „wczoraj”, „jutro” i „tutaj”. Użyj co najmniej trzech różnych czasowników mówienia, na przykład „oświadczyć”, „przyznać” albo „zaprzeczyć”. O aktorze pisz ostrożnie. Użyj słowa „podobno” albo „rzekomo” i czasownika „mieć” z bezokolicznikiem. Na końcu napisz, co okazało się następnego dnia. Możesz to wymyślić. Używaj form, które do ciebie pasują.",
+                "english": "You are a reporter. On Tuesday, March 10, you were at a museum. Here are your notes. The guard, a woman, said: „Pracuję tutaj od dwudziestu lat”. „Wczoraj w nocy słyszałam, jak ktoś śpiewa”. „Nie wiem, kto to był”. „Jutro zostanę tutaj na całą noc”. Then she asked: „Kto jeszcze ma klucze?” At the end she made a request: „Proszę nie pisać, jak się nazywam”. The residents of the street say: „W nocy śpiewa tam znany aktor”. The director of the museum said: „To nieprawda”. Two weeks later, write an article about it. Give it a headline, and write ten sentences. Do not quote, but pass these words on after *że*, *czy*, *żeby*, or a question word. Change the words *wczoraj*, *jutro*, and *tutaj*. Use at least three different verbs of saying, for example *oświadczyć*, *przyznać*, or *zaprzeczyć*. Write about the actor with care. Use the word *podobno* or *rzekomo*, and the verb *mieć* with an infinitive. At the end, write what turned out the next day. You can make it up. Use the forms that fit you."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.reported-statement-with-ze",
+                    "pl.rule.verbs-of-saying-and-cases",
+                    "pl.rule.reported-question-word",
+                    "pl.rule.zeby-nie-and-niech",
+                    "pl.rule.podobno-and-ponoc",
+                    "pl.rule.ma-byc-hearsay",
+                    "pl.rule.degrees-of-belief",
+                    "pl.rule.tense-of-the-speaker-kept",
+                    "pl.rule.ze-and-jak-after-seeing",
+                    "pl.rule.reported-words-of-time-and-place"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

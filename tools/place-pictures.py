@@ -15,6 +15,8 @@ dry = '--dry' in sys.argv
 pack = f'packs/{lang}'
 art = json.load(open(f'{pack}/art/art.json'))
 ids = {a['id'] for a in art}
+# A picture whose source is already in the pack is the same picture under another name, and is left out.
+sources = {a.get('source') for a in art}
 text = lambda v: v.get('target') if isinstance(v, dict) else v
 
 for p in json.load(open(f'{folder}/pictures.json')):
@@ -23,8 +25,8 @@ for p in json.load(open(f'{folder}/pictures.json')):
     key = 'title' if p['block'] == 'reading' else 'heading'
     found = [b for part in section['parts'] if part['kind'] != 'test' for page in part['pages'] for b in page['blocks'] if b['type'] == p['block'] and text(b.get(key)) == p['match']]
     record = p['record']
-    if len(found) != 1 or record['id'] in ids or not os.path.exists(f"{folder}/{p['file']}"):
-        print('LEFT OUT', p['section'], p['match'], '| blocks found:', len(found), '| id taken:', record['id'] in ids)
+    if len(found) != 1 or record['id'] in ids or record.get('source') in sources or not os.path.exists(f"{folder}/{p['file']}"):
+        print('LEFT OUT', p['section'], p['match'], '| blocks found:', len(found), '| id taken:', record['id'] in ids, '| source already in the pack:', record.get('source') in sources)
         continue
     print('placed', p['section'], '|', p['block'], '|', p['match'][:50], '|', record['id'])
     if dry:

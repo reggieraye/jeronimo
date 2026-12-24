@@ -304,6 +304,9 @@ describe('checking answers', () => {
     expect(matches('der Tisch, die Tische', ['der Tisch, die Tische'], true)).toBe(true);
     expect(matches('  der Tisch  die Tische. ', ['der Tisch, die Tische'], true)).toBe(true);
     expect(matches('der tisch, die tische', ['der Tisch, die Tische'], true)).toBe(false);
+    // Quotation marks of any kind are not part of an answer.
+    expect(matches('"Mój mundur jest nowy."', ['„Mój mundur jest nowy”.'], true)).toBe(true);
+    expect(matches('Mój mundur jest nowy', ['„Mój mundur jest nowy”.'], true)).toBe(true);
     expect(matches('das Buch, die Bucher', ['das Buch, die Bücher'], true)).toBe(false);
     expect(matches('die Tisch, die Tische', ['der Tisch, die Tische'], true)).toBe(false);
   });

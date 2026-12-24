@@ -6,7 +6,7 @@ Last written on December 24, 2026.
 
 ## Where things stand
 
-- **Phases 1 to 6 are done.** Phase 7, the release, waits for Apple to approve Reggie's developer account. He sent his identity documents on December 22.
+- **Phases 1 to 6 are done.** Phase 7, the release, can begin: Apple approved Reggie's developer account on December 24. See "Waiting for Reggie".
 - **Phase 8 has begun**, one unit at a time, with the `write-unit` skill.
 
 | Course | Written and approved | Draft |
@@ -26,10 +26,10 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8 | Written, merged, proofread, given review tests, and walked through. All are drafts. Eighteen units, 88 lessons. A1, A2, and B1 are complete |
-| B2, Unit 1 | Lesson 5 is written, in `.drafts/b2u1/s5`. Four authors were writing the others on December 24, in `.drafts/b2u1/s1` to `s4` |
-| B2, Unit 2 | Five authors were writing on December 24. Their folders are `.drafts/b2u2/s1` to `s5` |
-| B2, Units 3 to 8 | Outlined in `docs/outlines/`. Not written |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Unit 1 | Written, merged, proofread, given review tests, and walked through. All are drafts. Nineteen units, 93 lessons. A1, A2, and B1 are complete |
+| B2, Unit 2 | Lessons 1 and 2 are written, in `.drafts/b2u2/`. Three authors were writing the others on December 24 |
+| B2, Unit 3 | Five authors were writing on December 24. Their folders are `.drafts/b2u3/s1` to `s5` |
+| B2, Units 4 to 8 | Outlined in `docs/outlines/`. Not written |
 | C1 | All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check. Not written |
 
 ### To take up the work
@@ -54,7 +54,10 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 
 ### Waiting for Reggie
 
-- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 172, for A1, Units 2 to 5, A2, Units 2 to 5, and all of B1. He has not answered on any of them.
+- **Two changes to the app,** raised on December 24 and not built. The first makes the example words in the tables of the sounds lessons say themselves on a click, in every course. The second makes a language's tile always open the Contents page, with the day's reviews started from one line there, and makes Continue open the lesson at the first page of the part the learner left. The second reverses the brief's rule that a tile opens the day's reviews first. Reggie has not yet said whether to make them now or after Polish.
+- **Apple.** Reggie's developer account is approved. To sign and notarize, he installs a Developer ID Application certificate, stores notarization credentials in the keychain with `xcrun notarytool store-credentials`, and gives Claude only the Team ID and the name of the profile.
+
+- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 180, for A1, Units 2 to 5, A2, Units 2 to 5, all of B1, and B2, Unit 1. He has not answered on any of them.
 - **Tuwim and Gałczyński.** Two A1 lessons have lines of Julian Tuwim to learn by heart. See "Unfinished". The outline of B2, Unit 4, plans lines of Tuwim and of Gałczyński, who also died in 1953, and the same question holds for them.
 - **Vulgar words.** The lesson "Vulgar Words, and Their Strength" in B1, Unit 8, is written as its outline planned. It names sixteen words plainly and ranks them. The rude and the very strong ones are for recognition only: no task asks the learner to say or write one, no recording holds one, and their two lists are marked `silent`, a new mark that stops the app from saying a list aloud. A proofreader made five English renderings as strong as the Polish. Reggie has not read it.
 - **The units themselves.** He has read parts of Polish A1 in the app and has approved no unit.
@@ -86,6 +89,7 @@ After Polish: build the Mac app for his mother. Then design mockups for search, 
 - **Not verified in Polish B1, Unit 6.** Each lesson's `provenance` says what was not checked. The rules on headlines and set phrases of the news were written from knowledge, and a proofreader found them accurate. Two prints are given to Franciszek Kostrzewski on the strength of the initials F.K. and their category on Wikimedia Commons. The passage *Nauczając, uczymy się* stands where the outline had a proverb for which no source was found. The hot tea after the winter swim has no source.
 - **Not verified in Polish B1, Unit 7.** Each lesson's `provenance` says what was not checked. The reading on Grunwald puts the loss of Gdańsk in 1309, and the town itself fell in November 1308. Two proverbs and a Gospel verse were seen only as extracts of Wikisource. The American dates in a conversation were not looked up. One row of the census table, on people under 18, is not in the provenance.
 - **Not verified in Polish B1, Unit 8.** Each lesson's `provenance` says what was not checked. The rules on particles, on the three common errors of speech, and on the abbreviations of messages were written from knowledge, and proofreaders found them sound. The Youth Word of the Year of December 2026 is as its author found it. A stanza of Norwid in the last lesson comes from a page of Wikisource that is not proofread there. The plate of the lesson on diminutives is a pastel by Wyspiański, where the other plates are oils.
+- **Not verified in Polish B2, Unit 1.** Each lesson's `provenance` says what was not checked. Three facts about the gold train of Wałbrzych rest on the English Wikipedia. That Chopin asked for his unpublished pieces to be burned rests on one source, and that the jar with his heart first stood in his sister's apartment is not in the provenance. The lesson on hearsay calls *ponoć* a word of talk more than of the news, and a proofreader doubts it. The plate of the lesson on reported orders is 1,077 pixels wide.
 - **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.

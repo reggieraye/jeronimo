@@ -6,6 +6,8 @@ function tidy(text: string): string {
   return text
     .normalize('NFC')
     .replace(/[‘’]/g, "'")
+    // Quotation marks are typed in many ways, and none of them is what an exercise tests.
+    .replace(/[„”“"«»]/g, '')
     .replace(/[.!?;,]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();

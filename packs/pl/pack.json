@@ -42,7 +42,8 @@
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinn(am|yśmy)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+łyśmy(?!\\p{L})",
-      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})"
+      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
+      "[Cc]iekawa jestem(?!\\p{L})"
     ],
     "male": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
@@ -51,7 +52,8 @@
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})",
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinienem(?!\\p{L})",
-      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})"
+      "(?<!\\p{L})([Żż]e|[Gg]dy)?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
+      "[Cc]iekaw jestem(?!\\p{L})"
     ]
   },
   "welcome": {
@@ -689,6 +691,46 @@
             {
               "title": "Review Test",
               "file": "sections/unit-b1-8-review.json",
+              "draft": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "units": [
+        {
+          "title": "Reported Speech",
+          "sections": [
+            {
+              "title": "Reporting Statements (że)",
+              "file": "sections/reporting-statements.json",
+              "draft": true
+            },
+            {
+              "title": "Reporting Questions (czy)",
+              "file": "sections/reporting-questions.json",
+              "draft": true
+            },
+            {
+              "title": "Reporting Orders (żeby)",
+              "file": "sections/reporting-orders.json",
+              "draft": true
+            },
+            {
+              "title": "Hearsay (podobno, rzekomo, mieć with the infinitive)",
+              "file": "sections/hearsay-pl.json",
+              "draft": true
+            },
+            {
+              "title": "The Sequence of Tenses, Which Polish Lacks",
+              "file": "sections/sequence-of-tenses-pl.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b2-1-review.json",
               "draft": true
             }
           ]
