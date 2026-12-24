@@ -46,7 +46,7 @@
     ],
     "male": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
-      "(?<!\\p{L})\\p{L}+(łem|łbym)(?!\\p{L})",
+      "(?<!\\p{L})\\p{L}+((?<!o)łem|łbym)(?!\\p{L})",
       "[Jj]estem (Polakiem|Amerykaninem|studentem|nauczycielem|lekarzem|zmęczony|gotowy|pewny|zadowolony|chory)(?!\\p{L})",
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})",
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
@@ -514,6 +514,41 @@
             {
               "title": "Review Test",
               "file": "sections/unit-b1-3-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "Cases after Verbs and Prepositions",
+          "sections": [
+            {
+              "title": "Verbs with the Genitive",
+              "file": "sections/verbs-with-the-genitive.json",
+              "draft": true
+            },
+            {
+              "title": "Verbs with the Instrumental",
+              "file": "sections/verbs-with-the-instrumental.json",
+              "draft": true
+            },
+            {
+              "title": "Prepositions with Two Cases (na, w, pod, za, nad, przed)",
+              "file": "sections/prepositions-with-two-cases.json",
+              "draft": true
+            },
+            {
+              "title": "Expressions of Time",
+              "file": "sections/expressions-of-time-b1.json",
+              "draft": true
+            },
+            {
+              "title": "The Vocative",
+              "file": "sections/the-vocative.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b1-4-review.json",
               "draft": true
             }
           ]
