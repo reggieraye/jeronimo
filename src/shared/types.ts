@@ -131,7 +131,8 @@ export type Block =
     }
   /** From B1 the gloss is a definition in the language, and the English is shown on hover. */
   /** `picture` names a small picture in line from the art records. It stands over the list. */
-  | { type: 'items'; heading?: string; picture?: string; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
+  /** A list marked `silent` is never said aloud: its words are shown, and a click on one plays nothing. It is for words taught for recognition only. */
+  | { type: 'items'; heading?: string; picture?: string; silent?: boolean; entries: { headword: string; gloss: string; example: string; exampleGloss: string; english?: string }[] }
   /** An authentic text with no paragraphs is a short passage to learn by heart, given whole in its title. */
   /** `picture` names a small picture in line from the art records. It stands before the text. `source` is one short line, in which [a name](https://…) is a link. `provenance` keeps the full record of editions and checks, and is not shown. */
   | { type: 'reading'; channel: 'graded' | 'authentic'; title: string; picture?: string; paragraphs: string[]; translation?: string; source: string; provenance?: string }

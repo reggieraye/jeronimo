@@ -67,6 +67,8 @@ Two blocks teach the sounds of a language, in the grammar part of a lesson. A `s
 
 A `retelling` block follows the conversation on a page of its own. Its `instruction` asks for the same story again, and `minutes` gives the length of each telling, two at most and the second shorter.
 
+An `items` block is a list of vocabulary under a `heading`. A click on a headword says it, and the recordings of a list are made while the learner reads it. A list marked `"silent": true` is never said aloud. It is for words taught for recognition only, such as the strong words in the Polish lesson on vulgar words.
+
 A `speaking` block names its `persona`, tells the learner what to do in `scenario`, and tells the language model who the partner is and what happens in `brief`. Its `items` are the forms the conversation is built to call for. The grammar rules of the lesson are offered to the model when it corrects, so an error can be shown beside the rule it breaks.
 
 ## Words to the learner
