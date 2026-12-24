@@ -42,7 +42,7 @@
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinn(am|yśmy)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+łyśmy(?!\\p{L})",
-      "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo])?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
+      "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo]|[Cc]hoć|[Cc]hociaż)?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
       "[Cc]iekawa jestem(?!\\p{L})"
     ],
     "male": [
@@ -52,7 +52,7 @@
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}[yi](?!\\p{L})",
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinienem(?!\\p{L})",
-      "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo])?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
+      "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo]|[Cc]hoć|[Cc]hociaż)?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
       "[Cc]iekaw jestem(?!\\p{L})"
     ]
   },
@@ -801,6 +801,41 @@
             {
               "title": "Review Test",
               "file": "sections/unit-b2-3-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "Word Formation",
+          "sections": [
+            {
+              "title": "Verb Prefixes and Their Meanings",
+              "file": "sections/verb-prefixes-and-their-meanings.json",
+              "draft": true
+            },
+            {
+              "title": "Nouns from Adjectives and Verbs (-ość, -acz, -nia)",
+              "file": "sections/nouns-from-adjectives-and-verbs.json",
+              "draft": true
+            },
+            {
+              "title": "Names of Women’s Professions",
+              "file": "sections/names-of-womens-professions.json",
+              "draft": true
+            },
+            {
+              "title": "Diminutives and Augmentatives",
+              "file": "sections/diminutives-and-augmentatives.json",
+              "draft": true
+            },
+            {
+              "title": "Compound Words and Abbreviations",
+              "file": "sections/compound-words-and-abbreviations.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b2-4-review.json",
               "draft": true
             }
           ]
