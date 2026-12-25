@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 25, 2026
 
+- A course has an Artwork page. It shows every work of the course, from every level, grouped by level and unit. A click on a work enlarges it. Artwork does not stand among the levels on the Contents page. `docs/brief.md`, "Screens".
+- Search on the Contents page is one line under the language's name, with a magnifying glass at its left. `docs/brief.md`, "Screens".
 - A profile can be removed. The control is the last line of "Your data" in Settings, and it takes two presses. Removal deletes the profile's coursework, keys, and recordings, and leaves any backup or download. Several profiles stay, as the brief has them.
 - Polish C1 waits. Search is designed and built first, and then the small faults in the app that Reggie has been collecting are fixed. Polish stands at the end of B2. `docs/status.md`, "The next step".
 
