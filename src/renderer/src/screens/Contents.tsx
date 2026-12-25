@@ -1,8 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { outline } from '../../../shared/course';
-import type { LoadedPack } from '../../../shared/types';
+import { buildIndex, search } from '../../../shared/search';
+import type { LoadedPack, Position, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
 import { Logotype } from '../parts/Logotype';
+import { SearchField, SearchResults } from '../parts/Search';
 
 /** The mark on a section or unit that is behind the learner. */
 function Check({ label }: { label: string }) {
@@ -21,9 +23,12 @@ function Check({ label }: { label: string }) {
  *
  * Only the level the learner is studying is laid out. Every other level is one line,
  * which opens to show its units and sections, so that the learner's place is easy to find.
+ *
+ * The course is searched from one line under its name. While something is typed there, what was found stands in place of the levels.
  */
 export function Contents({
   pack,
+  sections,
   current,
   behind,
   placed,
@@ -38,6 +43,8 @@ export function Contents({
   onSettings,
 }: {
   pack: LoadedPack;
+  /** The sections in the version of the course text the learner reads. */
+  sections: Section[];
   /** The id of the section to study next, or null when there is none. */
   current: string | null;
   /** The sections before the learner's place. */
@@ -54,7 +61,8 @@ export function Contents({
   /** True until the learner has done a review and knows what one is. */
   explainReviews: boolean;
   onReview: () => void;
-  onOpen: (sectionId: string) => void;
+  /** Opens a section. A result of a search opens it at the page the result is on. */
+  onOpen: (sectionId: string, at?: Position) => void;
   onHome: () => void;
   onSettings: () => void;
 }) {
@@ -63,12 +71,16 @@ export function Contents({
   // The level being studied is open. With no place in the course yet, the first level is.
   const studied = levels.find((l) => l.units.some((u) => u.sections.some((s) => s.id !== null && s.id === current)))?.level ?? levels[0]?.level;
   const [open, setOpen] = useState<string[]>(studied ? [studied] : []);
+  const [query, setQuery] = useState('');
+  const index = useMemo(() => buildIndex(pack, sections), [pack, sections]);
+  const found = useMemo(() => (query.trim().length < 2 ? null : search(index, query, pack.glosses)), [index, query, pack.glosses]);
   const toggle = (level: string) => setOpen((now) => (now.includes(level) ? now.filter((l) => l !== level) : [...now, level]));
 
   // A long course opens at the learner's place in it, unless reviews are waiting: that line is at the head of the page.
   useEffect(() => {
-    if (due === 0) here.current?.scrollIntoView({ block: 'center' });
-  }, [due]);
+    if (due === 0 && found === null) here.current?.scrollIntoView({ block: 'center' });
+    // Leaving a search returns to the learner's place as well.
+  }, [due, found === null]);
 
   return (
     <div className="theme" style={paletteVars(pack.manifest.palette)}>
@@ -101,7 +113,12 @@ export function Contents({
                   </button>
                 </div>
               )}
+              {sections.length > 0 && <SearchField value={query} onChange={setQuery} />}
             </div>
+            {found !== null && (
+              <SearchResults pack={pack} groups={found} ahead={(id) => placed && id !== current && !behind.includes(id)} onOpen={onOpen} />
+            )}
+            {found === null && (
             <div className="contents-levels">
             {levels.map((level) => {
               const shown = open.includes(level.level);
@@ -169,6 +186,7 @@ export function Contents({
               );
             })}
             </div>
+            )}
           </div>
         </div>
       </div>

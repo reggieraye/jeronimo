@@ -16,7 +16,7 @@ type Stage =
   | { name: 'placement'; placed: boolean }
   | { name: 'review'; session: ReviewSession }
   | { name: 'contents'; state: StudyState }
-  | { name: 'section'; id: string; position: Position; state: StudyState };
+  | { name: 'section'; id: string; position: Position; openAt?: Position; state: StudyState };
 
 /** Where the learner stands, as it is written wherever the app says so. */
 function placeOfLearner(pack: LoadedPack, state: StudyState): string {
@@ -87,6 +87,7 @@ export function Study({
 
     case 'contents': {
       const { state } = stage;
+      const read = profile.courseText === 'english' ? pack.sectionsInEnglish : pack.sections;
       // A review-only session offers no new section, though finished ones can still be reread. With no section
       // finished there is nothing to review, so the language can still be begun.
       const term = state.mode === 'term' && state.begun;
@@ -94,6 +95,7 @@ export function Study({
       return (
         <Contents
           pack={pack}
+          sections={read}
           current={next}
           behind={state.behind}
           placed={state.placed}
@@ -103,7 +105,7 @@ export function Study({
           reviewMinutes={state.reviewMinutes}
           explainReviews={!state.reviewed}
           onReview={() => void startReview()}
-          onOpen={(id) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, state })}
+          onOpen={(id, at) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, ...(at ? { openAt: at } : {}), state })}
           onHome={onHome}
           onSettings={onSettings}
         />
@@ -120,6 +122,7 @@ export function Study({
           profile={profile}
           section={section}
           start={stage.position}
+          openAt={stage.openAt}
           welcome={stage.state.welcome === section.id || (stage.state.welcome === null && !stage.state.opened)}
           onPosition={(position, finished) => bridge().saveProgress(profile.id, code, section.id, position, finished)}
           elsewhere={stage.state.placed && section.id !== stage.state.next ? placeOfLearner(pack, stage.state) : undefined}

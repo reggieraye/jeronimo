@@ -41,6 +41,7 @@ export function SectionScreen({
   profile,
   section,
   start = { part: 0, page: 0 },
+  openAt,
   onPosition,
   elsewhere,
   onBeginHere,
@@ -53,6 +54,8 @@ export function SectionScreen({
   section: Section;
   /** The furthest place the learner reached before. */
   start?: Position;
+  /** The page to open at, when it is not the furthest place: the page a result of a search is on. Opening there is not progress. */
+  openAt?: Position;
   /** Called with the furthest place reached, and with `finished` true when the last page is passed. */
   onPosition?: (position: Position, finished: boolean) => void | Promise<void>;
   /** Where the learner's place is, when it is in another section: "Level B2, Unit 1". Missing when it is here, or not yet set. */
@@ -66,9 +69,12 @@ export function SectionScreen({
   onHome: () => void;
 }) {
   // A saved place is checked against the section, in case the pack has changed since.
-  const part0 = Math.min(Math.max(start.part, 0), section.parts.length - 1);
-  const safeStart = { part: part0, page: Math.min(Math.max(start.page, 0), section.parts[part0]!.pages.length - 1) };
-  const [at, setAt] = useState<Position>(safeStart);
+  const within = (position: Position): Position => {
+    const part = Math.min(Math.max(position.part, 0), section.parts.length - 1);
+    return { part, page: Math.min(Math.max(position.page, 0), section.parts[part]!.pages.length - 1) };
+  };
+  const safeStart = within(start);
+  const [at, setAt] = useState<Position>(openAt ? within(openAt) : safeStart);
   const [furthest, setFurthest] = useState<Position>(safeStart);
   const [moved, setMoved] = useState(false);
   const [menu, setMenu] = useState(() => localStorage.getItem('menu') !== 'closed');

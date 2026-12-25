@@ -1587,3 +1587,97 @@ button.rail-item:hover {
   background: color-mix(in srgb, var(--paper) 55%, white);
   border: 1px solid var(--rule);
 }
+
+/* ---------- Search ---------- */
+
+/* The field a course is searched from. It is a line, as every field is, with a magnifying glass at its left. */
+.search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-edge);
+  border-bottom: 1px solid var(--text);
+  padding: var(--space-line) 0;
+  transition: border-color 120ms ease-out;
+}
+.search:hover:not(:focus-within) {
+  border-bottom-color: var(--ink);
+}
+.search:focus-within {
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: calc(var(--space-line) - 1px);
+}
+.search svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--ink);
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-serif);
+  font-size: var(--size-text);
+  line-height: var(--line-text);
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  outline: 0;
+  padding: 0;
+}
+.search input::placeholder {
+  color: var(--muted);
+  opacity: 0.7;
+}
+.search .quiet {
+  padding: 0;
+}
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-group);
+}
+.search-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-text);
+}
+/* One result: what was found, and under it the lesson it is in. */
+.search-hit {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-beside);
+  text-align: left;
+  user-select: text;
+}
+.search-words {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-line);
+}
+.search-words > span {
+  display: block;
+  transition: color 120ms ease-out;
+}
+.search-hit:hover .t-body {
+  color: var(--ink);
+}
+.search-hit img {
+  flex: none;
+  width: 120px;
+  height: auto;
+}
+.search-meaning {
+  color: var(--muted);
+}
+.search-hit:hover .search-meaning {
+  color: inherit;
+}
+.search-hit.ahead .t-body,
+.search-hit.ahead .t-gloss,
+.search-hit.ahead .search-meaning {
+  color: color-mix(in srgb, var(--muted) 55%, var(--paper));
+}
+.search-all {
+  align-self: flex-start;
+  padding: 0;
+}

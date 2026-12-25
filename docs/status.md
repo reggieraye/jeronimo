@@ -2,7 +2,7 @@
 
 Where the build stands, what is unfinished, and the next step. Rewrite this at the end of every session. Decisions are in `docs/decisions.md`, and this document does not repeat them.
 
-Last written on December 24, 2026.
+Last written on December 25, 2026.
 
 ## Where things stand
 
@@ -22,7 +22,15 @@ Last written on December 24, 2026.
 
 ## The next step
 
-Design mockups for search, which show the range of content to be indexed. Then search is built, and then the small faults in the app that Reggie has been collecting are fixed. He will give that list. On December 25 he put Polish C1 after all of this. Polish stands complete through B2 as drafts. It is a Christmas present for his mother, who speaks some Polish and uses a Mac. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units.
+Search, then the small faults in the app that Reggie has been collecting.
+
+- **Search on the Contents page is built** (`src/shared/search.ts`, `src/renderer/src/parts/Search.tsx`). A result opens its lesson at the page it is on, and that is not counted as progress. It was seen working in the app on December 25.
+- **Search in the lesson's left column is not built.** Reggie has not yet chosen its place. The mockups are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ, and the last round has a box between the level and unit above and the lesson's name below.
+- **The Artwork page is approved and not built.** It is in `docs/brief.md`, "Screens". Its link on the Contents page is not yet chosen. Three mockups show it.
+- **A profile can be removed** from "Your data" in Settings. It passes its test, and nobody has pressed it in the running app.
+- Links in a reading's credit whose address holds parentheses were cut short. `Credit` in `src/renderer/src/text.tsx` now reads them whole. Forty-five credits were affected.
+
+He will give that list. On December 25 he put Polish C1 after all of this. Polish stands complete through B2 as drafts. It is a Christmas present for his mother, who speaks some Polish and uses a Mac. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units.
 
 | Units | Where they stand |
 | --- | --- |

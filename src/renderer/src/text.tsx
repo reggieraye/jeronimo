@@ -66,11 +66,11 @@ export function Prose({ children }: { children: string }): ReactNode {
 
 /**
  * The line that credits a reading. A name written as [name](https://…) opens that page in the
- * learner's browser. It carries no underline, so that the line stays a quiet note.
+ * learner's browser. The address may hold a pair of parentheses, as many addresses of Wikisource do. It carries no underline, so that the line stays a quiet note.
  */
 export function Credit({ children }: { children: string }): ReactNode {
-  return children.split(/(\[[^\]]+\]\(https:\/\/[^)\s]+\))/).map((piece, index) => {
-    const link = /^\[([^\]]+)\]\((https:\/\/[^)\s]+)\)$/.exec(piece);
+  return children.split(/(\[[^\]]+\]\(https:\/\/(?:[^()\s]|\([^()\s]*\))+\))/).map((piece, index) => {
+    const link = /^\[([^\]]+)\]\((https:\/\/(?:[^()\s]|\([^()\s]*\))+)\)$/.exec(piece);
     if (!link) return <span key={index}>{piece}</span>;
     const open = (event: MouseEvent) => {
       event.preventDefault();
