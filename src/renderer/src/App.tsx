@@ -143,6 +143,12 @@ export function App() {
           onSwitchProfile={() => setRoute({ name: 'profiles' })}
           onPlacement={(code) => setRoute({ name: 'language', code, placement: true })}
           onScores={() => setRoute({ name: 'scores' })}
+          onRemoved={() => {
+            const left = profiles.filter((p) => p.id !== profile.id);
+            setProfiles(left);
+            setProfileId(null);
+            setRoute(left.length === 0 ? { name: 'firstRun' } : { name: 'profiles' });
+          }}
         />
       );
 

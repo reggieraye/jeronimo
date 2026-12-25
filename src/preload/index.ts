@@ -6,6 +6,7 @@ const bridge: Bridge = {
   profiles: () => ipcRenderer.invoke('profiles'),
   createProfile: (input) => ipcRenderer.invoke('createProfile', input),
   selectProfile: (id) => ipcRenderer.invoke('selectProfile', id),
+  removeProfile: (id) => ipcRenderer.invoke('removeProfile', id),
   setEnrollments: (id, enrollments) => ipcRenderer.invoke('setEnrollments', id, enrollments),
   updatePreferences: (id, changes) => ipcRenderer.invoke('updatePreferences', id, changes),
   chooseFolder: () => ipcRenderer.invoke('chooseFolder'),

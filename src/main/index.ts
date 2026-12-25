@@ -228,6 +228,11 @@ void app.whenReady().then(() => {
   ipcMain.handle('profiles', () => ({ profiles: store.profiles(), current: store.current() }));
   ipcMain.handle('createProfile', (_e, input: NewProfile) => store.createProfile(input));
   ipcMain.handle('selectProfile', (_e, id: number) => store.setCurrent(id));
+  ipcMain.handle('removeProfile', async (_e, id: number) => {
+    store.deleteProfile(id);
+    await vault.forget(id);
+    recordings.sweep(store.recordings());
+  });
   ipcMain.handle('setEnrollments', (_e, id: number, enrollments: Enrollment[]) => store.setEnrollments(id, enrollments));
   ipcMain.handle('updatePreferences', (_e, id: number, changes: Partial<Preferences>) => store.updatePreferences(id, changes));
   ipcMain.handle('chooseFolder', (event) => chooseFolder(event.sender, 'Choose a folder'));

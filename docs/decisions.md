@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 25, 2026
 
+- A profile can be removed. The control is the last line of "Your data" in Settings, and it takes two presses. Removal deletes the profile's coursework, keys, and recordings, and leaves any backup or download. Several profiles stay, as the brief has them.
 - Polish C1 waits. Search is designed and built first, and then the small faults in the app that Reggie has been collecting are fixed. Polish stands at the end of B2. `docs/status.md`, "The next step".
 
 ## December 24, 2026

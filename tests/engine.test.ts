@@ -348,6 +348,19 @@ describe('export, restore, and backup', () => {
     expect(next.study(restored.id, 'de', day(31))).toEqual(engine.study(id, 'de', day(31)));
   });
 
+  it('removes a profile with all of its work, and leaves the others', () => {
+    const { store, engine, id } = setUp();
+    const other = store.createProfile({ name: 'Someone else', enrollments: [{ code: 'de', variant: null }] });
+    engine.introduce(other.id, 'de', SECTION, START);
+    engine.introduce(id, 'de', SECTION, START);
+    store.deleteProfile(other.id);
+    expect(store.profiles().map((p) => p.name)).toEqual(['Learner']);
+    expect(store.itemStates(other.id, 'de')).toEqual([]);
+    expect(store.itemStates(id, 'de').length).toBeGreaterThan(0);
+    // The removed profile was the one open, so none is open now.
+    expect(store.current()).toBeNull();
+  });
+
   it('exports only the learner asked for', () => {
     const { store, engine, id } = setUp();
     const other = store.createProfile({ name: 'Someone else', enrollments: [{ code: 'de', variant: null }] });

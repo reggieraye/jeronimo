@@ -605,6 +605,8 @@ export interface Bridge {
   profiles(): Promise<{ profiles: Profile[]; current: number | null }>;
   createProfile(input: NewProfile): Promise<Profile>;
   selectProfile(id: number): Promise<void>;
+  /** Removes a profile with its coursework, its keys, and its recordings. Nothing of it can be brought back. */
+  removeProfile(id: number): Promise<void>;
   setEnrollments(id: number, enrollments: Enrollment[]): Promise<Profile>;
   updatePreferences(id: number, changes: Partial<Preferences>): Promise<Profile>;
   /** Opens the system folder chooser. Resolves to null if the learner cancels. */

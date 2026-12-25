@@ -555,6 +555,11 @@ export class Store {
     return this.profile(id);
   }
 
+  /** Removes a profile and everything the learner did under it. The rows of every other table go with it. */
+  deleteProfile(id: number): void {
+    this.db.prepare('DELETE FROM profile WHERE id = ?').run(id);
+  }
+
   current(): number | null {
     const row = this.db.prepare("SELECT value FROM app_state WHERE key = 'current_profile'").get() as
       | { value: string }

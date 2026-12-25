@@ -70,6 +70,18 @@ export class KeyVault {
     return saved;
   }
 
+  /** Forgets every key of a profile that has been removed. */
+  forget(profileId: number): Promise<void> {
+    const done = this.saving.then(async () => {
+      const all = await this.read();
+      if (!(String(profileId) in all)) return;
+      delete all[String(profileId)];
+      writeFileSync(this.path, await this.cipher.encrypt(JSON.stringify(all)), { mode: 0o600 });
+    });
+    this.saving = done.catch(() => {});
+    return done;
+  }
+
   private async write(profileId: number, keys: KeyEntry): Promise<KeyStatus> {
     if (!(await this.cipher.available())) throw new Error('This computer cannot encrypt keys, so none were saved');
     const all = await this.read();

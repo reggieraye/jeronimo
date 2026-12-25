@@ -74,6 +74,7 @@ export function Settings({
   onSwitchProfile,
   onPlacement,
   onScores,
+  onRemoved,
 }: {
   packs: LoadedPack[];
   profile: Profile;
@@ -83,11 +84,20 @@ export function Settings({
   /** Opens the placement test of a language. */
   onPlacement: (code: string) => void;
   onScores: () => void;
+  /** Called when the learner has removed this profile. */
+  onRemoved: () => void;
 }) {
   const [status, setStatus] = useState<KeyStatus>();
   const [exported, setExported] = useState('');
   const [spent, setSpent] = useState(0);
   const [withWork, setWithWork] = useState<string[]>([]);
+  // Removing a profile takes two presses. The second is asked for in the button itself.
+  const [removing, setRemoving] = useState(false);
+  const remove = async () => {
+    if (!removing) return setRemoving(true);
+    await bridge().removeProfile(profile.id);
+    onRemoved();
+  };
 
   // Asked again whenever the languages change, since a removal empties one.
   useEffect(() => {
@@ -288,6 +298,15 @@ export function Settings({
               <p className="t-gloss" style={{ overflowWrap: 'anywhere' }}>
                 {exported || 'The download can be restored on another computer from the first screen of a new installation.'}
               </p>
+              </div>
+              <div className="setting">
+              <div className="row">
+                <p className="t-body">Remove this profile</p>
+                <button className="quiet" onClick={() => void remove()} onBlur={() => setRemoving(false)}>
+                  {removing ? 'Confirm removal' : 'Remove'}
+                </button>
+              </div>
+              <p className="t-gloss">Removing {profile.name} deletes its coursework, keys, and recordings from this computer. A backup or a download made earlier is kept.</p>
               </div>
             </section>
           </div>
