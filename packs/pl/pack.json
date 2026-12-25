@@ -36,7 +36,7 @@
   "speakerCues": {
     "female": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Zofia|Agnieszka|Anna|Maria|Katarzyna|Małgorzata|Ewa|Magda|Ola|Kasia|Basia|Joanna|Monika|Hanna|Julia)(?!\\p{L})",
-      "(?<!\\p{L})\\p{L}+(łam|łabym)(?!\\p{L})",
+      "(?<!\\p{L})\\p{L}+((?<!sy)łam|łabym)(?!\\p{L})",
       "[Jj]estem (Polką|Amerykanką|studentką|nauczycielką|lekarką|zmęczona|gotowa|pewna|zadowolona|chora)(?!\\p{L})",
       "[Jj]estem (bardzo |trochę |już |jeszcze |dziś |dzisiaj |taka |taki |tak )?\\p{L}{4,}a(?!\\p{L})",
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
@@ -901,6 +901,11 @@
             {
               "title": "Nouns with Two Plurals",
               "file": "sections/nouns-with-two-plurals.json",
+              "draft": true
+            },
+            {
+              "title": "Review Test",
+              "file": "sections/unit-b2-6-review.json",
               "draft": true
             }
           ]

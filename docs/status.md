@@ -26,11 +26,10 @@ Polish, through C1, without stopping for approval of each unit. Reggie asked for
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 5 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twenty-three units, 113 lessons. A1, A2, and B1 are complete |
-| B2, Unit 6 | Merged on December 24. Its proofreaders and the writer of its review test were at work. Not walked through |
-| B2, Unit 7 | Lessons 3, 4, and 5 are written, in `.drafts/b2u7/`. Two authors were writing Lessons 1 and 2 on December 24 |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 6 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twenty-four units, 118 lessons. A1, A2, and B1 are complete |
+| B2, Unit 7 | Lessons 1, 3, 4, and 5 are written, in `.drafts/b2u7/`. The author of Lesson 2 was finishing on December 24 |
 | B2, Unit 8 | Five authors were writing on December 24. Their folders are `.drafts/b2u8/s1` to `s5` |
-| C1 | All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check. Not written |
+| C1 | All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check. Not written. No pack has a written C1 lesson yet, so the first C1 authors have no model of form |
 
 ### To take up the work
 
@@ -92,6 +91,7 @@ After Polish: build the Mac app for his mother. Then design mockups for search, 
 - **Not verified in Polish B2, Unit 3.** Each lesson's `provenance` says what was not checked. The two passages of Pilecki's report were compared across three transcriptions online, and no printed edition was opened. The line of the film "Wtorek" is given as Professor Miodek recalled it. The Nobel nomination of Rudolf Weigl in 1948 rests on one book. The rules on the style of a report and of minutes were written from knowledge, and a proofreader found them sound. The plate of the lesson on *-wszy* is a lithograph by Orda, where the other plates are oils.
 - **Not verified in Polish B2, Unit 4.** Each lesson's `provenance` says what was not checked. Several facts about the Zygmunt bell and its ringers were not checked a second time. The stanza of Tuwim's "Dwa wiatry" was read in a transcription and not against the scan. The lullaby *Aaa, kotki dwa* is given in a short form, and a proofreader recommends the usual form, which repeats *szarobure*. The plate of the lesson on compound words, Pankiewicz's "Cab in the Rain", is very dark, and the plate of the lesson on augmentatives is 798 pixels wide. The lesson on the names of women's professions has no picture in line.
 - **Not verified in Polish B2, Unit 5.** Each lesson's `provenance` says what was not checked. The workshop for plain Polish is said to have begun in 2012, and the outline and a proofreader's memory say 2010. The income figures of 1911 for the three partitions rest on one magazine. The reading on Samuel Adalberg says only that he died in November 1939, and both Wikipedias say that he took his own life. The lesson on *iż* has no picture in line.
+- **Not verified in Polish B2, Unit 6.** Each lesson's `provenance` says what was not checked. The declension tables of the irregular nouns were written from knowledge, and a proofreader checked every cell. The double forms of the surnames *Gołąb* and *Kozioł* rest on a proofreader's judgment. The Kenigswein family in the reading on the Warsaw zoo is given two children, and a proofreader recalls more. The poem of Szlengel was copied from an article that quotes the 2013 edition. The plate of the lesson on place names is by Caspar David Friedrich, a German, and is 1,280 pixels wide. Andriolli's engraving of Maciek Dobrzyński is dark.
 - **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.
