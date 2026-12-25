@@ -13,7 +13,7 @@ Last written on December 25, 2026.
 | --- | --- | --- |
 | German | A1, all five units (16 lessons). A2, Unit 1 (5 lessons) | None |
 | Spanish | A1, Unit 1 (3 lessons). A2, Unit 1: the lesson on object pronouns. B2, Units 1 and 2 (10 lessons) | A2, "The Preterite and the Imperfect", and B1, "The Present Subjunctive", both written for a class on December 17 |
-| Polish | The placement test. The four partners' portraits. All art of A1, Unit 1, and A2, Unit 1 | See "The next step" |
+| Polish | The placement test. The four partners' portraits. All art of A1, Unit 1, and A2, Unit 1 | A1 through B2, with the draft labels off. See "The next step" |
 | French | Three plates and the tile | Three lessons written for a class on December 17 |
 
 - **Every reading** in German, Spanish, and French has a one-line credit with a link, and its full record in `provenance`.
@@ -22,20 +22,28 @@ Last written on December 25, 2026.
 
 ## The next step
 
-Search, then the small faults in the app that Reggie has been collecting. Polish C1 and the check of the older German and Spanish lessons against the author's brief are in phase 9.
+Reggie judges search and the Artwork page, and gives his list of small faults in the app. Those are fixed next. Polish C1 and the check of the older German and Spanish lessons against the author's brief are in phase 9.
 
-- **Search on the Contents page is built** (`src/shared/search.ts`, `src/renderer/src/parts/Search.tsx`). A result opens its lesson at the page it is on, and that is not counted as progress. It was seen working in the app on December 25.
-- **Search in the lesson's left column is built.** It is a small box between the level and unit above and the lesson's name below. The mockups are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.
-- **The Artwork page is built** (`src/renderer/src/screens/Artwork.tsx`), with its link and a row of five plates under the levels on the Contents page. The main process serves small copies of pictures, as `pack://…?w=640`, and keeps them in `small-pictures` beside the learner's data. The first visit to the Polish page makes 214 of them and takes about five seconds.
-- Search and the Artwork page were seen working in the app on December 25. Reggie has not yet judged them.
-- **A profile can be removed** from "Your data" in Settings. It passes its test, and nobody has pressed it in the running app.
-- Links in a reading's credit whose address holds parentheses were cut short. `Credit` in `src/renderer/src/text.tsx` now reads them whole. Forty-five credits were affected.
+**Built on December 25, and waiting for Reggie's judgment:**
 
-He will give that list. On December 25 he put Polish C1 after all of this. Polish stands complete through B2 as drafts. It is a Christmas present for his mother, who speaks some Polish and uses a Mac. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units.
+- **Search on the Contents page** (`src/shared/search.ts`, `src/renderer/src/parts/Search.tsx`). It is one line with a magnifying glass, which Reggie approved. It finds vocabulary, lessons, grammar, readings, passages to learn by heart, and artwork. A result opens its lesson at the page it is on, and that is not counted as progress.
+- **Search in the lesson's left column.** It is a small box with a light border, between the level and unit above and the lesson's name below. Reggie chose the place and asked for the light border.
+- **The Artwork page** (`src/renderer/src/screens/Artwork.tsx`), with its link and a row of five plates under the levels on the Contents page. A click enlarges a work. The main process serves small copies of pictures, as `pack://…?w=640`, and keeps them in `small-pictures` beside the learner's data. The first visit to the Polish page makes 214 of them and takes about five seconds.
+- **A profile can be removed** from "Your data" in Settings.
+- Claude saw search and the Artwork page working in the app. Nobody has pressed the removal of a profile in the running app.
+- The mockups for search are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.
+
+**Known weaknesses of search:** a short English word such as "by" brings a long list, because it stands in most captions. A form of a word is traced to its dictionary form only when the whole form is typed.
+
+**Polish has no draft labels, and is not yet approved.** On December 25 Reggie had the labels taken off all of Polish for the time being. He has clicked through almost all of it and listened to it, and a native speaker will review it soon. Until he approves the units, treat them as drafts in every other way: no line in `docs/decisions.md` says they are approved. If the review finds faults, the mark `"draft": true` goes back on a lesson in `packs/pl/pack.json` only if he asks.
+
+Two checks of Polish were proposed and not done: a pass over A1 and A2, Unit 1, for accepted answers that are not real English, and a check of the facts that rest on one source, which "Unfinished" lists unit by unit.
+
+Polish stands complete through B2. It is a Christmas present for Reggie's mother, who speaks some Polish and uses a Mac. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units.
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 8 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twenty-six units, 128 lessons. A1 through B2 are complete |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 8 | Written, merged, proofread, given review tests, and walked through. The draft labels are off, and Reggie has not yet approved them. Twenty-six units, 128 lessons. A1 through B2 are complete |
 | C1, Unit 1 | Held. Five authors were stopped on December 25. Lesson 2 is nearly whole in `.drafts/c1u1/s2`, and the other folders hold only pictures and notes. These would be the first C1 lessons of any course, and their form is in `tools/briefs/language-polish.md`, "From C1" |
 | C1 | Held. All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check |
 

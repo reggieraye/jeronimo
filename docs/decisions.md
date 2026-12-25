@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 25, 2026
 
+- The draft labels come off all of Polish for the time being. Reggie has clicked through almost all of it and listened to it, and a native speaker will review it soon. This is not yet his approval of the units. `packs/pl/pack.json`, and `docs/status.md`, "The next step".
 - Phase 9 gains two pieces of course work: Polish C1, and a check of the older German and Spanish lessons against the author's brief. `docs/brief.md`, "Build phases".
 - The search box in a lesson's left column has a light border, in the color of the rules, in every language.
 - In a lesson, the search field is a small box in the left column. It stands in place of the rule, between the level and unit above and the lesson's name below. `docs/brief.md`, "Screens".
