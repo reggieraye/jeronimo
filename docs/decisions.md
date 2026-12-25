@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 25, 2026
 
+- Phase 9 gains two pieces of course work: Polish C1, and a check of the older German and Spanish lessons against the author's brief. `docs/brief.md`, "Build phases".
+- The search box in a lesson's left column has a light border, in the color of the rules, in every language.
 - In a lesson, the search field is a small box in the left column. It stands in place of the rule, between the level and unit above and the lesson's name below. `docs/brief.md`, "Screens".
 - On the Contents page, the link to the Artwork page stands under the levels with a row of five small plates, and with no rule. `docs/brief.md`, "Screens".
 - A course has an Artwork page. It shows every work of the course, from every level, grouped by level and unit. A click on a work enlarges it. Artwork does not stand among the levels on the Contents page. `docs/brief.md`, "Screens".

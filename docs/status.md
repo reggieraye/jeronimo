@@ -22,7 +22,7 @@ Last written on December 25, 2026.
 
 ## The next step
 
-Search, then the small faults in the app that Reggie has been collecting.
+Search, then the small faults in the app that Reggie has been collecting. Polish C1 and the check of the older German and Spanish lessons against the author's brief are in phase 9.
 
 - **Search on the Contents page is built** (`src/shared/search.ts`, `src/renderer/src/parts/Search.tsx`). A result opens its lesson at the page it is on, and that is not counted as progress. It was seen working in the app on December 25.
 - **Search in the lesson's left column is built.** It is a small box between the level and unit above and the lesson's name below. The mockups are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.

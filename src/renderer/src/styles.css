@@ -1689,16 +1689,14 @@ img.in-line {
 /* In the left column of a lesson the field is a small box. It divides the course above from the lesson below. */
 .search.boxed {
   gap: var(--space-label);
-  border: 1px solid var(--text);
+  /* The box is as light as the rule it stands in place of. */
+  border: 1px solid var(--rule);
   border-radius: 2px;
   padding: var(--space-label);
 }
-.search.boxed:hover:not(:focus-within) {
-  border-color: var(--ink);
-}
+.search.boxed:hover:not(:focus-within),
 .search.boxed:focus-within {
-  border: 2px solid var(--ink);
-  padding: calc(var(--space-label) - 1px);
+  border-color: color-mix(in srgb, var(--ink) 45%, transparent);
 }
 .search.boxed svg {
   width: 16px;
