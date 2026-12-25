@@ -22,16 +22,15 @@ Last written on December 24, 2026.
 
 ## The next step
 
-Polish, through C1, without stopping for approval of each unit. Reggie asked for this on December 22. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units. Every unit stays a draft until he has read it. Polish is a Christmas present for his mother, who speaks some Polish and uses a Mac.
+Design mockups for search, which show the range of content to be indexed. Then search is built, and then the small faults in the app that Reggie has been collecting are fixed. He will give that list. On December 25 he put Polish C1 after all of this. Polish stands complete through B2 as drafts. It is a Christmas present for his mother, who speaks some Polish and uses a Mac. The plan of the whole course is `docs/outlines/sequence-polish.md`: 41 units.
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 7 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twenty-five units, 123 lessons. A1, A2, and B1 are complete |
-| B2, Unit 8 | Lessons 1, 3, and 4 are written, in `.drafts/b2u8/`. The authors of Lessons 2 and 5 were finishing on December 24 |
-| C1, Unit 1 | Five authors were writing on December 24. Their folders are `.drafts/c1u1/s1` to `s5`. These are the first C1 lessons of any course, and their form is in `tools/briefs/language-polish.md`, "From C1" |
-| C1 | All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check. Not written. No pack has a written C1 lesson yet, so the first C1 authors have no model of form |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 8 | Written, merged, proofread, given review tests, and walked through. All are drafts. Twenty-six units, 128 lessons. A1 through B2 are complete |
+| C1, Unit 1 | Held. Five authors were stopped on December 25. Lesson 2 is nearly whole in `.drafts/c1u1/s2`, and the other folders hold only pictures and notes. These would be the first C1 lessons of any course, and their form is in `tools/briefs/language-polish.md`, "From C1" |
+| C1 | Held. All fifteen units are outlined in `docs/outlines/`. Every fact, passage, and plate in them is from memory, for the authors to check |
 
-### To take up the work
+### To take up Polish C1, when Reggie says so
 
 1. **Look in `.drafts/`,** which Git ignores, so it exists only on this Mac. A lesson's folder is finished when it holds `section.json`, `items.json`, `glosses.json`, `art.json`, and `notes.md`. Write again any lesson whose folder is not finished.
 2. **Merge** a finished unit in the order of its lessons, and go on as the list below says. Do what each `notes.md` asks under "For the merge".
@@ -53,14 +52,14 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 
 ### Waiting for Reggie
 
-- **Two changes to the app,** raised on December 24 and not built. The first makes the example words in the tables of the sounds lessons say themselves on a click, in every course. The second makes a language's tile always open the Contents page, with the day's reviews started from one line there, and makes Continue open the lesson at the first page of the part the learner left. The second reverses the brief's rule that a tile opens the day's reviews first. Reggie has not yet said whether to make them now or after Polish.
+- **Two changes to the app,** raised on December 24 and not built. The first makes the example words in the tables of the sounds lessons say themselves on a click, in every course. The second makes a language's tile always open the Contents page, with the day's reviews started from one line there, and makes Continue open the lesson at the first page of the part the learner left. The second reverses the brief's rule that a tile opens the day's reviews first. They belong with the small faults that Reggie is collecting.
 - **Apple.** Reggie's developer account is approved. To sign and notarize, he installs a Developer ID Application certificate, stores notarization credentials in the keychain with `xcrun notarytool store-credentials`, and gives Claude only the Team ID and the name of the profile.
 
-- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 237, for A1, Units 2 to 5, A2, Units 2 to 5, all of B1, and B2, Units 1 to 7. He has not answered on any of them.
+- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 246, for A1, Units 2 to 5, A2, Units 2 to 5, all of B1, and all of B2. He has not answered on any of them.
 - **Vulgar words.** The lesson "Vulgar Words, and Their Strength" in B1, Unit 8, is written as its outline planned. It names sixteen words plainly and ranks them. The rude and the very strong ones are for recognition only: no task asks the learner to say or write one, no recording holds one, and their two lists are marked `silent`, a new mark that stops the app from saying a list aloud. A proofreader made five English renderings as strong as the Polish. Reggie has not read it.
 - **The units themselves.** He has read parts of Polish A1 in the app and has approved no unit.
 
-After Polish: build the Mac app for his mother. Then design mockups for search, which show the range of content to be indexed. Reggie asked for them on December 23, and they wait until Polish is finished. Telling her how to open an unsigned app is a last resort.
+After search and the small faults: Polish C1, and the Mac app for his mother. Whether she is to have the app with Polish through B2 before C1 is written has not been said. Telling her how to open an unsigned app is a last resort.
 
 ## Unfinished
 
@@ -93,6 +92,7 @@ After Polish: build the Mac app for his mother. Then design mockups for search, 
 - **Not verified in Polish B2, Unit 5.** Each lesson's `provenance` says what was not checked. The workshop for plain Polish is said to have begun in 2012, and the outline and a proofreader's memory say 2010. The income figures of 1911 for the three partitions rest on one magazine. The reading on Samuel Adalberg says only that he died in November 1939, and both Wikipedias say that he took his own life. The lesson on *iż* has no picture in line.
 - **Not verified in Polish B2, Unit 6.** Each lesson's `provenance` says what was not checked. The declension tables of the irregular nouns were written from knowledge, and a proofreader checked every cell. The double forms of the surnames *Gołąb* and *Kozioł* rest on a proofreader's judgment. The Kenigswein family in the reading on the Warsaw zoo is given two children, and a proofreader recalls more. The poem of Szlengel was copied from an article that quotes the 2013 edition. The plate of the lesson on place names is by Caspar David Friedrich, a German, and is 1,280 pixels wide. Andriolli's engraving of Maciek Dobrzyński is dark.
 - **Not verified in Polish B2, Unit 7.** Each lesson's `provenance` says what was not checked. That the promises of politicians are called *szklane domy* rests on examples in a corpus, and no dictionary has the phrase. The reading on the housing estate at Żoliborz was not checked a second time. The lesson on the essay says that *Podsumowując, wiersze są ważne* counts as an error in an essay, and many guides to usage allow it. Bacciarelli's painting has no date in its record. The lesson on the review has no picture in line, because its author chose an engraving that the lesson on the summary already has. In the lesson on the formal letter, a dictation from a telephone call writes *pani* with a small letter, which is correct, just after the lesson teaches the capital of letters.
+- **Not verified in Polish B2, Unit 8.** Each lesson's `provenance` says what was not checked. The reading on Memling's altarpiece says the Red Army found it in 1946, as the museum has it, and calls the people who examined it in Warsaw restorers. No authority was opened for one *się* serving two verbs. The stanza of Słowacki follows an edition of 1914, and an edition of 1909 has *mię* in its first line. The punctuation of Norwid's "W Weronie" follows a scholarly edition of 2003. That Kosacki thought of his detector before the war is not in the author's notes. The plate of the lesson on *się* is called an oil on the look of it. The lesson on old and new information has no picture in line, because its author chose a drawing that the lesson on questions has.
 - **Not verified in Polish A1 and A2.** Each lesson's `provenance` and the authors' notes say what was not checked. The proverb *Pies, który dużo szczeka, nie gryzie* has no opened source, and neither do the superstitions of A2, Unit 2, beyond popular articles.
 - **English answer lists.** Authors built many accepted answers by joining parts, and proofreaders took out several hundred that were not English. The brief now forbids it. The lessons written before the rule, in A1 and in A2, Unit 1, were proofread before anyone looked for this, and may still hold such answers.
 - **The update notice** is approved and belongs to phase 9. Nothing of it is built.

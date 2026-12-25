@@ -2,6 +2,10 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 25, 2026
+
+- Polish C1 waits. Search is designed and built first, and then the small faults in the app that Reggie has been collecting are fixed. Polish stands at the end of B2. `docs/status.md`, "The next step".
+
 ## December 24, 2026
 
 - The same holds for every work that is free in Poland: it may be quoted briefly in the Polish course, even where it is still protected in the United States. Reggie's words: "Poland's sequence should be built from the best that Poland has to offer." The two passages of Witold Pilecki's report of 1945 in B2, Unit 3, stay. `docs/course.md`, "Editorial vision".
