@@ -25,8 +25,9 @@ Last written on December 25, 2026.
 Search, then the small faults in the app that Reggie has been collecting.
 
 - **Search on the Contents page is built** (`src/shared/search.ts`, `src/renderer/src/parts/Search.tsx`). A result opens its lesson at the page it is on, and that is not counted as progress. It was seen working in the app on December 25.
-- **Search in the lesson's left column is not built.** Reggie has not yet chosen its place. The mockups are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ, and the last round has a box between the level and unit above and the lesson's name below.
-- **The Artwork page is approved and not built.** It is in `docs/brief.md`, "Screens". Its link on the Contents page is not yet chosen. Three mockups show it.
+- **Search in the lesson's left column is built.** It is a small box between the level and unit above and the lesson's name below. The mockups are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.
+- **The Artwork page is built** (`src/renderer/src/screens/Artwork.tsx`), with its link and a row of five plates under the levels on the Contents page. The main process serves small copies of pictures, as `pack://…?w=640`, and keeps them in `small-pictures` beside the learner's data. The first visit to the Polish page makes 214 of them and takes about five seconds.
+- Search and the Artwork page were seen working in the app on December 25. Reggie has not yet judged them.
 - **A profile can be removed** from "Your data" in Settings. It passes its test, and nobody has pressed it in the running app.
 - Links in a reading's credit whose address holds parentheses were cut short. `Credit` in `src/renderer/src/text.tsx` now reads them whole. Forty-five credits were affected.
 

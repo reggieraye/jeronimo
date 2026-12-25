@@ -1681,3 +1681,132 @@ button.rail-item:hover {
   align-self: flex-start;
   padding: 0;
 }
+/* A picture in line is drawn without its paper wherever it stands, as it is in its lesson. */
+img.in-line {
+  filter: grayscale(1) brightness(1.12) contrast(1.25);
+  mix-blend-mode: multiply;
+}
+/* In the left column of a lesson the field is a small box. It divides the course above from the lesson below. */
+.search.boxed {
+  gap: var(--space-label);
+  border: 1px solid var(--text);
+  border-radius: 2px;
+  padding: var(--space-label);
+}
+.search.boxed:hover:not(:focus-within) {
+  border-color: var(--ink);
+}
+.search.boxed:focus-within {
+  border: 2px solid var(--ink);
+  padding: calc(var(--space-label) - 1px);
+}
+.search.boxed svg {
+  width: 16px;
+  height: 16px;
+}
+.search.boxed input {
+  font-family: var(--font-rail);
+  font-size: var(--size-small);
+  line-height: var(--line);
+}
+.rail-search {
+  flex: none;
+  margin: calc(var(--line) * 1.5) 0;
+}
+/* What a search from a lesson found, in the column of the lesson's text. */
+.search-page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-group);
+}
+.search-page > .quiet {
+  align-self: flex-start;
+  padding: 0;
+}
+
+/* ---------- Artwork ---------- */
+
+/* On the contents the artwork stands apart from the levels: a link, and a row of small pictures. */
+.contents-art {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-text);
+}
+.contents-art .quiet {
+  padding: 0;
+}
+.contents-art:hover .quiet {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.contents-art-row {
+  display: flex;
+  gap: var(--space-edge);
+  max-width: 100%;
+  overflow: hidden;
+}
+.contents-art-row img {
+  display: block;
+  flex: none;
+  height: 96px;
+  width: auto;
+}
+.column.artwork {
+  max-width: 860px;
+  gap: var(--space-margin);
+  padding-bottom: var(--space-block);
+}
+.artwork-back {
+  align-self: flex-start;
+  padding: 0;
+}
+/* Three columns of works, each at its own height. */
+.artwork-works {
+  columns: 3;
+  column-gap: var(--space-beside);
+}
+.artwork-work {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-label);
+  width: 100%;
+  margin-bottom: var(--space-item);
+  break-inside: avoid;
+  text-align: left;
+}
+.artwork-work img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.artwork-work:hover .t-gloss {
+  color: var(--ink);
+}
+/* One work, enlarged. It is centered, as the plate of a lesson is. */
+.artwork-one {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-item);
+  margin: 0;
+  text-align: center;
+}
+.artwork-one img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 320px);
+  min-height: 240px;
+  object-fit: contain;
+}
+.artwork-one .quiet {
+  padding: 0;
+  white-space: normal;
+}
+
+/* A thing marked hidden is not drawn, whatever its layout. */
+[hidden] {
+  display: none !important;
+}

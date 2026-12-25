@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { locate } from '../../../shared/course';
 import { answerPlaces } from '../../../shared/places';
 import type { LoadedPack, Position, Profile, Section } from '../../../shared/types';
@@ -10,6 +10,8 @@ import { hasSpoken, TalkProvider, useSectionTalk } from '../parts/conversation';
 import { usePreparedRecordings } from '../parts/Listening';
 import { PageView } from '../parts/pages';
 import { Logotype } from '../parts/Logotype';
+import { SearchField, SearchResults } from '../parts/Search';
+import { buildIndex, search } from '../../../shared/search';
 
 /**
  * The welcome that opens the lesson a learner begins at. It is the same in every course, so that every learner is
@@ -46,6 +48,8 @@ export function SectionScreen({
   elsewhere,
   onBeginHere,
   welcome = false,
+  ahead = () => false,
+  onOpenSection,
   onContents,
   onHome,
 }: {
@@ -64,6 +68,10 @@ export function SectionScreen({
   onBeginHere?: () => Promise<void>;
   /** True in the lesson the learner began the course at. Its first list of words opens with the welcome. */
   welcome?: boolean;
+  /** True for a section the learner has not reached. Its results in a search are faint. */
+  ahead?: (sectionId: string) => boolean;
+  /** Opens another section at a page, from a result of a search. Without it the lesson has no search. */
+  onOpenSection?: (sectionId: string, at: Position) => void;
   /** Returns to the contents of the course. */
   onContents: () => void;
   onHome: () => void;
@@ -83,13 +91,24 @@ export function SectionScreen({
     setMenu(!menu);
   };
   const main = useRef<HTMLDivElement>(null);
+  // The course is searched from the left column. While something is typed there, what was found stands in place of the page.
+  const [query, setQuery] = useState('');
+  const searching = query.trim().length >= 2;
+  const read = profile.courseText === 'english' ? pack.sectionsInEnglish : pack.sections;
+  const index = useMemo(() => (searching ? buildIndex(pack, read) : null), [searching, pack, read]);
+  const found = useMemo(() => (index ? search(index, query, pack.glosses) : []), [index, query, pack.glosses]);
+  const openFound = (sectionId: string, position: Position) => {
+    setQuery('');
+    if (sectionId === section.id) setAt(position);
+    else onOpenSection?.(sectionId, position);
+  };
   const answers = useSectionAnswers(profile.id, pack.manifest.code, section);
   const talk = useSectionTalk(profile.id, pack.manifest.code, section.id);
   usePreparedRecordings(section, at.part, answers.speak);
 
   useEffect(() => {
     main.current?.scrollTo({ top: 0 });
-  }, [at]);
+  }, [at, searching]);
 
   // Going on with Continue counts as progress. A part opened from the menu is read without being reached, and going on
   // from a page that lies behind the furthest one changes nothing. Going on from a page ahead of it does count, so that a
@@ -203,7 +222,13 @@ export function SectionScreen({
               'Contents'
             )}
           </button>
-          <div className="rail-rule" />
+          {onOpenSection ? (
+            <div className="rail-search">
+              <SearchField value={query} onChange={setQuery} boxed />
+            </div>
+          ) : (
+            <div className="rail-rule" />
+          )}
           <p className="t-rail-title rail-title">{kept(section.title)}</p>
           {section.parts.map((p, index) => {
             // The part being read carries weight; parts already met are plain; parts ahead are faint, and can be opened all the same.
@@ -239,7 +264,17 @@ export function SectionScreen({
         </nav>
 
         <div className="main" ref={main}>
-          <div className="stage" key={`${at.part}-${at.page}`}>
+          {searching && (
+            <div className="stage">
+              <div className="search-page">
+                <button className="quiet" onClick={() => setQuery('')}>
+                  Back to the lesson
+                </button>
+                <SearchResults pack={pack} groups={found} ahead={ahead} here={section.id} onOpen={openFound} />
+              </div>
+            </div>
+          )}
+          <div className="stage" key={`${at.part}-${at.page}`} hidden={searching}>
             <AnswersProvider value={answers}>
               <TalkProvider value={talk}>
                 {welcome && part.kind === 'items' && at.page === 0 && <Welcome pack={pack} name={profile.name} first={pack.sections[0]?.id === section.id} />}
@@ -247,7 +282,7 @@ export function SectionScreen({
               </TalkProvider>
             </AnswersProvider>
           </div>
-          <div className="footer">
+          <div className="footer" hidden={searching}>
             <button className="quiet" onClick={back}>
               Back
             </button>

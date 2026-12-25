@@ -3,6 +3,7 @@ import { locate, placeName } from '../../../shared/course';
 import type { LoadedPack, Position, Profile, ReviewSession, StudyState } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
+import { Artwork } from './Artwork';
 import { Contents } from './Contents';
 import { Placement } from './Placement';
 import { ReviewScreen } from './ReviewScreen';
@@ -16,6 +17,7 @@ type Stage =
   | { name: 'placement'; placed: boolean }
   | { name: 'review'; session: ReviewSession }
   | { name: 'contents'; state: StudyState }
+  | { name: 'artwork'; state: StudyState }
   | { name: 'section'; id: string; position: Position; openAt?: Position; state: StudyState };
 
 /** Where the learner stands, as it is written wherever the app says so. */
@@ -106,6 +108,20 @@ export function Study({
           explainReviews={!state.reviewed}
           onReview={() => void startReview()}
           onOpen={(id, at) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, ...(at ? { openAt: at } : {}), state })}
+          onArtwork={() => setStage({ name: 'artwork', state })}
+          onHome={onHome}
+          onSettings={onSettings}
+        />
+      );
+    }
+
+    case 'artwork': {
+      const { state } = stage;
+      return (
+        <Artwork
+          pack={pack}
+          onOpen={(id, at) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, openAt: at, state })}
+          onContents={() => void showContents()}
           onHome={onHome}
           onSettings={onSettings}
         />
@@ -117,7 +133,7 @@ export function Study({
       const section = sections.find((s) => s.id === stage.id)!;
       return (
         <SectionScreen
-          key={section.id}
+          key={`${section.id}-${stage.openAt?.part ?? ''}-${stage.openAt?.page ?? ''}`}
           pack={pack}
           profile={profile}
           section={section}
@@ -127,6 +143,8 @@ export function Study({
           onPosition={(position, finished) => bridge().saveProgress(profile.id, code, section.id, position, finished)}
           elsewhere={stage.state.placed && section.id !== stage.state.next ? placeOfLearner(pack, stage.state) : undefined}
           onBeginHere={section.id === stage.state.next ? undefined : () => bridge().beginAtSection(profile.id, code, section.id)}
+          ahead={(id) => stage.state.placed && id !== stage.state.next && !stage.state.behind.includes(id)}
+          onOpenSection={(id, at) => setStage({ name: 'section', id, position: id === stage.state.next ? stage.state.position : { part: 0, page: 0 }, openAt: at, state: stage.state })}
           onContents={() => void showContents()}
           onHome={onHome}
         />

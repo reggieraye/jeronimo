@@ -17,6 +17,8 @@ export interface Hit {
   second?: string;
   /** The art record, for a result that is a picture. */
   art?: string;
+  /** True for a small picture in line, which is drawn without its paper. */
+  inLine?: boolean;
   sectionId: string;
   /** The lesson's title, and where it stands: "Level A2, Unit 1". */
   lesson: string;
@@ -116,11 +118,11 @@ export function buildIndex(pack: LoadedPack, sections: Section[] = pack.sections
     const base = { sectionId: section.id, lesson: section.title, place: where.place, unitTitle: where.unitTitle };
     const add = (hit: Omit<Hit, keyof typeof base>, fields: string[], text?: string[]) =>
       entries.push({ hit: { ...base, ...hit }, fields: fields.map(words), ...(text ? { text } : {}), order: order++ });
-    const picture = (id: string | undefined, position: Position) => {
+    const picture = (id: string | undefined, position: Position, inLine = true) => {
       const record = id ? art.get(id) : undefined;
       if (!record || seenArt.has(record.id)) return;
       seenArt.add(record.id);
-      add({ kind: 'artwork', main: record.caption[0], art: record.id, position }, [record.caption[0], `${record.maker} ${record.year} ${record.caption[1]}`]);
+      add({ kind: 'artwork', main: record.caption[0], art: record.id, ...(inLine ? { inLine } : {}), position }, [record.caption[0], `${record.maker} ${record.year} ${record.caption[1]}`]);
     };
 
     add({ kind: 'lesson', main: section.title, position: { part: 0, page: 0 } }, [`${section.title} ${english?.title ?? ''}`, where.unitTitle]);
@@ -130,7 +132,7 @@ export function buildIndex(pack: LoadedPack, sections: Section[] = pack.sections
         const position = { part: p, page: g };
         page.blocks.forEach((block, b) => {
           const other = english?.parts[p]?.pages[g]?.blocks[b];
-          if (block.type === 'art') picture(block.art, position);
+          if (block.type === 'art') picture(block.art, position, false);
           else if (block.type === 'items') {
             picture(block.picture, position);
             for (const entry of block.entries) {
@@ -204,4 +206,16 @@ export function search(index: SearchIndex, typed: string, glosses: Record<string
     }
   }
   return HIT_KINDS.map((kind) => ({ kind, hits: groups.get(kind)! })).filter((g) => g.hits.length > 0);
+}
+
+/** Every work of art in the lessons of a course, in course order, each once. */
+export function artworks(index: SearchIndex): Hit[] {
+  return index.entries.filter((e) => e.hit.kind === 'artwork').map((e) => e.hit);
+}
+
+/** The works whose caption, maker, year, or collection answers what was typed. All of them, when nothing was. */
+export function searchArtworks(index: SearchIndex, typed: string): Hit[] {
+  const query = words(typed);
+  const all = index.entries.filter((e) => e.hit.kind === 'artwork');
+  return (query.length === 0 ? all : all.filter((e) => rank(e, query) !== null)).map((e) => e.hit);
 }

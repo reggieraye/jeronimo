@@ -1,4 +1,4 @@
-import { app, BrowserWindow, dialog, ipcMain, Menu, net, protocol, safeStorage, session, shell, systemPreferences } from 'electron';
+import { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, protocol, safeStorage, session, shell, systemPreferences } from 'electron';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadPacks, resolvePackFile } from './packs';
@@ -13,8 +13,8 @@ import { Assessor } from './assess';
 import { Conversations } from './conversation';
 import { Placements } from './placement';
 import { prepareRecordings } from './trial';
-import { randomUUID } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
+import { createHash, randomUUID } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { SPONSORSHIP_ENDS, type Sponsorship } from '../shared/sponsorship';
 import { SERVICES } from '../shared/types';
 import { scores } from './scores';
@@ -105,6 +105,19 @@ void app.whenReady().then(() => {
     const url = new URL(request.url);
     const file = resolvePackFile(packsRoot, join(url.hostname, decodeURIComponent(url.pathname)));
     if (!file) return new Response('Not found', { status: 404 });
+    // A page of many pictures asks for small copies, as ?w=640. Each is made once and kept beside the learner's data.
+    const width = Number(url.searchParams.get('w'));
+    if (width >= 80 && width <= 1600) {
+      const folder = join(app.getPath('userData'), 'small-pictures');
+      const small = join(folder, `${createHash('sha1').update(`${file}:${statSync(file).mtimeMs}:${width}`).digest('hex')}.jpg`);
+      if (!existsSync(small)) {
+        const picture = nativeImage.createFromPath(file);
+        if (picture.isEmpty() || picture.getSize().width <= width) return net.fetch(pathToFileURL(file).toString());
+        mkdirSync(folder, { recursive: true });
+        writeFileSync(small, picture.resize({ width, quality: 'best' }).toJPEG(82));
+      }
+      return net.fetch(pathToFileURL(small).toString());
+    }
     return net.fetch(pathToFileURL(file).toString());
   });
 

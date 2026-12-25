@@ -3,9 +3,10 @@ import { paletteVars } from '../theme';
 import { describeProgress, LEVEL_TICKS } from '../../../shared/levels';
 import { Logotype } from '../parts/Logotype';
 
-export function artUrl(pack: LoadedPack, artId: string): string | undefined {
+/** The address of a work of art. With a width, it is the address of a small copy that many pixels wide. */
+export function artUrl(pack: LoadedPack, artId: string, width?: number): string | undefined {
   const record = pack.art.find((a) => a.id === artId);
-  return record ? `pack://${pack.manifest.code}/${record.file}` : undefined;
+  return record ? `pack://${pack.manifest.code}/${record.file}${width ? `?w=${width}` : ''}` : undefined;
 }
 
 function Tile({ pack, progress, onOpen }: { pack: LoadedPack; progress: number; onOpen: () => void }) {

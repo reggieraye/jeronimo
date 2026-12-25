@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { outline } from '../../../shared/course';
-import { buildIndex, search } from '../../../shared/search';
+import { artworks, buildIndex, search } from '../../../shared/search';
 import type { LoadedPack, Position, Section } from '../../../shared/types';
 import { paletteVars } from '../theme';
+import { artUrl } from './Landing';
 import { Logotype } from '../parts/Logotype';
 import { SearchField, SearchResults } from '../parts/Search';
 
@@ -39,6 +40,7 @@ export function Contents({
   explainReviews,
   onReview,
   onOpen,
+  onArtwork,
   onHome,
   onSettings,
 }: {
@@ -63,6 +65,8 @@ export function Contents({
   onReview: () => void;
   /** Opens a section. A result of a search opens it at the page the result is on. */
   onOpen: (sectionId: string, at?: Position) => void;
+  /** Opens the page of the course's artwork. */
+  onArtwork: () => void;
   onHome: () => void;
   onSettings: () => void;
 }) {
@@ -74,6 +78,11 @@ export function Contents({
   const [query, setQuery] = useState('');
   const index = useMemo(() => buildIndex(pack, sections), [pack, sections]);
   const found = useMemo(() => (query.trim().length < 2 ? null : search(index, query, pack.glosses)), [index, query, pack.glosses]);
+  // A few plates from along the course stand under the levels, and lead to all of its artwork.
+  const plates = useMemo(() => {
+    const all = artworks(index).filter((work) => !work.inLine);
+    return all.length < 5 ? all : [0, 1, 2, 3, 4].map((n) => all[Math.floor((n * (all.length - 1)) / 4)]!);
+  }, [index]);
   const toggle = (level: string) => setOpen((now) => (now.includes(level) ? now.filter((l) => l !== level) : [...now, level]));
 
   // A long course opens at the learner's place in it, unless reviews are waiting: that line is at the head of the page.
@@ -186,6 +195,16 @@ export function Contents({
               );
             })}
             </div>
+            )}
+            {found === null && plates.length > 0 && (
+              <button className="contents-art" onClick={onArtwork}>
+                <span className="quiet">Artwork</span>
+                <span className="contents-art-row">
+                  {plates.map((work) => (
+                    <img key={work.art} src={artUrl(pack, work.art!, 320)} alt="" />
+                  ))}
+                </span>
+              </button>
             )}
           </div>
         </div>

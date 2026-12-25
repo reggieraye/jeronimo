@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 25, 2026
 
+- In a lesson, the search field is a small box in the left column. It stands in place of the rule, between the level and unit above and the lesson's name below. `docs/brief.md`, "Screens".
+- On the Contents page, the link to the Artwork page stands under the levels with a row of five small plates, and with no rule. `docs/brief.md`, "Screens".
 - A course has an Artwork page. It shows every work of the course, from every level, grouped by level and unit. A click on a work enlarges it. Artwork does not stand among the levels on the Contents page. `docs/brief.md`, "Screens".
 - Search on the Contents page is one line under the language's name, with a magnifying glass at its left. `docs/brief.md`, "Screens".
 - A profile can be removed. The control is the last line of "Your data" in Settings, and it takes two presses. Removal deletes the profile's coursework, keys, and recordings, and leaves any backup or download. Several profiles stay, as the brief has them.
