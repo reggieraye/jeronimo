@@ -27,6 +27,12 @@ describe('language packs', () => {
     for (const art of pack.art) expect(existsSync(join(root, code, art.file)), art.file).toBe(true);
   });
 
+  it.each(packs.map((p) => [p.manifest.code, p] as const))('%s keeps a dictionary form, and no meaning, in the lemma of a gloss', (_code, pack) => {
+    // An author once wrote the two fields of every gloss the wrong way round, and the hover showed the dictionary form as the meaning.
+    const swapped = Object.entries(pack.glosses).filter(([, entry]) => entry.lemma !== undefined && (/[(:;]/.test(entry.lemma) || entry.lemma.split(' ').length > 4));
+    expect(swapped.map(([form]) => form)).toEqual([]);
+  });
+
   it('glosses every word of the German graded reading', () => {
     const german = packs.find((p) => p.manifest.code === 'de')!;
     const skip = new Set(['der', 'die', 'das', 'ein', 'eine', 'es']);
