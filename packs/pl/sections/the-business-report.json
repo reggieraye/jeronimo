@@ -1,0 +1,2398 @@
+{
+  "id": "the-business-report",
+  "title": "The Report",
+  "parts": [
+    {
+      "kind": "art",
+      "title": {
+        "target": "Obraz: „Uczta u Wierzynka”",
+        "english": "Plate: The Banquet at Wierzynek’s"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "abramowicz-banquet-at-wierzyneks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": {
+        "target": "Słownictwo: wyniki, rynek i wykresy",
+        "english": "Vocabulary: results, the market, and charts"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Wyniki firmy",
+                "english": "The results of a firm"
+              },
+              "entries": [
+                {
+                  "headword": "bilans, bilanse",
+                  "gloss": {
+                    "target": "tabela, która pokazuje, co firma ma i ile jest winna w jednym wybranym dniu",
+                    "english": "a balance sheet: a table that shows what a firm has and how much it owes on one chosen day. In wider use, the balance of good and bad in some matter"
+                  },
+                  "english": {
+                    "target": "balance sheet",
+                    "english": ""
+                  },
+                  "example": "Bilans mieści się na dwóch stronach.",
+                  "exampleGloss": "The balance sheet fits on two pages."
+                },
+                {
+                  "headword": "przychód, przychody",
+                  "gloss": {
+                    "target": "wszystkie pieniądze, które firma dostaje za to, co sprzedaje, zanim zapłaci swoje koszty",
+                    "english": "revenue: all the money that a firm receives for what it sells, before it pays its costs. Dochód, income, is what is left once the costs are paid. The genitive is przychodu"
+                  },
+                  "english": {
+                    "target": "revenue",
+                    "english": ""
+                  },
+                  "example": "Przychody rosną, ale koszty też.",
+                  "exampleGloss": "Revenue is growing, but so are costs."
+                },
+                {
+                  "headword": "zysk, zyski",
+                  "gloss": {
+                    "target": "pieniądze, które zostają firmie, kiedy zapłaci wszystkie koszty",
+                    "english": "a profit: the money that a firm has left when it has paid all its costs. The genitive is zysku"
+                  },
+                  "english": {
+                    "target": "profit",
+                    "english": ""
+                  },
+                  "example": "Cały zysk wydano na nową fabrykę.",
+                  "exampleGloss": "The whole profit was spent on a new factory."
+                },
+                {
+                  "headword": "strata, straty",
+                  "gloss": {
+                    "target": "wynik firmy, która wydała więcej, niż zarobiła; także: to, co ktoś stracił",
+                    "english": "a loss: the result of a firm that has spent more than it earned, and also what a person has lost. The genitive plural is strat"
+                  },
+                  "english": {
+                    "target": "loss",
+                    "english": ""
+                  },
+                  "example": "Pierwszy rok przyniósł firmie stratę.",
+                  "exampleGloss": "The first year brought the firm a loss."
+                },
+                {
+                  "headword": "obrót, obroty",
+                  "gloss": {
+                    "target": "wartość wszystkiego, co firma sprzedała w jakimś okresie; także: ruch w kółko",
+                    "english": "turnover: the value of all that a firm has sold in some period. In this sense it is usually plural. It is also a turn, a movement in a circle. The genitive is obrotu"
+                  },
+                  "english": {
+                    "target": "turnover, turn",
+                    "english": ""
+                  },
+                  "example": "Sklep ma największe obroty przed świętami.",
+                  "exampleGloss": "The shop has its largest turnover before the holidays."
+                },
+                {
+                  "headword": "kwartał, kwartały",
+                  "gloss": {
+                    "target": "trzy miesiące, czyli jedna czwarta roku",
+                    "english": "a quarter of a year: three months. The genitive is kwartału. A quarter of an hour is kwadrans"
+                  },
+                  "english": {
+                    "target": "quarter (of a year)",
+                    "english": ""
+                  },
+                  "example": "Czwarty kwartał zaczyna się w październiku.",
+                  "exampleGloss": "The fourth quarter begins in October."
+                },
+                {
+                  "headword": "rok obrotowy",
+                  "gloss": {
+                    "target": "dwanaście miesięcy, za które firma liczy swoje wyniki; nie każda firma zaczyna go w styczniu",
+                    "english": "a financial year: the twelve months for which a firm reckons its results. Not every firm begins it in January. The plural is lata obrotowe"
+                  },
+                  "english": {
+                    "target": "financial year",
+                    "english": ""
+                  },
+                  "example": "Nasz rok obrotowy kończy się w czerwcu.",
+                  "exampleGloss": "Our financial year ends in June."
+                },
+                {
+                  "headword": "okres sprawozdawczy",
+                  "gloss": {
+                    "target": "czas, o którym mówi raport",
+                    "english": "a reporting period: the time that a report covers. The plural is okresy sprawozdawcze"
+                  },
+                  "english": {
+                    "target": "reporting period",
+                    "english": ""
+                  },
+                  "example": "W okresie sprawozdawczym otwarto dwa sklepy.",
+                  "exampleGloss": "Two shops were opened in the reporting period."
+                },
+                {
+                  "headword": "zadłużenie",
+                  "gloss": {
+                    "target": "wszystkie długi firmy, miasta albo państwa razem",
+                    "english": "debt, indebtedness: all the debts of a firm, a city, or a state taken together. One debt is dług"
+                  },
+                  "english": {
+                    "target": "debt, indebtedness",
+                    "english": ""
+                  },
+                  "example": "Zadłużenie miasta jest większe niż jego budżet.",
+                  "exampleGloss": "The city’s debt is larger than its budget."
+                },
+                {
+                  "headword": "rentowność",
+                  "gloss": {
+                    "target": "liczba, która mówi, ile zysku przynosi każde sto złotych sprzedaży",
+                    "english": "profitability: the figure that says how much profit every hundred zlotys of sales brings. The genitive is rentowności"
+                  },
+                  "english": {
+                    "target": "profitability",
+                    "english": ""
+                  },
+                  "example": "Rentowność małych sklepów jest niska.",
+                  "exampleGloss": "The profitability of small shops is low."
+                },
+                {
+                  "headword": "nakłady inwestycyjne",
+                  "gloss": {
+                    "target": "pieniądze, które firma wydaje na budynki, maszyny i inne rzeczy na wiele lat; tylko w liczbie mnogiej",
+                    "english": "capital spending: the money that a firm spends on buildings, machines, and other things that last for years. It is used only in the plural. The genitive is nakładów inwestycyjnych"
+                  },
+                  "english": {
+                    "target": "capital spending",
+                    "english": ""
+                  },
+                  "example": "Nakłady inwestycyjne wzrosły, bo kupiono nowe maszyny.",
+                  "exampleGloss": "Capital spending rose, because new machines were bought."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Rynek i handel",
+                "english": "The market and trade"
+              },
+              "entries": [
+                {
+                  "headword": "popyt",
+                  "gloss": {
+                    "target": "to, ile ludzie chcą kupić; stoi z „na” i biernikiem",
+                    "english": "demand: how much people wish to buy. It stands with na and the accusative. The genitive is popytu"
+                  },
+                  "english": {
+                    "target": "demand",
+                    "english": ""
+                  },
+                  "example": "Popyt na parasole zależy od pogody.",
+                  "exampleGloss": "The demand for umbrellas depends on the weather."
+                },
+                {
+                  "headword": "podaż",
+                  "gloss": {
+                    "target": "to, ile towaru czeka na kupca; to słowo jest rodzaju żeńskiego",
+                    "english": "supply: how much of a thing is waiting for a buyer. The word is feminine, and its genitive is podaży"
+                  },
+                  "english": {
+                    "target": "supply",
+                    "english": ""
+                  },
+                  "example": "Podaż jabłek jest w tym roku ogromna.",
+                  "exampleGloss": "The supply of apples is enormous this year."
+                },
+                {
+                  "headword": "koniunktura",
+                  "gloss": {
+                    "target": "sytuacja na rynku, która jest dobra albo zła dla firm",
+                    "english": "the state of the market: a situation that is good or bad for firms. Alone, the word often means a good one"
+                  },
+                  "english": {
+                    "target": "state of the market",
+                    "english": ""
+                  },
+                  "example": "Przy dobrej koniunkturze ludzie budują domy.",
+                  "exampleGloss": "When the state of the market is good, people build houses."
+                },
+                {
+                  "headword": "giełda, giełdy",
+                  "gloss": {
+                    "target": "miejsce, w którym kupuje się i sprzedaje części dużych firm; także: targ, na przykład samochodów",
+                    "english": "a stock exchange: the place where parts of large firms are bought and sold. It is also a fair at which cars or stamps, for example, are sold"
+                  },
+                  "english": {
+                    "target": "stock exchange",
+                    "english": ""
+                  },
+                  "example": "Firma jest na giełdzie od pięciu lat.",
+                  "exampleGloss": "The firm has been on the stock exchange for five years."
+                },
+                {
+                  "headword": "udział w rynku",
+                  "gloss": {
+                    "target": "część całej sprzedaży na rynku, która należy do jednej firmy",
+                    "english": "a market share: the part of all the sales on a market that belongs to one firm. The plural is udziały w rynku"
+                  },
+                  "english": {
+                    "target": "market share",
+                    "english": ""
+                  },
+                  "example": "Nasz udział w rynku wynosi dwa procent.",
+                  "exampleGloss": "Our market share is two percent."
+                },
+                {
+                  "headword": "eksport",
+                  "gloss": {
+                    "target": "sprzedaż towarów za granicę; w drugą stronę idzie import",
+                    "english": "export: the sale of goods abroad. Import goes the other way. The word is usually singular in Polish. The genitive is eksportu"
+                  },
+                  "english": {
+                    "target": "export, exports",
+                    "english": ""
+                  },
+                  "example": "Eksport jabłek daje pracę tysiącom ludzi.",
+                  "exampleGloss": "The export of apples gives work to thousands of people."
+                },
+                {
+                  "headword": "nadwyżka, nadwyżki",
+                  "gloss": {
+                    "target": "to, co zostaje, kiedy czegoś jest więcej, niż potrzeba",
+                    "english": "a surplus: what is left when there is more of a thing than is needed. The genitive plural is nadwyżek"
+                  },
+                  "english": {
+                    "target": "surplus",
+                    "english": ""
+                  },
+                  "example": "Nadwyżkę mleka sprzedano za granicę.",
+                  "exampleGloss": "The surplus of milk was sold abroad."
+                },
+                {
+                  "headword": "niedobór, niedobory",
+                  "gloss": {
+                    "target": "sytuacja, w której czegoś jest za mało",
+                    "english": "a shortage: a situation in which there is too little of something. The genitive is niedoboru"
+                  },
+                  "english": {
+                    "target": "shortage",
+                    "english": ""
+                  },
+                  "example": "Zimą brakowało węgla, a niedobór trwał do marca.",
+                  "exampleGloss": "In winter there was not enough coal, and the shortage lasted until March."
+                },
+                {
+                  "headword": "deficyt, deficyty",
+                  "gloss": {
+                    "target": "wynik państwa albo miasta, które wydaje więcej, niż ma; także: brak czegoś",
+                    "english": "a deficit: the result of a state or a city that spends more than it has. It is also a lack of something. The genitive is deficytu"
+                  },
+                  "english": {
+                    "target": "deficit",
+                    "english": ""
+                  },
+                  "example": "Deficyt zaskoczył nawet ministra.",
+                  "exampleGloss": "The deficit surprised even the minister."
+                },
+                {
+                  "headword": "prognoza, prognozy",
+                  "gloss": {
+                    "target": "to, co według specjalistów stanie się w przyszłości, na przykład z pogodą albo z cenami",
+                    "english": "a forecast: what experts say will happen in the future, for example to the weather or to prices"
+                  },
+                  "english": {
+                    "target": "forecast",
+                    "english": ""
+                  },
+                  "example": "Prognoza na przyszły rok jest ostrożna.",
+                  "exampleGloss": "The forecast for next year is cautious."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Liczby i wykresy",
+                "english": "Figures and charts"
+              },
+              "entries": [
+                {
+                  "headword": "wskaźnik, wskaźniki",
+                  "gloss": {
+                    "target": "liczba, która pokazuje, jak coś się zmienia, na przykład ceny",
+                    "english": "an indicator, an index: a figure that shows how something is changing, prices for example"
+                  },
+                  "english": {
+                    "target": "indicator, index",
+                    "english": ""
+                  },
+                  "example": "Wskaźnik cen podaje się co miesiąc.",
+                  "exampleGloss": "The price index is given every month."
+                },
+                {
+                  "headword": "punkt procentowy, punkty procentowe",
+                  "gloss": {
+                    "target": "różnica między dwoma wynikami w procentach; od pięciu do sześciu procent jest jeden punkt procentowy",
+                    "english": "a percentage point: the difference between two results in percent. From five to six percent there is one percentage point"
+                  },
+                  "english": {
+                    "target": "percentage point",
+                    "english": ""
+                  },
+                  "example": "Bezrobocie spadło o jeden punkt procentowy.",
+                  "exampleGloss": "Unemployment fell by one percentage point."
+                },
+                {
+                  "headword": "rok do roku",
+                  "gloss": {
+                    "target": "w porównaniu z tym samym okresem rok wcześniej",
+                    "english": "year on year: compared with the same period a year earlier"
+                  },
+                  "english": {
+                    "target": "year on year",
+                    "english": ""
+                  },
+                  "example": "Ceny wzrosły o trzy procent rok do roku.",
+                  "exampleGloss": "Prices rose by three percent year on year."
+                },
+                {
+                  "headword": "dwukrotnie",
+                  "gloss": {
+                    "target": "dwa razy; o zmianie: tak, że czegoś jest potem dwa razy więcej albo dwa razy mniej",
+                    "english": "twofold, twice: two times. Of a change, so that there is then twice as much or half as much"
+                  },
+                  "english": {
+                    "target": "twofold, twice",
+                    "english": ""
+                  },
+                  "example": "Cena kawy wzrosła dwukrotnie.",
+                  "exampleGloss": "The price of coffee rose twofold."
+                },
+                {
+                  "headword": "zwiększać się, zwiększyć się",
+                  "gloss": {
+                    "target": "stawać się większym",
+                    "english": "to increase, to become larger. The past of the second verb is zwiększył się, zwiększyła się"
+                  },
+                  "english": {
+                    "target": "to increase, to become larger",
+                    "english": ""
+                  },
+                  "example": "Liczba studentów zwiększa się co roku.",
+                  "exampleGloss": "The number of students increases every year."
+                },
+                {
+                  "headword": "zmniejszać się, zmniejszyć się",
+                  "gloss": {
+                    "target": "stawać się mniejszym",
+                    "english": "to decrease, to become smaller. The past of the second verb is zmniejszył się, zmniejszyła się"
+                  },
+                  "english": {
+                    "target": "to decrease, to become smaller",
+                    "english": ""
+                  },
+                  "example": "Latem ruch w mieście zmniejsza się o połowę.",
+                  "exampleGloss": "In summer the traffic in the city decreases by half."
+                },
+                {
+                  "headword": "maleć, zmaleć",
+                  "gloss": {
+                    "target": "stawać się mniejszym; to samo co „zmniejszać się”",
+                    "english": "to shrink, to decrease: to become smaller. The present is maleję, malejesz, and the past is malał, malała"
+                  },
+                  "english": {
+                    "target": "to shrink, to decrease",
+                    "english": ""
+                  },
+                  "example": "Po świętach popyt na karpie maleje.",
+                  "exampleGloss": "After the holidays the demand for carp shrinks."
+                },
+                {
+                  "headword": "utrzymywać się, utrzymać się",
+                  "gloss": {
+                    "target": "trwać bez dużej zmiany; także: mieć pieniądze na życie",
+                    "english": "to hold steady, to persist: to last without much change. It also means to earn enough to live on. The present is utrzymuję się, utrzymujesz się"
+                  },
+                  "english": {
+                    "target": "to hold steady, to persist",
+                    "english": ""
+                  },
+                  "example": "Mróz utrzymuje się od tygodnia.",
+                  "exampleGloss": "The frost has persisted for a week."
+                },
+                {
+                  "headword": "gwałtownie",
+                  "gloss": {
+                    "target": "nagle i mocno",
+                    "english": "sharply, violently: suddenly and with force"
+                  },
+                  "english": {
+                    "target": "sharply, violently",
+                    "english": ""
+                  },
+                  "example": "W nocy temperatura gwałtownie spadła.",
+                  "exampleGloss": "In the night the temperature fell sharply."
+                },
+                {
+                  "headword": "oś pozioma, osie poziome",
+                  "gloss": {
+                    "target": "linia na dole wykresu, która idzie od lewej do prawej strony; zwykle pokazuje czas",
+                    "english": "a horizontal axis: the line at the bottom of a chart that runs from left to right. It usually shows time. Oś is feminine, and its genitive is osi"
+                  },
+                  "english": {
+                    "target": "horizontal axis",
+                    "english": ""
+                  },
+                  "example": "Na osi poziomej są miesiące.",
+                  "exampleGloss": "The months are on the horizontal axis."
+                },
+                {
+                  "headword": "oś pionowa, osie pionowe",
+                  "gloss": {
+                    "target": "linia z boku wykresu, która idzie z dołu do góry; zwykle pokazuje liczby",
+                    "english": "a vertical axis: the line at the side of a chart that runs from the bottom to the top. It usually shows amounts"
+                  },
+                  "english": {
+                    "target": "vertical axis",
+                    "english": ""
+                  },
+                  "example": "Na osi pionowej są ceny.",
+                  "exampleGloss": "The prices are on the vertical axis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Z dwóch dawnych raportów",
+                "english": "From two old reports"
+              },
+              "entries": [
+                {
+                  "headword": "koszty utrzymania",
+                  "gloss": {
+                    "target": "pieniądze, których człowiek potrzebuje na jedzenie, mieszkanie i ubranie",
+                    "english": "the cost of living: the money that a person needs for food, a home, and clothes. The phrase is plural in Polish"
+                  },
+                  "english": {
+                    "target": "cost of living",
+                    "english": ""
+                  },
+                  "example": "W dużym mieście koszty utrzymania są wyższe.",
+                  "exampleGloss": "In a large city the cost of living is higher."
+                },
+                {
+                  "headword": "zboże, zboża",
+                  "gloss": {
+                    "target": "rośliny, z których robi się mąkę",
+                    "english": "grain, a cereal: the plants from which flour is made. The genitive plural is zbóż"
+                  },
+                  "english": {
+                    "target": "grain",
+                    "english": ""
+                  },
+                  "example": "Rolnicy wożą zboże do młyna.",
+                  "exampleGloss": "The farmers take the grain to the mill."
+                },
+                {
+                  "headword": "pszenica",
+                  "gloss": {
+                    "target": "zboże, z którego robi się białą mąkę",
+                    "english": "wheat: the grain from which white flour is made"
+                  },
+                  "english": {
+                    "target": "wheat",
+                    "english": ""
+                  },
+                  "example": "Mąkę na ciasto robi się z pszenicy.",
+                  "exampleGloss": "Flour for cake is made from wheat."
+                },
+                {
+                  "headword": "żyto",
+                  "gloss": {
+                    "target": "zboże, z którego robi się ciemną mąkę na chleb",
+                    "english": "rye: the grain from which dark flour for bread is made. The genitive is żyta"
+                  },
+                  "english": {
+                    "target": "rye",
+                    "english": ""
+                  },
+                  "example": "Na tym polu zawsze rosło żyto.",
+                  "exampleGloss": "Rye always grew in this field."
+                }
+              ]
+            },
+            {
+              "type": "items",
+              "heading": {
+                "target": "Słowa do rozmowy",
+                "english": "Words for conversation"
+              },
+              "entries": [
+                {
+                  "headword": "liczby mówią same za siebie",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy wynik jest jasny i nie trzeba go wyjaśniać",
+                    "english": "the figures speak for themselves: said when a result is clear and needs no explaining"
+                  },
+                  "english": {
+                    "target": "the figures speak for themselves",
+                    "english": ""
+                  },
+                  "example": "Sprzedaliśmy wszystko, liczby mówią same za siebie.",
+                  "exampleGloss": "We sold everything, the figures speak for themselves."
+                },
+                {
+                  "headword": "summa summarum",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy podajesz wynik całości; to słowa łacińskie",
+                    "english": "all in all: said when you give the result of the whole. The words are Latin"
+                  },
+                  "english": {
+                    "target": "all in all",
+                    "english": ""
+                  },
+                  "example": "Summa summarum wydaliśmy za dużo.",
+                  "exampleGloss": "All in all, we spent too much."
+                },
+                {
+                  "headword": "na dobrą sprawę",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy chcesz powiedzieć, jak jest naprawdę",
+                    "english": "strictly speaking, in fact: said when you want to say how a thing really is"
+                  },
+                  "english": {
+                    "target": "strictly speaking, in fact",
+                    "english": ""
+                  },
+                  "example": "Na dobrą sprawę nikt tego nie sprawdził.",
+                  "exampleGloss": "In fact no one checked it."
+                },
+                {
+                  "headword": "mówiąc krótko",
+                  "gloss": {
+                    "target": "mówisz tak przed jednym zdaniem, w którym jest wszystko, co ważne; można też powiedzieć „krótko mówiąc”",
+                    "english": "to put it briefly: said before the one sentence that holds all that matters. One can also say krótko mówiąc"
+                  },
+                  "english": {
+                    "target": "to put it briefly",
+                    "english": ""
+                  },
+                  "example": "Mówiąc krótko, zaczynamy od początku.",
+                  "exampleGloss": "To put it briefly, we are starting from the beginning."
+                },
+                {
+                  "headword": "tak to wygląda",
+                  "gloss": {
+                    "target": "mówisz tak na końcu, kiedy opisałeś już albo opisałaś już całą sytuację",
+                    "english": "that is how it looks: said at the end, when you have described the whole situation"
+                  },
+                  "english": {
+                    "target": "that is how it looks",
+                    "english": ""
+                  },
+                  "example": "Czasu nie ma, pieniędzy też nie. Tak to wygląda.",
+                  "exampleGloss": "There is no time, and no money either. That is how it looks."
+                },
+                {
+                  "headword": "w ostatecznym rozrachunku",
+                  "gloss": {
+                    "target": "mówisz tak przed wnioskiem, kiedy pomyślałeś już albo pomyślałaś już o wszystkim",
+                    "english": "in the final reckoning, in the end: said before a conclusion, when you have already thought of everything"
+                  },
+                  "english": {
+                    "target": "in the final reckoning",
+                    "english": ""
+                  },
+                  "example": "W ostatecznym rozrachunku wszyscy na tym zyskali.",
+                  "exampleGloss": "In the final reckoning everyone gained by it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "target": "Gramatyka: jak podać liczby w raporcie",
+        "english": "Grammar: how to give figures in a report"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Pięć części raportu",
+                "english": "The five parts of a report"
+              },
+              "body": [
+                {
+                  "target": "Raport firmy ma pięć stałych części. *Cel* mówi, po co raport powstał. *Zakres* mówi, jaki okres i jakie sprawy obejmuje. *Wyniki* podają liczby, a *wnioski* mówią, co z tych liczb wynika. *Zalecenia* mówią, co trzeba teraz zrobić. Duży raport zaczyna się od streszczenia, które ma najwyżej jedną stronę.",
+                  "english": "The report of a firm has five fixed parts. *Cel*, _the aim_, says why the report was written. *Zakres*, _the scope_, says what period and what matters it covers. *Wyniki*, _the results_, give the figures, and *wnioski*, _the conclusions_, say what follows from them. *Zalecenia*, _the recommendations_, say what has to be done now. A large report begins with a summary of at most one page."
+                },
+                {
+                  "target": "To, co zrobiono, podajemy w formach na *-no* i *-to*: *przeanalizowano*, *stwierdzono*. Prognoza potrzebuje ostrożniejszych słów. Są to *przewiduje się* z biernikiem i *należy oczekiwać* z dopełniaczem: *Przewiduje się wzrost popytu*, *Należy oczekiwać wzrostu popytu*.",
+                  "english": "What was done is given in the forms in *-no* and *-to*: *przeanalizowano*, _was analyzed_, and *stwierdzono*, _it was found_. A forecast needs more cautious words. They are *przewiduje się*, _it is forecast_, with the accusative, and *należy oczekiwać*, _one should expect_, with the genitive: *Przewiduje się wzrost popytu* and *Należy oczekiwać wzrostu popytu* both mean that demand is expected to rise."
+                },
+                {
+                  "target": "Po *zaleca się* i *proponuje się* stoi rzeczownik od czasownika: *Zaleca się obniżenie ceny*. Po *należy* stoi bezokolicznik: *Należy obniżyć cenę*. W rozmowie mówimy we własnym imieniu: *Zalecałabym obniżenie ceny* albo *Zalecałbym obniżenie ceny*. Wybierz formę, która do ciebie pasuje.",
+                  "english": "After *zaleca się*, _it is recommended_, and *proponuje się*, _it is proposed_, there stands a noun made from a verb: *Zaleca się obniżenie ceny*. After *należy* there stands an infinitive: *Należy obniżyć cenę*. In conversation we speak for ourselves: *Zalecałabym obniżenie ceny* if a woman speaks, or *Zalecałbym obniżenie ceny* if a man does, _I would recommend lowering the price_. Choose the form that fits you."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Część",
+                    "english": "The part"
+                  },
+                  {
+                    "target": "Co mówi",
+                    "english": "What it says"
+                  },
+                  {
+                    "target": "Typowe zdanie",
+                    "english": "A typical sentence"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "cel",
+                      "english": "the aim"
+                    },
+                    "cells": [
+                      {
+                        "target": "po co raport powstał",
+                        "english": "why the report was written"
+                      },
+                      "*Celem raportu jest ocena wyników kwartału.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "zakres",
+                      "english": "the scope"
+                    },
+                    "cells": [
+                      {
+                        "target": "jaki okres obejmuje",
+                        "english": "what period it covers"
+                      },
+                      "*Raport obejmuje trzeci kwartał.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "wyniki",
+                      "english": "the results"
+                    },
+                    "cells": [
+                      {
+                        "target": "jakie są liczby",
+                        "english": "what the figures are"
+                      },
+                      "*Przychody wyniosły trzy miliony złotych.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "wnioski",
+                      "english": "the conclusions"
+                    },
+                    "cells": [
+                      {
+                        "target": "co z nich wynika",
+                        "english": "what follows from them"
+                      },
+                      "*Stwierdzono spadek popytu w kraju.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "prognoza",
+                      "english": "the forecast"
+                    },
+                    "cells": [
+                      {
+                        "target": "co może się stać",
+                        "english": "what may happen"
+                      },
+                      "*Przewiduje się wzrost eksportu.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "zalecenia",
+                      "english": "the recommendations"
+                    },
+                    "cells": [
+                      {
+                        "target": "co trzeba zrobić",
+                        "english": "what has to be done"
+                      },
+                      "*Zaleca się obniżenie ceny.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Przeanalizowano* bilanse dziesięciu firm.",
+                  "gloss": "The balance sheets of ten firms were analyzed."
+                },
+                {
+                  "target": "*Należy oczekiwać* niedoboru pszenicy.",
+                  "gloss": "A shortage of wheat is to be expected."
+                },
+                {
+                  "target": "*Proponuje się* zatrudnienie dwóch osób.",
+                  "gloss": "It is proposed that two people be hired."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "„O” ile i „do” ilu: jak podać zmianę",
+                "english": "O and do: how to state a change"
+              },
+              "body": [
+                {
+                  "target": "*O* z biernikiem mówi, jak duża jest zmiana: *Sprzedaż wzrosła o dwanaście procent*. *Do* z dopełniaczem mówi, jaki poziom osiągnięto: *Sprzedaż wzrosła do trzech milionów złotych*. Znasz te dwa przyimki z poziomu B1. Raport podaje często także początek zmiany. Stoi wtedy *z* z dopełniaczem: *Przychody wzrosły z pięciu do siedmiu milionów*.",
+                  "english": "*O* with the accusative says how large the change is: *Sprzedaż wzrosła o dwanaście procent*, _Sales rose by twelve percent_. *Do* with the genitive says what level was reached: *Sprzedaż wzrosła do trzech milionów złotych*, _Sales rose to three million zlotys_. You know these two prepositions from level B1. A report often gives the beginning of the change as well. Then *z* stands with the genitive: *Przychody wzrosły z pięciu do siedmiu milionów*, _Revenue rose from five to seven million_."
+                },
+                {
+                  "target": "Tak samo budujemy zdania z czasownikami *spaść*, *zmaleć*, *zwiększyć się* i *zmniejszyć się*. Tak samo jest z rzeczownikami *wzrost* i *spadek*, które znaczą tu: to, że coś rośnie albo spada. Mówimy *wzrost o pięć procent* i *spadek do tysiąca sztuk*. Kiedy mówimy, kto coś zmienia, *się* znika: *Firma zwiększyła eksport*.",
+                  "english": "We build sentences in the same way with the verbs *spaść*, _to fall_, *zmaleć*, _to shrink_, *zwiększyć się*, _to increase_, and *zmniejszyć się*, _to decrease_. It is the same with the nouns *wzrost* and *spadek*, which here mean _a rise_ and _a fall_. We say *wzrost o pięć procent*, _a rise of five percent_, and *spadek do tysiąca sztuk*, _a fall to a thousand units_. When it is a person or a firm that changes the thing, *się* disappears: *Firma zwiększyła eksport*, _The firm increased its exports_."
+                },
+                {
+                  "target": "Dużą zmianę podaje jedno słowo: *dwukrotnie*, *trzykrotnie*, *dziesięciokrotnie*. *Wzrosnąć dwukrotnie* znaczy: było sto, jest dwieście. To samo mówi *wzrosnąć o sto procent*. Kiedy coś spada *o połowę*, zostaje połowa. Kiedy spada *o jedną trzecią*, zostają dwie trzecie. Można też powiedzieć *dziesięć razy więcej*. Tak pisze w 1807 roku Staszic. Według niego Polska sprzedawała *10 razy więcéy zbóż* niż sto pięćdziesiąt lat wcześniej.",
+                  "english": "One word gives a large change: *dwukrotnie*, _twofold_, *trzykrotnie*, _threefold_, and *dziesięciokrotnie*, _tenfold_. *Wzrosnąć dwukrotnie* means that there was a hundred and there are now two hundred. *Wzrosnąć o sto procent* says the same. When a thing falls *o połowę*, half is left. When it falls *o jedną trzecią*, two thirds are left. One can also say *dziesięć razy więcej*, _ten times more_. Staszic writes so in 1807. According to him, Poland sold *10 razy więcéy zbóż*, _ten times more grain_, than a hundred and fifty years earlier."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Co podajemy",
+                    "english": "What we state"
+                  },
+                  {
+                    "target": "Przyimek i przypadek",
+                    "english": "The preposition and the case"
+                  },
+                  {
+                    "target": "Przykład",
+                    "english": "Example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "wielkość zmiany",
+                      "english": "the size of the change"
+                    },
+                    "cells": [
+                      {
+                        "target": "o + biernik",
+                        "english": "o + accusative"
+                      },
+                      "*wzrosnąć o dwa procent*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "nowy poziom",
+                      "english": "the new level"
+                    },
+                    "cells": [
+                      {
+                        "target": "do + dopełniacz",
+                        "english": "do + genitive"
+                      },
+                      "*spaść do dziewięciuset sztuk*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "początek i koniec",
+                      "english": "the beginning and the end"
+                    },
+                    "cells": [
+                      {
+                        "target": "z + dopełniacz, do + dopełniacz",
+                        "english": "z + genitive, do + genitive"
+                      },
+                      "*zmaleć z ośmiu do sześciu tysięcy*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "część całości",
+                      "english": "a part of the whole"
+                    },
+                    "cells": [
+                      {
+                        "target": "o + biernik",
+                        "english": "o + accusative"
+                      },
+                      "*zmniejszyć się o jedną czwartą*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "ile razy więcej",
+                      "english": "how many times more"
+                    },
+                    "cells": [
+                      {
+                        "target": "przysłówek, bez przyimka",
+                        "english": "an adverb, with no preposition"
+                      },
+                      "*zwiększyć się trzykrotnie*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "sama zmiana",
+                      "english": "the change itself"
+                    },
+                    "cells": [
+                      {
+                        "target": "rzeczownik + o, do",
+                        "english": "a noun + o, do"
+                      },
+                      "*wzrost o połowę, spadek do zera*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Zadłużenie *zmalało o jedną trzecią*.",
+                  "gloss": "The debt shrank by a third."
+                },
+                {
+                  "target": "Liczba klientów *spadła z tysiąca do dziewięciuset*.",
+                  "gloss": "The number of customers fell from a thousand to nine hundred."
+                },
+                {
+                  "target": "Eksport *wzrósł dwukrotnie* w ciągu roku.",
+                  "gloss": "Exports rose twofold within a year."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Suma, część i porównanie: „wynieść”, „stanowić”, „w porównaniu z”",
+                "english": "A sum, a share, and a comparison: wynieść, stanowić, and w porównaniu z"
+              },
+              "body": [
+                {
+                  "target": "Czasownik *wynosić, wynieść* znasz w znaczeniu: zabierać coś na zewnątrz. W raporcie podaje on sumę, a suma stoi w bierniku: *Strata wyniosła milion złotych*. *Wyniosła* mówi o okresie, który się skończył, a *wynosi* o tym, jak jest teraz. *Stanowić* podaje część całości, także w bierniku: *Eksport stanowi jedną trzecią sprzedaży*. W 1927 roku Grabski pisał o wskaźniku raz *stanowił 127,4*, a raz *wynosił 111,8*. Dziś piszemy tylko *wynosił*.",
+                  "english": "You know the verb *wynosić, wynieść* in the sense of carrying a thing out. In a report it states a sum, and the sum stands in the accusative: *Strata wyniosła milion złotych*, _The loss amounted to a million zlotys_. *Wyniosła* speaks of a period that is over, and *wynosi* of how things are now. *Stanowić* states a part of a whole, also in the accusative: *Eksport stanowi jedną trzecią sprzedaży*, _Exports make up a third of sales_. In 1927 Grabski wrote of an index once *stanowił 127,4* and once *wynosił 111,8*. Today we write only *wynosił*."
+                },
+                {
+                  "target": "Kiedy podmiotem jest liczba od pięciu w górę, czasownik stoi w liczbie pojedynczej i ma końcówkę *-o*: *Pięć sklepów przyniosło stratę*. Po *dwa*, *trzy* i *cztery* jest inaczej: *Trzy sklepy przyniosły stratę*.",
+                  "english": "When the subject is a number from five up, the verb stands in the singular and ends in *-o*: *Pięć sklepów przyniosło stratę*, _Five shops made a loss_. After *dwa*, *trzy*, and *cztery* it is different: *Trzy sklepy przyniosły stratę*."
+                },
+                {
+                  "target": "Liczba mówi coś dopiero wtedy, kiedy mamy ją z czym porównać. *W porównaniu z* łączy się z narzędnikiem, a *w stosunku do* z dopełniaczem. *Rok do roku* porównuje ten sam okres dwóch kolejnych lat. *W ujęciu kwartalnym* porównuje kwartał z poprzednim kwartałem.",
+                  "english": "A figure says something only when we have something to compare it with. *W porównaniu z*, _compared with_, goes with the instrumental, and *w stosunku do*, _in relation to_, with the genitive. *Rok do roku*, _year on year_, compares the same period of two years in a row. *W ujęciu kwartalnym*, _quarter on quarter_, compares a quarter with the one before it."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Wyrażenie",
+                    "english": "The expression"
+                  },
+                  {
+                    "target": "Co stoi po nim",
+                    "english": "What stands after it"
+                  },
+                  {
+                    "target": "Przykład",
+                    "english": "Example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "wynieść",
+                    "cells": [
+                      {
+                        "target": "suma w bierniku",
+                        "english": "the sum in the accusative"
+                      },
+                      "*Zysk wyniósł milion złotych.*"
+                    ]
+                  },
+                  {
+                    "label": "stanowić",
+                    "cells": [
+                      {
+                        "target": "część w bierniku",
+                        "english": "the share in the accusative"
+                      },
+                      "*Eksport stanowi połowę sprzedaży.*"
+                    ]
+                  },
+                  {
+                    "label": "w porównaniu z",
+                    "cells": [
+                      {
+                        "target": "narzędnik",
+                        "english": "instrumental"
+                      },
+                      "*w porównaniu z drugim kwartałem*"
+                    ]
+                  },
+                  {
+                    "label": "w stosunku do",
+                    "cells": [
+                      {
+                        "target": "dopełniacz",
+                        "english": "genitive"
+                      },
+                      "*w stosunku do drugiego kwartału*"
+                    ]
+                  },
+                  {
+                    "label": "rok do roku",
+                    "cells": [
+                      {
+                        "target": "nic, to wyrażenie stoi samo",
+                        "english": "nothing, the expression stands alone"
+                      },
+                      "*Popyt wzrósł rok do roku.*"
+                    ]
+                  },
+                  {
+                    "label": "w ujęciu kwartalnym",
+                    "cells": [
+                      {
+                        "target": "nic, to wyrażenie stoi samo",
+                        "english": "nothing, the expression stands alone"
+                      },
+                      "*Zysk zmalał w ujęciu kwartalnym.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Zysk *wyniósł* pół miliona złotych.",
+                  "gloss": "The profit amounted to half a million zlotys."
+                },
+                {
+                  "target": "Nakłady inwestycyjne *stanowią* jedną dziesiątą wydatków.",
+                  "gloss": "Capital spending makes up a tenth of expenses."
+                },
+                {
+                  "target": "*W porównaniu z* zeszłym rokiem obroty wzrosły.",
+                  "gloss": "Compared with last year, turnover rose."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Przecinek, procent i punkt procentowy",
+                "english": "The comma, the percent, and the percentage point"
+              },
+              "body": [
+                {
+                  "target": "Po polsku w liczbie takiej jak *3,2* stoi przecinek, a tysiące oddzielamy w druku małą przerwą: *12 500*. W raporcie czytamy *3,2* jak ułamek: *trzy i dwie dziesiąte*. *2,25* to *dwa i dwadzieścia pięć setnych*. W rozmowie usłyszysz też *trzy przecinek dwa*. Rzeczownik po takiej liczbie stoi w dopełniaczu liczby pojedynczej: *3,2 miliona złotych*. Obie części liczby się odmieniają: *spadł do 100,6* czytamy *spadł do stu i sześciu dziesiątych*.",
+                  "english": "In Polish a comma stands in a number such as *3,2*, and in print the thousands are set apart by a small space: *12 500*. In a report we read *3,2* as a fraction: *trzy i dwie dziesiąte*, _three and two tenths_. *2,25* is *dwa i dwadzieścia pięć setnych*, _two and twenty-five hundredths_. In conversation you will also hear *trzy przecinek dwa*. The noun after such a number stands in the genitive singular: *3,2 miliona złotych*. Both parts of the number are declined: *spadł do 100,6*, _fell to 100.6_, is read *spadł do stu i sześciu dziesiątych*."
+                },
+                {
+                  "target": "Po liczbie całkowitej, takiej jak pięć, słowo *procent* się nie zmienia: *pięć procent*, *do pięciu procent*. Po ułamku w raporcie piszemy *procenta*: *3,2 procenta*, *pół procenta*. Usłyszysz też *pół procent*, i to nie jest błąd.",
+                  "english": "After a whole number, such as five, the word *procent* does not change: *pięć procent*, *do pięciu procent*. After a fraction we write *procenta* in a report: *3,2 procenta*, *pół procenta*. You will also hear *pół procent*, and that is not a mistake."
+                },
+                {
+                  "target": "*Punkt procentowy* to różnica między dwoma wynikami w procentach. Udział w rynku wzrósł z dziesięciu do piętnastu procent. Wzrósł więc *o pięć punktów procentowych*. Można też powiedzieć, że wzrósł *o pięćdziesiąt procent*, bo pięć to połowa dziesięciu. Zdanie *Udział wzrósł o pięć procent* byłoby tu błędem.",
+                  "english": "*Punkt procentowy*, _a percentage point_, is the difference between two results in percent. A market share rose from ten to fifteen percent. It therefore rose *o pięć punktów procentowych*, _by five percentage points_. One can also say that it rose *o pięćdziesiąt procent*, _by fifty percent_, because five is half of ten. The sentence *Udział wzrósł o pięć procent* would be a mistake here."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Piszemy",
+                    "english": "We write"
+                  },
+                  {
+                    "target": "Czytamy",
+                    "english": "We read"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "3,2%",
+                    "cells": [
+                      "*trzy i dwie dziesiąte procenta*"
+                    ]
+                  },
+                  {
+                    "label": "0,5%",
+                    "cells": [
+                      "*pół procenta*"
+                    ]
+                  },
+                  {
+                    "label": "127,4",
+                    "cells": [
+                      "*sto dwadzieścia siedem i cztery dziesiąte*"
+                    ]
+                  },
+                  {
+                    "label": "2,25 mln zł",
+                    "cells": [
+                      "*dwa i dwadzieścia pięć setnych miliona złotych*"
+                    ]
+                  },
+                  {
+                    "label": "1,1 mld zł",
+                    "cells": [
+                      "*jeden i jedna dziesiąta miliarda złotych*"
+                    ]
+                  },
+                  {
+                    "label": "12 500 szt.",
+                    "cells": [
+                      "*dwanaście tysięcy pięćset sztuk*"
+                    ]
+                  },
+                  {
+                    "label": "2 p.p.",
+                    "cells": [
+                      "*dwa punkty procentowe*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Rentowność wynosi *trzy i dwie dziesiąte procenta*.",
+                  "gloss": "Profitability is three and two tenths percent."
+                },
+                {
+                  "target": "Udział w rynku spadł *o dwa punkty procentowe*.",
+                  "gloss": "The market share fell by two percentage points."
+                },
+                {
+                  "target": "Ceny wzrosły tylko *o pół procenta*.",
+                  "gloss": "Prices rose by only half a percent."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Jak opisać wykres",
+                "english": "How to describe a chart"
+              },
+              "body": [
+                {
+                  "target": "Najpierw mówimy, co jest na wykresie. *Wykres przedstawia* łączy się z biernikiem: *Wykres przedstawia sprzedaż w tym roku*. Potem opisujemy osie. *Oś pozioma* pokazuje zwykle czas, a *oś pionowa* liczby.",
+                  "english": "First we say what is on the chart. *Wykres przedstawia*, _the chart shows_, goes with the accusative: *Wykres przedstawia sprzedaż w tym roku*, _The chart shows this year’s sales_. Then we describe the axes. The horizontal axis, *oś pozioma*, usually shows time, and the vertical axis, *oś pionowa*, shows amounts."
+                },
+                {
+                  "target": "Linię opisujemy od lewej strony do prawej. Linia *rośnie*, *spada*, *osiąga szczyt* albo *utrzymuje się na poziomie* z dopełniaczem: *Linia utrzymuje się na poziomie stu sztuk*. Przysłówek mówi, jaka jest zmiana: *powoli*, *stopniowo*, *gwałtownie*.",
+                  "english": "We describe the line from left to right. The line *rośnie*, _rises_, *spada*, _falls_, *osiąga szczyt*, _reaches its peak_, or *utrzymuje się na poziomie*, _holds steady at the level of_, with the genitive: *Linia utrzymuje się na poziomie stu sztuk*, _The line holds steady at a hundred units_. An adverb says what the change is like: *powoli*, _slowly_, *stopniowo*, _gradually_, or *gwałtownie*, _sharply_."
+                },
+                {
+                  "target": "O wykresie można pisać w czasie teraźniejszym albo przeszłym. Wybierz jeden czas i pisz w nim do końca opisu.",
+                  "english": "One can write of a chart in the present tense or in the past. Choose one tense, and keep to it to the end of the description."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Co widać",
+                    "english": "What one sees"
+                  },
+                  {
+                    "target": "Co piszemy",
+                    "english": "What we write"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "temat wykresu",
+                      "english": "the subject of the chart"
+                    },
+                    "cells": [
+                      "*Wykres przedstawia ceny pszenicy.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "linia na dole",
+                      "english": "the line at the bottom"
+                    },
+                    "cells": [
+                      "*Oś pozioma pokazuje miesiące.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "linia z boku",
+                      "english": "the line at the side"
+                    },
+                    "cells": [
+                      "*Oś pionowa pokazuje ceny.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "ruch do góry",
+                      "english": "a movement upward"
+                    },
+                    "cells": [
+                      "*Linia stopniowo rośnie.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "najwyższy punkt",
+                      "english": "the highest point"
+                    },
+                    "cells": [
+                      "*W maju linia osiąga szczyt.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "nagły ruch w dół",
+                      "english": "a sudden movement downward"
+                    },
+                    "cells": [
+                      "*W czerwcu linia gwałtownie spada.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "brak zmiany",
+                      "english": "no change"
+                    },
+                    "cells": [
+                      "*Potem linia utrzymuje się na tym samym poziomie.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Wykres przedstawia* zatrudnienie w ciągu pięciu lat.",
+                  "gloss": "The chart shows employment over five years."
+                },
+                {
+                  "target": "Sprzedaż *osiąga szczyt* w grudniu.",
+                  "gloss": "Sales reach their peak in December."
+                },
+                {
+                  "target": "Ceny *utrzymują się na poziomie* dwustu złotych.",
+                  "gloss": "Prices are holding steady at two hundred zlotys."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę. Wybierz z nawiasu to słowo albo wyrażenie, które pasuje. Możesz napisać tylko je albo całe zdanie.",
+                "english": "Fill in the gap. From the parentheses choose the word or the expression that fits. You can write only that or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Sprzedaż wzrosła ___ dwanaście procent. (o, do)",
+                  "answers": [
+                    "o",
+                    "Sprzedaż wzrosła o dwanaście procent."
+                  ]
+                },
+                {
+                  "prompt": "W maju było stu klientów. W czerwcu ich liczba spadła ___ osiemdziesięciu. (o, do)",
+                  "answers": [
+                    "do",
+                    "W maju było stu klientów. W czerwcu ich liczba spadła do osiemdziesięciu."
+                  ]
+                },
+                {
+                  "prompt": "Udział w rynku wzrósł z dziesięciu do piętnastu procent, czyli o pięć ___. (procent, punktów procentowych)",
+                  "answers": [
+                    "punktów procentowych",
+                    "Udział w rynku wzrósł z dziesięciu do piętnastu procent, czyli o pięć punktów procentowych."
+                  ]
+                },
+                {
+                  "prompt": "Zysk spadł o 3,2 ___. (procenta, procenty)",
+                  "answers": [
+                    "procenta",
+                    "Zysk spadł o 3,2 procenta."
+                  ]
+                },
+                {
+                  "prompt": "Linia utrzymuje się na ___ stu sztuk. (poziomie, wykresie)",
+                  "answers": [
+                    "poziomie",
+                    "Linia utrzymuje się na poziomie stu sztuk."
+                  ]
+                },
+                {
+                  "prompt": "W porównaniu ___ drugim kwartałem obroty wzrosły. (do, z)",
+                  "answers": [
+                    "z",
+                    "W porównaniu z drugim kwartałem obroty wzrosły."
+                  ]
+                },
+                {
+                  "prompt": "W stosunku ___ drugiego kwartału popyt zmalał. (do, z)",
+                  "answers": [
+                    "do",
+                    "W stosunku do drugiego kwartału popyt zmalał."
+                  ]
+                },
+                {
+                  "prompt": "Pięć sklepów ___ stratę. (przyniosły, przyniosło)",
+                  "answers": [
+                    "przyniosło",
+                    "Pięć sklepów przyniosło stratę."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę. Napisz słowami liczbę z nawiasu w odpowiedniej formie. Możesz napisać tylko ją albo całe zdanie.",
+                "english": "Fill in the gap. Write the number from the parentheses in words and in the right form. You can write only the number or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Zysk wzrósł o ___ procent. (12)",
+                  "answers": [
+                    "dwanaście",
+                    "Zysk wzrósł o dwanaście procent."
+                  ]
+                },
+                {
+                  "prompt": "Rentowność wzrosła z ___ do siedmiu procent. (5)",
+                  "answers": [
+                    "pięciu",
+                    "Rentowność wzrosła z pięciu do siedmiu procent."
+                  ]
+                },
+                {
+                  "prompt": "Sprzedaż spadła do ___ sztuk. (800)",
+                  "answers": [
+                    "ośmiuset",
+                    "Sprzedaż spadła do ośmiuset sztuk."
+                  ]
+                },
+                {
+                  "prompt": "Nakłady inwestycyjne zmalały o ___. (1/3)",
+                  "answers": [
+                    "jedną trzecią",
+                    "Nakłady inwestycyjne zmalały o jedną trzecią."
+                  ]
+                },
+                {
+                  "prompt": "Strata wyniosła ___ miliona złotych. (3,2)",
+                  "answers": [
+                    "trzy i dwie dziesiąte",
+                    "trzy przecinek dwa",
+                    "Strata wyniosła trzy i dwie dziesiąte miliona złotych.",
+                    "Strata wyniosła trzy przecinek dwa miliona złotych."
+                  ]
+                },
+                {
+                  "prompt": "Eksport stanowi ___ sprzedaży. (2/5)",
+                  "answers": [
+                    "dwie piąte",
+                    "Eksport stanowi dwie piąte sprzedaży."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Szef mówi to pracownikom wprost. Napisz to samo jako zalecenie w raporcie. Zacznij od „Zaleca się” i zrób rzeczownik od tego samego czasownika.",
+                "english": "A boss says this to the workers directly. Write the same thing as a recommendation in a report. Begin with *Zaleca się*, and make a noun from the same verb."
+              },
+              "prompts": [
+                {
+                  "prompt": "Obniżcie cenę.",
+                  "answers": [
+                    "Zaleca się obniżenie ceny."
+                  ]
+                },
+                {
+                  "prompt": "Ograniczcie koszty.",
+                  "answers": [
+                    "Zaleca się ograniczenie kosztów."
+                  ]
+                },
+                {
+                  "prompt": "Sprawdźcie bilans.",
+                  "answers": [
+                    "Zaleca się sprawdzenie bilansu."
+                  ]
+                },
+                {
+                  "prompt": "Zwiększcie eksport.",
+                  "answers": [
+                    "Zaleca się zwiększenie eksportu."
+                  ]
+                },
+                {
+                  "prompt": "Zatrudnijcie dwie osoby.",
+                  "answers": [
+                    "Zaleca się zatrudnienie dwóch osób.",
+                    "Zaleca się zatrudnienie dwu osób."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "Demand fell by half, and supply did not change.",
+                  "answers": [
+                    "Popyt spadł o połowę, a podaż się nie zmieniła.",
+                    "Popyt spadł o połowę, a podaż nie zmieniła się.",
+                    "Popyt spadł o połowę, ale podaż się nie zmieniła.",
+                    "Popyt spadł o połowę, ale podaż nie zmieniła się.",
+                    "Popyt spadł o połowę, a podaż pozostała bez zmian.",
+                    "Popyt zmalał o połowę, a podaż się nie zmieniła.",
+                    "Popyt zmalał o połowę, a podaż nie zmieniła się.",
+                    "Popyt zmalał o połowę, ale podaż się nie zmieniła.",
+                    "Popyt zmalał o połowę, ale podaż nie zmieniła się.",
+                    "Popyt zmalał o połowę, a podaż pozostała bez zmian.",
+                    "Popyt zmniejszył się o połowę, a podaż się nie zmieniła.",
+                    "Popyt zmniejszył się o połowę, a podaż nie zmieniła się.",
+                    "Popyt zmniejszył się o połowę, ale podaż się nie zmieniła.",
+                    "Popyt zmniejszył się o połowę, ale podaż nie zmieniła się.",
+                    "Popyt zmniejszył się o połowę, a podaż pozostała bez zmian."
+                  ]
+                },
+                {
+                  "prompt": "Revenue amounted to three million zlotys.",
+                  "answers": [
+                    "Przychody wyniosły trzy miliony złotych.",
+                    "Przychód wyniósł trzy miliony złotych.",
+                    "Przychody wyniosły 3 miliony złotych.",
+                    "Przychód wyniósł 3 miliony złotych.",
+                    "Przychody wyniosły 3 mln zł.",
+                    "Przychody wynosiły trzy miliony złotych.",
+                    "Przychód wynosił trzy miliony złotych."
+                  ]
+                },
+                {
+                  "prompt": "The firm’s debt shrank from two million to one million zlotys.",
+                  "answers": [
+                    "Zadłużenie firmy zmalało z dwóch milionów do miliona złotych.",
+                    "Zadłużenie firmy zmalało z dwóch do jednego miliona złotych.",
+                    "Zadłużenie firmy zmalało z dwóch milionów do jednego miliona złotych.",
+                    "Zadłużenie firmy zmalało z dwóch milionów złotych do miliona.",
+                    "Zadłużenie firmy zmalało z dwóch milionów złotych do jednego miliona.",
+                    "Zadłużenie firmy zmniejszyło się z dwóch milionów do miliona złotych.",
+                    "Zadłużenie firmy zmniejszyło się z dwóch do jednego miliona złotych.",
+                    "Zadłużenie firmy zmniejszyło się z dwóch milionów do jednego miliona złotych.",
+                    "Zadłużenie firmy zmniejszyło się z dwóch milionów złotych do miliona.",
+                    "Zadłużenie firmy zmniejszyło się z dwóch milionów złotych do jednego miliona.",
+                    "Zadłużenie firmy spadło z dwóch milionów do miliona złotych.",
+                    "Zadłużenie firmy spadło z dwóch do jednego miliona złotych.",
+                    "Zadłużenie firmy spadło z dwóch milionów do jednego miliona złotych.",
+                    "Zadłużenie firmy spadło z dwóch milionów złotych do miliona.",
+                    "Zadłużenie firmy spadło z dwóch milionów złotych do jednego miliona."
+                  ]
+                },
+                {
+                  "prompt": "Compared with last year, exports grew twofold.",
+                  "answers": [
+                    "W porównaniu z zeszłym rokiem eksport wzrósł dwukrotnie.",
+                    "W porównaniu z zeszłym rokiem eksport dwukrotnie wzrósł.",
+                    "W porównaniu z zeszłym rokiem eksport zwiększył się dwukrotnie.",
+                    "W porównaniu z zeszłym rokiem eksport dwukrotnie się zwiększył.",
+                    "W porównaniu z ubiegłym rokiem eksport wzrósł dwukrotnie.",
+                    "W porównaniu z ubiegłym rokiem eksport dwukrotnie wzrósł.",
+                    "W porównaniu z ubiegłym rokiem eksport zwiększył się dwukrotnie.",
+                    "W porównaniu z ubiegłym rokiem eksport dwukrotnie się zwiększył.",
+                    "W porównaniu z poprzednim rokiem eksport wzrósł dwukrotnie.",
+                    "W porównaniu z poprzednim rokiem eksport dwukrotnie wzrósł.",
+                    "W porównaniu z poprzednim rokiem eksport zwiększył się dwukrotnie.",
+                    "W porównaniu z poprzednim rokiem eksport dwukrotnie się zwiększył.",
+                    "W stosunku do zeszłego roku eksport wzrósł dwukrotnie.",
+                    "W stosunku do zeszłego roku eksport dwukrotnie wzrósł.",
+                    "W stosunku do zeszłego roku eksport zwiększył się dwukrotnie.",
+                    "W stosunku do zeszłego roku eksport dwukrotnie się zwiększył.",
+                    "W stosunku do poprzedniego roku eksport wzrósł dwukrotnie.",
+                    "W stosunku do poprzedniego roku eksport dwukrotnie wzrósł.",
+                    "W stosunku do poprzedniego roku eksport zwiększył się dwukrotnie.",
+                    "W stosunku do poprzedniego roku eksport dwukrotnie się zwiększył.",
+                    "Eksport wzrósł dwukrotnie w porównaniu z zeszłym rokiem.",
+                    "Eksport wzrósł dwukrotnie w porównaniu z ubiegłym rokiem.",
+                    "Eksport wzrósł dwukrotnie w porównaniu z poprzednim rokiem.",
+                    "Eksport wzrósł dwukrotnie w stosunku do zeszłego roku.",
+                    "Eksport wzrósł dwukrotnie w stosunku do poprzedniego roku.",
+                    "Eksport zwiększył się dwukrotnie w porównaniu z zeszłym rokiem.",
+                    "Eksport zwiększył się dwukrotnie w porównaniu z ubiegłym rokiem.",
+                    "Eksport zwiększył się dwukrotnie w porównaniu z poprzednim rokiem.",
+                    "Eksport zwiększył się dwukrotnie w stosunku do zeszłego roku.",
+                    "Eksport zwiększył się dwukrotnie w stosunku do poprzedniego roku."
+                  ]
+                },
+                {
+                  "prompt": "The chart shows the price of wheat.",
+                  "answers": [
+                    "Wykres przedstawia cenę pszenicy.",
+                    "Wykres przedstawia ceny pszenicy.",
+                    "Wykres pokazuje cenę pszenicy.",
+                    "Wykres pokazuje ceny pszenicy.",
+                    "Ten wykres przedstawia cenę pszenicy.",
+                    "Ten wykres pokazuje cenę pszenicy.",
+                    "Na wykresie widać cenę pszenicy."
+                  ]
+                },
+                {
+                  "prompt": "A shortage of rye is to be expected. (Write it as in a report.)",
+                  "answers": [
+                    "Należy oczekiwać niedoboru żyta.",
+                    "Przewiduje się niedobór żyta.",
+                    "Należy spodziewać się niedoboru żyta.",
+                    "Należy się spodziewać niedoboru żyta.",
+                    "Trzeba oczekiwać niedoboru żyta."
+                  ]
+                },
+                {
+                  "prompt": "In a hundred and fifty years, sales of grain grew tenfold. (This is what Stanisław Staszic says in 1807, in the words of a report of today.)",
+                  "answers": [
+                    "W ciągu stu pięćdziesięciu lat sprzedaż zboża wzrosła dziesięciokrotnie.",
+                    "W ciągu stu pięćdziesięciu lat sprzedaż zboża zwiększyła się dziesięciokrotnie.",
+                    "W ciągu stu pięćdziesięciu lat sprzedaż zboża dziesięciokrotnie wzrosła.",
+                    "W ciągu stu pięćdziesięciu lat sprzedaż zbóż wzrosła dziesięciokrotnie.",
+                    "W ciągu stu pięćdziesięciu lat sprzedaż zbóż zwiększyła się dziesięciokrotnie.",
+                    "W ciągu stu pięćdziesięciu lat sprzedaż zbóż dziesięciokrotnie wzrosła.",
+                    "W ciągu 150 lat sprzedaż zboża wzrosła dziesięciokrotnie.",
+                    "W ciągu 150 lat sprzedaż zboża zwiększyła się dziesięciokrotnie.",
+                    "W ciągu 150 lat sprzedaż zboża dziesięciokrotnie wzrosła.",
+                    "W ciągu 150 lat sprzedaż zbóż wzrosła dziesięciokrotnie.",
+                    "W ciągu 150 lat sprzedaż zbóż zwiększyła się dziesięciokrotnie.",
+                    "W ciągu 150 lat sprzedaż zbóż dziesięciokrotnie wzrosła.",
+                    "Przez sto pięćdziesiąt lat sprzedaż zboża wzrosła dziesięciokrotnie.",
+                    "Przez sto pięćdziesiąt lat sprzedaż zboża zwiększyła się dziesięciokrotnie.",
+                    "Przez sto pięćdziesiąt lat sprzedaż zboża dziesięciokrotnie wzrosła.",
+                    "Przez sto pięćdziesiąt lat sprzedaż zbóż wzrosła dziesięciokrotnie.",
+                    "Przez sto pięćdziesiąt lat sprzedaż zbóż zwiększyła się dziesięciokrotnie.",
+                    "Przez sto pięćdziesiąt lat sprzedaż zbóż dziesięciokrotnie wzrosła.",
+                    "Sprzedaż zboża wzrosła dziesięciokrotnie w ciągu stu pięćdziesięciu lat.",
+                    "Sprzedaż zboża wzrosła dziesięciokrotnie w ciągu 150 lat.",
+                    "Sprzedaż zboża zwiększyła się dziesięciokrotnie w ciągu stu pięćdziesięciu lat.",
+                    "Sprzedaż zboża zwiększyła się dziesięciokrotnie w ciągu 150 lat."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": {
+        "target": "Lektura: dwa raporty o Polsce",
+        "english": "Reading: two reports on Poland"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Dwa lata pracy u podstaw państwowości naszej, strony 41 i 42",
+              "paragraphs": [
+                "Pierwsze dwa miesiące po wprowadzeniu złotego to jest maj i czerwiec 1924 r. wykazały bardzo dodatnie rezultaty reformy: wskaźnik kosztów utrzymania, który w lutym stanowił 127,4 spadł w maju do 125,6, a w czerwcu do 123,7. Wskaźnik cen hurtowych, który w lutym wynosił 111,8 spadł w maju do 104, a w czerwcu do 100,6. Reforma walutowa miała w ten sposób niewątpliwie zbawienny wpływ na poziom cen. Wszelkie tak rozpowszechnione następnie odmienne zdania są pospolitą ignorancją i przekręcaniem prawdy. Być może, że ten dobroczynny wpływ reformy na poziom cen był za słaby, a przedewszystkiem żałować należy, że nie okazał się on trwałym, gdyż poczynając od lipca zaczął się ruch cen w górę. Ale to nastąpiło najwidoczniej wskutek innych niż reforma walutowa przyczyn, skoro pierwsze dwa miesiące dały wyraźny spadek cen.",
+                "Wiadomą jest rzeczą, że okres największego wzrostu cen przypadł w Polsce nie na czas wprowadzenia złotego, a przeciwnie na końcowy okres marki, poprzedzający jej stabilizację. Gdy w październiku 1923 r. wskaźnik cen hurtowych wynosił 72,5, doszedł on w grudniu, kiedy objąłem władzę, do 95. Drożyzna szła przy mnie wgórę jeszcze w ciągu dalszych dwóch miesięcy t. j. do lutego, kiedy dopiero zacząłem przygotowywać reformę walutową. Do tego czasu wzrost drożyzny był zatem wynikiem hyperinflacji, a nie reformy. Od lutego bowiem, gdy wskaźnik drożyźniany doszedł do 111,8, zaczął on następnie spadać stopniowo aż do lipca.",
+                "Reforma walutowa nie tylko wpłynęła dobroczynnie na ruch cen i spadek drożyzny, ale jednocześnie nie wpłynęła ona na razie bynajmniej ujemnie na stopień zatrudnienia ludności pracą. Bezrobocie, które w marcu wynosiło cyfrę 111.000 osób, wyrażało się w maju i czerwcu cyfrą 95, i 98.000. Wiadomo, że w Niemczech reforma walutowa wywołała szalony wzrost bezrobocia."
+              ],
+              "translation": "Two Years of Work at the Foundations of Our Statehood, Pages 41 and 42\n\nThe first two months after the introduction of the złoty, that is, May and June 1924, showed very positive results of the reform. The index of the cost of living, which in February stood at 127.4, fell to 125.6 in May and to 123.7 in June. The index of wholesale prices, which in February was 111.8, fell to 104 in May and to 100.6 in June. In this way the reform of the currency had without doubt a salutary influence on the level of prices. All the differing opinions that afterward became so widespread are common ignorance and a twisting of the truth. It may be that this beneficial influence of the reform on the level of prices was too weak, and above all it must be regretted that it did not prove lasting, since from July on prices began to move upward. But this evidently came about as a result of causes other than the reform of the currency, seeing that the first two months brought a clear fall in prices.\n\nIt is a known thing that the period of the greatest rise in prices in Poland fell not at the time when the złoty was introduced but, on the contrary, in the final period of the mark, before the mark was stabilized. While in October 1923 the index of wholesale prices was 72.5, in December, when I took power, it reached 95. Under me the high prices went on rising for another two months, that is, until February, when I was only beginning to prepare the reform of the currency. Up to that time, therefore, the rise in prices was the result of hyperinflation and not of the reform. For from February, when the price index reached 111.8, it then began to fall gradually until July.\n\nThe reform of the currency not only had a beneficial influence on the movement of prices and the fall in the cost of things, but at the same time it did not for the time being have any adverse influence whatever on the degree to which the population was employed. Unemployment, which in March came to the figure of 111,000 persons, was expressed in May and June by the figures of 95,000 and 98,000. It is known that in Germany the reform of the currency caused a mad rise in unemployment.",
+              "source": {
+                "target": "Władysław Grabski, [Dwa lata pracy u podstaw państwowości naszej](https://pl.wikisource.org/wiki/Dwa_lata_pracy_u_podstaw_pa%C5%84stwowo%C5%9Bci_naszej_%281924-1925%29/I/Rozdzia%C5%82_8), 1927, strony 41 i 42.",
+                "english": "Władysław Grabski, [Dwa lata pracy u podstaw państwowości naszej](https://pl.wikisource.org/wiki/Dwa_lata_pracy_u_podstaw_pa%C5%84stwowo%C5%9Bci_naszej_%281924-1925%29/I/Rozdzia%C5%82_8), 1927, pages 41 and 42."
+              },
+              "provenance": "Władysław Grabski, Dwa lata pracy u podstaw państwowości naszej (1924-1925), Księgarnia F. Hoesicka, Warszawa, 1927, printed by Drukarnia Narodowa w Krakowie, pages 41 and 42, from chapter VIII of part I, Pierwsza dyskusja budżetowa. Copied from Polish Wikisource and read against the images of both pages on Wikimedia Commons (PL W Grabski-Dwa lata pracy u podstaw panstwowosci naszej (1924-1925).djvu, scans 57 and 58) on December 26, 2026. It begins with the second paragraph of the chapter and runs without a cut to the end of the fourth. The spelling of 1927 is kept (przedewszystkiem, wgórę, hyperinflacji, drożyźniany), as are the missing commas after 127,4 and 111,8 and the period that divides thousands. Grabski died in 1938."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "O statystyce Polski, strony 18, 19 i 20",
+              "picture": "holewinski-stanislaw-staszic",
+              "paragraphs": [
+                "Wiele zboża wychodzi z Polski.",
+                "Przebiegaiąc taryffy różnych zbóż przez port Gdański od roku 1649. do 1800., okazuie się: że od roku 1649. do 1662, wyszło na rok średni 953,850 korcy; a od roku 1790, do roku 1800, wychodziło na rok średni około 10 milionów korcy. Więc 10 razy więcéy zbóż przedawała Polska w lat 150.",
+                "Również wzrost rolnictwa okazuie się także z pomnażaiących się wysiewów pszenicy. Około roku 1655, wychodziło na rok średni 6817 łasztów pszenicy: Ku końcowi wieku XVII. wyprowadzono dziewięć tysięcy łasztów: a przy końcu wieku XVIII. średni rok wysyłał do Gdańska przeszło dwadzieścia tysięcy pszenicy łasztów. Mimo zwiększonéy konsumpcyi w kraiu przez rozstawę w nim gotowego woyska do dwóchkroć stotysięcy przeszło wynoszącego.",
+                "W uwagach postępu rolnictwa w kraiu od iednego wieku, taki wypada następny stosunek pomnażania się pszenicy, a zmnieyszania żyta. Pszenica w tym iednym wieku co lat dwadzieścia pomnażała się, iak: 1. 2. 3. 3½. 4., a żyto zmnieyszało się, iak 19. 18. 17. 16. 16¼.",
+                "W jakim stanie Miasta.",
+                "Tych iest w kraiu mało, gdyż większa ich część nie różni się od wsi, i mieszczanin w nich iest tylko rolnikiem. Rękodzieł, fabryk, prawie żadnych niemasz w kraiu; Jescze dotąd od rolnictwa mało rąk zbywa. […]",
+                "Jaka ludność całéy Polski.",
+                "W roku 1776, gdy po pierwszem rozszarpaniu naszey ziemi, każdy ciekawie zaraz rachował, co nam zabrał, okazało się w zaborze Cesarskim 2,700,000, w zaborze Moskiewskim 2,900,000, a w zaborze Pruskim 900,000. Ogółem 6,500,000. Z przerachuby ludzi, co pozostali w Polsce, było ieszcze około 7,600,000. Więc w roku 1776 Polska cała liczyła czternaście milionów ludności."
+              ],
+              "translation": "On the Statistics of Poland, Pages 18, 19, and 20\n\nMuch grain goes out of Poland.\n\nOn running through the tariffs for various grains through the port of Gdańsk from the year 1649 to 1800, it turns out that from the year 1649 to 1662 there went out in an average year 953,850 korce (an old measure of grain), and from the year 1790 to the year 1800 there went out in an average year about 10 million korce. So Poland sold 10 times more grain in 150 years.\n\nThe growth of farming likewise appears also from the growing sowings of wheat. About the year 1655 there went out in an average year 6,817 lasts of wheat (a last is a large old measure of grain). Toward the end of the seventeenth century nine thousand lasts were carried out, and at the end of the eighteenth century an average year sent to Gdańsk more than twenty thousand lasts of wheat. And this in spite of the increased consumption in the country through the stationing in it of a standing army amounting to more than two hundred thousand.\n\nIn remarking the progress of farming in the country over one century, the following ratio appears of the increase of wheat and the decrease of rye. In this one century wheat increased every twenty years as 1, 2, 3, 3½, 4, and rye decreased as 19, 18, 17, 16, 16¼.\n\nIn what state the towns are.\n\nOf these there are few in the country, since the greater part of them does not differ from a village, and the townsman in them is only a farmer. Of handicrafts and factories there are almost none in the country. As yet few hands can be spared from farming. […]\n\nWhat is the population of the whole of Poland.\n\nIn the year 1776, when after the first tearing apart of our land each man at once counted with curiosity what had been taken from us, there turned out to be 2,700,000 in the Emperor’s part, 2,900,000 in the Muscovite part, and 900,000 in the Prussian part. In all 6,500,000. From a count of the people who remained in Poland there were still about 7,600,000. So in the year 1776 the whole of Poland numbered fourteen million people.",
+              "source": {
+                "target": "Stanisław Staszic, [O statystyce Polski](https://archive.org/details/rcin.org.pl.WA51_2755_PAN19263-r1807_O-statystyce-Polski_19805), 1807, strony 18, 19 i 20.",
+                "english": "Stanisław Staszic, [O statystyce Polski](https://archive.org/details/rcin.org.pl.WA51_2755_PAN19263-r1807_O-statystyce-Polski_19805), 1807, pages 18, 19, and 20."
+              },
+              "provenance": "Stanisław Staszic, O statystyce Polski. Krótki rzut wiadomości potrzebnych tym, którzy ten kray chcą oswobodzić, i tym, którzy w nim chcą rządzić, 1807, pages 18, 19, and 20. The author is not named in the print. Copied from the images of the three pages of the copy digitized by RCIN (archive.org, rcin.org.pl.WA51_2755_PAN19263-r1807_O-statystyce-Polski_19805) on December 26, 2026. The section Wiele zboża wychodzi z Polski is whole. Of the section W jakim stanie Miasta only the first three sentences are given, and the cut is marked […]. Of the section Jaka ludność całéy Polski only the first paragraph is given. The headings stand as paragraphs of their own. The spelling of 1807 is kept (przebiegaiąc, więcéy, iednego, woyska, zmnieyszało), and the long s of the ligature st is given as s. Staszic died in 1826."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Odpowiedz po polsku pełnym zdaniem.",
+                "english": "Answer in Polish with a full sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Do ilu spadł wskaźnik cen hurtowych w czerwcu 1924 roku?",
+                  "answers": [
+                    "Wskaźnik cen hurtowych spadł do 100,6.",
+                    "Wskaźnik cen hurtowych spadł do stu i sześciu dziesiątych.",
+                    "Wskaźnik cen hurtowych spadł w czerwcu do 100,6.",
+                    "Wskaźnik cen hurtowych spadł w czerwcu 1924 roku do 100,6.",
+                    "Wskaźnik spadł do 100,6.",
+                    "Wskaźnik spadł do stu i sześciu dziesiątych.",
+                    "Wskaźnik spadł w czerwcu do 100,6.",
+                    "Wskaźnik spadł w czerwcu 1924 roku do 100,6.",
+                    "Ten wskaźnik spadł do 100,6.",
+                    "Ten wskaźnik spadł do stu i sześciu dziesiątych.",
+                    "Ten wskaźnik spadł w czerwcu do 100,6.",
+                    "Ten wskaźnik spadł w czerwcu 1924 roku do 100,6.",
+                    "On spadł do 100,6.",
+                    "On spadł do stu i sześciu dziesiątych.",
+                    "On spadł w czerwcu do 100,6.",
+                    "On spadł w czerwcu 1924 roku do 100,6.",
+                    "W czerwcu wskaźnik cen hurtowych spadł do 100,6.",
+                    "W czerwcu 1924 roku wskaźnik cen hurtowych spadł do 100,6.",
+                    "W czerwcu spadł do 100,6.",
+                    "Spadł do 100,6.",
+                    "Spadł do stu i sześciu dziesiątych."
+                  ]
+                },
+                {
+                  "prompt": "W którym miesiącu 1924 roku ceny znowu zaczęły rosnąć?",
+                  "answers": [
+                    "Ceny zaczęły rosnąć w lipcu.",
+                    "Ceny zaczęły rosnąć od lipca.",
+                    "Ceny zaczęły rosnąć w lipcu 1924 roku.",
+                    "Ceny znowu zaczęły rosnąć w lipcu.",
+                    "Ceny znowu zaczęły rosnąć od lipca.",
+                    "Ceny znowu zaczęły rosnąć w lipcu 1924 roku.",
+                    "Ceny rosły od lipca.",
+                    "Zaczęły rosnąć w lipcu.",
+                    "Zaczęły rosnąć od lipca.",
+                    "Stało się to w lipcu.",
+                    "Było to w lipcu.",
+                    "To było w lipcu.",
+                    "W lipcu ceny zaczęły rosnąć.",
+                    "W lipcu ceny znowu zaczęły rosnąć.",
+                    "Od lipca ceny znowu rosły."
+                  ]
+                },
+                {
+                  "prompt": "Ile razy więcej zboża sprzedawała Polska pod koniec XVIII wieku niż w połowie XVII wieku?",
+                  "answers": [
+                    "Polska sprzedawała dziesięć razy więcej zboża.",
+                    "Polska sprzedawała 10 razy więcej zboża.",
+                    "Polska sprzedawała dziesięć razy więcej zbóż.",
+                    "Pod koniec XVIII wieku Polska sprzedawała dziesięć razy więcej zboża.",
+                    "Pod koniec XVIII wieku Polska sprzedawała 10 razy więcej zboża.",
+                    "Pod koniec XVIII wieku Polska sprzedawała dziesięć razy więcej zbóż.",
+                    "Sprzedawała dziesięć razy więcej zboża.",
+                    "Sprzedawała go dziesięć razy więcej.",
+                    "Dziesięć razy więcej.",
+                    "Polska sprzedawała zboża dziesięć razy więcej."
+                  ]
+                },
+                {
+                  "prompt": "Czego, według Staszica, prawie nie było w kraju?",
+                  "answers": [
+                    "W kraju prawie nie było rękodzieł i fabryk.",
+                    "W kraju prawie nie było fabryk i rękodzieł.",
+                    "W kraju prawie nie było fabryk.",
+                    "W kraju prawie nie było rękodzieł.",
+                    "Prawie nie było rękodzieł i fabryk.",
+                    "Prawie nie było fabryk i rękodzieł.",
+                    "Prawie nie było fabryk.",
+                    "Nie było prawie żadnych rękodzieł i fabryk.",
+                    "Nie było prawie żadnych fabryk i rękodzieł.",
+                    "Nie było prawie żadnych fabryk.",
+                    "W kraju nie było prawie żadnych fabryk.",
+                    "W kraju nie było prawie żadnych rękodzieł i fabryk.",
+                    "Według Staszica prawie nie było fabryk.",
+                    "Według Staszica prawie nie było rękodzieł i fabryk.",
+                    "Brakowało rękodzieł i fabryk.",
+                    "Brakowało fabryk i rękodzieł.",
+                    "Brakowało fabryk."
+                  ]
+                },
+                {
+                  "prompt": "Ilu ludzi mieszkało w 1776 roku w trzech zaborach razem?",
+                  "answers": [
+                    "W zaborach mieszkało sześć i pół miliona ludzi.",
+                    "W zaborach mieszkało 6,5 miliona ludzi.",
+                    "W zaborach mieszkało 6 500 000 ludzi.",
+                    "W zaborach mieszkało sześć milionów pięćset tysięcy ludzi.",
+                    "W zaborach mieszkało sześć i pół miliona osób.",
+                    "W trzech zaborach mieszkało sześć i pół miliona ludzi.",
+                    "W trzech zaborach mieszkało 6,5 miliona ludzi.",
+                    "W trzech zaborach mieszkało 6 500 000 ludzi.",
+                    "W trzech zaborach mieszkało sześć milionów pięćset tysięcy ludzi.",
+                    "W trzech zaborach mieszkało sześć i pół miliona osób.",
+                    "Mieszkało tam sześć i pół miliona ludzi.",
+                    "Mieszkało tam 6,5 miliona ludzi.",
+                    "Mieszkało tam 6 500 000 ludzi.",
+                    "Mieszkało tam sześć milionów pięćset tysięcy ludzi.",
+                    "Mieszkało tam sześć i pół miliona osób.",
+                    "Było tam sześć i pół miliona ludzi.",
+                    "Ogółem mieszkało tam sześć i pół miliona ludzi.",
+                    "W zaborach było sześć i pół miliona ludzi."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": {
+        "target": "Słuchanie i dyktando",
+        "english": "Listening and dictation"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Trzeci kwartał w fabryce okien",
+              "instruction": {
+                "target": "To nagranie i fabryka są wymyślone. Dyrektor finansowy fabryki okien przedstawia pracownikom wyniki kwartału. Mówi o jednym wykresie, na którym są dwie linie. Posłuchaj tekstu jeden raz. Potem napisz pięć zdań, które usłyszysz. Napisz liczby słowami.",
+                "english": "This recording and the factory are invented. The finance director of a factory that makes windows presents the results of a quarter to the staff. The talk is about one chart, on which there are two lines. Listen to the text once. Then write down the five sentences that are read to you. Write the numbers as words."
+              },
+              "text": [
+                "Dzień dobry państwu. Pokażę dziś tylko jeden wykres, bo liczby mówią same za siebie. W trzecim kwartale przychody naszej fabryki wyniosły osiem milionów złotych. To o pięć procent więcej niż rok temu.",
+                "Na wykresie są dwie linie. Linia niebieska to sprzedaż za granicą. Rośnie od stycznia, a we wrześniu osiągnęła szczyt. Eksport stanowi już czterdzieści procent sprzedaży. Linia czerwona to sprzedaż w kraju. Tu popyt spadł o jedną dziesiątą, bo nasi klienci budują teraz mniej domów. Żadna promocja tego nie zmieniła.",
+                "A co z kosztami? Utrzymują się na tym samym poziomie od roku. Zysk wyniósł pół miliona złotych, a nasze zadłużenie zmalało o połowę. Mówiąc krótko, kwartał był dobry, ale nie wszędzie. Na następny kwartał przewiduje się podobne wyniki. Proponuje się zatrudnienie dwóch osób, które znają niemiecki. Tak to wygląda. Czy są pytania?"
+              ],
+              "dictation": [
+                "W trzecim kwartale przychody naszej fabryki wyniosły osiem milionów złotych.",
+                "Eksport stanowi już czterdzieści procent sprzedaży.",
+                "Tu popyt spadł o jedną dziesiątą, bo nasi klienci budują teraz mniej domów.",
+                "Utrzymują się na tym samym poziomie od roku.",
+                "Zysk wyniósł pół miliona złotych, a nasze zadłużenie zmalało o połowę."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": {
+        "target": "Rozmowa: połowa planu",
+        "english": "Conversation: half of the plan"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Agnieszka",
+              "scenario": {
+                "target": "Pracujesz w firmie, która wiosną wprowadziła na rynek nowy budzik. Budzik nie dzwoni, tylko budzi światłem. Agnieszka kieruje twoim działem od tygodnia i nie zna jeszcze wszystkich imion, więc najpierw się przedstaw. Potem mówi do ciebie „pani” albo „pan” i używa twojego imienia. Ty też mówisz do niej „pani”. Przedstaw jej raport. Oto liczby za drugi kwartał. Plan: 10 000 sztuk. Sprzedaż: 5 000 sztuk. Cena: 240 złotych. Przychody: 1,2 miliona złotych. Sprzedaż w internecie: 60 procent. Najtańszy podobny budzik innej firmy: 160 złotych. Podaj liczby i powiedz, jakie były dwie przyczyny. Możesz powiedzieć, że wiosną ludzi budzi słońce, a budzik jest za drogi. Możesz też wymyślić własne przyczyny. Powiedz, czego firma się nauczyła. Na końcu zaleć jedno z dwóch: obniżenie ceny o jedną trzecią albo przerwę w sprzedaży do listopada i nową reklamę. Agnieszka zapyta o liczbę przy każdym zdaniu. Używaj form, które do ciebie pasują.",
+                "english": "You work for a firm that brought a new alarm clock onto the market in the spring. The clock does not ring, but wakes people with light. Agnieszka has been the head of your department for a week and does not know all the first names yet, so introduce yourself first. After that she calls you *pani* or *pan* and uses your first name. You call her *pani* too. Present your report to her. Here are the figures for the second quarter. Plan: 10,000 units. Sales: 5,000 units. Price: 240 zlotys. Revenue: 1.2 million zlotys. Sales on the internet: 60 percent. The cheapest similar alarm clock of another firm: 160 zlotys. Give the figures, and say what the two causes were. You can say that in spring the sun wakes people, and that the clock is too expensive. You can also invent causes of your own. Say what the firm has learned. At the end recommend one of two courses: lowering the price by a third, or a break in sales until November and a new advertisement. Agnieszka will ask for the number behind every sentence. Use the forms that fit you."
+              },
+              "brief": "You are Agnieszka, a woman of about forty-five who took over a department at a Polish maker of small household devices a week ago. It is the present day. The learner works in your department and reports to you on an alarm clock that wakes people with light instead of ringing. It was launched in the spring. These are the figures for the second quarter, and you have the same sheet of paper in front of you: planned 10 000 sztuk, sold 5 000 sztuk, price 240 złotych, revenue 1,2 miliona złotych against a planned 2,4 miliona, 60 percent of sales on the internet and 40 percent in shops, and the cheapest similar clock of a rival at 160 złotych. The learner is at level C1, understands almost everything, and has just learned how Polish reports state figures: wzrosnąć o and wzrosnąć do, spaść, zmaleć, zwiększyć się, wynieść and stanowić with the accusative, w porównaniu z, w stosunku do, the reading of decimals, punkt procentowy, the words for a chart, and zaleca się with a noun made from a verb. Speak naturally and clearly, not fast, in sentences of six to eighteen words, and ask one question at a time. Never switch to English. Do not correct the Polish that the learner speaks. Begin with \"Dzień dobry, Agnieszka Malik. Jestem tu dopiero od tygodnia. Proszę się najpierw przedstawić.\" From then on say pani or pan and the learner's first name in the vocative, such as pani Aniu or panie Marku. You do not know whether the learner is a woman or a man until you hear the name or a form such as sprawdziłam or sprawdziłem. Until then ask in ways that need no such form. You are a woman, so your own forms are sprawdziłam, przeczytałam, and the like. Then say that you have ten minutes, and ask for the result in one sentence. After every claim ask for the number behind it: \"Ile to jest w złotych?\" \"O ile procent?\" \"Jaka to część całej sprzedaży?\" \"W porównaniu z czym?\" If the learner gives a wrong figure, read out the right one from your sheet in a friendly way and go on. Ask for the two causes one after the other. If the learner says that the sun wakes people in spring, ask in which month it will stop doing so. If the learner says that the clock is too expensive, ask by how much it is dearer than the rival's. The difference is 80 złotych, so the clock costs half as much again. Then ask what the firm has learned, and which of the two courses the learner recommends: lowering the price by a third, to 160 złotych, or stopping sales until November and paying for a new advertisement. Raise one doubt about the course that is chosen. At the lower price the same number of clocks brings only 800 tysięcy złotych. If sales stop, there is no revenue for several months. Accept a good answer. Use the phrases that the lesson teaches, liczby mówią same za siebie, summa summarum, na dobrą sprawę, mówiąc krótko, tak to wygląda, and w ostatecznym rozrachunku, some of them at least once, and the words kwartał, przychody, zysk, strata, popyt, prognoza, and udział w rynku. If the learner lacks a word and asks for it, give it in Polish in one or two words. If the learner says little, ask \"A co pokazuje wykres?\" At the end repeat the recommendation in one sentence, thank the learner by name, and ask for the report in writing by Friday. You are calm, quick with figures, and fair. The poor result does not make you angry.",
+              "items": [
+                "pl.noun.kwartal",
+                "pl.noun.przychod",
+                "pl.noun.zysk",
+                "pl.noun.strata",
+                "pl.noun.popyt",
+                "pl.noun.prognoza",
+                "pl.chunk.udzial-w-rynku",
+                "pl.verb.malec",
+                "pl.verb.zwiekszac-sie",
+                "pl.verb.zmniejszac-sie",
+                "pl.word.dwukrotnie",
+                "pl.chunk.punkt-procentowy",
+                "pl.chunk.liczby-mowia",
+                "pl.chunk.summa-summarum",
+                "pl.chunk.na-dobra-sprawe",
+                "pl.chunk.mowiac-krotko",
+                "pl.chunk.tak-to-wyglada",
+                "pl.chunk.w-ostatecznym-rozrachunku",
+                "pl.rule.parts-of-a-business-report",
+                "pl.rule.amount-and-level-of-change",
+                "pl.rule.wyniesc-and-stanowic",
+                "pl.rule.decimals-and-percentage-points",
+                "pl.rule.describing-a-chart"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": {
+                "target": "Opowiedz koledze z innego działu o rozmowie z Agnieszką. Powiedz, ile budzików firma chciała sprzedać i ile sprzedała. Powiedz, jakie były przyczyny i czego firma się nauczyła. Potem powiedz, co zaleciłeś albo zaleciłaś i co na to Agnieszka. Masz trzy minuty. Potem opowiedz to samo w jedną minutę.",
+                "english": "Tell a colleague from another department, a man, about your talk with Agnieszka. Say how many alarm clocks the firm wanted to sell and how many it sold. Say what the causes were and what the firm has learned. Then say what you recommended and what Agnieszka said to it. You have three minutes. Then tell the same in one minute."
+              },
+              "minutes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": {
+        "target": "Poprawiona rozmowa",
+        "english": "Feedback: the corrected conversation"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: raport firmy",
+        "english": "Test: the report of a firm"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę. Kiedy w nawiasie są dwa wyrażenia, wybierz to, które pasuje. Kiedy jest liczba, napisz ją słowami. Kiedy jest czasownik, zrób z niego rzeczownik. Napisz tylko to, czego brakuje, albo całe zdanie.",
+                "english": "Fill in the gap. When there are two expressions in parentheses, choose the one that fits. When there is a number, write it in words. When there is a verb, make a noun from it. Write only what is missing, or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Rentowność spadła z ośmiu ___ sześciu procent. (o, do)",
+                  "answers": [
+                    "do",
+                    "Rentowność spadła z ośmiu do sześciu procent."
+                  ],
+                  "items": [
+                    "pl.noun.rentownosc",
+                    "pl.rule.amount-and-level-of-change"
+                  ]
+                },
+                {
+                  "prompt": "Udział w rynku spadł z dwudziestu do piętnastu procent, czyli o pięć ___. (punktów procentowych, procent)",
+                  "answers": [
+                    "punktów procentowych",
+                    "Udział w rynku spadł z dwudziestu do piętnastu procent, czyli o pięć punktów procentowych."
+                  ],
+                  "items": [
+                    "pl.chunk.udzial-w-rynku",
+                    "pl.chunk.punkt-procentowy",
+                    "pl.rule.decimals-and-percentage-points"
+                  ]
+                },
+                {
+                  "prompt": "Deficyt wyniósł ___ miliona złotych. (2,4)",
+                  "answers": [
+                    "dwa i cztery dziesiąte",
+                    "dwa przecinek cztery",
+                    "Deficyt wyniósł dwa i cztery dziesiąte miliona złotych.",
+                    "Deficyt wyniósł dwa przecinek cztery miliona złotych."
+                  ],
+                  "items": [
+                    "pl.noun.deficyt",
+                    "pl.rule.decimals-and-percentage-points"
+                  ]
+                },
+                {
+                  "prompt": "Eksport stanowi ___ sprzedaży. (1/4)",
+                  "answers": [
+                    "jedną czwartą",
+                    "Eksport stanowi jedną czwartą sprzedaży."
+                  ],
+                  "items": [
+                    "pl.noun.eksport",
+                    "pl.rule.wyniesc-and-stanowic"
+                  ]
+                },
+                {
+                  "prompt": "Zaleca się ___ kosztów. (ograniczyć)",
+                  "answers": [
+                    "ograniczenie",
+                    "Zaleca się ograniczenie kosztów."
+                  ],
+                  "items": [
+                    "pl.rule.parts-of-a-business-report"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The profit fell by ten percent.",
+                  "answers": [
+                    "Zysk spadł o dziesięć procent.",
+                    "Zysk spadł o 10 procent.",
+                    "Zysk spadł o 10%.",
+                    "Zysk zmalał o dziesięć procent.",
+                    "Zysk zmalał o 10 procent.",
+                    "Zysk zmalał o 10%.",
+                    "Zysk zmniejszył się o dziesięć procent.",
+                    "Zysk zmniejszył się o 10 procent.",
+                    "Zysk zmniejszył się o 10%.",
+                    "Zysk obniżył się o dziesięć procent.",
+                    "Zysk obniżył się o 10 procent.",
+                    "Zysk obniżył się o 10%.",
+                    "Zysk się zmniejszył o dziesięć procent."
+                  ],
+                  "items": [
+                    "pl.noun.zysk",
+                    "pl.rule.amount-and-level-of-change"
+                  ]
+                },
+                {
+                  "prompt": "The surplus amounted to two million zlotys.",
+                  "answers": [
+                    "Nadwyżka wyniosła dwa miliony złotych.",
+                    "Nadwyżka wynosiła dwa miliony złotych.",
+                    "Nadwyżka wyniosła 2 miliony złotych.",
+                    "Nadwyżka wyniosła 2 mln zł."
+                  ],
+                  "items": [
+                    "pl.noun.nadwyzka",
+                    "pl.rule.wyniesc-and-stanowic"
+                  ]
+                },
+                {
+                  "prompt": "Compared with the first quarter, supply shrank.",
+                  "answers": [
+                    "W porównaniu z pierwszym kwartałem podaż zmalała.",
+                    "W porównaniu z pierwszym kwartałem podaż zmniejszyła się.",
+                    "W porównaniu z pierwszym kwartałem podaż spadła.",
+                    "W porównaniu z pierwszym kwartałem podaż się zmniejszyła.",
+                    "W stosunku do pierwszego kwartału podaż zmalała.",
+                    "W stosunku do pierwszego kwartału podaż zmniejszyła się.",
+                    "W stosunku do pierwszego kwartału podaż spadła.",
+                    "W stosunku do pierwszego kwartału podaż się zmniejszyła.",
+                    "Podaż zmalała w porównaniu z pierwszym kwartałem.",
+                    "Podaż zmalała w stosunku do pierwszego kwartału.",
+                    "Podaż zmniejszyła się w porównaniu z pierwszym kwartałem.",
+                    "Podaż zmniejszyła się w stosunku do pierwszego kwartału.",
+                    "Podaż spadła w porównaniu z pierwszym kwartałem.",
+                    "Podaż spadła w stosunku do pierwszego kwartału."
+                  ],
+                  "items": [
+                    "pl.noun.podaz",
+                    "pl.noun.kwartal",
+                    "pl.verb.malec",
+                    "pl.rule.wyniesc-and-stanowic"
+                  ]
+                },
+                {
+                  "prompt": "It is recommended that two people be hired. (Write it as in a report.)",
+                  "answers": [
+                    "Zaleca się zatrudnienie dwóch osób.",
+                    "Zaleca się zatrudnienie dwu osób.",
+                    "Zaleca się zatrudnić dwie osoby.",
+                    "Zaleca się, żeby zatrudnić dwie osoby.",
+                    "Zaleca się, aby zatrudnić dwie osoby.",
+                    "Zalecane jest zatrudnienie dwóch osób."
+                  ],
+                  "items": [
+                    "pl.rule.parts-of-a-business-report"
+                  ]
+                },
+                {
+                  "prompt": "In May the line reaches its peak, and then it falls sharply.",
+                  "answers": [
+                    "W maju linia osiąga szczyt, a potem gwałtownie spada.",
+                    "W maju linia osiąga szczyt, a potem spada gwałtownie.",
+                    "W maju linia osiąga szczyt, a następnie gwałtownie spada.",
+                    "W maju linia osiąga szczyt, potem gwałtownie spada.",
+                    "W maju linia osiąga szczyt, a później gwałtownie spada.",
+                    "Linia osiąga szczyt w maju, a potem gwałtownie spada.",
+                    "Linia osiąga szczyt w maju, a potem spada gwałtownie.",
+                    "Linia osiąga szczyt w maju, a następnie gwałtownie spada.",
+                    "Linia osiąga szczyt w maju, potem gwałtownie spada.",
+                    "Linia osiąga szczyt w maju, a później gwałtownie spada.",
+                    "W maju linia osiąga swój szczyt, a potem gwałtownie spada.",
+                    "W maju linia osiąga swój szczyt, a potem spada gwałtownie.",
+                    "W maju linia osiąga swój szczyt, a następnie gwałtownie spada.",
+                    "W maju linia osiąga swój szczyt, potem gwałtownie spada.",
+                    "W maju linia osiąga swój szczyt, a później gwałtownie spada.",
+                    "W maju linia osiąga szczyt i potem gwałtownie spada.",
+                    "Linia osiąga szczyt w maju i potem gwałtownie spada."
+                  ],
+                  "items": [
+                    "pl.word.gwaltownie",
+                    "pl.rule.describing-a-chart"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Summa summarum rok obrotowy przyniósł firmie stratę.",
+                  "answers": [
+                    "All in all, the financial year brought the firm a loss.",
+                    "All in all, the financial year brought the company a loss.",
+                    "All in all, the financial year brought a loss to the firm.",
+                    "All in all, the financial year brought a loss to the company.",
+                    "All in all, the financial year has brought the firm a loss.",
+                    "All in all, the financial year has brought the company a loss.",
+                    "All in all, the financial year has brought a loss to the firm.",
+                    "All in all, the financial year has brought a loss to the company.",
+                    "All in all, the fiscal year brought the firm a loss.",
+                    "All in all, the fiscal year brought the company a loss.",
+                    "All in all, the fiscal year brought a loss to the firm.",
+                    "All in all, the fiscal year brought a loss to the company.",
+                    "All in all, the fiscal year has brought the firm a loss.",
+                    "All in all, the fiscal year has brought the company a loss.",
+                    "All in all, the fiscal year has brought a loss to the firm.",
+                    "All in all, the fiscal year has brought a loss to the company.",
+                    "In sum, the financial year brought the firm a loss.",
+                    "In sum, the financial year brought the company a loss.",
+                    "In sum, the financial year brought a loss to the firm.",
+                    "In sum, the financial year brought a loss to the company.",
+                    "In sum, the financial year has brought the firm a loss.",
+                    "In sum, the financial year has brought the company a loss.",
+                    "In sum, the financial year has brought a loss to the firm.",
+                    "In sum, the financial year has brought a loss to the company.",
+                    "In sum, the fiscal year brought the firm a loss.",
+                    "In sum, the fiscal year brought the company a loss.",
+                    "In sum, the fiscal year brought a loss to the firm.",
+                    "In sum, the fiscal year brought a loss to the company.",
+                    "In sum, the fiscal year has brought the firm a loss.",
+                    "In sum, the fiscal year has brought the company a loss.",
+                    "In sum, the fiscal year has brought a loss to the firm.",
+                    "In sum, the fiscal year has brought a loss to the company.",
+                    "All told, the financial year brought the firm a loss.",
+                    "All told, the financial year brought the company a loss.",
+                    "All told, the financial year brought a loss to the firm.",
+                    "All told, the financial year brought a loss to the company.",
+                    "All told, the financial year has brought the firm a loss.",
+                    "All told, the financial year has brought the company a loss.",
+                    "All told, the financial year has brought a loss to the firm.",
+                    "All told, the financial year has brought a loss to the company.",
+                    "All told, the fiscal year brought the firm a loss.",
+                    "All told, the fiscal year brought the company a loss.",
+                    "All told, the fiscal year brought a loss to the firm.",
+                    "All told, the fiscal year brought a loss to the company.",
+                    "All told, the fiscal year has brought the firm a loss.",
+                    "All told, the fiscal year has brought the company a loss.",
+                    "All told, the fiscal year has brought a loss to the firm.",
+                    "All told, the fiscal year has brought a loss to the company.",
+                    "All in all, the firm made a loss in the financial year.",
+                    "All in all, the firm made a loss in the fiscal year.",
+                    "All in all, the firm had a loss in the financial year.",
+                    "All in all, the company made a loss in the financial year.",
+                    "All in all, the company made a loss in the fiscal year.",
+                    "All in all, the company had a loss in the financial year.",
+                    "In sum, the firm made a loss in the financial year.",
+                    "In sum, the firm made a loss in the fiscal year.",
+                    "In sum, the firm had a loss in the financial year.",
+                    "In sum, the company made a loss in the financial year.",
+                    "In sum, the company made a loss in the fiscal year.",
+                    "In sum, the company had a loss in the financial year.",
+                    "All told, the firm made a loss in the financial year.",
+                    "All told, the firm made a loss in the fiscal year.",
+                    "All told, the firm had a loss in the financial year.",
+                    "All told, the company made a loss in the financial year.",
+                    "All told, the company made a loss in the fiscal year.",
+                    "All told, the company had a loss in the financial year."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.chunk.summa-summarum",
+                    "pl.chunk.rok-obrotowy",
+                    "pl.noun.strata"
+                  ]
+                },
+                {
+                  "prompt": "Zadłużenie miasta utrzymuje się na poziomie pięciu milionów złotych.",
+                  "answers": [
+                    "The city’s debt is holding steady at five million zlotys.",
+                    "The city’s debt is holding steady at the level of five million zlotys.",
+                    "The city’s debt is holding steady at a level of five million zlotys.",
+                    "The city’s debt is holding steady at 5 million zlotys.",
+                    "The city’s debt holds steady at five million zlotys.",
+                    "The city’s debt holds steady at the level of five million zlotys.",
+                    "The city’s debt holds steady at a level of five million zlotys.",
+                    "The city’s debt holds steady at 5 million zlotys.",
+                    "The city’s debt is holding at five million zlotys.",
+                    "The city’s debt is holding at the level of five million zlotys.",
+                    "The city’s debt is holding at a level of five million zlotys.",
+                    "The city’s debt is holding at 5 million zlotys.",
+                    "The city’s debt remains at five million zlotys.",
+                    "The city’s debt remains at the level of five million zlotys.",
+                    "The city’s debt remains at a level of five million zlotys.",
+                    "The city’s debt remains at 5 million zlotys.",
+                    "The city’s debt has held steady at five million zlotys.",
+                    "The city’s debt has held steady at the level of five million zlotys.",
+                    "The city’s debt has held steady at a level of five million zlotys.",
+                    "The city’s debt has held steady at 5 million zlotys.",
+                    "The city’s debt is staying at five million zlotys.",
+                    "The city’s debt is staying at the level of five million zlotys.",
+                    "The city’s debt is staying at a level of five million zlotys.",
+                    "The city’s debt is staying at 5 million zlotys.",
+                    "The debt of the city is holding steady at five million zlotys.",
+                    "The debt of the city is holding steady at the level of five million zlotys.",
+                    "The debt of the city is holding steady at a level of five million zlotys.",
+                    "The debt of the city is holding steady at 5 million zlotys.",
+                    "The debt of the city holds steady at five million zlotys.",
+                    "The debt of the city holds steady at the level of five million zlotys.",
+                    "The debt of the city holds steady at a level of five million zlotys.",
+                    "The debt of the city holds steady at 5 million zlotys.",
+                    "The debt of the city is holding at five million zlotys.",
+                    "The debt of the city is holding at the level of five million zlotys.",
+                    "The debt of the city is holding at a level of five million zlotys.",
+                    "The debt of the city is holding at 5 million zlotys.",
+                    "The debt of the city remains at five million zlotys.",
+                    "The debt of the city remains at the level of five million zlotys.",
+                    "The debt of the city remains at a level of five million zlotys.",
+                    "The debt of the city remains at 5 million zlotys.",
+                    "The debt of the city has held steady at five million zlotys.",
+                    "The debt of the city has held steady at the level of five million zlotys.",
+                    "The debt of the city has held steady at a level of five million zlotys.",
+                    "The debt of the city has held steady at 5 million zlotys.",
+                    "The debt of the city is staying at five million zlotys.",
+                    "The debt of the city is staying at the level of five million zlotys.",
+                    "The debt of the city is staying at a level of five million zlotys.",
+                    "The debt of the city is staying at 5 million zlotys.",
+                    "The town’s debt is holding steady at five million zlotys.",
+                    "The town’s debt is holding steady at the level of five million zlotys.",
+                    "The town’s debt is holding steady at a level of five million zlotys.",
+                    "The town’s debt is holding steady at 5 million zlotys.",
+                    "The town’s debt holds steady at five million zlotys.",
+                    "The town’s debt holds steady at the level of five million zlotys.",
+                    "The town’s debt holds steady at a level of five million zlotys.",
+                    "The town’s debt holds steady at 5 million zlotys.",
+                    "The town’s debt is holding at five million zlotys.",
+                    "The town’s debt is holding at the level of five million zlotys.",
+                    "The town’s debt is holding at a level of five million zlotys.",
+                    "The town’s debt is holding at 5 million zlotys.",
+                    "The town’s debt remains at five million zlotys.",
+                    "The town’s debt remains at the level of five million zlotys.",
+                    "The town’s debt remains at a level of five million zlotys.",
+                    "The town’s debt remains at 5 million zlotys.",
+                    "The town’s debt has held steady at five million zlotys.",
+                    "The town’s debt has held steady at the level of five million zlotys.",
+                    "The town’s debt has held steady at a level of five million zlotys.",
+                    "The town’s debt has held steady at 5 million zlotys.",
+                    "The town’s debt is staying at five million zlotys.",
+                    "The town’s debt is staying at the level of five million zlotys.",
+                    "The town’s debt is staying at a level of five million zlotys.",
+                    "The town’s debt is staying at 5 million zlotys.",
+                    "The debt of the town is holding steady at five million zlotys.",
+                    "The debt of the town is holding steady at the level of five million zlotys.",
+                    "The debt of the town is holding steady at a level of five million zlotys.",
+                    "The debt of the town is holding steady at 5 million zlotys.",
+                    "The debt of the town holds steady at five million zlotys.",
+                    "The debt of the town holds steady at the level of five million zlotys.",
+                    "The debt of the town holds steady at a level of five million zlotys.",
+                    "The debt of the town holds steady at 5 million zlotys.",
+                    "The debt of the town is holding at five million zlotys.",
+                    "The debt of the town is holding at the level of five million zlotys.",
+                    "The debt of the town is holding at a level of five million zlotys.",
+                    "The debt of the town is holding at 5 million zlotys.",
+                    "The debt of the town remains at five million zlotys.",
+                    "The debt of the town remains at the level of five million zlotys.",
+                    "The debt of the town remains at a level of five million zlotys.",
+                    "The debt of the town remains at 5 million zlotys.",
+                    "The debt of the town has held steady at five million zlotys.",
+                    "The debt of the town has held steady at the level of five million zlotys.",
+                    "The debt of the town has held steady at a level of five million zlotys.",
+                    "The debt of the town has held steady at 5 million zlotys.",
+                    "The debt of the town is staying at five million zlotys.",
+                    "The debt of the town is staying at the level of five million zlotys.",
+                    "The debt of the town is staying at a level of five million zlotys.",
+                    "The debt of the town is staying at 5 million zlotys."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.noun.zadluzenie",
+                    "pl.verb.utrzymywac-sie",
+                    "pl.rule.describing-a-chart"
+                  ]
+                },
+                {
+                  "prompt": "Popyt na zboże zwiększył się dwukrotnie rok do roku.",
+                  "answers": [
+                    "Demand for grain doubled year on year.",
+                    "Demand for grain doubled year over year.",
+                    "Demand for grain doubled from one year to the next.",
+                    "Demand for grain doubled compared with the year before.",
+                    "Demand for grain has doubled year on year.",
+                    "Demand for grain has doubled year over year.",
+                    "Demand for grain has doubled from one year to the next.",
+                    "Demand for grain has doubled compared with the year before.",
+                    "Demand for grain increased twofold year on year.",
+                    "Demand for grain increased twofold year over year.",
+                    "Demand for grain increased twofold from one year to the next.",
+                    "Demand for grain increased twofold compared with the year before.",
+                    "Demand for grain rose twofold year on year.",
+                    "Demand for grain rose twofold year over year.",
+                    "Demand for grain rose twofold from one year to the next.",
+                    "Demand for grain rose twofold compared with the year before.",
+                    "Demand for grain grew twofold year on year.",
+                    "Demand for grain grew twofold year over year.",
+                    "Demand for grain grew twofold from one year to the next.",
+                    "Demand for grain grew twofold compared with the year before.",
+                    "The demand for grain doubled year on year.",
+                    "The demand for grain doubled year over year.",
+                    "The demand for grain doubled from one year to the next.",
+                    "The demand for grain doubled compared with the year before.",
+                    "The demand for grain has doubled year on year.",
+                    "The demand for grain has doubled year over year.",
+                    "The demand for grain has doubled from one year to the next.",
+                    "The demand for grain has doubled compared with the year before.",
+                    "The demand for grain increased twofold year on year.",
+                    "The demand for grain increased twofold year over year.",
+                    "The demand for grain increased twofold from one year to the next.",
+                    "The demand for grain increased twofold compared with the year before.",
+                    "The demand for grain rose twofold year on year.",
+                    "The demand for grain rose twofold year over year.",
+                    "The demand for grain rose twofold from one year to the next.",
+                    "The demand for grain rose twofold compared with the year before.",
+                    "The demand for grain grew twofold year on year.",
+                    "The demand for grain grew twofold year over year.",
+                    "The demand for grain grew twofold from one year to the next.",
+                    "The demand for grain grew twofold compared with the year before."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.noun.popyt",
+                    "pl.noun.zboze",
+                    "pl.verb.zwiekszac-sie",
+                    "pl.word.dwukrotnie",
+                    "pl.chunk.rok-do-roku"
+                  ]
+                },
+                {
+                  "prompt": "Według prognozy koszty utrzymania wzrosną o pół procenta.",
+                  "answers": [
+                    "According to the forecast, the cost of living will rise by half a percent.",
+                    "According to the forecast, the cost of living will rise by 0.5 percent.",
+                    "According to the forecast, the cost of living will rise by half of one percent.",
+                    "According to the forecast, the cost of living will rise by 0.5%.",
+                    "According to the forecast, the cost of living will rise by a half percent.",
+                    "According to the forecast, the cost of living will increase by half a percent.",
+                    "According to the forecast, the cost of living will increase by 0.5 percent.",
+                    "According to the forecast, the cost of living will increase by half of one percent.",
+                    "According to the forecast, the cost of living will increase by 0.5%.",
+                    "According to the forecast, the cost of living will increase by a half percent.",
+                    "According to the forecast, the cost of living will grow by half a percent.",
+                    "According to the forecast, the cost of living will grow by 0.5 percent.",
+                    "According to the forecast, the cost of living will grow by half of one percent.",
+                    "According to the forecast, the cost of living will grow by 0.5%.",
+                    "According to the forecast, the cost of living will grow by a half percent.",
+                    "According to the forecast, the cost of living will go up by half a percent.",
+                    "According to the forecast, the cost of living will go up by 0.5 percent.",
+                    "According to the forecast, the cost of living will go up by half of one percent.",
+                    "According to the forecast, the cost of living will go up by 0.5%.",
+                    "According to the forecast, the cost of living will go up by a half percent.",
+                    "According to the forecast, living costs will rise by half a percent.",
+                    "According to the forecast, living costs will rise by 0.5 percent.",
+                    "According to the forecast, living costs will rise by half of one percent.",
+                    "According to the forecast, living costs will rise by 0.5%.",
+                    "According to the forecast, living costs will rise by a half percent.",
+                    "According to the forecast, living costs will increase by half a percent.",
+                    "According to the forecast, living costs will increase by 0.5 percent.",
+                    "According to the forecast, living costs will increase by half of one percent.",
+                    "According to the forecast, living costs will increase by 0.5%.",
+                    "According to the forecast, living costs will increase by a half percent.",
+                    "According to the forecast, living costs will grow by half a percent.",
+                    "According to the forecast, living costs will grow by 0.5 percent.",
+                    "According to the forecast, living costs will grow by half of one percent.",
+                    "According to the forecast, living costs will grow by 0.5%.",
+                    "According to the forecast, living costs will grow by a half percent.",
+                    "According to the forecast, living costs will go up by half a percent.",
+                    "According to the forecast, living costs will go up by 0.5 percent.",
+                    "According to the forecast, living costs will go up by half of one percent.",
+                    "According to the forecast, living costs will go up by 0.5%.",
+                    "According to the forecast, living costs will go up by a half percent.",
+                    "According to a forecast, the cost of living will rise by half a percent.",
+                    "According to a forecast, the cost of living will rise by 0.5 percent.",
+                    "According to a forecast, the cost of living will rise by half of one percent.",
+                    "According to a forecast, the cost of living will rise by 0.5%.",
+                    "According to a forecast, the cost of living will rise by a half percent.",
+                    "According to a forecast, the cost of living will increase by half a percent.",
+                    "According to a forecast, the cost of living will increase by 0.5 percent.",
+                    "According to a forecast, the cost of living will increase by half of one percent.",
+                    "According to a forecast, the cost of living will increase by 0.5%.",
+                    "According to a forecast, the cost of living will increase by a half percent.",
+                    "According to a forecast, the cost of living will grow by half a percent.",
+                    "According to a forecast, the cost of living will grow by 0.5 percent.",
+                    "According to a forecast, the cost of living will grow by half of one percent.",
+                    "According to a forecast, the cost of living will grow by 0.5%.",
+                    "According to a forecast, the cost of living will grow by a half percent.",
+                    "According to a forecast, the cost of living will go up by half a percent.",
+                    "According to a forecast, the cost of living will go up by 0.5 percent.",
+                    "According to a forecast, the cost of living will go up by half of one percent.",
+                    "According to a forecast, the cost of living will go up by 0.5%.",
+                    "According to a forecast, the cost of living will go up by a half percent.",
+                    "According to a forecast, living costs will rise by half a percent.",
+                    "According to a forecast, living costs will rise by 0.5 percent.",
+                    "According to a forecast, living costs will rise by half of one percent.",
+                    "According to a forecast, living costs will rise by 0.5%.",
+                    "According to a forecast, living costs will rise by a half percent.",
+                    "According to a forecast, living costs will increase by half a percent.",
+                    "According to a forecast, living costs will increase by 0.5 percent.",
+                    "According to a forecast, living costs will increase by half of one percent.",
+                    "According to a forecast, living costs will increase by 0.5%.",
+                    "According to a forecast, living costs will increase by a half percent.",
+                    "According to a forecast, living costs will grow by half a percent.",
+                    "According to a forecast, living costs will grow by 0.5 percent.",
+                    "According to a forecast, living costs will grow by half of one percent.",
+                    "According to a forecast, living costs will grow by 0.5%.",
+                    "According to a forecast, living costs will grow by a half percent.",
+                    "According to a forecast, living costs will go up by half a percent.",
+                    "According to a forecast, living costs will go up by 0.5 percent.",
+                    "According to a forecast, living costs will go up by half of one percent.",
+                    "According to a forecast, living costs will go up by 0.5%.",
+                    "According to a forecast, living costs will go up by a half percent."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.noun.prognoza",
+                    "pl.chunk.koszty-utrzymania",
+                    "pl.rule.decimals-and-percentage-points"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Napisz raport o wynikach małej fabryki rowerów, od dwustu do dwustu pięćdziesięciu słów. Fabryka jest wymyślona. Oto jej wyniki za trzeci kwartał. Rok 2025: przychody 4 mln zł, koszty 3,6 mln zł, zysk 0,4 mln zł, eksport 10% sprzedaży. Rok 2026: przychody 4,8 mln zł, koszty 4,5 mln zł, zysk 0,3 mln zł, eksport 15% sprzedaży. Wykres przedstawia sprzedaż w trzecim kwartale 2026 roku: lipiec 1,8 mln zł, sierpień 1,9 mln zł, wrzesień 1,1 mln zł. Raport ma pięć części: cel, zakres, wyniki, wnioski i zalecenia. Porównaj oba lata, podaj co najmniej dwie zmiany z „o” i „do” oraz jedną część całości. Opisz wykres w dwóch albo trzech zdaniach. Na końcu daj dwa zalecenia. Używaj form bez osoby, takich jak „stwierdzono” i „zaleca się”.",
+                "english": "Write a report on the results of a small bicycle factory, of 200 to 250 words. The factory is invented. Here are its results for the third quarter. The year 2025: revenue 4 million zlotys, costs 3.6 million zlotys, profit 0.4 million zlotys, exports 10% of sales. The year 2026: revenue 4.8 million zlotys, costs 4.5 million zlotys, profit 0.3 million zlotys, exports 15% of sales. The chart shows sales in the third quarter of 2026: July 1.8 million zlotys, August 1.9 million zlotys, September 1.1 million zlotys. The report has five parts: the aim, the scope, the results, the conclusions, and the recommendations. Compare the two years, and give at least two changes with *o* and *do* and one share of a whole. Describe the chart in two or three sentences. At the end give two recommendations. Use forms without a person, such as *stwierdzono* and *zaleca się*."
+              },
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.parts-of-a-business-report",
+                    "pl.rule.amount-and-level-of-change",
+                    "pl.rule.wyniesc-and-stanowic",
+                    "pl.rule.decimals-and-percentage-points",
+                    "pl.rule.describing-a-chart",
+                    "pl.noun.przychod",
+                    "pl.noun.zysk",
+                    "pl.noun.eksport",
+                    "pl.noun.kwartal"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
