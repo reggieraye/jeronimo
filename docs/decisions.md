@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 26, 2026
 
+- The lesson's name in the left column is strong again, in the quiet color. `docs/design.md`, "The outline says where you are".
+- While part of a lesson's page lies below the window, its last lines fade into the paper above Back and Continue, and the scroll bar keeps the ink of the language. Both stop when the end of the page is reached.
 - The lesson's name in the left column keeps the size of the text and loses its weight, which read as too heavy. Nothing in the column is strong. `docs/design.md`, "The outline says where you are".
 - Every course teaches the slang of the learner's variety: a little in B2, and at least one unit at C1. It is brief, and for understanding first. Reggie's words: "A user just definitely needs to know, if they're learning Mexican spanish, what que padre and chido and horale and dale and naco all mean." `docs/course.md`, "Levels, units, and lessons".
 - In the left column of a lesson, the lesson's name is larger and strong, and the part being read is no longer strong. The part being read has the full color of the text, parts already met are quiet, and parts ahead are faint. This reverses the rule that weight marks the current part. `docs/design.md`, "The outline says where you are".

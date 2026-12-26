@@ -300,12 +300,12 @@ a {
 /* OUTLINE. The section's name and its parts, all at small size. */
 .t-rail-title {
   margin: 0;
-  /* The name of the lesson: the face of the left column, at the size of the text. Its size sets it apart, so it needs no weight. */
+  /* The name of the lesson: the face of the left column, at the size of the text, strong, in the quiet color so that it does not weigh on the column. */
   font-family: var(--font-rail);
   font-size: var(--size-text);
-  font-weight: var(--weight-plain);
+  font-weight: var(--weight-strong);
   line-height: 26px;
-  color: var(--text);
+  color: var(--muted);
 }
 .t-rail {
   font-family: var(--font-rail);
@@ -1870,4 +1870,16 @@ img.in-line {
 /* While part of a lesson's page lies below the window, its scroll bar takes the ink of the language. */
 .main.more::-webkit-scrollbar-thumb {
   background-color: var(--ink);
+}
+
+/* While part of a lesson's page lies below the window, its last lines fade into the paper above Back and Continue. */
+.main.more > .footer::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: var(--space-block);
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--paper) 0%, transparent), var(--paper));
+  pointer-events: none;
 }
