@@ -83,7 +83,8 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 | Note | Any attribution (a source, a speaker, a persona and accent, a caption), or a remark about the app itself | Serif, 15, plain, quiet color |
 | Field name | Names a setting or a field of a form | Serif, 20, strong. Beside its value, plain and quiet |
 | Label | Names a column of a table; also the text of a button | Sans, 15, strong |
-| Outline | In the left column: the lesson's level, unit, and lesson, the lesson's name, then its eight parts | Serif, 15 |
+| Outline | In the left column: the lesson's level, unit, and lesson, then its eight parts | Serif, 15 |
+| Outline name | In the left column: the lesson's name, over its parts | Serif, 20, strong |
 | Contents entry | The name of a lesson in the contents of a course | Serif, 20, plain. Faint when the lesson is still ahead |
 
 The logotype is a drawing and sits outside the system.
@@ -102,7 +103,7 @@ The logotype is a drawing and sits outside the system.
 - **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A lesson's place is "Level A1, Unit 2". The names of units and lessons are titles, in title case.
 - **In the contents, the next lesson is marked by the Continue button on its row,** not by weight or color. Lessons behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Lessons ahead are faint.
 - **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
-- **The outline says where you are.** The part being read is strong, parts already met are plain, and parts ahead are faint. Every part is a link. The body carries no second copy of the part's name.
+- **The outline says where you are.** The lesson's name stands over its parts at the size of the text, strong. The part being read has the full color of the text, parts already met are quiet, and parts ahead are faint. Weight is kept for the lesson's name, so that no part outweighs the others. Every part is a link. The body carries no second copy of the part's name.
 - **Nothing is centered for effect.** The plate that opens a lesson is centered, with the lesson's title under it, and so is the portrait of a conversation partner. Everything else keeps one left edge.
 
 ## Writing rules that go with it

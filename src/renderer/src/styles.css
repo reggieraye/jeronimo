@@ -300,11 +300,11 @@ a {
 /* OUTLINE. The section's name and its parts, all at small size. */
 .t-rail-title {
   margin: 0;
-  /* The name of the lesson is set as everything else in the left column is. */
+  /* The name of the lesson: the face of the left column, at the size of the text, strong. */
   font-family: var(--font-rail);
-  font-size: var(--size-small);
-  font-weight: var(--weight-plain);
-  line-height: 20px;
+  font-size: var(--size-text);
+  font-weight: var(--weight-strong);
+  line-height: 26px;
   color: var(--text);
 }
 .t-rail {
@@ -1110,9 +1110,12 @@ button.rail-item {
 button.rail-item:hover {
   color: var(--ink);
 }
-/* The part being read. */
+/* The part being read has the full color of the text, and parts already met are quiet. Weight is kept for the lesson's name. */
+.rail-item {
+  color: var(--muted);
+}
 .rail-item.here {
-  font-weight: var(--weight-strong);
+  color: var(--text);
 }
 /* Parts not yet reached. */
 .rail-item.ahead {

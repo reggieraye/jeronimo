@@ -102,6 +102,8 @@ The size of a unit is fixed, and so is what a learner can do at the end of each 
 
 The method changes with the level. In A1 and A2 the 2,000 most frequent word families and all core morphology are taught outright with paradigm tables. In B1 and B2 the course reaches 5,000 families and complex syntax, and authentic text becomes the default. C1 is error-driven repair, long-tail and academic vocabulary, register, and speed.
 
+Every course teaches the slang of the variety the learner has chosen. A learner of Mexican Spanish must know what *qué padre*, *chido*, *órale*, *dale*, and *naco* mean. The commonest of these words come in the conversations and listening pieces of B2, a few at a time, and C1 has at least one unit on colloquial speech and slang. Slang is taught briefly and for understanding first: what a word means, who says it to whom, and how strong it is. It is not dwelt on, and a learner is never required to use a word that is rude.
+
 Each course opens with an introduction to sounds and spelling, which is the first unit of A1. It trains the sound contrasts with many voices and teaches the script, about 300 words, and survival chunks. It takes about 20 hours and ends with a dictation of simple sentences at 90%. It is a unit like any other, and is not a level of its own.
 
 ### Lesson
