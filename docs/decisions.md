@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 26, 2026
 
+- Stories stay stories, in every course. A tale told as a tale is not softened, even where it is doubted. A sentence that reads as history reported, on a thin source, may carry a short qualifier. The doubted tales already in Polish stay as they are. Reggie's words: "in general keep stories story-ful". `docs/course.md`, "Writing a lesson", and the author's and proofreader's briefs.
+- Polish C1 is taken up again on December 26, while the list of small faults waits for Reggie.
 - A course closes with a message from Reggie, in his own words, on a page of its own after the last test of Level C1. The pack gives its last line in the language, and the painting of the tile stands below it, whole. The words stand for now, and he may change them. `docs/brief.md`, "Screens".
 - In Settings, every language the learner has added is listed under "Placement tests". One with no test says "Not written yet", and one already taken says "Retake the test". `docs/brief.md`, "Screens".
 
