@@ -56,6 +56,8 @@ Your supplement gives the exact wording of the repeated instructions in your lan
 - An instruction is true of every prompt under it, and asks for nothing a plain text field cannot give, such as underlining.
 - Where the learner picks out the one word that does not fit, only that word stands out. No other word of the sentence carries a mark of style or feeling.
 - A story that returns in a later lesson keeps its causes and the order of its events.
+- In a fixed exercise that rewrites a sentence, the answers keep or drop a small word of the source, such as *też*, and both are listed.
+- A question on a passage asserts nothing that the passage leaves in doubt, and a rule's statement about a passage of the lesson is true of that passage.
 - Every dictation that holds a number says "Write the numbers as words." in its instruction.
 - An open task (the conversation, the retelling, the composition) does not lead the learner toward a form that has not been taught. Where the natural sentence would need one, the task says how to say it with what has been taught. A task about the learner's own life (their city, their languages, their work, their nationality) lists the words and phrases they may use, since the lesson cannot have taught everyone's.
 - An answer list is written, or built from parts that have each been read. A list made by joining every opening to every ending holds answers that are not English or not the language, such as "every newspapers". Read each list once it is built, and take out what no one would write.

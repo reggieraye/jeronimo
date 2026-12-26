@@ -637,7 +637,7 @@
                     "english": ""
                   },
                   "example": "Dziękuję świadkowi, nie mam więcej pytań.",
-                  "exampleGloss": "Thank you, I have no further questions for the witness."
+                  "exampleGloss": "I thank the witness. I have no further questions."
                 }
               ]
             }
@@ -670,8 +670,8 @@
                   "english": "*Powód* is also a reason. The two words differ in the genitive. The person has *powoda*, and the reason has *powodu*. *Oskarżony*, *pozwany*, and *biegły* are declined like adjectives: *oskarżonego*, *pozwanej*, *biegłym*."
                 },
                 {
-                  "target": "Do sądu mówimy *Wysoki Sądzie*. Kiedy o coś go prosimy, mówimy *Proszę Wysokiego Sądu*. Do adwokata mówimy *panie mecenasie*, a do adwokatki *pani mecenas*. *Sędzia* i *prokurator* zwykle nie zmieniają się, kiedy mowa o kobiecie: *pani sędzia*, *pani prokurator*.",
-                  "english": "We address the court as *Wysoki Sądzie*. When we turn to it with a request, we say *Proszę Wysokiego Sądu*. We address a lawyer as *panie mecenasie*, and a woman lawyer as *pani mecenas*. *Sędzia* and *prokurator* usually do not change when a woman is meant: *pani sędzia*, *pani prokurator*."
+                  "target": "Do sądu mówimy *Wysoki Sądzie*. W środku wypowiedzi mówimy też *Proszę Wysokiego Sądu*, tak jak *proszę pana*. Do adwokata mówimy *panie mecenasie*, a do adwokatki *pani mecenas*. *Sędzia* i *prokurator* zwykle nie zmieniają się, kiedy mowa o kobiecie: *pani sędzia*, *pani prokurator*.",
+                  "english": "We address the court as *Wysoki Sądzie*. In the middle of what we say, we also say *Proszę Wysokiego Sądu*, as one says *proszę pana*. We address a lawyer as *panie mecenasie*, and a woman lawyer as *pani mecenas*. *Sędzia* and *prokurator* usually do not change when a woman is meant: *pani sędzia*, *pani prokurator*."
                 }
               ],
               "table": {
@@ -845,7 +845,7 @@
               },
               "body": [
                 {
-                  "target": "W codziennej rozmowie mówimy do kogoś *pan* albo *pani*. Sąd nazywa człowieka jego rolą i dodaje czasownik w trzeciej osobie: *Czy świadek zna oskarżonego?* Sędzia mówi tak do osoby, która stoi przed nim. Pyta ją samą, a nie kogoś innego.",
+                  "target": "W codziennej rozmowie mówimy do kogoś *pan* albo *pani*. Sąd nazywa człowieka jego rolą i dodaje czasownik w trzeciej osobie: *Czy świadek zna oskarżonego?* Sędzia mówi tak do osoby, która stoi przed nim. Pyta ją samą, chociaż zdanie brzmi jak pytanie o kogoś innego.",
                   "english": "In everyday conversation we address someone as *pan* or *pani*. The court names a person by role and adds a verb in the third person: *Czy świadek zna oskarżonego?*, _Do you know the accused?_ The judge says this to the person who stands before him or her. The question is put to that very person, though it sounds like a question about someone else."
                 },
                 {
@@ -986,8 +986,8 @@
                     "label": "*nie jestem pewien, nie jestem pewna*",
                     "cells": [
                       {
-                        "target": "myślę, że tak, ale nie wiem tego dobrze",
-                        "english": "I think so, but I do not know it well"
+                        "target": "myślę, że tak, ale nie wiem tego na pewno",
+                        "english": "I think so, but I do not know it for certain"
                       }
                     ]
                   },
@@ -1155,7 +1155,7 @@
                   "english": "A record speaks of the witness in the third person and in the present tense: *Świadek zeznaje, że*, _The witness testifies that_. After *że* the tense that the witness used remains. Only the person changes: *Widziałam* gives *Świadek zeznaje, że widziała*."
                 },
                 {
-                  "target": "*Mój* zmienia się w *swój* albo w *jego* i *jej*: *Mój pies spał*, *Świadek zeznaje, że jej pies spał*. Pytanie zmienia się tak samo: *Na pytanie sądu świadek odpowiada, że nie pamięta*. Spotyka się też protokoły, w których słowa świadka stoją w pierwszej osobie.",
+                  "target": "*Mój* zmienia się w *swój* albo w *jego* i *jej*: *Mój pies spał*, *Świadek zeznaje, że jej pies spał*. Odpowiedź na pytanie zapisuje się tak samo: *Na pytanie sądu świadek odpowiada, że nie pamięta*. Spotyka się też protokoły, w których słowa świadka stoją w pierwszej osobie.",
                   "english": "*Mój* turns into *swój*, or into *jego* and *jej*: *Mój pies spał*, _My dog was asleep_, gives *Świadek zeznaje, że jej pies spał*. An answer to a question is recorded in the same way: *Na pytanie sądu świadek odpowiada, że nie pamięta*, _To the court’s question the witness answers that he does not remember_. One also meets records in which the words of the witness stand in the first person."
                 }
               ],
@@ -1451,6 +1451,8 @@
                   "answers": [
                     "Sąsiad pozwał mnie o zniesławienie.",
                     "Mój sąsiad pozwał mnie o zniesławienie.",
+                    "Sąsiad mnie pozwał o zniesławienie.",
+                    "Mój sąsiad mnie pozwał o zniesławienie.",
                     "O zniesławienie pozwał mnie sąsiad."
                   ]
                 },
@@ -1576,9 +1578,13 @@
                   ]
                 },
                 {
-                  "prompt": "Dlaczego Bartek mówi, że nie zjadł świni?",
+                  "prompt": "Czym według Bartka było to zwierzę?",
                   "answers": [
                     "Bo to był prosiak, a nie świnia.",
+                    "Prosiakiem, a nie świnią.",
+                    "Prosiakiem.",
+                    "To był prosiak, a nie świnia.",
+                    "Według Bartka to był prosiak.",
                     "Bo to był prosiak, nie świnia.",
                     "Bartek mówi, że to był prosiak, a nie świnia.",
                     "Mówi, że to był prosiak, a nie świnia.",
@@ -1658,7 +1664,7 @@
                 "english": "This case and these neighbors are invented, but the rules on branches and fruit really are in the civil code. A judge reads out a ruling and says why it is as it is. Listen to the text once. Then write down the five sentences that are read to you."
               },
               "text": [
-                "Proszę wstać. Wyrok w imieniu Rzeczypospolitej Polskiej. Sąd rejonowy, po rozpoznaniu sprawy z powództwa Jana Sroki przeciwko Halinie Maj, zasądza od pozwanej na rzecz powoda osiemset złotych odszkodowania. W pozostałej części sąd oddala powództwo. Proszę usiąść. Powiem teraz krótko, dlaczego.",
+                "Proszę wstać. Wyrok w imieniu Rzeczypospolitej Polskiej. Sąd rejonowy, po rozpoznaniu sprawy z powództwa Jana Sroki przeciwko Halinie Maj, zasądza od pozwanej na rzecz powoda osiemset złotych odszkodowania. W pozostałej części sąd oddala powództwo. Proszę usiąść. Powiem teraz krótko dlaczego.",
                 "W ogrodzie powoda rośnie stary orzech. Jego gałęzie wiszą od lat nad ogrodem pozwanej. We wrześniu pozwana wzięła piłę i w jedną niedzielę obcięła wszystkie po swojej stronie płotu. Miała do tego prawo, ale najpierw musiała dać sąsiadowi termin. Tak mówi kodeks cywilny. Pozwana żadnego terminu nie dała, a za taki pośpiech płaci się odszkodowanie.",
                 "Powód żądał też pieniędzy za dwa worki orzechów. Tu sąd nie przyznaje mu racji. Orzechy, które same spadły do ogrodu pozwanej, należą do niej. Biegły zeznał, że drzewo przeżyje i za kilka lat znów da owoce. Sąd radzi stronom ugodę, bo płot jest wspólny, a sąsiadami będą jeszcze długo. Od wyroku przysługuje apelacja. Na tym kończymy rozprawę."
               ],
@@ -1688,7 +1694,7 @@
               "persona": "Agnieszka",
               "scenario": {
                 "target": "Jesteś świadkiem w sądzie rejonowym pod Krakowem. Agnieszka gra sędzię. Twój sąsiad, pan Wrona, ma koguta, który pieje od czwartej rano. Pani Cicha przeprowadziła się tu z miasta i pozwała pana Wronę. Chce, żeby kogut zniknął. Ty mieszkasz między nimi. Kiedy sędzia cię zawoła, powiedz, kim jesteś i kogo znasz. Potem powtarzaj za sędzią przyrzeczenie: „Świadomy albo świadoma znaczenia mych słów i odpowiedzialności przed prawem przyrzekam uroczyście, że będę mówił albo mówiła szczerą prawdę, niczego nie ukrywając z tego, co mi jest wiadome”. Powiedz, co widziałeś albo widziałaś, co słyszałeś albo słyszałaś i o której godzinie. Kiedy czegoś nie wiesz, powiedz to: „nie przypominam sobie”, „nie jestem pewien”, „nie jestem pewna”, „nic mi o tym nie wiadomo”. Sędzia mówi do ciebie „świadek” i pyta w trzeciej osobie. Ty mówisz do niej „Wysoki Sądzie”. Na końcu poproś o głos i dodaj jedno zdanie od siebie. Używaj form, które do ciebie pasują.",
-                "english": "You are a witness in a district court near Kraków. Agnieszka plays the judge. Your neighbor, pan Wrona, has a rooster that crows from four in the morning. Pani Cicha moved here from the city and has sued pan Wrona. She wants the rooster gone. You live between them. When the judge calls you, say who you are and whom you know. Then repeat the promise after the judge: „Świadomy, _or_ świadoma, znaczenia mych słów i odpowiedzialności przed prawem przyrzekam uroczyście, że będę mówił, _or_ mówiła, szczerą prawdę, niczego nie ukrywając z tego, co mi jest wiadome”. Say what you saw, what you heard, and at what hour. When you do not know a thing, say so: „nie przypominam sobie”, _I do not recall_, „nie jestem pewien” or „nie jestem pewna”, _I am not certain_, „nic mi o tym nie wiadomo”, _I know nothing of it_. The judge calls you *świadek* and asks in the third person. You address her as *Wysoki Sądzie*. At the end ask to speak, and add one sentence of your own. Use the forms that fit you."
+                "english": "You are a witness in a district court near Kraków. Agnieszka plays the judge. Your neighbor, pan Wrona, has a rooster that crows from four in the morning. Pani Cicha moved here from the city and has sued pan Wrona. She wants the rooster gone. You live between them. When the judge calls you, say who you are and whom you know. Then repeat the promise after the judge: *Świadomy*, or *świadoma*, *znaczenia mych słów i odpowiedzialności przed prawem przyrzekam uroczyście, że będę mówił*, or *mówiła*, *szczerą prawdę, niczego nie ukrywając z tego, co mi jest wiadome*. Say what you saw, what you heard, and at what hour. When you do not know a thing, say so: *nie przypominam sobie*, _I do not recall_, *nie jestem pewien* or *nie jestem pewna*, _I am not certain_, *nic mi o tym nie wiadomo*, _I know nothing of it_. The judge calls you *świadek* and asks in the third person. You address her as *Wysoki Sądzie*. At the end ask to speak, and add one sentence of your own. Use the forms that fit you."
               },
               "brief": "You are Agnieszka, a woman of about fifty, a judge of a district court near Kraków. It is the present day. You are hearing a civil case. The plaintiff, the powódka, is pani Cicha, who moved to the village from Kraków two years ago. The defendant, the pozwany, is pan Wrona, a farmer whose rooster, Cezar, crows from four in the morning. She wants the court to order that the rooster be given away or shut in at night. The learner lives between the two houses and is the only witness. The case and all its people are invented, and you play it entirely straight. You never laugh and never joke, however odd the answer. The learner is at level C1, understands almost everything, and has just learned how a court speaks: the names of the people in a court, the third person of address, the promise of a witness, evidence in exact tenses with jak and że, and the frames of a ruling. Speak naturally and clearly, slowly rather than fast, in sentences of six to eighteen words, and ask one question at a time. Never switch to English. Do not correct the Polish that the learner speaks. You address the learner only as świadek, with a verb in the third person, and never as pan, pani, or ty: \"Czy świadek zna powódkę?\", \"Niech świadek powie, co się stało potem.\" You do not know whether the learner is a woman or a man. Listen for the learner's own forms, such as widziałam or widziałem, świadoma or świadomy, and then use the matching past forms, \"Co świadek słyszała?\" or \"Co świadek słyszał?\" Until you have heard one, ask in the present, as in \"Gdzie świadek mieszka?\" You are a woman, but you speak of yourself as sąd, as in \"Sąd pyta\", \"Sąd dziękuje świadkowi\". Begin with \"Proszę wezwać świadka. Dzień dobry. Niech świadek poda imię, nazwisko i zawód.\" Then ask whether the witness is a relative of either side, and warn that false testimony is a crime: \"Uprzedzam świadka o odpowiedzialności karnej za fałszywe zeznania.\" Then say \"Proszę wszystkich o powstanie\" and give the promise in four short pieces, waiting for the learner to repeat each: \"Świadomy albo świadoma znaczenia mych słów i odpowiedzialności przed prawem\", \"przyrzekam uroczyście\", \"że będę mówił albo mówiła szczerą prawdę\", \"niczego nie ukrywając z tego, co mi jest wiadome\". Then ask, in this order: how long the witness has lived there, what he or she hears in the morning, at what hour exactly and how the witness knows the hour, how many times the rooster crows, whether the witness has seen the rooster crow or only heard it, whether the windows were open, whether the witness can tell this rooster from others in the village, and what pani Cicha did on the morning of May third, when she is said to have thrown a shoe at the rooster. The shoe lies on your table as the dowód rzeczowy. Ask whether the witness knows it. If the learner says dużo, często, or wcześnie, ask for a number or an hour. If the learner guesses, ask \"Świadek to widział czy świadek tak myśli?\", or widziała once you know. If the learner says that he or she does not know or does not remember, accept it, say \"Proszę zapisać do protokołu\", and repeat the answer for the clerk in the form \"Świadek zeznaje, że...\" Do this at least twice in all. Do not ask for the witness's opinion of either neighbor, and if it is given, say that the court asks about facts. Use at least once each the words powódka, pozwany, rozprawa, protokolant, biegły, ugoda, and dowód rzeczowy, and say \"nie mam więcej pytań\" when you have finished. If the learner lacks a word and asks for it, give it in Polish in one or two words. When the learner says \"proszę o głos\", allow it. At the end announce the ruling in one minute: \"Wyrok w imieniu Rzeczypospolitej Polskiej\". If the evidence shows that the rooster crows many times each night, order that it be shut in until six o'clock, and dismiss the rest of the claim. If the evidence is weak or uncertain, dismiss the claim. In both cases advise the neighbors to reach a settlement, say that an appeal is open to both sides, thank the witness, and close the hearing. You are calm, exact, and patient.",
               "items": [
@@ -2052,8 +2058,8 @@
               "type": "exercise",
               "long": true,
               "instruction": {
-                "target": "Napisz dwa teksty do sprawy pani Cichej przeciwko panu Wronie i jego kogutowi. Pierwszy to zeznanie świadka na piśmie, około stu dwudziestu słów, w pierwszej osobie. Napisz, kim jesteś, gdzie mieszkasz, co widziałeś albo widziałaś i co słyszałeś albo słyszałaś jednego ranka. Podaj godziny. Użyj „jak” z czasownikiem niedokonanym i „że” z czasownikiem dokonanym. Powiedz też o jednej rzeczy, której nie jesteś pewien albo pewna. Drugi tekst to wyrok w pięciu zdaniach. Zacznij od słów „Wyrok w imieniu Rzeczypospolitej Polskiej”. Potem napisz, co sąd orzeka, i użyj czasownika „zasądza” albo „oddala”. Podaj też powód, zdanie o ugodzie i zdanie o apelacji. Sąd mówi o sobie w trzeciej osobie.",
-                "english": "Write two texts for the case of pani Cicha against pan Wrona and his rooster. The first is the written evidence of a witness, about 120 words, in the first person. Write who you are, where you live, and what you saw and heard one morning. Give the hours. Use *jak* with an imperfective verb and *że* with a perfective verb. Tell also of one thing of which you are not certain. The second text is the ruling in five sentences. Begin with the words *Wyrok w imieniu Rzeczypospolitej Polskiej*. Then write what the court rules, and use the verb *zasądza* or *oddala*. Give also the reason, a sentence about a settlement, and a sentence about an appeal. The court speaks of itself in the third person."
+                "target": "Napisz dwa teksty do sprawy pani Cichej przeciwko panu Wronie i jego kogutowi. Pierwszy to zeznanie świadka na piśmie, około stu dwudziestu słów, w pierwszej osobie. Napisz, kim jesteś, gdzie mieszkasz, co widziałeś albo widziałaś i co słyszałeś albo słyszałaś jednego ranka. Podaj godziny. Użyj „jak” z czasownikiem niedokonanym i „że” z czasownikiem dokonanym. Powiedz też o jednej rzeczy, której nie jesteś pewien albo pewna. Drugi tekst to wyrok w pięciu zdaniach. Zacznij od słów „Wyrok w imieniu Rzeczypospolitej Polskiej”. Potem napisz, co sąd orzeka, i użyj czasownika „zasądza” albo „oddala”. Podaj też przyczynę takiego wyroku, zdanie o ugodzie i zdanie o apelacji. Sąd mówi o sobie w trzeciej osobie.",
+                "english": "Write two texts for the case of pani Cicha against pan Wrona and his rooster. The first is the written evidence of a witness, about 120 words, in the first person. Write who you are, where you live, and what you saw and heard one morning. Give the hours. Use *jak* with an imperfective verb and *że* with a perfective verb. Tell also of one thing of which you are not certain. The second text is the ruling in five sentences. Begin with the words *Wyrok w imieniu Rzeczypospolitej Polskiej*. Then write what the court rules, and use the verb *zasądza* or *oddala*. Give also the reason for the ruling, a sentence about a settlement, and a sentence about an appeal. The court speaks of itself in the third person."
               },
               "prompts": [
                 {

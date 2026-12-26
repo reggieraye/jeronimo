@@ -981,8 +981,8 @@
                   "english": "When the clerk says no, first grant that he or she is right, and then go on asking: *Rozumiem, ale czy jest jakieś inne wyjście?*, _I understand, but is there some other way out?_ The conditional is more polite than *chcę*, _I want_, and *muszę*, _I must_. A man asks *Czy mógłbym rozmawiać z kierownikiem?*, _could I speak with the manager?_ A woman asks *Czy mogłabym rozmawiać z kierownikiem?*"
                 },
                 {
-                  "target": "W „Szkicach węglem” Sienkiewicza wójt mówi do pisarza *pan*, a pisarz do wójta tylko *wy*: *Przeczytajcie, mówię*. Wójt stoi wyżej w urzędzie, ale to pisarz umie pisać. Dziś obie strony okienka mówią do siebie tak samo: *proszę pana*, *proszę pani*.",
-                  "english": "In Sienkiewicz’s Szkice węglem the mayor says *pan* to the clerk, and the clerk says only *wy* to the mayor: *Przeczytajcie, mówię*, _read it out, I tell you_. The mayor stands higher in the office, but it is the clerk who knows how to write. Today both sides of the window address each other in the same way: *proszę pana*, *proszę pani*."
+                  "target": "W „Szkicach węglem” Sienkiewicza wójt mówi do pisarza *pan*, a pisarz do wójta tylko *wy*: *Przeczytajcie, mówię*. Wójt stoi wyżej w urzędzie, ale to pisarz umie pisać po urzędowemu. Dziś obie strony okienka mówią do siebie tak samo: *proszę pana*, *proszę pani*.",
+                  "english": "In Sienkiewicz’s Szkice węglem the mayor says *pan* to the clerk, and the clerk says only *wy* to the mayor: *Przeczytajcie, mówię*, _read it out, I tell you_. The mayor stands higher in the office, but it is the clerk who knows how to write in the official style. Today both sides of the window address each other in the same way: *proszę pana*, *proszę pani*."
                 },
                 {
                   "target": "Okienko z czasów komunizmu pokazuje komedia „Miś” Stanisława Barei z 1981 roku. Polacy cytują ją do dziś. Pracownik lotniska szuka w niej w podręczniku gotowej odpowiedzi dla pasażera, który za dużo pyta. Klient też powinien mieć kilka gotowych zdań.",
@@ -1392,7 +1392,7 @@
                   ]
                 },
                 {
-                  "prompt": "Please bring in the missing document by Friday. (A clerk speaks. Use proszę.)",
+                  "prompt": "Please bring in the missing document by Friday. (A clerk speaks. Use “proszę”.)",
                   "answers": [
                     "Proszę donieść brakujący dokument do piątku.",
                     "Proszę do piątku donieść brakujący dokument.",
@@ -1855,7 +1855,9 @@
                   "answers": [
                     "Wypełnić",
                     "wypełnić",
-                    "Wypełnić drukowanymi literami."
+                    "Wypełnić drukowanymi literami.",
+                    "Na formularzu: Wypełnić drukowanymi literami.",
+                    "Na formularzu: wypełnić drukowanymi literami."
                   ],
                   "items": [
                     "pl.rule.three-kinds-of-instruction",
@@ -1867,7 +1869,9 @@
                   "answers": [
                     "Zaloguj",
                     "zaloguj",
-                    "Zaloguj się przez profil zaufany."
+                    "Zaloguj się przez profil zaufany.",
+                    "Na stronie internetowej: Zaloguj się przez profil zaufany.",
+                    "Na stronie internetowej: zaloguj się przez profil zaufany."
                   ],
                   "items": [
                     "pl.rule.three-kinds-of-instruction",
