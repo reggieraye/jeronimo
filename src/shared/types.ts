@@ -63,6 +63,8 @@ export interface PackManifest {
    * learner's name takes, and `from` names where the course's art comes from. The rest of the welcome is the app's own.
    */
   welcome?: { hello: string; english: string; from: string };
+  /** Congratulations and good luck in the language, which close the message at the end of the course. */
+  farewell?: string;
   /** The whole course in order: levels, their units, and each unit's sections. */
   course: CourseLevel[];
 }
@@ -607,6 +609,8 @@ export interface Bridge {
   selectProfile(id: number): Promise<void>;
   /** Removes a profile with its coursework, its keys, and its recordings. Nothing of it can be brought back. */
   removeProfile(id: number): Promise<void>;
+  /** The codes of the languages in which the learner has finished a placement test. */
+  placementsTaken(id: number): Promise<string[]>;
   setEnrollments(id: number, enrollments: Enrollment[]): Promise<Profile>;
   updatePreferences(id: number, changes: Partial<Preferences>): Promise<Profile>;
   /** Opens the system folder chooser. Resolves to null if the learner cancels. */

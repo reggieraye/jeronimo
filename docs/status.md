@@ -2,7 +2,7 @@
 
 Where the build stands, what is unfinished, and the next step. Rewrite this at the end of every session. Decisions are in `docs/decisions.md`, and this document does not repeat them.
 
-Last written on December 25, 2026.
+Last written on December 26, 2026.
 
 ## Where things stand
 
@@ -32,6 +32,8 @@ Reggie judges search and the Artwork page, and gives his list of small faults in
 - **A profile can be removed** from "Your data" in Settings.
 - Claude saw search and the Artwork page working in the app. Nobody has pressed the removal of a profile in the running app.
 - The mockups for search are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.
+
+**Built on December 26:** the page that closes a course (`src/renderer/src/screens/Farewell.tsx`), which no course can reach until its C1 is whole, and which Claude saw only through a temporary switch. "Retake the test" and "Not written yet" in Settings. The Artwork page keeps its list under an enlarged work, so that closing the work returns to the same place. Reggie has approved search and the Artwork page.
 
 **Known weaknesses of search:** a short English word such as "by" brings a long list, because it stands in most captions. A form of a word is traced to its dictionary form only when the whole form is typed.
 

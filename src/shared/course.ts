@@ -70,6 +70,14 @@ export function locate(pack: LoadedPack, sectionId: string): Place | null {
   return null;
 }
 
+/** True for the section that closes a whole course: the last one of the last level, with every section before it written. */
+export function closesCourse(pack: LoadedPack, sectionId: string): boolean {
+  const levels = outline(pack);
+  const last = levels.at(-1);
+  const sections = levels.flatMap((l) => l.units.flatMap((u) => u.sections));
+  return last?.level === LEVELS.at(-1)!.name && sections.every((s) => s.id !== null) && sections.at(-1)?.id === sectionId;
+}
+
 /** "Level A1, Unit 2", as it is written wherever the app says where a section sits. */
 export function placeName(place: Place): string {
   return `Level ${place.level}, Unit ${place.unit}`;

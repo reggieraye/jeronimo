@@ -60,7 +60,7 @@ export function Artwork({
           </button>
         </div>
         <div className="page-center from-top">
-          {one && record ? (
+          {one && record && (
             <div className="column artwork">
               <button className="quiet artwork-back" onClick={() => setOne(null)}>
                 Artwork
@@ -76,8 +76,9 @@ export function Artwork({
                 </button>
               </figure>
             </div>
-          ) : (
-            <div className="column artwork">
+          )}
+          {/* The list stays on the page under an enlarged work, so that its pictures keep their places for the return. */}
+            <div className="column artwork" hidden={one !== null}>
               <div className="contents-head">
                 <button className="quiet artwork-back" onClick={onContents}>
                   {pack.manifest.name}
@@ -100,7 +101,6 @@ export function Artwork({
                 </section>
               ))}
             </div>
-          )}
         </div>
       </div>
     </div>

@@ -63,3 +63,16 @@ describe('search within a course', () => {
     expect(find('   ')).toEqual([]);
   });
 });
+
+describe('the end of a course', () => {
+  it('is not reached in a course whose last level is not written', async () => {
+    const { closesCourse } = await import('../src/shared/course');
+    const last = pack.sections.at(-1)!.id;
+    expect(closesCourse(pack, last)).toBe(false);
+    const whole = { ...pack, manifest: { ...pack.manifest, course: [...pack.manifest.course.slice(0, -1), { ...pack.manifest.course.at(-1)!, level: 'C1' }].filter((l) => l.units.every((u) => u.sections.every((s) => s.file))) } };
+    const sections = whole.manifest.course.flatMap((l) => l.units.flatMap((u) => u.sections)).length;
+    const cut = { ...whole, sections: pack.sections.slice(pack.sections.length - sections) };
+    expect(closesCourse(cut, last)).toBe(true);
+    expect(closesCourse(cut, cut.sections[0]!.id)).toBe(false);
+  });
+});

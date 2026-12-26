@@ -91,6 +91,7 @@ export function Settings({
   const [exported, setExported] = useState('');
   const [spent, setSpent] = useState(0);
   const [withWork, setWithWork] = useState<string[]>([]);
+  const [taken, setTaken] = useState<string[]>([]);
   // Removing a profile takes two presses. The second is asked for in the button itself.
   const [removing, setRemoving] = useState(false);
   const remove = async () => {
@@ -116,12 +117,14 @@ export function Settings({
   useEffect(() => {
     void bridge().keyStatus(profile.id).then(setStatus);
     void bridge().spending(profile.id).then(setSpent);
+    void bridge().placementsTaken(profile.id).then(setTaken);
   }, [profile.id]);
 
   const setEnrollments = async (enrollments: Enrollment[]) => onProfile(await bridge().setEnrollments(profile.id, enrollments));
   const update = async (changes: Partial<Preferences>) => onProfile(await bridge().updatePreferences(profile.id, changes));
 
-  const tested = profile.enrollments.flatMap((e) => packs.filter((p) => p.manifest.code === e.code && p.placement));
+  // Every language the learner has added is listed, so that the list agrees with the languages above it. One with no test yet says so.
+  const tested = profile.enrollments.flatMap((e) => packs.filter((p) => p.manifest.code === e.code));
 
   return (
     <div className="theme">
@@ -165,12 +168,16 @@ export function Settings({
               <section className="settings-group">
                 <h2 className="t-rule-heading">Placement tests</h2>
                 <div>
-                  {tested.map(({ manifest }) => (
+                  {tested.map(({ manifest, placement }) => (
                     <div key={manifest.code} className="row">
                       <p className="t-body">{manifest.name}</p>
-                      <button className="quiet" onClick={() => onPlacement(manifest.code)}>
-                        Take the test
-                      </button>
+                      {placement ? (
+                        <button className="quiet" onClick={() => onPlacement(manifest.code)}>
+                          {taken.includes(manifest.code) ? 'Retake the test' : 'Take the test'}
+                        </button>
+                      ) : (
+                        <p className="t-gloss placement-none">Not written yet</p>
+                      )}
                     </div>
                   ))}
                 </div>

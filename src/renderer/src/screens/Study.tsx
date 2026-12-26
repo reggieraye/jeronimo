@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
-import { locate, placeName } from '../../../shared/course';
+import { closesCourse, locate, placeName } from '../../../shared/course';
 import type { LoadedPack, Position, Profile, ReviewSession, StudyState } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
 import { Artwork } from './Artwork';
 import { Contents } from './Contents';
+import { Farewell } from './Farewell';
 import { Placement } from './Placement';
 import { ReviewScreen } from './ReviewScreen';
 import { SectionScreen } from './SectionScreen';
@@ -18,6 +19,7 @@ type Stage =
   | { name: 'review'; session: ReviewSession }
   | { name: 'contents'; state: StudyState }
   | { name: 'artwork'; state: StudyState }
+  | { name: 'farewell' }
   | { name: 'section'; id: string; position: Position; openAt?: Position; state: StudyState };
 
 /** Where the learner stands, as it is written wherever the app says so. */
@@ -115,6 +117,9 @@ export function Study({
       );
     }
 
+    case 'farewell':
+      return <Farewell pack={pack} onContents={() => void showContents()} onHome={onHome} onSettings={onSettings} />;
+
     case 'artwork': {
       const { state } = stage;
       return (
@@ -146,6 +151,7 @@ export function Study({
           ahead={(id) => stage.state.placed && id !== stage.state.next && !stage.state.behind.includes(id)}
           onOpenSection={(id, at) => setStage({ name: 'section', id, position: id === stage.state.next ? stage.state.position : { part: 0, page: 0 }, openAt: at, state: stage.state })}
           onContents={() => void showContents()}
+          onFinished={closesCourse(pack, section.id) ? () => setStage({ name: 'farewell' }) : undefined}
           onHome={onHome}
         />
       );

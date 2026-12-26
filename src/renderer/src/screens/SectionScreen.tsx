@@ -50,6 +50,7 @@ export function SectionScreen({
   welcome = false,
   ahead = () => false,
   onOpenSection,
+  onFinished,
   onContents,
   onHome,
 }: {
@@ -72,6 +73,8 @@ export function SectionScreen({
   ahead?: (sectionId: string) => boolean;
   /** Opens another section at a page, from a result of a search. Without it the lesson has no search. */
   onOpenSection?: (sectionId: string, at: Position) => void;
+  /** Where finishing the section leads, when it is not the contents: the message that closes a course. */
+  onFinished?: () => void;
   /** Returns to the contents of the course. */
   onContents: () => void;
   onHome: () => void;
@@ -153,7 +156,7 @@ export function SectionScreen({
     } else if (!lastPart) go({ part: at.part + 1, page: 0 }, true);
     else {
       // The contents are read afresh once the section is recorded as finished.
-      void Promise.resolve(onPosition?.(at, true)).then(onContents);
+      void Promise.resolve(onPosition?.(at, true)).then(onFinished ?? onContents);
     }
   };
 

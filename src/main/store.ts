@@ -850,6 +850,12 @@ export class Store {
     return row as unknown as PlacementRow;
   }
 
+  /** The languages in which the learner has finished a placement test. */
+  placedLanguages(profileId: number): string[] {
+    const rows = this.db.prepare('SELECT DISTINCT language FROM placement WHERE profile_id = ? AND finished_at IS NOT NULL').all(profileId);
+    return rows.map((row) => (row as { language: string }).language);
+  }
+
   /** Every test taken in a language, oldest first. */
   placements(profileId: number, language: string): PlacementRow[] {
     return this.db.prepare('SELECT * FROM placement WHERE profile_id = ? AND language = ? ORDER BY id').all(profileId, language) as unknown as PlacementRow[];

@@ -241,6 +241,7 @@ void app.whenReady().then(() => {
   ipcMain.handle('profiles', () => ({ profiles: store.profiles(), current: store.current() }));
   ipcMain.handle('createProfile', (_e, input: NewProfile) => store.createProfile(input));
   ipcMain.handle('selectProfile', (_e, id: number) => store.setCurrent(id));
+  ipcMain.handle('placementsTaken', (_e, id: number) => store.placedLanguages(id));
   ipcMain.handle('removeProfile', async (_e, id: number) => {
     store.deleteProfile(id);
     await vault.forget(id);

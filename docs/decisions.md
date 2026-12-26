@@ -2,6 +2,11 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 26, 2026
+
+- A course closes with a message from Reggie, in his own words, on a page of its own after the last test of Level C1. The pack gives its last line in the language, and the painting of the tile stands below it, whole. The words stand for now, and he may change them. `docs/brief.md`, "Screens".
+- In Settings, every language the learner has added is listed under "Placement tests". One with no test says "Not written yet", and one already taken says "Retake the test". `docs/brief.md`, "Screens".
+
 ## December 25, 2026
 
 - The draft labels come off all of Polish for the time being. Reggie has clicked through almost all of it and listened to it, and a native speaker will review it soon. This is not yet his approval of the units. `packs/pl/pack.json`, and `docs/status.md`, "The next step".

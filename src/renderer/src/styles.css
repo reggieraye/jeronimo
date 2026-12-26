@@ -1808,3 +1808,31 @@ img.in-line {
 [hidden] {
   display: none !important;
 }
+
+/* A language whose placement test is not written says so where the link would stand, at the height of a link. */
+.placement-none {
+  padding: var(--space-edge) 0;
+}
+
+/* ---------- The end of a course ---------- */
+
+.column.farewell {
+  max-width: 620px;
+  gap: var(--space-group);
+  padding-bottom: var(--space-block);
+}
+.farewell-art {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-label);
+  margin: 0;
+}
+.farewell-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.farewell-back {
+  align-self: flex-start;
+  padding: 0;
+}
