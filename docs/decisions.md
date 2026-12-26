@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 26, 2026
 
+- A right answer in a review shows a check at the end of the field for a moment before the next card. `docs/brief.md`, "Screens".
+- The opening of the placement test reads: "The test covers reading, listening, writing, and speaking. It takes about 15 minutes. The result will determine your place in this course, although you can change it manually if you wish."
+- The magnifying glass of a search field has the quiet color of the words beside it.
+- While part of a lesson's page lies below the window, its scroll bar takes the ink of the language. Built for Reggie to judge, and he has not yet said that it is enough.
 - Siemiradzki's *Pochodnie Nerona* is approved as the plate of the lesson on idioms from the Bible and antiquity. `packs/pl/art/art.json`.
 - Stories stay stories, in every course. A tale told as a tale is not softened, even where it is doubted. A sentence that reads as history reported, on a thin source, may carry a short qualifier. The doubted tales already in Polish stay as they are. Reggie's words: "in general keep stories story-ful". `docs/course.md`, "Writing a lesson", and the author's and proofreader's briefs.
 - Polish C1 is taken up again on December 26, while the list of small faults waits for Reggie.

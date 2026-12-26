@@ -470,8 +470,11 @@ export function Placement({
           {start && (
             <div className="column">
               <h1 className="t-section-title">{pack.manifest.name} Placement Test</h1>
-              <p className="t-body">The test covers reading, listening, writing, and speaking, and takes about 15 minutes. You will need to hear recordings and to speak aloud.</p>
-              {placed && <p className="t-body">The result will move your place in the course. Your answers, scores, and reviews are all kept.</p>}
+              <p className="t-body">The test covers reading, listening, writing, and speaking. It takes about 15 minutes.</p>
+              <p className="t-body">
+                The result will determine your place in this course, although you can change it manually if you wish.
+                {placed && ' Your answers, scores, and reviews are all kept.'}
+              </p>
               {!start.ready && <p className="t-body">The test needs a key for each of the four services. Enter them in Settings.</p>}
               <div>
                 <button className="action" disabled={!start.ready} onClick={() => setBegun(true)}>

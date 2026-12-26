@@ -11,7 +11,7 @@ interface Queued extends ReviewCard {
 }
 
 /**
- * One review per screen. A right answer moves straight on. A wrong one shows
+ * One review per screen. A right answer shows a check for a moment and moves on. A wrong one shows
  * the accepted answer at once, and the card returns later in the session.
  */
 export function ReviewScreen({
@@ -36,6 +36,8 @@ export function ReviewScreen({
   const [answer, setAnswer] = useState('');
   const [missed, setMissed] = useState<ReviewResult | null>(null);
   const [busy, setBusy] = useState(false);
+  // A right answer shows a check for a moment, so that the learner knows it was right, and then the next card comes.
+  const [right, setRight] = useState(false);
   const began = useRef(Date.now());
   const shown = useRef(Date.now());
   const field = useRef<HTMLInputElement>(null);
@@ -59,12 +61,13 @@ export function ReviewScreen({
     let next = index + 1;
     while (timeUp && next < current.length && !current[next]!.again) next += 1;
     setMissed(null);
+    setRight(false);
     setAnswer('');
     setIndex(next);
   };
 
   const submit = async () => {
-    if (busy) return;
+    if (busy || right) return;
     if (missed) return advance(queue);
     if (!answer.trim()) return;
     setBusy(true);
@@ -78,7 +81,10 @@ export function ReviewScreen({
         Date.now() - shown.current,
         !card.again,
       );
-      if (result.correct) advance(queue);
+      if (result.correct) {
+        setRight(true);
+        setTimeout(() => advance(queue), 700);
+      }
       else {
         const longer = [...queue, { ...card, again: true }];
         setQueue(longer);
@@ -114,6 +120,7 @@ export function ReviewScreen({
           <div className="block">
             <p className="t-instruction">{card.instruction}</p>
             <p className="t-prompt">{card.prompt}</p>
+            <div className="review-answer">
             <input
               ref={field}
               className="field"
@@ -121,10 +128,16 @@ export function ReviewScreen({
               autoComplete="off"
               autoCapitalize="off"
               spellCheck={false}
-              readOnly={missed !== null}
+              readOnly={missed !== null || right}
               value={answer}
               onChange={(event) => setAnswer(event.target.value)}
             />
+            {right && (
+              <svg className="check" viewBox="0 0 20 20" role="img" aria-label="Right">
+                <path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" strokeWidth="2" />
+              </svg>
+            )}
+            </div>
             {missed && (
               <div className="correction">
                 <p className="t-label">Answer</p>
@@ -137,7 +150,7 @@ export function ReviewScreen({
           <button type="button" className="quiet" onClick={onBack}>
             Back
           </button>
-          <button type="submit" className="action" disabled={busy || (!missed && !answer.trim())}>
+          <button type="submit" className="action" disabled={busy || right || (!missed && !answer.trim())}>
             Continue
           </button>
         </div>

@@ -113,6 +113,24 @@ export function SectionScreen({
     main.current?.scrollTo({ top: 0 });
   }, [at, searching]);
 
+  // While part of a page lies below the window, the scroll bar takes the ink of the language, so that the learner
+  // does not go on past text they have not seen. Pictures change the height of a page as they load.
+  const [below, setBelow] = useState(false);
+  useEffect(() => {
+    const pane = main.current;
+    if (!pane) return;
+    const measure = () => setBelow(pane.scrollHeight - pane.scrollTop - pane.clientHeight > 24);
+    measure();
+    pane.addEventListener('scroll', measure, { passive: true });
+    const watch = new ResizeObserver(measure);
+    watch.observe(pane);
+    for (const child of Array.from(pane.children)) watch.observe(child);
+    return () => {
+      pane.removeEventListener('scroll', measure);
+      watch.disconnect();
+    };
+  }, [at, searching]);
+
   // Going on with Continue counts as progress. A part opened from the menu is read without being reached, and going on
   // from a page that lies behind the furthest one changes nothing. Going on from a page ahead of it does count, so that a
   // learner who has jumped ahead is not left with a bar that never moves again.
@@ -266,7 +284,7 @@ export function SectionScreen({
           )}
         </nav>
 
-        <div className="main" ref={main}>
+        <div className={`main${below ? ' more' : ''}`} ref={main}>
           {searching && (
             <div className="stage">
               <div className="search-page">

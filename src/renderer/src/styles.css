@@ -1610,7 +1610,9 @@ button.rail-item:hover {
   flex: none;
   width: 20px;
   height: 20px;
-  color: var(--ink);
+  /* The glass is as quiet as the words beside it. */
+  color: var(--muted);
+  opacity: 0.7;
 }
 .search input {
   flex: 1;
@@ -1846,4 +1848,22 @@ img.in-line {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
+}
+
+/* A right answer in a review: a check at the end of the field, in the ink of the language. */
+.review-answer {
+  position: relative;
+  width: 100%;
+}
+.review-answer .check {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink);
+}
+
+/* While part of a lesson's page lies below the window, its scroll bar takes the ink of the language. */
+.main.more::-webkit-scrollbar-thumb {
+  background-color: var(--ink);
 }
