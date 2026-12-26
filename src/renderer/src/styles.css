@@ -300,10 +300,10 @@ a {
 /* OUTLINE. The section's name and its parts, all at small size. */
 .t-rail-title {
   margin: 0;
-  /* The name of the lesson: the face of the left column, at the size of the text, strong. */
+  /* The name of the lesson: the face of the left column, at the size of the text. Its size sets it apart, so it needs no weight. */
   font-family: var(--font-rail);
   font-size: var(--size-text);
-  font-weight: var(--weight-strong);
+  font-weight: var(--weight-plain);
   line-height: 26px;
   color: var(--text);
 }

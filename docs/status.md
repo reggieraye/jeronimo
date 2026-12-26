@@ -24,6 +24,14 @@ Last written on December 26, 2026.
 
 Reggie judges search and the Artwork page, and gives his list of small faults in the app. Those are fixed next. Polish C1 and the check of the older German and Spanish lessons against the author's brief are in phase 9.
 
+**Slang in Spanish and German, to do in phase 9.** Reggie decided on December 26 that every course teaches the slang of the learner's variety, a little in B2 and at least one unit at C1 (`docs/course.md`, "Levels, units, and lessons"). Polish fits. Spanish and German do not yet:
+
+- **Spanish B2, Units 1 and 2** (written and approved) have no slang. Add a few of the commonest words of each variety to their conversations and listening pieces, a few at a time. For Mexican Spanish these are *qué padre*, *chido*, *órale*, *dale*, and *naco*, and the like. Each variant the pack offers needs its own.
+- **German B2** has no written units yet. When they are outlined, their conversations and listening pieces get a little everyday slang.
+- **The outlines of Spanish B2, Units 3 to 8, and of all German B2** are written with this in mind, and `docs/outlines/sequence.md` is checked against it.
+- **C1** is covered in the sequence as it stands: Spanish has units on the Spanish of Mexico, of Colombia and the Caribbean, of Argentina, and of Spain, and German has "Colloquial and Regional Speech". Their outlines must give slang a lesson, and must not leave it to the regional grammar alone.
+- **The supplements** `tools/briefs/language-spanish.md` and `language-german.md` do not yet tell an author this. Add it before the next Spanish or German unit is written.
+
 **Built on December 25, and waiting for Reggie's judgment:**
 
 - **Search on the Contents page** (`src/shared/search.ts`, `src/renderer/src/parts/Search.tsx`). It is one line with a magnifying glass, which Reggie approved. It finds vocabulary, lessons, grammar, readings, passages to learn by heart, and artwork. A result opens its lesson at the page it is on, and that is not counted as progress.
