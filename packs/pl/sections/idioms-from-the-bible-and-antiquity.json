@@ -384,8 +384,8 @@
                     "target": "parable",
                     "english": ""
                   },
-                  "example": "Ta przypowieść ma tylko czternaście zdań.",
-                  "exampleGloss": "This parable has only fourteen sentences."
+                  "example": "Każde dziecko zna tę przypowieść.",
+                  "exampleGloss": "Every child knows this parable."
                 },
                 {
                   "headword": "kraina, krainy",
@@ -429,7 +429,7 @@
                 {
                   "headword": "najemnik, najemnicy",
                   "gloss": {
-                    "target": "dawniej: człowiek, który pracuje u kogoś za pieniądze; dziś: żołnierz, który walczy za pieniądze",
+                    "target": "dawniej: człowiek, który pracował u kogoś za pieniądze; dziś: żołnierz, który walczy za pieniądze",
                     "english": "a hired man, a mercenary: in the past, a person who worked for another for money. Today, a soldier who fights for money"
                   },
                   "english": {
@@ -688,8 +688,8 @@
               },
               "body": [
                 {
-                  "target": "Te zwroty zna cała Europa i większość historii już znasz. Nowa jest tylko polska forma. Są dwie takie formy. W pierwszej z imienia albo z nazwy miejsca robi się przymiotnik. Od imienia człowieka tworzy go końcówka *-owy*: *Syzyf* i *syzyfowy*, *Hiob* i *hiobowy*. Od nazwy miejsca tworzy go końcówka *-ski*, a słowo przed nią często się zmienia: *Egipt* i *egipski*, *Troja* i *trojański*, *Gordion* i *gordyjski*.",
-                  "english": "All Europe knows these phrases, and you know most of the stories already. Only the Polish form is new. There are two such forms. In the first, an adjective is made from the name of a person or of a place. From the name of a person it is made with the ending *-owy*: *Syzyf*, _Sisyphus_, and *syzyfowy*, *Hiob*, _Job_, and *hiobowy*. From the name of a place it is made with the ending *-ski*, and the word before it often changes: *Egipt*, _Egypt_, and *egipski*, *Troja*, _Troy_, and *trojański*, *Gordion*, _Gordium_, and *gordyjski*."
+                  "target": "Te zwroty zna cała Europa i większość historii już znasz. Nowa jest tylko polska forma. Są dwie takie formy. W pierwszej z imienia albo z nazwy miejsca robi się przymiotnik. Od imienia człowieka tworzy go przyrostek *-owy*: *Syzyf* i *syzyfowy*, *Hiob* i *hiobowy*. Od nazwy miejsca tworzy go przyrostek *-ski*, a słowo przed nim często się zmienia: *Egipt* i *egipski*, *Troja* i *trojański*, *Gordion* i *gordyjski*.",
+                  "english": "All Europe knows these phrases, and you know most of the stories already. Only the Polish form is new. There are two such forms. In the first, an adjective is made from the name of a person or of a place. From the name of a person it is made with the suffix *-owy*: *Syzyf*, _Sisyphus_, and *syzyfowy*, *Hiob*, _Job_, and *hiobowy*. From the name of a place it is made with the suffix *-ski*, and the word before it often changes: *Egipt*, _Egypt_, and *egipski*, *Troja*, _Troy_, and *trojański*, *Gordion*, _Gordium_, and *gordyjski*."
                 },
                 {
                   "target": "W tych zwrotach przymiotnik pisze się małą literą, bo nie mówi on o samym Syzyfie, tylko o tym, jaka jest praca. Angielski ma tu wielką literę, więc łatwo o błąd. Przymiotnik odmienia się razem z rzeczownikiem: *Mam dość syzyfowej pracy*, *Dzwonił z hiobową wieścią*.",
@@ -1054,7 +1054,7 @@
                         "target": "biernik",
                         "english": "accusative"
                       },
-                      "*Nie będę rzucać pereł przed wieprze.*"
+                      "*Po co rzucać perły przed wieprze?*"
                     ]
                   }
                 ]
@@ -1665,6 +1665,9 @@
                   "prompt": "Co młodszy syn zrobił ze swoją częścią majątku?",
                   "answers": [
                     "Roztrwonił ją.",
+                    "Młodszy syn ją roztrwonił.",
+                    "On ją roztrwonił.",
+                    "Syn ją roztrwonił.",
                     "Roztrwonił swoją część majątku.",
                     "Roztrwonił swoją część.",
                     "Roztrwonił wszystko.",
@@ -1699,6 +1702,12 @@
                   "prompt": "Jak dziś powiemy zdanie „Jużem nie jest godzien być zwan synem twoim”?",
                   "answers": [
                     "Już nie jestem godny nazywać się twoim synem.",
+                    "Już nie jestem godzien nazywać się twoim synem.",
+                    "Nie jestem już godzien nazywać się twoim synem.",
+                    "Już nie jestem godny, by nazywać się twoim synem.",
+                    "Nie jestem już godny, by nazywać się twoim synem.",
+                    "Już nie jestem godny, żeby nazywano mnie twoim synem.",
+                    "Nie jestem już godny, żeby nazywano mnie twoim synem.",
                     "Już nie jestem godny być nazywany twoim synem.",
                     "Już nie jestem godny być nazywanym twoim synem.",
                     "Nie jestem już godny nazywać się twoim synem.",
@@ -1734,7 +1743,7 @@
                   ]
                 },
                 {
-                  "prompt": "Ilu ludzi stracił Odyseusz, kiedy patrzył na Charybdę, i kto ich porwał?",
+                  "prompt": "Ilu ludzi stracił Odyseusz, kiedy wszyscy patrzyli na Charybdę, i kto ich porwał?",
                   "answers": [
                     "Stracił sześciu ludzi, których porwała Skilla.",
                     "Stracił sześciu ludzi, których porwała Scylla.",
