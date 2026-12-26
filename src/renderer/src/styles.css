@@ -297,12 +297,14 @@ a {
   padding-bottom: var(--space-label);
 }
 
-/* OUTLINE. The section's name at text size, its parts at small size. */
+/* OUTLINE. The section's name and its parts, all at small size. */
 .t-rail-title {
   margin: 0;
-  font-size: var(--size-text);
+  /* The name of the lesson is set as everything else in the left column is. */
+  font-family: var(--font-rail);
+  font-size: var(--size-small);
   font-weight: var(--weight-plain);
-  line-height: 1.3;
+  line-height: 20px;
   color: var(--text);
 }
 .t-rail {
@@ -1076,7 +1078,6 @@ input[type='radio']:checked {
 /* The review and the placement test have a name in place of a lesson. */
 .rail .t-rail-title {
   margin-top: calc(var(--line) * 2);
-  line-height: 26px;
   text-wrap: balance;
 }
 /* The rule stands midway between the place and the name of the lesson. */
@@ -1086,7 +1087,7 @@ input[type='radio']:checked {
   margin: calc(var(--line) * 1.5) 0;
   background: var(--rule);
 }
-/* The name of the lesson, at the size of the text, and a line below it the parts. */
+/* The name of the lesson, and a line below it the parts. */
 .rail .t-rail-title.rail-title {
   margin: 0 0 var(--line);
 }

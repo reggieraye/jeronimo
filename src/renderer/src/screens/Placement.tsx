@@ -473,7 +473,7 @@ export function Placement({
               <p className="t-body">The test covers reading, listening, writing, and speaking. It takes about 15 minutes.</p>
               <p className="t-body">
                 The result will determine your place in this course, although you can change it manually if you wish.
-                {placed && ' Your answers, scores, and reviews are all kept.'}
+                {placed && ' Your existing answers, scores, and reviews are all kept.'}
               </p>
               {!start.ready && <p className="t-body">The test needs a key for each of the four services. Enter them in Settings.</p>}
               <div>

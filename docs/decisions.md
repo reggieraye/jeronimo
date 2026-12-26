@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 26, 2026
 
+- In the left column of a lesson, the lesson's name is set as the rest of the column is, in the Outline role at 15, and no longer at the size of the text. No new role was needed. `docs/design.md`, "Outline".
+- For a learner who already has a place, the opening of the placement test adds: "Your existing answers, scores, and reviews are all kept."
 - A right answer in a review shows a check at the end of the field for a moment before the next card. `docs/brief.md`, "Screens".
 - The opening of the placement test reads: "The test covers reading, listening, writing, and speaking. It takes about 15 minutes. The result will determine your place in this course, although you can change it manually if you wish."
 - The magnifying glass of a search field has the quiet color of the words beside it.
