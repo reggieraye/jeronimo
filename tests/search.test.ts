@@ -69,10 +69,10 @@ describe('the end of a course', () => {
     const { closesCourse } = await import('../src/shared/course');
     const last = pack.sections.at(-1)!.id;
     expect(closesCourse(pack, last)).toBe(false);
-    const whole = { ...pack, manifest: { ...pack.manifest, course: [...pack.manifest.course.slice(0, -1), { ...pack.manifest.course.at(-1)!, level: 'C1' }].filter((l) => l.units.every((u) => u.sections.every((s) => s.file))) } };
-    const sections = whole.manifest.course.flatMap((l) => l.units.flatMap((u) => u.sections)).length;
-    const cut = { ...whole, sections: pack.sections.slice(pack.sections.length - sections) };
-    expect(closesCourse(cut, last)).toBe(true);
+    // A course of one whole level, the last one, ends with its last section.
+    const unit = pack.manifest.course[0]!.units[0]!;
+    const cut = { ...pack, manifest: { ...pack.manifest, course: [{ level: 'C1', units: [unit] }] }, sections: pack.sections.slice(0, unit.sections.length) };
+    expect(closesCourse(cut, cut.sections.at(-1)!.id)).toBe(true);
     expect(closesCourse(cut, cut.sections[0]!.id)).toBe(false);
   });
 });
