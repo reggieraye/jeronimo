@@ -164928,5 +164928,7007 @@
         ]
       }
     }
+  },
+  {
+    "id": "pl.chunk.ustawa-zasadnicza",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8200,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ustawa zasadnicza",
+        "promptIsTarget": true,
+        "answers": [
+          "basic law",
+          "the basic law",
+          "constitution",
+          "the constitution",
+          "fundamental law"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "basic law (another name for the constitution)",
+        "answers": [
+          "ustawa zasadnicza",
+          "ustawa zasadnicza, ustawy zasadnicze",
+          "Ustawa zasadnicza",
+          "Ustawa zasadnicza, ustawy zasadnicze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.preambula",
+    "type": "word",
+    "level": "C1",
+    "rank": 9500,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "preambuła, preambuły",
+        "promptIsTarget": true,
+        "answers": [
+          "preamble",
+          "a preamble",
+          "the preamble"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "preamble",
+        "answers": [
+          "preambuła, preambuły",
+          "preambuła",
+          "Preambuła, preambuły",
+          "Preambuła"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ustep",
+    "type": "word",
+    "level": "C1",
+    "rank": 5200,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ustęp, ustępy",
+        "promptIsTarget": true,
+        "answers": [
+          "section",
+          "a section",
+          "passage",
+          "a passage",
+          "paragraph",
+          "subsection"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "section of an article of a law",
+        "answers": [
+          "ustęp, ustępy",
+          "ustęp",
+          "Ustęp, ustępy",
+          "Ustęp"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.stanowic",
+    "type": "word",
+    "level": "C1",
+    "rank": 1100,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stanowić",
+        "promptIsTarget": true,
+        "answers": [
+          "to lay down",
+          "to constitute",
+          "to provide",
+          "to stipulate",
+          "to form",
+          "to be"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to lay down (of a law), to constitute",
+        "answers": [
+          "stanowić",
+          "Stanowić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.ustanawiac",
+    "type": "word",
+    "level": "C1",
+    "rank": 5400,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ustanawiać, ustanowić",
+        "promptIsTarget": true,
+        "answers": [
+          "to establish",
+          "to enact",
+          "to institute",
+          "to set up",
+          "to introduce"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to establish, to enact",
+        "answers": [
+          "ustanawiać, ustanowić",
+          "ustanawiać i ustanowić",
+          "ustanawiać/ustanowić",
+          "ustanawiać / ustanowić",
+          "ustanawiać – ustanowić",
+          "Ustanawiać, ustanowić",
+          "Ustanawiać i ustanowić",
+          "Ustanawiać/ustanowić",
+          "Ustanawiać / ustanowić",
+          "Ustanawiać – ustanowić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nowelizacja",
+    "type": "word",
+    "level": "C1",
+    "rank": 4300,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nowelizacja, nowelizacje",
+        "promptIsTarget": true,
+        "answers": [
+          "amendment",
+          "an amendment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "amendment (of a law already in force)",
+        "answers": [
+          "nowelizacja, nowelizacje",
+          "nowelizacja",
+          "Nowelizacja, nowelizacje",
+          "Nowelizacja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.projekt-ustawy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 2600,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "projekt ustawy, projekty ustaw",
+        "promptIsTarget": true,
+        "answers": [
+          "bill",
+          "a bill",
+          "draft law",
+          "a draft law",
+          "proposed law"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bill (a law not yet passed)",
+        "answers": [
+          "projekt ustawy, projekty ustaw",
+          "projekt ustawy",
+          "Projekt ustawy, projekty ustaw",
+          "Projekt ustawy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wchodzic-w-zycie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 2400,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wchodzić w życie, wejść w życie",
+        "promptIsTarget": true,
+        "answers": [
+          "to come into force",
+          "to take effect",
+          "to enter into force",
+          "to come into effect"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to come into force",
+        "answers": [
+          "wchodzić w życie, wejść w życie",
+          "wchodzić w życie i wejść w życie",
+          "wchodzić w życie/wejść w życie",
+          "wchodzić w życie / wejść w życie",
+          "wchodzić w życie – wejść w życie",
+          "Wchodzić w życie, wejść w życie",
+          "Wchodzić w życie i wejść w życie",
+          "Wchodzić w życie/wejść w życie",
+          "Wchodzić w życie / wejść w życie",
+          "Wchodzić w życie – wejść w życie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.moc-prawna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6100,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "moc prawna",
+        "promptIsTarget": true,
+        "answers": [
+          "legal force",
+          "force of law",
+          "legal validity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "legal force",
+        "answers": [
+          "moc prawna",
+          "Moc prawna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.statut",
+    "type": "word",
+    "level": "C1",
+    "rank": 4100,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "statut, statuty",
+        "promptIsTarget": true,
+        "answers": [
+          "charter",
+          "bylaws",
+          "statute",
+          "a charter",
+          "a statute",
+          "the bylaws",
+          "statutes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bylaws, charter (of a club or a school)",
+        "answers": [
+          "statut, statuty",
+          "statut",
+          "Statut, statuty",
+          "Statut"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ustroj",
+    "type": "word",
+    "level": "C1",
+    "rank": 4700,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ustrój, ustroje",
+        "promptIsTarget": true,
+        "answers": [
+          "system of government",
+          "political system",
+          "system",
+          "a system of government"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "system of government",
+        "answers": [
+          "ustrój, ustroje",
+          "ustrój",
+          "Ustrój, ustroje",
+          "Ustrój"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.suwerennosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 6400,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "suwerenność",
+        "promptIsTarget": true,
+        "answers": [
+          "sovereignty"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "sovereignty",
+        "answers": [
+          "suwerenność",
+          "Suwerenność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.zwierzchni",
+    "type": "word",
+    "level": "C1",
+    "rank": 9800,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zwierzchni",
+        "promptIsTarget": true,
+        "answers": [
+          "supreme",
+          "sovereign",
+          "highest"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "supreme (of power)",
+        "answers": [
+          "zwierzchni",
+          "zwierzchnia",
+          "Zwierzchni",
+          "Zwierzchnia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wladza-ustawodawcza",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7100,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "władza ustawodawcza",
+        "promptIsTarget": true,
+        "answers": [
+          "legislative power",
+          "the legislative power",
+          "legislature",
+          "the legislature",
+          "legislative branch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "legislative power",
+        "answers": [
+          "władza ustawodawcza",
+          "Władza ustawodawcza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wladza-wykonawcza",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5600,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "władza wykonawcza",
+        "promptIsTarget": true,
+        "answers": [
+          "executive power",
+          "the executive power",
+          "the executive",
+          "executive branch",
+          "executive"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "executive power",
+        "answers": [
+          "władza wykonawcza",
+          "Władza wykonawcza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wladza-sadownicza",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7400,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "władza sądownicza",
+        "promptIsTarget": true,
+        "answers": [
+          "judicial power",
+          "the judicial power",
+          "judiciary",
+          "the judiciary",
+          "judicial branch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "judicial power",
+        "answers": [
+          "władza sądownicza",
+          "Władza sądownicza"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.trybunal",
+    "type": "word",
+    "level": "C1",
+    "rank": 2700,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trybunał, trybunały",
+        "promptIsTarget": true,
+        "answers": [
+          "tribunal",
+          "a tribunal",
+          "high court"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tribunal",
+        "answers": [
+          "trybunał, trybunały",
+          "trybunał",
+          "Trybunał, trybunały",
+          "Trybunał"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.referendum",
+    "type": "word",
+    "level": "C1",
+    "rank": 3900,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "referendum, referenda",
+        "promptIsTarget": true,
+        "answers": [
+          "referendum",
+          "a referendum"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "referendum",
+        "answers": [
+          "referendum, referenda",
+          "referendum",
+          "Referendum, referenda",
+          "Referendum"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.sprawowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 3300,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sprawować",
+        "promptIsTarget": true,
+        "answers": [
+          "to exercise",
+          "to exercise power",
+          "to hold",
+          "to hold an office",
+          "to wield"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to exercise (power), to hold (an office)",
+        "answers": [
+          "sprawować",
+          "Sprawować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.jednolity",
+    "type": "word",
+    "level": "C1",
+    "rank": 4900,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jednolity",
+        "promptIsTarget": true,
+        "answers": [
+          "uniform",
+          "unitary",
+          "homogeneous",
+          "consistent"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "uniform; unitary (of a state)",
+        "answers": [
+          "jednolity",
+          "jednolita",
+          "jednolite",
+          "Jednolity",
+          "Jednolita",
+          "Jednolite"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.bezposrednio",
+    "type": "word",
+    "level": "C1",
+    "rank": 1700,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bezpośrednio",
+        "promptIsTarget": true,
+        "answers": [
+          "directly",
+          "direct",
+          "immediately"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "directly",
+        "answers": [
+          "bezpośrednio",
+          "Bezpośrednio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.swoboda",
+    "type": "word",
+    "level": "C1",
+    "rank": 3500,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "swoboda, swobody",
+        "promptIsTarget": true,
+        "answers": [
+          "liberty",
+          "freedom",
+          "a liberty",
+          "ease"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "liberty (a freedom to act), other than wolność",
+        "answers": [
+          "swoboda, swobody",
+          "swoboda",
+          "Swoboda, swobody",
+          "Swoboda"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wolnosc-slowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4600,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wolność słowa",
+        "promptIsTarget": true,
+        "answers": [
+          "freedom of speech",
+          "free speech",
+          "the freedom of speech"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "freedom of speech",
+        "answers": [
+          "wolność słowa",
+          "Wolność słowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nietykalnosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 9200,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nietykalność",
+        "promptIsTarget": true,
+        "answers": [
+          "inviolability",
+          "immunity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "inviolability",
+        "answers": [
+          "nietykalność",
+          "Nietykalność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zgromadzenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 3700,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zgromadzenie, zgromadzenia",
+        "promptIsTarget": true,
+        "answers": [
+          "assembly",
+          "an assembly",
+          "gathering",
+          "meeting"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "assembly (a public meeting)",
+        "answers": [
+          "zgromadzenie, zgromadzenia",
+          "zgromadzenie",
+          "Zgromadzenie, zgromadzenia",
+          "Zgromadzenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.praworzadnosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 7800,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "praworządność",
+        "promptIsTarget": true,
+        "answers": [
+          "the rule of law",
+          "rule of law",
+          "law and order"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the rule of law",
+        "answers": [
+          "praworządność",
+          "Praworządność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ochrona",
+    "type": "word",
+    "level": "C1",
+    "rank": 900,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ochrona",
+        "promptIsTarget": true,
+        "answers": [
+          "protection",
+          "security",
+          "guards",
+          "security guards"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "protection",
+        "answers": [
+          "ochrona",
+          "Ochrona"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przyslugiwac",
+    "type": "word",
+    "level": "C1",
+    "rank": 3600,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przysługiwać",
+        "promptIsTarget": true,
+        "answers": [
+          "to be due to",
+          "to be due",
+          "to belong by right",
+          "to be entitled to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to be due to (of a right)",
+        "answers": [
+          "przysługiwać",
+          "Przysługiwać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.gwarantowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 2900,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gwarantować, zagwarantować",
+        "promptIsTarget": true,
+        "answers": [
+          "to guarantee",
+          "guarantee"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to guarantee",
+        "answers": [
+          "gwarantować, zagwarantować",
+          "gwarantować i zagwarantować",
+          "gwarantować/zagwarantować",
+          "gwarantować / zagwarantować",
+          "gwarantować – zagwarantować",
+          "Gwarantować, zagwarantować",
+          "Gwarantować i zagwarantować",
+          "Gwarantować/zagwarantować",
+          "Gwarantować / zagwarantować",
+          "Gwarantować – zagwarantować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.szanowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 2500,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "szanować",
+        "promptIsTarget": true,
+        "answers": [
+          "to respect",
+          "respect",
+          "to honor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to respect",
+        "answers": [
+          "szanować",
+          "szanować, uszanować",
+          "Szanować",
+          "Szanować, uszanować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przestrzegac",
+    "type": "word",
+    "level": "C1",
+    "rank": 2800,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przestrzegać",
+        "promptIsTarget": true,
+        "answers": [
+          "to observe",
+          "to comply with",
+          "to obey",
+          "to keep",
+          "to abide by"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to observe, to comply with (a rule)",
+        "answers": [
+          "przestrzegać",
+          "Przestrzegać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.ograniczac",
+    "type": "word",
+    "level": "C1",
+    "rank": 1400,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ograniczać, ograniczyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to limit",
+          "to restrict",
+          "to reduce"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to limit, to restrict",
+        "answers": [
+          "ograniczać, ograniczyć",
+          "ograniczać i ograniczyć",
+          "ograniczać/ograniczyć",
+          "ograniczać / ograniczyć",
+          "ograniczać – ograniczyć",
+          "Ograniczać, ograniczyć",
+          "Ograniczać i ograniczyć",
+          "Ograniczać/ograniczyć",
+          "Ograniczać / ograniczyć",
+          "Ograniczać – ograniczyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.naruszac",
+    "type": "word",
+    "level": "C1",
+    "rank": 3100,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "naruszać, naruszyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to infringe",
+          "to violate",
+          "to breach",
+          "to break"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to infringe, to violate",
+        "answers": [
+          "naruszać, naruszyć",
+          "naruszać i naruszyć",
+          "naruszać/naruszyć",
+          "naruszać / naruszyć",
+          "naruszać – naruszyć",
+          "Naruszać, naruszyć",
+          "Naruszać i naruszyć",
+          "Naruszać/naruszyć",
+          "Naruszać / naruszyć",
+          "Naruszać – naruszyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dobro-wspolne",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8800,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dobro wspólne",
+        "promptIsTarget": true,
+        "answers": [
+          "common good",
+          "the common good",
+          "a common good"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "common good",
+        "answers": [
+          "dobro wspólne",
+          "wspólne dobro",
+          "Dobro wspólne",
+          "Wspólne dobro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.niezbywalny",
+    "type": "word",
+    "level": "C1",
+    "rank": 14000,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niezbywalny",
+        "promptIsTarget": true,
+        "answers": [
+          "inalienable"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "inalienable",
+        "answers": [
+          "niezbywalny",
+          "niezbywalna",
+          "niezbywalne",
+          "Niezbywalny",
+          "Niezbywalna",
+          "Niezbywalne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.bezpieczenstwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 700,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bezpieczeństwo",
+        "promptIsTarget": true,
+        "answers": [
+          "safety",
+          "security"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "safety, security",
+        "answers": [
+          "bezpieczeństwo",
+          "Bezpieczeństwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.posluszenstwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 7300,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "posłuszeństwo",
+        "promptIsTarget": true,
+        "answers": [
+          "obedience"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "obedience",
+        "answers": [
+          "posłuszeństwo",
+          "Posłuszeństwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zgodnie-z-prawem",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5000,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zgodnie z prawem",
+        "promptIsTarget": true,
+        "answers": [
+          "according to the law",
+          "in accordance with the law",
+          "lawfully",
+          "by law",
+          "under the law",
+          "legally"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "according to the law",
+        "answers": [
+          "zgodnie z prawem",
+          "Zgodnie z prawem"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-swietle-prawa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8100,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w świetle prawa",
+        "promptIsTarget": true,
+        "answers": [
+          "in the eyes of the law",
+          "in the light of the law",
+          "in law",
+          "under the law",
+          "legally speaking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in the eyes of the law",
+        "answers": [
+          "w świetle prawa",
+          "W świetle prawa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.co-do-zasady",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6000,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "co do zasady",
+        "promptIsTarget": true,
+        "answers": [
+          "as a rule",
+          "in principle",
+          "as a general rule",
+          "generally"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "as a rule, in principle (a lawyer’s phrase)",
+        "answers": [
+          "co do zasady",
+          "Co do zasady"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.na-mocy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5700,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "na mocy",
+        "promptIsTarget": true,
+        "answers": [
+          "by virtue of",
+          "under",
+          "on the strength of",
+          "by force of",
+          "pursuant to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "by virtue of (a law, a contract)",
+        "answers": [
+          "na mocy",
+          "Na mocy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ma-pan-prawo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6900,
+    "section": "the-constitution",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ma pan prawo, ma pani prawo",
+        "promptIsTarget": true,
+        "answers": [
+          "you have the right",
+          "you have a right",
+          "you are entitled"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, as it is said to a man and to a woman.",
+        "prompt": "you have the right (to a man, and to a woman)",
+        "answers": [
+          "ma pan prawo, ma pani prawo",
+          "ma pan prawo",
+          "ma pani prawo",
+          "Ma pan prawo, ma pani prawo",
+          "Ma pan prawo",
+          "Ma pani prawo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.the-present-tense-of-a-law",
+    "type": "construction",
+    "level": "C1",
+    "rank": 985,
+    "section": "the-constitution",
+    "requires": [
+      "pl.verb.przestrzegac",
+      "pl.noun.statut"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish, in the language of a law.",
+        "prompt": "Everyone is obliged to observe the bylaws.",
+        "answers": [
+          "Każdy jest obowiązany przestrzegać statutu.",
+          "Każdy jest obowiązany do przestrzegania statutu.",
+          "Każdy jest zobowiązany przestrzegać statutu.",
+          "Każdy ma obowiązek przestrzegać statutu.",
+          "Każdy ma obowiązek przestrzegania statutu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.giving-a-right",
+    "type": "construction",
+    "level": "C1",
+    "rank": 986,
+    "section": "the-constitution",
+    "requires": [
+      "pl.verb.przyslugiwac",
+      "pl.noun.ochrona"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Use przysługiwać.",
+        "prompt": "The citizen has the right to protection.",
+        "answers": [
+          "Obywatelowi przysługuje prawo do ochrony.",
+          "Obywatelowi przysługuje ochrona."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.zasady-okresla-ustawa",
+    "type": "construction",
+    "level": "C1",
+    "rank": 987,
+    "section": "the-constitution",
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Put the matter first and the law last.",
+        "prompt": "The details are laid down by a law.",
+        "answers": [
+          "Szczegóły określa ustawa.",
+          "Te szczegóły określa ustawa."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.citing-a-law",
+    "type": "construction",
+    "level": "C1",
+    "rank": 988,
+    "section": "the-constitution",
+    "requires": [
+      "pl.noun.ustep"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write in words how you read it aloud.",
+        "prompt": "w art. 31 ust. 3",
+        "answers": [
+          "w artykule trzydziestym pierwszym ustępie trzecim",
+          "W artykule trzydziestym pierwszym ustępie trzecim"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.the-language-of-1791",
+    "type": "construction",
+    "level": "C1",
+    "rank": 989,
+    "section": "the-constitution",
+    "cards": {
+      "production": {
+        "instruction": "Put the words of 1791 in the order of today.",
+        "prompt": "początek swój bierze",
+        "answers": [
+          "bierze swój początek",
+          "Bierze swój początek",
+          "swój początek bierze",
+          "Swój początek bierze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.umowa-najmu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5200,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umowa najmu, umowy najmu",
+        "promptIsTarget": true,
+        "answers": [
+          "lease",
+          "a lease",
+          "rental agreement",
+          "rental contract",
+          "tenancy agreement",
+          "lease agreement"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "lease",
+        "answers": [
+          "umowa najmu, umowy najmu",
+          "umowa najmu",
+          "Umowa najmu, umowy najmu",
+          "Umowa najmu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.umowa-o-prace",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 3400,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umowa o pracę, umowy o pracę",
+        "promptIsTarget": true,
+        "answers": [
+          "employment contract",
+          "contract of employment",
+          "an employment contract",
+          "work contract"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "employment contract",
+        "answers": [
+          "umowa o pracę, umowy o pracę",
+          "umowa o pracę",
+          "Umowa o pracę, umowy o pracę",
+          "Umowa o pracę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.umowa-zlecenie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5600,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umowa zlecenie, umowy zlecenia",
+        "promptIsTarget": true,
+        "answers": [
+          "contract to perform a service",
+          "service contract",
+          "contract of mandate",
+          "contract for services",
+          "freelance contract"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "contract to perform a service (paid for the work done)",
+        "answers": [
+          "umowa zlecenie, umowy zlecenia",
+          "umowa zlecenie",
+          "Umowa zlecenie, umowy zlecenia",
+          "Umowa zlecenie",
+          "umowa zlecenia, umowy zlecenia",
+          "umowa zlecenia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.umowa-o-dzielo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5700,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umowa o dzieło, umowy o dzieło",
+        "promptIsTarget": true,
+        "answers": [
+          "contract for a specific piece of work",
+          "contract for specific work",
+          "contract for a specific work",
+          "contract for work"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "contract for a specific piece of work",
+        "answers": [
+          "umowa o dzieło, umowy o dzieło",
+          "umowa o dzieło",
+          "Umowa o dzieło, umowy o dzieło",
+          "Umowa o dzieło"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.strona-umowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4700,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "strona umowy, strony umowy",
+        "promptIsTarget": true,
+        "answers": [
+          "party to a contract",
+          "party to the contract",
+          "contracting party",
+          "a party to a contract",
+          "party"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "party to a contract",
+        "answers": [
+          "strona umowy, strony umowy",
+          "strona umowy",
+          "Strona umowy, strony umowy",
+          "Strona umowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zawierac-umowe",
+    "type": "word",
+    "level": "C1",
+    "rank": 4300,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zawierać umowę, zawrzeć umowę",
+        "promptIsTarget": true,
+        "answers": [
+          "to enter into a contract",
+          "to conclude a contract",
+          "to make a contract",
+          "to sign a contract",
+          "to enter into an agreement"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to enter into a contract",
+        "answers": [
+          "zawierać umowę, zawrzeć umowę",
+          "zawierać umowę i zawrzeć umowę",
+          "zawierać umowę/zawrzeć umowę",
+          "zawierać umowę / zawrzeć umowę",
+          "zawierać umowę – zawrzeć umowę",
+          "Zawierać umowę, zawrzeć umowę",
+          "Zawierać umowę i zawrzeć umowę",
+          "Zawierać umowę/zawrzeć umowę",
+          "Zawierać umowę / zawrzeć umowę",
+          "Zawierać umowę – zawrzeć umowę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.klauzula",
+    "type": "word",
+    "level": "C1",
+    "rank": 7600,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "klauzula, klauzule",
+        "promptIsTarget": true,
+        "answers": [
+          "clause",
+          "a clause",
+          "clause of a contract"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "clause (of a contract)",
+        "answers": [
+          "klauzula, klauzule",
+          "klauzula",
+          "Klauzula, klauzule",
+          "Klauzula"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.aneks",
+    "type": "word",
+    "level": "C1",
+    "rank": 7400,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aneks, aneksy",
+        "promptIsTarget": true,
+        "answers": [
+          "annex",
+          "an annex",
+          "amendment to a contract",
+          "amendment",
+          "addendum"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "annex, amendment to a contract",
+        "answers": [
+          "aneks, aneksy",
+          "aneks",
+          "Aneks, aneksy",
+          "Aneks"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.niniejszym",
+    "type": "word",
+    "level": "C1",
+    "rank": 7800,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niniejszym",
+        "promptIsTarget": true,
+        "answers": [
+          "hereby"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "hereby",
+        "answers": [
+          "niniejszym",
+          "Niniejszym"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.waznosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 4900,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ważność",
+        "promptIsTarget": true,
+        "answers": [
+          "validity",
+          "the validity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "validity",
+        "answers": [
+          "ważność",
+          "Ważność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.dwustronny",
+    "type": "word",
+    "level": "C1",
+    "rank": 7900,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dwustronny",
+        "promptIsTarget": true,
+        "answers": [
+          "bilateral",
+          "two-sided",
+          "double-sided"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "bilateral, two-sided",
+        "answers": [
+          "dwustronny",
+          "Dwustronny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.najemca",
+    "type": "word",
+    "level": "C1",
+    "rank": 5900,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "najemca, najemcy",
+        "promptIsTarget": true,
+        "answers": [
+          "tenant",
+          "a tenant",
+          "lessee",
+          "renter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tenant",
+        "answers": [
+          "najemca, najemcy",
+          "najemca",
+          "Najemca, najemcy",
+          "Najemca",
+          "najemczyni",
+          "Najemczyni"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wynajmujacy",
+    "type": "word",
+    "level": "C1",
+    "rank": 6100,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wynajmujący",
+        "promptIsTarget": true,
+        "answers": [
+          "landlord",
+          "the landlord",
+          "lessor",
+          "the one who lets",
+          "landlady"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "landlord, the one who lets (in a contract)",
+        "answers": [
+          "wynajmujący",
+          "Wynajmujący",
+          "Wynajmująca",
+          "wynajmująca"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lokal",
+    "type": "word",
+    "level": "C1",
+    "rank": 3600,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lokal, lokale",
+        "promptIsTarget": true,
+        "answers": [
+          "premises",
+          "unit",
+          "apartment",
+          "restaurant",
+          "bar",
+          "place"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "premises, unit (an apartment, a shop, or an office)",
+        "answers": [
+          "lokal, lokale",
+          "lokal",
+          "Lokal, lokale",
+          "Lokal"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kaucja",
+    "type": "word",
+    "level": "C1",
+    "rank": 6300,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kaucja, kaucje",
+        "promptIsTarget": true,
+        "answers": [
+          "deposit",
+          "a deposit",
+          "security deposit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "deposit (that a tenant gets back)",
+        "answers": [
+          "kaucja, kaucje",
+          "kaucja",
+          "Kaucja, kaucje",
+          "Kaucja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pralka",
+    "type": "word",
+    "level": "C1",
+    "rank": 4500,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pralka, pralki",
+        "promptIsTarget": true,
+        "answers": [
+          "washing machine",
+          "a washing machine",
+          "washer"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "washing machine",
+        "answers": [
+          "pralka, pralki",
+          "pralka",
+          "Pralka, pralki",
+          "Pralka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.awaria",
+    "type": "word",
+    "level": "C1",
+    "rank": 4100,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "awaria, awarie",
+        "promptIsTarget": true,
+        "answers": [
+          "breakdown",
+          "failure",
+          "a breakdown",
+          "malfunction",
+          "outage"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "breakdown, failure (of a machine)",
+        "answers": [
+          "awaria, awarie",
+          "awaria",
+          "Awaria, awarie",
+          "Awaria"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.odpowiedzialnosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 2500,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odpowiedzialność",
+        "promptIsTarget": true,
+        "answers": [
+          "responsibility",
+          "liability",
+          "a responsibility"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "responsibility, liability",
+        "answers": [
+          "odpowiedzialność",
+          "Odpowiedzialność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wypowiedzenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 5400,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wypowiedzenie, wypowiedzenia",
+        "promptIsTarget": true,
+        "answers": [
+          "notice of termination",
+          "notice",
+          "termination notice",
+          "a notice of termination",
+          "termination"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "notice of termination",
+        "answers": [
+          "wypowiedzenie, wypowiedzenia",
+          "wypowiedzenie",
+          "Wypowiedzenie, wypowiedzenia",
+          "Wypowiedzenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.okres-wypowiedzenia",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6800,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "okres wypowiedzenia, okresy wypowiedzenia",
+        "promptIsTarget": true,
+        "answers": [
+          "period of notice",
+          "notice period",
+          "a period of notice",
+          "the notice period"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "period of notice",
+        "answers": [
+          "okres wypowiedzenia, okresy wypowiedzenia",
+          "okres wypowiedzenia",
+          "Okres wypowiedzenia, okresy wypowiedzenia",
+          "Okres wypowiedzenia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zobowiazanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 4400,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zobowiązanie, zobowiązania",
+        "promptIsTarget": true,
+        "answers": [
+          "obligation",
+          "commitment",
+          "an obligation",
+          "a commitment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "obligation, commitment",
+        "answers": [
+          "zobowiązanie, zobowiązania",
+          "zobowiązanie",
+          "Zobowiązanie, zobowiązania",
+          "Zobowiązanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wywiazywac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 7200,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wywiązywać się, wywiązać się",
+        "promptIsTarget": true,
+        "answers": [
+          "to fulfill one's part",
+          "to fulfill",
+          "to fulfill an obligation",
+          "to meet an obligation",
+          "to honor",
+          "to carry out",
+          "to live up to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to fulfill one’s part (of a contract, with z)",
+        "answers": [
+          "wywiązywać się, wywiązać się",
+          "wywiązywać się i wywiązać się",
+          "wywiązywać się/wywiązać się",
+          "wywiązywać się / wywiązać się",
+          "wywiązywać się – wywiązać się",
+          "Wywiązywać się, wywiązać się",
+          "Wywiązywać się i wywiązać się",
+          "Wywiązywać się/wywiązać się",
+          "Wywiązywać się / wywiązać się",
+          "Wywiązywać się – wywiązać się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zaplata",
+    "type": "word",
+    "level": "C1",
+    "rank": 5300,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zapłata",
+        "promptIsTarget": true,
+        "answers": [
+          "payment",
+          "a payment",
+          "pay"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "payment (a noun from zapłacić)",
+        "answers": [
+          "zapłata",
+          "Zapłata"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.termin-platnosci",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5800,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "termin płatności, terminy płatności",
+        "promptIsTarget": true,
+        "answers": [
+          "due date",
+          "payment deadline",
+          "date of payment",
+          "deadline for payment",
+          "a due date",
+          "payment date"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "due date (for a payment)",
+        "answers": [
+          "termin płatności, terminy płatności",
+          "termin płatności",
+          "Termin płatności, terminy płatności",
+          "Termin płatności"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zaliczka",
+    "type": "word",
+    "level": "C1",
+    "rank": 6400,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zaliczka, zaliczki",
+        "promptIsTarget": true,
+        "answers": [
+          "advance payment",
+          "advance",
+          "down payment",
+          "an advance",
+          "prepayment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "advance payment (that comes back if nothing comes of the contract)",
+        "answers": [
+          "zaliczka, zaliczki",
+          "zaliczka",
+          "Zaliczka, zaliczki",
+          "Zaliczka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zadatek",
+    "type": "word",
+    "level": "C1",
+    "rank": 8300,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zadatek, zadatki",
+        "promptIsTarget": true,
+        "answers": [
+          "earnest money",
+          "earnest",
+          "deposit",
+          "down payment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "earnest money (that is lost by one who backs out)",
+        "answers": [
+          "zadatek, zadatki",
+          "zadatek",
+          "Zadatek, zadatki",
+          "Zadatek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.odsetki",
+    "type": "word",
+    "level": "C1",
+    "rank": 5500,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odsetki",
+        "promptIsTarget": true,
+        "answers": [
+          "interest",
+          "interest on a sum",
+          "interest on a debt"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "interest on a sum of money (plural only)",
+        "answers": [
+          "odsetki",
+          "Odsetki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.kara-umowna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7700,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kara umowna, kary umowne",
+        "promptIsTarget": true,
+        "answers": [
+          "contractual penalty",
+          "a contractual penalty",
+          "penalty",
+          "liquidated damages",
+          "penalty under a contract"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "contractual penalty",
+        "answers": [
+          "kara umowna, kary umowne",
+          "kara umowna",
+          "Kara umowna, kary umowne",
+          "Kara umowna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pelnomocnictwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 7100,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pełnomocnictwo, pełnomocnictwa",
+        "promptIsTarget": true,
+        "answers": [
+          "power of attorney",
+          "a power of attorney",
+          "proxy",
+          "authorization"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "power of attorney",
+        "answers": [
+          "pełnomocnictwo, pełnomocnictwa",
+          "pełnomocnictwo",
+          "Pełnomocnictwo, pełnomocnictwa",
+          "Pełnomocnictwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pelnomocnik",
+    "type": "word",
+    "level": "C1",
+    "rank": 5100,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pełnomocnik, pełnomocnicy",
+        "promptIsTarget": true,
+        "answers": [
+          "proxy",
+          "agent",
+          "attorney",
+          "representative",
+          "plenipotentiary",
+          "a proxy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "proxy, agent (one who acts for another)",
+        "answers": [
+          "pełnomocnik, pełnomocnicy",
+          "pełnomocnik",
+          "Pełnomocnik, pełnomocnicy",
+          "Pełnomocnik",
+          "pełnomocniczka, pełnomocniczki",
+          "pełnomocniczka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.akt-notarialny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6600,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "akt notarialny, akty notarialne",
+        "promptIsTarget": true,
+        "answers": [
+          "notarial deed",
+          "a notarial deed",
+          "notarized deed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "notarial deed",
+        "answers": [
+          "akt notarialny, akty notarialne",
+          "akt notarialny",
+          "Akt notarialny, akty notarialne",
+          "Akt notarialny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.wlasnoreczny",
+    "type": "word",
+    "level": "C1",
+    "rank": 8600,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "własnoręczny",
+        "promptIsTarget": true,
+        "answers": [
+          "in one's own hand",
+          "handwritten",
+          "personal",
+          "made with one's own hand",
+          "by one's own hand"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in one’s own hand (of a signature)",
+        "answers": [
+          "własnoręczny",
+          "Własnoręczny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.cyrograf",
+    "type": "word",
+    "level": "C1",
+    "rank": 9700,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cyrograf, cyrografy",
+        "promptIsTarget": true,
+        "answers": [
+          "pact with the devil",
+          "a pact with the devil",
+          "pact signed with the devil",
+          "deal with the devil"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "pact signed with the devil",
+        "answers": [
+          "cyrograf, cyrografy",
+          "cyrograf",
+          "Cyrograf, cyrografy",
+          "Cyrograf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pieklo",
+    "type": "word",
+    "level": "C1",
+    "rank": 3900,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "piekło",
+        "promptIsTarget": true,
+        "answers": [
+          "hell"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "hell",
+        "answers": [
+          "piekło",
+          "Piekło"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.kruczek-prawny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9000,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kruczek prawny, kruczki prawne",
+        "promptIsTarget": true,
+        "answers": [
+          "legal loophole",
+          "loophole",
+          "a legal loophole",
+          "catch",
+          "a catch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "legal loophole",
+        "answers": [
+          "kruczek prawny, kruczki prawne",
+          "kruczek prawny",
+          "Kruczek prawny, kruczki prawne",
+          "Kruczek prawny",
+          "kruczek",
+          "kruczek, kruczki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.umowa-stoi",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7300,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umowa stoi",
+        "promptIsTarget": true,
+        "answers": [
+          "it's a deal",
+          "it is a deal",
+          "deal",
+          "that's a deal",
+          "done"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "it’s a deal",
+        "answers": [
+          "umowa stoi",
+          "Umowa stoi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.slowo-sie-rzeklo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8900,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "słowo się rzekło",
+        "promptIsTarget": true,
+        "answers": [
+          "a promise is a promise",
+          "the word has been said",
+          "what is said is said",
+          "there's no going back on it"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "a promise is a promise",
+        "answers": [
+          "słowo się rzekło",
+          "Słowo się rzekło"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pod-jednym-warunkiem",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4800,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pod jednym warunkiem",
+        "promptIsTarget": true,
+        "answers": [
+          "on one condition",
+          "under one condition",
+          "with one condition"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "on one condition",
+        "answers": [
+          "pod jednym warunkiem",
+          "Pod jednym warunkiem"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.to-sie-rozumie-samo-przez-sie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7000,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "to się rozumie samo przez się",
+        "promptIsTarget": true,
+        "answers": [
+          "that goes without saying",
+          "it goes without saying",
+          "that is self-evident",
+          "needless to say"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "that goes without saying",
+        "answers": [
+          "to się rozumie samo przez się",
+          "To się rozumie samo przez się",
+          "to rozumie się samo przez się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.czarno-na-bialym",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6500,
+    "section": "the-contract",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "czarno na białym",
+        "promptIsTarget": true,
+        "answers": [
+          "in black and white",
+          "black on white",
+          "down in black and white"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in black and white",
+        "answers": [
+          "czarno na białym",
+          "Czarno na białym"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.parties-to-a-contract",
+    "type": "construction",
+    "level": "C1",
+    "rank": 990,
+    "section": "the-contract",
+    "requires": [
+      "pl.noun.najemca",
+      "pl.noun.wynajmujacy"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Put it into Polish as in the first sentence of a contract.",
+        "prompt": "between Anna Nowak, hereinafter called “the Tenant,” (use pomiędzy)",
+        "answers": [
+          "pomiędzy Anną Nowak, zwaną dalej „Najemcą”",
+          "Pomiędzy Anną Nowak, zwaną dalej „Najemcą”"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.verbs-of-a-contract",
+    "type": "construction",
+    "level": "C1",
+    "rank": 991,
+    "section": "the-contract",
+    "requires": [
+      "pl.noun.zaplata",
+      "pl.noun.najemca"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish, in the language of a contract.",
+        "prompt": "The Tenant undertakes to pay the rent. (Use zapłata.)",
+        "answers": [
+          "Najemca zobowiązuje się do zapłaty czynszu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.conditions-in-a-contract",
+    "type": "construction",
+    "level": "C1",
+    "rank": 992,
+    "section": "the-contract",
+    "requires": [
+      "pl.noun.awaria",
+      "pl.noun.waznosc"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Give the Polish phrase.",
+        "prompt": "on pain of invalidity",
+        "answers": [
+          "pod rygorem nieważności",
+          "Pod rygorem nieważności"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.terms-and-sums-in-a-contract",
+    "type": "construction",
+    "level": "C1",
+    "rank": 993,
+    "section": "the-contract",
+    "requires": [
+      "pl.chunk.termin-platnosci"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sum in Polish words, as in a contract.",
+        "prompt": "2500 zł",
+        "answers": [
+          "dwa tysiące pięćset złotych",
+          "Dwa tysiące pięćset złotych"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.three-contracts-for-work",
+    "type": "construction",
+    "level": "C1",
+    "rank": 994,
+    "section": "the-contract",
+    "requires": [
+      "pl.chunk.umowa-o-prace",
+      "pl.chunk.umowa-zlecenie",
+      "pl.chunk.umowa-o-dzielo"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I work on an employment contract.",
+        "answers": [
+          "Pracuję na umowę o pracę.",
+          "Pracuję na umowie o pracę.",
+          "Ja pracuję na umowę o pracę.",
+          "Ja pracuję na umowie o pracę."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.decyzja-administracyjna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4200,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "decyzja administracyjna, decyzje administracyjne",
+        "promptIsTarget": true,
+        "answers": [
+          "administrative decision",
+          "an administrative decision"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "administrative decision",
+        "answers": [
+          "decyzja administracyjna, decyzje administracyjne",
+          "decyzja administracyjna",
+          "Decyzja administracyjna, decyzje administracyjne",
+          "Decyzja administracyjna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.znak-sprawy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5200,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "znak sprawy",
+        "promptIsTarget": true,
+        "answers": [
+          "case number",
+          "a case number",
+          "the case number",
+          "reference number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "case number (at an office)",
+        "answers": [
+          "znak sprawy",
+          "znak sprawy, znaki spraw",
+          "Znak sprawy",
+          "Znak sprawy, znaki spraw"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.sygnatura-akt",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5600,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sygnatura akt",
+        "promptIsTarget": true,
+        "answers": [
+          "file reference",
+          "a file reference",
+          "case number",
+          "court file number",
+          "file number",
+          "case reference"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "file reference (of a case in court)",
+        "answers": [
+          "sygnatura akt",
+          "sygnatura akt, sygnatury akt",
+          "Sygnatura akt",
+          "Sygnatura akt, sygnatury akt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.podstawa-prawna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4100,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podstawa prawna, podstawy prawne",
+        "promptIsTarget": true,
+        "answers": [
+          "legal basis",
+          "a legal basis",
+          "the legal basis"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "legal basis",
+        "answers": [
+          "podstawa prawna, podstawy prawne",
+          "podstawa prawna",
+          "Podstawa prawna, podstawy prawne",
+          "Podstawa prawna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.osnowa",
+    "type": "word",
+    "level": "C1",
+    "rank": 7800,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "osnowa",
+        "promptIsTarget": true,
+        "answers": [
+          "substance",
+          "the substance of a document",
+          "the substance of a decision",
+          "main content",
+          "warp"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the substance of a decision (an older word)",
+        "answers": [
+          "osnowa",
+          "osnowa, osnowy",
+          "Osnowa",
+          "Osnowa, osnowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pouczenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 5400,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pouczenie, pouczenia",
+        "promptIsTarget": true,
+        "answers": [
+          "notice of one's rights",
+          "notice of rights",
+          "a notice of rights",
+          "instruction",
+          "an instruction",
+          "caution",
+          "warning"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "the notice of one's rights at the end of a decision",
+        "answers": [
+          "pouczenie, pouczenia",
+          "pouczenie",
+          "Pouczenie, pouczenia",
+          "Pouczenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.odmowny",
+    "type": "word",
+    "level": "C1",
+    "rank": 5900,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odmowny",
+        "promptIsTarget": true,
+        "answers": [
+          "refusing",
+          "negative",
+          "a refusal",
+          "of refusal"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "negative, refusing (of a decision or an answer)",
+        "answers": [
+          "odmowny",
+          "Odmowny",
+          "odmowna",
+          "odmowne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pieczec",
+    "type": "word",
+    "level": "C1",
+    "rank": 4300,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pieczęć, pieczęcie",
+        "promptIsTarget": true,
+        "answers": [
+          "seal",
+          "a seal",
+          "stamp",
+          "official seal"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "seal (of an office)",
+        "answers": [
+          "pieczęć, pieczęcie",
+          "pieczęć",
+          "pieczęć, pieczęci",
+          "Pieczęć, pieczęcie",
+          "Pieczęć",
+          "Pieczęć, pieczęci"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.upowaznienie",
+    "type": "word",
+    "level": "C1",
+    "rank": 4600,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "upoważnienie, upoważnienia",
+        "promptIsTarget": true,
+        "answers": [
+          "authorization",
+          "an authorization",
+          "authority"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "authorization",
+        "answers": [
+          "upoważnienie, upoważnienia",
+          "upoważnienie",
+          "Upoważnienie, upoważnienia",
+          "Upoważnienie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.doreczenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 5500,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "doręczenie, doręczenia",
+        "promptIsTarget": true,
+        "answers": [
+          "service",
+          "service of a document",
+          "delivery",
+          "a delivery"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "delivery, service (of a document)",
+        "answers": [
+          "doręczenie, doręczenia",
+          "doręczenie",
+          "Doręczenie, doręczenia",
+          "Doręczenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.upomnienie",
+    "type": "word",
+    "level": "C1",
+    "rank": 5300,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "upomnienie, upomnienia",
+        "promptIsTarget": true,
+        "answers": [
+          "reminder",
+          "a reminder",
+          "reprimand",
+          "a reprimand",
+          "admonition",
+          "warning"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "reminder (to pay), reprimand",
+        "answers": [
+          "upomnienie, upomnienia",
+          "upomnienie",
+          "Upomnienie, upomnienia",
+          "Upomnienie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.okolnik",
+    "type": "word",
+    "level": "C1",
+    "rank": 7600,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "okólnik, okólniki",
+        "promptIsTarget": true,
+        "answers": [
+          "circular",
+          "a circular",
+          "circular letter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "circular (sent by an office)",
+        "answers": [
+          "okólnik, okólniki",
+          "okólnik",
+          "Okólnik, okólniki",
+          "Okólnik"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.urzad-skarbowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 3500,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "urząd skarbowy, urzędy skarbowe",
+        "promptIsTarget": true,
+        "answers": [
+          "tax office",
+          "a tax office",
+          "the tax office",
+          "revenue office"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tax office",
+        "answers": [
+          "urząd skarbowy, urzędy skarbowe",
+          "urząd skarbowy",
+          "Urząd skarbowy, urzędy skarbowe",
+          "Urząd skarbowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.podatnik",
+    "type": "word",
+    "level": "C1",
+    "rank": 3300,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podatnik, podatnicy",
+        "promptIsTarget": true,
+        "answers": [
+          "taxpayer",
+          "a taxpayer"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "taxpayer",
+        "answers": [
+          "podatnik, podatnicy",
+          "podatnik",
+          "podatniczka, podatniczki",
+          "podatniczka",
+          "Podatnik, podatnicy",
+          "Podatnik",
+          "Podatniczka, podatniczki",
+          "Podatniczka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zeznanie-podatkowe",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4700,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zeznanie podatkowe, zeznania podatkowe",
+        "promptIsTarget": true,
+        "answers": [
+          "tax return",
+          "a tax return",
+          "tax declaration"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tax return",
+        "answers": [
+          "zeznanie podatkowe, zeznania podatkowe",
+          "zeznanie podatkowe",
+          "Zeznanie podatkowe, zeznania podatkowe",
+          "Zeznanie podatkowe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.podatek-dochodowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 3900,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podatek dochodowy, podatki dochodowe",
+        "promptIsTarget": true,
+        "answers": [
+          "income tax",
+          "an income tax"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "income tax",
+        "answers": [
+          "podatek dochodowy, podatki dochodowe",
+          "podatek dochodowy",
+          "Podatek dochodowy, podatki dochodowe",
+          "Podatek dochodowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wymiar-podatku",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 6400,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wymiar podatku",
+        "promptIsTarget": true,
+        "answers": [
+          "tax assessment",
+          "assessment of tax",
+          "assessment of a tax",
+          "an assessment of tax",
+          "amount of tax"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "tax assessment",
+        "answers": [
+          "wymiar podatku",
+          "Wymiar podatku"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nieruchomosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 3400,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nieruchomość, nieruchomości",
+        "promptIsTarget": true,
+        "answers": [
+          "real estate",
+          "property",
+          "a property",
+          "a piece of real estate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "real estate, property (land or buildings)",
+        "answers": [
+          "nieruchomość, nieruchomości",
+          "nieruchomość",
+          "Nieruchomość, nieruchomości",
+          "Nieruchomość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.oplata-skarbowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5100,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "opłata skarbowa, opłaty skarbowe",
+        "promptIsTarget": true,
+        "answers": [
+          "stamp duty",
+          "a stamp duty",
+          "administrative fee"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "stamp duty (a fee paid to an office)",
+        "answers": [
+          "opłata skarbowa, opłaty skarbowe",
+          "opłata skarbowa",
+          "Opłata skarbowa, opłaty skarbowe",
+          "Opłata skarbowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.nadplata",
+    "type": "word",
+    "level": "C1",
+    "rank": 6500,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nadpłata, nadpłaty",
+        "promptIsTarget": true,
+        "answers": [
+          "overpayment",
+          "an overpayment",
+          "excess payment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "overpayment",
+        "answers": [
+          "nadpłata, nadpłaty",
+          "nadpłata",
+          "Nadpłata, nadpłaty",
+          "Nadpłata"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.niedoplata",
+    "type": "word",
+    "level": "C1",
+    "rank": 7000,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niedopłata, niedopłaty",
+        "promptIsTarget": true,
+        "answers": [
+          "underpayment",
+          "an underpayment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "underpayment",
+        "answers": [
+          "niedopłata, niedopłaty",
+          "niedopłata",
+          "Niedopłata, niedopłaty",
+          "Niedopłata"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zaleglosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 4500,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zaległość, zaległości",
+        "promptIsTarget": true,
+        "answers": [
+          "arrear",
+          "an arrear",
+          "arrears",
+          "backlog",
+          "a backlog"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "arrear, backlog",
+        "answers": [
+          "zaległość, zaległości",
+          "zaległość",
+          "Zaległość, zaległości",
+          "Zaległość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.grzywna",
+    "type": "word",
+    "level": "C1",
+    "rank": 4400,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "grzywna, grzywny",
+        "promptIsTarget": true,
+        "answers": [
+          "fine",
+          "a fine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "fine (set by a court or an office)",
+        "answers": [
+          "grzywna, grzywny",
+          "grzywna",
+          "Grzywna, grzywny",
+          "Grzywna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.komornik",
+    "type": "word",
+    "level": "C1",
+    "rank": 4800,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "komornik, komornicy",
+        "promptIsTarget": true,
+        "answers": [
+          "bailiff",
+          "a bailiff",
+          "debt collector"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bailiff",
+        "answers": [
+          "komornik, komornicy",
+          "komornik",
+          "pani komornik",
+          "Komornik, komornicy",
+          "Komornik",
+          "Pani komornik"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.postepowanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 2600,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "postępowanie, postępowania",
+        "promptIsTarget": true,
+        "answers": [
+          "proceedings",
+          "proceeding",
+          "a proceeding",
+          "conduct",
+          "behavior"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "proceedings, conduct",
+        "answers": [
+          "postępowanie, postępowania",
+          "postępowanie",
+          "Postępowanie, postępowania",
+          "Postępowanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wszczynac",
+    "type": "word",
+    "level": "C1",
+    "rank": 4900,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wszczynać, wszcząć",
+        "promptIsTarget": true,
+        "answers": [
+          "to institute",
+          "to start",
+          "to open",
+          "to initiate",
+          "to begin"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to institute (proceedings)",
+        "answers": [
+          "wszczynać, wszcząć",
+          "wszczynać i wszcząć",
+          "wszczynać/wszcząć",
+          "wszczynać / wszcząć",
+          "wszczynać – wszcząć",
+          "Wszczynać, wszcząć",
+          "Wszczynać i wszcząć",
+          "Wszczynać/wszcząć",
+          "Wszczynać / wszcząć",
+          "Wszczynać – wszcząć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.umarzac",
+    "type": "word",
+    "level": "C1",
+    "rank": 5000,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umarzać, umorzyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to discontinue",
+          "to remit",
+          "to cancel",
+          "to write off",
+          "to drop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to discontinue (proceedings), to remit (a debt)",
+        "answers": [
+          "umarzać, umorzyć",
+          "umarzać i umorzyć",
+          "umarzać/umorzyć",
+          "umarzać / umorzyć",
+          "umarzać – umorzyć",
+          "Umarzać, umorzyć",
+          "Umarzać i umorzyć",
+          "Umarzać/umorzyć",
+          "Umarzać / umorzyć",
+          "Umarzać – umorzyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.tryb",
+    "type": "word",
+    "level": "C1",
+    "rank": 2900,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tryb, tryby",
+        "promptIsTarget": true,
+        "answers": [
+          "procedure",
+          "a procedure",
+          "mode",
+          "a mode",
+          "mood"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "procedure, mode",
+        "answers": [
+          "tryb, tryby",
+          "tryb",
+          "Tryb, tryby",
+          "Tryb"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.termin-ustawowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5700,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "termin ustawowy, terminy ustawowe",
+        "promptIsTarget": true,
+        "answers": [
+          "statutory deadline",
+          "a statutory deadline",
+          "period set by law",
+          "a period set by law",
+          "legal deadline"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "statutory deadline, period set by law",
+        "answers": [
+          "termin ustawowy, terminy ustawowe",
+          "termin ustawowy",
+          "ustawowy termin, ustawowe terminy",
+          "ustawowy termin",
+          "Termin ustawowy, terminy ustawowe",
+          "Termin ustawowy",
+          "Ustawowy termin, ustawowe terminy",
+          "Ustawowy termin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.instancja",
+    "type": "word",
+    "level": "C1",
+    "rank": 3700,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "instancja, instancje",
+        "promptIsTarget": true,
+        "answers": [
+          "instance",
+          "an instance",
+          "level",
+          "level of authority"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "instance (a level of a court or an office)",
+        "answers": [
+          "instancja, instancje",
+          "instancja",
+          "Instancja, instancje",
+          "Instancja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wnosic-odwolanie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5250,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wnosić odwołanie, wnieść odwołanie",
+        "promptIsTarget": true,
+        "answers": [
+          "to lodge an appeal",
+          "lodge an appeal",
+          "to file an appeal",
+          "to appeal"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to lodge an appeal",
+        "answers": [
+          "wnosić odwołanie, wnieść odwołanie",
+          "wnosić odwołanie i wnieść odwołanie",
+          "wnosić odwołanie/wnieść odwołanie",
+          "wnosić odwołanie / wnieść odwołanie",
+          "wnosić odwołanie – wnieść odwołanie",
+          "wnosić, wnieść odwołanie",
+          "wnieść odwołanie",
+          "Wnosić odwołanie, wnieść odwołanie",
+          "Wnosić odwołanie i wnieść odwołanie",
+          "Wnosić odwołanie/wnieść odwołanie",
+          "Wnosić odwołanie / wnieść odwołanie",
+          "Wnosić odwołanie – wnieść odwołanie",
+          "Wnosić, wnieść odwołanie",
+          "Wnieść odwołanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zaskarzac",
+    "type": "word",
+    "level": "C1",
+    "rank": 5350,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zaskarżać, zaskarżyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to appeal against",
+          "to appeal",
+          "to challenge",
+          "to contest",
+          "to sue"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to appeal against, to challenge (a decision)",
+        "answers": [
+          "zaskarżać, zaskarżyć",
+          "zaskarżać i zaskarżyć",
+          "zaskarżać/zaskarżyć",
+          "zaskarżać / zaskarżyć",
+          "zaskarżać – zaskarżyć",
+          "Zaskarżać, zaskarżyć",
+          "Zaskarżać i zaskarżyć",
+          "Zaskarżać/zaskarżyć",
+          "Zaskarżać / zaskarżyć",
+          "Zaskarżać – zaskarżyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uchylac",
+    "type": "word",
+    "level": "C1",
+    "rank": 4350,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uchylać, uchylić",
+        "promptIsTarget": true,
+        "answers": [
+          "to set aside",
+          "to repeal",
+          "to revoke",
+          "to overturn",
+          "to open slightly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to set aside, to repeal (a decision or a law)",
+        "answers": [
+          "uchylać, uchylić",
+          "uchylać i uchylić",
+          "uchylać/uchylić",
+          "uchylać / uchylić",
+          "uchylać – uchylić",
+          "Uchylać, uchylić",
+          "Uchylać i uchylić",
+          "Uchylać/uchylić",
+          "Uchylać / uchylić",
+          "Uchylać – uchylić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uniewazniac",
+    "type": "word",
+    "level": "C1",
+    "rank": 5450,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "unieważniać, unieważnić",
+        "promptIsTarget": true,
+        "answers": [
+          "to annul",
+          "to declare void",
+          "to invalidate",
+          "to void",
+          "to cancel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to annul, to declare void",
+        "answers": [
+          "unieważniać, unieważnić",
+          "unieważniać i unieważnić",
+          "unieważniać/unieważnić",
+          "unieważniać / unieważnić",
+          "unieważniać – unieważnić",
+          "Unieważniać, unieważnić",
+          "Unieważniać i unieważnić",
+          "Unieważniać/unieważnić",
+          "Unieważniać / unieważnić",
+          "Unieważniać – unieważnić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-mysl",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4550,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w myśl",
+        "promptIsTarget": true,
+        "answers": [
+          "pursuant to",
+          "in keeping with",
+          "in accordance with",
+          "according to",
+          "under"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish. It has two words.",
+        "prompt": "pursuant to (a law), in keeping with (a principle)",
+        "answers": [
+          "w myśl",
+          "W myśl",
+          "po myśli"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-czym-moge-pomoc",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4000,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w czym mogę pomóc?",
+        "promptIsTarget": true,
+        "answers": [
+          "how can i help?",
+          "how can i help",
+          "how can i help you?",
+          "how may i help you?",
+          "what can i do for you?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "how can I help? (a clerk asks a client)",
+        "answers": [
+          "w czym mogę pomóc?",
+          "w czym mogę pomóc",
+          "W czym mogę pomóc?",
+          "W czym mogę pomóc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-jakiej-sprawie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4400,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w jakiej sprawie?",
+        "promptIsTarget": true,
+        "answers": [
+          "what is it about?",
+          "what about?",
+          "what is this about?",
+          "regarding what?",
+          "in what matter?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "what is it about? (a clerk asks a client)",
+        "answers": [
+          "w jakiej sprawie?",
+          "w jakiej sprawie",
+          "W jakiej sprawie?",
+          "W jakiej sprawie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.to-nie-do-mnie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5150,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "to nie do mnie",
+        "promptIsTarget": true,
+        "answers": [
+          "that is not for me to deal with",
+          "that is not for me",
+          "it's not for me to deal with",
+          "not my department",
+          "that's not my department"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "that is not for me to deal with (a clerk says it)",
+        "answers": [
+          "to nie do mnie",
+          "To nie do mnie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.prosze-sie-nie-denerwowac",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4650,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "proszę się nie denerwować",
+        "promptIsTarget": true,
+        "answers": [
+          "please keep calm",
+          "please don't worry",
+          "please don't be upset",
+          "please don't get upset",
+          "please stay calm"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "please keep calm (to someone you call pan or pani)",
+        "answers": [
+          "proszę się nie denerwować",
+          "Proszę się nie denerwować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.takie-sa-przepisy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4750,
+    "section": "the-letter-from-an-office",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "takie są przepisy",
+        "promptIsTarget": true,
+        "answers": [
+          "those are the rules",
+          "these are the rules",
+          "those are the regulations",
+          "that's the rule",
+          "that is the law"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "those are the rules",
+        "answers": [
+          "takie są przepisy",
+          "Takie są przepisy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.parts-of-a-decision",
+    "type": "construction",
+    "level": "C1",
+    "rank": 990,
+    "section": "the-letter-from-an-office",
+    "requires": [
+      "pl.chunk.decyzja-administracyjna",
+      "pl.noun.osnowa"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Name the part of a decision in Polish.",
+        "prompt": "It is one sentence in which the office says yes or no. In the decree of 1928 it is called osnowa.",
+        "answers": [
+          "rozstrzygnięcie",
+          "Rozstrzygnięcie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.what-an-office-does",
+    "type": "construction",
+    "level": "C1",
+    "rank": 991,
+    "section": "the-letter-from-an-office",
+    "requires": [
+      "pl.verb.wzywac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write it as an office writes to a woman.",
+        "prompt": "I summon you to pay the fee. (Begin with “Wzywam”.)",
+        "answers": [
+          "Wzywam Panią do uiszczenia opłaty.",
+          "Wzywam panią do uiszczenia opłaty.",
+          "Wzywam Panią do zapłacenia opłaty.",
+          "Wzywam Panią do zapłaty opłaty.",
+          "Wzywam Panią do dokonania opłaty.",
+          "Wzywam Panią do wniesienia opłaty."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.deadline-and-threat",
+    "type": "construction",
+    "level": "C1",
+    "rank": 992,
+    "section": "the-letter-from-an-office",
+    "requires": [
+      "pl.chunk.w-razie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in the event of failure to pay the fee (Begin with “w razie”.)",
+        "answers": [
+          "w razie nieuiszczenia opłaty",
+          "W razie nieuiszczenia opłaty",
+          "w razie niezapłacenia opłaty",
+          "W razie niezapłacenia opłaty",
+          "w razie niedokonania opłaty"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.official-to-plain-polish",
+    "type": "construction",
+    "level": "C1",
+    "rank": 993,
+    "section": "the-letter-from-an-office",
+    "requires": [
+      "pl.chunk.w-celu"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Say it as an office would write it.",
+        "prompt": "żeby wyjaśnić sprawę (Begin with “celem”.)",
+        "answers": [
+          "celem wyjaśnienia sprawy",
+          "Celem wyjaśnienia sprawy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.sentences-of-an-appeal",
+    "type": "construction",
+    "level": "C1",
+    "rank": 994,
+    "section": "the-letter-from-an-office",
+    "requires": [
+      "pl.verb.uchylac",
+      "pl.verb.zaskarzac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I request that the appealed decision be set aside. (Begin with “Wnoszę”.)",
+        "answers": [
+          "Wnoszę o uchylenie zaskarżonej decyzji."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.oskarzony",
+    "type": "word",
+    "level": "C1",
+    "rank": 2100,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oskarżony, oskarżeni",
+        "promptIsTarget": true,
+        "answers": [
+          "the accused",
+          "accused",
+          "defendant",
+          "the defendant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "the accused (in a criminal case)",
+        "answers": [
+          "oskarżony, oskarżeni",
+          "oskarżony",
+          "oskarżona, oskarżone",
+          "oskarżona",
+          "Oskarżony, oskarżeni",
+          "Oskarżony",
+          "Oskarżona, oskarżone",
+          "Oskarżona"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.oskarzyciel",
+    "type": "word",
+    "level": "C1",
+    "rank": 7800,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oskarżyciel, oskarżyciele",
+        "promptIsTarget": true,
+        "answers": [
+          "prosecutor",
+          "accuser",
+          "a prosecutor",
+          "an accuser"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "accuser, the one who prosecutes in court",
+        "answers": [
+          "oskarżyciel, oskarżyciele",
+          "oskarżyciel",
+          "oskarżycielka, oskarżycielki",
+          "oskarżycielka",
+          "Oskarżyciel, oskarżyciele",
+          "Oskarżyciel",
+          "Oskarżycielka, oskarżycielki",
+          "Oskarżycielka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pozwany",
+    "type": "word",
+    "level": "C1",
+    "rank": 5200,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pozwany, pozwani",
+        "promptIsTarget": true,
+        "answers": [
+          "defendant",
+          "the defendant",
+          "defendant in a civil case",
+          "respondent"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "defendant (in a civil case)",
+        "answers": [
+          "pozwany, pozwani",
+          "pozwany",
+          "pozwana, pozwane",
+          "pozwana",
+          "Pozwany, pozwani",
+          "Pozwany",
+          "Pozwana, pozwane",
+          "Pozwana"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.powodka",
+    "type": "word",
+    "level": "C1",
+    "rank": 11000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "powódka, powódki",
+        "promptIsTarget": true,
+        "answers": [
+          "plaintiff",
+          "a plaintiff",
+          "claimant",
+          "the plaintiff"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "plaintiff (a woman)",
+        "answers": [
+          "powódka, powódki",
+          "powódka",
+          "Powódka, powódki",
+          "Powódka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lawnik",
+    "type": "word",
+    "level": "C1",
+    "rank": 8900,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ławnik, ławnicy",
+        "promptIsTarget": true,
+        "answers": [
+          "lay judge",
+          "a lay judge",
+          "juror",
+          "assessor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "lay judge",
+        "answers": [
+          "ławnik, ławnicy",
+          "ławnik",
+          "ławniczka, ławniczki",
+          "ławniczka",
+          "Ławnik, ławnicy",
+          "Ławnik",
+          "Ławniczka, ławniczki",
+          "Ławniczka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.protokolant",
+    "type": "word",
+    "level": "C1",
+    "rank": 12000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "protokolant, protokolanci",
+        "promptIsTarget": true,
+        "answers": [
+          "clerk",
+          "court clerk",
+          "clerk of the court",
+          "recording clerk",
+          "court reporter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "clerk who keeps the record of a hearing",
+        "answers": [
+          "protokolant, protokolanci",
+          "protokolant",
+          "protokolantka, protokolantki",
+          "protokolantka",
+          "Protokolant, protokolanci",
+          "Protokolant",
+          "Protokolantka, protokolantki",
+          "Protokolantka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wozny",
+    "type": "word",
+    "level": "C1",
+    "rank": 7400,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "woźny, woźni",
+        "promptIsTarget": true,
+        "answers": [
+          "court usher",
+          "usher",
+          "school caretaker",
+          "caretaker",
+          "janitor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "court usher (in the past), school caretaker (today)",
+        "answers": [
+          "woźny, woźni",
+          "woźny",
+          "woźna, woźne",
+          "woźna",
+          "Woźny, woźni",
+          "Woźny",
+          "Woźna, woźne",
+          "Woźna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.biegly",
+    "type": "word",
+    "level": "C1",
+    "rank": 4100,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "biegły, biegli",
+        "promptIsTarget": true,
+        "answers": [
+          "expert witness",
+          "an expert witness",
+          "expert",
+          "court expert"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "expert witness",
+        "answers": [
+          "biegły, biegli",
+          "biegły",
+          "biegła, biegłe",
+          "biegła",
+          "Biegły, biegli",
+          "Biegły",
+          "Biegła, biegłe",
+          "Biegła"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.sala-rozpraw",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9200,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sala rozpraw, sale rozpraw",
+        "promptIsTarget": true,
+        "answers": [
+          "courtroom",
+          "a courtroom",
+          "hearing room"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "courtroom",
+        "answers": [
+          "sala rozpraw, sale rozpraw",
+          "sala rozpraw",
+          "Sala rozpraw, sale rozpraw",
+          "Sala rozpraw"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lawa",
+    "type": "word",
+    "level": "C1",
+    "rank": 6700,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ława, ławy",
+        "promptIsTarget": true,
+        "answers": [
+          "bench",
+          "a bench",
+          "long bench"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bench (long and heavy; also the seat of the accused)",
+        "answers": [
+          "ława, ławy",
+          "ława",
+          "Ława, ławy",
+          "Ława"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.toga",
+    "type": "word",
+    "level": "C1",
+    "rank": 12500,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "toga, togi",
+        "promptIsTarget": true,
+        "answers": [
+          "gown",
+          "a gown",
+          "robe",
+          "toga"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "gown (of a judge or a lawyer)",
+        "answers": [
+          "toga, togi",
+          "toga",
+          "Toga, togi",
+          "Toga"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.rozprawa-sadowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5600,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rozprawa sądowa, rozprawy sądowe",
+        "promptIsTarget": true,
+        "answers": [
+          "court hearing",
+          "a court hearing",
+          "hearing",
+          "trial",
+          "court trial"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "court hearing",
+        "answers": [
+          "rozprawa sądowa, rozprawy sądowe",
+          "rozprawa sądowa",
+          "rozprawa",
+          "Rozprawa sądowa, rozprawy sądowe",
+          "Rozprawa sądowa",
+          "Rozprawa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.oskarzenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 3600,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oskarżenie, oskarżenia",
+        "promptIsTarget": true,
+        "answers": [
+          "accusation",
+          "an accusation",
+          "prosecution",
+          "charge",
+          "indictment"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "accusation; prosecution",
+        "answers": [
+          "oskarżenie, oskarżenia",
+          "oskarżenie",
+          "Oskarżenie, oskarżenia",
+          "Oskarżenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pozew",
+    "type": "word",
+    "level": "C1",
+    "rank": 5900,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pozew, pozwy",
+        "promptIsTarget": true,
+        "answers": [
+          "civil suit",
+          "suit",
+          "lawsuit",
+          "statement of claim",
+          "a lawsuit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "civil suit, statement of claim",
+        "answers": [
+          "pozew, pozwy",
+          "pozew",
+          "Pozew, pozwy",
+          "Pozew"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.pozywac",
+    "type": "word",
+    "level": "C1",
+    "rank": 6800,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pozywać, pozwać",
+        "promptIsTarget": true,
+        "answers": [
+          "to sue",
+          "sue",
+          "to take to court"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to sue",
+        "answers": [
+          "pozywać, pozwać",
+          "pozywać i pozwać",
+          "pozywać/pozwać",
+          "pozywać / pozwać",
+          "pozywać – pozwać",
+          "Pozywać, pozwać",
+          "Pozywać i pozwać",
+          "Pozywać/pozwać",
+          "Pozywać / pozwać",
+          "Pozywać – pozwać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.powodztwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 9100,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "powództwo, powództwa",
+        "promptIsTarget": true,
+        "answers": [
+          "claim",
+          "civil claim",
+          "a claim",
+          "action",
+          "suit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "civil claim (that a court grants or dismisses)",
+        "answers": [
+          "powództwo, powództwa",
+          "powództwo",
+          "Powództwo, powództwa",
+          "Powództwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zeznawac",
+    "type": "word",
+    "level": "C1",
+    "rank": 3900,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zeznawać, zeznać",
+        "promptIsTarget": true,
+        "answers": [
+          "to testify",
+          "testify",
+          "to give evidence"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to testify",
+        "answers": [
+          "zeznawać, zeznać",
+          "zeznawać i zeznać",
+          "zeznawać/zeznać",
+          "zeznawać / zeznać",
+          "zeznawać – zeznać",
+          "Zeznawać, zeznać",
+          "Zeznawać i zeznać",
+          "Zeznawać/zeznać",
+          "Zeznawać / zeznać",
+          "Zeznawać – zeznać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uprzedzac",
+    "type": "word",
+    "level": "C1",
+    "rank": 3300,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uprzedzać, uprzedzić",
+        "promptIsTarget": true,
+        "answers": [
+          "to warn",
+          "to warn beforehand",
+          "to warn in advance",
+          "to forewarn",
+          "to give notice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to warn beforehand",
+        "answers": [
+          "uprzedzać, uprzedzić",
+          "uprzedzać i uprzedzić",
+          "uprzedzać/uprzedzić",
+          "uprzedzać / uprzedzić",
+          "uprzedzać – uprzedzić",
+          "Uprzedzać, uprzedzić",
+          "Uprzedzać i uprzedzić",
+          "Uprzedzać/uprzedzić",
+          "Uprzedzać / uprzedzić",
+          "Uprzedzać – uprzedzić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.swiadomy",
+    "type": "word",
+    "level": "C1",
+    "rank": 3700,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "świadomy",
+        "promptIsTarget": true,
+        "answers": [
+          "aware",
+          "conscious"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "aware, conscious (of something)",
+        "answers": [
+          "świadomy",
+          "świadoma",
+          "Świadomy",
+          "Świadoma"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rota",
+    "type": "word",
+    "level": "C1",
+    "rank": 13500,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rota, roty",
+        "promptIsTarget": true,
+        "answers": [
+          "wording of an oath",
+          "oath",
+          "text of an oath",
+          "words of an oath",
+          "formula of an oath"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "wording of an oath",
+        "answers": [
+          "rota, roty",
+          "rota",
+          "Rota, roty",
+          "Rota"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.krzywoprzysiestwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 14000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "krzywoprzysięstwo",
+        "promptIsTarget": true,
+        "answers": [
+          "perjury"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "perjury",
+        "answers": [
+          "krzywoprzysięstwo",
+          "Krzywoprzysięstwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dowod-rzeczowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8100,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dowód rzeczowy, dowody rzeczowe",
+        "promptIsTarget": true,
+        "answers": [
+          "material exhibit",
+          "exhibit",
+          "physical evidence",
+          "material evidence",
+          "piece of physical evidence",
+          "piece of evidence"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "material exhibit, piece of physical evidence",
+        "answers": [
+          "dowód rzeczowy, dowody rzeczowe",
+          "dowód rzeczowy",
+          "Dowód rzeczowy, dowody rzeczowe",
+          "Dowód rzeczowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.orzekac",
+    "type": "word",
+    "level": "C1",
+    "rank": 5000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "orzekać, orzec",
+        "promptIsTarget": true,
+        "answers": [
+          "to rule",
+          "to pronounce",
+          "to adjudicate",
+          "to decide"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to rule, to pronounce (of a court)",
+        "answers": [
+          "orzekać, orzec",
+          "orzekać i orzec",
+          "orzekać/orzec",
+          "orzekać / orzec",
+          "orzekać – orzec",
+          "Orzekać, orzec",
+          "Orzekać i orzec",
+          "Orzekać/orzec",
+          "Orzekać / orzec",
+          "Orzekać – orzec"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uniewinniac",
+    "type": "word",
+    "level": "C1",
+    "rank": 8300,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uniewinniać, uniewinnić",
+        "promptIsTarget": true,
+        "answers": [
+          "to acquit",
+          "acquit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to acquit",
+        "answers": [
+          "uniewinniać, uniewinnić",
+          "uniewinniać i uniewinnić",
+          "uniewinniać/uniewinnić",
+          "uniewinniać / uniewinnić",
+          "uniewinniać – uniewinnić",
+          "Uniewinniać, uniewinnić",
+          "Uniewinniać i uniewinnić",
+          "Uniewinniać/uniewinnić",
+          "Uniewinniać / uniewinnić",
+          "Uniewinniać – uniewinnić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.niewinny",
+    "type": "word",
+    "level": "C1",
+    "rank": 4600,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niewinny",
+        "promptIsTarget": true,
+        "answers": [
+          "innocent",
+          "not guilty"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "innocent",
+        "answers": [
+          "niewinny",
+          "niewinna",
+          "Niewinny",
+          "Niewinna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zasadzac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7900,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zasądzać, zasądzić",
+        "promptIsTarget": true,
+        "answers": [
+          "to award",
+          "award",
+          "to adjudge"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to award (of a court)",
+        "answers": [
+          "zasądzać, zasądzić",
+          "zasądzać i zasądzić",
+          "zasądzać/zasądzić",
+          "zasądzać / zasądzić",
+          "zasądzać – zasądzić",
+          "Zasądzać, zasądzić",
+          "Zasądzać i zasądzić",
+          "Zasądzać/zasądzić",
+          "Zasądzać / zasądzić",
+          "Zasądzać – zasądzić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.oddalac",
+    "type": "word",
+    "level": "C1",
+    "rank": 6200,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oddalać, oddalić",
+        "promptIsTarget": true,
+        "answers": [
+          "to dismiss",
+          "dismiss",
+          "to reject",
+          "to move away"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to dismiss (a claim in court)",
+        "answers": [
+          "oddalać, oddalić",
+          "oddalać i oddalić",
+          "oddalać/oddalić",
+          "oddalać / oddalić",
+          "oddalać – oddalić",
+          "Oddalać, oddalić",
+          "Oddalać i oddalić",
+          "Oddalać/oddalić",
+          "Oddalać / oddalić",
+          "Oddalać – oddalić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.odszkodowanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 3000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odszkodowanie, odszkodowania",
+        "promptIsTarget": true,
+        "answers": [
+          "damages",
+          "compensation",
+          "indemnity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "damages, compensation",
+        "answers": [
+          "odszkodowanie, odszkodowania",
+          "odszkodowanie",
+          "Odszkodowanie, odszkodowania",
+          "Odszkodowanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ugoda",
+    "type": "word",
+    "level": "C1",
+    "rank": 5400,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ugoda, ugody",
+        "promptIsTarget": true,
+        "answers": [
+          "settlement",
+          "a settlement",
+          "agreement",
+          "compromise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "settlement (of a dispute)",
+        "answers": [
+          "ugoda, ugody",
+          "ugoda",
+          "Ugoda, ugody",
+          "Ugoda"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.apelacja",
+    "type": "word",
+    "level": "C1",
+    "rank": 4900,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "apelacja, apelacje",
+        "promptIsTarget": true,
+        "answers": [
+          "appeal",
+          "an appeal"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "appeal (to a higher court)",
+        "answers": [
+          "apelacja, apelacje",
+          "apelacja",
+          "Apelacja, apelacje",
+          "Apelacja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.znieslawienie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9900,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zniesławienie",
+        "promptIsTarget": true,
+        "answers": [
+          "defamation",
+          "libel",
+          "slander"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "defamation",
+        "answers": [
+          "zniesławienie",
+          "Zniesławienie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.niestawiennictwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 13800,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niestawiennictwo",
+        "promptIsTarget": true,
+        "answers": [
+          "failure to appear",
+          "non-appearance",
+          "nonappearance",
+          "absence",
+          "default"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "failure to appear (in court)",
+        "answers": [
+          "niestawiennictwo",
+          "Niestawiennictwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kogut",
+    "type": "word",
+    "level": "C1",
+    "rank": 6100,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kogut, koguty",
+        "promptIsTarget": true,
+        "answers": [
+          "rooster",
+          "a rooster",
+          "cock"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "rooster",
+        "answers": [
+          "kogut, koguty",
+          "kogut",
+          "Kogut, koguty",
+          "Kogut"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.piac",
+    "type": "word",
+    "level": "C1",
+    "rank": 12800,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "piać, zapiać",
+        "promptIsTarget": true,
+        "answers": [
+          "to crow",
+          "crow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to crow",
+        "answers": [
+          "piać, zapiać",
+          "piać i zapiać",
+          "piać/zapiać",
+          "piać / zapiać",
+          "piać – zapiać",
+          "Piać, zapiać",
+          "Piać i zapiać",
+          "Piać/zapiać",
+          "Piać / zapiać",
+          "Piać – zapiać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.prosiak",
+    "type": "word",
+    "level": "C1",
+    "rank": 10500,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prosiak, prosiaki",
+        "promptIsTarget": true,
+        "answers": [
+          "piglet",
+          "a piglet",
+          "young pig",
+          "pig"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "piglet",
+        "answers": [
+          "prosiak, prosiaki",
+          "prosiak",
+          "Prosiak, prosiaki",
+          "Prosiak"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.galaz",
+    "type": "word",
+    "level": "C1",
+    "rank": 3200,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gałąź, gałęzie",
+        "promptIsTarget": true,
+        "answers": [
+          "branch",
+          "a branch",
+          "bough"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "branch (of a tree)",
+        "answers": [
+          "gałąź, gałęzie",
+          "gałąź",
+          "Gałąź, gałęzie",
+          "Gałąź"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.siedziec-w-kozie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "siedzieć w kozie",
+        "promptIsTarget": true,
+        "answers": [
+          "to be locked up",
+          "to be in jail",
+          "to be kept in after school",
+          "to be in detention",
+          "to have detention"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to be locked up; to be kept in after school (informally, with the goat)",
+        "answers": [
+          "siedzieć w kozie",
+          "Siedzieć w kozie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wysoki-sadzie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Wysoki Sądzie",
+        "promptIsTarget": true,
+        "answers": [
+          "your honor",
+          "your honour"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "Your Honor (said to a Polish court)",
+        "answers": [
+          "Wysoki Sądzie",
+          "Wysoki sądzie",
+          "wysoki sądzie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.prosze-o-glos",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8000,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "proszę o głos",
+        "promptIsTarget": true,
+        "answers": [
+          "may i speak",
+          "may i have the floor",
+          "i ask for the floor",
+          "i would like to speak"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "may I speak",
+        "answers": [
+          "proszę o głos",
+          "Proszę o głos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zgodnie-z-prawda",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7600,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zgodnie z prawdą",
+        "promptIsTarget": true,
+        "answers": [
+          "truthfully",
+          "in accordance with the truth",
+          "honestly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "truthfully",
+        "answers": [
+          "zgodnie z prawdą",
+          "Zgodnie z prawdą"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nic-mi-o-tym-nie-wiadomo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9400,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nic mi o tym nie wiadomo",
+        "promptIsTarget": true,
+        "answers": [
+          "i know nothing of it",
+          "i know nothing about it",
+          "i know nothing about that",
+          "not that i know of",
+          "i am not aware of it"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I know nothing of it (formal, with „wiadomo”)",
+        "answers": [
+          "nic mi o tym nie wiadomo",
+          "Nic mi o tym nie wiadomo.",
+          "Nic mi o tym nie wiadomo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nie-mam-wiecej-pytan",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8700,
+    "section": "the-court",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie mam więcej pytań",
+        "promptIsTarget": true,
+        "answers": [
+          "i have no further questions",
+          "i have no more questions",
+          "no further questions",
+          "no more questions"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I have no further questions",
+        "answers": [
+          "nie mam więcej pytań",
+          "Nie mam więcej pytań"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.people-of-a-court",
+    "type": "construction",
+    "level": "C1",
+    "rank": 984,
+    "section": "the-court",
+    "requires": [
+      "pl.noun.powodka",
+      "pl.verb.pozywac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The plaintiff is suing the defendant. (Both are women.)",
+        "answers": [
+          "Powódka pozywa pozwaną.",
+          "Powódka pozywa tę pozwaną."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.court-third-person",
+    "type": "construction",
+    "level": "C1",
+    "rank": 985,
+    "section": "the-court",
+    "requires": [
+      "pl.noun.oskarzony"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write what the court says to a witness.",
+        "prompt": "Czy pan zna oskarżonego?",
+        "answers": [
+          "Czy świadek zna oskarżonego?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.promise-and-testimony",
+    "type": "construction",
+    "level": "C1",
+    "rank": 986,
+    "section": "the-court",
+    "requires": [
+      "pl.noun.kogut",
+      "pl.verb.piac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I heard the rooster crowing. (Use „jak”.)",
+        "answers": [
+          "Słyszałem, jak kogut piał.",
+          "Słyszałam, jak kogut piał.",
+          "Słyszałem, jak pieje kogut.",
+          "Słyszałam, jak pieje kogut.",
+          "Słyszałem, jak kogut pieje.",
+          "Słyszałam, jak kogut pieje.",
+          "Słyszałem, jak piał kogut.",
+          "Słyszałam, jak piał kogut."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.frames-of-a-ruling",
+    "type": "construction",
+    "level": "C1",
+    "rank": 987,
+    "section": "the-court",
+    "requires": [
+      "pl.noun.oskarzony"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The court finds the accused guilty of theft. (The accused is a man.)",
+        "answers": [
+          "Sąd uznaje oskarżonego za winnego kradzieży."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.record-of-a-hearing",
+    "type": "construction",
+    "level": "C1",
+    "rank": 988,
+    "section": "the-court",
+    "requires": [
+      "pl.verb.zeznawac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the witness’s words as they stand in a record. Begin with „Świadek zeznaje, że”.",
+        "prompt": "„Nie znam powódki.”",
+        "answers": [
+          "Świadek zeznaje, że nie zna powódki."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kancelaria",
+    "type": "word",
+    "level": "C1",
+    "rank": 4200,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kancelaria, kancelarie",
+        "promptIsTarget": true,
+        "answers": [
+          "an office",
+          "office",
+          "chancery",
+          "a chancery",
+          "law firm",
+          "a law firm",
+          "law office"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "office, chancery, law firm (the word that begins with k)",
+        "answers": [
+          "kancelaria, kancelarie",
+          "Kancelaria, kancelarie",
+          "kancelaria",
+          "Kancelaria"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.biurokracja",
+    "type": "word",
+    "level": "C1",
+    "rank": 6500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "biurokracja",
+        "promptIsTarget": true,
+        "answers": [
+          "bureaucracy",
+          "red tape"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "bureaucracy",
+        "answers": [
+          "biurokracja",
+          "Biurokracja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.biurokrata",
+    "type": "word",
+    "level": "C1",
+    "rank": 12000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "biurokrata, biurokraci",
+        "promptIsTarget": true,
+        "answers": [
+          "bureaucrat",
+          "a bureaucrat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "bureaucrat",
+        "answers": [
+          "biurokrata, biurokraci",
+          "Biurokrata, biurokraci",
+          "biurokrata",
+          "Biurokrata",
+          "biurokrata, biurokraci; biurokratka, biurokratki",
+          "Biurokrata, biurokraci; biurokratka, biurokratki",
+          "biurokratka, biurokratki",
+          "Biurokratka, biurokratki",
+          "biurokratka",
+          "Biurokratka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pisarz-gminny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 15000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pisarz gminny, pisarze gminni",
+        "promptIsTarget": true,
+        "answers": [
+          "village clerk",
+          "a village clerk",
+          "commune clerk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "village clerk (in older use)",
+        "answers": [
+          "pisarz gminny, pisarze gminni",
+          "Pisarz gminny, pisarze gminni",
+          "pisarz gminny",
+          "Pisarz gminny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.numerek",
+    "type": "word",
+    "level": "C1",
+    "rank": 9000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "numerek, numerki",
+        "promptIsTarget": true,
+        "answers": [
+          "ticket",
+          "number",
+          "a ticket with a number",
+          "ticket with a number",
+          "a number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "ticket with a number (in an office)",
+        "answers": [
+          "numerek, numerki",
+          "Numerek, numerki",
+          "numerek",
+          "Numerek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.godziny-urzedowania",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "godziny urzędowania",
+        "promptIsTarget": true,
+        "answers": [
+          "office hours",
+          "opening hours",
+          "the office hours"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "office hours",
+        "answers": [
+          "godziny urzędowania",
+          "Godziny urzędowania"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.formalnosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 7000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "formalność, formalności",
+        "promptIsTarget": true,
+        "answers": [
+          "formality",
+          "a formality"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "formality",
+        "answers": [
+          "formalność, formalności",
+          "Formalność, formalności",
+          "formalność",
+          "Formalność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dopelniac-formalnosci",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 15000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dopełniać formalności, dopełnić formalności",
+        "promptIsTarget": true,
+        "answers": [
+          "to complete the formalities",
+          "to complete formalities",
+          "complete the formalities"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to complete the formalities",
+        "answers": [
+          "dopełniać formalności, dopełnić formalności",
+          "Dopełniać formalności, dopełnić formalności",
+          "dopełniać formalności i dopełnić formalności",
+          "Dopełniać formalności i dopełnić formalności",
+          "dopełniać formalności/dopełnić formalności",
+          "Dopełniać formalności/dopełnić formalności",
+          "dopełniać formalności / dopełnić formalności",
+          "Dopełniać formalności / dopełnić formalności",
+          "dopełniać formalności – dopełnić formalności",
+          "Dopełniać formalności – dopełnić formalności",
+          "załatwiać formalności, załatwić formalności",
+          "Załatwiać formalności, załatwić formalności",
+          "załatwiać formalności i załatwić formalności",
+          "Załatwiać formalności i załatwić formalności",
+          "załatwiać formalności/załatwić formalności",
+          "Załatwiać formalności/załatwić formalności",
+          "załatwiać formalności / załatwić formalności",
+          "Załatwiać formalności / załatwić formalności",
+          "załatwiać formalności – załatwić formalności",
+          "Załatwiać formalności – załatwić formalności"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.odsylac",
+    "type": "word",
+    "level": "C1",
+    "rank": 6000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odsyłać, odesłać",
+        "promptIsTarget": true,
+        "answers": [
+          "to send away",
+          "to send back",
+          "to send on",
+          "to refer"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to send away, to send back",
+        "answers": [
+          "odsyłać, odesłać",
+          "Odsyłać, odesłać",
+          "odsyłać i odesłać",
+          "Odsyłać i odesłać",
+          "odsyłać/odesłać",
+          "Odsyłać/odesłać",
+          "odsyłać / odesłać",
+          "Odsyłać / odesłać",
+          "odsyłać – odesłać",
+          "Odsyłać – odesłać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.odprawiac-z-kwitkiem",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 16000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odprawiać z kwitkiem, odprawić z kwitkiem",
+        "promptIsTarget": true,
+        "answers": [
+          "to send away empty-handed",
+          "to turn away",
+          "to send someone away empty-handed",
+          "to turn someone away"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to send away empty-handed",
+        "answers": [
+          "odprawiać z kwitkiem, odprawić z kwitkiem",
+          "Odprawiać z kwitkiem, odprawić z kwitkiem",
+          "odprawiać z kwitkiem i odprawić z kwitkiem",
+          "Odprawiać z kwitkiem i odprawić z kwitkiem",
+          "odprawiać z kwitkiem/odprawić z kwitkiem",
+          "Odprawiać z kwitkiem/odprawić z kwitkiem",
+          "odprawiać z kwitkiem / odprawić z kwitkiem",
+          "Odprawiać z kwitkiem / odprawić z kwitkiem",
+          "odprawiać z kwitkiem – odprawić z kwitkiem",
+          "Odprawiać z kwitkiem – odprawić z kwitkiem",
+          "odsyłać z kwitkiem, odesłać z kwitkiem",
+          "Odsyłać z kwitkiem, odesłać z kwitkiem",
+          "odsyłać z kwitkiem i odesłać z kwitkiem",
+          "Odsyłać z kwitkiem i odesłać z kwitkiem",
+          "odsyłać z kwitkiem/odesłać z kwitkiem",
+          "Odsyłać z kwitkiem/odesłać z kwitkiem",
+          "odsyłać z kwitkiem / odesłać z kwitkiem",
+          "Odsyłać z kwitkiem / odesłać z kwitkiem",
+          "odsyłać z kwitkiem – odesłać z kwitkiem",
+          "Odsyłać z kwitkiem – odesłać z kwitkiem"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.komplet-dokumentow",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "komplet dokumentów",
+        "promptIsTarget": true,
+        "answers": [
+          "full set of documents",
+          "a full set of documents",
+          "complete set of documents",
+          "a complete set of documents"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "full set of documents",
+        "answers": [
+          "komplet dokumentów",
+          "Komplet dokumentów",
+          "komplet dokumentów, komplety dokumentów",
+          "Komplet dokumentów, komplety dokumentów"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.brakujacy",
+    "type": "word",
+    "level": "C1",
+    "rank": 8000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "brakujący",
+        "promptIsTarget": true,
+        "answers": [
+          "missing",
+          "lacking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "missing",
+        "answers": [
+          "brakujący",
+          "Brakujący"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kserokopia",
+    "type": "word",
+    "level": "C1",
+    "rank": 11000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kserokopia, kserokopie",
+        "promptIsTarget": true,
+        "answers": [
+          "photocopy",
+          "a photocopy",
+          "copy",
+          "xerox"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "photocopy",
+        "answers": [
+          "kserokopia, kserokopie",
+          "Kserokopia, kserokopie",
+          "kserokopia",
+          "Kserokopia",
+          "ksero",
+          "Ksero"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.stempel",
+    "type": "word",
+    "level": "C1",
+    "rank": 11500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stempel, stemple",
+        "promptIsTarget": true,
+        "answers": [
+          "stamp",
+          "a stamp",
+          "rubber stamp",
+          "postmark"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "stamp (of an office)",
+        "answers": [
+          "stempel, stemple",
+          "Stempel, stemple",
+          "stempel",
+          "Stempel",
+          "pieczątka, pieczątki",
+          "Pieczątka, pieczątki",
+          "pieczątka",
+          "Pieczątka",
+          "pieczęć, pieczęcie",
+          "Pieczęć, pieczęcie",
+          "pieczęć",
+          "Pieczęć",
+          "pieczęć, pieczęci",
+          "Pieczęć, pieczęci"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.poswiadczac",
+    "type": "word",
+    "level": "C1",
+    "rank": 10500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "poświadczać, poświadczyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to certify",
+          "to attest",
+          "certify"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to certify",
+        "answers": [
+          "poświadczać, poświadczyć",
+          "Poświadczać, poświadczyć",
+          "poświadczać i poświadczyć",
+          "Poświadczać i poświadczyć",
+          "poświadczać/poświadczyć",
+          "Poświadczać/poświadczyć",
+          "poświadczać / poświadczyć",
+          "Poświadczać / poświadczyć",
+          "poświadczać – poświadczyć",
+          "Poświadczać – poświadczyć",
+          "uwierzytelniać, uwierzytelnić",
+          "Uwierzytelniać, uwierzytelnić",
+          "uwierzytelniać i uwierzytelnić",
+          "Uwierzytelniać i uwierzytelnić",
+          "uwierzytelniać/uwierzytelnić",
+          "Uwierzytelniać/uwierzytelnić",
+          "uwierzytelniać / uwierzytelnić",
+          "Uwierzytelniać / uwierzytelnić",
+          "uwierzytelniać – uwierzytelnić",
+          "Uwierzytelniać – uwierzytelnić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.do-wgladu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "do wglądu",
+        "promptIsTarget": true,
+        "answers": [
+          "for inspection",
+          "to be shown",
+          "for viewing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "for inspection (of a document)",
+        "answers": [
+          "do wglądu",
+          "Do wglądu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dowod-tozsamosci",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dowód tożsamości, dowody tożsamości",
+        "promptIsTarget": true,
+        "answers": [
+          "proof of identity",
+          "a proof of identity",
+          "identity document",
+          "ID",
+          "identification"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "proof of identity",
+        "answers": [
+          "dowód tożsamości, dowody tożsamości",
+          "Dowód tożsamości, dowody tożsamości",
+          "dowód tożsamości",
+          "Dowód tożsamości",
+          "dokument tożsamości, dokumenty tożsamości",
+          "Dokument tożsamości, dokumenty tożsamości",
+          "dokument tożsamości",
+          "Dokument tożsamości"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dowod-rejestracyjny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 10000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dowód rejestracyjny, dowody rejestracyjne",
+        "promptIsTarget": true,
+        "answers": [
+          "vehicle registration document",
+          "registration document",
+          "car registration",
+          "vehicle registration",
+          "registration certificate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "vehicle registration document",
+        "answers": [
+          "dowód rejestracyjny, dowody rejestracyjne",
+          "Dowód rejestracyjny, dowody rejestracyjne",
+          "dowód rejestracyjny",
+          "Dowód rejestracyjny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.tablica-rejestracyjna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tablica rejestracyjna, tablice rejestracyjne",
+        "promptIsTarget": true,
+        "answers": [
+          "license plate",
+          "a license plate",
+          "number plate",
+          "plate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "license plate",
+        "answers": [
+          "tablica rejestracyjna, tablice rejestracyjne",
+          "Tablica rejestracyjna, tablice rejestracyjne",
+          "tablica rejestracyjna",
+          "Tablica rejestracyjna",
+          "rejestracja, rejestracje",
+          "Rejestracja, rejestracje",
+          "rejestracja",
+          "Rejestracja",
+          "tablica, tablice",
+          "Tablica, tablice",
+          "tablica",
+          "Tablica"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.rejestracja",
+    "type": "word",
+    "level": "C1",
+    "rank": 5200,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rejestracja, rejestracje",
+        "promptIsTarget": true,
+        "answers": [
+          "registration",
+          "a registration",
+          "reception desk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "registration",
+        "answers": [
+          "rejestracja, rejestracje",
+          "Rejestracja, rejestracje",
+          "rejestracja",
+          "Rejestracja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ewidencja",
+    "type": "word",
+    "level": "C1",
+    "rank": 7800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ewidencja",
+        "promptIsTarget": true,
+        "answers": [
+          "register",
+          "records",
+          "registry",
+          "a register"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "register, records",
+        "answers": [
+          "ewidencja",
+          "Ewidencja",
+          "ewidencja, ewidencje",
+          "Ewidencja, ewidencje",
+          "rejestr, rejestry",
+          "Rejestr, rejestry",
+          "rejestr",
+          "Rejestr"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.tlumacz-przysiegly",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tłumacz przysięgły, tłumacze przysięgli",
+        "promptIsTarget": true,
+        "answers": [
+          "sworn translator",
+          "a sworn translator",
+          "certified translator"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "sworn translator",
+        "answers": [
+          "tłumacz przysięgły, tłumacze przysięgli",
+          "Tłumacz przysięgły, tłumacze przysięgli",
+          "tłumacz przysięgły",
+          "Tłumacz przysięgły",
+          "tłumaczka przysięgła, tłumaczki przysięgłe",
+          "Tłumaczka przysięgła, tłumaczki przysięgłe",
+          "tłumaczka przysięgła",
+          "Tłumaczka przysięgła",
+          "tłumacz przysięgły, tłumacze przysięgli; tłumaczka przysięgła, tłumaczki przysięgłe",
+          "Tłumacz przysięgły, tłumacze przysięgli; tłumaczka przysięgła, tłumaczki przysięgłe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.od-reki",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "od ręki",
+        "promptIsTarget": true,
+        "answers": [
+          "on the spot",
+          "while you wait",
+          "at once",
+          "right away"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "on the spot, while you wait",
+        "answers": [
+          "od ręki",
+          "Od ręki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.okazywac",
+    "type": "word",
+    "level": "C1",
+    "rank": 5500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "okazywać, okazać",
+        "promptIsTarget": true,
+        "answers": [
+          "to show",
+          "to produce",
+          "to present",
+          "to show a document"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to produce, to show (a document)",
+        "answers": [
+          "okazywać, okazać",
+          "Okazywać, okazać",
+          "okazywać i okazać",
+          "Okazywać i okazać",
+          "okazywać/okazać",
+          "Okazywać/okazać",
+          "okazywać / okazać",
+          "Okazywać / okazać",
+          "okazywać – okazać",
+          "Okazywać – okazać",
+          "pokazywać, pokazać",
+          "Pokazywać, pokazać",
+          "pokazywać i pokazać",
+          "Pokazywać i pokazać",
+          "pokazywać/pokazać",
+          "Pokazywać/pokazać",
+          "pokazywać / pokazać",
+          "Pokazywać / pokazać",
+          "pokazywać – pokazać",
+          "Pokazywać – pokazać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przedkladac",
+    "type": "word",
+    "level": "C1",
+    "rank": 10800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przedkładać, przedłożyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to submit",
+          "to present",
+          "to produce"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to submit, to present (in official Polish)",
+        "answers": [
+          "przedkładać, przedłożyć",
+          "Przedkładać, przedłożyć",
+          "przedkładać i przedłożyć",
+          "Przedkładać i przedłożyć",
+          "przedkładać/przedłożyć",
+          "Przedkładać/przedłożyć",
+          "przedkładać / przedłożyć",
+          "Przedkładać / przedłożyć",
+          "przedkładać – przedłożyć",
+          "Przedkładać – przedłożyć",
+          "składać, złożyć",
+          "Składać, złożyć",
+          "składać i złożyć",
+          "Składać i złożyć",
+          "składać/złożyć",
+          "Składać/złożyć",
+          "składać / złożyć",
+          "Składać / złożyć",
+          "składać – złożyć",
+          "Składać – złożyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.drukowane-litery",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "drukowane litery",
+        "promptIsTarget": true,
+        "answers": [
+          "block letters",
+          "printed letters",
+          "print",
+          "capital letters",
+          "block capitals"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "block letters",
+        "answers": [
+          "drukowane litery",
+          "Drukowane litery",
+          "litery drukowane",
+          "Litery drukowane",
+          "drukowana litera, drukowane litery",
+          "Drukowana litera, drukowane litery"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uwierzytelniac",
+    "type": "word",
+    "level": "C1",
+    "rank": 14000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uwierzytelniać, uwierzytelnić",
+        "promptIsTarget": true,
+        "answers": [
+          "to authenticate",
+          "authenticate",
+          "to certify"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to authenticate",
+        "answers": [
+          "uwierzytelniać, uwierzytelnić",
+          "Uwierzytelniać, uwierzytelnić",
+          "uwierzytelniać i uwierzytelnić",
+          "Uwierzytelniać i uwierzytelnić",
+          "uwierzytelniać/uwierzytelnić",
+          "Uwierzytelniać/uwierzytelnić",
+          "uwierzytelniać / uwierzytelnić",
+          "Uwierzytelniać / uwierzytelnić",
+          "uwierzytelniać – uwierzytelnić",
+          "Uwierzytelniać – uwierzytelnić",
+          "poświadczać, poświadczyć",
+          "Poświadczać, poświadczyć",
+          "poświadczać i poświadczyć",
+          "Poświadczać i poświadczyć",
+          "poświadczać/poświadczyć",
+          "Poświadczać/poświadczyć",
+          "poświadczać / poświadczyć",
+          "Poświadczać / poświadczyć",
+          "poświadczać – poświadczyć",
+          "Poświadczać – poświadczyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.profil-zaufany",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "profil zaufany, profile zaufane",
+        "promptIsTarget": true,
+        "answers": [
+          "trusted profile",
+          "a trusted profile",
+          "the trusted profile"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "trusted profile (an online identity)",
+        "answers": [
+          "profil zaufany, profile zaufane",
+          "Profil zaufany, profile zaufane",
+          "profil zaufany",
+          "Profil zaufany"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.podpis-elektroniczny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 11200,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podpis elektroniczny, podpisy elektroniczne",
+        "promptIsTarget": true,
+        "answers": [
+          "electronic signature",
+          "an electronic signature",
+          "digital signature"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "electronic signature",
+        "answers": [
+          "podpis elektroniczny, podpisy elektroniczne",
+          "Podpis elektroniczny, podpisy elektroniczne",
+          "podpis elektroniczny",
+          "Podpis elektroniczny",
+          "e-podpis",
+          "E-podpis"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.parafia",
+    "type": "word",
+    "level": "C1",
+    "rank": 3500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "parafia, parafie",
+        "promptIsTarget": true,
+        "answers": [
+          "parish",
+          "a parish"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "parish",
+        "answers": [
+          "parafia, parafie",
+          "Parafia, parafie",
+          "parafia",
+          "Parafia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.metryka",
+    "type": "word",
+    "level": "C1",
+    "rank": 9200,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "metryka, metryki",
+        "promptIsTarget": true,
+        "answers": [
+          "birth certificate",
+          "a birth certificate",
+          "baptismal certificate",
+          "certificate of baptism",
+          "certificate of birth"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "birth or baptismal certificate (the older word)",
+        "answers": [
+          "metryka, metryki",
+          "Metryka, metryki",
+          "metryka",
+          "Metryka",
+          "akt urodzenia, akty urodzenia",
+          "Akt urodzenia, akty urodzenia",
+          "akt urodzenia",
+          "Akt urodzenia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kazanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 6200,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kazanie, kazania",
+        "promptIsTarget": true,
+        "answers": [
+          "sermon",
+          "a sermon",
+          "lecture"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "sermon",
+        "answers": [
+          "kazanie, kazania",
+          "Kazanie, kazania",
+          "kazanie",
+          "Kazanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.nadsylac",
+    "type": "word",
+    "level": "C1",
+    "rank": 8800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nadsyłać, nadesłać",
+        "promptIsTarget": true,
+        "answers": [
+          "to send in",
+          "to submit",
+          "send in"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to send in",
+        "answers": [
+          "nadsyłać, nadesłać",
+          "Nadsyłać, nadesłać",
+          "nadsyłać i nadesłać",
+          "Nadsyłać i nadesłać",
+          "nadsyłać/nadesłać",
+          "Nadsyłać/nadesłać",
+          "nadsyłać / nadesłać",
+          "Nadsyłać / nadesłać",
+          "nadsyłać – nadesłać",
+          "Nadsyłać – nadesłać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pipidowka",
+    "type": "word",
+    "level": "C1",
+    "rank": 18000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pipidówka, pipidówki",
+        "promptIsTarget": true,
+        "answers": [
+          "one-horse town",
+          "a one-horse town",
+          "hick town",
+          "backwater",
+          "small provincial town",
+          "podunk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "one-horse town",
+        "answers": [
+          "pipidówka, pipidówki",
+          "Pipidówka, pipidówki",
+          "pipidówka",
+          "Pipidówka",
+          "dziura, dziury",
+          "Dziura, dziury",
+          "dziura",
+          "Dziura"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przychylac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 11800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przychylać się, przychylić się",
+        "promptIsTarget": true,
+        "answers": [
+          "to grant",
+          "to grant a request",
+          "to agree to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to grant (a request)",
+        "answers": [
+          "przychylać się, przychylić się",
+          "Przychylać się, przychylić się",
+          "przychylać się i przychylić się",
+          "Przychylać się i przychylić się",
+          "przychylać się/przychylić się",
+          "Przychylać się/przychylić się",
+          "przychylać się / przychylić się",
+          "Przychylać się / przychylić się",
+          "przychylać się – przychylić się",
+          "Przychylać się – przychylić się",
+          "przychylać się do prośby, przychylić się do prośby",
+          "Przychylać się do prośby, przychylić się do prośby",
+          "przychylać się do prośby i przychylić się do prośby",
+          "Przychylać się do prośby i przychylić się do prośby",
+          "przychylać się do prośby/przychylić się do prośby",
+          "Przychylać się do prośby/przychylić się do prośby",
+          "przychylać się do prośby / przychylić się do prośby",
+          "Przychylać się do prośby / przychylić się do prośby",
+          "przychylać się do prośby – przychylić się do prośby",
+          "Przychylać się do prośby – przychylić się do prośby",
+          "przychylać się do, przychylić się do",
+          "Przychylać się do, przychylić się do",
+          "przychylać się do i przychylić się do",
+          "Przychylać się do i przychylić się do",
+          "przychylać się do/przychylić się do",
+          "Przychylać się do/przychylić się do",
+          "przychylać się do / przychylić się do",
+          "Przychylać się do / przychylić się do",
+          "przychylać się do – przychylić się do",
+          "Przychylać się do – przychylić się do"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.poblazliwy",
+    "type": "word",
+    "level": "C1",
+    "rank": 12800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pobłażliwy",
+        "promptIsTarget": true,
+        "answers": [
+          "indulgent",
+          "lenient",
+          "forgiving"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "indulgent, lenient",
+        "answers": [
+          "pobłażliwy",
+          "Pobłażliwy",
+          "wyrozumiały",
+          "Wyrozumiały"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.pokorny",
+    "type": "word",
+    "level": "C1",
+    "rank": 8600,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pokorny",
+        "promptIsTarget": true,
+        "answers": [
+          "humble",
+          "meek"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "humble",
+        "answers": [
+          "pokorny",
+          "Pokorny",
+          "skromny",
+          "Skromny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przekrecac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7400,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przekręcać, przekręcić",
+        "promptIsTarget": true,
+        "answers": [
+          "to garble",
+          "to twist",
+          "to distort",
+          "to turn"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to garble, to twist (a name)",
+        "answers": [
+          "przekręcać, przekręcić",
+          "Przekręcać, przekręcić",
+          "przekręcać i przekręcić",
+          "Przekręcać i przekręcić",
+          "przekręcać/przekręcić",
+          "Przekręcać/przekręcić",
+          "przekręcać / przekręcić",
+          "Przekręcać / przekręcić",
+          "przekręcać – przekręcić",
+          "Przekręcać – przekręcić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.kto-ostatni",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9000,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kto ostatni?",
+        "promptIsTarget": true,
+        "answers": [
+          "who is last in line?",
+          "who is last?",
+          "who’s last in line?",
+          "who's last?",
+          "who is last in line"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "who is last in line?",
+        "answers": [
+          "kto ostatni?",
+          "Kto ostatni?",
+          "Kto jest ostatni?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pan-tu-nie-stal",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9500,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pan tu nie stał, pani tu nie stała",
+        "promptIsTarget": true,
+        "answers": [
+          "you were not standing here",
+          "you weren't standing here",
+          "you were not in line"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, to a man and then to a woman.",
+        "prompt": "you were not standing here (to a man, to a woman)",
+        "answers": [
+          "pan tu nie stał, pani tu nie stała",
+          "Pan tu nie stał, pani tu nie stała",
+          "Pan tu nie stał.",
+          "Pani tu nie stała.",
+          "pan tu nie stał",
+          "Pan tu nie stał",
+          "pani tu nie stała",
+          "Pani tu nie stała",
+          "Pana tu nie było.",
+          "Pani tu nie było."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nastepny-prosze",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9200,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "następny proszę",
+        "promptIsTarget": true,
+        "answers": [
+          "next, please",
+          "next please",
+          "next"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "next, please",
+        "answers": [
+          "następny proszę",
+          "Następny proszę",
+          "następna proszę",
+          "Następna proszę",
+          "proszę następny",
+          "Proszę następny",
+          "proszę następną osobę",
+          "Proszę następną osobę",
+          "następna osoba proszę",
+          "Następna osoba proszę",
+          "kto następny?",
+          "Kto następny?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.to-nie-to-okienko",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9800,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "to nie to okienko",
+        "promptIsTarget": true,
+        "answers": [
+          "this is the wrong window",
+          "wrong window",
+          "it is the wrong window",
+          "that's the wrong window"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "this is the wrong window",
+        "answers": [
+          "to nie to okienko",
+          "To nie to okienko",
+          "to nie jest to okienko",
+          "To nie jest to okienko",
+          "to złe okienko",
+          "To złe okienko"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.prosze-przyjsc-jutro",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9900,
+    "section": "the-office-window",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "proszę przyjść jutro",
+        "promptIsTarget": true,
+        "answers": [
+          "please come tomorrow",
+          "please come back tomorrow",
+          "come back tomorrow",
+          "come tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "please come tomorrow",
+        "answers": [
+          "proszę przyjść jutro",
+          "Proszę przyjść jutro",
+          "niech pan przyjdzie jutro",
+          "Niech pan przyjdzie jutro",
+          "niech pani przyjdzie jutro",
+          "Niech pani przyjdzie jutro",
+          "proszę jutro przyjść",
+          "Proszę jutro przyjść"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.sentences-at-the-counter",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1070,
+    "section": "the-office-window",
+    "requires": [
+      "pl.noun.rejestracja"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I would like to submit an application. (at an office counter)",
+        "answers": [
+          "Chciałbym złożyć wniosek.",
+          "Chciałabym złożyć wniosek.",
+          "Chciałbym złożyć podanie.",
+          "Chciałabym złożyć podanie."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.counter-and-letter",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1071,
+    "section": "the-office-window",
+    "requires": [
+      "pl.verb.okazywac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Say it as an official letter does. Begin with należy.",
+        "prompt": "Proszę pokazać dowód tożsamości.",
+        "answers": [
+          "Należy okazać dowód tożsamości.",
+          "Należy przedłożyć dowód tożsamości."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.na-jutro-do-piatku-od-reki",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1072,
+    "section": "the-office-window",
+    "requires": [
+      "pl.chunk.od-reki"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "It will be ready by Thursday. (Begin with to.)",
+        "answers": [
+          "To będzie gotowe na czwartek.",
+          "To będzie na czwartek.",
+          "To będzie na czwartek gotowe."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.polite-insistence",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1073,
+    "section": "the-office-window",
+    "requires": [],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I understand, but is there some other way out?",
+        "answers": [
+          "Rozumiem, ale czy jest jakieś inne wyjście?",
+          "Rozumiem, ale czy jest inne wyjście?",
+          "Rozumiem, ale czy nie ma innego wyjścia?",
+          "Rozumiem, ale czy istnieje jakieś inne wyjście?",
+          "Rozumiem, ale czy istnieje inne wyjście?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.three-kinds-of-instruction",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1074,
+    "section": "the-office-window",
+    "requires": [
+      "pl.chunk.drukowane-litery"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the instruction as a printed form gives it, in the infinitive.",
+        "prompt": "Wypełnij drukowanymi literami.",
+        "answers": [
+          "Wypełnić drukowanymi literami.",
+          "wypełnić drukowanymi literami"
+        ]
+      }
+    }
   }
 ]
