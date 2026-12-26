@@ -8,7 +8,8 @@ function tidy(text: string): string {
     .replace(/[‘’]/g, "'")
     // Quotation marks are typed in many ways, and none of them is what an exercise tests.
     .replace(/[„”“"«»]/g, '')
-    .replace(/[.!?;,]+/g, ' ')
+    // A colon and a dash cannot be heard in a dictation, and no exercise turns on them.
+    .replace(/[.!?;,:—–]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }

@@ -304,6 +304,9 @@ describe('checking answers', () => {
     expect(matches('der Tisch, die Tische', ['der Tisch, die Tische'], true)).toBe(true);
     expect(matches('  der Tisch  die Tische. ', ['der Tisch, die Tische'], true)).toBe(true);
     expect(matches('der tisch, die tische', ['der Tisch, die Tische'], true)).toBe(false);
+    // A colon and a dash cannot be heard in a dictation.
+    expect(matches('Przypis to prosta rzecz, mówi czytelnikowi skąd to wiadomo', ['Przypis to prosta rzecz: mówi czytelnikowi, skąd to wiadomo.'], true)).toBe(true);
+    expect(matches('To on, mój brat', ['To on — mój brat.'], true)).toBe(true);
     // Quotation marks of any kind are not part of an answer.
     expect(matches('"Mój mundur jest nowy."', ['„Mój mundur jest nowy”.'], true)).toBe(true);
     expect(matches('Mój mundur jest nowy', ['„Mój mundur jest nowy”.'], true)).toBe(true);
