@@ -3,7 +3,7 @@
 
 Usage: python3 tools/add-unit.py <language code> <level> <place of the unit in its level, from 1> "<title of the unit>" <author's folder>...
 Run it after tools/merge-sections.py. Each lesson is listed as a draft, in the order of the folders. The unit is put at
-its place in the level, and a level that the course lacks is added. The pictures in line that the authors proposed
+its place in the level, where it replaces a unit listed ahead of time with no files, and a level that the course lacks is added. The pictures in line that the authors proposed
 (picture.json) are copied into <first folder>/../pictures with one pictures.json, ready for tools/place-pictures.py.
 """
 import json, os, shutil, sys
@@ -35,6 +35,11 @@ if not found:
     found = {'level': level, 'units': []}
     pack['course'].append(found)
     pack['course'].sort(key=lambda l: order.index(l['level']))
-found['units'].insert(place - 1, {'title': title, 'sections': lessons})
+# A unit listed ahead of time, with titles and no files, gives its place to the written one.
+ahead = found['units'][place - 1] if place <= len(found['units']) else None
+if ahead and not any(s.get('file') for s in ahead['sections']):
+    found['units'][place - 1] = {'title': title, 'sections': lessons}
+else:
+    found['units'].insert(place - 1, {'title': title, 'sections': lessons})
 open(path, 'w').write(json.dumps(pack, ensure_ascii=False, indent=2) + '\n')
 print(f'{level}, unit {place}, "{title}": {len(lessons)} lessons, {len(pictures)} pictures in line, in {out}')

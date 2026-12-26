@@ -1,0 +1,2250 @@
+{
+  "id": "hedging-pl",
+  "title": "Hedging",
+  "parts": [
+    {
+      "kind": "art",
+      "title": {
+        "target": "Obraz: Pytia, wyrocznia z Delf",
+        "english": "Plate: Pythia, the Oracle of Delphi"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "malczewski-pythia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": {
+        "target": "Słownictwo: pewność, wątpliwość i dowody",
+        "english": "Vocabulary: certainty, doubt, and evidence"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Stopnie pewności",
+                "english": "Degrees of certainty"
+              },
+              "entries": [
+                {
+                  "headword": "ostrożność",
+                  "gloss": {
+                    "target": "uwaga, żeby nie powiedzieć i nie zrobić za dużo",
+                    "english": "caution, care: attention not to say or do too much"
+                  },
+                  "english": {
+                    "target": "caution",
+                    "english": ""
+                  },
+                  "example": "W nauce ostrożność jest zaletą.",
+                  "exampleGloss": "In scholarship caution is a virtue."
+                },
+                {
+                  "headword": "ostrożny",
+                  "gloss": {
+                    "target": "taki, który uważa, co robi i co mówi",
+                    "english": "cautious, careful: such as watches what he or she does and says"
+                  },
+                  "english": {
+                    "target": "cautious, careful",
+                    "english": ""
+                  },
+                  "example": "Ostrożny badacz nie obiecuje cudów.",
+                  "exampleGloss": "A cautious researcher does not promise miracles."
+                },
+                {
+                  "headword": "prawdopodobnie",
+                  "gloss": {
+                    "target": "tak, że można w to wierzyć, ale nie ma się pewności",
+                    "english": "probably: such that one can believe it, but one is not sure"
+                  },
+                  "english": {
+                    "target": "probably",
+                    "english": ""
+                  },
+                  "example": "Wieża ma prawdopodobnie około pięciuset lat.",
+                  "exampleGloss": "The tower is probably about five hundred years old."
+                },
+                {
+                  "headword": "przypuszczalnie",
+                  "gloss": {
+                    "target": "tak, jak ktoś przypuszcza; słowo z książek i z raportów",
+                    "english": "presumably: as someone supposes. A word of books and reports"
+                  },
+                  "english": {
+                    "target": "presumably",
+                    "english": ""
+                  },
+                  "example": "List napisano przypuszczalnie w Krakowie.",
+                  "exampleGloss": "The letter was presumably written in Kraków."
+                },
+                {
+                  "headword": "bezsprzecznie",
+                  "gloss": {
+                    "target": "tak, że nikt nie może zaprzeczyć",
+                    "english": "beyond dispute, indisputably: so that no one can deny it"
+                  },
+                  "english": {
+                    "target": "beyond dispute",
+                    "english": ""
+                  },
+                  "example": "To bezsprzecznie najstarszy most w mieście.",
+                  "exampleGloss": "It is beyond dispute the oldest bridge in the city."
+                },
+                {
+                  "headword": "bezsporny",
+                  "gloss": {
+                    "target": "taki, w który nikt nie wątpi",
+                    "english": "indisputable: such that no one doubts it. The adverb is bezspornie"
+                  },
+                  "english": {
+                    "target": "indisputable",
+                    "english": ""
+                  },
+                  "example": "Jeden fakt jest bezsporny: rękopis zaginął.",
+                  "exampleGloss": "One fact is indisputable: the manuscript has been lost."
+                },
+                {
+                  "headword": "sporny",
+                  "gloss": {
+                    "target": "taki, o którym uczeni albo sąsiedzi mają różne zdania",
+                    "english": "disputed: such that scholars or neighbors have different opinions of it"
+                  },
+                  "english": {
+                    "target": "disputed",
+                    "english": ""
+                  },
+                  "example": "Pochodzenie kronikarza Galla jest sporne.",
+                  "exampleGloss": "The origin of the chronicler Gall is disputed."
+                },
+                {
+                  "headword": "niepewny",
+                  "gloss": {
+                    "target": "taki, którego nie jesteśmy pewni; o człowieku: taki, który nie wierzy w siebie",
+                    "english": "uncertain: such that we are not sure of it. Of a person, one who does not believe in himself or herself"
+                  },
+                  "english": {
+                    "target": "uncertain",
+                    "english": ""
+                  },
+                  "example": "Data na mapie jest niepewna.",
+                  "exampleGloss": "The date on the map is uncertain."
+                },
+                {
+                  "headword": "hipotetyczny",
+                  "gloss": {
+                    "target": "taki, który na razie istnieje tylko jako hipoteza",
+                    "english": "hypothetical: such as exists for now only as a hypothesis"
+                  },
+                  "english": {
+                    "target": "hypothetical",
+                    "english": ""
+                  },
+                  "example": "Na razie jest to problem hipotetyczny.",
+                  "exampleGloss": "For now it is a hypothetical problem."
+                },
+                {
+                  "headword": "poniekąd",
+                  "gloss": {
+                    "target": "do pewnego stopnia, ale nie całkiem",
+                    "english": "in a way, to some extent, but not entirely"
+                  },
+                  "english": {
+                    "target": "in a way, to some extent",
+                    "english": ""
+                  },
+                  "example": "Kucharz jest poniekąd artystą.",
+                  "exampleGloss": "A cook is in a way an artist."
+                },
+                {
+                  "headword": "niejako",
+                  "gloss": {
+                    "target": "prawie tak, jakby; pokazuje, że następne słowo nie jest całkiem dokładne",
+                    "english": "as it were: almost as if. It shows that the next word is not entirely exact"
+                  },
+                  "english": {
+                    "target": "as it were",
+                    "english": ""
+                  },
+                  "example": "Stara biblioteka jest niejako pamięcią miasta.",
+                  "exampleGloss": "The old library is, as it were, the memory of the city."
+                },
+                {
+                  "headword": "skłaniać się",
+                  "gloss": {
+                    "target": "uważać jedno zdanie za lepsze niż inne, ale jeszcze bez pewności; „do” z dopełniaczem",
+                    "english": "to incline toward a view: to think one opinion better than another, but without certainty as yet. It takes do with the genitive"
+                  },
+                  "english": {
+                    "target": "to incline (toward a view)",
+                    "english": ""
+                  },
+                  "example": "Skłaniam się do tej drugiej hipotezy.",
+                  "exampleGloss": "I incline toward the second hypothesis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Dowody i granice",
+                "english": "Evidence and limits"
+              },
+              "entries": [
+                {
+                  "headword": "przesłanka, przesłanki",
+                  "gloss": {
+                    "target": "fakt, z którego wyciągamy wniosek",
+                    "english": "a premise, a ground for a claim: a fact from which we draw a conclusion"
+                  },
+                  "english": {
+                    "target": "premise, ground for a claim",
+                    "english": ""
+                  },
+                  "example": "Nie mamy żadnej przesłanki, żeby tak twierdzić.",
+                  "exampleGloss": "We have no ground at all for claiming that."
+                },
+                {
+                  "headword": "pochopny",
+                  "gloss": {
+                    "target": "zrobiony albo powiedziany za szybko, bez myślenia",
+                    "english": "hasty, rash: done or said too fast, without thinking"
+                  },
+                  "english": {
+                    "target": "hasty, rash",
+                    "english": ""
+                  },
+                  "example": "Pochopny wniosek łatwo poprawić, ale trudno zapomnieć.",
+                  "exampleGloss": "A hasty conclusion is easy to correct but hard to forget."
+                },
+                {
+                  "headword": "uogólnienie, uogólnienia",
+                  "gloss": {
+                    "target": "zdanie, które z kilku przypadków robi regułę dla wszystkich",
+                    "english": "a generalization: a sentence that makes a rule for all out of a few cases"
+                  },
+                  "english": {
+                    "target": "generalization",
+                    "english": ""
+                  },
+                  "example": "„Wszyscy Polacy lubią grzyby” to uogólnienie.",
+                  "exampleGloss": "“All Poles like mushrooms” is a generalization."
+                },
+                {
+                  "headword": "uogólniać, uogólnić",
+                  "gloss": {
+                    "target": "mówić o wszystkich to, co wiemy tylko o niektórych",
+                    "english": "to generalize: to say of all what we know only of some"
+                  },
+                  "english": {
+                    "target": "to generalize",
+                    "english": ""
+                  },
+                  "example": "Nie uogólniaj, znasz tylko dwóch Warszawiaków.",
+                  "exampleGloss": "Don’t generalize; you know only two people from Warsaw."
+                },
+                {
+                  "headword": "zastrzegać, zastrzec",
+                  "gloss": {
+                    "target": "mówić z góry, gdzie są granice tego, co twierdzimy; zastrzegę, zastrzeże, zastrzegł",
+                    "english": "to add a reservation, to stipulate: to say in advance where the limits of our claim lie. The perfective has zastrzegę, zastrzeże, and zastrzegł"
+                  },
+                  "english": {
+                    "target": "to add a reservation, to stipulate",
+                    "english": ""
+                  },
+                  "example": "Autorka zastrzega, że próbka była mała.",
+                  "exampleGloss": "The author adds the reservation that the sample was small."
+                },
+                {
+                  "headword": "sugerować, zasugerować",
+                  "gloss": {
+                    "target": "mówić coś nie wprost; o wynikach: pokazywać, że coś jest możliwe; sugeruję, sugeruje",
+                    "english": "to suggest: to say a thing indirectly. Of results, to show that a thing is possible. The present has sugeruję and sugeruje"
+                  },
+                  "english": {
+                    "target": "to suggest",
+                    "english": ""
+                  },
+                  "example": "Wyniki sugerują, że muzyka pomaga.",
+                  "exampleGloss": "The results suggest that music helps."
+                },
+                {
+                  "headword": "wskazywać, wskazać",
+                  "gloss": {
+                    "target": "pokazywać; o faktach: być przesłanką dla jakiegoś wniosku; „na” z biernikiem; wskazuję, wskażę, wskaże",
+                    "english": "to point to, to indicate: to show. Of facts, to be a ground for some conclusion. It takes na with the accusative. The present has wskazuję, and the perfective has wskażę and wskaże"
+                  },
+                  "english": {
+                    "target": "to point to, to indicate",
+                    "english": ""
+                  },
+                  "example": "Wiele wskazuje na to, że list jest prawdziwy.",
+                  "exampleGloss": "Many things indicate that the letter is genuine."
+                },
+                {
+                  "headword": "zakres, zakresy",
+                  "gloss": {
+                    "target": "wszystko, co mieści się między granicami jakiejś pracy albo sprawy",
+                    "english": "a scope, a range: all that lies within the limits of some work or matter"
+                  },
+                  "english": {
+                    "target": "scope, range",
+                    "english": ""
+                  },
+                  "example": "Zakres badań był bardzo wąski.",
+                  "exampleGloss": "The scope of the study was very narrow."
+                },
+                {
+                  "headword": "trafny",
+                  "gloss": {
+                    "target": "taki, który dobrze mówi, jak jest; o uwadze albo o słowie: dobrze wybrany",
+                    "english": "apt, accurate: such as says well how things are. Of a remark or a word, well chosen"
+                  },
+                  "english": {
+                    "target": "apt, accurate",
+                    "english": ""
+                  },
+                  "example": "To trafna uwaga, dopiszę ją na końcu.",
+                  "exampleGloss": "That is an apt remark; I will add it at the end."
+                },
+                {
+                  "headword": "ścisły",
+                  "gloss": {
+                    "target": "dokładny, bez domysłów; o związku: bardzo bliski",
+                    "english": "exact, strict: without guesses. Of a connection, very close"
+                  },
+                  "english": {
+                    "target": "exact, strict",
+                    "english": ""
+                  },
+                  "example": "Proszę o ścisłą odpowiedź: tak czy nie?",
+                  "exampleGloss": "Please give an exact answer: yes or no?"
+                },
+                {
+                  "headword": "przybliżony",
+                  "gloss": {
+                    "target": "nie całkiem dokładny, ale bliski prawdy",
+                    "english": "approximate: not entirely exact, but near the truth"
+                  },
+                  "english": {
+                    "target": "approximate",
+                    "english": ""
+                  },
+                  "example": "Podaję tylko przybliżoną liczbę.",
+                  "exampleGloss": "I give only an approximate number."
+                },
+                {
+                  "headword": "względny",
+                  "gloss": {
+                    "target": "taki, który zależy od tego, z czym go porównujemy",
+                    "english": "relative: such as depends on what we compare it with"
+                  },
+                  "english": {
+                    "target": "relative",
+                    "english": ""
+                  },
+                  "example": "W dużym mieście cisza jest względna.",
+                  "exampleGloss": "In a big city silence is relative."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Słowa z artykułu Twardowskiego",
+                "english": "Words from Twardowski’s article"
+              },
+              "entries": [
+                {
+                  "headword": "niepodobna",
+                  "gloss": {
+                    "target": "nie można, nie da się; to słowo nie zmienia formy i stoi z bezokolicznikiem",
+                    "english": "one cannot, it is impossible: the word does not change its form and stands with an infinitive"
+                  },
+                  "english": {
+                    "target": "one cannot, it is impossible (to do)",
+                    "english": ""
+                  },
+                  "example": "Niepodobna przeczytać tego w jeden dzień.",
+                  "exampleGloss": "It is impossible to read this in one day."
+                },
+                {
+                  "headword": "odznaczać się",
+                  "gloss": {
+                    "target": "mieć cechę, którą łatwo zauważyć; z narzędnikiem",
+                    "english": "to be marked by, to stand out for: to have a feature that is easy to notice. It takes the instrumental"
+                  },
+                  "english": {
+                    "target": "to be marked by, to stand out for",
+                    "english": ""
+                  },
+                  "example": "Jej artykuły odznaczają się jasnym stylem.",
+                  "exampleGloss": "Her articles are marked by a clear style."
+                },
+                {
+                  "headword": "uchodzić za",
+                  "gloss": {
+                    "target": "mieć taką opinię u ludzi; z biernikiem",
+                    "english": "to pass for, to be regarded as: to have such a name among people. It takes the accusative"
+                  },
+                  "english": {
+                    "target": "to pass for, to be regarded as",
+                    "english": ""
+                  },
+                  "example": "Ten podręcznik uchodzi za trudny.",
+                  "exampleGloss": "This textbook is regarded as difficult."
+                },
+                {
+                  "headword": "nieuchronny",
+                  "gloss": {
+                    "target": "taki, że nie można przed nim uciec",
+                    "english": "inevitable: such that one cannot escape it"
+                  },
+                  "english": {
+                    "target": "inevitable",
+                    "english": ""
+                  },
+                  "example": "Błędy są nieuchronne, kiedy człowiek się spieszy.",
+                  "exampleGloss": "Mistakes are inevitable when a person is in a hurry."
+                },
+                {
+                  "headword": "tkwić",
+                  "gloss": {
+                    "target": "być głęboko w czymś i nie wychodzić",
+                    "english": "to be stuck in, to lie in: to be deep in something and not come out"
+                  },
+                  "english": {
+                    "target": "to lie in, to be stuck in",
+                    "english": ""
+                  },
+                  "example": "Przyczyna tkwi w samym pytaniu.",
+                  "exampleGloss": "The cause lies in the question itself."
+                },
+                {
+                  "headword": "mętny",
+                  "gloss": {
+                    "target": "o wodzie: taki, przez który nic nie widać; o myśli: niejasny",
+                    "english": "cloudy, muddled: of water, such that one sees nothing through it. Of a thought, unclear"
+                  },
+                  "english": {
+                    "target": "cloudy, muddled",
+                    "english": ""
+                  },
+                  "example": "Po burzy woda w rzece była mętna.",
+                  "exampleGloss": "After the storm the water in the river was cloudy."
+                },
+                {
+                  "headword": "umożliwiać, umożliwić",
+                  "gloss": {
+                    "target": "robić tak, że coś staje się możliwe",
+                    "english": "to make possible, to enable: to do so that a thing becomes possible"
+                  },
+                  "english": {
+                    "target": "to make possible, to enable",
+                    "english": ""
+                  },
+                  "example": "Nowy most umożliwia szybki dojazd do miasta.",
+                  "exampleGloss": "The new bridge makes it possible to reach the city quickly."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Słowa z hasła „kobieta”",
+                "english": "Words from the entry kobieta"
+              },
+              "entries": [
+                {
+                  "headword": "etymologia, etymologie",
+                  "gloss": {
+                    "target": "pochodzenie wyrazu, a także nauka o pochodzeniu wyrazów",
+                    "english": "an etymology: the origin of a word, and also the study of the origin of words"
+                  },
+                  "english": {
+                    "target": "etymology",
+                    "english": ""
+                  },
+                  "example": "Etymologia tego słowa jest niejasna.",
+                  "exampleGloss": "The etymology of this word is unclear."
+                },
+                {
+                  "headword": "niewiasta, niewiasty",
+                  "gloss": {
+                    "target": "dawne słowo: kobieta; dziś uroczyste albo żartobliwe",
+                    "english": "a woman, in old Polish: today the word is solemn or joking"
+                  },
+                  "english": {
+                    "target": "woman (an old word)",
+                    "english": ""
+                  },
+                  "example": "W starych pieśniach śpiewa się o niewiastach.",
+                  "exampleGloss": "In old songs people sing of women."
+                },
+                {
+                  "headword": "obelżywy",
+                  "gloss": {
+                    "target": "taki, który ma kogoś obrazić",
+                    "english": "insulting, abusive: meant to offend someone"
+                  },
+                  "english": {
+                    "target": "insulting, abusive",
+                    "english": ""
+                  },
+                  "example": "Ktoś napisał na murze obelżywe słowo.",
+                  "exampleGloss": "Someone wrote an insulting word on the wall."
+                },
+                {
+                  "headword": "chlew, chlewy",
+                  "gloss": {
+                    "target": "budynek dla świń; o pokoju: bardzo brudny",
+                    "english": "a pigsty: a building for pigs. It is also said of a very dirty room"
+                  },
+                  "english": {
+                    "target": "pigsty",
+                    "english": ""
+                  },
+                  "example": "Za stodołą stał stary chlew.",
+                  "exampleGloss": "Behind the barn stood an old pigsty."
+                },
+                {
+                  "headword": "przezywać, przezwać",
+                  "gloss": {
+                    "target": "nazywać kogoś słowem, które ma go obrazić albo rozbawić innych; z narzędnikiem",
+                    "english": "to call someone names: to call someone by a word that is meant to offend him or her or amuse others. It takes the instrumental of the name"
+                  },
+                  "english": {
+                    "target": "to call names, to nickname",
+                    "english": ""
+                  },
+                  "example": "W szkole przezywali go profesorem.",
+                  "exampleGloss": "At school they called him the Professor."
+                },
+                {
+                  "headword": "przeważać",
+                  "gloss": {
+                    "target": "być częstszym albo silniejszym niż coś innego",
+                    "english": "to predominate, to prevail: to be more frequent or stronger than something else"
+                  },
+                  "english": {
+                    "target": "to predominate, to prevail",
+                    "english": ""
+                  },
+                  "example": "Wśród uczestników badania przeważały kobiety.",
+                  "exampleGloss": "Women predominated among the participants in the study."
+                },
+                {
+                  "headword": "ujemny",
+                  "gloss": {
+                    "target": "mniejszy od zera; o ocenie albo o znaczeniu: zły",
+                    "english": "negative: less than zero. Of a judgment or a meaning, bad"
+                  },
+                  "english": {
+                    "target": "negative",
+                    "english": ""
+                  },
+                  "example": "W styczniu temperatura była ujemna.",
+                  "exampleGloss": "In January the temperature was below zero."
+                }
+              ]
+            },
+            {
+              "type": "items",
+              "heading": {
+                "target": "Słowa w rozmowie",
+                "english": "Words of conversation"
+              },
+              "entries": [
+                {
+                  "headword": "jak się zdaje",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy nie masz pewności, ale wiele na to wskazuje",
+                    "english": "as it seems: you say this when you are not sure, but much points to it"
+                  },
+                  "english": {
+                    "target": "as it seems",
+                    "english": ""
+                  },
+                  "example": "Pociąg, jak się zdaje, już odjechał.",
+                  "exampleGloss": "The train, it seems, has already left."
+                },
+                {
+                  "headword": "w pewnym sensie",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy coś jest prawdą tylko z jednej strony",
+                    "english": "in a sense: you say this when a thing is true only from one side"
+                  },
+                  "english": {
+                    "target": "in a sense",
+                    "english": ""
+                  },
+                  "example": "W pewnym sensie oboje macie rację.",
+                  "exampleGloss": "In a sense you are both right."
+                },
+                {
+                  "headword": "do pewnego stopnia",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy zgadzasz się, ale nie ze wszystkim",
+                    "english": "to a certain degree: you say this when you agree, but not with everything"
+                  },
+                  "english": {
+                    "target": "to a certain degree",
+                    "english": ""
+                  },
+                  "example": "Do pewnego stopnia się z panią zgadzam.",
+                  "exampleGloss": "To a certain degree I agree with you."
+                },
+                {
+                  "headword": "nie wykluczam",
+                  "gloss": {
+                    "target": "mówisz tak, kiedy coś jest możliwe, ale nie chcesz tego obiecać",
+                    "english": "I do not rule it out: you say this when a thing is possible, but you do not want to promise it"
+                  },
+                  "english": {
+                    "target": "I do not rule it out",
+                    "english": ""
+                  },
+                  "example": "Przyjedzie pan latem? Nie wykluczam.",
+                  "exampleGloss": "Will you come in the summer? I do not rule it out."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "target": "Gramatyka: jak pewny jest autor",
+        "english": "Grammar: how sure the author is"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Skala pewności: od „niewątpliwie” do „wątpliwe, czy”",
+                "english": "The scale of certainty: from niewątpliwie to wątpliwe, czy"
+              },
+              "body": [
+                {
+                  "target": "W tekście naukowym takie słowo jest informacją. Kto pisze *niewątpliwie*, obiecuje, że ma dowód. Kto pisze *być może*, mówi, że to jedna z możliwości. Czytelnik traktuje to poważnie.",
+                  "english": "In a scholarly text such a word is information. A person who writes *niewątpliwie*, _undoubtedly_, promises that there is proof. A person who writes *być może*, _perhaps_, says that this is one of the possibilities. The reader takes it seriously."
+                },
+                {
+                  "target": "Na górze skali stoją *niewątpliwie*, *z pewnością*, *bezsprzecznie* i *bezspornie*. Niżej stoją *najprawdopodobniej*, czyli prawie na pewno, a potem *prawdopodobnie*, *zapewne* i *przypuszczalnie*. Jeszcze niżej stoją *być może* i *możliwe, że*. Na dole stoją *wątpliwe, czy* i *mało prawdopodobne, by*.",
+                  "english": "At the top of the scale stand *niewątpliwie*, *z pewnością*, *bezsprzecznie*, and *bezspornie*. Below them stands *najprawdopodobniej*, _most probably_, which is almost certain, and then *prawdopodobnie*, *zapewne*, and *przypuszczalnie*. Lower still stand *być może* and *możliwe, że*. At the bottom stand *wątpliwe, czy*, _it is doubtful whether_, and *mało prawdopodobne, by*, _it is unlikely that_."
+                },
+                {
+                  "target": "Takie słowo zwykle stoi przed tym, czego nie jesteśmy pewni. W zdaniu *List napisano prawdopodobnie w Krakowie* nie jesteśmy pewni miejsca. W zdaniu *List prawdopodobnie zaginął* nie jesteśmy pewni, co się stało.",
+                  "english": "Such a word usually stands before the thing that we are not sure of. In *List napisano prawdopodobnie w Krakowie*, _The letter was written probably in Kraków_, we are not sure of the place. In *List prawdopodobnie zaginął*, _The letter has probably been lost_, we are not sure of what happened."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Stopień",
+                    "english": "Degree"
+                  },
+                  {
+                    "target": "Słowa",
+                    "english": "The words"
+                  },
+                  {
+                    "target": "Przykład",
+                    "english": "Example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "pewne",
+                      "english": "certain"
+                    },
+                    "cells": [
+                      "*niewątpliwie*, *z pewnością*, *bezsprzecznie*, *bezspornie*",
+                      "*List jest bezsprzecznie prawdziwy.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "prawdopodobne",
+                      "english": "probable"
+                    },
+                    "cells": [
+                      "*najprawdopodobniej*, *prawdopodobnie*, *zapewne*, *przypuszczalnie*",
+                      "*List jest prawdopodobnie prawdziwy.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "możliwe",
+                      "english": "possible"
+                    },
+                    "cells": [
+                      "*być może*, *możliwe, że*",
+                      "*Być może list jest prawdziwy.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "wątpliwe",
+                      "english": "doubtful"
+                    },
+                    "cells": [
+                      "*wątpliwe, czy*, *mało prawdopodobne, by*",
+                      "*Wątpliwe, czy list jest prawdziwy.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "„Bogurodzica” jest *niewątpliwie* bardzo starą pieśnią.",
+                  "gloss": "“Bogurodzica” is undoubtedly a very old song."
+                },
+                {
+                  "target": "Powstała *przypuszczalnie* w trzynastym albo czternastym wieku.",
+                  "gloss": "It was presumably composed in the thirteenth or fourteenth century."
+                },
+                {
+                  "target": "*Mało prawdopodobne, by* ktoś poznał kiedyś nazwisko autora.",
+                  "gloss": "It is unlikely that anyone will ever learn the author’s name."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Co stoi po ostrożnym czasowniku: „że”, „czy”, „by” czy „jakoby”",
+                "english": "What follows a cautious verb: że, czy, by, or jakoby"
+              },
+              "body": [
+                {
+                  "target": "Ostrożność wyrażają także czasowniki. Po zwrocie, w którym coś przypuszczamy, stoi *że*: *wydaje się, że*, *można przypuszczać, że*, *należy sądzić, że*, *wiele wskazuje na to, że*, *trudno wykluczyć, że*. Te zwroty nie mówią, kto tak sądzi, więc pasują do tekstu naukowego.",
+                  "english": "Verbs express caution too. After a phrase in which we suppose something stands *że*: *wydaje się, że*, _it seems that_; *można przypuszczać, że*, _one may suppose that_; *należy sądzić, że*, _one should think that_; *wiele wskazuje na to, że*, _much indicates that_; and *trudno wykluczyć, że*, _it is hard to rule out that_. These phrases do not say who thinks so, and so they suit a scholarly text."
+                },
+                {
+                  "target": "Po zwrocie, w którym wątpimy albo pytamy, stoi *czy*: *wątpię, czy*, *nie sposób rozstrzygnąć, czy*. *Nie sposób* znaczy „nie można” i stoi z bezokolicznikiem. Kazimierz Twardowski pisze w tym znaczeniu *niepodobna*, a Aleksander Brückner pisze *niesposób* jako jedno słowo. Dziś piszemy dwa słowa.",
+                  "english": "After a phrase in which we doubt or ask stands *czy*: *wątpię, czy*, _I doubt whether_, and *nie sposób rozstrzygnąć, czy*, _it is impossible to decide whether_. *Nie sposób* means _one cannot_ and stands with an infinitive. Kazimierz Twardowski writes *niepodobna* in this meaning, and Aleksander Brückner writes *niesposób* as one word. Today we write two words."
+                },
+                {
+                  "target": "Po *nie sądzę* i *trudno przypuszczać* stoi *by* albo *żeby*, a czasownik ma formę czasu przeszłego: *Nie sądzę, by jutro padało*. *By* jest bardziej książkowe. *Jakoby* oddaje cudze twierdzenie, w które autor nie wierzy: *Twierdzenie, jakoby „Bogurodzicę” napisał święty Wojciech, nie ma podstaw*.",
+                  "english": "After *nie sądzę*, _I do not think_, and *trudno przypuszczać*, _it is hard to suppose_, stands *by* or *żeby*, and the verb has the form of the past tense: *Nie sądzę, by jutro padało*, _I do not think it will rain tomorrow_. *By* is more bookish. *Jakoby* gives back someone else’s claim that the author does not believe: *Twierdzenie, jakoby „Bogurodzicę” napisał święty Wojciech, nie ma podstaw*, _The claim that Saint Adalbert wrote “Bogurodzica” has no foundation_."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Początek zdania",
+                    "english": "The beginning of the sentence"
+                  },
+                  {
+                    "target": "Co stoi dalej",
+                    "english": "What follows"
+                  },
+                  {
+                    "target": "Przykład",
+                    "english": "Example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "przypuszczenie",
+                      "english": "a supposition"
+                    },
+                    "cells": [
+                      "że",
+                      "*Można przypuszczać, że autor znał łacinę.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "fakty i ich wskazówki",
+                      "english": "facts and what they point to"
+                    },
+                    "cells": [
+                      "że",
+                      "*Wiele wskazuje na to, że list jest prawdziwy.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "wątpliwość albo pytanie",
+                      "english": "a doubt or a question"
+                    },
+                    "cells": [
+                      "czy",
+                      "*Nie sposób rozstrzygnąć, czy pisał to jeden autor.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "przypuszczenie z przeczeniem",
+                      "english": "a denied supposition"
+                    },
+                    "cells": [
+                      "by, żeby",
+                      "*Trudno przypuszczać, by ktoś jutro o tym pamiętał.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "cudze twierdzenie",
+                      "english": "someone else’s claim"
+                    },
+                    "cells": [
+                      "jakoby",
+                      "*Opinia, jakoby kawa leczyła, jest pochopna.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Wydaje się, że* kronikarz Gall był cudzoziemcem.",
+                  "gloss": "It seems that the chronicler Gall was a foreigner."
+                },
+                {
+                  "target": "*Nie sposób rozstrzygnąć, czy* pochodził z Francji, czy z Wenecji.",
+                  "gloss": "It is impossible to decide whether he came from France or from Venice."
+                },
+                {
+                  "target": "*Trudno wykluczyć, że* kiedyś znajdziemy jego list.",
+                  "gloss": "It is hard to rule out that we will one day find a letter of his."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "„Należałoby”, „można by”: tryb przypuszczający, który łagodzi",
+                "english": "Należałoby and można by: the conditional that softens"
+              },
+              "body": [
+                {
+                  "target": "Tryb przypuszczający to forma z *by*, na przykład *zrobiłby*. W tekście naukowym często nie mówi ona o żadnym warunku. Łagodzi radę, ocenę albo twierdzenie. *Należy zbadać większą grupę* brzmi prawie jak polecenie. *Należałoby zbadać większą grupę* jest propozycją.",
+                  "english": "The conditional, *tryb przypuszczający*, is the form with *by*, for example *zrobiłby*. In a scholarly text it often speaks of no condition at all. It softens a piece of advice, a judgment, or a claim. *Należy zbadać większą grupę*, _A larger group must be studied_, sounds almost like an order. *Należałoby zbadać większą grupę*, _A larger group ought to be studied_, is a proposal."
+                },
+                {
+                  "target": "Pisz *by* razem z formą osobową czasownika: *należałoby*, *byłoby*, *wydawałoby się*. Pisz je osobno po słowach takich jak *można*, *warto* i *trzeba*: *można by*, *warto by*, *trzeba by*.",
+                  "english": "Write *by* together with a personal form of the verb: *należałoby*, *byłoby*, *wydawałoby się*. Write it apart after words such as *można*, *warto*, and *trzeba*: *można by*, *warto by*, *trzeba by*."
+                },
+                {
+                  "target": "Kiedy autor pisze o sobie, forma pokazuje płeć. Kobieta pisze *chciałabym zasugerować* i *skłaniałabym się do*, a mężczyzna *chciałbym zasugerować* i *skłaniałbym się do*. Tak samo jest ze słowami *jestem skłonna sądzić* i *jestem skłonny sądzić*. Napisz formę, która do ciebie pasuje. Program przyjmuje obie.",
+                  "english": "When authors write of themselves, the form shows their sex. A woman writes *chciałabym zasugerować*, _I would like to suggest_, and *skłaniałabym się do*, _I would incline toward_, and a man *chciałbym zasugerować* and *skłaniałbym się do*. It is the same with *jestem skłonna sądzić* and *jestem skłonny sądzić*, _I am inclined to think_. Write the form that fits you. The app accepts both."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Co piszesz",
+                    "english": "What you write"
+                  },
+                  {
+                    "target": "Mocno",
+                    "english": "Strong"
+                  },
+                  {
+                    "target": "Ostrożniej",
+                    "english": "More cautious"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "twierdzenie",
+                      "english": "a claim"
+                    },
+                    "cells": [
+                      "*Można powiedzieć, że to sukces.*",
+                      "*Można by powiedzieć, że to sukces.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "rada",
+                      "english": "advice"
+                    },
+                    "cells": [
+                      "*Należy powtórzyć badanie.*",
+                      "*Należałoby powtórzyć badanie.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "ocena",
+                      "english": "a judgment"
+                    },
+                    "cells": [
+                      "*Jest przesadą tak twierdzić.*",
+                      "*Byłoby przesadą tak twierdzić.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "propozycja",
+                      "english": "a proposal"
+                    },
+                    "cells": [
+                      "*Sugeruję inny tytuł.*",
+                      "*Chciałbym zasugerować inny tytuł.*, *Chciałabym zasugerować inny tytuł.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "własne zdanie",
+                      "english": "one’s own opinion"
+                    },
+                    "cells": [
+                      "*Skłaniam się do drugiej hipotezy.*",
+                      "*Skłaniałbym się do drugiej hipotezy.*, *Skłaniałabym się do drugiej hipotezy.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Należałoby* najpierw sprawdzić datę.",
+                  "gloss": "One ought to check the date first."
+                },
+                {
+                  "target": "*Byłoby* przesadą twierdzić, że wszyscy źle śpią.",
+                  "gloss": "It would be an exaggeration to claim that everyone sleeps badly."
+                },
+                {
+                  "target": "*Można by* zapytać, kto to policzył.",
+                  "gloss": "One might ask who counted it."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Liczba w przybliżeniu i granice twierdzenia",
+                "english": "The rounded number and the limits of a claim"
+              },
+              "body": [
+                {
+                  "target": "Po *około* i po *rzędu* stoi dopełniacz: *około dwudziestu osób*, *kwota rzędu tysiąca złotych*. *Rzędu* łączy się z rzeczownikiem takim jak *kwota*, *liczba* albo *różnica* i podaje tylko przybliżoną wielkość.",
+                  "english": "After *około* and after *rzędu* stands the genitive: *około dwudziestu osób*, _about twenty people_, and *kwota rzędu tysiąca złotych*, _a sum in the region of a thousand złoty_. *Rzędu* goes with a noun such as *kwota*, *liczba*, or *różnica*, and it gives only an approximate size."
+                },
+                {
+                  "target": "*Blisko* i *niespełna* znaczą „trochę mniej niż”, a *ponad* znaczy „więcej niż”. Przypadek liczby jest po nich zwykle taki, jakby ich nie było: *Czekali godzinę*, *Czekali niespełna godzinę*. Słowo *około* nie mówi, czy było więcej, czy mniej.",
+                  "english": "*Blisko* and *niespełna* mean _a little less than_, and *ponad* means _more than_. The number after them is usually in the case that it would have without them: *Czekali godzinę*, _They waited an hour_, and *Czekali niespełna godzinę*, _They waited just under an hour_. The word *około* does not say whether it was more or less."
+                },
+                {
+                  "target": "Granice ma nie tylko liczba. *Na ogół* i *z reguły* znaczą „zwykle, ale są wyjątki”. *W dużej mierze* znaczy „w dużej części”, a *w pewnej mierze* i *do pewnego stopnia* znaczą „w jakiejś części”. *Kawa pomaga* to twierdzenie o wszystkich. *Kawa na ogół pomaga* już nim nie jest.",
+                  "english": "A number is not the only thing that has limits. *Na ogół* and *z reguły* mean _usually, but there are exceptions_. *W dużej mierze* means _to a large extent_, and *w pewnej mierze* and *do pewnego stopnia* mean _to some extent_. *Kawa pomaga*, _Coffee helps_, is a claim about everyone. *Kawa na ogół pomaga*, _Coffee usually helps_, no longer is."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Słowo",
+                    "english": "The word"
+                  },
+                  {
+                    "target": "Znaczenie",
+                    "english": "Meaning"
+                  },
+                  {
+                    "target": "Przykład",
+                    "english": "Example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "około",
+                    "cells": [
+                      {
+                        "target": "mniej więcej",
+                        "english": "more or less"
+                      },
+                      "*około sześćdziesięciu osób*"
+                    ]
+                  },
+                  {
+                    "label": "rzędu",
+                    "cells": [
+                      {
+                        "target": "mniej więcej taka wielkość",
+                        "english": "a size more or less like this"
+                      },
+                      "*różnica rzędu dziesięciu minut*"
+                    ]
+                  },
+                  {
+                    "label": "blisko",
+                    "cells": [
+                      {
+                        "target": "prawie",
+                        "english": "almost"
+                      },
+                      "*Czekali blisko tydzień.*"
+                    ]
+                  },
+                  {
+                    "label": "niespełna",
+                    "cells": [
+                      {
+                        "target": "trochę mniej niż",
+                        "english": "a little less than"
+                      },
+                      "*Mieszkali tam niespełna rok.*"
+                    ]
+                  },
+                  {
+                    "label": "ponad",
+                    "cells": [
+                      {
+                        "target": "więcej niż",
+                        "english": "more than"
+                      },
+                      "*Rozmowa trwała ponad godzinę.*"
+                    ]
+                  },
+                  {
+                    "label": "na ogół, z reguły",
+                    "cells": [
+                      {
+                        "target": "zwykle, z wyjątkami",
+                        "english": "usually, with exceptions"
+                      },
+                      "*Studenci na ogół śpią za krótko.*"
+                    ]
+                  },
+                  {
+                    "label": "w dużej mierze",
+                    "cells": [
+                      {
+                        "target": "w dużej części",
+                        "english": "to a large extent"
+                      },
+                      "*Wynik w dużej mierze zależy od pogody.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "W badaniu wzięło udział *niespełna* sto osób.",
+                  "gloss": "Just under a hundred people took part in the study."
+                },
+                {
+                  "target": "Różnica jest *rzędu* trzech procent.",
+                  "gloss": "The difference is in the region of three percent."
+                },
+                {
+                  "target": "Dzieci *z reguły* zasypiają szybciej niż dorośli.",
+                  "gloss": "Children as a rule fall asleep faster than adults."
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "„Nie bez racji” i jedno zastrzeżenie w zdaniu",
+                "english": "Nie bez racji, and one reservation in a sentence"
+              },
+              "body": [
+                {
+                  "target": "Dwa przeczenia dają ostrożne „tak”. *Nie bez racji* znaczy „raczej słusznie”. *Nie jest wykluczone, że* znaczy „możliwe, że”. *Niemało* znaczy „dość dużo”, a *nierzadko* „dość często”. Te dwa ostatnie słowa pisze się razem.",
+                  "english": "Two negatives make a cautious yes. *Nie bez racji*, literally _not without right_, means _with some justice_. *Nie jest wykluczone, że*, _it is not ruled out that_, means _it is possible that_. *Niemało* means _quite a lot_, and *nierzadko* means _quite often_. These last two are written as one word."
+                },
+                {
+                  "target": "Jedno zastrzeżenie w zdaniu wystarczy. Zdanie *Wydaje się, że kawa być może poniekąd szkodzi* ma ich trzy i nic już nie mówi. Czytelnik nie wie, co autor zbadał i w co wierzy.",
+                  "english": "One reservation in a sentence is enough. The sentence *Wydaje się, że kawa być może poniekąd szkodzi*, _It seems that coffee perhaps in a way does harm_, has three and no longer says anything. The reader does not know what the author has studied or what he or she believes."
+                },
+                {
+                  "target": "Twardowski pokazuje, jak to robić. Najpierw jego myśl jest tylko *przypuszczeniem*. Potem podaje przesłanki, a na końcu artykułu pisze już bez „być może”, że taki autor *nie umie też myśleć jasno*. Zrób tak samo. Napisz, co wiesz, i jeden raz pokaż granicę.",
+                  "english": "Twardowski shows how to do it. At first his thought is only a *przypuszczenie*, _a supposition_. Then he gives his grounds, and at the end of the article he writes, now without a _perhaps_, that such an author *nie umie też myśleć jasno*, _does not know how to think clearly either_. Do the same. Write what you know, and show the limit once."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Temat",
+                    "english": "Subject"
+                  },
+                  {
+                    "target": "Za mocno",
+                    "english": "Too strong"
+                  },
+                  {
+                    "target": "Za słabo",
+                    "english": "Too weak"
+                  },
+                  {
+                    "target": "W sam raz",
+                    "english": "Just right"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": {
+                      "target": "kawa",
+                      "english": "coffee"
+                    },
+                    "cells": [
+                      "*Kawa niszczy sen.*",
+                      "*Wydaje się, że kawa być może poniekąd szkodzi.*",
+                      "*Kawa wypita wieczorem na ogół skraca sen.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "muzyka",
+                      "english": "music"
+                    },
+                    "cells": [
+                      "*Muzyka uczy sama.*",
+                      "*Być może muzyka prawdopodobnie jakoś pomaga.*",
+                      "*Wyniki sugerują, że muzyka pomaga w nauce.*"
+                    ]
+                  },
+                  {
+                    "label": {
+                      "target": "kronikarz Gall",
+                      "english": "the chronicler Gall"
+                    },
+                    "cells": [
+                      "*Gall był Wenecjaninem.*",
+                      "*Zdaje się, że Gall może przypuszczalnie był Wenecjaninem.*",
+                      "*Zdaniem niektórych badaczy Gall był Wenecjaninem.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Krytycy *nie bez racji* pytają, kto zapłacił za badanie.",
+                  "gloss": "Critics ask, with some justice, who paid for the study."
+                },
+                {
+                  "target": "*Nie jest wykluczone, że* autorów było dwóch.",
+                  "gloss": "It is not ruled out that there were two authors."
+                },
+                {
+                  "target": "W tym przekładzie jest *niemało* błędów.",
+                  "gloss": "There are quite a few errors in this translation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę. Napisz „że”, „czy”, „by” albo „jakoby”. Słowa „jakoby” użyj tam, gdzie autor nie wierzy w cudze twierdzenie. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap. Write *że*, *czy*, *by*, or *jakoby*. Use *jakoby* where the author does not believe someone else’s claim. You can write the one word or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Wiele wskazuje na to, ___ rękopis jest prawdziwy.",
+                  "answers": [
+                    "że",
+                    "Że",
+                    "Wiele wskazuje na to, że rękopis jest prawdziwy."
+                  ]
+                },
+                {
+                  "prompt": "Nie sposób rozstrzygnąć, ___ podpis jest prawdziwy.",
+                  "answers": [
+                    "czy",
+                    "Czy",
+                    "Nie sposób rozstrzygnąć, czy podpis jest prawdziwy."
+                  ]
+                },
+                {
+                  "prompt": "Nie sądzę, ___ jutro padał śnieg.",
+                  "answers": [
+                    "by",
+                    "By",
+                    "żeby",
+                    "Żeby",
+                    "aby",
+                    "Aby",
+                    "Nie sądzę, by jutro padał śnieg.",
+                    "Nie sądzę, żeby jutro padał śnieg.",
+                    "Nie sądzę, aby jutro padał śnieg."
+                  ]
+                },
+                {
+                  "prompt": "Twierdzenie, ___ studenci w ogóle nie czytali książek, jest pochopne.",
+                  "answers": [
+                    "jakoby",
+                    "Jakoby",
+                    "Twierdzenie, jakoby studenci w ogóle nie czytali książek, jest pochopne."
+                  ]
+                },
+                {
+                  "prompt": "Można przypuszczać, ___ autorka zna francuski.",
+                  "answers": [
+                    "że",
+                    "Że",
+                    "Można przypuszczać, że autorka zna francuski."
+                  ]
+                },
+                {
+                  "prompt": "Wątpliwe, ___ taka mała próbka wystarczy.",
+                  "answers": [
+                    "czy",
+                    "Czy",
+                    "Wątpliwe, czy taka mała próbka wystarczy."
+                  ]
+                },
+                {
+                  "prompt": "Trudno przypuszczać, ___ ktoś jutro o tym pamiętał.",
+                  "answers": [
+                    "by",
+                    "By",
+                    "żeby",
+                    "Żeby",
+                    "aby",
+                    "Aby",
+                    "Trudno przypuszczać, by ktoś jutro o tym pamiętał.",
+                    "Trudno przypuszczać, żeby ktoś jutro o tym pamiętał.",
+                    "Trudno przypuszczać, aby ktoś jutro o tym pamiętał."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Jak pewny jest autor? Znajdź na skali stopień, do którego należy zdanie. Napisz jedno słowo: pewne, prawdopodobne, możliwe albo wątpliwe.",
+                "english": "How sure is the author? Find on the scale the degree to which the sentence belongs. Write one word: *pewne*, *prawdopodobne*, *możliwe*, or *wątpliwe*."
+              },
+              "prompts": [
+                {
+                  "prompt": "Zapewne nikt nie czytał tego listu przed nami.",
+                  "answers": [
+                    "prawdopodobne",
+                    "Prawdopodobne"
+                  ]
+                },
+                {
+                  "prompt": "To bezsprzecznie ten sam podpis.",
+                  "answers": [
+                    "pewne",
+                    "Pewne"
+                  ]
+                },
+                {
+                  "prompt": "Być może kupiec znał króla osobiście.",
+                  "answers": [
+                    "możliwe",
+                    "Możliwe"
+                  ]
+                },
+                {
+                  "prompt": "Mało prawdopodobne, by mapa powstała w Gdańsku.",
+                  "answers": [
+                    "wątpliwe",
+                    "Wątpliwe"
+                  ]
+                },
+                {
+                  "prompt": "Dom zbudowano najprawdopodobniej po pożarze.",
+                  "answers": [
+                    "prawdopodobne",
+                    "Prawdopodobne"
+                  ]
+                },
+                {
+                  "prompt": "Nie jest wykluczone, że list napisała kobieta.",
+                  "answers": [
+                    "możliwe",
+                    "Możliwe"
+                  ]
+                },
+                {
+                  "prompt": "Wątpliwe, czy ten most wytrzyma zimę.",
+                  "answers": [
+                    "wątpliwe",
+                    "Wątpliwe"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę słowem z nawiasu w odpowiedniej formie. Liczbę napisz słowem, a czasownik w trybie przypuszczającym. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap with the word in parentheses in the right form. Write a number as a word, and a verb in the conditional. You can write the one word or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Do badania zgłosiło się około ___ osób. (sześćdziesiąt)",
+                  "answers": [
+                    "sześćdziesięciu",
+                    "Sześćdziesięciu",
+                    "Do badania zgłosiło się około sześćdziesięciu osób."
+                  ]
+                },
+                {
+                  "prompt": "Różnica była rzędu ___ minut. (dziesięć)",
+                  "answers": [
+                    "dziesięciu",
+                    "Dziesięciu",
+                    "Różnica była rzędu dziesięciu minut."
+                  ]
+                },
+                {
+                  "prompt": "Potrzebna jest kwota rzędu ___ złotych. (tysiąc)",
+                  "answers": [
+                    "tysiąca",
+                    "Tysiąca",
+                    "Potrzebna jest kwota rzędu tysiąca złotych."
+                  ]
+                },
+                {
+                  "prompt": "Wykład trwał ponad ___. (godzina)",
+                  "answers": [
+                    "godzinę",
+                    "Godzinę",
+                    "Wykład trwał ponad godzinę."
+                  ]
+                },
+                {
+                  "prompt": "___ powtórzyć całe badanie. (należeć)",
+                  "answers": [
+                    "należałoby",
+                    "Należałoby",
+                    "Należałoby powtórzyć całe badanie."
+                  ]
+                },
+                {
+                  "prompt": "___ przesadą twierdzić, że kawa leczy. (być)",
+                  "answers": [
+                    "byłoby",
+                    "Byłoby",
+                    "Byłoby przesadą twierdzić, że kawa leczy."
+                  ]
+                },
+                {
+                  "prompt": "___ się, że to proste pytanie. (wydawać)",
+                  "answers": [
+                    "wydawałoby",
+                    "Wydawałoby",
+                    "wydawałoby się",
+                    "Wydawałoby się",
+                    "Wydawałoby się, że to proste pytanie."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The origin of this word is disputed.",
+                  "answers": [
+                    "Pochodzenie tego słowa jest sporne.",
+                    "Pochodzenie tego wyrazu jest sporne.",
+                    "Sporne jest pochodzenie tego słowa.",
+                    "Sporne jest pochodzenie tego wyrazu.",
+                    "Etymologia tego słowa jest sporna.",
+                    "Etymologia tego wyrazu jest sporna."
+                  ]
+                },
+                {
+                  "prompt": "Many things indicate that the letter is genuine. (Begin with wiele.)",
+                  "answers": [
+                    "Wiele wskazuje na to, że list jest prawdziwy.",
+                    "Wiele wskazuje na to, że ten list jest prawdziwy.",
+                    "Wiele wskazuje na to, że list jest autentyczny.",
+                    "Wiele wskazuje na to, że ten list jest autentyczny.",
+                    "Wiele rzeczy wskazuje na to, że list jest prawdziwy.",
+                    "Wiele rzeczy wskazuje na to, że ten list jest prawdziwy.",
+                    "Wiele rzeczy wskazuje na to, że list jest autentyczny.",
+                    "Wiele rzeczy wskazuje na to, że ten list jest autentyczny."
+                  ]
+                },
+                {
+                  "prompt": "It is impossible to decide whether there was one author. (Begin with nie sposób.)",
+                  "answers": [
+                    "Nie sposób rozstrzygnąć, czy był jeden autor.",
+                    "Nie sposób rozstrzygnąć, czy autor był jeden.",
+                    "Nie sposób rozstrzygnąć, czy był tylko jeden autor.",
+                    "Nie sposób rozstrzygnąć, czy autor był tylko jeden.",
+                    "Nie sposób rozstrzygnąć, czy był to jeden autor.",
+                    "Nie sposób zdecydować, czy był jeden autor.",
+                    "Nie sposób zdecydować, czy autor był jeden.",
+                    "Nie sposób stwierdzić, czy był jeden autor.",
+                    "Nie sposób stwierdzić, czy autor był jeden."
+                  ]
+                },
+                {
+                  "prompt": "One ought to study a larger group. (Use należeć in the conditional.)",
+                  "answers": [
+                    "Należałoby zbadać większą grupę.",
+                    "Należałoby badać większą grupę.",
+                    "Należałoby przebadać większą grupę.",
+                    "Większą grupę należałoby zbadać.",
+                    "Należałoby zbadać większą grupę osób.",
+                    "Należałoby zbadać większą grupę ludzi."
+                  ]
+                },
+                {
+                  "prompt": "The conversation lasted just under an hour. (Use niespełna.)",
+                  "answers": [
+                    "Rozmowa trwała niespełna godzinę.",
+                    "Ta rozmowa trwała niespełna godzinę.",
+                    "Rozmowa trwała niespełna jedną godzinę.",
+                    "Niespełna godzinę trwała rozmowa."
+                  ]
+                },
+                {
+                  "prompt": "I would incline toward the second hypothesis. (Use the conditional.)",
+                  "answers": [
+                    "Skłaniałbym się do drugiej hipotezy.",
+                    "Skłaniałabym się do drugiej hipotezy.",
+                    "Skłaniałbym się do tej drugiej hipotezy.",
+                    "Skłaniałabym się do tej drugiej hipotezy.",
+                    "Ja skłaniałbym się do drugiej hipotezy.",
+                    "Ja skłaniałabym się do drugiej hipotezy.",
+                    "Skłaniałbym się ku drugiej hipotezie.",
+                    "Skłaniałabym się ku drugiej hipotezie."
+                  ]
+                },
+                {
+                  "prompt": "The conclusion is hasty because the sample was small.",
+                  "answers": [
+                    "Wniosek jest pochopny, bo próbka była mała.",
+                    "Wniosek jest pochopny, bo próba była mała.",
+                    "Wniosek jest pochopny, bo próbka była niewielka.",
+                    "Wniosek jest pochopny, ponieważ próbka była mała.",
+                    "Wniosek jest pochopny, ponieważ próba była mała.",
+                    "Wniosek jest pochopny, ponieważ próbka była niewielka.",
+                    "Wniosek jest pochopny, gdyż próbka była mała.",
+                    "Wniosek jest pochopny, gdyż próba była mała.",
+                    "Wniosek jest pochopny, gdyż próbka była niewielka.",
+                    "Wniosek jest pochopny, dlatego że próbka była mała.",
+                    "Wniosek jest pochopny, dlatego że próba była mała.",
+                    "Wniosek jest pochopny, dlatego że próbka była niewielka.",
+                    "Ten wniosek jest pochopny, bo próbka była mała.",
+                    "Ten wniosek jest pochopny, ponieważ próbka była mała.",
+                    "Wniosek jest pochopny, próbka była bowiem mała.",
+                    "To pochopny wniosek, bo próbka była mała.",
+                    "To pochopny wniosek, ponieważ próbka była mała."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Każde zdanie twierdzi za dużo. Napisz je ostrożniej i użyj wyrażenia z nawiasu.",
+                "english": "Each sentence claims too much. Write it more cautiously, and use the phrase in parentheses."
+              },
+              "prompts": [
+                {
+                  "prompt": "Muzyka pomaga w nauce. (wyniki sugerują, że)",
+                  "answers": [
+                    "Wyniki sugerują, że muzyka pomaga w nauce.",
+                    "Wyniki sugerują, że w nauce pomaga muzyka.",
+                    "Wyniki badania sugerują, że muzyka pomaga w nauce.",
+                    "Wyniki badań sugerują, że muzyka pomaga w nauce."
+                  ]
+                },
+                {
+                  "prompt": "Studenci śpią za krótko. (na ogół)",
+                  "answers": [
+                    "Studenci na ogół śpią za krótko.",
+                    "Na ogół studenci śpią za krótko.",
+                    "Studenci śpią na ogół za krótko.",
+                    "Studenci śpią za krótko na ogół."
+                  ]
+                },
+                {
+                  "prompt": "Zbadano sto osób. Było ich dziewięćdziesiąt siedem. (niespełna)",
+                  "answers": [
+                    "Zbadano niespełna sto osób.",
+                    "Niespełna sto osób zbadano.",
+                    "Zbadano ich niespełna sto."
+                  ]
+                },
+                {
+                  "prompt": "Te listy napisał jeden autor. (nie jest wykluczone, że)",
+                  "answers": [
+                    "Nie jest wykluczone, że te listy napisał jeden autor.",
+                    "Nie jest wykluczone, że jeden autor napisał te listy.",
+                    "Nie jest wykluczone, że te listy napisał ten sam autor.",
+                    "Nie jest wykluczone, że listy napisał jeden autor."
+                  ]
+                },
+                {
+                  "prompt": "Wynik zależy od pogody. (w dużej mierze)",
+                  "answers": [
+                    "Wynik w dużej mierze zależy od pogody.",
+                    "Wynik zależy w dużej mierze od pogody.",
+                    "W dużej mierze wynik zależy od pogody.",
+                    "Wynik zależy od pogody w dużej mierze.",
+                    "Ten wynik w dużej mierze zależy od pogody."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": {
+        "target": "Lektura: filozof o stylu i historia jednego słowa",
+        "english": "Reading: a philosopher on style, and the history of one word"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "O jasnym i niejasnym stylu filozoficznym",
+              "paragraphs": [
+                "Niewiadomo jednak, na czem się opiera zdanie, iż o pewnych sprawach i kwestyach filozoficznych niepodobna jasno pisać. Trudno przypuszczać, by ktoś zdołał wykazać, że wszystkie pisma, traktujące o pewnym przedmiocie filozoficznym, odznaczają się stylem niejasnym; natomiast o wiele łatwiej wykazać, że nawet o przedmiotach, uchodzących powszechnie za trudne i zawiłe, ten lub ów filozof potrafił się wyrazić zupełnie jasno. Stąd rodzi się przypuszczenie, że niejasność stylu niektórych filozofów nie jest nieuchronnem następstwem czynników, tkwiących w przedmiocie ich wywodów, lecz ma swe źródło w mętności i niejasności ich sposobu myślenia. Sprawa miałaby się wtedy tak, że jasność myśli i jasność stylu szłaby ręka w rękę, o tyle, że kto jasno myśli, tenby też jasno pisał, a o autorze niejasno piszącym należałoby sądzić, że nie umie jasno myśleć.",
+                "Za takim poglądem przemawia niezmiernie ścisły związek, zachodzący między myślą a mową, związek tem ściślejszy, im bardziej abstrakcyjną myśl mowa wyraża. Nie można pojmować stosunku myśli do mowy na podobieństwo stosunku zachodzącego n. p. między wyobrażoną (dźwięczącą nam w uchu) melodyą a jej wyrazem za pomocą nut. Wielu ludzi doskonale sobie wyobraża melodye, ale mało kto umie je napisać nutami. Jest to rzecz niełatwa, a znaki nutowe pozostają z wyrażonemi w nich dźwiękami w związku czysto konwencyonalnym. Mowa ludzka natomiast nie jest systemem znaków konwencyonalnych a przedewszystkiem nie jest ona tylko zewnętrznym wyrazem myśli, lecz jest także jej narzędziem, umożliwiającem nam dopiero myślenie abstrakcyjne; myśląc, myślimy w słowach, więc w mowie."
+              ],
+              "translation": "On the Clear and the Unclear Style in Philosophy\n\nIt is not known, however, on what the opinion rests that it is impossible to write clearly about certain philosophical matters and questions. It is hard to suppose that anyone could manage to show that all the writings that treat of a certain philosophical subject are marked by an unclear style. It is, on the other hand, much easier to show that even on subjects commonly regarded as difficult and intricate this or that philosopher has been able to express himself quite clearly. From this arises the supposition that the unclearness of the style of some philosophers is not an inevitable consequence of factors that lie in the subject of their arguments, but has its source in the muddle and unclearness of their way of thinking. The matter would then stand thus, that clearness of thought and clearness of style would go hand in hand, in so far as a person who thinks clearly would also write clearly, and of an author who writes unclearly one ought to think that he does not know how to think clearly.\n\nIn favor of such a view speaks the exceedingly close connection that exists between thought and speech, a connection all the closer, the more abstract the thought that speech expresses. One cannot conceive of the relation of thought to speech on the likeness of the relation that exists, for example, between an imagined melody (one that sounds in our ear) and its expression by means of notes. Many people imagine melodies perfectly to themselves, but few know how to write them down in notes. It is no easy thing, and the signs of musical notation stand in a purely conventional connection with the sounds expressed in them. Human speech, on the other hand, is not a system of conventional signs, and above all it is not only the outward expression of thought, but is also its tool, which alone makes abstract thinking possible for us. When we think, we think in words, and so in speech.",
+              "source": {
+                "target": "Kazimierz Twardowski, [O jasnym i niejasnym stylu filozoficznym](https://kpbc.umk.pl/Content/247340/PDF/EOD_OPEN_006_12_nr_02.pdf), „Ruch Filozoficzny”, 1919.",
+                "english": "Kazimierz Twardowski, [O jasnym i niejasnym stylu filozoficznym](https://kpbc.umk.pl/Content/247340/PDF/EOD_OPEN_006_12_nr_02.pdf), in Ruch Filozoficzny, 1919."
+              },
+              "provenance": "Kazimierz Twardowski, O jasnym i niejasnym stylu filozoficznym, Ruch Filozoficzny, year V, number 2, Lwów, November 1919, pages 25 to 27. The passage is the second and the third paragraph of page 26, whole and with no cut. Copied from the text of the scan at the Kujawsko-Pomorska Biblioteka Cyfrowa (EOD_OPEN_006_12_nr_02.pdf) and read against the image of the page on December 26, 2026. The spelling (Niewiadomo, na czem, kwestyach, nieuchronnem, tenby, tem, n. p., melodyą, wyrażonemi, konwencyonalnym, przedewszystkiem, umożliwiającem) and the punctuation are those of the edition. Two stray specks of ink on the scan, after związek and after podobieństwo, are not punctuation and are left out. Twardowski died in 1938."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Kobieta",
+              "picture": "schubeler-marcin-bielski",
+              "paragraphs": [
+                "kobieta; kobiecy, kobieciarz; powszechne, chociaż dopiero od 18. wieku dawną niewiastę rugować poczęło. Znamy je w literaturze dopiero od starego Marcina Bielskiego (około r. 1550), wyraźnie zaznaczającego, że to nazwa obelżywa: »męże nas zową białogłowy, prządki, ku większemu zelżeniu kobietami zową«; »mogąć męże przezywać żony kobietami, ale też nie do końca mają rozum sami«, skarżą się panie w jego Sejmie niewieścim, r. 1586. Istotnie pojawia się kobieta w czasie od 1550 do 1700 r. niemal wyłącznie w literaturze sowizdrzalskiej, we kpinach wszelakich, i dwa nasuwają się dla słowa wywody, albo od koby, ‘kobyły’, albo od kobu, ‘chlewu’, bo chów świni należał do obowiązków gospodyni; na wybór niezwykłego przyrostka (-ieta) wpłynęły nazwy Biety, Elżbiety, Grety, Markiety. Od nas przeszedł późny ten wyraz na Małą i Białą Ruś, do Słowaków i Czechów. Są w literaturze owej z końca 16. i początku 17. wieku i postaci z kup-, kupita, Kubitkowski (obelżywe), a żacy lwowscy od cubare, accubitus (łac., ‘leżeć’) je wywodzili, ale to żart. Jeszcze u W. Potockiego wyraz to rzadki, i w nim przeważa znaczenie ujemne; niesposób więc łączyć go z jakąś obczyzną, zatem wywód od kobu najprawdopodobniejszy."
+              ],
+              "translation": "Kobieta\n\nkobieta, woman; kobiecy, womanly; kobieciarz, a ladies’ man; in general use, although it began to drive out the old niewiasta only from the eighteenth century. We know it in literature only since old Marcin Bielski (about the year 1550), who notes expressly that it is an insulting name: “Our husbands call us white-heads and spinners, and for our greater insult call us kobiety”; “Husbands may well call their wives kobiety, but they do not quite have their wits about them either,” complain the ladies in his Parliament of Women, in the year 1586. And in fact kobieta appears in the time from 1550 to 1700 almost only in the literature of jesters, in mockery of every kind, and two derivations suggest themselves for the word, either from koba, “a mare,” or from kob, “a pigsty,” because the raising of pigs belonged to the duties of the lady of the house. The choice of the unusual suffix (-ieta) was influenced by the names Bieta, Elżbieta, Greta, and Markieta. From us this late word passed to Little and White Ruthenia, to the Slovaks, and to the Czechs. In that literature of the end of the sixteenth and the beginning of the seventeenth century there are also forms with kup-, kupita, and Kubitkowski (insulting), and the students of Lwów derived it from cubare, accubitus (Latin, “to lie”), but that is a joke. Even in W. Potocki the word is rare, and in him the negative meaning prevails. It is impossible, therefore, to connect it with anything foreign, and so the derivation from kob is the most probable.",
+              "source": {
+                "target": "Aleksander Brückner, [Słownik etymologiczny języka polskiego](https://pl.wikisource.org/wiki/S%C5%82ownik_etymologiczny_j%C4%99zyka_polskiego/kobieta), 1927.",
+                "english": "Aleksander Brückner, [Słownik etymologiczny języka polskiego](https://pl.wikisource.org/wiki/S%C5%82ownik_etymologiczny_j%C4%99zyka_polskiego/kobieta), 1927."
+              },
+              "provenance": "Aleksander Brückner, Słownik etymologiczny języka polskiego, Krakowska Spółka Wydawnicza, Kraków, 1927, page 241, the entry kobieta, whole and with no cut. Copied from the Polish Wikisource transcription of the page and read against the image of the page on Wikimedia Commons (PL Aleksander Brückner-Słownik etymologiczny języka polskiego 259.jpeg) on December 26, 2026. The transcription leaves out the comma after łac., and it is given here as it is printed. The italics of the print are not shown. The two quotations inside the entry are Brückner’s own, from Bielski’s Sejm niewieści. The Polish Wiktionary, in its entry kobieta, gives kob as one of the possibilities, koba as another, and says that there may be still others. Brückner died in 1939."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Odpowiedz po polsku pełnym zdaniem.",
+                "english": "Answer in Polish with a full sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Skąd, zdaniem Twardowskiego, bierze się niejasny styl niektórych filozofów?",
+                  "answers": [
+                    "Bierze się z niejasnego myślenia.",
+                    "Bierze się z niejasnego sposobu myślenia.",
+                    "Bierze się z mętnego myślenia.",
+                    "Niejasny styl bierze się z niejasnego myślenia.",
+                    "Niejasny styl bierze się z niejasnego sposobu myślenia.",
+                    "Niejasny styl bierze się z mętnego myślenia.",
+                    "Zdaniem Twardowskiego bierze się z niejasnego myślenia.",
+                    "Zdaniem Twardowskiego bierze się z niejasnego sposobu myślenia.",
+                    "Zdaniem Twardowskiego bierze się z mętnego myślenia.",
+                    "Zdaniem Twardowskiego niejasny styl bierze się z niejasnego myślenia.",
+                    "Zdaniem Twardowskiego niejasny styl bierze się z niejasnego sposobu myślenia.",
+                    "Zdaniem Twardowskiego niejasny styl bierze się z mętnego myślenia.",
+                    "Niejasny styl niektórych filozofów bierze się z niejasnego myślenia.",
+                    "Niejasny styl niektórych filozofów bierze się z niejasnego sposobu myślenia.",
+                    "Niejasny styl niektórych filozofów bierze się z mętnego myślenia.",
+                    "Bierze się z tego, że myślą niejasno.",
+                    "Bierze się z tego, że nie umieją jasno myśleć.",
+                    "Bierze się z tego, że ci filozofowie nie umieją jasno myśleć.",
+                    "Bierze się z tego, że ci filozofowie myślą niejasno.",
+                    "Ma źródło w ich niejasnym sposobie myślenia.",
+                    "Niejasny styl ma źródło w niejasnym sposobie myślenia.",
+                    "Bierze się z mętności i niejasności ich sposobu myślenia."
+                  ]
+                },
+                {
+                  "prompt": "Co, według Twardowskiego, należałoby sądzić o autorze, który pisze niejasno?",
+                  "answers": [
+                    "Należałoby sądzić, że nie umie jasno myśleć.",
+                    "Należałoby sądzić, że nie umie myśleć jasno.",
+                    "Należałoby sądzić, że nie myśli jasno.",
+                    "Należałoby sądzić, że myśli niejasno.",
+                    "Należałoby sądzić, że taki autor nie umie jasno myśleć.",
+                    "Należałoby sądzić, że ten autor nie umie jasno myśleć.",
+                    "Należałoby o nim sądzić, że nie umie jasno myśleć.",
+                    "Według Twardowskiego należałoby sądzić, że nie umie jasno myśleć.",
+                    "Według Twardowskiego należałoby sądzić, że taki autor nie umie jasno myśleć."
+                  ]
+                },
+                {
+                  "prompt": "Mowa jest wyrazem myśli. Czym jeszcze jest dla Twardowskiego?",
+                  "answers": [
+                    "Mowa jest także narzędziem myśli.",
+                    "Mowa jest też narzędziem myśli.",
+                    "Mowa jest również narzędziem myśli.",
+                    "Jest także narzędziem myśli.",
+                    "Jest też narzędziem myśli.",
+                    "Jest również narzędziem myśli.",
+                    "Jest narzędziem myśli.",
+                    "Mowa jest narzędziem myśli.",
+                    "Mowa jest także narzędziem myślenia.",
+                    "Mowa jest też narzędziem myślenia.",
+                    "Jest także narzędziem myślenia.",
+                    "Jest narzędziem myślenia.",
+                    "Dla Twardowskiego mowa jest także narzędziem myśli.",
+                    "Dla Twardowskiego jest także narzędziem myśli."
+                  ]
+                },
+                {
+                  "prompt": "Od jakich dwóch słów mógł pochodzić wyraz „kobieta” i co one znaczyły?",
+                  "answers": [
+                    "Wyraz „kobieta” mógł pochodzić od „koby”, czyli kobyły, albo od „kobu”, czyli chlewu.",
+                    "Mógł pochodzić od „koby”, czyli kobyły, albo od „kobu”, czyli chlewu.",
+                    "Mógł pochodzić od koby, czyli kobyły, albo od kobu, czyli chlewu.",
+                    "Wyraz kobieta mógł pochodzić od koby, czyli kobyły, albo od kobu, czyli chlewu.",
+                    "Mógł pochodzić od słowa „koba”, czyli kobyła, albo od słowa „kob”, czyli chlew.",
+                    "Mógł pochodzić od słowa koba, czyli kobyła, albo od słowa kob, czyli chlew.",
+                    "Mógł pochodzić albo od „koby”, czyli kobyły, albo od „kobu”, czyli chlewu.",
+                    "Mógł pochodzić albo od koby, czyli kobyły, albo od kobu, czyli chlewu.",
+                    "Mógł pochodzić od słowa „kob”, czyli chlew, albo od słowa „koba”, czyli kobyła.",
+                    "Mógł pochodzić od słowa kob, czyli chlew, albo od słowa koba, czyli kobyła.",
+                    "Mógł pochodzić od kobu, czyli chlewu, albo od koby, czyli kobyły.",
+                    "Mógł pochodzić od słowa „koba”, które znaczyło „kobyła”, albo od słowa „kob”, które znaczyło „chlew”.",
+                    "Mógł pochodzić od słowa koba, które znaczyło kobyła, albo od słowa kob, które znaczyło chlew."
+                  ]
+                },
+                {
+                  "prompt": "Który wywód wybiera Brückner i jak bardzo jest go pewny?",
+                  "answers": [
+                    "Brückner wybiera wywód od „kobu” i uważa go za najprawdopodobniejszy.",
+                    "Brückner wybiera wywód od kobu i uważa go za najprawdopodobniejszy.",
+                    "Wybiera wywód od „kobu” i uważa go za najprawdopodobniejszy.",
+                    "Wybiera wywód od kobu i uważa go za najprawdopodobniejszy.",
+                    "Brückner wybiera wywód od kobu i uważa go za najbardziej prawdopodobny.",
+                    "Wybiera wywód od kobu i uważa go za najbardziej prawdopodobny.",
+                    "Brückner wybiera wywód od słowa „kob” i uważa go za najbardziej prawdopodobny.",
+                    "Brückner wybiera wywód od słowa kob i uważa go za najbardziej prawdopodobny.",
+                    "Wybiera wywód od słowa kob i uważa go za najbardziej prawdopodobny.",
+                    "Brückner wybiera wywód od kobu, ale nie jest go całkiem pewny.",
+                    "Wybiera wywód od kobu, ale nie jest go całkiem pewny.",
+                    "Wybiera wywód od „kobu”, ale nie jest go całkiem pewny.",
+                    "Brückner wybiera wywód od kobu, czyli chlewu, ale nie jest go całkiem pewny.",
+                    "Wybiera wywód od kobu, który jest jego zdaniem najprawdopodobniejszy.",
+                    "Brückner wybiera wywód od kobu i mówi, że jest on najprawdopodobniejszy."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": {
+        "target": "Słuchanie i dyktando",
+        "english": "Listening and dictation"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Jedno proste zdanie",
+              "instruction": {
+                "target": "To nagranie jest wymyślone. W radiu dziennikarka rozmawia z doktor Ewą Lis, która bada sen i kawę. Dziennikarka chce usłyszeć jedno proste zdanie. Posłuchaj tekstu jeden raz. Potem napisz pięć zdań, które usłyszysz. Liczby napisz słowami.",
+                "english": "This recording is invented. On the radio a journalist, a woman, talks with Dr. Ewa Lis, who studies sleep and coffee. The journalist wants to hear one plain sentence. Listen to the text once. Then write down the five sentences that are read to you. Write the numbers as words."
+              },
+              "text": [
+                "Dzień dobry. Zaprosiłam dziś do studia doktor Ewę Lis, która bada sen i kawę. Pani doktor, proszę o jedno proste zdanie: czy kawa po południu szkodzi?",
+                "Proste zdanie byłoby pochopne. Zbadałyśmy niespełna siedemdziesiąt osób i tylko przez dwa tygodnie. Ci, którzy pili kawę po szesnastej, spali przeciętnie około czterdziestu minut krócej. Wyniki wskazują więc na pewien związek, ale nie dowodzą, że winna jest sama kawa. Być może ci ludzie po prostu dłużej pracują i później się kładą.",
+                "Czyli mogę powiedzieć słuchaczom, że kawa niszczy sen? To byłoby uogólnienie. Należałoby najpierw zbadać większą grupę. A czy pani sama pije kawę wieczorem? Dziś nie wykluczam. Dziękuję za rozmowę. Proszę państwa, jak się zdaje, kawa do pewnego stopnia szkodzi, a do pewnego stopnia nie."
+              ],
+              "dictation": [
+                "Proste zdanie byłoby pochopne.",
+                "Zbadałyśmy niespełna siedemdziesiąt osób i tylko przez dwa tygodnie.",
+                "Wyniki wskazują więc na pewien związek, ale nie dowodzą, że winna jest sama kawa.",
+                "Być może ci ludzie po prostu dłużej pracują i później się kładą.",
+                "Należałoby najpierw zbadać większą grupę."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": {
+        "target": "Rozmowa: nagłówek dla gazety",
+        "english": "Conversation: a headline for the newspaper"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Zofia",
+              "scenario": {
+                "target": "Zbadałeś albo zbadałaś sześćdziesięciu studentów jednej uczelni. Wszyscy uczyli się tych samych czterdziestu czeskich słów. Połowa grupy uczyła się przy cichej muzyce fortepianowej, a połowa w ciszy. Po tygodniu studenci z pierwszej grupy pamiętali przeciętnie dwadzieścia dwa słowa, a z drugiej dziewiętnaście. Nikt ich nie pytał, czy lubią muzykę i czy znali wcześniej czeski. Pani Zofia, dziennikarka, pisze o nauce. Przeczytała twoją pracę i szuka dobrego nagłówka. Zaproponuje ci pięć nagłówków, a każdy z nich będzie za mocny. Najpierw powiedz jej krótko, co zrobiłeś albo co zrobiłaś. Potem przy każdym nagłówku powiedz, co wyniki pokazują, co tylko sugerują i czego nie pokazują. Możesz zacząć tak: „Wyniki sugerują, że”, „Byłoby przesadą twierdzić, że”, „Nie sposób rozstrzygnąć, czy”, „Należałoby najpierw”. Na końcu znajdźcie razem jedno zdanie, które jest prawdziwe i które warto wydrukować. Mówicie sobie „pan” i „pani”. Używaj form, które do ciebie pasują.",
+                "english": "You have studied sixty students at one university. All of them learned the same forty Czech words. Half of the group learned with quiet piano music, and half in silence. After a week the students of the first group remembered on average twenty-two words, and those of the second nineteen. No one asked them whether they liked music or whether they had known Czech before. Ms. Zofia, a journalist, writes about science. She has read your paper and is looking for a good headline. She will offer you five headlines, and each of them will be too strong. First tell her briefly what you did. Then, for each headline, say what the results show, what they only suggest, and what they do not show. You can begin in this way: *Wyniki sugerują, że*, *Byłoby przesadą twierdzić, że*, *Nie sposób rozstrzygnąć, czy*, *Należałoby najpierw*. At the end, find together one sentence that is true and worth printing. You call each other *pan* and *pani*. Use the forms that fit you."
+              },
+              "brief": "You are Zofia, a journalist of about forty who writes about science for a large newspaper in Warsaw, in the present day. You are talking on the telephone with the learner, a researcher whose study you have read. You do not know each other, so you say pan or pani and never ty. The study: sixty students at one university learned the same forty Czech words, half of them with quiet piano music and half in silence. After a week the first group remembered on average twenty-two words and the second nineteen. No one asked them whether they liked music or whether they had known Czech before. The learner is at level C1, understands almost everything, and has just learned how a scholar says how sure he or she is: the scale from niewątpliwie to wątpliwe, czy; wydaje się, że; można przypuszczać, że; wiele wskazuje na to, że; nie sposób rozstrzygnąć, czy; nie sądzę, by; jakoby; the conditional in należałoby, można by, byłoby przesadą; około, rzędu, niespełna, ponad; na ogół, z reguły, w dużej mierze; nie bez racji and nie jest wykluczone. Speak naturally and clearly, not fast, in sentences of six to eighteen words, and ask one question at a time. Never switch to English. Do not correct the Polish that the learner speaks. You do not know whether the learner is a woman or a man. Listen for the learner’s own forms, such as zbadałam or zbadałem, and from then on say pani or pan to match. Until you have heard one, use forms that need neither, such as \"Proszę mi powiedzieć, na czym polegało badanie\" and \"Czy to prawda, że muzyka pomaga?\" You are a woman, so your own forms are przeczytałam, napisałam, and the like. Begin with \"Dzień dobry, mówi Zofia z redakcji. Przeczytałam o tym badaniu z muzyką i bardzo mi się podoba. Proszę mi krótko powiedzieć, co właściwie zostało zbadane?\" When the learner has answered, say that you need a headline by five o’clock, and offer these five, one at a time, waiting for the learner’s objection to each: (1) „Muzyka podwaja pamięć”. (2) „Naukowcy udowodnili: ucz się tylko z muzyką”. (3) „Koniec nudnych słówek! Wystarczy włączyć radio”. (4) „Cisza szkodzi studentom”. (5) „Polacy najlepiej uczą się przy fortepianie”. Defend each one a little before you give it up. After the first, say that twenty-two is more than nineteen, and ask how much more. After the second, ask what the difference is between udowodnić and sugerować. After the third, ask whether any music would do, or only quiet piano music. After the fourth, ask whether silence did the students any harm at all. After the fifth, ask why you may not write of all Poles, when the students were Poles. If the learner puts three reservations in one sentence, say that a reader will not understand whether music helps or not, and ask for one clear sentence. If the learner says little, ask \"A co można napisać na pewno?\" or \"Czego jeszcze nie wiadomo?\" Use the phrases that the lesson teaches, jak się zdaje, w pewnym sensie, do pewnego stopnia, and nie wykluczam, each once, where they fit, for example \"W pewnym sensie to nudne, ale prawdziwe\". Use also the words of the lesson, such as ostrożność, pochopny, uogólnienie, zakres, trafny, ścisły, and przybliżony. If the learner lacks a word and asks for it, give it in Polish in one or two words. At the end ask the learner for one sentence that is true and worth printing, read it back with one small change that makes it shorter, and ask whether you may print it in that form. Then thank him or her, and say that the chief editor will probably want to cut it to three words. You are quick, warm, and stubborn, you respect a good objection, and you do not want to print anything false.",
+              "items": [
+                "pl.noun.ostroznosc",
+                "pl.word.pochopny",
+                "pl.noun.uogolnienie",
+                "pl.verb.sugerowac",
+                "pl.verb.wskazywac",
+                "pl.verb.zastrzegac",
+                "pl.noun.zakres",
+                "pl.word.przyblizony",
+                "pl.word.prawdopodobnie",
+                "pl.chunk.jak-sie-zdaje",
+                "pl.chunk.w-pewnym-sensie",
+                "pl.chunk.do-pewnego-stopnia",
+                "pl.chunk.nie-wykluczam",
+                "pl.rule.scale-of-certainty",
+                "pl.rule.verbs-of-cautious-claim",
+                "pl.rule.conditional-of-modesty",
+                "pl.rule.rounded-numbers-and-limits",
+                "pl.rule.two-negatives-and-one-hedge"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": {
+                "target": "Opowiedz koledze albo koleżance z uczelni o rozmowie z dziennikarką. Powiedz, co zbadałeś albo co zbadałaś, jakie nagłówki proponowała pani Zofia i dlaczego nie mogłeś albo nie mogłaś się na nie zgodzić. Powiedz też, jakie zdanie wydrukuje gazeta. Masz trzy minuty. Potem opowiedz to samo w jedną minutę.",
+                "english": "Tell a colleague at the university about your conversation with the journalist. Say what you studied, what headlines Ms. Zofia proposed, and why you could not agree to them. Say also what sentence the newspaper will print. You have three minutes. Then tell the same in one minute."
+              },
+              "minutes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": {
+        "target": "Poprawiona rozmowa",
+        "english": "Feedback: the corrected conversation"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: jak pewny jest autor",
+        "english": "Test: how sure the author is"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę. Jeśli w nawiasie są dwa słowa, wybierz to, które pasuje. Jeśli jest jedno, napisz je w odpowiedniej formie: liczbę słowem, a czasownik w trybie przypuszczającym. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap. If there are two words in parentheses, choose the one that fits. If there is one, write it in the right form: a number as a word, and a verb in the conditional. You can write the one word or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Nie sposób rozstrzygnąć, ___ obraz jest prawdziwy. (że, czy)",
+                  "answers": [
+                    "czy",
+                    "Czy",
+                    "Nie sposób rozstrzygnąć, czy obraz jest prawdziwy."
+                  ],
+                  "items": [
+                    "pl.rule.verbs-of-cautious-claim"
+                  ]
+                },
+                {
+                  "prompt": "Opinia, ___ uczeni nigdy się nie mylili, jest błędna. (czy, jakoby)",
+                  "answers": [
+                    "jakoby",
+                    "Jakoby",
+                    "Opinia, jakoby uczeni nigdy się nie mylili, jest błędna."
+                  ],
+                  "items": [
+                    "pl.rule.verbs-of-cautious-claim"
+                  ]
+                },
+                {
+                  "prompt": "Mapa ma około ___ lat. (czterysta)",
+                  "answers": [
+                    "czterystu",
+                    "Czterystu",
+                    "Mapa ma około czterystu lat."
+                  ],
+                  "items": [
+                    "pl.rule.rounded-numbers-and-limits"
+                  ]
+                },
+                {
+                  "prompt": "Różnica jest rzędu ___ procent. (pięć)",
+                  "answers": [
+                    "pięciu",
+                    "Pięciu",
+                    "Różnica jest rzędu pięciu procent."
+                  ],
+                  "items": [
+                    "pl.rule.rounded-numbers-and-limits"
+                  ]
+                },
+                {
+                  "prompt": "___ poprawić cały rozdział. (należeć)",
+                  "answers": [
+                    "należałoby",
+                    "Należałoby",
+                    "Należałoby poprawić cały rozdział."
+                  ],
+                  "items": [
+                    "pl.rule.conditional-of-modesty"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "This generalization is hasty.",
+                  "answers": [
+                    "To uogólnienie jest pochopne.",
+                    "Pochopne jest to uogólnienie.",
+                    "Uogólnienie to jest pochopne.",
+                    "To jest pochopne uogólnienie.",
+                    "To pochopne uogólnienie."
+                  ],
+                  "items": [
+                    "pl.noun.uogolnienie",
+                    "pl.word.pochopny"
+                  ]
+                },
+                {
+                  "prompt": "The manuscript is probably genuine.",
+                  "answers": [
+                    "Rękopis jest prawdopodobnie prawdziwy.",
+                    "Rękopis jest prawdopodobnie autentyczny.",
+                    "Rękopis prawdopodobnie jest prawdziwy.",
+                    "Rękopis prawdopodobnie jest autentyczny.",
+                    "Rękopis jest przypuszczalnie prawdziwy.",
+                    "Rękopis jest przypuszczalnie autentyczny.",
+                    "Rękopis jest zapewne prawdziwy.",
+                    "Rękopis jest zapewne autentyczny.",
+                    "Rękopis zapewne jest prawdziwy.",
+                    "Rękopis zapewne jest autentyczny.",
+                    "Rękopis jest pewnie prawdziwy.",
+                    "Rękopis jest pewnie autentyczny.",
+                    "Ten rękopis jest prawdopodobnie prawdziwy.",
+                    "Ten rękopis jest prawdopodobnie autentyczny.",
+                    "Ten rękopis prawdopodobnie jest prawdziwy.",
+                    "Ten rękopis prawdopodobnie jest autentyczny.",
+                    "Ten rękopis jest przypuszczalnie prawdziwy.",
+                    "Ten rękopis jest przypuszczalnie autentyczny.",
+                    "Ten rękopis jest zapewne prawdziwy.",
+                    "Ten rękopis jest zapewne autentyczny.",
+                    "Ten rękopis zapewne jest prawdziwy.",
+                    "Ten rękopis zapewne jest autentyczny.",
+                    "Ten rękopis jest pewnie prawdziwy.",
+                    "Ten rękopis jest pewnie autentyczny.",
+                    "Prawdopodobnie rękopis jest prawdziwy.",
+                    "Prawdopodobnie rękopis jest autentyczny."
+                  ],
+                  "items": [
+                    "pl.word.prawdopodobnie",
+                    "pl.rule.scale-of-certainty"
+                  ]
+                },
+                {
+                  "prompt": "I doubt whether coffee helps.",
+                  "answers": [
+                    "Wątpię, czy kawa pomaga.",
+                    "Ja wątpię, czy kawa pomaga.",
+                    "Wątpię, by kawa pomagała.",
+                    "Wątpię, żeby kawa pomagała.",
+                    "Wątpię, aby kawa pomagała.",
+                    "Wątpię, czy kawa pomoże.",
+                    "Mam wątpliwości, czy kawa pomaga."
+                  ],
+                  "items": [
+                    "pl.rule.verbs-of-cautious-claim"
+                  ]
+                },
+                {
+                  "prompt": "The author adds the reservation that the group was small. (Use zastrzegać.)",
+                  "answers": [
+                    "Autor zastrzega, że grupa była mała.",
+                    "Autor zastrzega, że grupa była niewielka.",
+                    "Autor zastrzega, że ta grupa była mała.",
+                    "Autor zastrzega, że ta grupa była niewielka.",
+                    "Autorka zastrzega, że grupa była mała.",
+                    "Autorka zastrzega, że grupa była niewielka.",
+                    "Autorka zastrzega, że ta grupa była mała.",
+                    "Autorka zastrzega, że ta grupa była niewielka."
+                  ],
+                  "items": [
+                    "pl.verb.zastrzegac"
+                  ]
+                },
+                {
+                  "prompt": "It is not ruled out that there were two authors. (Use wykluczone.)",
+                  "answers": [
+                    "Nie jest wykluczone, że było dwóch autorów.",
+                    "Nie jest wykluczone, że autorów było dwóch.",
+                    "Nie jest wykluczone, że były dwie autorki.",
+                    "Nie jest wykluczone, że było dwoje autorów.",
+                    "Nie jest wykluczone, że byli dwaj autorzy.",
+                    "Niewykluczone, że było dwóch autorów.",
+                    "Niewykluczone, że autorów było dwóch.",
+                    "Niewykluczone, że były dwie autorki.",
+                    "Niewykluczone, że było dwoje autorów.",
+                    "Niewykluczone, że byli dwaj autorzy."
+                  ],
+                  "items": [
+                    "pl.rule.two-negatives-and-one-hedge"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Krytycy nie bez racji nazywają ten tekst mętnym.",
+                  "answers": [
+                    "The critics call this text muddled, not without reason.",
+                    "The critics call this text muddled not without reason.",
+                    "The critics call this text muddled, with some justice.",
+                    "The critics call this text muddled with good reason.",
+                    "The critics call this text muddled, and not without reason.",
+                    "The critics call this text murky, not without reason.",
+                    "The critics call this text murky not without reason.",
+                    "The critics call this text murky, with some justice.",
+                    "The critics call this text murky with good reason.",
+                    "The critics call this text murky, and not without reason.",
+                    "The critics call this text unclear, not without reason.",
+                    "The critics call this text unclear not without reason.",
+                    "The critics call this text unclear, with some justice.",
+                    "The critics call this text unclear with good reason.",
+                    "The critics call this text unclear, and not without reason.",
+                    "The critics call this text obscure, not without reason.",
+                    "The critics call this text obscure not without reason.",
+                    "The critics call this text obscure, with some justice.",
+                    "The critics call this text obscure with good reason.",
+                    "The critics call this text obscure, and not without reason.",
+                    "The critics call the text muddled, not without reason.",
+                    "The critics call the text muddled not without reason.",
+                    "The critics call the text muddled, with some justice.",
+                    "The critics call the text muddled with good reason.",
+                    "The critics call the text muddled, and not without reason.",
+                    "The critics call the text murky, not without reason.",
+                    "The critics call the text murky not without reason.",
+                    "The critics call the text murky, with some justice.",
+                    "The critics call the text murky with good reason.",
+                    "The critics call the text murky, and not without reason.",
+                    "The critics call the text unclear, not without reason.",
+                    "The critics call the text unclear not without reason.",
+                    "The critics call the text unclear, with some justice.",
+                    "The critics call the text unclear with good reason.",
+                    "The critics call the text unclear, and not without reason.",
+                    "The critics call the text obscure, not without reason.",
+                    "The critics call the text obscure not without reason.",
+                    "The critics call the text obscure, with some justice.",
+                    "The critics call the text obscure with good reason.",
+                    "The critics call the text obscure, and not without reason.",
+                    "Critics call this text muddled, not without reason.",
+                    "Critics call this text muddled not without reason.",
+                    "Critics call this text muddled, with some justice.",
+                    "Critics call this text muddled with good reason.",
+                    "Critics call this text muddled, and not without reason.",
+                    "Critics call this text murky, not without reason.",
+                    "Critics call this text murky not without reason.",
+                    "Critics call this text murky, with some justice.",
+                    "Critics call this text murky with good reason.",
+                    "Critics call this text murky, and not without reason.",
+                    "Critics call this text unclear, not without reason.",
+                    "Critics call this text unclear not without reason.",
+                    "Critics call this text unclear, with some justice.",
+                    "Critics call this text unclear with good reason.",
+                    "Critics call this text unclear, and not without reason.",
+                    "Critics call this text obscure, not without reason.",
+                    "Critics call this text obscure not without reason.",
+                    "Critics call this text obscure, with some justice.",
+                    "Critics call this text obscure with good reason.",
+                    "Critics call this text obscure, and not without reason.",
+                    "Critics call the text muddled, not without reason.",
+                    "Critics call the text muddled not without reason.",
+                    "Critics call the text muddled, with some justice.",
+                    "Critics call the text muddled with good reason.",
+                    "Critics call the text muddled, and not without reason.",
+                    "Critics call the text murky, not without reason.",
+                    "Critics call the text murky not without reason.",
+                    "Critics call the text murky, with some justice.",
+                    "Critics call the text murky with good reason.",
+                    "Critics call the text murky, and not without reason.",
+                    "Critics call the text unclear, not without reason.",
+                    "Critics call the text unclear not without reason.",
+                    "Critics call the text unclear, with some justice.",
+                    "Critics call the text unclear with good reason.",
+                    "Critics call the text unclear, and not without reason.",
+                    "Critics call the text obscure, not without reason.",
+                    "Critics call the text obscure not without reason.",
+                    "Critics call the text obscure, with some justice.",
+                    "Critics call the text obscure with good reason.",
+                    "Critics call the text obscure, and not without reason.",
+                    "Not without reason, critics call this text muddled.",
+                    "Not without reason, critics call this text murky.",
+                    "Not without reason, critics call this text unclear.",
+                    "Not without reason, critics call this text obscure.",
+                    "Not without reason, the critics call this text muddled.",
+                    "Not without reason, the critics call this text murky.",
+                    "Not without reason, the critics call this text unclear.",
+                    "Not without reason, the critics call this text obscure.",
+                    "Critics rightly call this text muddled.",
+                    "Critics rightly call this text murky.",
+                    "Critics rightly call this text unclear.",
+                    "Critics rightly call this text obscure.",
+                    "The critics rightly call this text muddled.",
+                    "The critics rightly call this text murky.",
+                    "The critics rightly call this text unclear.",
+                    "The critics rightly call this text obscure.",
+                    "Not without reason do critics call this text muddled.",
+                    "Not without reason do critics call this text murky.",
+                    "Not without reason do critics call this text unclear.",
+                    "Not without reason do critics call this text obscure."
+                  ],
+                  "items": [
+                    "pl.rule.two-negatives-and-one-hedge",
+                    "pl.word.metny"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "W pewnym sensie każdy przekład jest nową książką.",
+                  "answers": [
+                    "In a sense every translation is a new book.",
+                    "In a sense each translation is a new book.",
+                    "In a sense, every translation is a new book.",
+                    "In a sense, each translation is a new book.",
+                    "In a way every translation is a new book.",
+                    "In a way each translation is a new book.",
+                    "In a way, every translation is a new book.",
+                    "In a way, each translation is a new book.",
+                    "In a certain sense every translation is a new book.",
+                    "In a certain sense each translation is a new book.",
+                    "In a certain sense, every translation is a new book.",
+                    "In a certain sense, each translation is a new book.",
+                    "Every translation is, in a sense, a new book.",
+                    "Every translation is in a sense a new book.",
+                    "Each translation is, in a sense, a new book.",
+                    "Each translation is in a sense a new book.",
+                    "Every translation is, in a way, a new book.",
+                    "Every translation is in a way a new book."
+                  ],
+                  "items": [
+                    "pl.chunk.w-pewnym-sensie"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "W badaniu wzięło udział niespełna trzydzieści osób.",
+                  "answers": [
+                    "Just under thirty people took part in the study.",
+                    "Just under thirty people participated in the study.",
+                    "Just under thirty people took part in the research.",
+                    "Not quite thirty people took part in the study.",
+                    "Not quite thirty people participated in the study.",
+                    "Not quite thirty people took part in the research.",
+                    "A little under thirty people took part in the study.",
+                    "A little under thirty people participated in the study.",
+                    "A little under thirty people took part in the research.",
+                    "Fewer than thirty people took part in the study.",
+                    "Fewer than thirty people participated in the study.",
+                    "Fewer than thirty people took part in the research.",
+                    "Slightly fewer than thirty people took part in the study.",
+                    "Slightly fewer than thirty people participated in the study.",
+                    "Slightly fewer than thirty people took part in the research.",
+                    "Almost thirty people took part in the study.",
+                    "Almost thirty people participated in the study.",
+                    "Almost thirty people took part in the research.",
+                    "Nearly thirty people took part in the study.",
+                    "Nearly thirty people participated in the study.",
+                    "Nearly thirty people took part in the research.",
+                    "Just under 30 people took part in the study.",
+                    "Just under 30 people participated in the study.",
+                    "Just under 30 people took part in the research.",
+                    "Not quite 30 people took part in the study.",
+                    "Not quite 30 people participated in the study.",
+                    "Not quite 30 people took part in the research.",
+                    "Fewer than 30 people took part in the study.",
+                    "Fewer than 30 people participated in the study.",
+                    "Fewer than 30 people took part in the research.",
+                    "Almost 30 people took part in the study.",
+                    "Almost 30 people participated in the study.",
+                    "Almost 30 people took part in the research.",
+                    "Nearly 30 people took part in the study.",
+                    "Nearly 30 people participated in the study.",
+                    "Nearly 30 people took part in the research."
+                  ],
+                  "items": [
+                    "pl.rule.rounded-numbers-and-limits"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Etymologia tego słowa jest sporna, a data jego pierwszego zapisu niepewna.",
+                  "answers": [
+                    "The etymology of this word is disputed, and the date of its first record is uncertain.",
+                    "The etymology of this word is disputed, and the date of its first record uncertain.",
+                    "The etymology of this word is disputed, and the date of its first written record is uncertain.",
+                    "The etymology of this word is disputed, and the date of its first written record uncertain.",
+                    "The etymology of this word is in dispute, and the date of its first record is uncertain.",
+                    "The etymology of this word is in dispute, and the date of its first record uncertain.",
+                    "The etymology of this word is in dispute, and the date of its first written record is uncertain.",
+                    "The etymology of this word is in dispute, and the date of its first written record uncertain.",
+                    "The etymology of this word is controversial, and the date of its first record is uncertain.",
+                    "The etymology of this word is controversial, and the date of its first record uncertain.",
+                    "The etymology of this word is controversial, and the date of its first written record is uncertain.",
+                    "The etymology of this word is controversial, and the date of its first written record uncertain.",
+                    "The etymology of the word is disputed, and the date of its first record is uncertain.",
+                    "The etymology of the word is disputed, and the date of its first record uncertain.",
+                    "The etymology of the word is disputed, and the date of its first written record is uncertain.",
+                    "The etymology of the word is disputed, and the date of its first written record uncertain.",
+                    "The etymology of the word is in dispute, and the date of its first record is uncertain.",
+                    "The etymology of the word is in dispute, and the date of its first record uncertain.",
+                    "The etymology of the word is in dispute, and the date of its first written record is uncertain.",
+                    "The etymology of the word is in dispute, and the date of its first written record uncertain.",
+                    "The etymology of the word is controversial, and the date of its first record is uncertain.",
+                    "The etymology of the word is controversial, and the date of its first record uncertain.",
+                    "The etymology of the word is controversial, and the date of its first written record is uncertain.",
+                    "The etymology of the word is controversial, and the date of its first written record uncertain.",
+                    "The etymology of this word is disputed, and the date when it was first recorded is uncertain.",
+                    "The etymology of this word is disputed, and the date it was first recorded is uncertain.",
+                    "The etymology of this word is disputed, and the date of its first appearance in writing is uncertain."
+                  ],
+                  "items": [
+                    "pl.noun.etymologia",
+                    "pl.word.sporny",
+                    "pl.word.niepewny"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Napisz akapit o wynikach małego badania, około stu dwudziestu słów. Oto dane. Czterdziestu ośmiu studentów jednej uczelni wzięło udział w badaniu o telefonie i śnie. Przez dziesięć dni połowa z nich na noc zostawiała telefon w kuchni. Ci studenci spali przeciętnie dwadzieścia sześć minut dłużej niż pozostali. Nikt ich nie pytał o kawę i o pracę. Napisz, co wyniki pokazują, co tylko sugerują i czego nie dowodzą. Podaj przynajmniej jedną przybliżoną liczbę z „około”, „rzędu”, „niespełna” albo „ponad”. W jednym zdaniu postaw tylko jedno zastrzeżenie. Na końcu napisz, co należałoby zbadać. Używaj form, które do ciebie pasują, albo form, które nikogo nie wskazują.",
+                "english": "Write a paragraph on the results of a small study, about one hundred and twenty words. Here are the data. Forty-eight students at one university took part in a study of the telephone and sleep. For ten days half of them left the telephone in the kitchen for the night. These students slept on average twenty-six minutes longer than the others. No one asked them about coffee or about work. Write what the results show, what they only suggest, and what they do not prove. Give at least one approximate number with *około*, *rzędu*, *niespełna*, or *ponad*. Put only one reservation in a sentence. At the end write what ought to be studied. Use the forms that fit you, or forms that point to no one."
+              },
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.scale-of-certainty",
+                    "pl.rule.verbs-of-cautious-claim",
+                    "pl.rule.conditional-of-modesty",
+                    "pl.rule.rounded-numbers-and-limits",
+                    "pl.rule.two-negatives-and-one-hedge"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
