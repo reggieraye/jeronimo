@@ -37,6 +37,8 @@ Reggie judges search and the Artwork page, and gives his list of small faults in
 
 **The matcher** of typed answers now ignores a colon and a dash as well, because a dictation cannot make them heard (`src/shared/answers.ts`).
 
+**Links in the text of a rule** now open their pages (`Prose` in `src/renderer/src/text.tsx`). Before, ten rules in four lessons showed the link as raw text. The change passes the type check and the tests, and nobody has looked at it in the running app.
+
 **Known weaknesses of search:** a short English word such as "by" brings a long list, because it stands in most captions. A form of a word is traced to its dictionary form only when the whole form is typed.
 
 **Polish has no draft labels, and is not yet approved.** On December 25 Reggie had the labels taken off all of Polish for the time being. He has clicked through almost all of it and listened to it, and a native speaker will review it soon. Until he approves the units, treat them as drafts in every other way: no line in `docs/decisions.md` says they are approved. If the review finds faults, the mark `"draft": true` goes back on a lesson in `packs/pl/pack.json` only if he asks.

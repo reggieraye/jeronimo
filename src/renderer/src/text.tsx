@@ -45,22 +45,42 @@ export function Target({ children, plain = false }: { children: string; plain?: 
   });
 }
 
+// A link as course text writes it. The address may hold a pair of parentheses, as many addresses of Wikisource do.
+const LINK = /(\[[^\]]+\]\(https:\/\/(?:[^()\s]|\([^()\s]*\))+\))/;
+const ONE_LINK = /^\[([^\]]+)\]\((https:\/\/(?:[^()\s]|\([^()\s]*\))+)\)$/;
+
 /**
  * Explanation in English. A form of the language being learned is cited as
  * *form* and set with weight; a word that is mentioned and not used is written
- * _word_ and set in italics, the one place italics are needed.
+ * _word_ and set in italics, the one place italics are needed. A name written as
+ * [name](https://…) opens that page in the learner's browser, in the ink of the language.
  */
 export function Prose({ children }: { children: string }): ReactNode {
-  return children.split(/(\*[^*]+\*|_[^_]+_)/).map((piece, index) => {
-    if (piece.length > 2 && piece.startsWith('*') && piece.endsWith('*')) {
+  return children.split(LINK).map((part, at) => {
+    const link = ONE_LINK.exec(part);
+    if (link) {
+      const open = (event: MouseEvent) => {
+        event.preventDefault();
+        void bridge().openExternal(link[2]!);
+      };
       return (
-        <span className="strong" key={index}>
-          {piece.slice(1, -1)}
-        </span>
+        <a className="prose-link" href={link[2]} key={at} onClick={open}>
+          {link[1]}
+        </a>
       );
     }
-    if (piece.length > 2 && piece.startsWith('_') && piece.endsWith('_')) return <em key={index}>{piece.slice(1, -1)}</em>;
-    return <span key={index}>{piece}</span>;
+    return part.split(/(\*[^*]+\*|_[^_]+_)/).map((piece, index) => {
+      const key = `${at}-${index}`;
+      if (piece.length > 2 && piece.startsWith('*') && piece.endsWith('*')) {
+        return (
+          <span className="strong" key={key}>
+            {piece.slice(1, -1)}
+          </span>
+        );
+      }
+      if (piece.length > 2 && piece.startsWith('_') && piece.endsWith('_')) return <em key={key}>{piece.slice(1, -1)}</em>;
+      return <span key={key}>{piece}</span>;
+    });
   });
 }
 
@@ -69,8 +89,8 @@ export function Prose({ children }: { children: string }): ReactNode {
  * learner's browser. The address may hold a pair of parentheses, as many addresses of Wikisource do. It carries no underline, so that the line stays a quiet note.
  */
 export function Credit({ children }: { children: string }): ReactNode {
-  return children.split(/(\[[^\]]+\]\(https:\/\/(?:[^()\s]|\([^()\s]*\))+\))/).map((piece, index) => {
-    const link = /^\[([^\]]+)\]\((https:\/\/(?:[^()\s]|\([^()\s]*\))+)\)$/.exec(piece);
+  return children.split(LINK).map((piece, index) => {
+    const link = ONE_LINK.exec(piece);
     if (!link) return <span key={index}>{piece}</span>;
     const open = (event: MouseEvent) => {
       event.preventDefault();

@@ -1836,3 +1836,14 @@ img.in-line {
   align-self: flex-start;
   padding: 0;
 }
+
+/* A name in the text of a lesson that leads to its page. It takes the ink of the language and no underline. */
+.prose-link {
+  color: var(--ink);
+  text-decoration: none;
+}
+.prose-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
