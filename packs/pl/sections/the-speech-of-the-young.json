@@ -77,7 +77,7 @@
                 {
                   "headword": "jedynka, jedynki",
                   "gloss": {
-                    "target": "cyfra 1; w polskiej szkole: najgorsza ocena, bo najlepsza to szóstka",
+                    "target": "cyfra 1; w polskiej szkole: najgorsza ocena, a najlepsza to szóstka",
                     "english": "a one: the figure 1, and in a Polish school the lowest mark. The best mark is szóstka, a six. The genitive plural is jedynek"
                   },
                   "english": {
@@ -656,7 +656,7 @@
                   "english": "The grammar of the young is ordinary. Only the words are new, and they are made in four ways. A person who knows these ways will often understand a word that he or she has never heard before."
                 },
                 {
-                  "target": "Po pierwsze, długie słowo się ucina. Z *szacunek* zostaje *szacun*, tak jak ze *spokojnie* zostało *spoko*. Po drugie, stare słowo dostaje nowe znaczenie. *Dzban* to naczynie, a w slangu głupi człowiek. *Sztos* to uderzenie w bilardzie, a w slangu coś świetnego.",
+                  "target": "Po pierwsze, długie słowo się ucina. Ze słowa *szacunek* zostaje *szacun*, tak jak ze słowa *spokojnie* zostało *spoko*. Po drugie, stare słowo dostaje nowe znaczenie. *Dzban* to naczynie, a w slangu głupi człowiek. *Sztos* to uderzenie w bilardzie, a w slangu coś świetnego.",
                   "english": "First, a long word is cut. Of *szacunek* there remains *szacun*, as *spoko* remained of *spokojnie*. Second, an old word takes a new sense. *Dzban* is a jug, and in slang a fool. *Sztos* is a stroke at billiards, and in slang something excellent."
                 },
                 {
@@ -941,8 +941,8 @@
                   "english": "*Totalnie* stands before an adjective or beside a verb: *totalnie pusty*, _totally empty_, *totalnie zapomniałem*, *totalnie zapomniałam*, _I totally forgot_. *Mocno* usually means _with force_, but the young also say it in place of *bardzo*: *mocno dziwny film*, _a very strange film_."
                 },
                 {
-                  "target": "*W opór* stoi po słowie, które wzmacnia: *zmęczony w opór*. Rzeczownik przed *w opór* jest w dopełniaczu, bo mowa o dużej liczbie: *ludzi w opór*, *roboty w opór*. Dorosły powie *bardzo*, *zupełnie* albo *bardzo dużo*.",
-                  "english": "*W opór* stands after the word that it strengthens: *zmęczony w opór*, _dead tired_. A noun before *w opór* is in the genitive, because a great number is meant: *ludzi w opór*, _tons of people_, *roboty w opór*, _tons of work_. An adult will say *bardzo*, *zupełnie*, or *bardzo dużo*."
+                  "target": "*W opór* stoi zwykle po słowie, które wzmacnia: *zmęczony w opór*. Rzeczownik przed *w opór* jest w dopełniaczu, bo mowa o dużej liczbie albo ilości: *ludzi w opór*, *roboty w opór*. Dorosły powie *bardzo*, *zupełnie* albo *bardzo dużo*.",
+                  "english": "*W opór* usually stands after the word that it strengthens: *zmęczony w opór*, _dead tired_. A noun before *w opór* is in the genitive, because a great number or amount is meant: *ludzi w opór*, _tons of people_, *roboty w opór*, _tons of work_. An adult will say *bardzo*, *zupełnie*, or *bardzo dużo*."
                 }
               ],
               "table": {
@@ -1162,8 +1162,8 @@
               },
               "body": [
                 {
-                  "target": "Szkoła ma swoje słowa, które żyją dużo dłużej niż słowa z konkursu. *Belfrów*, *wagary* i *ściąganie* zobaczysz zaraz u Żeromskiego, w książce z 1897 roku. W tej samej książce Gumowicz pyta kolegę, jaką dostał ocenę, a kolega szepcze: „Pałę!”. Wszystkie te słowa mówi się nadal. *Kujona* i *lizusa* słowniki znają od początku XX wieku.",
-                  "english": "School has words of its own that live much longer than the words of the contest. You will soon see *belfrzy*, _teachers_, *wagary*, _truancy_, and *ściąganie*, _cribbing_, in Żeromski, in a book of 1897. In the same book Gumowicz asks a classmate what mark he has received, and the classmate whispers: *Pałę!* All these words are still said. The dictionaries have known *kujon* and *lizus* since the beginning of the twentieth century."
+                  "target": "Szkoła ma swoje słowa, które żyją dużo dłużej niż słowa z konkursu. *Belfrów*, *wagary* i *ściąganie* zobaczysz zaraz u Żeromskiego, w książce z 1897 roku. W tej samej książce Gumowicz pyta kolegę, jaką ocenę postawił mu nauczyciel, a kolega szepcze: „Pałę!”. Wszystkie te słowa mówi się nadal. *Kujona* i *lizusa* słowniki znają od początku XX wieku.",
+                  "english": "School has words of its own that live much longer than the words of the contest. You will soon see *belfrzy*, _teachers_, *wagary*, _truancy_, and *ściąganie*, _cribbing_, in Żeromski, in a book of 1897. In the same book Gumowicz asks a classmate what mark the teacher has given him, and the classmate whispers: *Pałę!* All these words are still said. The dictionaries have known *kujon* and *lizus* since the beginning of the twentieth century."
                 },
                 {
                   "target": "Dorosły, który uczy się polskiego, powinien rozumieć wszystko, ale nie powinien wszystkiego mówić. Słowa, które znają ludzie w każdym wieku, mów śmiało: *fajny*, *spoko*, *klasówka*, *wagary*. Nowe słowa zostaw tym, którzy je wymyślili. *Essa* w ustach dorosłego brzmi sztucznie.",
@@ -1463,7 +1463,10 @@
                 {
                   "prompt": "Ten koncert to był sztos. (świetny)",
                   "answers": [
-                    "Ten koncert był świetny."
+                    "Ten koncert był świetny.",
+                    "To był świetny koncert.",
+                    "Ten koncert to był świetny koncert.",
+                    "Ten koncert to był świetny."
                   ]
                 },
                 {
@@ -1879,11 +1882,11 @@
                   ]
                 },
                 {
-                  "prompt": "Kto nosi nauczycielowi teczkę, tego klasa nazywa „___”. (lizus, ziomek)",
+                  "prompt": "Kto nosi nauczycielowi teczkę, na tego klasa mówi „___”. (lizus, ziomek)",
                   "answers": [
                     "lizus",
                     "Lizus",
-                    "Kto nosi nauczycielowi teczkę, tego klasa nazywa „lizus”."
+                    "Kto nosi nauczycielowi teczkę, na tego klasa mówi „lizus”."
                   ],
                   "items": [
                     "pl.noun.lizus"
@@ -2182,8 +2185,8 @@
               "type": "exercise",
               "long": true,
               "instruction": {
-                "target": "Napisz dwa krótkie teksty. Pierwszy to słowniczek dla kogoś, kto uczy się polskiego. Wybierz dziesięć słów młodych z tej lekcji. Przy każdym podaj neutralne słowo, krótki przykład i dwa albo trzy słowa o tym, kto tak mówi, na przykład: „starzy: rodzice; Starzy śpią; młodzi, nie przy rodzicach”. Drugi tekst to wiadomość. Uczennica napisała do koleżanki: „Elo, sorki, nie było mnie, bo totalnie zaspałam. Oblałam kartkówkę, masakra. Starzy mają spinę o tę pałę. Czaję już te wzory. Mogę to poprawić? Nara!” Napisz to samo tak, żeby mogła to przeczytać jej nauczycielka. Zacznij od „Dzień dobry”, a skończ imieniem uczennicy. Oba teksty razem mają około stu pięćdziesięciu słów.",
-                "english": "Write two short texts. The first is a small glossary for someone who is learning Polish. Choose ten words of the young from this lesson. For each give the neutral word, a short example, and two or three words on who says it, for example: *starzy: rodzice; Starzy śpią; młodzi, nie przy rodzicach*. The second text is a message. A pupil, a girl, wrote to a friend: „Elo, sorki, nie było mnie, bo totalnie zaspałam. Oblałam kartkówkę, masakra. Starzy mają spinę o tę pałę. Czaję już te wzory. Mogę to poprawić? Nara!” Write the same so that her teacher, a woman, could read it. Begin with *Dzień dobry*, and end with the pupil’s first name. The two texts together have about 150 words."
+                "target": "Napisz dwa krótkie teksty. Pierwszy to słowniczek dla kogoś, kto uczy się polskiego. Wybierz dziesięć słów młodych z tej lekcji. Przy każdym podaj neutralne słowo, krótki przykład i dwa albo trzy słowa o tym, kto tak mówi, na przykład: „starzy: rodzice; Starzy śpią; młodzi, nie przy rodzicach”. Drugi tekst to wiadomość. Uczennica Ola napisała do koleżanki: „Elo, sorki, nie było mnie, bo totalnie zaspałam. Oblałam kartkówkę, masakra. Starzy mają spinę o tę pałę. Czaję już te wzory. Mogę to poprawić? Nara!” Napisz to samo tak, żeby mogła to przeczytać jej nauczycielka. Zacznij od „Dzień dobry”, a skończ imieniem uczennicy. Oba teksty razem mają około stu pięćdziesięciu słów.",
+                "english": "Write two short texts. The first is a small glossary for someone who is learning Polish. Choose ten words of the young from this lesson. For each give the neutral word, a short example, and two or three words on who says it, for example: *starzy: rodzice; Starzy śpią; młodzi, nie przy rodzicach*. The second text is a message. A pupil, a girl named Ola, wrote to a friend: „Elo, sorki, nie było mnie, bo totalnie zaspałam. Oblałam kartkówkę, masakra. Starzy mają spinę o tę pałę. Czaję już te wzory. Mogę to poprawić? Nara!” Write the same so that her teacher, a woman, could read it. Begin with *Dzień dobry*, and end with the pupil’s first name. The two texts together have about 150 words."
               },
               "prompts": [
                 {
