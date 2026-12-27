@@ -1,0 +1,665 @@
+{
+  "id": "unit-c1-12-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: zjazd rodziny Sroków",
+        "english": "Test: the reunion of the Sroka family"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o zjeździe jednej rodziny. W noc świętojańską Srokowie spotykają się na wsi u babci Heleny. Rodzina i wieś są wymyślone, ale każdy cytat, przy którym stoi autor albo tytuł, jest prawdziwy i znasz go z lekcji. Babcia przez czterdzieści lat uczyła polskiego. Jej koza nazywa się Baśka i właśnie zginęła. Kapela śpiewa nad stawem pieśń Kochanowskiego, babcia czyta wnukom tren, a o świcie wszyscy śpiewają „Pieśń poranną” Karpińskiego. Po każdym cytacie stoi to samo w dzisiejszej polszczyźnie, ale z luką. Uzupełnij lukę dzisiejszą formą. Możesz napisać tylko to, czego brakuje, albo całe zdanie z luką.",
+                "english": "This test tells of the reunion of one family. On Midsummer Eve the Srokas meet in the country at the house of Grandmother Helena. The family and the village are invented, but every quotation that has an author or a title beside it is real, and you know it from the lessons. Grandmother taught Polish for forty years. Her goat is called Baśka and has just gone missing. The band sings a song of Kochanowski by the pond, Grandmother reads a lament to her grandchildren, and at dawn everyone sings the „Pieśń poranna” of Karpiński. After each quotation stands the same in the Polish of today, but with a gap. Fill in the gap with the form of today. You can write only what is missing or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Pieśń świętojańska”: „Kto twe wczasy, kto pożytki / Może wspomnieć zaraz wszytki?” — Kto może wymienić naraz ___ twoje wygody i pożytki?",
+                  "answers": [
+                    "wszystkie",
+                    "Wszystkie",
+                    "Kto może wymienić naraz wszystkie twoje wygody i pożytki?"
+                  ],
+                  "items": [
+                    "pl.rule.old-endings-and-shapes",
+                    "pl.rule.words-that-have-moved"
+                  ]
+                },
+                {
+                  "prompt": "„Pieśń świętojańska”: „Tam trefne plęsy z ukłony” — Tam wesołe tańce z ___.",
+                  "answers": [
+                    "ukłonami",
+                    "Ukłonami",
+                    "z ukłonami",
+                    "Tam wesołe tańce z ukłonami."
+                  ],
+                  "items": [
+                    "pl.rule.old-endings-and-shapes"
+                  ]
+                },
+                {
+                  "prompt": "„Pieśń świętojańska”: „Jednak zawżdy co przyniesie” — Jednak ___ coś przyniesie.",
+                  "answers": [
+                    "zawsze",
+                    "Zawsze",
+                    "Jednak zawsze coś przyniesie."
+                  ],
+                  "items": [
+                    "pl.rule.small-old-words"
+                  ]
+                },
+                {
+                  "prompt": "Tren X: „W którą stronę, w którąś się krainę udała?” — W którą stronę, w którą krainę się ___?",
+                  "answers": [
+                    "udałaś",
+                    "Udałaś",
+                    "się udałaś",
+                    "W którą stronę, w którą krainę się udałaś?"
+                  ],
+                  "items": [
+                    "pl.rule.movable-endings-in-old-verse",
+                    "pl.noun.tren"
+                  ]
+                },
+                {
+                  "prompt": "Tren X: „Gdzieśkolwiek jest, jeśliś jest, lituj mej żałości” — Gdziekolwiek ___, jeśli w ogóle jesteś, miej litość nad moim smutkiem.",
+                  "answers": [
+                    "jesteś",
+                    "Jesteś",
+                    "Gdziekolwiek jesteś",
+                    "Gdziekolwiek jesteś, jeśli w ogóle jesteś, miej litość nad moim smutkiem."
+                  ],
+                  "items": [
+                    "pl.rule.movable-endings-in-old-verse",
+                    "pl.noun.zalosc"
+                  ]
+                },
+                {
+                  "prompt": "„Pieśń poranna”: „Obsypany Twemi dary” — Obsypany Twoimi ___.",
+                  "answers": [
+                    "darami",
+                    "Darami",
+                    "Twoimi darami",
+                    "Obsypany Twoimi darami."
+                  ],
+                  "items": [
+                    "pl.rule.opposites-without-a-conjunction",
+                    "pl.rule.old-endings-and-shapes"
+                  ]
+                },
+                {
+                  "prompt": "„Pieśń poranna”: „Coś go stworzył i ocalił” — Ty, który go ___ i ocaliłeś.",
+                  "answers": [
+                    "stworzyłeś",
+                    "Stworzyłeś",
+                    "Ty, który go stworzyłeś i ocaliłeś."
+                  ],
+                  "items": [
+                    "pl.rule.opposites-without-a-conjunction",
+                    "pl.rule.grammar-of-prayers"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Kuzyn Paweł zamówił kubki dla gości, ale program do sprawdzania pisowni „poprawił” napisy. W nawiasie stoi to, co wydrukowano. Babcia nie chce takich kubków. Tylko w tym zadaniu napisz dawną formę, tę, którą wszyscy powtarzają bez zmiany. Możesz napisać tylko to, czego brakuje, albo cały napis.",
+                "english": "Cousin Paweł ordered mugs for the guests, but the spelling program “corrected” the words on them. What was printed stands in the parentheses. Grandmother does not want such mugs. In this exercise alone, write the old form, the one that everyone repeats without a change. You can write only what is missing or all the words on the mug."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mądrej głowie dość ___. (dwa słowa)",
+                  "answers": [
+                    "dwie słowie",
+                    "Dwie słowie",
+                    "Mądrej głowie dość dwie słowie."
+                  ],
+                  "items": [
+                    "pl.rule.dual-number",
+                    "pl.chunk.liczba-podwojna"
+                  ]
+                },
+                {
+                  "prompt": "Z poniedziałkiem jestem za ___. (pana brata)",
+                  "answers": [
+                    "pan brat",
+                    "Pan brat",
+                    "za pan brat",
+                    "Z poniedziałkiem jestem za pan brat."
+                  ],
+                  "items": [
+                    "pl.chunk.za-pan-brat",
+                    "pl.rule.old-accusative"
+                  ]
+                },
+                {
+                  "prompt": "Kubek w ___, spokój w głowie. (ręce)",
+                  "answers": [
+                    "ręku",
+                    "Ręku",
+                    "w ręku",
+                    "Kubek w ręku",
+                    "Kubek w ręku, spokój w głowie."
+                  ],
+                  "items": [
+                    "pl.chunk.w-reku",
+                    "pl.rule.dual-number"
+                  ]
+                },
+                {
+                  "prompt": "Przyjdzie koza do ___. (wozu)",
+                  "answers": [
+                    "woza",
+                    "Woza",
+                    "do woza",
+                    "Przyjdzie koza do woza."
+                  ],
+                  "items": [
+                    "pl.chunk.przyjdzie-koza-do-woza",
+                    "pl.rule.old-accusative"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Wujek Walenty przyjechał w żupanie i z karabelą. Przy stole opowiada gawędę i cytuje Paska, a babcia odpowiada mu Krasickim. Uzupełnij lukę. Jeśli w nawiasie stoi jedno słowo, napisz je w odpowiedniej formie, a czasownik w czasie teraźniejszym. Jeśli są dwa słowa, wybierz to, które pasuje, i też napisz je w odpowiedniej formie. Po cytacie z Paska albo z Krasickiego stoi to samo dzisiejszą polszczyzną: tam wybierz słowo, które dziś znaczy to, co dawne słowo w cytacie. Możesz napisać tylko brakujące słowo albo całe zdanie z luką.",
+                "english": "Uncle Walenty has come in a żupan and with a karabela. At the table he tells a tale and quotes Pasek, and Grandmother answers him with Krasicki. Fill in the gap. If one word stands in the parentheses, write it in the right form, and put a verb in the present tense. If there are two words, choose the one that fits, and write it in the right form too. After a quotation from Pasek or from Krasicki stands the same in the Polish of today: there choose the word that means today what the old word in the quotation meant. You can write only the missing word or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Wujek wita kuzynkę Emily z Chicago: „Czołem, ___ pani!” (jegomość, waszmość)",
+                  "answers": [
+                    "waszmość",
+                    "Waszmość",
+                    "Czołem, waszmość pani!",
+                    "Wujek wita kuzynkę Emily z Chicago: „Czołem, waszmość pani!”"
+                  ],
+                  "items": [
+                    "pl.word.waszmosc",
+                    "pl.rule.waszmosc-and-jegomosc"
+                  ]
+                },
+                {
+                  "prompt": "Dzieci pytają: „Kim jest ten ___ w żupanie?” (waść, jegomość)",
+                  "answers": [
+                    "jegomość",
+                    "Jegomość",
+                    "Kim jest ten jegomość w żupanie?",
+                    "Dzieci pytają: „Kim jest ten jegomość w żupanie?”"
+                  ],
+                  "items": [
+                    "pl.noun.jegomosc",
+                    "pl.rule.waszmosc-and-jegomosc"
+                  ]
+                },
+                {
+                  "prompt": "Wujek opowiada: „Stoję wczoraj na grobli, a tu Baśka ___ mi kapelusz!” (zjadać)",
+                  "answers": [
+                    "zjada",
+                    "Zjada",
+                    "Stoję wczoraj na grobli, a tu Baśka zjada mi kapelusz!",
+                    "Wujek opowiada: „Stoję wczoraj na grobli, a tu Baśka zjada mi kapelusz!”"
+                  ],
+                  "items": [
+                    "pl.rule.present-tense-of-a-tale",
+                    "pl.noun.grobla"
+                  ]
+                },
+                {
+                  "prompt": "Pasek: „Już prawie wchodzą do sklepu” — Już prawie wchodzą do ___. (kościół, piwnica)",
+                  "answers": [
+                    "piwnicy",
+                    "Piwnicy",
+                    "do piwnicy",
+                    "Już prawie wchodzą do piwnicy."
+                  ],
+                  "items": [
+                    "pl.rule.old-forms-in-pasek"
+                  ]
+                },
+                {
+                  "prompt": "Pasek o białej chorągwi: „co jest signum proszenia o miłosierdzie” — Biała chorągiew jest ___ prośby o miłosierdzie. (ofiara, znak)",
+                  "answers": [
+                    "znakiem",
+                    "Znakiem",
+                    "Biała chorągiew jest znakiem prośby o miłosierdzie."
+                  ],
+                  "items": [
+                    "pl.rule.latin-inside-a-sentence",
+                    "pl.noun.choragiew"
+                  ]
+                },
+                {
+                  "prompt": "Krasicki: „W mieście, którego nazwiska nie powiem” — W mieście, którego ___ nie powiem. (nazwa, rodzina)",
+                  "answers": [
+                    "nazwy",
+                    "Nazwy",
+                    "W mieście, którego nazwy nie powiem."
+                  ],
+                  "items": [
+                    "pl.rule.words-whose-meaning-moved"
+                  ]
+                },
+                {
+                  "prompt": "Krasicki: „W tej zawołanej ziemiańskiej stolicy” — W tej ___ ziemiańskiej stolicy. (sławny, wezwany)",
+                  "answers": [
+                    "sławnej",
+                    "Sławnej",
+                    "W tej sławnej ziemiańskiej stolicy."
+                  ],
+                  "items": [
+                    "pl.rule.words-whose-meaning-moved",
+                    "pl.rule.high-style-low-subject"
+                  ]
+                },
+                {
+                  "prompt": "Babcia ocenia wujka jednym zdaniem: „Dużo mówi, a mało ___”. (słuchać)",
+                  "answers": [
+                    "słucha",
+                    "Słucha",
+                    "Dużo mówi, a mało słucha.",
+                    "Babcia ocenia wujka jednym zdaniem: „Dużo mówi, a mało słucha”."
+                  ],
+                  "items": [
+                    "pl.rule.sentence-in-two-halves"
+                  ]
+                },
+                {
+                  "prompt": "Wujek nie obraża się i odpowiada wersem Krasickiego: „Prawdziwa cnota ___ się nie boi”. (krytyka, w liczbie mnogiej)",
+                  "answers": [
+                    "krytyk",
+                    "Krytyk",
+                    "Prawdziwa cnota krytyk się nie boi.",
+                    "Wujek nie obraża się i odpowiada wersem Krasickiego: „Prawdziwa cnota krytyk się nie boi”."
+                  ],
+                  "items": [
+                    "pl.chunk.prawdziwa-cnota-krytyk-sie-nie-boi"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ciotka Barbara zawodowo szuka przodków. Rano, kiedy inni jeszcze śpią, uczy Emily czytać stare dokumenty. Mają przed sobą trzy dokumenty, które znasz z lekcji: akt konfederacji warszawskiej z 1573 roku, akt urodzenia Norwida i akt ślubu z Kurowic. Po każdym cytacie stoi zdanie w dzisiejszej polszczyźnie, ale z luką. Uzupełnij lukę dzisiejszą formą. Jeśli w nawiasie stoi słowo, napisz je w odpowiedniej formie. Liczby napisz słowami. Możesz napisać tylko to, czego brakuje, albo całe zdanie z luką.",
+                "english": "Aunt Barbara traces ancestors for a living. In the morning, while the others are still asleep, she teaches Emily to read old documents. They have before them three documents that you know from the lessons: the act of the Warsaw Confederation of 1573, the record of Norwid’s birth, and the record of the wedding from Kurowice. After each quotation stands a sentence in the Polish of today, but with a gap. Fill in the gap with the form of today. If a word stands in the parentheses, write it in the right form. Write the numbers as words. You can write only what is missing or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Konfederacja warszawska: „krwie nie przelewać” — Nie przelewać ___.",
+                  "answers": [
+                    "krwi",
+                    "Krwi",
+                    "Nie przelewać krwi."
+                  ],
+                  "items": [
+                    "pl.rule.old-endings-and-shapes",
+                    "pl.noun.konfederacja"
+                  ]
+                },
+                {
+                  "prompt": "Akt urodzenia: „Jan Norwid, mający lat trzydzieści siedm” — Jan Norwid miał ___ lat.",
+                  "answers": [
+                    "trzydzieści siedem",
+                    "Trzydzieści siedem",
+                    "Jan Norwid miał trzydzieści siedem lat."
+                  ],
+                  "items": [
+                    "pl.rule.old-spelling",
+                    "pl.rule.dates-and-ages-in-records"
+                  ]
+                },
+                {
+                  "prompt": "Akt ślubu: „dnia dziewiętnastego stycznia tysiąc osiemset sześdziesiątego ósmego roku” — Było to w styczniu, w tysiąc osiemset ___ roku.",
+                  "answers": [
+                    "sześćdziesiątym ósmym",
+                    "Sześćdziesiątym ósmym",
+                    "w tysiąc osiemset sześćdziesiątym ósmym roku",
+                    "Było to w styczniu, w tysiąc osiemset sześćdziesiątym ósmym roku."
+                  ],
+                  "items": [
+                    "pl.rule.dates-and-ages-in-records",
+                    "pl.rule.old-spelling"
+                  ]
+                },
+                {
+                  "prompt": "Akt ślubu o Agacie Padyk: „córką niegdy Kacpra i żyjącej Magdaleny” — W dniu ślubu matka Agaty żyła, a ojciec już nie ___. (żyć)",
+                  "answers": [
+                    "żył",
+                    "Żył",
+                    "nie żył",
+                    "już nie żył",
+                    "W dniu ślubu matka Agaty żyła, a ojciec już nie żył."
+                  ],
+                  "items": [
+                    "pl.rule.fixed-sentences-of-old-documents",
+                    "pl.rule.who-is-who-in-a-record"
+                  ]
+                },
+                {
+                  "prompt": "Akt ślubu: „świadkom pisać nieumiejącym przeczytany” — Akt przeczytano świadkom, którzy nie ___ pisać. (umieć)",
+                  "answers": [
+                    "umieli",
+                    "Umieli",
+                    "nie umieli",
+                    "Akt przeczytano świadkom, którzy nie umieli pisać."
+                  ],
+                  "items": [
+                    "pl.rule.dates-and-ages-in-records",
+                    "pl.word.niepismienny"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The band played by the bonfire, and the girls floated wreaths on the pond.",
+                  "answers": [
+                    "Kapela grała przy ognisku, a dziewczyny puszczały wianki na staw.",
+                    "Kapela grała przy ognisku, a dziewczyny puszczały wianki na stawie.",
+                    "Kapela grała przy ognisku, a dziewczyny puszczały na staw wianki.",
+                    "Kapela grała przy ognisku, a dziewczęta puszczały wianki na staw.",
+                    "Kapela grała przy ognisku, a dziewczęta puszczały wianki na stawie.",
+                    "Kapela grała przy ognisku i dziewczyny puszczały wianki na staw.",
+                    "Przy ognisku grała kapela, a dziewczyny puszczały wianki na staw.",
+                    "Przy ognisku grała kapela, a dziewczyny puszczały wianki na stawie.",
+                    "Kapela grała przy sobótce, a dziewczyny puszczały wianki na staw.",
+                    "Zespół grał przy ognisku, a dziewczyny puszczały wianki na staw."
+                  ],
+                  "items": [
+                    "pl.noun.kapela",
+                    "pl.noun.ognisko",
+                    "pl.noun.wianek",
+                    "pl.noun.staw"
+                  ]
+                },
+                {
+                  "prompt": "My cousin married a hussar and announced it to all and sundry. (The cousin is a woman.)",
+                  "answers": [
+                    "Moja kuzynka wyszła za mąż za husarza i ogłosiła to wszem wobec.",
+                    "Moja kuzynka wyszła za mąż za husarza i wszem wobec to ogłosiła.",
+                    "Moja kuzynka wyszła za husarza i ogłosiła to wszem wobec.",
+                    "Kuzynka wyszła za mąż za husarza i ogłosiła to wszem wobec.",
+                    "Kuzynka wyszła za husarza i ogłosiła to wszem wobec.",
+                    "Moja kuzynka wzięła ślub z husarzem i ogłosiła to wszem wobec.",
+                    "Moja kuzynka poślubiła husarza i ogłosiła to wszem wobec."
+                  ],
+                  "items": [
+                    "pl.chunk.wszem-wobec",
+                    "pl.rule.old-accusative",
+                    "pl.noun.husarz"
+                  ]
+                },
+                {
+                  "prompt": "Uncle was boasting that he had a saber from the king.",
+                  "answers": [
+                    "Wujek przechwalał się, że ma szablę od króla.",
+                    "Wujek się przechwalał, że ma szablę od króla.",
+                    "Wujek przechwalał się, że ma od króla szablę.",
+                    "Wuj przechwalał się, że ma szablę od króla.",
+                    "Wujek przechwalał się, że dostał szablę od króla.",
+                    "Wujek chwalił się, że ma szablę od króla.",
+                    "Wujek się chwalił, że ma szablę od króla.",
+                    "Wuj chwalił się, że ma szablę od króla."
+                  ],
+                  "items": [
+                    "pl.verb.przechwalac-sie",
+                    "pl.noun.szabla"
+                  ]
+                },
+                {
+                  "prompt": "Grandmother mocks gluttony, but the guests praise her pierogi.",
+                  "answers": [
+                    "Babcia wyśmiewa obżarstwo, ale goście chwalą jej pierogi.",
+                    "Babcia wyśmiewa obżarstwo, lecz goście chwalą jej pierogi.",
+                    "Babcia wyśmiewa obżarstwo, a goście chwalą jej pierogi.",
+                    "Babcia wyśmiewa się z obżarstwa, ale goście chwalą jej pierogi.",
+                    "Babcia wyśmiewa się z obżarstwa, lecz goście chwalą jej pierogi.",
+                    "Babcia śmieje się z obżarstwa, ale goście chwalą jej pierogi.",
+                    "Babcia kpi z obżarstwa, ale goście chwalą jej pierogi.",
+                    "Babcia drwi z obżarstwa, ale goście chwalą jej pierogi."
+                  ],
+                  "items": [
+                    "pl.noun.obzarstwo",
+                    "pl.rule.sentence-in-two-halves"
+                  ]
+                },
+                {
+                  "prompt": "The record is illegible, but the date agrees to the letter.",
+                  "answers": [
+                    "Akt jest nieczytelny, ale data zgadza się co do joty.",
+                    "Akt jest nieczytelny, lecz data zgadza się co do joty.",
+                    "Akt jest nieczytelny, ale data co do joty się zgadza.",
+                    "Akt jest nieczytelny, ale data się zgadza co do joty.",
+                    "Ten akt jest nieczytelny, ale data zgadza się co do joty.",
+                    "Ten akt jest nieczytelny, lecz data zgadza się co do joty.",
+                    "Zapis jest nieczytelny, ale data zgadza się co do joty."
+                  ],
+                  "items": [
+                    "pl.word.nieczytelny",
+                    "pl.chunk.co-do-joty"
+                  ]
+                },
+                {
+                  "prompt": "Grandmother lost her peace of mind when the goat disappeared.",
+                  "answers": [
+                    "Babcia straciła spokój ducha, kiedy koza zniknęła.",
+                    "Babcia straciła spokój ducha, gdy koza zniknęła.",
+                    "Babcia straciła spokój ducha, kiedy zniknęła koza.",
+                    "Babcia straciła spokój ducha, gdy zniknęła koza.",
+                    "Babcia straciła spokój ducha, kiedy koza zginęła.",
+                    "Babcia straciła spokój ducha, gdy koza zginęła.",
+                    "Babcia straciła spokój ducha, kiedy zginęła koza.",
+                    "Kiedy koza zniknęła, babcia straciła spokój ducha.",
+                    "Gdy koza zniknęła, babcia straciła spokój ducha."
+                  ],
+                  "items": [
+                    "pl.chunk.spokoj-ducha",
+                    "pl.noun.koza"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "W księdze metrykalnej stoi jak byk, że nasz pradziad był wyrobnikiem, a nie szlachcicem.",
+                  "answers": [
+                    "It says as plain as day in the parish register that our great-grandfather was a day laborer and not a nobleman.",
+                    "It says as plain as day in the parish register that our great-grandfather was a day laborer, not a nobleman.",
+                    "It says in the parish register as plain as day that our great-grandfather was a day laborer and not a nobleman.",
+                    "It says in the parish register, as plain as day, that our great-grandfather was a day laborer, not a nobleman.",
+                    "The parish register says as plain as day that our great-grandfather was a day laborer and not a nobleman.",
+                    "The parish register says as plain as day that our great-grandfather was a day laborer, not a nobleman.",
+                    "In the parish register it says as plain as day that our great-grandfather was a day laborer and not a nobleman.",
+                    "In the parish register it says as plain as day that our great-grandfather was a day laborer, not a nobleman."
+                  ],
+                  "items": [
+                    "pl.chunk.ksiega-metrykalna",
+                    "pl.chunk.stoi-jak-byk",
+                    "pl.noun.pradziad",
+                    "pl.noun.wyrobnik"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Struchlałam, kiedy zawadiaka z karabelą zaczął głaskać naszą kozę.",
+                  "answers": [
+                    "I went numb with fear when the swashbuckler with the saber began to pet our goat.",
+                    "I went numb with fear when the swashbuckler with the saber started to pet our goat.",
+                    "I went numb with fear when the swashbuckler with the saber started petting our goat.",
+                    "I went numb with fear when the swashbuckler with the saber began to stroke our goat.",
+                    "I went numb with fear when a swashbuckler with a saber began to pet our goat.",
+                    "I went numb with fear when a swashbuckler with a saber started petting our goat.",
+                    "I went numb with fear when a swashbuckler with a saber began to stroke our goat.",
+                    "I froze with fear when the swashbuckler with the saber began to pet our goat.",
+                    "I froze with fear when a swashbuckler with a saber began to pet our goat.",
+                    "I was terrified when the swashbuckler with the saber began to pet our goat."
+                  ],
+                  "items": [
+                    "pl.verb.truchlec",
+                    "pl.noun.zawadiaka",
+                    "pl.noun.karabela",
+                    "pl.verb.glaskac"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Na frasunek babcia ma fraszkę, a na próżniactwo bajkę.",
+                  "answers": [
+                    "For worry Grandmother has an epigram, and for idleness a fable.",
+                    "For worry Grandmother has an epigram, and for idleness she has a fable.",
+                    "For worries Grandmother has an epigram, and for idleness a fable.",
+                    "For worry Grandma has an epigram, and for idleness a fable.",
+                    "For worry my grandmother has an epigram, and for idleness a fable.",
+                    "Grandmother has an epigram for worry and a fable for idleness.",
+                    "Grandmother has an epigram for worries and a fable for idleness.",
+                    "Grandma has an epigram for worry and a fable for idleness.",
+                    "My grandmother has an epigram for worry and a fable for idleness."
+                  ],
+                  "items": [
+                    "pl.noun.frasunek",
+                    "pl.noun.fraszka",
+                    "pl.noun.prozniactwo"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Miłe złego początki: wieczorem wianki i kapela, a o świcie nikt nie może znaleźć butów.",
+                  "answers": [
+                    "Evil begins sweetly: in the evening wreaths and a band, and at dawn no one can find his shoes.",
+                    "Evil begins sweetly: in the evening wreaths and a band, and at dawn no one can find their shoes.",
+                    "Evil begins sweetly: in the evening wreaths and a band, and at dawn nobody can find their shoes.",
+                    "Evil begins sweetly: wreaths and a band in the evening, and at dawn no one can find his shoes.",
+                    "Evil begins sweetly: wreaths and a band in the evening, and at dawn no one can find their shoes.",
+                    "Evil begins sweetly: wreaths and a band in the evening, and nobody can find their shoes at dawn.",
+                    "Evil begins sweetly: in the evening there are wreaths and a band, and at dawn no one can find his shoes.",
+                    "Evil begins sweetly: in the evening there are wreaths and a band, and at dawn no one can find their shoes."
+                  ],
+                  "items": [
+                    "pl.chunk.mile-zlego-poczatki",
+                    "pl.noun.wianek",
+                    "pl.noun.kapela"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Rzeczona koza wróciła, ale po dziś dzień nikt nie wie, gdzie była.",
+                  "answers": [
+                    "The said goat came back, but to this day no one knows where she was.",
+                    "The said goat came back, but to this day no one knows where she had been.",
+                    "The said goat came back, but to this day no one knows where it was.",
+                    "The said goat came back, but to this day no one knows where it had been.",
+                    "The said goat came back, but to this day nobody knows where she was.",
+                    "The said goat returned, but to this day no one knows where she was.",
+                    "The said goat returned, but to this day no one knows where she had been.",
+                    "The said goat returned, but to this day no one knows where it had been.",
+                    "The aforesaid goat came back, but to this day no one knows where she was.",
+                    "The aforesaid goat returned, but to this day no one knows where she had been."
+                  ],
+                  "items": [
+                    "pl.word.rzeczony",
+                    "pl.chunk.po-dzis-dzien"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Goście wspominają zjazd i każdy mówi jedno zdanie. Jeden z nich cytuje słowa Mikołaja Doświadczyńskiego z powieści Krasickiego. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "The guests remember the reunion, and each of them says one sentence. One of them quotes the words of Mikołaj Doświadczyński from Krasicki’s novel. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Nad stawem paliło się ognisko, a kapela grała do rana.",
+                "Wujek w żupanie opowiadał gawędę, w której szczupak był coraz dłuższy.",
+                "Pojętność miałem wielką, ale wstręt od nauk jeszcze większy.",
+                "O trzeciej w nocy ktoś zatrąbił i wszyscy pobiegli na groblę.",
+                "Ciotka znalazła akt chrztu pradziada z tysiąc osiemset czterdziestego ósmego roku.",
+                "O świcie koza sama przyszła do wozu i spokojnie zjadła ostatni wianek."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Na stole u babci leży zeszyt dla gości. Napisz w nim trzy teksty dzisiejszą polszczyzną i używaj form, które do ciebie pasują. Pierwszy: Emily nie zrozumiała jednej strofy z „Pieśni świętojańskiej” Kochanowskiego: „W rzece ma gęste więcierze, / Czasem wędą ryby bierze; / A rozliczni ptacy wkoło / Ozywają się wesoło.” Opowiedz jej to prozą, w dwóch albo trzech zdaniach. W strofie mowa o gospodarzu, „więcierze” to sieci na ryby, „wędą” znaczy „wędką”, a „rozliczni” znaczy „różni”. Drugi: ciotka czytała z Emily ten kawałek aktu z Kurowic: „zawarte zostało Religijne Małżeństwo pomiędzy Janem Brdoń – kawalerem lat dwadzieścia sześć mającym, urodzonym w wsi i tamże na służbie zostającym”. Napisz w dwóch zdaniach, co mówi ten akt o panu młodym. Potem wyjaśnij w dwóch zdaniach, dlaczego „w ręku” i „za pan brat” nie są błędami. Trzeci to gawęda i ma od dziesięciu do dwunastu zdań. Opowiedz, gdzie była koza Baśka i jak wróciła. Możesz wszystko wymyślić. Zacznij w czasie przeszłym, a w najciekawszym miejscu przejdź do czasu teraźniejszego. Raz zwróć się do słuchaczy i raz się przechwalaj. Jedno zdanie zbuduj z dwóch połówek, które mówią rzeczy przeciwne. Na końcu napisz morał: dwa wersy, które się rymują.",
+                "english": "On the table at Grandmother’s house lies a notebook for guests. Write three texts in it in the Polish of today, and use the forms that fit you. The first: Emily did not understand one stanza of Kochanowski’s „Pieśń świętojańska”: „W rzece ma gęste więcierze, / Czasem wędą ryby bierze; / A rozliczni ptacy wkoło / Ozywają się wesoło.” Tell it to her in prose, in two or three sentences. The stanza speaks of the farmer, *więcierze* are nets for fish, *wędą* means _with a fishing rod_, and *rozliczni* means _various_. The second: Aunt Barbara read with Emily this piece of the record from Kurowice: „zawarte zostało Religijne Małżeństwo pomiędzy Janem Brdoń – kawalerem lat dwadzieścia sześć mającym, urodzonym w wsi i tamże na służbie zostającym”. Write in two sentences what this record says of the bridegroom. Then explain in two sentences why *w ręku* and *za pan brat* are not errors. The third is a tale told aloud, and it has ten to twelve sentences. Tell where the goat Baśka was and how she came back. You can make everything up. Begin in the past tense, and at the most interesting point go over to the present tense. Turn to your hearers once, and boast once. Build one sentence of two halves that say opposite things. At the end write a moral: two lines that rhyme."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.old-endings-and-shapes",
+                    "pl.rule.words-that-have-moved",
+                    "pl.rule.dates-and-ages-in-records",
+                    "pl.rule.fixed-sentences-of-old-documents",
+                    "pl.rule.dual-number",
+                    "pl.rule.old-accusative",
+                    "pl.noun.gaweda",
+                    "pl.rule.tale-told-aloud",
+                    "pl.rule.present-tense-of-a-tale",
+                    "pl.rule.sentence-in-two-halves",
+                    "pl.rule.couplet-that-closes"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

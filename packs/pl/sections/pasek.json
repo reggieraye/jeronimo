@@ -59,7 +59,7 @@
                     "english": ""
                   },
                   "example": "Po kolacji zaczęła się gawęda o dawnych sąsiadach.",
-                  "exampleGloss": "After supper began a long tale about the neighbors of the old days."
+                  "exampleGloss": "After supper a tale began about the neighbors of the old days."
                 },
                 {
                   "headword": "gawędziarz, gawędziarze",
@@ -454,7 +454,7 @@
                 {
                   "headword": "wydra, wydry",
                   "gloss": {
-                    "target": "zwierzę, które świetnie pływa i żyje z ryb",
+                    "target": "zwierzę, które świetnie pływa i żywi się rybami",
                     "english": "an otter: an animal that swims superbly and lives on fish"
                   },
                   "english": {
@@ -996,8 +996,8 @@
                   "english": "In old Poland the word *pan* was above all a title: a *pan* was one who had land and power. A nobleman said to a nobleman *wasza miłość*, _your grace_, word for word _your love_. It was said fast, so the words grew shorter, first *waszmość* and then *waść*. *Waszmość pan* became *waćpan*. The edition of Pasek has the abbreviation *Wść*, and the verb is in the second person: *Każesz Wść więcej nosić?*, _Do you wish her to carry more, sir?_"
                 },
                 {
-                  "target": "*Waszmość* mówi się do kogoś, bo jest w tym słowie „wasz”. O kimś mówi się *jegomość*, czyli „jego miłość”, a o kobiecie *jejmość*, „jej miłość”: *król jegomość*, *królowa jejmość*. Tak tłumaczy to [Poradnia Językowa PWN](https://sjp.pwn.pl/poradnia/haslo/wasc;11419.html). Wołacz to *mości*: *mości panie*, *mości dobrodzieju*.",
-                  "english": "*Waszmość* is said to someone, since the word holds *wasz*, _your_. Of someone one says *jegomość*, that is *jego miłość*, _his grace_, and of a woman *jejmość*, *jej miłość*, _her grace_: *król jegomość*, _His Majesty the king_, and *królowa jejmość*, _Her Majesty the queen_. The [language advice service of PWN](https://sjp.pwn.pl/poradnia/haslo/wasc;11419.html) explains it so. The vocative is *mości*: *mości panie*, *mości dobrodzieju*."
+                  "target": "*Waszmość* mówi się do kogoś, bo jest w tym słowie „wasz”. O kimś mówi się *jegomość*, czyli „jego miłość”, a o kobiecie *jejmość*, „jej miłość”: *król jegomość*, *królowa jejmość*. Tak tłumaczy to [Poradnia Językowa PWN](https://sjp.pwn.pl/poradnia/haslo/wasc;11419.html). W zwrotach do kogoś stoi krótkie *mości*: *mości panie*, *mości dobrodzieju*.",
+                  "english": "*Waszmość* is said to someone, since the word holds *wasz*, _your_. Of someone one says *jegomość*, that is *jego miłość*, _his grace_, and of a woman *jejmość*, *jej miłość*, _her grace_: *król jegomość*, _His Majesty the king_, and *królowa jejmość*, _Her Majesty the queen_. The [language advice service of PWN](https://sjp.pwn.pl/poradnia/haslo/wasc;11419.html) explains it so. In addressing someone the short word *mości* is used: *mości panie*, *mości dobrodzieju*."
                 },
                 {
                   "target": "Na początku dziewiętnastego wieku te formy znikają z języka ludzi wykształconych. Ich miejsce zajmują *pan* i *pani*, a czasownik przechodzi do trzeciej osoby. Widać to w [komediach Fredry](https://ojs.tnkul.pl/index.php/rh/article/view/3921): *widzisz pan* zmienia się w *widzi pan*, a *zrób pan* w *niech pan zrobi*. Stąd wzięła się trzecia osoba, której używasz od pierwszych lekcji.",
@@ -1437,45 +1437,53 @@
                   "answers": [
                     "waszmość",
                     "Waszmość",
-                    "Szlachcic wita sąsiada: „Czołem, waszmość!”"
+                    "Szlachcic wita sąsiada: „Czołem, waszmość!”",
+                    "Czołem, waszmość!"
                   ]
                 },
                 {
-                  "prompt": "Sługa mówi o swoim panu: „Mój ___ śpi do południa.” (waszmość, jegomość)",
+                  "prompt": "Sługa mówi o swoim panu: „Mój ___ śpi do południa”. (waszmość, jegomość)",
                   "answers": [
                     "jegomość",
                     "Jegomość",
-                    "Sługa mówi o swoim panu: „Mój jegomość śpi do południa.”"
+                    "Sługa mówi o swoim panu: „Mój jegomość śpi do południa”.",
+                    "Mój jegomość śpi do południa."
                   ]
                 },
                 {
-                  "prompt": "Sługa mówi o żonie pana: „___ pojechała do miasta.” (Jegomość, Jejmość)",
+                  "prompt": "Sługa mówi o żonie pana: „___ pojechała do miasta”. (Jegomość, Jejmość)",
                   "answers": [
                     "Jejmość",
-                    "Sługa mówi o żonie pana: „Jejmość pojechała do miasta.”"
+                    "Sługa mówi o żonie pana: „Jejmość pojechała do miasta”.",
+                    "jejmość",
+                    "Jejmość pojechała do miasta."
                   ]
                 },
                 {
                   "prompt": "Gospodarz zaprasza gościa do stołu: „___ dobrodzieju, proszę bliżej!” (Waść, Mości)",
                   "answers": [
                     "Mości",
-                    "Gospodarz zaprasza gościa do stołu: „Mości dobrodzieju, proszę bliżej!”"
+                    "Gospodarz zaprasza gościa do stołu: „Mości dobrodzieju, proszę bliżej!”",
+                    "mości",
+                    "Mości dobrodzieju, proszę bliżej!"
                   ]
                 },
                 {
-                  "prompt": "Dziś w autobusie: „Jakiś ___ zostawił tu parasol.” (waść, jegomość)",
+                  "prompt": "Dziś w autobusie: „Jakiś ___ zostawił tu parasol”. (waść, jegomość)",
                   "answers": [
                     "jegomość",
                     "Jegomość",
-                    "Dziś w autobusie: „Jakiś jegomość zostawił tu parasol.”"
+                    "Dziś w autobusie: „Jakiś jegomość zostawił tu parasol”.",
+                    "Jakiś jegomość zostawił tu parasol."
                   ]
                 },
                 {
-                  "prompt": "Dziś w banku: „Niech ___ tu podpisze.” (pan, waćpan)",
+                  "prompt": "Dziś w banku: „Niech ___ tu podpisze”. (pan, waćpan)",
                   "answers": [
                     "pan",
                     "Pan",
-                    "Dziś w banku: „Niech pan tu podpisze.”"
+                    "Dziś w banku: „Niech pan tu podpisze”.",
+                    "Niech pan tu podpisze."
                   ]
                 },
                 {
@@ -1483,7 +1491,8 @@
                   "answers": [
                     "pani",
                     "Pani",
-                    "Dziś w teatrze: „Widzi pani tę lożę po lewej?”"
+                    "Dziś w teatrze: „Widzi pani tę lożę po lewej?”",
+                    "Widzi pani tę lożę po lewej?"
                   ]
                 }
               ]
@@ -1732,7 +1741,7 @@
               "text": [
                 "Czołem, waszmość państwo! Mam na imię Karol i zostałem husarzem siedem lat temu. Co roku w sierpniu pod zamkiem w Gniewie odtwarzamy bitwę dwóch Wazów z 1626 roku. Zacznę od skrzydeł, bo o nie zawsze pytacie najpierw. To są gęsie pióra na kawałku drewna. Skrzydło mocuję do siodła, a nie do pleców. Zrobiłem je sam i kosztowało mnie całą zimę.",
                 "Kopia ma pięć metrów i wygląda na ciężką. Weźcie ją do ręki. W środku jest pusta, dlatego jest taka lekka. Długa chorągiewka na jej końcu straszyła obce konie. Szabla kosztowała mnie miesięczną pensję, ale w domu do dziś o tym nie wiedzą. A kiedy doliczę konia, zbroję i żupan, wychodzi z tego całkiem dobry samochód.",
-                "Nasza chorągiew ćwiczy raz w miesiącu. Dawnych słów szukamy w książkach, także u Paska. Od niego mamy „Dajcie ognia!” i okrzyk „Jezus, Maria!”, z którym ruszamy do szturmu. U Paska inni żołnierze wołali „Hu, hu, hu!”, ale u nas nikt nie wie, kim jest ten pan Hu. A teraz proszę odejść od konia, bo on nie odróżnia gości od Szwedów."
+                "Nasza chorągiew ćwiczy raz w miesiącu. Dawnych słów szukamy w książkach, także u Paska. Od niego mamy komendę, żeby dać ognia, i okrzyk „Jezus, Maria!”, z którym ruszamy do szturmu. U Paska inni żołnierze wołali „Hu, hu, hu!”, ale u nas nikt nie wie, kim jest ten pan Hu. A teraz proszę odejść od konia, bo on nie odróżnia gości od Szwedów."
               ],
               "dictation": [
                 "Skrzydło mocuję do siodła, a nie do pleców.",
@@ -1867,7 +1876,8 @@
                   "answers": [
                     "waszmość",
                     "Waszmość",
-                    "Sługa pyta damę: „Czy waszmość pani pozwoli?”"
+                    "Sługa pyta damę: „Czy waszmość pani pozwoli?”",
+                    "Czy waszmość pani pozwoli?"
                   ],
                   "items": [
                     "pl.word.waszmosc",
@@ -1875,11 +1885,12 @@
                   ]
                 },
                 {
-                  "prompt": "Dziś na ulicy: „Tam stoi jakiś ___ z papugą.” (jegomość, waść)",
+                  "prompt": "Dziś na ulicy: „Tam stoi jakiś ___ z papugą”. (jegomość, waść)",
                   "answers": [
                     "jegomość",
                     "Jegomość",
-                    "Dziś na ulicy: „Tam stoi jakiś jegomość z papugą.”"
+                    "Dziś na ulicy: „Tam stoi jakiś jegomość z papugą”.",
+                    "Tam stoi jakiś jegomość z papugą."
                   ],
                   "items": [
                     "pl.noun.jegomosc",
@@ -2263,7 +2274,7 @@
               "type": "exercise",
               "long": true,
               "instruction": {
-                "target": "Opowiedz przygodę z własnego życia jako gawędę, w około stu pięćdziesięciu słowach. Może to być podróż, zwierzę, ryba albo kłótnia z sąsiadem. Pisz dzisiejszą polszczyzną, bez dawnych form. Zacznij w czasie przeszłym, a w najciekawszym miejscu przejdź do czasu teraźniejszego. Powtórz czyjeś słowa w cudzysłowie. Raz się przechwalaj i raz zwróć się do słuchacza, na przykład „Słuchajcie, moi drodzy”. Użyj przynajmniej czterech słów z tej lekcji. Używaj form, które do ciebie pasują.",
+                "target": "Opowiedz przygodę z własnego życia jako gawędę, w około stu pięćdziesięciu słowach. Może to być podróż, zwierzę, ryba albo kłótnia z sąsiadem. Pisz dzisiejszą polszczyzną, bez dawnych form. Zacznij w czasie przeszłym, a w najciekawszym miejscu przejdź do czasu teraźniejszego. Powtórz czyjeś słowa w cudzysłowie. Raz się czymś pochwal i raz zwróć się do słuchacza, na przykład „Słuchajcie, moi drodzy”. Użyj przynajmniej czterech słów z tej lekcji. Używaj form, które do ciebie pasują.",
                 "english": "Tell an adventure from your own life as a gawęda, in about 150 words. It may be a journey, an animal, a fish, or a quarrel with a neighbor. Write in the Polish of today, without old forms. Begin in the past tense, and at the best moment pass into the present. Repeat someone’s words in quotation marks. Boast once, and turn once to your hearer, for example with *Słuchajcie, moi drodzy*, _Listen, my dears_. Use at least four words from this lesson. Use the forms that fit you."
               },
               "prompts": [
