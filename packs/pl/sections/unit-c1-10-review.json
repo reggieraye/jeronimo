@@ -1,0 +1,645 @@
+{
+  "id": "unit-c1-10-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: pudełko ze strychu",
+        "english": "Test: the box from the attic"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o jednym pudełku. Ola z Chicago znalazła je na strychu. Leżą w nim papiery czterech pokoleń jednej rodziny. Rodzina jest wymyślona, ale jej słowa znasz z lekcji. Na wierzchu leżą kartki ze stołu w kuchni. Cztery pierwsze napisała prababcia Marianna w Chicago, a dwie ostatnie kuzynka Monika w Londynie. Obok każdego zdania stoi to samo tak, jak powie je ktoś w Polsce, ale z luką. Uzupełnij lukę. Wybierz słowo z listy: „ciężarówka”, „działka”, „naczynia”, „nadgodziny”, „przerwa”, „rzeźnik”, „sprzątać”, „wypłata”. Każdego słowa możesz użyć tylko raz, a dwa zostaną. Napisz je w odpowiedniej formie. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "This test tells of one box. Ola from Chicago found it in the attic. In it lie the papers of four generations of one family. The family is invented, but you know its words from the lessons. On top lie notes from the kitchen table. Great-grandmother Marianna wrote the first four in Chicago, and Cousin Monika wrote the last two in London. Beside each sentence stands the same as someone in Poland will say it, but with a gap. Fill in the gap. Choose a word from the list: *ciężarówka*, *działka*, *naczynia*, *nadgodziny*, *przerwa*, *rzeźnik*, *sprzątać*, and *wypłata*. You can use each word only once, and two will be left over. Write it in the right form. You can write only what is missing or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Bos dał pejdę dopiero w piątek”. — Szef dał ___ dopiero w piątek.",
+                  "answers": [
+                    "wypłatę",
+                    "Wypłatę",
+                    "Szef dał wypłatę dopiero w piątek."
+                  ],
+                  "items": [
+                    "pl.noun.wyplata",
+                    "pl.rule.english-words-in-american-polish"
+                  ]
+                },
+                {
+                  "prompt": "„Nie parkuj, bo zaraz przyjedzie trok”. — Nie parkuj, bo zaraz przyjedzie ___.",
+                  "answers": [
+                    "ciężarówka",
+                    "Ciężarówka",
+                    "Nie parkuj, bo zaraz przyjedzie ciężarówka."
+                  ],
+                  "items": [
+                    "pl.rule.english-words-in-american-polish"
+                  ]
+                },
+                {
+                  "prompt": "„W sobotę trzeba klinować ofis”. — W sobotę trzeba ___ biuro.",
+                  "answers": [
+                    "sprzątać",
+                    "Sprzątać",
+                    "W sobotę trzeba sprzątać biuro."
+                  ],
+                  "items": [
+                    "pl.rule.english-words-in-american-polish"
+                  ]
+                },
+                {
+                  "prompt": "„Umyj statki, zanim wrócę”. — Umyj ___, zanim wrócę.",
+                  "answers": [
+                    "naczynia",
+                    "Naczynia",
+                    "Umyj naczynia, zanim wrócę."
+                  ],
+                  "items": [
+                    "pl.rule.ty-wy-and-pan-among-emigrants"
+                  ]
+                },
+                {
+                  "prompt": "„Kolnij do mnie na brejku”. — Zadzwoń do mnie w czasie ___.",
+                  "answers": [
+                    "przerwy",
+                    "Przerwy",
+                    "w czasie przerwy",
+                    "W czasie przerwy",
+                    "Zadzwoń do mnie w czasie przerwy."
+                  ],
+                  "items": [
+                    "pl.rule.ponglish-in-britain"
+                  ]
+                },
+                {
+                  "prompt": "„Mam dziś owertajmy, a zupa jest w lodówce”. — Mam dziś ___, a zupa jest w lodówce.",
+                  "answers": [
+                    "nadgodziny",
+                    "Nadgodziny",
+                    "Mam dziś nadgodziny, a zupa jest w lodówce."
+                  ],
+                  "items": [
+                    "pl.rule.ponglish-in-britain"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Pod kartkami leży zeszyt Oli ze szkoły sobotniej. Są w nim zdania, które mówiono w domu i u znajomych za granicą. W domu każdy je rozumiał. Za niektórymi stoi angielskie zdanie, a w innych brakuje formy, którą za granicą słychać rzadko. Obok każdego zdania stoi to samo tak, jak mówi się w Polsce, ale z luką. Uzupełnij lukę. Napisz słowo z nawiasu w odpowiedniej formie. Jeśli w nawiasie są dwa czasowniki, wybierz ten, który pasuje. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "Under the notes lies Ola’s notebook from Saturday school. In it are sentences that people said at home and at friends’ houses abroad. At home everyone understood them. Behind some stands an English sentence, and others lack a form that one rarely hears abroad. Beside each sentence stands the same as people say it in Poland, but with a gap. Fill in the gap. Write the word in parentheses in the right form. If there are two verbs in the parentheses, choose the one that fits. You can write only what is missing or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„W weekend wzięłam autobus do Oksfordu”. — W weekend ___ autobusem do Oksfordu. (pojechać)",
+                  "answers": [
+                    "pojechałam",
+                    "Pojechałam",
+                    "W weekend pojechałam autobusem do Oksfordu."
+                  ],
+                  "items": [
+                    "pl.rule.calques-of-english-phrases"
+                  ]
+                },
+                {
+                  "prompt": "„Ten plan nie robi sensu”. — Ten plan nie ___ sensu. (mieć)",
+                  "answers": [
+                    "ma",
+                    "Ma",
+                    "nie ma",
+                    "Ten plan nie ma sensu."
+                  ],
+                  "items": [
+                    "pl.chunk.miec-sens",
+                    "pl.rule.calques-of-english-phrases"
+                  ]
+                },
+                {
+                  "prompt": "„Mam pięć kuzynów”. — Mam ___ kuzynów. (pięć)",
+                  "answers": [
+                    "pięciu",
+                    "Pięciu",
+                    "Mam pięciu kuzynów."
+                  ],
+                  "items": [
+                    "pl.rule.second-generation-polish"
+                  ]
+                },
+                {
+                  "prompt": "„Moje bracia były w domu”. — Moi bracia ___ w domu. (być)",
+                  "answers": [
+                    "byli",
+                    "Byli",
+                    "Moi bracia byli w domu."
+                  ],
+                  "items": [
+                    "pl.rule.second-generation-polish"
+                  ]
+                },
+                {
+                  "prompt": "„Wczoraj pisałam list i wysyłałam go”. — Wczoraj ___ list i wysłałam go. (pisać, napisać)",
+                  "answers": [
+                    "napisałam",
+                    "Napisałam",
+                    "Wczoraj napisałam list i wysłałam go."
+                  ],
+                  "items": [
+                    "pl.rule.second-generation-polish"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "W środku pudełka leży list w szarej kopercie. Marianna miała osiemnaście lat, kiedy w 1912 roku popłynęła sama do Ameryki. To jeden z jej pierwszych listów do rodziny we wsi pod Tarnowem. Uzupełnij lukę. Napisz słowa z nawiasu w odpowiedniej formie. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "In the middle of the box lies a letter in a gray envelope. Marianna was eighteen when she sailed alone to America in 1912. This is one of her first letters to her family in a village near Tarnów. Fill in the gap. Write the words in parentheses in the right form. You can write only what is missing or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "W pierwszych słowach ___ listu donoszę wam, że jestem zdrowa. (mój)",
+                  "answers": [
+                    "mego",
+                    "Mego",
+                    "mojego",
+                    "Mojego",
+                    "W pierwszych słowach mego listu donoszę wam, że jestem zdrowa.",
+                    "W pierwszych słowach mojego listu donoszę wam, że jestem zdrowa."
+                  ],
+                  "items": [
+                    "pl.chunk.w-pierwszych-slowach-mego-listu",
+                    "pl.rule.order-of-the-peasant-letter"
+                  ]
+                },
+                {
+                  "prompt": "Mam pracę, ale bardzo mi tęskno za ___. (nasz sad)",
+                  "answers": [
+                    "naszym sadem",
+                    "Naszym sadem",
+                    "za naszym sadem",
+                    "Mam pracę, ale bardzo mi tęskno za naszym sadem."
+                  ],
+                  "items": [
+                    "pl.word.teskno",
+                    "pl.rule.cases-of-longing"
+                  ]
+                },
+                {
+                  "prompt": "Od dwóch miesięcy wyczekuję ___. (wasza odpowiedź)",
+                  "answers": [
+                    "waszej odpowiedzi",
+                    "Waszej odpowiedzi",
+                    "Od dwóch miesięcy wyczekuję waszej odpowiedzi."
+                  ],
+                  "items": [
+                    "pl.verb.wyczekiwac",
+                    "pl.rule.cases-of-longing"
+                  ]
+                },
+                {
+                  "prompt": "Kłaniam się ___. (ciotka i wujek Jan)",
+                  "answers": [
+                    "ciotce i wujkowi Janowi",
+                    "Ciotce i wujkowi Janowi",
+                    "Kłaniam się ciotce i wujkowi Janowi."
+                  ],
+                  "items": [
+                    "pl.rule.greetings-sent-through-others",
+                    "pl.noun.uklony"
+                  ]
+                },
+                {
+                  "prompt": "Ucałujcie ode mnie ___ i zostańcie z Bogiem. (mały Ludwik)",
+                  "answers": [
+                    "małego Ludwika",
+                    "Małego Ludwika",
+                    "Ucałujcie ode mnie małego Ludwika i zostańcie z Bogiem."
+                  ],
+                  "items": [
+                    "pl.rule.greetings-sent-through-others",
+                    "pl.chunk.zostancie-z-bogiem"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Mały Ludwik został poetą i opowiadają o nim artykuły ze starych gazet. Pod nimi leżą zdjęcia i listy od kuzyna Adama. Uzupełnij lukę. Jeśli w nawiasie są dwie możliwości, wybierz tę, która pasuje. Jeśli jest jedna, napisz ją w odpowiedniej formie. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "Little Ludwik became a poet, and articles from old newspapers tell about him. Under them lie photographs and letters from Cousin Adam. Fill in the gap. If there are two possibilities in the parentheses, choose the one that fits. If there is one, write it in the right form. You can write only what is missing or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Po wojnie Ludwik ___ w Londynie, w pokoju nad piekarnią. (osiąść)",
+                  "answers": [
+                    "osiadł",
+                    "Osiadł",
+                    "Po wojnie Ludwik osiadł w Londynie, w pokoju nad piekarnią."
+                  ],
+                  "items": [
+                    "pl.verb.osiadac",
+                    "pl.rule.verbs-of-a-writers-life"
+                  ]
+                },
+                {
+                  "prompt": "Przez dziewięć lat nie miał obywatelstwa żadnego państwa. Był ___. (kosmopolitą, bezpaństwowcem)",
+                  "answers": [
+                    "bezpaństwowcem",
+                    "Bezpaństwowcem",
+                    "Był bezpaństwowcem.",
+                    "Przez dziewięć lat nie miał obywatelstwa żadnego państwa. Był bezpaństwowcem."
+                  ],
+                  "items": [
+                    "pl.noun.bezpanstwowiec",
+                    "pl.rule.words-for-those-who-left"
+                  ]
+                },
+                {
+                  "prompt": "Gdyby nie ___, nikt nie wydałby jego wierszy. (mała oficyna)",
+                  "answers": [
+                    "mała oficyna",
+                    "Mała oficyna",
+                    "Gdyby nie mała oficyna, nikt nie wydałby jego wierszy."
+                  ],
+                  "items": [
+                    "pl.noun.oficyna",
+                    "pl.rule.gdyby-nie-wyjechal"
+                  ]
+                },
+                {
+                  "prompt": "Zmarł w 1979 roku, a jego prochy ___ do kraju dziesięć lat później. Nie mówimy, kto to zrobił. (sprowadzić)",
+                  "answers": [
+                    "sprowadzono",
+                    "Sprowadzono",
+                    "Zmarł w 1979 roku, a jego prochy sprowadzono do kraju dziesięć lat później."
+                  ],
+                  "items": [
+                    "pl.rule.verbs-of-a-writers-life"
+                  ]
+                },
+                {
+                  "prompt": "Adam wrócił do Tarnowa po dwunastu latach w Chicago. Odzwyczaił się ___. (do długich obiadów, od długich obiadów)",
+                  "answers": [
+                    "od długich obiadów",
+                    "Od długich obiadów",
+                    "Odzwyczaił się od długich obiadów.",
+                    "Adam wrócił do Tarnowa po dwunastu latach w Chicago. Odzwyczaił się od długich obiadów."
+                  ],
+                  "items": [
+                    "pl.verb.odzwyczajac-sie",
+                    "pl.rule.habit-with-do-and-od"
+                  ]
+                },
+                {
+                  "prompt": "Jego syn czyta po polsku, ale nie może się przyzwyczaić do ___. (polska ortografia)",
+                  "answers": [
+                    "polskiej ortografii",
+                    "Polskiej ortografii",
+                    "do polskiej ortografii",
+                    "Do polskiej ortografii",
+                    "Jego syn czyta po polsku, ale nie może się przyzwyczaić do polskiej ortografii."
+                  ],
+                  "items": [
+                    "pl.rule.habit-with-do-and-od"
+                  ]
+                },
+                {
+                  "prompt": "Mama Adama dzwoni co rano i pyta: „Kiedy wpadniecie ___ na zupę?” (u nas, do nas)",
+                  "answers": [
+                    "do nas",
+                    "Do nas",
+                    "Kiedy wpadniecie do nas na zupę?",
+                    "Mama Adama dzwoni co rano i pyta: „Kiedy wpadniecie do nas na zupę?”"
+                  ],
+                  "items": [
+                    "pl.rule.u-siebie-u-nas-na-swoim"
+                  ]
+                },
+                {
+                  "prompt": "Córka mówi, że na podwórku jest już ___, a w szkole jeszcze nie. (u siebie, do siebie)",
+                  "answers": [
+                    "u siebie",
+                    "U siebie",
+                    "Córka mówi, że na podwórku jest już u siebie, a w szkole jeszcze nie."
+                  ],
+                  "items": [
+                    "pl.chunk.u-siebie",
+                    "pl.rule.u-siebie-u-nas-na-swoim"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski. Pisz polszczyzną ogólną.",
+                "english": "Translate into Polish. Write standard Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "For ten years Marianna slaved in a hotel and sent money orders to the old country.",
+                  "answers": [
+                    "Przez dziesięć lat Marianna harowała w hotelu i wysyłała przekazy pieniężne do starego kraju.",
+                    "Przez dziesięć lat Marianna harowała w hotelu i wysyłała do starego kraju przekazy pieniężne.",
+                    "Marianna przez dziesięć lat harowała w hotelu i wysyłała przekazy pieniężne do starego kraju.",
+                    "Marianna przez dziesięć lat harowała w hotelu i wysyłała do starego kraju przekazy pieniężne.",
+                    "Marianna harowała przez dziesięć lat w hotelu i wysyłała przekazy pieniężne do starego kraju.",
+                    "Marianna harowała w hotelu przez dziesięć lat i wysyłała przekazy pieniężne do starego kraju.",
+                    "Dziesięć lat Marianna harowała w hotelu i wysyłała przekazy pieniężne do starego kraju.",
+                    "Marianna dziesięć lat harowała w hotelu i wysyłała przekazy pieniężne do starego kraju."
+                  ],
+                  "items": [
+                    "pl.verb.harowac",
+                    "pl.chunk.przekaz-pieniezny",
+                    "pl.chunk.stary-kraj"
+                  ]
+                },
+                {
+                  "prompt": "Her children assimilated, but her great-granddaughter is looking for her roots.",
+                  "answers": [
+                    "Jej dzieci się zasymilowały, ale jej prawnuczka szuka swoich korzeni.",
+                    "Jej dzieci zasymilowały się, ale jej prawnuczka szuka swoich korzeni.",
+                    "Jej dzieci się zasymilowały, ale prawnuczka szuka swoich korzeni.",
+                    "Jej dzieci zasymilowały się, ale prawnuczka szuka swoich korzeni.",
+                    "Jej dzieci się zasymilowały, ale jej prawnuczka szuka korzeni.",
+                    "Jej dzieci zasymilowały się, ale jej prawnuczka szuka korzeni.",
+                    "Jej dzieci się zasymilowały, ale prawnuczka szuka korzeni.",
+                    "Jej dzieci zasymilowały się, ale prawnuczka szuka korzeni.",
+                    "Jej dzieci się zasymilowały, lecz jej prawnuczka szuka swoich korzeni.",
+                    "Jej dzieci zasymilowały się, lecz jej prawnuczka szuka swoich korzeni."
+                  ],
+                  "items": [
+                    "pl.verb.asymilowac-sie",
+                    "pl.noun.prawnuk",
+                    "pl.noun.korzenie"
+                  ]
+                },
+                {
+                  "prompt": "Her daughter understood everything, but she was embarrassed to speak Polish.",
+                  "answers": [
+                    "Jej córka rozumiała wszystko, ale krępowała się mówić po polsku.",
+                    "Jej córka wszystko rozumiała, ale krępowała się mówić po polsku.",
+                    "Jej córka rozumiała wszystko, lecz krępowała się mówić po polsku.",
+                    "Jej córka rozumiała wszystko, ale wstydziła się mówić po polsku.",
+                    "Jej córka wszystko rozumiała, ale wstydziła się mówić po polsku.",
+                    "Jej córka rozumiała wszystko, ale po polsku krępowała się mówić."
+                  ],
+                  "items": [
+                    "pl.verb.krepowac-sie"
+                  ]
+                },
+                {
+                  "prompt": "After a year of silence the mailman brought a thick envelope without a return address.",
+                  "answers": [
+                    "Po roku milczenia listonosz przyniósł grubą kopertę bez adresu zwrotnego.",
+                    "Listonosz przyniósł po roku milczenia grubą kopertę bez adresu zwrotnego.",
+                    "Listonosz po roku milczenia przyniósł grubą kopertę bez adresu zwrotnego.",
+                    "Po roku ciszy listonosz przyniósł grubą kopertę bez adresu zwrotnego.",
+                    "Po roku milczenia listonosz przyniósł grubą kopertę bez adresu nadawcy."
+                  ],
+                  "items": [
+                    "pl.noun.milczenie",
+                    "pl.chunk.adres-zwrotny"
+                  ]
+                },
+                {
+                  "prompt": "If Ludwik had returned to Poland, he would not have published any book.",
+                  "answers": [
+                    "Gdyby Ludwik wrócił do kraju, nie wydałby żadnej książki.",
+                    "Gdyby Ludwik wrócił do Polski, nie wydałby żadnej książki.",
+                    "Gdyby Ludwik wrócił do kraju, to nie wydałby żadnej książki.",
+                    "Gdyby Ludwik wrócił do Polski, to nie wydałby żadnej książki.",
+                    "Gdyby Ludwik powrócił do kraju, nie wydałby żadnej książki.",
+                    "Gdyby Ludwik powrócił do Polski, nie wydałby żadnej książki.",
+                    "Gdyby Ludwik wrócił do kraju, nie opublikowałby żadnej książki.",
+                    "Gdyby Ludwik wrócił do Polski, nie opublikowałby żadnej książki.",
+                    "Gdyby Ludwik wrócił do kraju, nie byłby wydał żadnej książki.",
+                    "Gdyby Ludwik wrócił do Polski, nie byłby wydał żadnej książki.",
+                    "Gdyby Ludwik był wrócił do kraju, nie byłby wydał żadnej książki.",
+                    "Gdyby Ludwik był wrócił do Polski, nie byłby wydał żadnej książki.",
+                    "Ludwik nie wydałby żadnej książki, gdyby wrócił do kraju.",
+                    "Ludwik nie wydałby żadnej książki, gdyby wrócił do Polski."
+                  ],
+                  "items": [
+                    "pl.rule.gdyby-nie-wyjechal"
+                  ]
+                },
+                {
+                  "prompt": "If it were not for the down payment, we would already be living in a place of our own.",
+                  "answers": [
+                    "Gdyby nie wkład własny, mieszkalibyśmy już na swoim.",
+                    "Gdyby nie wkład własny, mieszkałybyśmy już na swoim.",
+                    "Gdyby nie wkład własny, już mieszkalibyśmy na swoim.",
+                    "Gdyby nie wkład własny, już mieszkałybyśmy na swoim.",
+                    "Gdyby nie wkład własny, to mieszkalibyśmy już na swoim.",
+                    "Gdyby nie wkład własny, to mieszkałybyśmy już na swoim.",
+                    "Gdyby nie wkład własny, już byśmy mieszkali na swoim.",
+                    "Gdyby nie wkład własny, już byśmy mieszkały na swoim.",
+                    "Mieszkalibyśmy już na swoim, gdyby nie wkład własny.",
+                    "Mieszkałybyśmy już na swoim, gdyby nie wkład własny."
+                  ],
+                  "items": [
+                    "pl.chunk.wklad-wlasny",
+                    "pl.chunk.na-swoim",
+                    "pl.rule.plan-in-degrees"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Na obczyźnie Marianna wyszła za rzeźnika i po latach dorobiła się własnych delikatesów.",
+                  "answers": [
+                    "In a foreign land Marianna married a butcher, and after years she earned her way to a delicatessen of her own.",
+                    "In a foreign land Marianna married a butcher and after years earned her way to her own delicatessen.",
+                    "In a foreign land Marianna married a butcher, and years later she had worked her way up to a delicatessen of her own.",
+                    "In a foreign land, Marianna married a butcher and, after many years, worked her way up to her own deli.",
+                    "In a foreign country Marianna married a butcher, and after years of work she had her own delicatessen.",
+                    "Far from home Marianna married a butcher, and after years of work she had a delicatessen of her own.",
+                    "Abroad, Marianna married a butcher and after years earned her way to her own delicatessen.",
+                    "Abroad, Marianna married a butcher, and after years of work she had her own deli."
+                  ],
+                  "items": [
+                    "pl.noun.obczyzna",
+                    "pl.noun.rzeznik",
+                    "pl.verb.dorabiac-sie",
+                    "pl.noun.delikatesy"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Przy stole wnuki przełączały się na angielski, a Marianna odruchowo odpowiadała po polsku.",
+                  "answers": [
+                    "At the table the grandchildren would switch to English, and Marianna would answer in Polish by reflex.",
+                    "At the table the grandchildren switched to English, and Marianna answered in Polish by reflex.",
+                    "At the table the grandchildren switched to English, and Marianna automatically answered in Polish.",
+                    "At the table the grandchildren switched to English, but Marianna answered in Polish by reflex.",
+                    "At the table the grandchildren would switch to English, and Marianna would automatically answer in Polish.",
+                    "At the table her grandchildren would switch to English, and Marianna would answer in Polish by reflex.",
+                    "At the table her grandchildren switched to English, and Marianna answered in Polish by reflex.",
+                    "At the table the grandchildren used to switch to English, and Marianna answered in Polish by reflex.",
+                    "At the table the grandchildren switched to English, and Marianna reflexively answered in Polish."
+                  ],
+                  "items": [
+                    "pl.verb.przelaczac-sie",
+                    "pl.word.odruchowo"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Zakleiła kopertę, wrzuciła ją do skrzynki i od razu zaczęła wyczekiwać odpowiedzi.",
+                  "answers": [
+                    "She sealed the envelope, dropped it in the mailbox, and at once began to wait eagerly for an answer.",
+                    "She sealed the envelope, dropped it in the mailbox, and immediately began to wait eagerly for an answer.",
+                    "She sealed the envelope, dropped it into the mailbox, and immediately started waiting eagerly for a reply.",
+                    "She sealed the envelope, dropped it in the mailbox, and at once started to wait eagerly for a reply.",
+                    "She sealed the envelope, put it in the mailbox, and at once began to wait eagerly for an answer.",
+                    "She sealed the envelope, threw it in the mailbox, and right away began to wait eagerly for an answer.",
+                    "She sealed the envelope, dropped it in the mailbox, and at once began waiting eagerly for an answer.",
+                    "She sealed the envelope, dropped it in the mailbox, and right away started waiting eagerly for a reply."
+                  ],
+                  "items": [
+                    "pl.verb.zaklejac",
+                    "pl.verb.wrzucac",
+                    "pl.verb.wyczekiwac"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "W kraju Ludwik miał zakaz druku, więc jego wiersze wychodziły tylko w drugim obiegu.",
+                  "answers": [
+                    "In Poland Ludwik was under a ban on printing, so his poems came out only in underground publishing.",
+                    "In Poland Ludwik was banned from printing, so his poems came out only in underground publishing.",
+                    "In Poland there was a ban on printing Ludwik, so his poems came out only in underground publishing.",
+                    "In Poland there was a ban on printing Ludwik’s work, so his poems came out only in underground editions.",
+                    "In Poland Ludwik was under a ban on printing, so his poems came out only in underground editions.",
+                    "In Poland Ludwik was under a publication ban, so his poems came out only in underground editions.",
+                    "In Poland Ludwik was banned from publishing, so his poems were published only underground.",
+                    "In Poland Ludwik was banned from publishing, so his poems appeared only in underground editions.",
+                    "Ludwik was under a ban on printing in Poland, so his poems came out only in underground publishing."
+                  ],
+                  "items": [
+                    "pl.chunk.zakaz-druku",
+                    "pl.chunk.drugi-obieg",
+                    "pl.rule.verbs-of-a-writers-life"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Adam jest w rozterce: w Chicago ma kredyt hipoteczny, a w Tarnowie jest u siebie.",
+                  "answers": [
+                    "Adam is torn: in Chicago he has a mortgage, and in Tarnów he is at home.",
+                    "Adam is torn: in Chicago he has a mortgage, but in Tarnów he is at home.",
+                    "Adam is torn: he has a mortgage in Chicago, and in Tarnów he is at home.",
+                    "Adam is torn: he has a mortgage in Chicago, but he is at home in Tarnów.",
+                    "Adam is torn: in Chicago he has a mortgage, but in Tarnów he’s at home.",
+                    "Adam is in a dilemma: in Chicago he has a mortgage, and in Tarnów he is at home.",
+                    "Adam is in a dilemma: in Chicago he has a mortgage, but in Tarnów he is at home.",
+                    "Adam is in a dilemma: he has a mortgage in Chicago, but in Tarnów he is at home.",
+                    "Adam has a dilemma: in Chicago he has a mortgage, but in Tarnów he is at home."
+                  ],
+                  "items": [
+                    "pl.noun.rozterka",
+                    "pl.chunk.kredyt-hipoteczny",
+                    "pl.chunk.u-siebie"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Ola napisała o pudełku do przyjaciółki w Polsce. Teraz ktoś czyta ten list na głos. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "Ola wrote about the box to a friend in Poland. Now someone is reading the letter aloud. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Marianna wysłała bratu sto czterdzieści siedem listów, a on odpisał na dziewięć.",
+                "Wnuki odpowiadały po angielsku, więc Marianna udawała, że nie słyszy.",
+                "Na widokówce z Londynu ktoś nabazgrał tylko dwa słowa: jeszcze żyjemy.",
+                "Ludwik tęsknił za sadem, którego od dawna już nie było.",
+                "Adam wrócił na stare śmieci, ale nie może się przyzwyczaić do ciszy.",
+                "Słowa rdzewieją, ale wystarczy jedna długa kolacja i wracają."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "W pudełku zostało jeszcze miejsce na twoje papiery. Napisz trzy krótkie teksty polszczyzną ogólną i używaj form, które do ciebie pasują. Pierwszy: Monika napisała do Oli widokówkę: „Wzięliśmy autobus do zoo. Mieliśmy dobry czas. Anyway, wracamy w niedzielę. Oddzwonię do ciebie z powrotem”. Ola rozumie w niej wszystko. Teraz Monika chce wysłać taką samą widokówkę cioci w Tarnowie, a ciocia nie zna angielskiego. Napisz ją dla cioci. Potem wybierz dwa zdania i podaj angielskie zdania, które za nimi stoją. Drugi: odpisz Mariannie na jej list z 1912 roku, chociaż twoja odpowiedź spóźni się o ponad sto lat. Możesz pisać jako ktoś z tej rodziny. Możesz też napisać do kogoś ze swojej rodziny, prawdziwego albo wymyślonego. List ma około stu pięćdziesięciu słów. Zacznij tak, jak zaczynał się stary list, i napisz o zdrowiu. Potem podaj dwie nowiny. Napisz, kto w rodzinie mówi dziś po polsku. Napisz też o kimś, kto wyjechał: gdzie osiadł i czy wrócił. Użyj jednego zdania z „gdyby”. Powiedz, za czym tęsknisz, przekaż ukłony dla dwóch osób i pożegnaj się. Trzeci: kuzyn Adam dzwoni z Tarnowa. W jego domu jest wolne mieszkanie i Adam pyta, czy przyjedziesz na dobre. Odpowiedz mu w pięciu albo sześciu zdaniach. Powiedz, co planujesz, i użyj jednego zdania z „jeśli” oraz jednego z „gdyby nie”. Napisz, do czego trudno byłoby ci się przyzwyczaić. Porównaj dwa miejsca tak, żeby nikogo nie urazić.",
+                "english": "There is still room in the box for your papers. Write three short texts in standard Polish, and use the forms that fit you. The first: Monika wrote Ola a picture postcard: *Wzięliśmy autobus do zoo. Mieliśmy dobry czas. Anyway, wracamy w niedzielę. Oddzwonię do ciebie z powrotem.* Ola understands everything in it. Now Monika wants to send the same postcard to an aunt in Tarnów, and the aunt does not know English. Write it for the aunt. Then choose two of the sentences, and give the English sentences that stand behind them. The second: answer Marianna’s letter of 1912, although your answer will be more than a hundred years late. You can write as someone from this family. You can also write to someone from your own family, real or made up. The letter is about 150 words long. Begin as an old letter began, and write about health. Then give two pieces of news. Write who in the family speaks Polish today. Write also about someone who left: where he or she settled, and whether he or she returned. Use one sentence with *gdyby*. Say what you miss, send regards to two people, and say goodbye. The third: Cousin Adam calls from Tarnów. There is an empty apartment in his building, and Adam asks whether you will come for good. Answer him in five or six sentences. Say what you plan, and use one sentence with *jeśli* and one with *gdyby nie*. Write what it would be hard for you to get used to. Compare the two places in such a way that no one is offended."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.calques-of-english-phrases",
+                    "pl.rule.second-generation-polish",
+                    "pl.rule.where-speech-switches",
+                    "pl.rule.order-of-the-peasant-letter",
+                    "pl.rule.greetings-sent-through-others",
+                    "pl.rule.cases-of-longing",
+                    "pl.rule.verbs-of-a-writers-life",
+                    "pl.rule.gdyby-nie-wyjechal",
+                    "pl.rule.verbs-and-prepositions-of-emigration",
+                    "pl.rule.plan-in-degrees",
+                    "pl.rule.habit-with-do-and-od",
+                    "pl.rule.comparing-two-countries",
+                    "pl.chunk.w-pierwszych-slowach-mego-listu",
+                    "pl.noun.nowina",
+                    "pl.noun.uklony",
+                    "pl.chunk.na-dobre"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

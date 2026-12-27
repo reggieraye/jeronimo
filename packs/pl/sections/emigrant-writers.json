@@ -1013,8 +1013,8 @@
                   "english": "In 1832 Mickiewicz wrote a book for the soldiers and politicians who found themselves in France after the uprising. They quarreled and saw no goal for themselves. The poet told them that they were not wanderers but pilgrims. He used a style that everyone knew from church, the style of Wujek’s Bible, so that they would read politics like Holy Scripture."
                 },
                 {
-                  "target": "Ten styl ma pięć znaków, które widać w tabeli. Do tego dochodzi przypowieść, czyli krótka historia, która uczy. Szukaj ich w tekście z tej lekcji. Dalej w tej samej książce autor mówi też tak jak Jezus w Ewangelii: *Zaprawdę powiadam Wam*. *Zaprawdę* to dawne *naprawdę*. Takie zdania w liście do urzędu brzmiałyby śmiesznie.",
-                  "english": "This style has five marks, which you see in the table. To these comes the parable, *przypowieść*, a short story that teaches. Look for them in the text of this lesson. Further on in the same book the author also speaks as Jesus does in the Gospel: *Zaprawdę powiadam Wam*, _Verily I say unto you_. *Zaprawdę* is the old word for *naprawdę*. Such sentences would sound funny in a letter to an office."
+                  "target": "Ten styl ma pięć znaków, które widać w tabeli. Do tego dochodzi przypowieść, czyli krótka historia, która uczy. Szukaj ich w tekście z tej lekcji. Dalej w tej samej książce autor mówi też tak jak Jezus w Ewangelii: *Zaprawdę powiadam Wam*. *Zaprawdę* to dawne *naprawdę*. Dalej stoi tam także *albowiem*, którego w naszym tekście nie ma. Takie zdania w liście do urzędu brzmiałyby śmiesznie.",
+                  "english": "This style has five marks, which you see in the table. To these comes the parable, *przypowieść*, a short story that teaches. Look for them in the text of this lesson. Further on in the same book the author also speaks as Jesus does in the Gospel: *Zaprawdę powiadam Wam*, _Verily I say unto you_. *Zaprawdę* is the old word for *naprawdę*. *Albowiem* also stands further on in the book, and it is not in our text. Such sentences would sound funny in a letter to an office."
                 },
                 {
                   "target": "Pisownia z 1832 roku różni się od naszej. *Nie* pisano często razem z czasownikiem: *nienazywa*, *niewidzieli*. Dziś piszemy je osobno: *nie nazywa*, *nie widzieli*. Pisano też *tém* zamiast *tym* i *imie* zamiast *imię*. Słowo *Polak* ma dziś zawsze wielką literę.",
@@ -1270,8 +1270,8 @@
               "type": "exercise",
               "fixed": true,
               "instruction": {
-                "target": "Przeczytaj dwa fakty i powiedz, co by było, gdyby było inaczej. Zrób z nich jedno zdanie w trybie przypuszczającym. Zacznij od „Gdyby” i użyj tych samych słów. Osobę nazwij tylko raz. Pisarze z tych zdań, oprócz Słowackiego, są wymyśleni.",
-                "english": "Read the two facts, and say what would have been if things had been different. Make one sentence of them in the conditional. Begin with Gdyby, and use the same words. Name the person only once. The writers in these sentences, except Słowacki, are invented."
+                "target": "Przeczytaj dwa fakty i powiedz, co by było, gdyby było inaczej. Zrób z nich jedno zdanie w trybie przypuszczającym. Zacznij od „Gdyby” i użyj tych samych słów. Osobę nazwij tylko raz, zaraz po „Gdyby”. Pisarze z tych zdań, oprócz Słowackiego, są wymyśleni.",
+                "english": "Read the two facts, and say what would have been if things had been different. Make one sentence of them in the conditional. Begin with Gdyby, and use the same words. Name the person only once, straight after Gdyby. The writers in these sentences, except Słowacki, are invented."
               },
               "prompts": [
                 {
@@ -1280,7 +1280,10 @@
                     "Gdyby Słowacki nie wyjechał, nie pisałby listów do matki.",
                     "Gdyby Słowacki nie wyjechał, nie pisałby do matki listów.",
                     "Gdyby Słowacki nie wyjechał, to nie pisałby listów do matki.",
-                    "Gdyby Słowacki nie wyjechał, nie byłby pisał listów do matki."
+                    "Gdyby Słowacki nie wyjechał, nie byłby pisał listów do matki.",
+                    "Gdyby nie wyjechał, Słowacki nie pisałby listów do matki.",
+                    "Gdyby nie wyjechał, Słowacki nie pisałby do matki listów.",
+                    "Gdyby nie wyjechał, Słowacki nie byłby pisał listów do matki."
                   ]
                 },
                 {
@@ -1288,7 +1291,10 @@
                   "answers": [
                     "Gdyby pisarz nie został w kraju, mógłby drukować.",
                     "Gdyby pisarz nie został w kraju, to mógłby drukować.",
-                    "Gdyby pisarz nie został w kraju, byłby mógł drukować."
+                    "Gdyby pisarz nie został w kraju, byłby mógł drukować.",
+                    "Gdyby nie został w kraju, pisarz mógłby drukować.",
+                    "Gdyby pisarz nie został w kraju, to by mógł drukować.",
+                    "Gdyby nie został w kraju, pisarz byłby mógł drukować."
                   ]
                 },
                 {
@@ -1296,7 +1302,9 @@
                   "answers": [
                     "Gdyby poetka nie wyjechała, nie straciłaby czytelników.",
                     "Gdyby poetka nie wyjechała, to nie straciłaby czytelników.",
-                    "Gdyby poetka nie wyjechała, nie byłaby straciła czytelników."
+                    "Gdyby poetka nie wyjechała, nie byłaby straciła czytelników.",
+                    "Gdyby nie wyjechała, poetka nie straciłaby czytelników.",
+                    "Gdyby nie wyjechała, poetka nie byłaby straciła czytelników."
                   ]
                 },
                 {
@@ -1307,7 +1315,12 @@
                     "Gdyby emigranci znali hiszpański, nie szukaliby pracy tak długo.",
                     "Gdyby emigranci znali hiszpański, nie szukaliby tak długo pracy.",
                     "Gdyby emigranci znali hiszpański, to nie szukaliby długo pracy.",
-                    "Gdyby emigranci znali hiszpański, długo nie szukaliby pracy."
+                    "Gdyby emigranci znali hiszpański, długo nie szukaliby pracy.",
+                    "Gdyby znali hiszpański, emigranci nie szukaliby długo pracy.",
+                    "Gdyby znali hiszpański, emigranci nie szukaliby pracy długo.",
+                    "Gdyby znali hiszpański, emigranci nie szukaliby pracy tak długo.",
+                    "Gdyby znali hiszpański, emigranci nie szukaliby tak długo pracy.",
+                    "Gdyby znali hiszpański, emigranci długo nie szukaliby pracy."
                   ]
                 },
                 {
@@ -1326,7 +1339,9 @@
                   "answers": [
                     "Gdyby autorka nie dostała nagrody, nie kupiłaby mieszkania.",
                     "Gdyby autorka nie dostała nagrody, to nie kupiłaby mieszkania.",
-                    "Gdyby autorka nie dostała nagrody, nie byłaby kupiła mieszkania."
+                    "Gdyby autorka nie dostała nagrody, nie byłaby kupiła mieszkania.",
+                    "Gdyby nie dostała nagrody, autorka nie kupiłaby mieszkania.",
+                    "Gdyby nie dostała nagrody, autorka nie byłaby kupiła mieszkania."
                   ]
                 }
               ]
@@ -1344,28 +1359,32 @@
                   "answers": [
                     "uchodźca",
                     "Uchodźca",
-                    "Ten uchodźca prosi o azyl, bo w jego kraju trwa wojna."
+                    "Ten uchodźca prosi o azyl, bo w jego kraju trwa wojna.",
+                    "W urzędzie: Ten uchodźca prosi o azyl, bo w jego kraju trwa wojna."
                   ]
                 },
                 {
                   "prompt": "Nie ma obywatelstwa żadnego państwa. Jest ___. (kosmopolitą, bezpaństwowcem)",
                   "answers": [
                     "bezpaństwowcem",
-                    "Jest bezpaństwowcem."
+                    "Jest bezpaństwowcem.",
+                    "Nie ma obywatelstwa żadnego państwa. Jest bezpaństwowcem."
                   ]
                 },
                 {
                   "prompt": "Mieszkał w pięciu krajach i wszędzie był u siebie. Był ___. (wygnańcem, kosmopolitą)",
                   "answers": [
                     "kosmopolitą",
-                    "Był kosmopolitą."
+                    "Był kosmopolitą.",
+                    "Mieszkał w pięciu krajach i wszędzie był u siebie. Był kosmopolitą."
                   ]
                 },
                 {
                   "prompt": "Król kazał mu opuścić kraj na zawsze. Został ___. (wygnańcem, pielgrzymem)",
                   "answers": [
                     "wygnańcem",
-                    "Został wygnańcem."
+                    "Został wygnańcem.",
+                    "Król kazał mu opuścić kraj na zawsze. Został wygnańcem."
                   ]
                 },
                 {
@@ -1379,7 +1398,9 @@
                   "prompt": "Styl biblijny: ___ do brzegu, a na brzegu nie było nikogo. (I doszedł pielgrzym, Pielgrzym natomiast doszedł)",
                   "answers": [
                     "I doszedł pielgrzym",
-                    "I doszedł pielgrzym do brzegu, a na brzegu nie było nikogo."
+                    "I doszedł pielgrzym do brzegu, a na brzegu nie było nikogo.",
+                    "i doszedł pielgrzym",
+                    "Styl biblijny: I doszedł pielgrzym do brzegu, a na brzegu nie było nikogo."
                   ]
                 },
                 {
@@ -1387,7 +1408,8 @@
                   "answers": [
                     "Błogosławieni",
                     "błogosławieni",
-                    "Błogosławieni, którzy nie zapomnieli drogi do domu."
+                    "Błogosławieni, którzy nie zapomnieli drogi do domu.",
+                    "Styl biblijny: Błogosławieni, którzy nie zapomnieli drogi do domu."
                   ]
                 },
                 {
@@ -1395,7 +1417,8 @@
                   "answers": [
                     "Gorąco polecam",
                     "gorąco polecam",
-                    "Gorąco polecam tę książkę, zaraz ci ją pożyczę."
+                    "Gorąco polecam tę książkę, zaraz ci ją pożyczę.",
+                    "Rozmowa w klubie: Gorąco polecam tę książkę, zaraz ci ją pożyczę."
                   ]
                 }
               ]
@@ -1462,7 +1485,8 @@
                     "Gdyby nie listy z domu, wygnaniec zapomniałby języka polskiego.",
                     "Gdyby nie te listy z domu, wygnaniec zapomniałby polskiego.",
                     "Wygnaniec zapomniałby polskiego, gdyby nie listy z domu.",
-                    "Wygnaniec zapomniałby języka polskiego, gdyby nie listy z domu."
+                    "Wygnaniec zapomniałby języka polskiego, gdyby nie listy z domu.",
+                    "Gdyby nie listy z domu, wygnaniec byłby zapomniał polskiego."
                   ]
                 },
                 {
@@ -1789,8 +1813,8 @@
               "type": "exercise",
               "fixed": true,
               "instruction": {
-                "target": "Uzupełnij lukę. Jeśli w nawiasie jest jeden czasownik, napisz go w odpowiedniej formie. Jeśli są dwa słowa, wybierz to, które pasuje. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
-                "english": "Fill in the gap. If there is one verb in parentheses, write it in the right form. If there are two words, choose the one that fits. You can write only what is missing, or the whole sentence."
+                "target": "Uzupełnij lukę. Jeśli w nawiasie jest jeden czasownik, napisz go w odpowiedniej formie. Jeśli są dwie możliwości, wybierz tę, która pasuje. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "Fill in the gap. If there is one verb in parentheses, write it in the right form. If there are two choices, choose the one that fits. You can write only what is missing, or the whole sentence."
               },
               "prompts": [
                 {
@@ -1827,7 +1851,8 @@
                   "prompt": "Uciekła przed wojną i czeka na azyl. Jest ___. (uchodźcą, kosmopolitą)",
                   "answers": [
                     "uchodźcą",
-                    "Jest uchodźcą."
+                    "Jest uchodźcą.",
+                    "Uciekła przed wojną i czeka na azyl. Jest uchodźcą."
                   ],
                   "items": [
                     "pl.noun.uchodzca",
@@ -1839,7 +1864,9 @@
                   "prompt": "Styl biblijny: ___, a ludzie słuchali go w milczeniu. (I rzekł pielgrzym, Pielgrzym powiedział)",
                   "answers": [
                     "I rzekł pielgrzym",
-                    "I rzekł pielgrzym, a ludzie słuchali go w milczeniu."
+                    "I rzekł pielgrzym, a ludzie słuchali go w milczeniu.",
+                    "i rzekł pielgrzym",
+                    "Styl biblijny: I rzekł pielgrzym, a ludzie słuchali go w milczeniu."
                   ],
                   "items": [
                     "pl.noun.pielgrzym",

@@ -194,7 +194,7 @@
                 {
                   "headword": "zdrów",
                   "gloss": {
-                    "target": "zdrowy; tak mówi się tylko o mężczyźnie najczęściej po takich słowach jak „jestem” albo „bądź”",
+                    "target": "zdrowy; tak mówi się tylko o mężczyźnie, najczęściej po takich słowach jak „jestem” albo „bądź”",
                     "english": "well, in good health: the short form of zdrowy. It is said only of a man, and mostly after a verb such as jestem or bądź. A woman says zdrowa"
                   },
                   "english": {
@@ -688,7 +688,7 @@
                     },
                     "cells": [
                       "*Donoszę wam, że jestem zdrów, czego i wam życzę.*",
-                      "*U mnie wszystko dobrze. Mam nadzieję, że u was też.*"
+                      "*U mnie wszystko dobrze. Mam nadzieję, że u Was też.*"
                     ]
                   },
                   {
@@ -728,7 +728,7 @@
                     },
                     "cells": [
                       "*Zostańcie z Bogiem. Wasz kochający syn*",
-                      "*Ściskam mocno, wasza Kasia*"
+                      "*Ściskam mocno, Wasza Kasia*"
                     ]
                   }
                 ]
@@ -872,12 +872,12 @@
               },
               "body": [
                 {
-                  "target": "Stary list kończył się prośbą: *Odpisz zaraz*, *Odpiszcie mi, co słychać*. Słowacki pisze do matki: *Donieś mi, Mamo, jeżeli co wiesz*. Chodzi o jedną odpowiedź, więc czasownik jest dokonany. Po *nie* stoi niedokonany: *Nie zapominaj o nas*. Zwrot *Nie każ mi długo czekać* pochodzi od czasownika *kazać*, który jest i dokonany, i niedokonany.",
-                  "english": "An old letter ended with a request: *Odpisz zaraz*, _Write back at once_, *Odpiszcie mi, co słychać*, _Write back and tell me the news_. Słowacki writes to his mother *Donieś mi, Mamo, jeżeli co wiesz*, _Let me know, Mama, if you know anything_. One answer is wanted, so the verb is perfective. After *nie* the verb is imperfective: *Nie zapominaj o nas*, _Do not forget us_. The phrase *Nie każ mi długo czekać*, _Do not make me wait long_, comes from the verb *kazać*, which is both perfective and imperfective."
+                  "target": "Stary list kończył się prośbą: *Odpisz zaraz*, *Odpiszcie mi, co słychać*. Słowacki pisze do matki: *Donieś mi, Mamo, jeżeli co wiesz*. Chodzi o jedną odpowiedź, więc czasownik jest dokonany. Po *nie* stoi zwykle niedokonany: *Nie zapominaj o nas*. Zwrot *Nie każ mi długo czekać* pochodzi od czasownika *kazać*, który jest i dokonany, i niedokonany.",
+                  "english": "An old letter ended with a request: *Odpisz zaraz*, _Write back at once_, *Odpiszcie mi, co słychać*, _Write back and tell me the news_. Słowacki writes to his mother *Donieś mi, Mamo, jeżeli co wiesz*, _Let me know, Mama, if you know anything_. One answer is wanted, so the verb is perfective. After *nie* the verb is usually imperfective: *Nie zapominaj o nas*, _Do not forget us_. The phrase *Nie każ mi długo czekać*, _Do not make me wait long_, comes from the verb *kazać*, which is both perfective and imperfective."
                 },
                 {
-                  "target": "Skarga na milczenie zaczyna się często od słów *tak dawno nie*: *Tak dawno nie miałam od was listu*. Jeśli milczenie trwa do dziś, po *od* z dopełniaczem stoi czas teraźniejszy: *Od dwóch miesięcy nic nie piszesz*. Angielski mówi tu inaczej: _You have not written for two months_.",
-                  "english": "A complaint of silence often begins with the words *tak dawno nie*: *Tak dawno nie miałam od was listu*, _I have not had a letter from you for so long_. If the silence goes on to this day, the present tense stands after *od* with the genitive: *Od dwóch miesięcy nic nie piszesz*. English says it otherwise: _You have not written for two months_."
+                  "target": "Skarga na milczenie zaczyna się często od słów *tak dawno nie*: *Tak dawno nie miałam od Was listu*. Jeśli milczenie trwa do dziś, po *od* z dopełniaczem stoi czas teraźniejszy: *Od dwóch miesięcy nic nie piszesz*. Angielski mówi tu inaczej: _You have not written for two months_.",
+                  "english": "A complaint of silence often begins with the words *tak dawno nie*: *Tak dawno nie miałam od Was listu*, _I have not had a letter from you for so long_. If the silence goes on to this day, the present tense stands after *od* with the genitive: *Od dwóch miesięcy nic nie piszesz*. English says it otherwise: _You have not written for two months_."
                 },
                 {
                   "target": "Trzy czasowniki opisują czekanie. *Wyczekuję listu*: czekam długo i mam nadzieję. *Nie mogę się doczekać listu*: bardzo chcę, żeby już przyszedł. *Doczekałem się listu* albo *doczekałam się listu*: czekałem albo czekałam długo i list przyszedł. Po każdym z nich stoi dopełniacz.",
@@ -916,7 +916,7 @@
                       "english": "you ask for news"
                     },
                     "cells": [
-                      "*Donieś mi, co u was słychać.*",
+                      "*Donieś mi, co u Was słychać.*",
                       "*Co u was?*"
                     ]
                   },
@@ -926,14 +926,14 @@
                       "english": "you complain of silence"
                     },
                     "cells": [
-                      "*Tak dawno nie miałem od ciebie listu.*",
+                      "*Tak dawno nie miałem od Ciebie listu.*",
                       "*Żyjesz?*"
                     ]
                   },
                   {
                     "label": {
-                      "target": "przepraszasz, że nie pisałaś",
-                      "english": "you are sorry that you have not written"
+                      "target": "przepraszasz za milczenie",
+                      "english": "you apologize for your silence"
                     },
                     "cells": [
                       "*Wybacz, że tak długo nie pisałam.*",
@@ -1218,13 +1218,15 @@
                 {
                   "prompt": "Donoszę wam, że jestem zdrów.",
                   "answers": [
-                    "Donoszę wam, że jestem zdrowa."
+                    "Donoszę wam, że jestem zdrowa.",
+                    "Donoszę Wam, że jestem zdrowa."
                   ]
                 },
                 {
                   "prompt": "Tak dawno nie miałem od was listu.",
                   "answers": [
-                    "Tak dawno nie miałam od was listu."
+                    "Tak dawno nie miałam od was listu.",
+                    "Tak dawno nie miałam od Was listu."
                   ]
                 },
                 {
@@ -1326,7 +1328,8 @@
                   "answers": [
                     "twojej cioci",
                     "Twojej cioci",
-                    "Przekaż ukłony dla twojej cioci."
+                    "Przekaż ukłony dla twojej cioci.",
+                    "Przekaż ukłony dla Twojej cioci."
                   ]
                 },
                 {
@@ -1351,9 +1354,11 @@
                     "twojego głosu",
                     "Twojego głosu",
                     "Brakuje mi twojego głosu.",
+                    "Brakuje mi Twojego głosu.",
                     "twego głosu",
                     "Twego głosu",
-                    "Brakuje mi twego głosu."
+                    "Brakuje mi twego głosu.",
+                    "Brakuje mi Twego głosu."
                   ]
                 },
                 {
@@ -1361,7 +1366,8 @@
                   "answers": [
                     "waszego listu",
                     "Waszego listu",
-                    "Nie mogę się doczekać waszego listu."
+                    "Nie mogę się doczekać waszego listu.",
+                    "Nie mogę się doczekać Waszego listu."
                   ]
                 },
                 {
@@ -1815,7 +1821,7 @@
               "type": "listening",
               "title": "Dublin i Kielce",
               "instruction": {
-                "target": "To są dwie wiadomości głosowe. Są wymyślone, tak jak ludzie, którzy je nagrali. Najpierw mówi Kasia, która mieszka w Dublinie. Ma półtorej minuty między pracą a autobusem. Wieczorem odpowiada jej matka w Kielcach. Zwróć uwagę na to, czego córka nie mówi. Posłuchaj tekstu jeden raz. Potem napisz pięć zdań, które usłyszysz. Liczby zapisz słowami.",
+                "target": "To są dwie wiadomości głosowe. Są wymyślone, tak jak ludzie, którzy je nagrali. Najpierw mówi Kasia, która mieszka w Dublinie. Ma półtorej minuty między pracą a autobusem. Wieczorem odpowiada jej matka w Kielcach. Zwróć uwagę na to, czego córka nie mówi. Posłuchaj tekstu jeden raz. Potem napisz pięć zdań, które usłyszysz. Liczby napisz słowami.",
                 "english": "These are two voice messages. They are invented, as are the people who recorded them. First Kasia speaks, who lives in Dublin. She has a minute and a half between work and the bus. In the evening her mother in Kielce answers her. Notice what the daughter does not say. Listen to the text once. Then write down the five sentences that are read to you. Write the numbers as words."
               },
               "text": [
@@ -1947,7 +1953,8 @@
                   "answers": [
                     "waszego śmiechu",
                     "Waszego śmiechu",
-                    "Brakuje mi waszego śmiechu."
+                    "Brakuje mi waszego śmiechu.",
+                    "Brakuje mi Waszego śmiechu."
                   ],
                   "items": [
                     "pl.rule.cases-of-longing"
@@ -1970,7 +1977,8 @@
                   "answers": [
                     "twojej odpowiedzi",
                     "Twojej odpowiedzi",
-                    "Nie mogę się doczekać twojej odpowiedzi."
+                    "Nie mogę się doczekać twojej odpowiedzi.",
+                    "Nie mogę się doczekać Twojej odpowiedzi."
                   ],
                   "items": [
                     "pl.verb.doczekac-sie",
@@ -2550,7 +2558,7 @@
                   ]
                 },
                 {
-                  "prompt": "Odsłuchałam wiadomość głosową od wnuka i od razu ulżyło mi.",
+                  "prompt": "Odsłuchałam wiadomość głosową od wnuka i od razu mi ulżyło.",
                   "answers": [
                     "I listened to the voice message from my grandson and was relieved at once.",
                     "I listened to the voice message from my grandson and was immediately relieved.",
