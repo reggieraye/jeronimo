@@ -241851,5 +241851,6884 @@
         ]
       }
     }
+  },
+  {
+    "id": "pl.chunk.tempo-mowienia",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 11200,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tempo mówienia",
+        "promptIsTarget": true,
+        "answers": [
+          "speed of speech",
+          "the speed of speech",
+          "tempo of speech",
+          "rate of speech",
+          "speaking speed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the speed of speech",
+        "answers": [
+          "tempo mówienia",
+          "Tempo mówienia",
+          "tempo mowy",
+          "Tempo mowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wymowa-staranna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12600,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wymowa staranna",
+        "promptIsTarget": true,
+        "answers": [
+          "careful pronunciation",
+          "careful speech"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "careful pronunciation",
+        "answers": [
+          "wymowa staranna",
+          "Wymowa staranna",
+          "staranna wymowa",
+          "Staranna wymowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wymowa-potoczna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12700,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wymowa potoczna",
+        "promptIsTarget": true,
+        "answers": [
+          "everyday pronunciation",
+          "colloquial pronunciation",
+          "everyday speech"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "everyday pronunciation",
+        "answers": [
+          "wymowa potoczna",
+          "Wymowa potoczna",
+          "potoczna wymowa",
+          "Potoczna wymowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wymowa-literowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 17400,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wymowa literowa",
+        "promptIsTarget": true,
+        "answers": [
+          "pronunciation letter by letter",
+          "letter-by-letter pronunciation",
+          "spelling pronunciation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "pronunciation letter by letter",
+        "answers": [
+          "wymowa literowa",
+          "Wymowa literowa",
+          "literowa wymowa",
+          "Literowa wymowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.hiperpoprawny",
+    "type": "word",
+    "level": "C1",
+    "rank": 17200,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hiperpoprawny",
+        "promptIsTarget": true,
+        "answers": [
+          "hypercorrect",
+          "too correct",
+          "overcorrect"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "too correct, and so wrong",
+        "answers": [
+          "hiperpoprawny",
+          "Hiperpoprawny",
+          "hiperpoprawna",
+          "Hiperpoprawna",
+          "hiperpoprawne",
+          "Hiperpoprawne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.gloska",
+    "type": "word",
+    "level": "C1",
+    "rank": 9600,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "głoska, głoski",
+        "promptIsTarget": true,
+        "answers": [
+          "speech sound",
+          "a speech sound",
+          "a sound of speech",
+          "sound"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "one sound of speech",
+        "answers": [
+          "głoska, głoski",
+          "Głoska, głoski",
+          "głoska",
+          "Głoska"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.samogloska-nosowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13800,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "samogłoska nosowa, samogłoski nosowe",
+        "promptIsTarget": true,
+        "answers": [
+          "nasal vowel",
+          "a nasal vowel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a nasal vowel",
+        "answers": [
+          "samogłoska nosowa, samogłoski nosowe",
+          "Samogłoska nosowa, samogłoski nosowe",
+          "samogłoska nosowa",
+          "Samogłoska nosowa",
+          "samogłoski nosowe",
+          "Samogłoski nosowe",
+          "nosówka",
+          "Nosówka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.grupa-spolgloskowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14100,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "grupa spółgłoskowa, grupy spółgłoskowe",
+        "promptIsTarget": true,
+        "answers": [
+          "consonant cluster",
+          "a consonant cluster",
+          "group of consonants",
+          "a group of consonants"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a group of consonants",
+        "answers": [
+          "grupa spółgłoskowa, grupy spółgłoskowe",
+          "Grupa spółgłoskowa, grupy spółgłoskowe",
+          "grupa spółgłoskowa",
+          "Grupa spółgłoskowa",
+          "grupy spółgłoskowe",
+          "Grupy spółgłoskowe",
+          "grupa spółgłosek",
+          "Grupa spółgłosek"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.uproszczenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 6900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uproszczenie, uproszczenia",
+        "promptIsTarget": true,
+        "answers": [
+          "simplification",
+          "a simplification"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a simplification",
+        "answers": [
+          "uproszczenie, uproszczenia",
+          "Uproszczenie, uproszczenia",
+          "uproszczenie",
+          "Uproszczenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zanik",
+    "type": "word",
+    "level": "C1",
+    "rank": 8700,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zanik, zaniki",
+        "promptIsTarget": true,
+        "answers": [
+          "loss",
+          "a loss",
+          "disappearance",
+          "dropping",
+          "a dropping",
+          "dying out"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "the dropping or disappearance of something",
+        "answers": [
+          "zanik, zaniki",
+          "Zanik, zaniki",
+          "zanik",
+          "Zanik"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.niewyraznie",
+    "type": "word",
+    "level": "C1",
+    "rank": 8900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niewyraźnie",
+        "promptIsTarget": true,
+        "answers": [
+          "indistinctly",
+          "unclearly",
+          "not clearly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "indistinctly, unclearly",
+        "answers": [
+          "niewyraźnie",
+          "Niewyraźnie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.belkotac",
+    "type": "word",
+    "level": "C1",
+    "rank": 13900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bełkotać, wybełkotać",
+        "promptIsTarget": true,
+        "answers": [
+          "to gabble",
+          "to slur",
+          "gabble",
+          "slur",
+          "to babble",
+          "to mumble"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to gabble, to speak so that no one understands",
+        "answers": [
+          "bełkotać, wybełkotać",
+          "Bełkotać, wybełkotać",
+          "bełkotać",
+          "Bełkotać",
+          "wybełkotać",
+          "Wybełkotać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.polykac-koncowki",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 16400,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "połykać końcówki",
+        "promptIsTarget": true,
+        "answers": [
+          "to swallow one's endings",
+          "to swallow endings",
+          "to swallow the endings",
+          "to swallow one’s endings"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to swallow the endings of one’s words",
+        "answers": [
+          "połykać końcówki",
+          "Połykać końcówki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zlewac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zlewać się, zlać się",
+        "promptIsTarget": true,
+        "answers": [
+          "to run together",
+          "run together",
+          "to blend",
+          "to merge"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to run together, to blend into one",
+        "answers": [
+          "zlewać się, zlać się",
+          "Zlewać się, zlać się",
+          "zlewać się",
+          "Zlewać się",
+          "zlać się",
+          "Zlać się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.nadazac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7300,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nadążać, nadążyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to keep up",
+          "keep up",
+          "to keep pace"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to keep up (with “za”)",
+        "answers": [
+          "nadążać, nadążyć",
+          "Nadążać, nadążyć",
+          "nadążać",
+          "Nadążać",
+          "nadążyć",
+          "Nadążyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wychwytywac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9300,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wychwytywać, wychwycić",
+        "promptIsTarget": true,
+        "answers": [
+          "to catch",
+          "to pick up",
+          "to pick out",
+          "to detect"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to catch or pick out something by ear",
+        "answers": [
+          "wychwytywać, wychwycić",
+          "Wychwytywać, wychwycić",
+          "wychwytywać",
+          "Wychwytywać",
+          "wychwycić",
+          "Wychwycić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.umykac",
+    "type": "word",
+    "level": "C1",
+    "rank": 8300,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "umykać, umknąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to slip past",
+          "to escape",
+          "to slip by",
+          "to elude"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to slip past someone unnoticed (with the dative)",
+        "answers": [
+          "umykać, umknąć",
+          "Umykać, umknąć",
+          "umykać",
+          "Umykać",
+          "umknąć",
+          "Umknąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.doslyszec",
+    "type": "word",
+    "level": "C1",
+    "rank": 11600,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dosłyszeć",
+        "promptIsTarget": true,
+        "answers": [
+          "to catch by ear",
+          "to hear properly",
+          "to catch",
+          "to hear clearly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to hear properly, to catch by ear (one verb)",
+        "answers": [
+          "dosłyszeć",
+          "Dosłyszeć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przeslyszec-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 12100,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przesłyszeć się",
+        "promptIsTarget": true,
+        "answers": [
+          "to mishear",
+          "to hear wrongly",
+          "mishear",
+          "to hear wrong"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to hear wrongly (one verb)",
+        "answers": [
+          "przesłyszeć się",
+          "Przesłyszeć się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.piate-przez-dziesiate",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13300,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "piąte przez dziesiąte",
+        "promptIsTarget": true,
+        "answers": [
+          "in snatches",
+          "catching one word in two",
+          "in bits and pieces",
+          "only in snatches"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in snatches (an idiom with two numbers)",
+        "answers": [
+          "piąte przez dziesiąte",
+          "Piąte przez dziesiąte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wsluchiwac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9100,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wsłuchiwać się, wsłuchać się",
+        "promptIsTarget": true,
+        "answers": [
+          "to listen closely",
+          "listen closely",
+          "to listen intently",
+          "to listen attentively"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to listen closely (with “w”)",
+        "answers": [
+          "wsłuchiwać się, wsłuchać się",
+          "Wsłuchiwać się, wsłuchać się",
+          "wsłuchiwać się",
+          "Wsłuchiwać się",
+          "wsłuchać się",
+          "Wsłuchać się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zapowiedz",
+    "type": "word",
+    "level": "C1",
+    "rank": 4700,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zapowiedź, zapowiedzi",
+        "promptIsTarget": true,
+        "answers": [
+          "announcement",
+          "an announcement"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "an announcement (at a station)",
+        "answers": [
+          "zapowiedź, zapowiedzi",
+          "Zapowiedź, zapowiedzi",
+          "zapowiedź",
+          "Zapowiedź"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.megafon",
+    "type": "word",
+    "level": "C1",
+    "rank": 9700,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "megafon, megafony",
+        "promptIsTarget": true,
+        "answers": [
+          "loudspeaker",
+          "a loudspeaker",
+          "megaphone",
+          "a megaphone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a loudspeaker for a crowd (not głośnik)",
+        "answers": [
+          "megafon, megafony",
+          "Megafon, megafony",
+          "megafon",
+          "Megafon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.trzeszczec",
+    "type": "word",
+    "level": "C1",
+    "rank": 9800,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trzeszczeć",
+        "promptIsTarget": true,
+        "answers": [
+          "to crackle",
+          "to creak",
+          "crackle",
+          "creak"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to crackle (of a telephone line)",
+        "answers": [
+          "trzeszczeć",
+          "Trzeszczeć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.doliczony-czas-gry",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "doliczony czas gry",
+        "promptIsTarget": true,
+        "answers": [
+          "stoppage time",
+          "added time",
+          "injury time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "stoppage time in a football match",
+        "answers": [
+          "doliczony czas gry",
+          "Doliczony czas gry",
+          "doliczony czas",
+          "Doliczony czas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-biegu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7800,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w biegu",
+        "promptIsTarget": true,
+        "answers": [
+          "on the run",
+          "on the go",
+          "in a rush"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "on the run, on the go",
+        "answers": [
+          "w biegu",
+          "W biegu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.dyspozytor",
+    "type": "word",
+    "level": "C1",
+    "rank": 10400,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dyspozytor, dyspozytorzy",
+        "promptIsTarget": true,
+        "answers": [
+          "dispatcher",
+          "a dispatcher"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a dispatcher",
+        "answers": [
+          "dyspozytor, dyspozytorzy",
+          "Dyspozytor, dyspozytorzy",
+          "dyspozytor",
+          "Dyspozytor",
+          "dyspozytorka",
+          "Dyspozytorka",
+          "dyspozytorka, dyspozytorki",
+          "Dyspozytorka, dyspozytorki"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.awizo",
+    "type": "word",
+    "level": "C1",
+    "rank": 11900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "awizo, awiza",
+        "promptIsTarget": true,
+        "answers": [
+          "delivery notice",
+          "a delivery notice",
+          "a notice that a delivery was tried"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a notice that a delivery was tried",
+        "answers": [
+          "awizo, awiza",
+          "Awizo, awiza",
+          "awizo",
+          "Awizo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.punkt-odbioru",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9400,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "punkt odbioru, punkty odbioru",
+        "promptIsTarget": true,
+        "answers": [
+          "pickup point",
+          "a pickup point",
+          "collection point"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a pickup point for parcels",
+        "answers": [
+          "punkt odbioru, punkty odbioru",
+          "Punkt odbioru, punkty odbioru",
+          "punkt odbioru",
+          "Punkt odbioru",
+          "punkty odbioru",
+          "Punkty odbioru"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.poszczegolny",
+    "type": "word",
+    "level": "C1",
+    "rank": 5200,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "poszczególny",
+        "promptIsTarget": true,
+        "answers": [
+          "individual",
+          "each separate",
+          "particular",
+          "separate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "individual, each one separately",
+        "answers": [
+          "poszczególny",
+          "Poszczególny",
+          "poszczególna",
+          "Poszczególna",
+          "poszczególne",
+          "Poszczególne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.sprowadzac-na-manowce",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 15200,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sprowadzać na manowce, sprowadzić na manowce",
+        "promptIsTarget": true,
+        "answers": [
+          "to lead astray",
+          "lead astray",
+          "to lead into error"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to lead someone astray",
+        "answers": [
+          "sprowadzać na manowce, sprowadzić na manowce",
+          "Sprowadzać na manowce, sprowadzić na manowce",
+          "sprowadzać na manowce",
+          "Sprowadzać na manowce",
+          "sprowadzić na manowce",
+          "Sprowadzić na manowce",
+          "prowadzić na manowce",
+          "Prowadzić na manowce"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.prozny-trud",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14600,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "próżny trud",
+        "promptIsTarget": true,
+        "answers": [
+          "wasted effort",
+          "vain effort",
+          "a vain effort",
+          "a waste of effort"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "wasted effort",
+        "answers": [
+          "próżny trud",
+          "Próżny trud",
+          "daremny trud",
+          "Daremny trud"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.gwarowy",
+    "type": "word",
+    "level": "C1",
+    "rank": 13700,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gwarowy",
+        "promptIsTarget": true,
+        "answers": [
+          "dialectal",
+          "dialect",
+          "of a dialect"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "dialectal",
+        "answers": [
+          "gwarowy",
+          "Gwarowy",
+          "gwarowa",
+          "Gwarowa",
+          "gwarowe",
+          "Gwarowe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.glupstwo",
+    "type": "word",
+    "level": "C1",
+    "rank": 7100,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "głupstwo, głupstwa",
+        "promptIsTarget": true,
+        "answers": [
+          "a trifle",
+          "trifle",
+          "nonsense",
+          "a silly thing",
+          "foolishness"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a silly thing, a trifle",
+        "answers": [
+          "głupstwo, głupstwa",
+          "Głupstwo, głupstwa",
+          "głupstwo",
+          "Głupstwo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.stypa",
+    "type": "word",
+    "level": "C1",
+    "rank": 11800,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stypa, stypy",
+        "promptIsTarget": true,
+        "answers": [
+          "funeral meal",
+          "a funeral meal",
+          "funeral reception",
+          "wake",
+          "a wake"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a meal after a funeral",
+        "answers": [
+          "stypa, stypy",
+          "Stypa, stypy",
+          "stypa",
+          "Stypa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nie-nadazam",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8800,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie nadążam",
+        "promptIsTarget": true,
+        "answers": [
+          "I cannot keep up",
+          "I can't keep up",
+          "I am not keeping up",
+          "I can’t keep up"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I can’t keep up.",
+        "answers": [
+          "nie nadążam",
+          "Nie nadążam",
+          "Nie nadążam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nie-doslyszalem",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9500,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie dosłyszałem, nie dosłyszałam",
+        "promptIsTarget": true,
+        "answers": [
+          "I did not catch that",
+          "I didn't catch that",
+          "I didn’t catch that",
+          "I didn't hear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I didn’t catch that. (polite)",
+        "answers": [
+          "nie dosłyszałem, nie dosłyszałam",
+          "Nie dosłyszałem, nie dosłyszałam",
+          "nie dosłyszałem",
+          "Nie dosłyszałem",
+          "nie dosłyszałam",
+          "Nie dosłyszałam"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ze-co",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9000,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "że co?",
+        "promptIsTarget": true,
+        "answers": [
+          "you what?",
+          "you what",
+          "what?",
+          "say what?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "You what? (to friends only)",
+        "answers": [
+          "że co?",
+          "Że co?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.po-kolei",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4200,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "po kolei",
+        "promptIsTarget": true,
+        "answers": [
+          "one thing at a time",
+          "in order",
+          "one at a time",
+          "one after another"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "one thing at a time",
+        "answers": [
+          "po kolei",
+          "Po kolei"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nie-tak-predko",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9900,
+    "section": "fast-speech",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie tak prędko",
+        "promptIsTarget": true,
+        "answers": [
+          "not so fast",
+          "not so quickly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "not so fast",
+        "answers": [
+          "nie tak prędko",
+          "Nie tak prędko",
+          "nie tak szybko",
+          "Nie tak szybko"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.sounds-dropped-by-rule",
+    "type": "construction",
+    "level": "C1",
+    "rank": 7551,
+    "section": "fast-speech",
+    "requires": [
+      "pl.noun.uproszczenie",
+      "pl.chunk.grupa-spolgloskowa"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Someone says this quickly. Write it in correct spelling.",
+        "prompt": "Poszet po japka.",
+        "answers": [
+          "Poszedł po jabłka.",
+          "poszedł po jabłka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.nasal-vowel-not-overdone",
+    "type": "construction",
+    "level": "C1",
+    "rank": 7552,
+    "section": "fast-speech",
+    "requires": [
+      "pl.chunk.samogloska-nosowa",
+      "pl.word.hiperpoprawny"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Someone says this naturally. Write it in correct spelling.",
+        "prompt": "Zaczeła o piontej.",
+        "answers": [
+          "Zaczęła o piątej.",
+          "zaczęła o piątej"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.words-run-together",
+    "type": "construction",
+    "level": "C1",
+    "rank": 7553,
+    "section": "fast-speech",
+    "requires": [
+      "pl.verb.zlewac-sie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Someone says this quickly. Write it as three words in correct spelling.",
+        "prompt": "jag dawniej było",
+        "answers": [
+          "jak dawniej było",
+          "Jak dawniej było."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.careless-forms-heard",
+    "type": "construction",
+    "level": "C1",
+    "rank": 7554,
+    "section": "fast-speech",
+    "requires": [
+      "pl.chunk.wymowa-potoczna"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "A careless speaker says this. Write it in correct spelling, with the number in words.",
+        "prompt": "Czeba zapłacić szejset złotych.",
+        "answers": [
+          "Trzeba zapłacić sześćset złotych.",
+          "trzeba zapłacić sześćset złotych"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.asking-for-the-missing-word",
+    "type": "construction",
+    "level": "C1",
+    "rank": 7555,
+    "section": "fast-speech",
+    "requires": [
+      "pl.verb.doslyszec"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "You missed the last word. Ask for it alone, in two Polish words that begin with do.",
+        "prompt": "Kurier będzie między czternastą a […].",
+        "answers": [
+          "Do której?",
+          "do której",
+          "Do której godziny?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.przejezyczenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9000,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przejęzyczenie, przejęzyczenia",
+        "promptIsTarget": true,
+        "answers": [
+          "a slip of the tongue",
+          "slip of the tongue",
+          "a verbal slip"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a slip of the tongue",
+        "answers": [
+          "przejęzyczenie, przejęzyczenia",
+          "Przejęzyczenie, przejęzyczenia",
+          "przejęzyczenie",
+          "Przejęzyczenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.lapsus",
+    "type": "word",
+    "level": "C1",
+    "rank": 12500,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lapsus, lapsusy",
+        "promptIsTarget": true,
+        "answers": [
+          "a lapse",
+          "lapse",
+          "a slip"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a lapse (a word from Latin)",
+        "answers": [
+          "lapsus, lapsusy",
+          "Lapsus, lapsusy",
+          "lapsus",
+          "Lapsus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.potkniecie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "potknięcie, potknięcia",
+        "promptIsTarget": true,
+        "answers": [
+          "a stumble",
+          "stumble",
+          "a slip",
+          "a small mistake"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a stumble, and also a small mistake",
+        "answers": [
+          "potknięcie, potknięcia",
+          "Potknięcie, potknięcia",
+          "potknięcie",
+          "Potknięcie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.autokorekta",
+    "type": "word",
+    "level": "C1",
+    "rank": 10800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "autokorekta, autokorekty",
+        "promptIsTarget": true,
+        "answers": [
+          "self-correction",
+          "a self-correction",
+          "autocorrect",
+          "a correction of oneself"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a correction of oneself, and also autocorrect",
+        "answers": [
+          "autokorekta, autokorekty",
+          "Autokorekta, autokorekty",
+          "autokorekta",
+          "Autokorekta"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.utrwalony-blad",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 11800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "utrwalony błąd, utrwalone błędy",
+        "promptIsTarget": true,
+        "answers": [
+          "an ingrained error",
+          "ingrained error",
+          "a fixed error",
+          "a habitual error",
+          "a fossilized error",
+          "an ingrained mistake"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "an error that has become a habit",
+        "answers": [
+          "utrwalony błąd, utrwalone błędy",
+          "Utrwalony błąd, utrwalone błędy",
+          "utrwalony błąd",
+          "Utrwalony błąd"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.jakac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jąkać się",
+        "promptIsTarget": true,
+        "answers": [
+          "to stammer",
+          "to stutter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to stammer (again and again)",
+        "answers": [
+          "jąkać się",
+          "Jąkać się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.platac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 8800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "plątać się, zaplątać się",
+        "promptIsTarget": true,
+        "answers": [
+          "to get tangled",
+          "to get muddled",
+          "to get tangled up",
+          "to get entangled",
+          "to get mixed up"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to get tangled (in thread, or in a long sentence)",
+        "answers": [
+          "plątać się, zaplątać się",
+          "Plątać się, zaplątać się",
+          "plątać się i zaplątać się",
+          "Plątać się i zaplątać się",
+          "plątać się/zaplątać się",
+          "Plątać się/zaplątać się",
+          "plątać się / zaplątać się",
+          "Plątać się / zaplątać się",
+          "plątać się – zaplątać się",
+          "Plątać się – zaplątać się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zgubic-watek",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9300,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zgubić wątek",
+        "promptIsTarget": true,
+        "answers": [
+          "to lose the thread",
+          "to lose one’s thread",
+          "to lose one's thread",
+          "to lose your train of thought",
+          "to lose the train of thought"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to lose the thread (of what one is saying)",
+        "answers": [
+          "zgubić wątek",
+          "Zgubić wątek",
+          "gubić wątek, zgubić wątek",
+          "Gubić wątek, zgubić wątek",
+          "stracić wątek",
+          "Stracić wątek",
+          "zgubić wątek rozmowy",
+          "Zgubić wątek rozmowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pustka-w-glowie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9600,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pustka w głowie",
+        "promptIsTarget": true,
+        "answers": [
+          "a blank in one’s mind",
+          "a blank in one's mind",
+          "a blank mind",
+          "my mind is a blank",
+          "emptiness in the head",
+          "a mental blank"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "a blank in one’s mind",
+        "answers": [
+          "pustka w głowie",
+          "Pustka w głowie",
+          "pustka w mojej głowie",
+          "Pustka w mojej głowie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przeformulowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9500,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przeformułować",
+        "promptIsTarget": true,
+        "answers": [
+          "to put in other words",
+          "to rephrase",
+          "to reformulate",
+          "to reword"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to put in other words, to rephrase (the perfective verb)",
+        "answers": [
+          "przeformułować",
+          "Przeformułować",
+          "przeformułowywać, przeformułować",
+          "Przeformułowywać, przeformułować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.precyzowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9100,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "precyzować, doprecyzować",
+        "promptIsTarget": true,
+        "answers": [
+          "to make exact",
+          "to specify",
+          "to make precise",
+          "to clarify",
+          "to be more precise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to make exact, to specify",
+        "answers": [
+          "precyzować, doprecyzować",
+          "Precyzować, doprecyzować",
+          "precyzować i doprecyzować",
+          "Precyzować i doprecyzować",
+          "precyzować/doprecyzować",
+          "Precyzować/doprecyzować",
+          "precyzować / doprecyzować",
+          "Precyzować / doprecyzować",
+          "precyzować – doprecyzować",
+          "Precyzować – doprecyzować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uscislac",
+    "type": "word",
+    "level": "C1",
+    "rank": 10700,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uściślać, uściślić",
+        "promptIsTarget": true,
+        "answers": [
+          "to state more exactly",
+          "to make more precise",
+          "to clarify",
+          "to specify",
+          "to be more exact"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to state more exactly (a verb related to ścisły)",
+        "answers": [
+          "uściślać, uściślić",
+          "Uściślać, uściślić",
+          "uściślać i uściślić",
+          "Uściślać i uściślić",
+          "uściślać/uściślić",
+          "Uściślać/uściślić",
+          "uściślać / uściślić",
+          "Uściślać / uściślić",
+          "uściślać – uściślić",
+          "Uściślać – uściślić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.dobierac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7200,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dobierać, dobrać",
+        "promptIsTarget": true,
+        "answers": [
+          "to choose",
+          "to match",
+          "to select",
+          "to choose to fit",
+          "to pick"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to choose (words) so that they fit",
+        "answers": [
+          "dobierać, dobrać",
+          "Dobierać, dobrać",
+          "dobierać i dobrać",
+          "Dobierać i dobrać",
+          "dobierać/dobrać",
+          "Dobierać/dobrać",
+          "dobierać / dobrać",
+          "Dobierać / dobrać",
+          "dobierać – dobrać",
+          "Dobierać – dobrać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.opisowo",
+    "type": "word",
+    "level": "C1",
+    "rank": 12800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "opisowo",
+        "promptIsTarget": true,
+        "answers": [
+          "by description",
+          "descriptively",
+          "by describing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "by description (one adverb)",
+        "answers": [
+          "opisowo",
+          "Opisowo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.slowo-zastepcze",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13500,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "słowo zastępcze, słowa zastępcze",
+        "promptIsTarget": true,
+        "answers": [
+          "a stand-in word",
+          "a word that stands in for another",
+          "stand-in word",
+          "a substitute word",
+          "a placeholder word"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a word that stands in for another",
+        "answers": [
+          "słowo zastępcze, słowa zastępcze",
+          "Słowo zastępcze, słowa zastępcze",
+          "słowo zastępcze",
+          "Słowo zastępcze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.podsuwac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9400,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podsuwać, podsunąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to supply",
+          "to slip to someone",
+          "to push toward",
+          "to suggest",
+          "to slip a word to someone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to slip (a word) to someone, to push a thing near",
+        "answers": [
+          "podsuwać, podsunąć",
+          "Podsuwać, podsunąć",
+          "podsuwać i podsunąć",
+          "Podsuwać i podsunąć",
+          "podsuwać/podsunąć",
+          "Podsuwać/podsunąć",
+          "podsuwać / podsunąć",
+          "Podsuwać / podsunąć",
+          "podsuwać – podsunąć",
+          "Podsuwać – podsunąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.naprowadzac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9700,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "naprowadzać, naprowadzić",
+        "promptIsTarget": true,
+        "answers": [
+          "to lead toward",
+          "to give a hint",
+          "to guide",
+          "to lead to",
+          "to point in the right direction"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to lead (someone) toward an answer",
+        "answers": [
+          "naprowadzać, naprowadzić",
+          "Naprowadzać, naprowadzić",
+          "naprowadzać i naprowadzić",
+          "Naprowadzać i naprowadzić",
+          "naprowadzać/naprowadzić",
+          "Naprowadzać/naprowadzić",
+          "naprowadzać / naprowadzić",
+          "Naprowadzać / naprowadzić",
+          "naprowadzać – naprowadzić",
+          "Naprowadzać – naprowadzić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.odgadywac",
+    "type": "word",
+    "level": "C1",
+    "rank": 8600,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odgadywać, odgadnąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to guess",
+          "to guess rightly",
+          "to work out",
+          "to guess correctly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to guess rightly (a verb with od-)",
+        "answers": [
+          "odgadywać, odgadnąć",
+          "Odgadywać, odgadnąć",
+          "odgadywać i odgadnąć",
+          "Odgadywać i odgadnąć",
+          "odgadywać/odgadnąć",
+          "Odgadywać/odgadnąć",
+          "odgadywać / odgadnąć",
+          "Odgadywać / odgadnąć",
+          "odgadywać – odgadnąć",
+          "Odgadywać – odgadnąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.gra-towarzyska",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 10900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gra towarzyska, gry towarzyskie",
+        "promptIsTarget": true,
+        "answers": [
+          "a party game",
+          "party game",
+          "a parlor game",
+          "parlor game"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a party game",
+        "answers": [
+          "gra towarzyska, gry towarzyskie",
+          "Gra towarzyska, gry towarzyskie",
+          "gra towarzyska",
+          "Gra towarzyska"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.opacznie",
+    "type": "word",
+    "level": "C1",
+    "rank": 12600,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "opacznie",
+        "promptIsTarget": true,
+        "answers": [
+          "the wrong way",
+          "wrongly",
+          "in the wrong sense"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "the wrong way (of understanding a thing)",
+        "answers": [
+          "opacznie",
+          "Opacznie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.niefortunny",
+    "type": "word",
+    "level": "C1",
+    "rank": 9200,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niefortunny",
+        "promptIsTarget": true,
+        "answers": [
+          "ill-chosen",
+          "unfortunate",
+          "unlucky",
+          "infelicitous"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "ill-chosen, unfortunate (of a remark)",
+        "answers": [
+          "niefortunny",
+          "Niefortunny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zaklopotanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9000,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zakłopotanie",
+        "promptIsTarget": true,
+        "answers": [
+          "embarrassment",
+          "confusion"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "embarrassment",
+        "answers": [
+          "zakłopotanie",
+          "Zakłopotanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.speszony",
+    "type": "word",
+    "level": "C1",
+    "rank": 11200,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "speszony, speszona",
+        "promptIsTarget": true,
+        "answers": [
+          "flustered",
+          "abashed",
+          "disconcerted",
+          "embarrassed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "flustered (of a man, or of a woman)",
+        "answers": [
+          "speszony, speszona",
+          "Speszony, speszona",
+          "speszony",
+          "Speszony",
+          "speszona",
+          "Speszona"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zbity-z-tropu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 11400,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zbity z tropu, zbita z tropu",
+        "promptIsTarget": true,
+        "answers": [
+          "thrown off balance",
+          "disconcerted",
+          "thrown",
+          "taken aback",
+          "thrown off the scent"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "thrown off balance (a phrase with trop)",
+        "answers": [
+          "zbity z tropu, zbita z tropu",
+          "Zbity z tropu, zbita z tropu",
+          "zbity z tropu",
+          "Zbity z tropu",
+          "zbita z tropu",
+          "Zbita z tropu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.rumienic-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 9950,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rumienić się, zarumienić się",
+        "promptIsTarget": true,
+        "answers": [
+          "to blush",
+          "to turn red",
+          "to redden"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to blush",
+        "answers": [
+          "rumienić się, zarumienić się",
+          "Rumienić się, zarumienić się",
+          "rumienić się i zarumienić się",
+          "Rumienić się i zarumienić się",
+          "rumienić się/zarumienić się",
+          "Rumienić się/zarumienić się",
+          "rumienić się / zarumienić się",
+          "Rumienić się / zarumienić się",
+          "rumienić się – zarumienić się",
+          "Rumienić się – zarumienić się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wybrnac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9300,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wybrnąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to get out of a difficulty",
+          "to get out of",
+          "to extricate oneself",
+          "to find a way out"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to get out of a difficulty (one verb)",
+        "answers": [
+          "wybrnąć",
+          "Wybrnąć",
+          "wybrnąć z kłopotu",
+          "Wybrnąć z kłopotu",
+          "wybrnąć z trudnej sytuacji",
+          "Wybrnąć z trudnej sytuacji"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wyjsc-z-twarza",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wyjść z twarzą",
+        "promptIsTarget": true,
+        "answers": [
+          "to save face",
+          "to come out with one’s dignity",
+          "to come out of it with dignity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to save face",
+        "answers": [
+          "wyjść z twarzą",
+          "Wyjść z twarzą",
+          "wyjść z tego z twarzą",
+          "Wyjść z tego z twarzą",
+          "wychodzić z twarzą, wyjść z twarzą",
+          "Wychodzić z twarzą, wyjść z twarzą",
+          "zachować twarz",
+          "Zachować twarz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.obrocic-w-zart",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "obrócić w żart",
+        "promptIsTarget": true,
+        "answers": [
+          "to turn into a joke",
+          "to make a joke of",
+          "to laugh off",
+          "to turn it into a joke"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to turn into a joke",
+        "answers": [
+          "obrócić w żart",
+          "Obrócić w żart",
+          "obrócić coś w żart",
+          "Obrócić coś w żart",
+          "obracać w żart, obrócić w żart",
+          "Obracać w żart, obrócić w żart",
+          "zamienić w żart",
+          "Zamienić w żart"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.szpetny",
+    "type": "word",
+    "level": "C1",
+    "rank": 11000,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "szpetny",
+        "promptIsTarget": true,
+        "answers": [
+          "ugly",
+          "unsightly",
+          "hideous"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "ugly, unsightly (a word of books)",
+        "answers": [
+          "szpetny",
+          "Szpetny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.bezmyslny",
+    "type": "word",
+    "level": "C1",
+    "rank": 9700,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bezmyślny",
+        "promptIsTarget": true,
+        "answers": [
+          "thoughtless",
+          "mindless",
+          "unthinking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "thoughtless, mindless",
+        "answers": [
+          "bezmyślny",
+          "Bezmyślny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zyczliwosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 7900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "życzliwość",
+        "promptIsTarget": true,
+        "answers": [
+          "kindness",
+          "goodwill",
+          "kindliness",
+          "friendliness"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "kindness, goodwill",
+        "answers": [
+          "życzliwość",
+          "Życzliwość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.osobliwosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 9500,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "osobliwość, osobliwości",
+        "promptIsTarget": true,
+        "answers": [
+          "a curiosity",
+          "curiosity",
+          "a peculiarity",
+          "a rarity",
+          "an oddity"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "a curiosity, an unusual thing worth seeing",
+        "answers": [
+          "osobliwość, osobliwości",
+          "Osobliwość, osobliwości",
+          "osobliwość",
+          "Osobliwość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.osowialy",
+    "type": "word",
+    "level": "C1",
+    "rank": 12900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "osowiały",
+        "promptIsTarget": true,
+        "answers": [
+          "dejected",
+          "listless",
+          "mopish",
+          "downcast"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "dejected, listless (a word that comes from sowa)",
+        "answers": [
+          "osowiały",
+          "Osowiały"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uwlaczac",
+    "type": "word",
+    "level": "C1",
+    "rank": 13200,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uwłaczać",
+        "promptIsTarget": true,
+        "answers": [
+          "to insult",
+          "to be an affront to",
+          "to be insulting",
+          "to demean",
+          "to disparage"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to be an affront to (with the dative)",
+        "answers": [
+          "uwłaczać",
+          "Uwłaczać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.glowe-dalbym-sobie-uciac",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 10600,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "głowę dałbym sobie uciąć, głowę dałabym sobie uciąć",
+        "promptIsTarget": true,
+        "answers": [
+          "i would stake my head on it",
+          "i’d stake my head on it",
+          "i'd stake my head on it",
+          "i would bet my life on it",
+          "i’d bet my life on it",
+          "i could have sworn"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I would stake my head on it",
+        "answers": [
+          "głowę dałbym sobie uciąć, głowę dałabym sobie uciąć",
+          "Głowę dałbym sobie uciąć, głowę dałabym sobie uciąć",
+          "głowę dałbym sobie uciąć",
+          "Głowę dałbym sobie uciąć",
+          "głowę dałabym sobie uciąć",
+          "Głowę dałabym sobie uciąć",
+          "dałbym sobie głowę uciąć",
+          "Dałbym sobie głowę uciąć",
+          "dałabym sobie głowę uciąć",
+          "Dałabym sobie głowę uciąć",
+          "dałbym sobie uciąć głowę",
+          "Dałbym sobie uciąć głowę",
+          "dałabym sobie uciąć głowę",
+          "Dałabym sobie uciąć głowę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.z-krwi-i-kosci",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9400,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "z krwi i kości",
+        "promptIsTarget": true,
+        "answers": [
+          "through and through",
+          "of flesh and blood",
+          "flesh and blood",
+          "to the bone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "through and through, of flesh and blood",
+        "answers": [
+          "z krwi i kości",
+          "Z krwi i kości"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.chcialem-powiedziec",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 3800,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chciałem powiedzieć, chciałam powiedzieć",
+        "promptIsTarget": true,
+        "answers": [
+          "i meant to say",
+          "i wanted to say",
+          "i mean"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I meant to say",
+        "answers": [
+          "chciałem powiedzieć, chciałam powiedzieć",
+          "Chciałem powiedzieć, chciałam powiedzieć",
+          "chciałem powiedzieć",
+          "Chciałem powiedzieć",
+          "chciałam powiedzieć",
+          "Chciałam powiedzieć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.a-wlasciwie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 3900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "a właściwie",
+        "promptIsTarget": true,
+        "answers": [
+          "or rather",
+          "or actually",
+          "or, more exactly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "or rather (when a second word is more exact)",
+        "answers": [
+          "a właściwie",
+          "A właściwie",
+          "a raczej",
+          "A raczej"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wroc",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8900,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wróć!",
+        "promptIsTarget": true,
+        "answers": [
+          "scratch that!",
+          "scratch that",
+          "take that back!",
+          "take that back",
+          "strike that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "scratch that! (one word)",
+        "answers": [
+          "wróć!",
+          "Wróć!",
+          "wróć",
+          "Wróć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.nie-to-mialem-na-mysli",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 4200,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nie to miałem na myśli, nie to miałam na myśli",
+        "promptIsTarget": true,
+        "answers": [
+          "that is not what i meant",
+          "that’s not what i meant",
+          "that's not what i meant",
+          "i didn’t mean that",
+          "i didn't mean that",
+          "this is not what i meant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "that is not what I meant",
+        "answers": [
+          "nie to miałem na myśli, nie to miałam na myśli",
+          "Nie to miałem na myśli, nie to miałam na myśli",
+          "nie to miałem na myśli",
+          "Nie to miałem na myśli",
+          "nie to miałam na myśli",
+          "Nie to miałam na myśli",
+          "nie to chciałem powiedzieć",
+          "Nie to chciałem powiedzieć",
+          "nie to chciałam powiedzieć",
+          "Nie to chciałam powiedzieć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zapedzilem-sie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9100,
+    "section": "repairing-an-error",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zapędziłem się, zapędziłam się",
+        "promptIsTarget": true,
+        "answers": [
+          "i got carried away",
+          "i went too far",
+          "i let myself get carried away"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I got carried away (I went too far)",
+        "answers": [
+          "zapędziłem się, zapędziłam się",
+          "Zapędziłem się, zapędziłam się",
+          "zapędziłem się",
+          "Zapędziłem się",
+          "zapędziłam się",
+          "Zapędziłam się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.back-to-the-preposition",
+    "type": "construction",
+    "level": "C1",
+    "rank": 3950,
+    "section": "repairing-an-error",
+    "requires": [
+      "pl.chunk.chcialem-powiedziec"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Finish the correction from the preposition. The word is ta kawiarnia.",
+        "prompt": "Siedzimy w tym kawiarni, to znaczy ___.",
+        "answers": [
+          "w tej kawiarni",
+          "W tej kawiarni",
+          "Siedzimy w tym kawiarni, to znaczy w tej kawiarni."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.give-up-the-sentence",
+    "type": "construction",
+    "level": "C1",
+    "rank": 4000,
+    "section": "repairing-an-error",
+    "requires": [
+      "pl.verb.platac-sie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I will say it more simply. (You give up a tangled sentence.)",
+        "answers": [
+          "Powiem to prościej.",
+          "Powiem prościej.",
+          "powiem to prościej",
+          "Powiem to inaczej, prościej."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.describing-a-missing-word",
+    "type": "construction",
+    "level": "C1",
+    "rank": 4050,
+    "section": "repairing-an-error",
+    "requires": [
+      "pl.word.opisowo"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Do not use the word for a corkscrew.",
+        "prompt": "It is a thing for opening wine.",
+        "answers": [
+          "To takie coś do otwierania wina.",
+          "To jest takie coś do otwierania wina.",
+          "To coś do otwierania wina.",
+          "To jest coś do otwierania wina.",
+          "Takie coś do otwierania wina."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.mending-meaning-and-manners",
+    "type": "construction",
+    "level": "C1",
+    "rank": 4100,
+    "section": "repairing-an-error",
+    "requires": [
+      "pl.chunk.zapedzilem-sie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. You have said ty to a stranger.",
+        "prompt": "Excuse me, I got carried away.",
+        "answers": [
+          "Przepraszam, zapędziłem się.",
+          "Przepraszam, zapędziłam się.",
+          "Przepraszam, trochę się zapędziłem.",
+          "Przepraszam, trochę się zapędziłam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.slips-that-stay-longest",
+    "type": "construction",
+    "level": "C1",
+    "rank": 4150,
+    "section": "repairing-an-error",
+    "requires": [
+      "pl.chunk.utrwalony-blad"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "One word is wrong. Write the whole sentence correctly.",
+        "prompt": "Mam pięć braci.",
+        "answers": [
+          "Mam pięciu braci."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.gadula",
+    "type": "word",
+    "level": "C1",
+    "rank": 14500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gaduła, gaduły",
+        "promptIsTarget": true,
+        "answers": [
+          "chatterbox",
+          "a chatterbox",
+          "talker",
+          "a talker",
+          "big talker",
+          "windbag"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "chatterbox (a man or a woman)",
+        "answers": [
+          "gaduła, gaduły",
+          "gaduła",
+          "Gaduła, gaduły",
+          "Gaduła"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.gadatliwy",
+    "type": "word",
+    "level": "C1",
+    "rank": 11800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gadatliwy",
+        "promptIsTarget": true,
+        "answers": [
+          "talkative",
+          "chatty",
+          "garrulous",
+          "gabby"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "talkative (with a touch of complaint)",
+        "answers": [
+          "gadatliwy",
+          "gadatliwa",
+          "Gadatliwy",
+          "Gadatliwa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.wygadany",
+    "type": "word",
+    "level": "C1",
+    "rank": 17500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wygadany",
+        "promptIsTarget": true,
+        "answers": [
+          "quick with words",
+          "glib",
+          "articulate",
+          "having the gift of the gab",
+          "smooth-tongued"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "quick with words, glib (of a person)",
+        "answers": [
+          "wygadany",
+          "wygadana",
+          "Wygadany",
+          "Wygadana"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.przegadany",
+    "type": "word",
+    "level": "C1",
+    "rank": 21000,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przegadany",
+        "promptIsTarget": true,
+        "answers": [
+          "wordy",
+          "talky",
+          "long-winded",
+          "verbose",
+          "all talk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "wordy (of a text, a film, or a speech)",
+        "answers": [
+          "przegadany",
+          "przegadana",
+          "przegadane",
+          "Przegadany",
+          "Przegadana",
+          "Przegadane"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.slowotok",
+    "type": "word",
+    "level": "C1",
+    "rank": 22000,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "słowotok, słowotoki",
+        "promptIsTarget": true,
+        "answers": [
+          "flood of words",
+          "a flood of words",
+          "torrent of words",
+          "a torrent of words",
+          "logorrhea",
+          "stream of words"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "flood of words",
+        "answers": [
+          "słowotok, słowotoki",
+          "słowotok",
+          "Słowotok, słowotoki",
+          "Słowotok"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.tyrada",
+    "type": "word",
+    "level": "C1",
+    "rank": 19500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tyrada, tyrady",
+        "promptIsTarget": true,
+        "answers": [
+          "tirade",
+          "a tirade",
+          "harangue"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "tirade",
+        "answers": [
+          "tyrada, tyrady",
+          "tyrada",
+          "Tyrada, tyrady",
+          "Tyrada"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.taktowny",
+    "type": "word",
+    "level": "C1",
+    "rank": 12500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "taktowny",
+        "promptIsTarget": true,
+        "answers": [
+          "tactful",
+          "considerate",
+          "diplomatic"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "tactful",
+        "answers": [
+          "taktowny",
+          "taktowna",
+          "Taktowny",
+          "Taktowna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.natretny",
+    "type": "word",
+    "level": "C1",
+    "rank": 13800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "natrętny",
+        "promptIsTarget": true,
+        "answers": [
+          "importunate",
+          "pestering",
+          "pushy",
+          "annoying",
+          "intrusive",
+          "persistent"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "importunate, pestering (of a person or a fly)",
+        "answers": [
+          "natrętny",
+          "natrętna",
+          "Natrętny",
+          "Natrętna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.bezceremonialny",
+    "type": "word",
+    "level": "C1",
+    "rank": 18800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bezceremonialny",
+        "promptIsTarget": true,
+        "answers": [
+          "unceremonious",
+          "without ceremony",
+          "blunt",
+          "offhand",
+          "brusque"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "unceremonious, without ceremony",
+        "answers": [
+          "bezceremonialny",
+          "bezceremonialna",
+          "Bezceremonialny",
+          "Bezceremonialna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wchodzic-w-slowo",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wchodzić w słowo, wejść w słowo",
+        "promptIsTarget": true,
+        "answers": [
+          "to cut in on a speaker",
+          "to cut in",
+          "to interrupt",
+          "to cut in on someone",
+          "to break in on someone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to cut in on a speaker (with słowo)",
+        "answers": [
+          "wchodzić w słowo, wejść w słowo",
+          "wchodzić w słowo i wejść w słowo",
+          "wchodzić w słowo/wejść w słowo",
+          "wchodzić w słowo / wejść w słowo",
+          "wchodzić w słowo – wejść w słowo",
+          "wchodzić, wejść w słowo",
+          "Wchodzić w słowo, wejść w słowo",
+          "Wchodzić w słowo i wejść w słowo",
+          "Wchodzić w słowo/wejść w słowo",
+          "Wchodzić w słowo / wejść w słowo",
+          "Wchodzić w słowo – wejść w słowo",
+          "Wchodzić, wejść w słowo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dochodzic-do-glosu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dochodzić do głosu, dojść do głosu",
+        "promptIsTarget": true,
+        "answers": [
+          "to get a chance to speak",
+          "to get a word in",
+          "to be heard",
+          "to get to speak"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to get a chance to speak (with głos)",
+        "answers": [
+          "dochodzić do głosu, dojść do głosu",
+          "dochodzić do głosu i dojść do głosu",
+          "dochodzić do głosu/dojść do głosu",
+          "dochodzić do głosu / dojść do głosu",
+          "dochodzić do głosu – dojść do głosu",
+          "dochodzić, dojść do głosu",
+          "Dochodzić do głosu, dojść do głosu",
+          "Dochodzić do głosu i dojść do głosu",
+          "Dochodzić do głosu/dojść do głosu",
+          "Dochodzić do głosu / dojść do głosu",
+          "Dochodzić do głosu – dojść do głosu",
+          "Dochodzić, dojść do głosu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dopuszczac-do-glosu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 15200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dopuszczać do głosu, dopuścić do głosu",
+        "promptIsTarget": true,
+        "answers": [
+          "to let someone speak",
+          "to let speak",
+          "to allow to speak",
+          "to give someone a chance to speak"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to let someone speak (with głos)",
+        "answers": [
+          "dopuszczać do głosu, dopuścić do głosu",
+          "dopuszczać do głosu i dopuścić do głosu",
+          "dopuszczać do głosu/dopuścić do głosu",
+          "dopuszczać do głosu / dopuścić do głosu",
+          "dopuszczać do głosu – dopuścić do głosu",
+          "dopuszczać, dopuścić do głosu",
+          "Dopuszczać do głosu, dopuścić do głosu",
+          "Dopuszczać do głosu i dopuścić do głosu",
+          "Dopuszczać do głosu/dopuścić do głosu",
+          "Dopuszczać do głosu / dopuścić do głosu",
+          "Dopuszczać do głosu – dopuścić do głosu",
+          "Dopuszczać, dopuścić do głosu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.utrzymac-sie-przy-glosie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 17800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "utrzymać się przy głosie",
+        "promptIsTarget": true,
+        "answers": [
+          "to keep the floor",
+          "to hold the floor",
+          "to keep one's turn",
+          "to go on speaking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to keep the floor",
+        "answers": [
+          "utrzymać się przy głosie",
+          "utrzymywać się przy głosie, utrzymać się przy głosie",
+          "utrzymywać się przy głosie",
+          "Utrzymać się przy głosie",
+          "Utrzymywać się przy głosie, utrzymać się przy głosie",
+          "Utrzymywać się przy głosie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.odbierac-glos",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odbierać głos, odebrać głos",
+        "promptIsTarget": true,
+        "answers": [
+          "to take the floor away",
+          "to take the floor away from someone",
+          "to cut off a speaker",
+          "to deprive of the floor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to take the floor away (from a speaker)",
+        "answers": [
+          "odbierać głos, odebrać głos",
+          "odbierać głos i odebrać głos",
+          "odbierać głos/odebrać głos",
+          "odbierać głos / odebrać głos",
+          "odbierać głos – odebrać głos",
+          "odbierać, odebrać głos",
+          "Odbierać głos, odebrać głos",
+          "Odbierać głos i odebrać głos",
+          "Odbierać głos/odebrać głos",
+          "Odbierać głos / odebrać głos",
+          "Odbierać głos – odebrać głos",
+          "Odbierać, odebrać głos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przekrzykiwac",
+    "type": "word",
+    "level": "C1",
+    "rank": 14800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przekrzykiwać, przekrzyczeć",
+        "promptIsTarget": true,
+        "answers": [
+          "to shout down",
+          "to outshout",
+          "to shout over",
+          "to shout louder than"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to shout down",
+        "answers": [
+          "przekrzykiwać, przekrzyczeć",
+          "przekrzykiwać i przekrzyczeć",
+          "przekrzykiwać/przekrzyczeć",
+          "przekrzykiwać / przekrzyczeć",
+          "przekrzykiwać – przekrzyczeć",
+          "Przekrzykiwać, przekrzyczeć",
+          "Przekrzykiwać i przekrzyczeć",
+          "Przekrzykiwać/przekrzyczeć",
+          "Przekrzykiwać / przekrzyczeć",
+          "Przekrzykiwać – przekrzyczeć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wtracenie",
+    "type": "word",
+    "level": "C1",
+    "rank": 16500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wtrącenie, wtrącenia",
+        "promptIsTarget": true,
+        "answers": [
+          "aside",
+          "an aside",
+          "a thing put in",
+          "interjection",
+          "parenthesis",
+          "insertion",
+          "a remark put in"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "an aside, a remark put in",
+        "answers": [
+          "wtrącenie, wtrącenia",
+          "wtrącenie",
+          "Wtrącenie, wtrącenia",
+          "Wtrącenie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.odbiegac-od-tematu",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 12900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odbiegać od tematu, odbiec od tematu",
+        "promptIsTarget": true,
+        "answers": [
+          "to stray from the subject",
+          "to get off the subject",
+          "to wander from the subject",
+          "to digress",
+          "to go off topic"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to stray from the subject",
+        "answers": [
+          "odbiegać od tematu, odbiec od tematu",
+          "odbiegać od tematu i odbiec od tematu",
+          "odbiegać od tematu/odbiec od tematu",
+          "odbiegać od tematu / odbiec od tematu",
+          "odbiegać od tematu – odbiec od tematu",
+          "odbiegać, odbiec od tematu",
+          "odbiegać od tematu, odbiegnąć od tematu",
+          "Odbiegać od tematu, odbiec od tematu",
+          "Odbiegać od tematu i odbiec od tematu",
+          "Odbiegać od tematu/odbiec od tematu",
+          "Odbiegać od tematu / odbiec od tematu",
+          "Odbiegać od tematu – odbiec od tematu",
+          "Odbiegać, odbiec od tematu",
+          "Odbiegać od tematu, odbiegnąć od tematu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.ucinac",
+    "type": "word",
+    "level": "C1",
+    "rank": 11500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ucinać, uciąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to cut short",
+          "to cut off",
+          "to put a stop to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to cut short (a discussion, a conversation)",
+        "answers": [
+          "ucinać, uciąć",
+          "ucinać i uciąć",
+          "ucinać/uciąć",
+          "ucinać / uciąć",
+          "ucinać – uciąć",
+          "Ucinać, uciąć",
+          "Ucinać i uciąć",
+          "Ucinać/uciąć",
+          "Ucinać / uciąć",
+          "Ucinać – uciąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.podnosic-reke",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podnosić rękę, podnieść rękę",
+        "promptIsTarget": true,
+        "answers": [
+          "to raise one's hand",
+          "to raise one’s hand",
+          "to put up one's hand",
+          "to raise a hand"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to raise one’s hand",
+        "answers": [
+          "podnosić rękę, podnieść rękę",
+          "podnosić rękę i podnieść rękę",
+          "podnosić rękę/podnieść rękę",
+          "podnosić rękę / podnieść rękę",
+          "podnosić rękę – podnieść rękę",
+          "podnosić, podnieść rękę",
+          "Podnosić rękę, podnieść rękę",
+          "Podnosić rękę i podnieść rękę",
+          "Podnosić rękę/podnieść rękę",
+          "Podnosić rękę / podnieść rękę",
+          "Podnosić rękę – podnieść rękę",
+          "Podnosić, podnieść rękę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.mowic-jeden-przez-drugiego",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 13200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mówić jeden przez drugiego",
+        "promptIsTarget": true,
+        "answers": [
+          "to talk all at once",
+          "to all talk at once",
+          "to talk over one another",
+          "to talk over each other"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to talk all at once",
+        "answers": [
+          "mówić jeden przez drugiego",
+          "mówić jedna przez drugą",
+          "mówić jedno przez drugie",
+          "Mówić jeden przez drugiego",
+          "Mówić jedna przez drugą",
+          "Mówić jedno przez drugie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wrzawa",
+    "type": "word",
+    "level": "C1",
+    "rank": 12200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wrzawa",
+        "promptIsTarget": true,
+        "answers": [
+          "uproar",
+          "an uproar",
+          "din",
+          "a din",
+          "clamor",
+          "hubbub"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "uproar (the cries of many people at once)",
+        "answers": [
+          "wrzawa",
+          "Wrzawa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.szmer",
+    "type": "word",
+    "level": "C1",
+    "rank": 9800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "szmer, szmery",
+        "promptIsTarget": true,
+        "answers": [
+          "murmur",
+          "a murmur",
+          "rustle",
+          "a rustle",
+          "whisper"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "murmur, rustle",
+        "answers": [
+          "szmer, szmery",
+          "szmer",
+          "Szmer, szmery",
+          "Szmer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zagluszac",
+    "type": "word",
+    "level": "C1",
+    "rank": 10500,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zagłuszać, zagłuszyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to drown out",
+          "to drown",
+          "to jam"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to drown out",
+        "answers": [
+          "zagłuszać, zagłuszyć",
+          "zagłuszać i zagłuszyć",
+          "zagłuszać/zagłuszyć",
+          "zagłuszać / zagłuszyć",
+          "zagłuszać – zagłuszyć",
+          "Zagłuszać, zagłuszyć",
+          "Zagłuszać i zagłuszyć",
+          "Zagłuszać/zagłuszyć",
+          "Zagłuszać / zagłuszyć",
+          "Zagłuszać – zagłuszyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.uciszac",
+    "type": "word",
+    "level": "C1",
+    "rank": 9900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "uciszać, uciszyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to hush",
+          "to silence",
+          "to quiet",
+          "to shush"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to hush, to silence (people)",
+        "answers": [
+          "uciszać, uciszyć",
+          "uciszać i uciszyć",
+          "uciszać/uciszyć",
+          "uciszać / uciszyć",
+          "uciszać – uciszyć",
+          "Uciszać, uciszyć",
+          "Uciszać i uciszyć",
+          "Uciszać/uciszyć",
+          "Uciszać / uciszyć",
+          "Uciszać – uciszyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przytakiwac",
+    "type": "word",
+    "level": "C1",
+    "rank": 13900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przytakiwać, przytaknąć",
+        "promptIsTarget": true,
+        "answers": [
+          "to say yes",
+          "to nod",
+          "to nod along",
+          "to agree",
+          "to nod in agreement"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to say yes to a speaker, to nod along",
+        "answers": [
+          "przytakiwać, przytaknąć",
+          "przytakiwać i przytaknąć",
+          "przytakiwać/przytaknąć",
+          "przytakiwać / przytaknąć",
+          "przytakiwać – przytaknąć",
+          "Przytakiwać, przytaknąć",
+          "Przytakiwać i przytaknąć",
+          "Przytakiwać/przytaknąć",
+          "Przytakiwać / przytaknąć",
+          "Przytakiwać – przytaknąć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.skinac-glowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9400,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "skinąć głową",
+        "promptIsTarget": true,
+        "answers": [
+          "to give a nod",
+          "to nod",
+          "to nod one's head",
+          "to nod one’s head"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to give a nod (with skinąć)",
+        "answers": [
+          "skinąć głową",
+          "kiwnąć głową",
+          "Skinąć głową",
+          "Kiwnąć głową"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.perswadowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 17200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "perswadować",
+        "promptIsTarget": true,
+        "answers": [
+          "to reason with",
+          "to try to persuade",
+          "to persuade",
+          "to remonstrate with"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to reason with, to try to persuade (with a verb that looks like the English one)",
+        "answers": [
+          "perswadować",
+          "Perswadować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.wiec",
+    "type": "word",
+    "level": "C1",
+    "rank": 8600,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wiec, wiece",
+        "promptIsTarget": true,
+        "answers": [
+          "rally",
+          "a rally",
+          "mass meeting",
+          "political rally"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "rally (a political gathering)",
+        "answers": [
+          "wiec, wiece",
+          "wiec",
+          "Wiec, wiece",
+          "Wiec"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.posredniczyc",
+    "type": "word",
+    "level": "C1",
+    "rank": 10900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pośredniczyć",
+        "promptIsTarget": true,
+        "answers": [
+          "to mediate",
+          "to act as a go-between",
+          "to be an intermediary",
+          "to act as an intermediary"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to mediate, to act as a go-between",
+        "answers": [
+          "pośredniczyć",
+          "Pośredniczyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.pajac",
+    "type": "word",
+    "level": "C1",
+    "rank": 12100,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pajac, pajace",
+        "promptIsTarget": true,
+        "answers": [
+          "clown",
+          "a clown",
+          "buffoon",
+          "a buffoon",
+          "jumping jack",
+          "fool"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "clown, buffoon (also an insult)",
+        "answers": [
+          "pajac, pajace",
+          "pajac",
+          "Pajac, pajace",
+          "Pajac"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.niemy",
+    "type": "word",
+    "level": "C1",
+    "rank": 7600,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niemy",
+        "promptIsTarget": true,
+        "answers": [
+          "mute",
+          "silent",
+          "speechless"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "mute, silent (of a person or a film)",
+        "answers": [
+          "niemy",
+          "niema",
+          "Niemy",
+          "Niema"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.na-przemian",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 11200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "na przemian",
+        "promptIsTarget": true,
+        "answers": [
+          "by turns",
+          "alternately",
+          "in turn",
+          "in turns"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "by turns, alternately",
+        "answers": [
+          "na przemian",
+          "Na przemian"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.przeciskac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 11900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przeciskać się, przecisnąć się",
+        "promptIsTarget": true,
+        "answers": [
+          "to squeeze through",
+          "to push one's way through",
+          "to push one’s way through",
+          "to squeeze one's way"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to squeeze through, to push one’s way through",
+        "answers": [
+          "przeciskać się, przecisnąć się",
+          "przeciskać się i przecisnąć się",
+          "przeciskać się/przecisnąć się",
+          "przeciskać się / przecisnąć się",
+          "przeciskać się – przecisnąć się",
+          "Przeciskać się, przecisnąć się",
+          "Przeciskać się i przecisnąć się",
+          "Przeciskać się/przecisnąć się",
+          "Przeciskać się / przecisnąć się",
+          "Przeciskać się – przecisnąć się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.rozmowic-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 14900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rozmówić się",
+        "promptIsTarget": true,
+        "answers": [
+          "to talk a matter over",
+          "to have it out",
+          "to have a serious talk",
+          "to talk things over",
+          "to settle a matter by talking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to talk a matter over, to have it out",
+        "answers": [
+          "rozmówić się",
+          "Rozmówić się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zasiadac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zasiadać, zasiąść",
+        "promptIsTarget": true,
+        "answers": [
+          "to sit on a body",
+          "to sit",
+          "to sit down",
+          "to sit on",
+          "to be a member of",
+          "to take one's seat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, the imperfective verb and then the perfective verb.",
+        "prompt": "to sit (on a committee), to sit down (formally)",
+        "answers": [
+          "zasiadać, zasiąść",
+          "zasiadać i zasiąść",
+          "zasiadać/zasiąść",
+          "zasiadać / zasiąść",
+          "zasiadać – zasiąść",
+          "Zasiadać, zasiąść",
+          "Zasiadać i zasiąść",
+          "Zasiadać/zasiąść",
+          "Zasiadać / zasiąść",
+          "Zasiadać – zasiąść"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.ustawicznie",
+    "type": "word",
+    "level": "C1",
+    "rank": 15800,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ustawicznie",
+        "promptIsTarget": true,
+        "answers": [
+          "continually",
+          "incessantly",
+          "constantly",
+          "perpetually",
+          "all the time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "continually, incessantly (a bookish word)",
+        "answers": [
+          "ustawicznie",
+          "Ustawicznie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.moge-cos-wtracic",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mogę coś wtrącić?",
+        "promptIsTarget": true,
+        "answers": [
+          "may I put in a word?",
+          "may I put in a word",
+          "can I add something?",
+          "may I add something?",
+          "can I cut in?",
+          "can I just say something?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "may I put in a word? (with wtrącić)",
+        "answers": [
+          "mogę coś wtrącić?",
+          "mogę coś wtrącić",
+          "czy mogę coś wtrącić?",
+          "Czy mogę coś wtrącić",
+          "Mogę coś wtrącić?",
+          "Mogę coś wtrącić",
+          "Czy mogę coś wtrącić?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pozwol-ze-skoncze",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9900,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pozwól, że skończę",
+        "promptIsTarget": true,
+        "answers": [
+          "let me finish",
+          "allow me to finish",
+          "please let me finish"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "let me finish (to a friend, with pozwolić)",
+        "answers": [
+          "pozwól, że skończę",
+          "pozwól mi skończyć",
+          "Pozwól, że skończę",
+          "Pozwól mi skończyć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zaraz-do-tego-dojde",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 10200,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zaraz do tego dojdę",
+        "promptIsTarget": true,
+        "answers": [
+          "I am coming to that",
+          "I'm coming to that",
+          "I'll get to that",
+          "I will get to that in a moment",
+          "I’m coming to that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "I am coming to that",
+        "answers": [
+          "zaraz do tego dojdę",
+          "Zaraz do tego dojdę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.o-czym-to-ja-mowilem",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9600,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "o czym to ja mówiłem?, o czym to ja mówiłam?",
+        "promptIsTarget": true,
+        "answers": [
+          "now what was I saying?",
+          "what was I saying?",
+          "what was I saying",
+          "now, what was I saying?",
+          "what was I talking about?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "now what was I saying? (with mówić)",
+        "answers": [
+          "o czym to ja mówiłem?, o czym to ja mówiłam?",
+          "o czym to ja mówiłem?, o czym to ja mówiłam",
+          "o czym to ja mówiłem?",
+          "o czym to ja mówiłam?",
+          "o czym to ja mówiłem",
+          "o czym to ja mówiłam",
+          "o czym ja mówiłem?",
+          "o czym ja mówiłam?",
+          "O czym to ja mówiłem?, o czym to ja mówiłam?",
+          "O czym to ja mówiłem?, o czym to ja mówiłam",
+          "O czym to ja mówiłem?",
+          "O czym to ja mówiłam?",
+          "O czym to ja mówiłem",
+          "O czym to ja mówiłam",
+          "O czym ja mówiłem?",
+          "O czym ja mówiłam?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.daj-mi-dojsc-do-slowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 11400,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "daj mi dojść do słowa",
+        "promptIsTarget": true,
+        "answers": [
+          "let me get a word in",
+          "let me get a word in edgewise",
+          "let me speak"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "let me get a word in (to a friend)",
+        "answers": [
+          "daj mi dojść do słowa",
+          "daj mi dojść do głosu",
+          "Daj mi dojść do słowa",
+          "Daj mi dojść do głosu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.opening-a-turn",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1190,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I am sorry to interrupt you. (to a woman whom you call pani; use przepraszam, że)",
+        "answers": [
+          "Przepraszam, że pani przerwę.",
+          "Przepraszam, że Pani przerwę.",
+          "Przepraszam, że przerwę pani.",
+          "Przepraszam, że przerwę Pani.",
+          "Przepraszam, że pani przerywam.",
+          "Przepraszam, że Pani przerywam.",
+          "Przepraszam, że przerywam pani.",
+          "Przepraszam, że przerywam Pani.",
+          "Przepraszam panią, że przerwę.",
+          "Przepraszam Panią, że przerwę.",
+          "Przepraszam panią, że przerywam.",
+          "Przepraszam Panią, że przerywam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.case-of-the-person-interrupted",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1191,
+    "section": "interrupting-and-holding-the-floor",
+    "requires": [
+      "pl.chunk.dopuszczac-do-glosu"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The host did not let Mr. Nowak speak. (The host is a woman. Use dopuścić.)",
+        "answers": [
+          "Prowadząca nie dopuściła pana Nowaka do głosu.",
+          "Prowadząca nie dopuściła do głosu pana Nowaka.",
+          "Pana Nowaka prowadząca nie dopuściła do głosu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.keeping-and-returning-the-turn",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1192,
+    "section": "interrupting-and-holding-the-floor",
+    "requires": [
+      "pl.chunk.pozwol-ze-skoncze"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "Please let me finish. (to a woman whom you call pani; use dać)",
+        "answers": [
+          "Proszę mi dać dokończyć.",
+          "Proszę mi dać skończyć.",
+          "Proszę dać mi dokończyć.",
+          "Proszę dać mi skończyć.",
+          "Niech mi pani da dokończyć.",
+          "Niech mi Pani da dokończyć.",
+          "Niech mi pani da skończyć.",
+          "Niech mi Pani da skończyć.",
+          "Niech pani mi da dokończyć.",
+          "Niech Pani mi da dokończyć.",
+          "Niech pani mi da skończyć.",
+          "Niech Pani mi da skończyć.",
+          "Niech pani da mi dokończyć.",
+          "Niech Pani da mi dokończyć.",
+          "Niech pani da mi skończyć.",
+          "Niech Pani da mi skończyć."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.sounds-of-a-listener",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1193,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "mm-hm (the small sound that tells a speaker to go on)",
+        "answers": [
+          "mhm",
+          "Mhm",
+          "yhm",
+          "Yhm",
+          "no",
+          "No"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.address-when-cutting-in",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1194,
+    "section": "interrupting-and-holding-the-floor",
+    "cards": {
+      "production": {
+        "instruction": "Say it to a man whom you call pan. Use niech.",
+        "prompt": "Mów, ja poczekam.",
+        "answers": [
+          "Niech pan mówi, ja poczekam.",
+          "Niech Pan mówi, ja poczekam.",
+          "Niech pan mówi, poczekam.",
+          "Niech Pan mówi, poczekam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.sedno",
+    "type": "word",
+    "level": "C1",
+    "rank": 9800,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sedno",
+        "promptIsTarget": true,
+        "answers": [
+          "the heart of the matter",
+          "heart of the matter",
+          "heart of a matter",
+          "gist",
+          "the gist",
+          "the point"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "gist, heart of a matter (one word)",
+        "answers": [
+          "sedno",
+          "Sedno"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.istota-rzeczy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9200,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "istota rzeczy",
+        "promptIsTarget": true,
+        "answers": [
+          "the essence of the matter",
+          "essence of the matter",
+          "the essence",
+          "essence of a matter",
+          "the crux of the matter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "essence of the matter (two words, with rzecz)",
+        "answers": [
+          "istota rzeczy",
+          "Istota rzeczy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.kwintesencja",
+    "type": "word",
+    "level": "C1",
+    "rank": 18500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kwintesencja",
+        "promptIsTarget": true,
+        "answers": [
+          "quintessence",
+          "the quintessence",
+          "essence"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "quintessence",
+        "answers": [
+          "kwintesencja",
+          "Kwintesencja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.mysl-przewodnia",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 17500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "myśl przewodnia",
+        "promptIsTarget": true,
+        "answers": [
+          "leading idea",
+          "the leading idea",
+          "guiding idea",
+          "the guiding idea",
+          "main theme"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "leading idea (two words)",
+        "answers": [
+          "myśl przewodnia",
+          "Myśl przewodnia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.tok-rozumowania",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 15500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tok rozumowania",
+        "promptIsTarget": true,
+        "answers": [
+          "train of reasoning",
+          "a train of reasoning",
+          "line of reasoning",
+          "a line of reasoning",
+          "reasoning",
+          "train of thought"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "train of reasoning (two words)",
+        "answers": [
+          "tok rozumowania",
+          "Tok rozumowania"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.punkt-wyjscia",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7800,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "punkt wyjścia",
+        "promptIsTarget": true,
+        "answers": [
+          "starting point",
+          "a starting point",
+          "point of departure",
+          "a point of departure"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "starting point (two words)",
+        "answers": [
+          "punkt wyjścia",
+          "Punkt wyjścia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.watek-poboczny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 20500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wątek poboczny, wątki poboczne",
+        "promptIsTarget": true,
+        "answers": [
+          "side thread",
+          "a side thread",
+          "side issue",
+          "a side issue",
+          "subplot",
+          "a subplot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "side thread, side issue (two words)",
+        "answers": [
+          "wątek poboczny, wątki poboczne",
+          "wątek poboczny",
+          "Wątek poboczny, wątki poboczne",
+          "Wątek poboczny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.drugorzedny",
+    "type": "word",
+    "level": "C1",
+    "rank": 13500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "drugorzędny",
+        "promptIsTarget": true,
+        "answers": [
+          "secondary",
+          "of secondary importance",
+          "minor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "secondary, less important",
+        "answers": [
+          "drugorzędny",
+          "drugorzędna",
+          "drugorzędne",
+          "Drugorzędny",
+          "Drugorzędna",
+          "Drugorzędne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.zasadniczy",
+    "type": "word",
+    "level": "C1",
+    "rank": 4300,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zasadniczy",
+        "promptIsTarget": true,
+        "answers": [
+          "fundamental",
+          "essential",
+          "basic",
+          "crucial",
+          "principal"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "fundamental, essential (it begins with za-)",
+        "answers": [
+          "zasadniczy",
+          "zasadnicza",
+          "zasadnicze",
+          "Zasadniczy",
+          "Zasadnicza",
+          "Zasadnicze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.plan-wypowiedzi",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 19500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "plan wypowiedzi",
+        "promptIsTarget": true,
+        "answers": [
+          "plan of what one will say",
+          "a plan of what one will say",
+          "plan of a talk",
+          "plan of what to say",
+          "speaking plan",
+          "outline of a talk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "plan of what one will say (two words)",
+        "answers": [
+          "plan wypowiedzi",
+          "Plan wypowiedzi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.skrotowo",
+    "type": "word",
+    "level": "C1",
+    "rank": 16500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "skrótowo",
+        "promptIsTarget": true,
+        "answers": [
+          "in a shortened form",
+          "in shortened form",
+          "in abbreviated form",
+          "in brief",
+          "briefly",
+          "sketchily"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in a shortened form (one word, from skrót)",
+        "answers": [
+          "skrótowo",
+          "Skrótowo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.pokrotce",
+    "type": "word",
+    "level": "C1",
+    "rank": 15000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pokrótce",
+        "promptIsTarget": true,
+        "answers": [
+          "briefly",
+          "in brief",
+          "in short"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "briefly (one word, formal, it begins with po-)",
+        "answers": [
+          "pokrótce",
+          "Pokrótce"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-pigulce",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 16000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w pigułce",
+        "promptIsTarget": true,
+        "answers": [
+          "in a nutshell",
+          "in brief",
+          "in miniature"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in a nutshell (the Polish has a pill)",
+        "answers": [
+          "w pigułce",
+          "W pigułce"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-zarysie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w zarysie",
+        "promptIsTarget": true,
+        "answers": [
+          "in outline",
+          "in broad outline",
+          "in rough outline"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in outline (two words)",
+        "answers": [
+          "w zarysie",
+          "W zarysie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.haslowo",
+    "type": "word",
+    "level": "C1",
+    "rank": 28000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hasłowo",
+        "promptIsTarget": true,
+        "answers": [
+          "in key words",
+          "in keywords",
+          "in catchwords",
+          "in note form"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in key words, in note form (one word)",
+        "answers": [
+          "hasłowo",
+          "Hasłowo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.tresciwy",
+    "type": "word",
+    "level": "C1",
+    "rank": 22000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "treściwy",
+        "promptIsTarget": true,
+        "answers": [
+          "pithy",
+          "meaty",
+          "full of substance",
+          "substantial",
+          "succinct",
+          "concise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "pithy, full of substance",
+        "answers": [
+          "treściwy",
+          "treściwa",
+          "treściwe",
+          "Treściwy",
+          "Treściwa",
+          "Treściwe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wlasnymi-slowami",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8700,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "własnymi słowami",
+        "promptIsTarget": true,
+        "answers": [
+          "in one’s own words",
+          "in one's own words",
+          "in your own words",
+          "in my own words"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in one’s own words (two words)",
+        "answers": [
+          "własnymi słowami",
+          "swoimi słowami",
+          "Własnymi słowami",
+          "Swoimi słowami"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.na-goraco",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8900,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "na gorąco",
+        "promptIsTarget": true,
+        "answers": [
+          "at once",
+          "while it is fresh",
+          "at once, while it is fresh",
+          "on the spot",
+          "in the heat of the moment",
+          "hot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "at once, while it is fresh (two words, with heat)",
+        "answers": [
+          "na gorąco",
+          "Na gorąco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.wyluskiwac",
+    "type": "word",
+    "level": "C1",
+    "rank": 26000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wyłuskiwać, wyłuskać",
+        "promptIsTarget": true,
+        "answers": [
+          "to pick out",
+          "pick out",
+          "to shell",
+          "to extract",
+          "to winnow out"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to pick out, as a pea from a pod",
+        "answers": [
+          "wyłuskiwać, wyłuskać",
+          "wyłuskiwać",
+          "wyłuskać",
+          "Wyłuskiwać, wyłuskać",
+          "Wyłuskiwać",
+          "Wyłuskać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.kondensowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 24000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kondensować, skondensować",
+        "promptIsTarget": true,
+        "answers": [
+          "to condense",
+          "condense"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to condense",
+        "answers": [
+          "kondensować, skondensować",
+          "kondensować",
+          "skondensować",
+          "Kondensować, skondensować",
+          "Kondensować",
+          "Skondensować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zdawac-sprawe",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 5600,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zdawać sprawę, zdać sprawę",
+        "promptIsTarget": true,
+        "answers": [
+          "to report",
+          "to give an account",
+          "report",
+          "give an account",
+          "to give an account of",
+          "to report on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to give an account of (two words, with sprawa)",
+        "answers": [
+          "zdawać sprawę, zdać sprawę",
+          "zdawać sprawę",
+          "zdać sprawę",
+          "Zdawać sprawę, zdać sprawę",
+          "Zdawać sprawę",
+          "Zdać sprawę"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.referowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 14000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "referować, zreferować",
+        "promptIsTarget": true,
+        "answers": [
+          "to report on",
+          "report on",
+          "to set out",
+          "to give a report on",
+          "to present"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to report on, to set out (one formal word)",
+        "answers": [
+          "referować, zreferować",
+          "referować",
+          "zreferować",
+          "Referować, zreferować",
+          "Referować",
+          "Zreferować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.splycac",
+    "type": "word",
+    "level": "C1",
+    "rank": 21000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "spłycać, spłycić",
+        "promptIsTarget": true,
+        "answers": [
+          "to make shallow",
+          "to oversimplify",
+          "make shallow",
+          "oversimplify",
+          "to trivialize"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to make shallow, to oversimplify",
+        "answers": [
+          "spłycać, spłycić",
+          "spłycać",
+          "spłycić",
+          "Spłycać, spłycić",
+          "Spłycać",
+          "Spłycić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.znieksztalcac",
+    "type": "word",
+    "level": "C1",
+    "rank": 14200,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zniekształcać, zniekształcić",
+        "promptIsTarget": true,
+        "answers": [
+          "to distort",
+          "distort",
+          "to deform",
+          "to twist"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to distort",
+        "answers": [
+          "zniekształcać, zniekształcić",
+          "zniekształcać",
+          "zniekształcić",
+          "Zniekształcać, zniekształcić",
+          "Zniekształcać",
+          "Zniekształcić"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.ogolnikowy",
+    "type": "word",
+    "level": "C1",
+    "rank": 19000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ogólnikowy",
+        "promptIsTarget": true,
+        "answers": [
+          "vague",
+          "general and vague",
+          "sweeping"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "vague, full of generalities",
+        "answers": [
+          "ogólnikowy",
+          "ogólnikowa",
+          "ogólnikowe",
+          "Ogólnikowy",
+          "Ogólnikowa",
+          "Ogólnikowe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wspolnota-mieszkaniowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9500,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wspólnota mieszkaniowa, wspólnoty mieszkaniowe",
+        "promptIsTarget": true,
+        "answers": [
+          "association of the owners of a building",
+          "homeowners association",
+          "homeowners’ association",
+          "homeowners' association",
+          "owners’ association",
+          "owners' association",
+          "association of apartment owners",
+          "condominium association",
+          "an association of the owners of a building"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "association of the owners of a building (two words)",
+        "answers": [
+          "wspólnota mieszkaniowa, wspólnoty mieszkaniowe",
+          "wspólnota mieszkaniowa",
+          "Wspólnota mieszkaniowa, wspólnoty mieszkaniowe",
+          "Wspólnota mieszkaniowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.fundusz-remontowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 16800,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "fundusz remontowy",
+        "promptIsTarget": true,
+        "answers": [
+          "repair fund",
+          "a repair fund",
+          "renovation fund",
+          "maintenance fund",
+          "the repair fund"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "repair fund (two words)",
+        "answers": [
+          "fundusz remontowy",
+          "fundusz remontowy, fundusze remontowe",
+          "Fundusz remontowy",
+          "Fundusz remontowy, fundusze remontowe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.klatka-schodowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7900,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "klatka schodowa, klatki schodowe",
+        "promptIsTarget": true,
+        "answers": [
+          "staircase",
+          "a staircase",
+          "stairwell",
+          "a stairwell"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "staircase, stairwell (two words)",
+        "answers": [
+          "klatka schodowa, klatki schodowe",
+          "klatka schodowa",
+          "klatka",
+          "Klatka schodowa, klatki schodowe",
+          "Klatka schodowa",
+          "Klatka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.patron",
+    "type": "word",
+    "level": "C1",
+    "rank": 6400,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "patron, patroni",
+        "promptIsTarget": true,
+        "answers": [
+          "patron",
+          "a patron",
+          "patron saint",
+          "namesake",
+          "person for whom a street is named",
+          "eponym"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "person for whom a street or a school is named",
+        "answers": [
+          "patron, patroni",
+          "patron",
+          "patronka",
+          "Patron, patroni",
+          "Patron",
+          "Patronka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.czujnosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 8300,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "czujność",
+        "promptIsTarget": true,
+        "answers": [
+          "watchfulness",
+          "vigilance",
+          "alertness"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "watchfulness, vigilance",
+        "answers": [
+          "czujność",
+          "Czujność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.korygowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 10800,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "korygować, skorygować",
+        "promptIsTarget": true,
+        "answers": [
+          "to correct",
+          "correct",
+          "to adjust",
+          "to rectify"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to correct (a borrowed word)",
+        "answers": [
+          "korygować, skorygować",
+          "korygować",
+          "skorygować",
+          "Korygować, skorygować",
+          "Korygować",
+          "Skorygować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.przelotny",
+    "type": "word",
+    "level": "C1",
+    "rank": 14800,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "przelotny",
+        "promptIsTarget": true,
+        "answers": [
+          "fleeting",
+          "passing",
+          "transient",
+          "brief"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "fleeting, passing",
+        "answers": [
+          "przelotny",
+          "przelotna",
+          "przelotne",
+          "Przelotny",
+          "Przelotna",
+          "Przelotne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.dojrzewac",
+    "type": "word",
+    "level": "C1",
+    "rank": 6900,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dojrzewać, dojrzeć",
+        "promptIsTarget": true,
+        "answers": [
+          "to mature",
+          "to ripen",
+          "mature",
+          "ripen",
+          "to grow up"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to mature, to ripen",
+        "answers": [
+          "dojrzewać, dojrzeć",
+          "dojrzewać",
+          "dojrzeć",
+          "Dojrzewać, dojrzeć",
+          "Dojrzewać",
+          "Dojrzeć"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.arytmia",
+    "type": "word",
+    "level": "C1",
+    "rank": 17000,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "arytmia, arytmie",
+        "promptIsTarget": true,
+        "answers": [
+          "arrhythmia",
+          "an arrhythmia",
+          "irregular heartbeat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "arrhythmia",
+        "answers": [
+          "arytmia, arytmie",
+          "arytmia",
+          "Arytmia, arytmie",
+          "Arytmia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.niemoc",
+    "type": "word",
+    "level": "C1",
+    "rank": 12700,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niemoc",
+        "promptIsTarget": true,
+        "answers": [
+          "powerlessness",
+          "impotence",
+          "weakness",
+          "lack of strength",
+          "helplessness"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "powerlessness, lack of strength (one word)",
+        "answers": [
+          "niemoc",
+          "Niemoc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-mgnieniu-oka",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 9400,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w mgnieniu oka",
+        "promptIsTarget": true,
+        "answers": [
+          "in the twinkling of an eye",
+          "in the blink of an eye",
+          "in a flash",
+          "in no time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in the twinkling of an eye (three words)",
+        "answers": [
+          "w mgnieniu oka",
+          "W mgnieniu oka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.w-najwiekszym-skrocie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 15200,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "w największym skrócie",
+        "promptIsTarget": true,
+        "answers": [
+          "in the fewest words",
+          "very briefly",
+          "in a word",
+          "to put it very briefly",
+          "in the briefest terms"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "in the fewest words (three words, with skrót)",
+        "answers": [
+          "w największym skrócie",
+          "W największym skrócie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.krotko-i-na-temat",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 16200,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "krótko i na temat",
+        "promptIsTarget": true,
+        "answers": [
+          "brief and to the point",
+          "short and to the point",
+          "short and sweet"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "brief and to the point (it ends with the word for subject)",
+        "answers": [
+          "krótko i na temat",
+          "Krótko i na temat"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.podsumowujac",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7300,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "podsumowując",
+        "promptIsTarget": true,
+        "answers": [
+          "to sum up",
+          "summing up",
+          "in summary",
+          "in conclusion"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to sum up (one word, said at the end of a talk)",
+        "answers": [
+          "podsumowując",
+          "Podsumowując"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.i-to-by-bylo-na-tyle",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 14600,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "i to by było na tyle",
+        "promptIsTarget": true,
+        "answers": [
+          "and that is about all",
+          "and that's about all",
+          "and that’s about all",
+          "and that would be all",
+          "that’s about it",
+          "that's about it",
+          "that is about all"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "and that is about all (it closes a talk, half in jest)",
+        "answers": [
+          "i to by było na tyle",
+          "to by było na tyle",
+          "I to by było na tyle",
+          "To by było na tyle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.tyle-w-temacie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 17800,
+    "section": "summarizing-aloud",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tyle w temacie",
+        "promptIsTarget": true,
+        "answers": [
+          "that is all there is to say",
+          "that's all there is to say",
+          "that’s all there is to say",
+          "end of story",
+          "enough said"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "that is all there is to say (colloquial, it closes the matter)",
+        "answers": [
+          "tyle w temacie",
+          "i tyle w temacie",
+          "Tyle w temacie",
+          "I tyle w temacie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.order-of-a-spoken-summary",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1181,
+    "section": "summarizing-aloud",
+    "requires": [
+      "pl.chunk.w-najwiekszym-skrocie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The point is that the meeting is on Friday.",
+        "answers": [
+          "Chodzi o to, że zebranie jest w piątek.",
+          "Chodzi o to, że to zebranie jest w piątek.",
+          "Chodzi o to, że zebranie będzie w piątek.",
+          "Rzecz w tym, że zebranie jest w piątek."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.noun-for-a-clause-in-a-summary",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1182,
+    "section": "summarizing-aloud",
+    "requires": [
+      "pl.chunk.fundusz-remontowy"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Use a noun made from a verb.",
+        "prompt": "The second point is the repair of the elevator.",
+        "answers": [
+          "Drugi punkt to naprawa windy.",
+          "Punkt drugi to naprawa windy.",
+          "Drugim punktem jest naprawa windy.",
+          "Punktem drugim jest naprawa windy.",
+          "Drugi punkt: naprawa windy."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.tenses-of-a-summary",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1183,
+    "section": "summarizing-aloud",
+    "requires": [
+      "pl.chunk.wspolnota-mieszkaniowa"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Use a form in -no.",
+        "prompt": "It was agreed that the gate would be closed at night.",
+        "answers": [
+          "Ustalono, że brama będzie zamknięta w nocy.",
+          "Ustalono, że brama będzie zamknięta na noc.",
+          "Ustalono, że w nocy brama będzie zamknięta.",
+          "Ustalono, że brama będzie zamykana na noc.",
+          "Ustalono, że brama będzie w nocy zamknięta.",
+          "Uzgodniono, że brama będzie zamknięta w nocy.",
+          "Postanowiono, że brama będzie zamknięta w nocy."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.three-lengths-of-a-summary",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1184,
+    "section": "summarizing-aloud",
+    "requires": [
+      "pl.word.haslowo"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Use the perfective of zdawać sprawę.",
+        "prompt": "He gave an account of the meeting in one minute.",
+        "answers": [
+          "Zdał sprawę z zebrania w jedną minutę.",
+          "On zdał sprawę z zebrania w jedną minutę.",
+          "Zdał sprawę z zebrania w minutę.",
+          "W jedną minutę zdał sprawę z zebrania.",
+          "W minutę zdał sprawę z zebrania.",
+          "Zdał sprawę ze spotkania w jedną minutę.",
+          "Zdał sprawę ze spotkania w minutę."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.faults-of-a-summary",
+    "type": "construction",
+    "level": "C1",
+    "rank": 1185,
+    "section": "summarizing-aloud",
+    "requires": [
+      "pl.verb.splycac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "So much for the author. In my opinion she is right. (The author is a woman. Begin with *Tyle*.)",
+        "answers": [
+          "Tyle autorka. Moim zdaniem ma rację.",
+          "Tyle autorka. Moim zdaniem ona ma rację.",
+          "Tyle autorka. Według mnie ma rację.",
+          "Tyle autorka. Uważam, że ma rację."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.egzamin-ustny",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7600,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "egzamin ustny, egzaminy ustne",
+        "promptIsTarget": true,
+        "answers": [
+          "oral examination",
+          "an oral examination",
+          "oral exam",
+          "an oral exam"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "oral examination",
+        "answers": [
+          "egzamin ustny, egzaminy ustne",
+          "Egzamin ustny, egzaminy ustne",
+          "egzamin ustny",
+          "Egzamin ustny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.probny-egzamin",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7617,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "próbny egzamin, próbne egzaminy",
+        "promptIsTarget": true,
+        "answers": [
+          "mock examination",
+          "a mock examination",
+          "mock exam",
+          "practice examination",
+          "practice exam"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "mock examination",
+        "answers": [
+          "próbny egzamin, próbne egzaminy",
+          "Próbny egzamin, próbne egzaminy",
+          "próbny egzamin",
+          "Próbny egzamin",
+          "egzamin próbny, egzaminy próbne",
+          "Egzamin próbny, egzaminy próbne",
+          "egzamin próbny",
+          "Egzamin próbny"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.komisja-egzaminacyjna",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7634,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "komisja egzaminacyjna, komisje egzaminacyjne",
+        "promptIsTarget": true,
+        "answers": [
+          "examining board",
+          "an examining board",
+          "board of examiners",
+          "examination board"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "examining board",
+        "answers": [
+          "komisja egzaminacyjna, komisje egzaminacyjne",
+          "Komisja egzaminacyjna, komisje egzaminacyjne",
+          "komisja egzaminacyjna",
+          "Komisja egzaminacyjna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.egzaminator",
+    "type": "word",
+    "level": "C1",
+    "rank": 7651,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "egzaminator, egzaminatorzy",
+        "promptIsTarget": true,
+        "answers": [
+          "examiner",
+          "an examiner"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "examiner (a man)",
+        "answers": [
+          "egzaminator, egzaminatorzy",
+          "Egzaminator, egzaminatorzy",
+          "egzaminator",
+          "Egzaminator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.zdajacy",
+    "type": "word",
+    "level": "C1",
+    "rank": 7668,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zdający, zdająca",
+        "promptIsTarget": true,
+        "answers": [
+          "candidate",
+          "a candidate",
+          "candidate at an examination",
+          "examinee"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "candidate at an examination (give the form for a man, or both forms)",
+        "answers": [
+          "zdający, zdająca",
+          "Zdający, zdająca",
+          "zdający",
+          "Zdający"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.zdawac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7685,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zdawać, zdać",
+        "promptIsTarget": true,
+        "answers": [
+          "to take (an examination), to pass (it)",
+          "to take an examination, to pass it",
+          "to take an exam, to pass an exam",
+          "to take, to pass",
+          "to pass"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, both kinds of verb.",
+        "prompt": "to take an examination, to pass an examination",
+        "answers": [
+          "zdawać, zdać",
+          "Zdawać, zdać",
+          "zdawać egzamin, zdać egzamin",
+          "Zdawać egzamin, zdać egzamin",
+          "zdawać, zdać egzamin",
+          "Zdawać, zdać egzamin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.losowac",
+    "type": "word",
+    "level": "C1",
+    "rank": 7702,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "losować, wylosować",
+        "promptIsTarget": true,
+        "answers": [
+          "to draw by lot",
+          "to draw",
+          "to draw lots"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, both kinds of verb.",
+        "prompt": "to draw by lot",
+        "answers": [
+          "losować, wylosować",
+          "Losować, wylosować",
+          "losować",
+          "Losować",
+          "wylosować",
+          "Wylosować"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zestaw-pytan",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7719,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zestaw pytań, zestawy pytań",
+        "promptIsTarget": true,
+        "answers": [
+          "set of questions",
+          "a set of questions"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "set of questions",
+        "answers": [
+          "zestaw pytań, zestawy pytań",
+          "Zestaw pytań, zestawy pytań",
+          "zestaw pytań",
+          "Zestaw pytań"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.punktacja",
+    "type": "word",
+    "level": "C1",
+    "rank": 7736,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "punktacja",
+        "promptIsTarget": true,
+        "answers": [
+          "scoring",
+          "points system",
+          "the scoring",
+          "point system"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "scoring (at an examination)",
+        "answers": [
+          "punktacja",
+          "Punktacja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.certyfikat",
+    "type": "word",
+    "level": "C1",
+    "rank": 7753,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "certyfikat, certyfikaty",
+        "promptIsTarget": true,
+        "answers": [
+          "certificate",
+          "a certificate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "certificate (of a language or a skill)",
+        "answers": [
+          "certyfikat, certyfikaty",
+          "Certyfikat, certyfikaty",
+          "certyfikat",
+          "Certyfikat"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.celujacy",
+    "type": "word",
+    "level": "C1",
+    "rank": 7770,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "celujący",
+        "promptIsTarget": true,
+        "answers": [
+          "excellent",
+          "excellent, the highest mark",
+          "top (of a grade)",
+          "outstanding"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "excellent (of the highest mark in a Polish school)",
+        "answers": [
+          "celujący",
+          "Celujący"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.bieglosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 7787,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "biegłość",
+        "promptIsTarget": true,
+        "answers": [
+          "proficiency"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "proficiency (in a language)",
+        "answers": [
+          "biegłość",
+          "Biegłość"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.plynnosc",
+    "type": "word",
+    "level": "C1",
+    "rank": 7804,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "płynność",
+        "promptIsTarget": true,
+        "answers": [
+          "fluency"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "fluency",
+        "answers": [
+          "płynność",
+          "Płynność"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zasob-slownictwa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7821,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zasób słownictwa",
+        "promptIsTarget": true,
+        "answers": [
+          "stock of words",
+          "a stock of words",
+          "vocabulary",
+          "range of vocabulary"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "stock of words (that a person knows)",
+        "answers": [
+          "zasób słownictwa",
+          "Zasób słownictwa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.wypowiedz-monologowa",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7838,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "wypowiedź monologowa, wypowiedzi monologowe",
+        "promptIsTarget": true,
+        "answers": [
+          "talk given alone",
+          "a talk given alone",
+          "monologue",
+          "a monologue"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "talk given alone (at an examination)",
+        "answers": [
+          "wypowiedź monologowa, wypowiedzi monologowe",
+          "Wypowiedź monologowa, wypowiedzi monologowe",
+          "wypowiedź monologowa",
+          "Wypowiedź monologowa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.ustosunkowac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 7855,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ustosunkować się",
+        "promptIsTarget": true,
+        "answers": [
+          "to take a position on",
+          "to take a position",
+          "to respond to",
+          "to take a stand on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to take a position on (with do)",
+        "answers": [
+          "ustosunkować się",
+          "Ustosunkować się",
+          "ustosunkować się do",
+          "Ustosunkować się do",
+          "ustosunkowywać się, ustosunkować się",
+          "Ustosunkowywać się, ustosunkować się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.namysl",
+    "type": "word",
+    "level": "C1",
+    "rank": 7872,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "namysł",
+        "promptIsTarget": true,
+        "answers": [
+          "thought",
+          "thought before one speaks",
+          "reflection",
+          "consideration"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "thought (before one speaks or acts)",
+        "answers": [
+          "namysł",
+          "Namysł"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zebrac-mysli",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7889,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zebrać myśli",
+        "promptIsTarget": true,
+        "answers": [
+          "to collect one’s thoughts",
+          "to collect one's thoughts",
+          "to gather one’s thoughts",
+          "to gather one's thoughts",
+          "to collect my thoughts"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to collect one’s thoughts",
+        "answers": [
+          "zebrać myśli",
+          "Zebrać myśli",
+          "zbierać myśli, zebrać myśli",
+          "Zbierać myśli, zebrać myśli"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.zyskac-na-czasie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7906,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zyskać na czasie",
+        "promptIsTarget": true,
+        "answers": [
+          "to gain time",
+          "to buy time",
+          "to play for time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to gain time",
+        "answers": [
+          "zyskać na czasie",
+          "Zyskać na czasie",
+          "zyskiwać na czasie, zyskać na czasie",
+          "Zyskiwać na czasie, zyskać na czasie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.opanowanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 7923,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "opanowanie",
+        "promptIsTarget": true,
+        "answers": [
+          "composure",
+          "self-control"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "composure",
+        "answers": [
+          "opanowanie",
+          "Opanowanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.pewnosc-siebie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7940,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pewność siebie",
+        "promptIsTarget": true,
+        "answers": [
+          "self-confidence",
+          "confidence",
+          "self-assurance"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "self-confidence",
+        "answers": [
+          "pewność siebie",
+          "Pewność siebie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.kontakt-wzrokowy",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7957,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kontakt wzrokowy",
+        "promptIsTarget": true,
+        "answers": [
+          "eye contact"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "eye contact",
+        "answers": [
+          "kontakt wzrokowy",
+          "Kontakt wzrokowy"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.miec-za-soba",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7974,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mieć za sobą",
+        "promptIsTarget": true,
+        "answers": [
+          "to have behind one",
+          "to have behind oneself",
+          "to have something behind one",
+          "to have (something) behind you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to have (something) behind one",
+        "answers": [
+          "mieć za sobą",
+          "Mieć za sobą",
+          "mieć coś za sobą",
+          "Mieć coś za sobą"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.dobrnac-do-konca",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 7991,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dobrnąć do końca",
+        "promptIsTarget": true,
+        "answers": [
+          "to get through to the end",
+          "to get to the end",
+          "to struggle through to the end"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to get through to the end (with difficulty)",
+        "answers": [
+          "dobrnąć do końca",
+          "Dobrnąć do końca"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.ukoronowanie",
+    "type": "word",
+    "level": "C1",
+    "rank": 8008,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ukoronowanie",
+        "promptIsTarget": true,
+        "answers": [
+          "crowning achievement",
+          "crowning",
+          "a crowning",
+          "the crowning achievement"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "crowning achievement",
+        "answers": [
+          "ukoronowanie",
+          "Ukoronowanie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.dorownywac",
+    "type": "word",
+    "level": "C1",
+    "rank": 8025,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dorównywać, dorównać",
+        "promptIsTarget": true,
+        "answers": [
+          "to equal, to match",
+          "to equal",
+          "to match",
+          "to be a match for"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, both kinds of verb.",
+        "prompt": "to equal, to match (someone)",
+        "answers": [
+          "dorównywać, dorównać",
+          "Dorównywać, dorównać",
+          "dorównywać",
+          "Dorównywać",
+          "dorównać",
+          "Dorównać"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.znienacka",
+    "type": "word",
+    "level": "C1",
+    "rank": 8042,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "znienacka",
+        "promptIsTarget": true,
+        "answers": [
+          "without warning",
+          "out of the blue",
+          "suddenly",
+          "all of a sudden",
+          "unexpectedly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "without warning (in one word)",
+        "answers": [
+          "znienacka",
+          "Znienacka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.zadowalajacy",
+    "type": "word",
+    "level": "C1",
+    "rank": 8059,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zadowalający",
+        "promptIsTarget": true,
+        "answers": [
+          "satisfactory",
+          "good enough"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "satisfactory",
+        "answers": [
+          "zadowalający",
+          "Zadowalający"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.rozwiewac-sie",
+    "type": "word",
+    "level": "C1",
+    "rank": 8076,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rozwiewać się, rozwiać się",
+        "promptIsTarget": true,
+        "answers": [
+          "to be scattered, to vanish",
+          "to vanish",
+          "to be scattered",
+          "to be dispelled",
+          "to disperse",
+          "to clear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, both kinds of verb.",
+        "prompt": "to be scattered, to vanish (of fog, hopes, or doubts)",
+        "answers": [
+          "rozwiewać się, rozwiać się",
+          "Rozwiewać się, rozwiać się",
+          "rozwiewać się",
+          "Rozwiewać się",
+          "rozwiać się",
+          "Rozwiać się"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.noun.malec",
+    "type": "word",
+    "level": "C1",
+    "rank": 8093,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "malec, malcy",
+        "promptIsTarget": true,
+        "answers": [
+          "little boy",
+          "a little boy",
+          "small boy",
+          "little fellow",
+          "little chap"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, with its plural.",
+        "prompt": "little boy (one word, slightly bookish)",
+        "answers": [
+          "malec, malcy",
+          "Malec, malcy",
+          "malec",
+          "Malec"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.raptownie",
+    "type": "word",
+    "level": "C1",
+    "rank": 8110,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "raptownie",
+        "promptIsTarget": true,
+        "answers": [
+          "abruptly",
+          "suddenly",
+          "all of a sudden"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "abruptly",
+        "answers": [
+          "raptownie",
+          "Raptownie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.katem-oka",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8127,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "kątem oka",
+        "promptIsTarget": true,
+        "answers": [
+          "out of the corner of one’s eye",
+          "out of the corner of one's eye",
+          "out of the corner of my eye",
+          "from the corner of one’s eye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "out of the corner of one’s eye",
+        "answers": [
+          "kątem oka",
+          "Kątem oka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.znac-sie-jak-lyse-konie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8144,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "znać się jak łyse konie",
+        "promptIsTarget": true,
+        "answers": [
+          "to know each other inside out",
+          "to know each other very well",
+          "to know each other like bald horses"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "to know each other inside out (like bald horses)",
+        "answers": [
+          "znać się jak łyse konie",
+          "Znać się jak łyse konie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.ziarnko-do-ziarnka",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8161,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ziarnko do ziarnka",
+        "promptIsTarget": true,
+        "answers": [
+          "little by little it adds up",
+          "grain to grain",
+          "grain by grain",
+          "little by little",
+          "many a little makes a mickle"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "little by little it adds up (grain to grain)",
+        "answers": [
+          "ziarnko do ziarnka",
+          "Ziarnko do ziarnka",
+          "ziarnko do ziarnka, a zbierze się miarka",
+          "Ziarnko do ziarnka, a zbierze się miarka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.verb.odwlekac",
+    "type": "word",
+    "level": "C1",
+    "rank": 8178,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "odwlekać, odwlec",
+        "promptIsTarget": true,
+        "answers": [
+          "to put off, to delay",
+          "to put off",
+          "to delay",
+          "to postpone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish, both kinds of verb.",
+        "prompt": "to put off, to delay",
+        "answers": [
+          "odwlekać, odwlec",
+          "Odwlekać, odwlec",
+          "odwlekać",
+          "Odwlekać",
+          "odwlec",
+          "Odwlec"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.word.prawidlowo",
+    "type": "word",
+    "level": "C1",
+    "rank": 8195,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prawidłowo",
+        "promptIsTarget": true,
+        "answers": [
+          "correctly",
+          "properly",
+          "right"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "correctly (a slightly formal word)",
+        "answers": [
+          "prawidłowo",
+          "Prawidłowo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.niech-sie-zastanowie",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8212,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "niech się zastanowię",
+        "promptIsTarget": true,
+        "answers": [
+          "let me think",
+          "let me think about it",
+          "let me think it over"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "let me think",
+        "answers": [
+          "niech się zastanowię",
+          "Niech się zastanowię"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.czy-moge-prosic-o-powtorzenie-pytania",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8229,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "czy mogę prosić o powtórzenie pytania?",
+        "promptIsTarget": true,
+        "answers": [
+          "may I ask you to repeat the question?",
+          "could you repeat the question?",
+          "could you please repeat the question?",
+          "may I ask you to repeat the question",
+          "can I ask you to repeat the question?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "may I ask you to repeat the question?",
+        "answers": [
+          "czy mogę prosić o powtórzenie pytania?",
+          "Czy mogę prosić o powtórzenie pytania?",
+          "czy mogę poprosić o powtórzenie pytania?",
+          "Czy mogę poprosić o powtórzenie pytania?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.jesli-dobrze-rozumiem",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8246,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jeśli dobrze rozumiem",
+        "promptIsTarget": true,
+        "answers": [
+          "if I understand rightly",
+          "if I understand correctly",
+          "if I understand you correctly",
+          "if I understand well"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "if I understand rightly",
+        "answers": [
+          "jeśli dobrze rozumiem",
+          "Jeśli dobrze rozumiem",
+          "jeżeli dobrze rozumiem",
+          "Jeżeli dobrze rozumiem"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.poszlo-jak-z-platka",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8263,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "poszło jak z płatka",
+        "promptIsTarget": true,
+        "answers": [
+          "it went without a hitch",
+          "it went smoothly",
+          "it went like clockwork"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "it went without a hitch",
+        "answers": [
+          "poszło jak z płatka",
+          "Poszło jak z płatka"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.chunk.oby-tak-dalej",
+    "type": "chunk",
+    "level": "C1",
+    "rank": 8280,
+    "section": "the-oral-examination",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oby tak dalej",
+        "promptIsTarget": true,
+        "answers": [
+          "may it go on so",
+          "may it continue",
+          "keep it up",
+          "long may it last"
+        ]
+      },
+      "production": {
+        "instruction": "Give the Polish.",
+        "prompt": "may it go on so",
+        "answers": [
+          "oby tak dalej",
+          "Oby tak dalej"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.taking-and-passing-an-examination",
+    "type": "construction",
+    "level": "C1",
+    "rank": 8297,
+    "section": "the-oral-examination",
+    "requires": [
+      "pl.verb.zdawac"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "She took the examination in May, but she did not pass.",
+        "answers": [
+          "Zdawała egzamin w maju, ale nie zdała.",
+          "Zdawała egzamin w maju, ale go nie zdała.",
+          "Zdawała ten egzamin w maju, ale nie zdała.",
+          "Zdawała ten egzamin w maju, ale go nie zdała.",
+          "Ona zdawała egzamin w maju, ale nie zdała.",
+          "Ona zdawała egzamin w maju, ale go nie zdała.",
+          "W maju zdawała egzamin, ale nie zdała.",
+          "W maju zdawała egzamin, ale go nie zdała.",
+          "Zdawała w maju egzamin, ale nie zdała.",
+          "Zdawała egzamin w maju, lecz nie zdała."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.announcing-ones-own-next-step",
+    "type": "construction",
+    "level": "C1",
+    "rank": 8302,
+    "section": "the-oral-examination",
+    "requires": [
+      "pl.chunk.wypowiedz-monologowa"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I will now pass to the second point.",
+        "answers": [
+          "Przejdę teraz do drugiego punktu.",
+          "Teraz przejdę do drugiego punktu.",
+          "Przejdę do drugiego punktu.",
+          "Przechodzę teraz do drugiego punktu.",
+          "Teraz przechodzę do drugiego punktu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.niech-for-oneself",
+    "type": "construction",
+    "level": "C1",
+    "rank": 8307,
+    "section": "the-oral-examination",
+    "requires": [
+      "pl.chunk.zebrac-mysli",
+      "pl.chunk.niech-sie-zastanowie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. Begin with niech.",
+        "prompt": "Let me collect my thoughts.",
+        "answers": [
+          "Niech zbiorę myśli.",
+          "Niech tylko zbiorę myśli."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.giving-back-a-question",
+    "type": "construction",
+    "level": "C1",
+    "rank": 8312,
+    "section": "the-oral-examination",
+    "requires": [
+      "pl.chunk.jesli-dobrze-rozumiem"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish. You are speaking to a man.",
+        "prompt": "You are asking whether I agree with the author.",
+        "answers": [
+          "Pyta pan, czy zgadzam się z autorem.",
+          "Pyta pan, czy się zgadzam z autorem.",
+          "Pan pyta, czy zgadzam się z autorem.",
+          "Pan pyta, czy się zgadzam z autorem.",
+          "Pyta pan, czy zgadzam się z autorką.",
+          "Pyta pan, czy się zgadzam z autorką."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.disagreeing-with-an-examiner",
+    "type": "construction",
+    "level": "C1",
+    "rank": 8317,
+    "section": "the-oral-examination",
+    "requires": [
+      "pl.verb.ustosunkowac-sie"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "I find it hard to agree with that, but I understand this argument.",
+        "answers": [
+          "Trudno mi się z tym zgodzić, ale rozumiem ten argument.",
+          "Trudno mi zgodzić się z tym, ale rozumiem ten argument.",
+          "Trudno mi się z tym zgodzić, lecz rozumiem ten argument.",
+          "Trudno mi się zgodzić z tym, ale rozumiem ten argument."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pl.rule.what-examiners-mark",
+    "type": "construction",
+    "level": "C1",
+    "rank": 8322,
+    "section": "the-oral-examination",
+    "requires": [
+      "pl.noun.plynnosc",
+      "pl.noun.zdajacy"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into Polish.",
+        "prompt": "The candidate got the most points for fluency. (The candidate is a woman.)",
+        "answers": [
+          "Zdająca dostała najwięcej punktów za płynność.",
+          "Najwięcej punktów zdająca dostała za płynność.",
+          "Zdająca otrzymała najwięcej punktów za płynność.",
+          "Najwięcej punktów zdająca otrzymała za płynność.",
+          "Kandydatka dostała najwięcej punktów za płynność.",
+          "Zdająca zdobyła najwięcej punktów za płynność."
+        ]
+      }
+    }
   }
 ]

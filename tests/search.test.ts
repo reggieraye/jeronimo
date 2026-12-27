@@ -67,10 +67,11 @@ describe('search within a course', () => {
 describe('the end of a course', () => {
   it('is not reached in a course whose last level is not written', async () => {
     const { closesCourse } = await import('../src/shared/course');
-    const last = pack.sections.at(-1)!.id;
-    expect(closesCourse(pack, last)).toBe(false);
-    // A course of one whole level, the last one, ends with its last section.
+    // A course whose last written level is B2 has no end yet.
     const unit = pack.manifest.course[0]!.units[0]!;
+    const short = { ...pack, manifest: { ...pack.manifest, course: [{ level: 'B2', units: [unit] }] }, sections: pack.sections.slice(0, unit.sections.length) };
+    expect(closesCourse(short, short.sections.at(-1)!.id)).toBe(false);
+    // A course of one whole level, the last one, ends with its last section.
     const cut = { ...pack, manifest: { ...pack.manifest, course: [{ level: 'C1', units: [unit] }] }, sections: pack.sections.slice(0, unit.sections.length) };
     expect(closesCourse(cut, cut.sections.at(-1)!.id)).toBe(true);
     expect(closesCourse(cut, cut.sections[0]!.id)).toBe(false);
