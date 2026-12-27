@@ -43,7 +43,8 @@
       "(?<!\\p{L})[Pp]owinn(am|yśmy)(?!\\p{L})",
       "(?<!\\p{L})\\p{L}+łyśmy(?!\\p{L})",
       "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo]|[Cc]hoć|[Cc]hociaż)?bym (\\p{L}+ ){0,2}\\p{L}+ła(?!\\p{L})",
-      "[Cc]iekawa jestem(?!\\p{L})"
+      "[Cc]iekawa jestem(?!\\p{L})",
+      "(?<!\\p{L})[Jj]a (\\p{L}+ ){0,1}\\p{L}{3,}ła(?!\\p{L})"
     ],
     "male": [
       "([Mm]am na imię|[Jj]estem|[Nn]azywam się) (Marek|Piotr|Jan|Adam|Tomasz|Paweł|Krzysztof|Andrzej|Michał|Jakub|Staszek|Wojtek|Marcin|Tomek|Karol)(?!\\p{L})",
@@ -53,7 +54,8 @@
       "[Bb]ęd(ę|ziesz) (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
       "(?<!\\p{L})[Pp]owinienem(?!\\p{L})",
       "(?<!\\p{L})([Żż]e|[Gg]dy|[Jj]ak|[Oo]|[Cc]hoć|[Cc]hociaż)?bym (\\p{L}+ ){0,2}\\p{L}+ł(?!\\p{L})",
-      "[Cc]iekaw jestem(?!\\p{L})"
+      "[Cc]iekaw jestem(?!\\p{L})",
+      "(?<!\\p{L})[Jj]a (\\p{L}+ ){0,1}\\p{L}{3,}ał(?!\\p{L})"
     ]
   },
   "welcome": {
@@ -1116,22 +1118,29 @@
           "title": "Regional Polish",
           "sections": [
             {
-              "title": "Kraków and Warsaw Words"
+              "title": "Kraków and Warsaw Words",
+              "file": "sections/krakow-and-warsaw-words.json",
+              "draft": true
             },
             {
-              "title": "Silesia"
+              "title": "Silesia",
+              "file": "sections/silesia-pl.json",
+              "draft": true
             },
             {
-              "title": "The Highlanders of Podhale"
+              "title": "The Highlanders of Podhale",
+              "file": "sections/the-highlanders-of-podhale.json",
+              "draft": true
             },
             {
-              "title": "The Eastern Borderlands"
+              "title": "The Eastern Borderlands",
+              "file": "sections/the-eastern-borderlands.json",
+              "draft": true
             },
             {
-              "title": "Kashubian, a Language of Its Own"
-            },
-            {
-              "title": "Review Test"
+              "title": "Kashubian, a Language of Its Own",
+              "file": "sections/kashubian.json",
+              "draft": true
             }
           ]
         },
