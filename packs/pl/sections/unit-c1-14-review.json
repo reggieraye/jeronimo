@@ -1,0 +1,714 @@
+{
+  "id": "unit-c1-14-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: wieczór kabaretu „Krzywa Kurtyna”",
+        "english": "Test: an evening of the cabaret „Krzywa Kurtyna”"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o jednym wieczorze. Pierwszego kwietnia mały kabaret „Krzywa Kurtyna” gra w piwnicy pod piekarnią. Kabaret i ludzie są wymyśleni, ale każdy cytat, przy którym stoi autor albo tytuł, jest prawdziwy i znasz go z lekcji. Dyrektor kabaretu nazywa się Huczek, a piekarz nazywa się Cichosz. To nazwiska znaczące: Huczek krzyczy, a Cichosz mówi cicho i właśnie stawia mur przez środek podwórka. Wieczór prowadzi konferansjerka Bogna, dziadek Edmund opowiada kawały, a Lena pisze o wszystkim do gazety. Przed występem aktorzy powtarzają znane wersy i każdy zapomina ostatniego słowa. Uzupełnij lukę. Brakujące słowo rymuje się z końcem jednego z wersów, które stoją przed nim. W nawiasie jest wskazówka, co ono znaczy. Możesz napisać tylko to słowo albo cały ostatni wers.",
+                "english": "This test tells of one evening. On the first of April the small cabaret „Krzywa Kurtyna”, _The Crooked Curtain_, plays in the cellar under a bakery. The cabaret and the people are invented, but every quotation that has an author or a title beside it is real, and you know it from the lessons. The director of the cabaret is called Huczek, and the baker is called Cichosz. These are telling names: Huczek shouts, and Cichosz speaks softly and is just now putting up a wall through the middle of the yard. The compère Bogna leads the evening, Grandfather Edmund tells jokes, and Lena writes about it all for the newspaper. Before the show the actors go over well-known lines, and each of them forgets the last word. Fill in the gap. The missing word rhymes with the end of one of the lines that stand before it. In the parentheses is a hint of what it means. You can write only that word or the whole last line."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Boy, „O bardzo niegrzecznej literaturze polskiej i jej strapionej ciotce”: „Modernista — znaczy chłopak, / Co wszystko robi na ___”. (odwrotnie, niż trzeba)",
+                  "answers": [
+                    "opak",
+                    "Opak",
+                    "na opak",
+                    "Na opak",
+                    "Co wszystko robi na opak",
+                    "Modernista — znaczy chłopak, / Co wszystko robi na opak",
+                    "Modernista — znaczy chłopak, Co wszystko robi na opak"
+                  ],
+                  "items": [
+                    "pl.word.na-opak",
+                    "pl.noun.modernista",
+                    "pl.rule.high-and-low-rhyme"
+                  ]
+                },
+                {
+                  "prompt": "Z tego samego wiersza Boya: „On rozeprze się wygodnie, / Obie ręce włoży w ___”. (ubranie, które zakrywa nogi)",
+                  "answers": [
+                    "spodnie",
+                    "Spodnie",
+                    "w spodnie",
+                    "Obie ręce włoży w spodnie",
+                    "On rozeprze się wygodnie, / Obie ręce włoży w spodnie",
+                    "On rozeprze się wygodnie, Obie ręce włoży w spodnie"
+                  ],
+                  "items": [
+                    "pl.rule.high-and-low-rhyme"
+                  ]
+                },
+                {
+                  "prompt": "Papkin w „Zemście”: „Mądry w radzie, dzielny w boju, / Dusza wojny, wróg ___”. (czas bez wojny)",
+                  "answers": [
+                    "pokoju",
+                    "Pokoju",
+                    "wróg pokoju",
+                    "Dusza wojny, wróg pokoju",
+                    "Mądry w radzie, dzielny w boju, / Dusza wojny, wróg pokoju",
+                    "Mądry w radzie, dzielny w boju, Dusza wojny, wróg pokoju"
+                  ],
+                  "items": [
+                    "pl.rule.grammar-of-a-boast",
+                    "pl.word.dzielny"
+                  ]
+                },
+                {
+                  "prompt": "Klara w „Ślubach panieńskich”: „Anielo! ręka! powtórzmy tu śluby / Nam wiecznej chwały, a im wiecznej ___”. (nieszczęście, po którym nic nie zostaje)",
+                  "answers": [
+                    "zguby",
+                    "Zguby",
+                    "wiecznej zguby",
+                    "a im wiecznej zguby",
+                    "Nam wiecznej chwały, a im wiecznej zguby",
+                    "Anielo! ręka! powtórzmy tu śluby / Nam wiecznej chwały, a im wiecznej zguby",
+                    "Anielo! ręka! powtórzmy tu śluby Nam wiecznej chwały, a im wiecznej zguby"
+                  ],
+                  "items": [
+                    "pl.noun.zguba",
+                    "pl.word.sluby"
+                  ]
+                },
+                {
+                  "prompt": "Oficer w trzeciej części „Dziadów”: „Wszak to już mija wiek, / Jak z Moskwy w Polskę nasyłają / Samych łajdaków ___”. (cała masa czegoś złego, na przykład kłamstw albo bzdur)",
+                  "answers": [
+                    "stek",
+                    "Stek",
+                    "łajdaków stek",
+                    "Samych łajdaków stek",
+                    "Wszak to już mija wiek, / Jak z Moskwy w Polskę nasyłają / Samych łajdaków stek",
+                    "Wszak to już mija wiek, Jak z Moskwy w Polskę nasyłają Samych łajdaków stek"
+                  ],
+                  "items": [
+                    "pl.chunk.stek-bzdur",
+                    "pl.noun.lajdak",
+                    "pl.rule.allusion"
+                  ]
+                },
+                {
+                  "prompt": "Boy, „Zielony Balonik — Muzeum Narodowemu”: „Dość było w Polsce gratów / Od ___”. (żartobliwe słowo: przodkowie)",
+                  "answers": [
+                    "antenatów",
+                    "Antenatów",
+                    "od antenatów",
+                    "Od antenatów",
+                    "Dość było w Polsce gratów / Od antenatów",
+                    "Dość było w Polsce gratów Od antenatów"
+                  ],
+                  "items": [
+                    "pl.noun.antenat",
+                    "pl.noun.grat"
+                  ]
+                },
+                {
+                  "prompt": "Morał z „Zielonej Gęsi” Gałczyńskiego: „Byk to jest straszny zwierz, / I jeżeli go bierzesz za rogi, / To się nie pytaj, lecz ___”. (rozkaz od czasownika, który już stoi w tym cytacie)",
+                  "answers": [
+                    "bierz",
+                    "Bierz",
+                    "lecz bierz",
+                    "To się nie pytaj, lecz bierz",
+                    "Byk to jest straszny zwierz, / I jeżeli go bierzesz za rogi, / To się nie pytaj, lecz bierz",
+                    "Byk to jest straszny zwierz, I jeżeli go bierzesz za rogi, To się nie pytaj, lecz bierz"
+                  ],
+                  "items": [
+                    "pl.chunk.brac-byka-za-rogi",
+                    "pl.rule.phrase-read-word-for-word"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Rano pan Huczek zobaczył na podwórku mur. Kłótnia była tak piękna, że Bogna zapisała ją jak scenę z Fredry, a wieczorem obaj sąsiedzi sami ją zagrali. Ta scena jest wymyślona. Uzupełnij lukę. Słowo z nawiasu napisz w odpowiedniej formie. Jeśli potrzebna jest szczególna forma, nawias o tym mówi. Możesz napisać tylko to, czego brakuje, albo całe zdanie z luką.",
+                "english": "In the morning Huczek saw a wall in the yard. The quarrel was so fine that Bogna wrote it down as a scene from Fredro, and in the evening the two neighbors acted it themselves. This scene is invented. Fill in the gap. Write the word in the parentheses in the right form. If a particular form is needed, the parentheses say so. You can write only what is missing or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "HUCZEK (ze ___): Co to za murek? (wzgarda)",
+                  "answers": [
+                    "wzgardą",
+                    "Wzgardą",
+                    "ze wzgardą",
+                    "(ze wzgardą)",
+                    "HUCZEK (ze wzgardą): Co to za murek?",
+                    "Huczek (ze wzgardą): Co to za murek?"
+                  ],
+                  "items": [
+                    "pl.noun.wzgarda",
+                    "pl.rule.stage-directions"
+                  ]
+                },
+                {
+                  "prompt": "CICHOSZ (___): To tylko parę pustaków, sąsiedzie. (kłaniać się, imiesłów na „-ąc”)",
+                  "answers": [
+                    "kłaniając się",
+                    "Kłaniając się",
+                    "(kłaniając się)",
+                    "CICHOSZ (kłaniając się): To tylko parę pustaków, sąsiedzie.",
+                    "Cichosz (kłaniając się): To tylko parę pustaków, sąsiedzie."
+                  ],
+                  "items": [
+                    "pl.rule.stage-directions",
+                    "pl.noun.pustak"
+                  ]
+                },
+                {
+                  "prompt": "HUCZEK: Nikt w tym mieście nie ___ tak głośno jak ja! (krzyczeć, czas teraźniejszy)",
+                  "answers": [
+                    "krzyczy",
+                    "Krzyczy",
+                    "nie krzyczy",
+                    "Nikt w tym mieście nie krzyczy tak głośno jak ja!",
+                    "HUCZEK: Nikt w tym mieście nie krzyczy tak głośno jak ja!",
+                    "Huczek: Nikt w tym mieście nie krzyczy tak głośno jak ja!"
+                  ],
+                  "items": [
+                    "pl.rule.grammar-of-a-boast",
+                    "pl.noun.przechwalka"
+                  ]
+                },
+                {
+                  "prompt": "HUCZEK: Zobaczy pan, jutro ___ się w sądzie! (spotkać się, my, czas przyszły)",
+                  "answers": [
+                    "spotkamy",
+                    "Spotkamy",
+                    "spotkamy się",
+                    "Zobaczy pan, jutro spotkamy się w sądzie!",
+                    "HUCZEK: Zobaczy pan, jutro spotkamy się w sądzie!",
+                    "Huczek: Zobaczy pan, jutro spotkamy się w sądzie!"
+                  ],
+                  "items": [
+                    "pl.rule.quarrel-and-reconciliation",
+                    "pl.noun.zatarg"
+                  ]
+                },
+                {
+                  "prompt": "CICHOSZ: Prędzej moje bułki same zaśpiewają, niż ___ panu choć metr podwórka! (oddać, ja, czas przyszły)",
+                  "answers": [
+                    "oddam",
+                    "Oddam",
+                    "niż oddam",
+                    "Prędzej moje bułki same zaśpiewają, niż oddam panu choć metr podwórka!",
+                    "CICHOSZ: Prędzej moje bułki same zaśpiewają, niż oddam panu choć metr podwórka!",
+                    "Cichosz: Prędzej moje bułki same zaśpiewają, niż oddam panu choć metr podwórka!"
+                  ],
+                  "items": [
+                    "pl.rule.quarrel-and-reconciliation",
+                    "pl.chunk.po-moim-trupie"
+                  ]
+                },
+                {
+                  "prompt": "W ostatniej scenie dyrektor pojednał się z ___ i obaj zawołali: „Zgoda!”. (uparty piekarz)",
+                  "answers": [
+                    "upartym piekarzem",
+                    "Upartym piekarzem",
+                    "z upartym piekarzem",
+                    "W ostatniej scenie dyrektor pojednał się z upartym piekarzem i obaj zawołali: „Zgoda!”."
+                  ],
+                  "items": [
+                    "pl.verb.jednac-sie",
+                    "pl.rule.quarrel-and-reconciliation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Dziadek Edmund opowiada w przerwie kawały z lat osiemdziesiątych i nowe, które sam wymyślił. Pierwsze dwa zdania zaczynają się źle. Napisz je jeszcze raz tak, jak zaczyna się kawał: czasownik na pierwszym miejscu, w czasie teraźniejszym. Nie zmieniaj kolejności innych słów. Potem są dwa pytania. Odpowiedz na nie tak jak Radio Erewań. Zacznij od słów „W zasadzie tak, ale”. Zrób trzy poprawki według wzoru „nie Anna, tylko Ewa”, a przed ostatnią napisz „i”. Nowe słowa stoją w nawiasie w kolejności poprawek. Postaw je w tej samej formie, jaką ma stare słowo w pytaniu.",
+                "english": "In the break Grandfather Edmund tells jokes from the 1980s and new ones that he has made up himself. The first two sentences begin badly. Write them again as a joke begins: the verb first, in the present tense. Do not change the order of the other words. Then come two questions. Answer them as Radio Yerevan does. Begin with the words „W zasadzie tak, ale”. Make three corrections on the pattern „nie Anna, tylko Ewa”, and write *i* before the last one. The new words stand in the parentheses in the order of the corrections. Put them in the same form that the old word has in the question."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Konferansjer przyszedł do lekarza.",
+                  "answers": [
+                    "Przychodzi konferansjer do lekarza."
+                  ],
+                  "items": [
+                    "pl.rule.opening-of-a-joke",
+                    "pl.chunk.przychodzi-baba-do-lekarza"
+                  ]
+                },
+                {
+                  "prompt": "Donosiciel usiadł w pierwszym rzędzie.",
+                  "answers": [
+                    "Siada donosiciel w pierwszym rzędzie."
+                  ],
+                  "items": [
+                    "pl.rule.opening-of-a-joke",
+                    "pl.noun.donosiciel"
+                  ]
+                },
+                {
+                  "prompt": "Czy to prawda, że dyrektor naprawił windę? (piekarz, drzwi, zepsuć)",
+                  "answers": [
+                    "W zasadzie tak, ale nie dyrektor, tylko piekarz, nie windę, tylko drzwi, i nie naprawił, tylko zepsuł.",
+                    "W zasadzie tak, ale nie dyrektor, tylko piekarz, nie windę, tylko drzwi, nie naprawił, tylko zepsuł."
+                  ],
+                  "items": [
+                    "pl.rule.radio-yerevan"
+                  ]
+                },
+                {
+                  "prompt": "Czy to prawda, że aktorzy dostali w Łodzi nagrodę? (Kraków, rachunek, zapłacić)",
+                  "answers": [
+                    "W zasadzie tak, ale nie w Łodzi, tylko w Krakowie, nie nagrodę, tylko rachunek, i nie dostali, tylko zapłacili.",
+                    "W zasadzie tak, ale nie w Łodzi, tylko w Krakowie, nie nagrodę, tylko rachunek, nie dostali, tylko zapłacili."
+                  ],
+                  "items": [
+                    "pl.rule.radio-yerevan",
+                    "pl.rule.punch-line-last"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Wieczór trwa, a Lena notuje. Uzupełnij lukę. W dwóch pierwszych przykładach brakuje rzeczownika, który stoi już w pierwszym zdaniu, we frazeologizmie. Weź go dosłownie i napisz w odpowiedniej formie. W następnych przykładach słowo albo słowa z nawiasu napisz w odpowiedniej formie. Ostatni przykład jest o liście żądań, którą złodzieje ogłosili w gazecie „Nowiny” pierwszego kwietnia 1906 roku. Tam brakuje jednego krótkiego zaimka. Możesz napisać tylko to, czego brakuje, albo całe zdanie z luką.",
+                "english": "The evening goes on, and Lena takes notes. Fill in the gap. In the first two examples a noun is missing that already stands in the first sentence, in a fixed phrase. Take it word for word, and write it in the right form. In the next examples write the word or words in the parentheses in the right form. The last example is about the list of demands that the thieves announced in the newspaper „Nowiny” on the first of April 1906. There one short pronoun is missing. You can write only what is missing or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Inny kabaret podłożył nam świnię. ___ śpi teraz w garderobie i nikt nie chce jej budzić.",
+                  "answers": [
+                    "Świnia",
+                    "świnia",
+                    "Świnia śpi teraz w garderobie i nikt nie chce jej budzić.",
+                    "Inny kabaret podłożył nam świnię. Świnia śpi teraz w garderobie i nikt nie chce jej budzić."
+                  ],
+                  "items": [
+                    "pl.rule.phrase-read-word-for-word",
+                    "pl.chunk.podkladac-swinie",
+                    "pl.noun.garderoba"
+                  ]
+                },
+                {
+                  "prompt": "Nasz tekściarz dostał kosza od pięknej aktorki. Teraz nosi w tym ___ rekwizyty.",
+                  "answers": [
+                    "koszu",
+                    "Koszu",
+                    "w tym koszu",
+                    "Teraz nosi w tym koszu rekwizyty.",
+                    "Nasz tekściarz dostał kosza od pięknej aktorki. Teraz nosi w tym koszu rekwizyty."
+                  ],
+                  "items": [
+                    "pl.rule.phrase-read-word-for-word",
+                    "pl.chunk.dostac-kosza",
+                    "pl.noun.rekwizyt"
+                  ]
+                },
+                {
+                  "prompt": "Zwyczajnie: „Niech pan zejdzie z mojego kapelusza”. Staroświecko: „Czy byłby pan łaskaw ___ z mojego kapelusza?”. (ten sam czasownik co w zwykłym zdaniu)",
+                  "answers": [
+                    "zejść",
+                    "Zejść",
+                    "Czy byłby pan łaskaw zejść z mojego kapelusza?",
+                    "Czy byłby Pan łaskaw zejść z mojego kapelusza?",
+                    "Staroświecko: „Czy byłby pan łaskaw zejść z mojego kapelusza?”.",
+                    "Zwyczajnie: „Niech pan zejdzie z mojego kapelusza”. Staroświecko: „Czy byłby pan łaskaw zejść z mojego kapelusza?”."
+                  ],
+                  "items": [
+                    "pl.rule.old-fashioned-courtesy",
+                    "pl.word.laskaw"
+                  ]
+                },
+                {
+                  "prompt": "W drzwiach naszej piwnicy nie ma już ___. Ktoś go sprzedał jako pamiątkę po królu. (zamek)",
+                  "answers": [
+                    "zamka",
+                    "Zamka",
+                    "W drzwiach naszej piwnicy nie ma już zamka.",
+                    "W drzwiach naszej piwnicy nie ma już zamka. Ktoś go sprzedał jako pamiątkę po królu."
+                  ],
+                  "items": [
+                    "pl.rule.word-with-two-meanings"
+                  ]
+                },
+                {
+                  "prompt": "Lena mówi mniej, niż myśli: „Scena była ___, więc chór stał na schodach”. (duży, stopień najwyższy razem z „nie”)",
+                  "answers": [
+                    "nienajwiększa",
+                    "Nienajwiększa",
+                    "nie największa",
+                    "Nie największa",
+                    "Scena była nienajwiększa, więc chór stał na schodach.",
+                    "Scena była nie największa, więc chór stał na schodach.",
+                    "Lena mówi mniej, niż myśli: „Scena była nienajwiększa, więc chór stał na schodach”.",
+                    "Lena mówi mniej, niż myśli: „Scena była nie największa, więc chór stał na schodach”."
+                  ],
+                  "items": [
+                    "pl.rule.saying-less-than-one-means",
+                    "pl.noun.niedopowiedzenie"
+                  ]
+                },
+                {
+                  "prompt": "Krytyk szydzi z ___, a sam nie umie nawet gwizdać. (nasz śpiew)",
+                  "answers": [
+                    "naszego śpiewu",
+                    "Naszego śpiewu",
+                    "z naszego śpiewu",
+                    "Krytyk szydzi z naszego śpiewu, a sam nie umie nawet gwizdać."
+                  ],
+                  "items": [
+                    "pl.rule.cases-with-words-of-mockery"
+                  ]
+                },
+                {
+                  "prompt": "Cała sala dała się nabrać na ___ i wyszła na podwórko. (zmyślona przerwa)",
+                  "answers": [
+                    "zmyśloną przerwę",
+                    "Zmyśloną przerwę",
+                    "na zmyśloną przerwę",
+                    "Cała sala dała się nabrać na zmyśloną przerwę i wyszła na podwórko."
+                  ],
+                  "items": [
+                    "pl.chunk.dac-sie-nabrac",
+                    "pl.rule.dac-sie-with-the-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "„Nowiny”: „Protestuje się w końcu przeciw obrażającemu tykaniu aresztowanych” — Złodzieje nie chcą, żeby policja mówiła do nich na „___”.",
+                  "answers": [
+                    "ty",
+                    "Ty",
+                    "na „ty”",
+                    "Złodzieje nie chcą, żeby policja mówiła do nich na „ty”."
+                  ],
+                  "items": [
+                    "pl.chunk.prima-aprilis",
+                    "pl.noun.mistyfikacja"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The jingle about the director was good-natured, not malicious. (The director is a man.)",
+                  "answers": [
+                    "Rymowanka o dyrektorze była dobroduszna, a nie złośliwa.",
+                    "Rymowanka o dyrektorze była dobroduszna, nie złośliwa.",
+                    "Ta rymowanka o dyrektorze była dobroduszna, a nie złośliwa.",
+                    "Ta rymowanka o dyrektorze była dobroduszna, nie złośliwa.",
+                    "Rymowanka o dyrektorze nie była złośliwa, tylko dobroduszna.",
+                    "Rymowanka o dyrektorze nie była złośliwa, lecz dobroduszna."
+                  ],
+                  "items": [
+                    "pl.noun.rymowanka",
+                    "pl.word.dobroduszny",
+                    "pl.noun.zlosliwosc"
+                  ]
+                },
+                {
+                  "prompt": "The feuding neighbors were reconciled before the third bell.",
+                  "answers": [
+                    "Zwaśnieni sąsiedzi pojednali się przed trzecim dzwonkiem.",
+                    "Zwaśnieni sąsiedzi się pojednali przed trzecim dzwonkiem.",
+                    "Zwaśnieni sąsiedzi pogodzili się przed trzecim dzwonkiem.",
+                    "Zwaśnieni sąsiedzi się pogodzili przed trzecim dzwonkiem.",
+                    "Przed trzecim dzwonkiem zwaśnieni sąsiedzi się pojednali.",
+                    "Przed trzecim dzwonkiem zwaśnieni sąsiedzi pojednali się.",
+                    "Przed trzecim dzwonkiem zwaśnieni sąsiedzi się pogodzili.",
+                    "Przed trzecim dzwonkiem zwaśnieni sąsiedzi pogodzili się.",
+                    "Ci zwaśnieni sąsiedzi pojednali się przed trzecim dzwonkiem.",
+                    "Skłóceni sąsiedzi pojednali się przed trzecim dzwonkiem.",
+                    "Skłóceni sąsiedzi pogodzili się przed trzecim dzwonkiem."
+                  ],
+                  "items": [
+                    "pl.word.zwasniony",
+                    "pl.verb.jednac-sie",
+                    "pl.noun.dzwonek"
+                  ]
+                },
+                {
+                  "prompt": "Grandfather’s friend had connections and bought a car without a voucher. (The friend is a man.)",
+                  "answers": [
+                    "Kolega dziadka miał znajomości i kupił samochód bez talonu.",
+                    "Przyjaciel dziadka miał znajomości i kupił samochód bez talonu.",
+                    "Znajomy dziadka miał znajomości i kupił samochód bez talonu.",
+                    "Kolega dziadka miał znajomości i kupił auto bez talonu.",
+                    "Przyjaciel dziadka miał znajomości i kupił auto bez talonu.",
+                    "Kolega dziadka miał znajomości i bez talonu kupił samochód.",
+                    "Przyjaciel dziadka miał znajomości i bez talonu kupił samochód.",
+                    "Kolega mojego dziadka miał znajomości i kupił samochód bez talonu.",
+                    "Przyjaciel mojego dziadka miał znajomości i kupił samochód bez talonu."
+                  ],
+                  "items": [
+                    "pl.noun.znajomosci",
+                    "pl.noun.talon"
+                  ]
+                },
+                {
+                  "prompt": "The puppet fell off the stage, and the songwriter asked for an encore. (The songwriter is a man.)",
+                  "answers": [
+                    "Kukiełka spadła ze sceny, a tekściarz poprosił o bis.",
+                    "Kukiełka spadła ze sceny, a tekściarz prosił o bis.",
+                    "Kukiełka spadła ze sceny i tekściarz poprosił o bis.",
+                    "Ta kukiełka spadła ze sceny, a tekściarz poprosił o bis.",
+                    "Kukiełka spadła z estrady, a tekściarz poprosił o bis.",
+                    "Kukiełka spadła z estrady, a tekściarz prosił o bis.",
+                    "Kukiełka spadła z estrady i tekściarz poprosił o bis.",
+                    "Ze sceny spadła kukiełka, a tekściarz poprosił o bis."
+                  ],
+                  "items": [
+                    "pl.noun.kukielka",
+                    "pl.noun.teksciarz",
+                    "pl.noun.bis"
+                  ]
+                },
+                {
+                  "prompt": "Half the town was taken in by the news about the wall.",
+                  "answers": [
+                    "Pół miasta dało się nabrać na wiadomość o murze.",
+                    "Połowa miasta dała się nabrać na wiadomość o murze.",
+                    "Pół miasteczka dało się nabrać na wiadomość o murze.",
+                    "Połowa miasteczka dała się nabrać na wiadomość o murze.",
+                    "Pół miasta nabrało się na wiadomość o murze.",
+                    "Połowa miasta nabrała się na wiadomość o murze.",
+                    "Na wiadomość o murze dało się nabrać pół miasta.",
+                    "Na wiadomość o murze dała się nabrać połowa miasta.",
+                    "Pół miasta dało się nabrać na wieść o murze.",
+                    "Połowa miasta dała się nabrać na wieść o murze."
+                  ],
+                  "items": [
+                    "pl.chunk.dac-sie-nabrac"
+                  ]
+                },
+                {
+                  "prompt": "The reporter wrote half in jest that the curtain had asked for a vacation. (The reporter is a woman.)",
+                  "answers": [
+                    "Reporterka napisała półżartem, że kurtyna poprosiła o urlop.",
+                    "Reporterka napisała półżartem, że kurtyna prosiła o urlop.",
+                    "Reporterka półżartem napisała, że kurtyna poprosiła o urlop.",
+                    "Reporterka półżartem napisała, że kurtyna prosiła o urlop.",
+                    "Dziennikarka napisała półżartem, że kurtyna poprosiła o urlop.",
+                    "Dziennikarka napisała półżartem, że kurtyna prosiła o urlop.",
+                    "Dziennikarka półżartem napisała, że kurtyna poprosiła o urlop.",
+                    "Reporterka napisała pół żartem, pół serio, że kurtyna poprosiła o urlop."
+                  ],
+                  "items": [
+                    "pl.word.polzartem",
+                    "pl.noun.kurtyna",
+                    "pl.rule.nonsense-with-logic"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Świętoszek z pierwszego rzędu nazwał nasz kuplet bluźnierstwem.",
+                  "answers": [
+                    "The pious hypocrite in the front row called our comic verse blasphemy.",
+                    "The pious hypocrite in the first row called our comic verse blasphemy.",
+                    "The pious hypocrite from the front row called our comic verse blasphemy.",
+                    "The pious hypocrite from the first row called our comic verse blasphemy.",
+                    "A pious hypocrite in the front row called our comic verse blasphemy.",
+                    "A pious hypocrite from the front row called our comic verse blasphemy.",
+                    "The pious hypocrite in the front row called our verse blasphemy.",
+                    "The pious hypocrite in the first row called our verse blasphemy.",
+                    "The pious hypocrite in the front row called our comic song blasphemy.",
+                    "The pious hypocrite in the front row called our song blasphemy."
+                  ],
+                  "items": [
+                    "pl.noun.swietoszek",
+                    "pl.noun.kuplet",
+                    "pl.noun.bluznierstwo"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Samochwała twierdzi, że sam jeden zbudował mur z pustaków.",
+                  "answers": [
+                    "The braggart claims that he built the wall of hollow blocks all by himself.",
+                    "The braggart claims that he built a wall of hollow blocks all by himself.",
+                    "The braggart claims he built the wall of hollow blocks all by himself.",
+                    "The braggart claims he built a wall of hollow blocks all by himself.",
+                    "The braggart claims that he built the hollow-block wall all by himself.",
+                    "The braggart claims that he built the wall of concrete blocks all by himself.",
+                    "The braggart claims that he built a wall of concrete blocks all by himself.",
+                    "The braggart claims that he built the wall out of hollow blocks all by himself.",
+                    "The braggart claims that he built the wall of hollow blocks all alone.",
+                    "The braggart claims that he alone built the wall of hollow blocks.",
+                    "The braggart claims that he built the wall of hollow blocks single-handedly.",
+                    "The braggart claims that he single-handedly built a wall of hollow blocks."
+                  ],
+                  "items": [
+                    "pl.noun.samochwala",
+                    "pl.noun.pustak",
+                    "pl.rule.grammar-of-a-boast"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Donosiciel nie łapał kawałów, więc zapisywał je z błędami.",
+                  "answers": [
+                    "The informer did not get the jokes, so he wrote them down with mistakes.",
+                    "The informer didn’t get the jokes, so he wrote them down with mistakes.",
+                    "The informer did not get jokes, so he wrote them down with mistakes.",
+                    "The informer didn’t get jokes, so he wrote them down with mistakes.",
+                    "The informer did not get the jokes, so he wrote them down with errors.",
+                    "The informer didn’t get the jokes, so he wrote them down with errors.",
+                    "The informer did not get the jokes, so he used to write them down with mistakes.",
+                    "The informer did not understand the jokes, so he wrote them down with mistakes.",
+                    "The informer didn’t understand the jokes, so he wrote them down with mistakes.",
+                    "The informer did not understand the jokes, so he wrote them down with errors."
+                  ],
+                  "items": [
+                    "pl.noun.donosiciel",
+                    "pl.chunk.nie-lapie",
+                    "pl.noun.kawal"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Konferansjerka ma wyczucie czasu, ale nie ma zegarka.",
+                  "answers": [
+                    "The compère has a sense of timing but no watch.",
+                    "The compère has a sense of timing, but she has no watch.",
+                    "The compère has a sense of timing, but she does not have a watch.",
+                    "The compère has a sense of timing, but she doesn’t have a watch.",
+                    "The compère has a sense of timing but does not have a watch.",
+                    "The compere has a sense of timing but no watch.",
+                    "The compere has a sense of timing, but she has no watch.",
+                    "The compere has a sense of timing, but she does not have a watch.",
+                    "The compere has a sense of timing, but she doesn’t have a watch.",
+                    "The emcee has a sense of timing but no watch.",
+                    "The emcee has a sense of timing, but she has no watch.",
+                    "The emcee has a sense of timing, but she does not have a watch.",
+                    "The emcee has a sense of timing, but she doesn’t have a watch.",
+                    "The host has a sense of timing, but she has no watch.",
+                    "The hostess has a sense of timing, but she has no watch."
+                  ],
+                  "items": [
+                    "pl.noun.konferansjerka",
+                    "pl.chunk.wyczucie-czasu"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "To nie kaczka dziennikarska, tylko zwykła kaczka z naszego stawu.",
+                  "answers": [
+                    "It is not a false story in a newspaper but an ordinary duck from our pond.",
+                    "It is not a false newspaper story but an ordinary duck from our pond.",
+                    "It’s not a false newspaper story but an ordinary duck from our pond.",
+                    "This is not a false newspaper story but an ordinary duck from our pond.",
+                    "It is not a false newspaper story, just an ordinary duck from our pond.",
+                    "It’s not a false newspaper story, just an ordinary duck from our pond.",
+                    "This is not a false newspaper story, just an ordinary duck from our pond.",
+                    "It is not a false newspaper story, only an ordinary duck from our pond.",
+                    "That is not a false newspaper story, just an ordinary duck from our pond.",
+                    "It is not a false story from the newspapers, just an ordinary duck from our pond.",
+                    "It is not a canard but an ordinary duck from our pond.",
+                    "It is not a canard, just an ordinary duck from our pond.",
+                    "This is not a canard, just an ordinary duck from our pond."
+                  ],
+                  "items": [
+                    "pl.chunk.kaczka-dziennikarska",
+                    "pl.noun.staw"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Następnego dnia aktorzy i goście wspominają wieczór i każdy mówi jedno zdanie. Jeden z nich cytuje Boya, który w „Brązownikach” pyta o posąg Mickiewicza. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "The next day the actors and the guests remember the evening, and each of them says one sentence. One of them quotes Boy, who asks about the statue of Mickiewicz in „Brązownicy”. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Piekarz wszedł na scenę, ukłonił się i oddał nam cały metr podwórka.",
+                "Dziadek opowiadał o ogonkach i talonach, a młodzi śmiali się zawsze o jeden kawał za późno.",
+                "I posąg z brązu, ale jaki? Bo też było ich już więcej.",
+                "Rekwizyty spadły ze stołu, ale publiczność myślała, że to było w programie.",
+                "O dwudziestej trzeciej konferansjerka poprosiła o ciszę, bo sąsiedzi chcieli spać.",
+                "W gazecie napisano, że nasz kabaret ma już własny zamek, i pół miasta dało się nabrać."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Bogna zbiera teksty do gazetki kabaretu. Napisz trzy i używaj form, które do ciebie pasują. Pierwszy to podpis pod kawałem dziadka Edmunda: „Co to jest kultura i sztuka? Kultura to stać spokojnie w ogonku, a sztuka to coś dostać.” Twój czytelnik ma dwadzieścia lat i mówi: „Nie łapię”. Wyjaśnij mu w dwóch zdaniach, jaki fakt trzeba znać i które słowo znaczy tu dwie rzeczy. Nie opowiadaj kawału od nowa. Drugi: Lena napisała w gazecie: „Wieczór zaczął się punktualnie, tylko czterdzieści minut po czasie. Grano dwie godziny. Krzesła były tak wygodne, że po przerwie cała sala wolała stać. Na końcu piekarz przyniósł bułki”. Dwa z tych czterech zdań są ironiczne. Napisz każde z nich wprost i dodaj, po czym poznajesz ironię. Trzeci to twój własny tekst o tym wieczorze, od dziesięciu do dwunastu zdań. Możesz wszystko wymyślić. Zacznij uroczyście, jak w hymnie, w kazaniu albo w kronice, choć sprawa jest mała. Jedna osoba niech ma powiedzonko, które wraca dwa razy. Jeden frazeologizm weź dosłownie. W jednym zdaniu powiedz mniej, niż myślisz. Nikogo nie obrażaj. Ostatnie zdanie niech będzie życzliwe, a słowo, które robi żart, postaw na samym końcu.",
+                "english": "Bogna is collecting texts for the little newspaper of the cabaret. Write three, and use the forms that fit you. The first is a caption under Grandfather Edmund’s joke: „Co to jest kultura i sztuka? Kultura to stać spokojnie w ogonku, a sztuka to coś dostać.” Your reader is twenty and says „Nie łapię”. Explain to him in two sentences what fact one has to know and which word means two things here. Do not tell the joke again. The second: Lena wrote in the newspaper: „Wieczór zaczął się punktualnie, tylko czterdzieści minut po czasie. Grano dwie godziny. Krzesła były tak wygodne, że po przerwie cała sala wolała stać. Na końcu piekarz przyniósł bułki”. Two of these four sentences are ironic. Write each of them plainly, and add how you recognize the irony. The third is your own text about this evening, ten to twelve sentences long. You can make everything up. Begin solemnly, as in a hymn, a sermon, or a chronicle, although the matter is small. Let one person have a pet phrase that comes back twice. Take one fixed phrase word for word. In one sentence say less than you mean. Insult no one. Let the last sentence be kind, and put the word that makes the joke at the very end."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.explaining-a-joke",
+                    "pl.noun.ogonek",
+                    "pl.rule.praise-larger-than-the-thing",
+                    "pl.rule.small-words-of-irony",
+                    "pl.rule.mocking-diminutive-and-solemn-frame",
+                    "pl.rule.character-by-habit-of-speech",
+                    "pl.rule.phrase-read-word-for-word",
+                    "pl.rule.saying-less-than-one-means",
+                    "pl.rule.scale-of-mockery",
+                    "pl.rule.punch-line-last"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
