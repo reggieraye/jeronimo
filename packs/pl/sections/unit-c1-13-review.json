@@ -1,0 +1,660 @@
+{
+  "id": "unit-c1-13-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: noc w windzie",
+        "english": "Test: a night in the elevator"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o jednej nocy. W styczniu, w bloku na peryferiach miasta, winda stanęła między trzecim a czwartym piętrem. Jest w niej pięć osób i każda ma ze sobą książkę. Pani Halina, która przez trzydzieści lat uczyła w szkole, ma Prusa. Pan Ryszard ma Sienkiewicza i hełm dla wnuka. Maja, lekarka, ma Żeromskiego. Igor ma Leśmiana, a w koszyku kota, który nazywa się Dusiołek, tak jak stwór z ballady. Krawcowa Lena ma Schulza i belę sukna. Mechanik przyjedzie dopiero rano, więc wszyscy czytają sobie na głos. Winda i ludzie są wymyśleni, ale każdy cytat, przy którym stoi tytuł, jest prawdziwy i znasz go z lekcji. Zaczyna pani Halina. Trzy pierwsze przykłady są z „Lalki”, a czwarty mówi o niej samej. Czyj to głos? Napisz, jaka to mowa: niezależna, zależna czy pozornie zależna. Patrz na zdanie, w którym ktoś myśli albo mówi.",
+                "english": "This test tells of one night. In January, in an apartment building on the outskirts of the city, the elevator stopped between the third and the fourth floor. There are five people in it, and each of them has a book. Mrs. Halina, who taught in a school for thirty years, has Prus. Mr. Ryszard has Sienkiewicz and a helmet for his grandson. Maja, a doctor, has Żeromski. Igor has Leśmian, and in a basket he has a cat called Dusiołek, like the creature of the ballad. Lena, a dressmaker, has Schulz and a bolt of cloth. The mechanic will not come until morning, so they all read aloud to one another. The elevator and the people are invented, but every quotation that has a title beside it is real, and you know it from the lessons. Mrs. Halina begins. The first three examples are from „Lalka”, and the fourth speaks of her. Whose voice is it? Write which kind of speech it is: *niezależna*, _direct_, *zależna*, _reported_, or *pozornie zależna*, _free indirect_. Look at the sentence in which someone thinks or speaks."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Lalka”: „— Tak, alboż ja dawniej nie widywałem nędzy?... — szepnął Wokulski.”",
+                  "answers": [
+                    "niezależna",
+                    "Niezależna",
+                    "mowa niezależna",
+                    "Mowa niezależna",
+                    "To mowa niezależna.",
+                    "To jest mowa niezależna."
+                  ],
+                  "items": [
+                    "pl.rule.three-ways-of-giving-a-thought"
+                  ]
+                },
+                {
+                  "prompt": "„Lalka”: „Zdawało mu się, że każda taka rzecz jest chora, albo zraniona […].”",
+                  "answers": [
+                    "zależna",
+                    "Zależna",
+                    "mowa zależna",
+                    "Mowa zależna",
+                    "To mowa zależna.",
+                    "To jest mowa zależna."
+                  ],
+                  "items": [
+                    "pl.rule.three-ways-of-giving-a-thought"
+                  ]
+                },
+                {
+                  "prompt": "„Lalka”: „Rzecz dziwna! przecie miał już ustaloną opinią hojnego filantropa.”",
+                  "answers": [
+                    "pozornie zależna",
+                    "Pozornie zależna",
+                    "mowa pozornie zależna",
+                    "Mowa pozornie zależna",
+                    "To mowa pozornie zależna.",
+                    "To jest mowa pozornie zależna."
+                  ],
+                  "items": [
+                    "pl.rule.three-ways-of-giving-a-thought",
+                    "pl.chunk.mowa-pozornie-zalezna",
+                    "pl.noun.filantrop"
+                  ]
+                },
+                {
+                  "prompt": "Pani Halina spojrzała na zegarek. Dlaczego ten mechanik jeszcze nie dzwoni? Przecież obiecał!",
+                  "answers": [
+                    "pozornie zależna",
+                    "Pozornie zależna",
+                    "mowa pozornie zależna",
+                    "Mowa pozornie zależna",
+                    "To mowa pozornie zależna.",
+                    "To jest mowa pozornie zależna."
+                  ],
+                  "items": [
+                    "pl.rule.three-ways-of-giving-a-thought",
+                    "pl.rule.making-free-indirect-speech"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Teraz czytają pan Ryszard, Maja i Igor. Po każdym cytacie stoi to samo w dzisiejszej polszczyźnie, ale z luką. Uzupełnij lukę dzisiejszą formą. W dwóch ostatnich cytatach Leśmian użył słowa, które sam wymyślił. Tam wpisz w lukę zwykły rzeczownik, z którego powstało to słowo, w odpowiedniej formie. Możesz napisać tylko to, czego brakuje, albo całe zdanie z luką.",
+                "english": "Now Mr. Ryszard, Maja, and Igor read. After each quotation stands the same in the Polish of today, but with a gap. Fill in the gap with the form of today. In the last two quotations Leśmian used a word that he made up himself. There, write in the gap the ordinary noun from which the word was made, in the right form. You can write only what is missing or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Potop”: „Odprowadźcie mnie jeno do bramy!” — Odprowadźcie mnie ___ do bramy!",
+                  "answers": [
+                    "tylko",
+                    "Tylko",
+                    "jedynie",
+                    "Jedynie",
+                    "Odprowadźcie mnie tylko do bramy!",
+                    "Odprowadźcie mnie jedynie do bramy!"
+                  ],
+                  "items": [
+                    "pl.rule.archaization-in-the-trilogy"
+                  ]
+                },
+                {
+                  "prompt": "„Potop”: „Panie Czarniecki, co o tem waszmość sądzisz?” — Panie Czarniecki, co ___ o tym sądzi?",
+                  "answers": [
+                    "pan",
+                    "Pan",
+                    "Panie Czarniecki, co pan o tym sądzi?",
+                    "Panie Czarniecki, co Pan o tym sądzi?"
+                  ],
+                  "items": [
+                    "pl.rule.archaization-in-the-trilogy",
+                    "pl.rule.latin-in-the-trilogy"
+                  ]
+                },
+                {
+                  "prompt": "„Krzyżacy”: „Ile ci roków?” — Ile masz ___?",
+                  "answers": [
+                    "lat",
+                    "Lat",
+                    "Ile masz lat?"
+                  ],
+                  "items": [
+                    "pl.rule.speech-of-the-year-1399"
+                  ]
+                },
+                {
+                  "prompt": "„Syzyfowe prace”: „Sztetter siedział na swem miejscu wyprostowany.” — Sztetter siedział na ___ miejscu wyprostowany.",
+                  "answers": [
+                    "swym",
+                    "Swym",
+                    "swoim",
+                    "Swoim",
+                    "na swym",
+                    "na swoim",
+                    "Sztetter siedział na swym miejscu wyprostowany.",
+                    "Sztetter siedział na swoim miejscu wyprostowany."
+                  ],
+                  "items": [
+                    "pl.rule.rare-words-and-old-spelling"
+                  ]
+                },
+                {
+                  "prompt": "„Popioły” o psach w lesie: „Za pierwszym ozwał się drugi, rzewny i czysty […].” — Za pierwszym ___ się drugi, rzewny i czysty.",
+                  "answers": [
+                    "odezwał",
+                    "Odezwał",
+                    "odezwał się",
+                    "Odezwał się",
+                    "Za pierwszym odezwał się drugi, rzewny i czysty."
+                  ],
+                  "items": [
+                    "pl.rule.rare-words-and-old-spelling"
+                  ]
+                },
+                {
+                  "prompt": "„Dusiołek”: „Jeszcześ musiał takiego zmajstrować Dusiołka?” — Jeszcze ___ takiego zmajstrować Dusiołka?",
+                  "answers": [
+                    "musiałeś",
+                    "Musiałeś",
+                    "Jeszcze musiałeś takiego zmajstrować Dusiołka?"
+                  ],
+                  "items": [
+                    "pl.rule.folk-stylization",
+                    "pl.verb.majstrowac"
+                  ]
+                },
+                {
+                  "prompt": "„Topielec”: „W taki bezświat zarośli” — W takie zarośla, w których nie ma już ___.",
+                  "answers": [
+                    "świata",
+                    "Świata",
+                    "nie ma już świata",
+                    "W takie zarośla, w których nie ma już świata."
+                  ],
+                  "items": [
+                    "pl.rule.bez-and-nie-before-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "„Topielec”: „I nęcił ust zdyszanych tajemnym bezśmiechem” — I nęcił go tajemnym brakiem ___.",
+                  "answers": [
+                    "śmiechu",
+                    "Śmiechu",
+                    "brakiem śmiechu",
+                    "I nęcił go tajemnym brakiem śmiechu."
+                  ],
+                  "items": [
+                    "pl.rule.bez-and-nie-before-a-noun"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Oto dalszy ciąg tej nocy. Tych zdań nie napisał żaden z pięciu pisarzy. Uzupełnij lukę słowem z nawiasu w odpowiedniej formie. Czasownik napisz w czasie przeszłym, chyba że nawias prosi o imiesłów. Jeśli w nawiasie są dwa czasowniki, wybierz ten, który pasuje. Jeśli są tam części słowa, złóż je. „Bezpiętrze” to słowo Igora na miejsce między piętrami, a nie słowo Leśmiana. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "Here is the rest of that night. None of the five writers wrote these sentences. Fill in the gap with the word in the parentheses in the right form. Put a verb in the past tense, unless the parentheses ask for a participle. If there are two verbs in the parentheses, choose the one that fits. If there are parts of a word, put them together. *Bezpiętrze* is Igor’s word for a place between floors and not a word of Leśmian. You can write only what is missing or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Kiedy wsiadali do windy, na dworze padał śnieg i ___ dachy. (biały + -ić)",
+                  "answers": [
+                    "bielił",
+                    "Bielił",
+                    "Kiedy wsiadali do windy, na dworze padał śnieg i bielił dachy."
+                  ],
+                  "items": [
+                    "pl.rule.verbs-from-colors"
+                  ]
+                },
+                {
+                  "prompt": "— Kto zjadł moją kanapkę? — ___ pan Ryszard. (burknąć)",
+                  "answers": [
+                    "burknął",
+                    "Burknął",
+                    "burknął pan Ryszard",
+                    "— Kto zjadł moją kanapkę? — burknął pan Ryszard."
+                  ],
+                  "items": [
+                    "pl.verb.burknac",
+                    "pl.rule.verbs-in-dialogue"
+                  ]
+                },
+                {
+                  "prompt": "___ hełm wnuka, pan Ryszard zaczął czytać głośniej. (włożyć, imiesłów na „-szy”)",
+                  "answers": [
+                    "Włożywszy",
+                    "włożywszy",
+                    "Włożywszy hełm wnuka, pan Ryszard zaczął czytać głośniej."
+                  ],
+                  "items": [
+                    "pl.rule.telling-a-fight",
+                    "pl.noun.helm"
+                  ]
+                },
+                {
+                  "prompt": "___ w koszyku sznurek, Igor zrobił kotu zabawkę. (znaleźć, imiesłów na „-szy”)",
+                  "answers": [
+                    "Znalazłszy",
+                    "znalazłszy",
+                    "Znalazłszy w koszyku sznurek, Igor zrobił kotu zabawkę."
+                  ],
+                  "items": [
+                    "pl.rule.telling-a-fight",
+                    "pl.noun.sznurek"
+                  ]
+                },
+                {
+                  "prompt": "Pod drzwiami coś się poruszyło, ale nikt nie usłyszał ___. (szelest)",
+                  "answers": [
+                    "szelestu",
+                    "Szelestu",
+                    "Pod drzwiami coś się poruszyło, ale nikt nie usłyszał szelestu."
+                  ],
+                  "items": [
+                    "pl.noun.szelest",
+                    "pl.rule.names-of-sounds-and-smells"
+                  ]
+                },
+                {
+                  "prompt": "Maja wracała z nocnego dyżuru, a jednak wyrzekła się ___, żeby czytać do rana. (sen)",
+                  "answers": [
+                    "snu",
+                    "Snu",
+                    "Maja wracała z nocnego dyżuru, a jednak wyrzekła się snu, żeby czytać do rana."
+                  ],
+                  "items": [
+                    "pl.verb.wyrzekac-sie",
+                    "pl.rule.words-of-duty"
+                  ]
+                },
+                {
+                  "prompt": "— ___ bezpiętrze jest bez sensu — powiedział Igor i wszyscy od razu zrozumieli jego słowo. (ten)",
+                  "answers": [
+                    "To",
+                    "to",
+                    "To bezpiętrze",
+                    "— To bezpiętrze jest bez sensu — powiedział Igor i wszyscy od razu zrozumieli jego słowo.",
+                    "To bezpiętrze jest bez sensu."
+                  ],
+                  "items": [
+                    "pl.rule.gender-of-a-made-word"
+                  ]
+                },
+                {
+                  "prompt": "Co godzinę pan Ryszard ___ do mechanika i za każdym razem słyszał to samo. (dzwonił, zadzwonił)",
+                  "answers": [
+                    "dzwonił",
+                    "Dzwonił",
+                    "Co godzinę pan Ryszard dzwonił do mechanika i za każdym razem słyszał to samo."
+                  ],
+                  "items": [
+                    "pl.rule.one-evening-every-evening"
+                  ]
+                },
+                {
+                  "prompt": "Za drzwiami windy był tylko labirynt ___. (ciemne korytarze)",
+                  "answers": [
+                    "ciemnych korytarzy",
+                    "Ciemnych korytarzy",
+                    "Za drzwiami windy był tylko labirynt ciemnych korytarzy."
+                  ],
+                  "items": [
+                    "pl.noun.labirynt",
+                    "pl.rule.chains-of-genitives"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Nad ranem każdy chce przeczytać najdłuższe zdanie. Maja czyta zdanie z „Popiołów”, a Lena dwa zdania Schulza. Ostatnie zdanie Lena ułożyła sama, na wzór Schulza. Znajdź ramę każdego zdania. Napisz tylko podmiot i orzeczenie zdania głównego, to znaczy jeden rzeczownik i jeden czasownik. Przepisz je tak, jak stoją w zdaniu. Kolejność tych dwóch słów nie ma znaczenia. Potem przeczytaj całe zdanie na głos.",
+                "english": "Toward morning everyone wants to read the longest sentence. Maja reads a sentence from „Popioły”, and Lena reads two sentences of Schulz. Lena made up the last sentence herself, after the manner of Schulz. Find the frame of each sentence. Write only the subject and the verb of the main clause, that is, one noun and one verb. Copy them as they stand in the sentence. The order of the two words does not matter. Then read the whole sentence aloud."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Popioły”: „Wrósłszy między głazy, w niezmierną ławicę skalisk aż do gruntowej posady serdecznym korzeniem, wszczepiając pazury pobocznych skrętów w każdy zuchelek ziemi i wysysając każdą kroplę wilgoci, wielkie jedle chwiały królewskie swe szczyty w przeciągu nie jednego już wieku pomiędzy mgłami Łysicy.”",
+                  "answers": [
+                    "jedle chwiały",
+                    "Jedle chwiały",
+                    "chwiały jedle",
+                    "Chwiały jedle"
+                  ],
+                  "items": [
+                    "pl.rule.sentence-in-threes",
+                    "pl.rule.frame-and-layers"
+                  ]
+                },
+                {
+                  "prompt": "„Sklepy cynamonowe”: „Oczarowana i zmylona wyobraźnia wytwarza złudne plany miasta, rzekomo dawno znane i wiadome, w których te ulice mają swe miejsce i swą nazwę […].”",
+                  "answers": [
+                    "wyobraźnia wytwarza",
+                    "Wyobraźnia wytwarza",
+                    "wytwarza wyobraźnia",
+                    "Wytwarza wyobraźnia"
+                  ],
+                  "items": [
+                    "pl.rule.frame-and-layers"
+                  ]
+                },
+                {
+                  "prompt": "„Ulica krokodyli”: „Ambicja rajców miejskich święci tu najwyższy swój triumf.”",
+                  "answers": [
+                    "ambicja święci",
+                    "Ambicja święci",
+                    "święci ambicja",
+                    "Święci ambicja"
+                  ],
+                  "items": [
+                    "pl.rule.frame-and-layers",
+                    "pl.rule.things-that-live"
+                  ]
+                },
+                {
+                  "prompt": "Lena: „Do windy, małego labiryntu kolan, płaszczy, książek, w którym nikt nie mógł już znaleźć swojego buta, wchodził powoli świt, blady, senny, cynamonowy”.",
+                  "answers": [
+                    "świt wchodził",
+                    "Świt wchodził",
+                    "wchodził świt",
+                    "Wchodził świt"
+                  ],
+                  "items": [
+                    "pl.rule.frame-and-layers",
+                    "pl.noun.swit",
+                    "pl.noun.labirynt",
+                    "pl.word.senny",
+                    "pl.word.cynamonowy"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "To tell the truth, the teacher was torn between the cat and the book. (The teacher is a woman.)",
+                  "answers": [
+                    "Prawdę powiedziawszy, nauczycielka była rozdarta między kotem a książką.",
+                    "Prawdę powiedziawszy, nauczycielka była rozdarta między kotem i książką.",
+                    "Prawdę powiedziawszy, nauczycielka była rozdarta pomiędzy kotem a książką.",
+                    "Prawdę powiedziawszy, nauczycielka była rozdarta pomiędzy kotem i książką.",
+                    "Prawdę mówiąc, nauczycielka była rozdarta między kotem a książką.",
+                    "Prawdę mówiąc, nauczycielka była rozdarta między kotem i książką.",
+                    "Prawdę mówiąc, nauczycielka była rozdarta pomiędzy kotem a książką."
+                  ],
+                  "items": [
+                    "pl.chunk.prawde-powiedziawszy",
+                    "pl.word.rozdarty"
+                  ]
+                },
+                {
+                  "prompt": "The valiant knight lost his helmet, and the cat fell asleep in it.",
+                  "answers": [
+                    "Waleczny rycerz zgubił hełm, a kot w nim zasnął.",
+                    "Waleczny rycerz zgubił hełm, a kot zasnął w nim.",
+                    "Waleczny rycerz zgubił hełm i kot w nim zasnął.",
+                    "Waleczny rycerz zgubił hełm, a w nim zasnął kot.",
+                    "Waleczny rycerz zgubił swój hełm, a kot w nim zasnął.",
+                    "Waleczny rycerz zgubił swój hełm, a kot zasnął w nim.",
+                    "Waleczny rycerz zgubił swój hełm i kot w nim zasnął.",
+                    "Waleczny rycerz stracił hełm, a kot w nim zasnął.",
+                    "Dzielny rycerz zgubił hełm, a kot w nim zasnął.",
+                    "Dzielny rycerz zgubił swój hełm, a kot w nim zasnął."
+                  ],
+                  "items": [
+                    "pl.word.waleczny",
+                    "pl.noun.helm"
+                  ]
+                },
+                {
+                  "prompt": "The baying of the dogs was a shock to the whole street.",
+                  "answers": [
+                    "Ujadanie psów było wstrząsem dla całej ulicy.",
+                    "Ujadanie psów było dla całej ulicy wstrząsem.",
+                    "Dla całej ulicy ujadanie psów było wstrząsem.",
+                    "To ujadanie psów było wstrząsem dla całej ulicy.",
+                    "Ujadanie tych psów było wstrząsem dla całej ulicy.",
+                    "Ujadanie psów było szokiem dla całej ulicy."
+                  ],
+                  "items": [
+                    "pl.noun.ujadanie",
+                    "pl.noun.wstrzas"
+                  ]
+                },
+                {
+                  "prompt": "Wonder of wonders, the creature yawned and vanished in the gloom.",
+                  "answers": [
+                    "Dziwy nad dziwami, stwór ziewnął i zniknął w mroku.",
+                    "Dziwy nad dziwami, stwór ziewnął i znikł w mroku.",
+                    "Dziwy nad dziwami, stwór ziewnął i w mroku zniknął.",
+                    "Dziwy nad dziwami, ten stwór ziewnął i zniknął w mroku.",
+                    "Dziwy nad dziwami, ten stwór ziewnął i znikł w mroku.",
+                    "Dziwy nad dziwami, stwór ziewnął i zniknął w ciemności."
+                  ],
+                  "items": [
+                    "pl.chunk.dziwy-nad-dziwami",
+                    "pl.noun.stwor",
+                    "pl.verb.ziewac",
+                    "pl.noun.mrok"
+                  ]
+                },
+                {
+                  "prompt": "Every nook of the elevator smelled of cinnamon.",
+                  "answers": [
+                    "Każdy zakamarek windy pachniał cynamonem.",
+                    "W każdym zakamarku windy pachniało cynamonem.",
+                    "Każdy zakamarek tej windy pachniał cynamonem.",
+                    "Cynamonem pachniał każdy zakamarek windy.",
+                    "Każdy kąt windy pachniał cynamonem."
+                  ],
+                  "items": [
+                    "pl.noun.zakamarek",
+                    "pl.noun.cynamon"
+                  ]
+                },
+                {
+                  "prompt": "I have not the faintest idea where the buckle is.",
+                  "answers": [
+                    "Nie mam zielonego pojęcia, gdzie jest sprzączka.",
+                    "Nie mam zielonego pojęcia, gdzie jest ta sprzączka.",
+                    "Nie mam zielonego pojęcia, gdzie leży sprzączka.",
+                    "Nie mam najmniejszego pojęcia, gdzie jest sprzączka.",
+                    "Nie mam pojęcia, gdzie jest sprzączka."
+                  ],
+                  "items": [
+                    "pl.chunk.nie-mam-zielonego-pojecia",
+                    "pl.noun.sprzaczka"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Jakby nie patrzeć, ten idealista ma więcej współczucia niż pieniędzy.",
+                  "answers": [
+                    "Whichever way one looks at it, this idealist has more compassion than money.",
+                    "Whichever way you look at it, this idealist has more compassion than money.",
+                    "Whichever way one looks at it, that idealist has more compassion than money.",
+                    "Whichever way you look at it, that idealist has more compassion than money.",
+                    "Whichever way you look at it, the idealist has more compassion than money.",
+                    "However you look at it, this idealist has more compassion than money.",
+                    "No matter how you look at it, this idealist has more compassion than money.",
+                    "Any way you look at it, this idealist has more compassion than money."
+                  ],
+                  "items": [
+                    "pl.chunk.jakby-nie-patrzec",
+                    "pl.noun.idealista",
+                    "pl.noun.wspolczucie"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Jeniec wrócił z niewoli bez okupu, a pułk opowiada o tym ku pokrzepieniu serc.",
+                  "answers": [
+                    "The prisoner of war came back from captivity without a ransom, and the regiment tells of it to strengthen hearts.",
+                    "The prisoner of war returned from captivity without a ransom, and the regiment tells of it to strengthen hearts.",
+                    "The prisoner of war came back from captivity without a ransom, and the regiment talks about it to strengthen hearts.",
+                    "The prisoner of war returned from captivity without a ransom, and the regiment talks about it to strengthen hearts.",
+                    "The prisoner came back from captivity without a ransom, and the regiment tells of it to strengthen hearts.",
+                    "The prisoner returned from captivity without a ransom, and the regiment tells about it to strengthen hearts.",
+                    "The prisoner of war came back from captivity without ransom, and the regiment tells about it to strengthen hearts."
+                  ],
+                  "items": [
+                    "pl.noun.jeniec",
+                    "pl.noun.niewola",
+                    "pl.noun.okup",
+                    "pl.noun.pulk",
+                    "pl.chunk.ku-pokrzepieniu-serc"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Serce mi się kraje, kiedy widzę, ile wyrzeczeń kosztowała ją ta praca.",
+                  "answers": [
+                    "It breaks my heart when I see how many sacrifices this work cost her.",
+                    "It breaks my heart when I see how many sacrifices this work has cost her.",
+                    "It breaks my heart when I see how many sacrifices this job cost her.",
+                    "It breaks my heart when I see how many sacrifices that work cost her.",
+                    "It breaks my heart to see how many sacrifices this work cost her.",
+                    "It breaks my heart to see how many sacrifices this work has cost her.",
+                    "It breaks my heart to see how many sacrifices this job cost her.",
+                    "My heart breaks when I see how many sacrifices this work cost her."
+                  ],
+                  "items": [
+                    "pl.chunk.serce-mi-sie-kraje",
+                    "pl.noun.wyrzeczenie"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Od biedy można przełożyć ten wiersz, ale żart zginie w bezmiarze przypisów.",
+                  "answers": [
+                    "At a pinch one can translate this poem, but the joke will be lost in the immensity of footnotes.",
+                    "At a pinch you can translate this poem, but the joke will be lost in the immensity of footnotes.",
+                    "At a pinch one can translate this poem, but the joke will be lost in an immensity of footnotes.",
+                    "At a pinch you can translate this poem, but the joke will be lost in an immensity of footnotes.",
+                    "At a pinch this poem can be translated, but the joke will be lost in the immensity of footnotes.",
+                    "At a pinch this poem can be translated, but the joke will be lost in an immensity of footnotes.",
+                    "At a pinch one can translate this poem, but the joke will vanish in the immensity of footnotes.",
+                    "In a pinch you can translate this poem, but the joke will be lost in the immensity of footnotes.",
+                    "In a pinch this poem can be translated, but the joke will be lost in an immensity of footnotes."
+                  ],
+                  "items": [
+                    "pl.chunk.od-biedy",
+                    "pl.noun.bezmiar",
+                    "pl.rule.translating-a-made-word"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Kupiec spotkał w przecznicy swojego sobowtóra i sprzedał mu tandetną imitację sukna.",
+                  "answers": [
+                    "The merchant met his double in a side street and sold him a shoddy imitation of woolen cloth.",
+                    "The merchant met his double in the side street and sold him a shoddy imitation of woolen cloth.",
+                    "The merchant met his double in a cross street and sold him a shoddy imitation of woolen cloth.",
+                    "A merchant met his double in a side street and sold him a shoddy imitation of woolen cloth.",
+                    "In a side street the merchant met his double and sold him a shoddy imitation of woolen cloth.",
+                    "The merchant met his double in a side street and sold him a trashy imitation of woolen cloth.",
+                    "The merchant met his double in a side street and sold him a shoddy imitation of cloth."
+                  ],
+                  "items": [
+                    "pl.noun.sobowtor",
+                    "pl.noun.przecznica",
+                    "pl.word.tandetny",
+                    "pl.noun.imitacja",
+                    "pl.noun.sukno"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Pasażerowie wspominają noc w windzie i każdy mówi jedno zdanie. Jeden z nich cytuje słowa narratora z „Kamizelki” Prusa. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "The passengers remember the night in the elevator, and each of them says one sentence. One of them quotes the words of the narrator of Prus’s „Kamizelka”. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Winda stanęła między trzecim a czwartym piętrem i nikt nie miał zasięgu.",
+                "Ja także posiadam zbiorek, lecz skromny, jak zwykle w początkach.",
+                "Za drzwiami słychać było tylko szelest papieru i odgłos kroków.",
+                "Kot ziewnął i zdrzemnął się na beli sukna.",
+                "Każde następne zdanie rozrastało się jak labirynt zimowych nocy.",
+                "O świcie mechanik otworzył drzwi, ale nikt nie chciał wyjść przed końcem książki."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Pasażerowie windy zakładają klub książki i proszą cię o trzy teksty do zeszytu klubu. Pisz dzisiejszą polszczyzną i używaj form, które do ciebie pasują. Pierwszy tekst to charakterystyka i ma około stu pięćdziesięciu słów, czyli od dziesięciu do dwunastu zdań. Wybierz jedną osobę z lektury: Kmicica z „Potopu”, nauczyciela Sztettera z „Syzyfowych prac” albo wuja Tarabuka z „Przygód Sindbada żeglarza”. Napisz, kim jest i z jakiej książki. Podaj dwie cechy i do każdej dodaj scenę, która jej dowodzi. Raz użyj „świadczy o”. Jedną myśl tej osoby podaj w mowie pozornie zależnej. Na końcu powiedz, co o niej sądzisz. W drugim tekście odpowiedz w trzech albo czterech zdaniach na pytanie: „Którego z pięciu pisarzy chcesz czytać dalej i dlaczego?” Podaj dwa powody i powiedz coś o stylu tego pisarza. Trzeci tekst to hasło do słownika. Wymyśl jedno słowo na coś, co zdarzyło się tej nocy w windzie, na wzór „bez-” albo „nie-” z rzeczownikiem, „-ość” albo „-ołek”. Podaj jego części, rodzaj i znaczenie i napisz jedno zdanie, w którym ono stoi.",
+                "english": "The passengers of the elevator are founding a book club, and they ask you for three texts for its notebook. Write in the Polish of today, and use the forms that fit you. The first text is a character sketch of about one hundred and fifty words, that is, ten to twelve sentences. Choose one person from the readings: Kmicic from „Potop”, the teacher Sztetter from „Syzyfowe prace”, or Uncle Tarabuk from „Przygody Sindbada żeglarza”. Write who the person is and from which book. Give two traits, and add to each a scene that proves it. Use *świadczy o* once. Give one thought of this person in free indirect speech. At the end say what you think of him. In the second text answer in three or four sentences the question *Którego z pięciu pisarzy chcesz czytać dalej i dlaczego?*, _Which of the five writers do you want to read further, and why?_ Give two reasons, and say something of the style of this writer. The third text is a dictionary entry. Make up one word for something that happened that night in the elevator, on the pattern of *bez-* or *nie-* with a noun, *-ość*, or *-ołek*. Give its parts, its gender, and its meaning, and write one sentence with the word in it."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.character-sketch",
+                    "pl.noun.charakterystyka",
+                    "pl.rule.three-ways-of-giving-a-thought",
+                    "pl.rule.making-free-indirect-speech",
+                    "pl.rule.hero-who-does-penance",
+                    "pl.rule.words-of-duty",
+                    "pl.rule.speaking-of-a-book",
+                    "pl.rule.bez-and-nie-before-a-noun",
+                    "pl.rule.gender-of-a-made-word"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
