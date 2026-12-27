@@ -1,0 +1,661 @@
+{
+  "id": "unit-c1-15-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: egzamin w Muzeum Rzeczy Zgubionych",
+        "english": "Test: an examination at the Museum of Lost Things"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o jednym dniu w małym mieście. Muzeum Rzeczy Zgubionych szuka przewodnika i egzamin ustny zdają dwie osoby, Kalina i Norbert. W komisji są trzy osoby: dyrektorka, pani Teodora, urzędniczka z gminy, pani Ida, i strażnik, pan Wacław, który mówi szybko i dużo. W sali stoi stary zegar, który ktoś zostawił na peronie. Zegar nie chodzi, ale bije, kiedy chce. Muzeum i ludzie są wymyśleni, ale każdy cytat, przy którym stoi autor albo tytuł, jest prawdziwy i znasz go z lekcji. W pierwszej sali muzeum wiszą zdania, z których zginęło jedno słowo. Uzupełnij lukę. W nawiasie jest wskazówka. Możesz napisać tylko brakujące słowo albo cały cytat.",
+                "english": "This test tells of one day in a small town. The Museum of Lost Things is looking for a guide, and two people are taking the oral examination, Kalina and Norbert. There are three people on the board: the director, Teodora, an official from the local council office, Ida, and the guard, Wacław, who speaks fast and a great deal. In the room stands an old clock that someone left on a platform. The clock does not run, but it strikes when it likes. The museum and the people are invented, but every quotation that has an author or a title beside it is real, and you know it from the lessons. In the first room of the museum hang sentences from which one word has been lost. Fill in the gap. In the parentheses is a hint. You can write only the missing word or the whole quotation."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Rzecki w „Lalce”: „Głowę dałbym sobie ___, że Stach niczem więcej nie zajmuje się tylko polityką”. (bezokolicznik na „u-”; tak mówi ktoś, kto jest czegoś zupełnie pewny)",
+                  "answers": [
+                    "uciąć",
+                    "Uciąć",
+                    "sobie uciąć",
+                    "Głowę dałbym sobie uciąć",
+                    "Głowę dałbym sobie uciąć, że Stach niczem więcej nie zajmuje się tylko polityką."
+                  ],
+                  "items": [
+                    "pl.chunk.glowe-dalbym-sobie-uciac"
+                  ]
+                },
+                {
+                  "prompt": "Sejm, rok 1920. Poseł Jakubowski przerywa posłance: „To nie ___, skończyć”. (słowo na „w-”; duże zebranie, często na ulicy albo na placu, na którym ktoś przemawia do tłumu)",
+                  "answers": [
+                    "wiec",
+                    "Wiec",
+                    "To nie wiec",
+                    "To nie wiec, skończyć."
+                  ],
+                  "items": [
+                    "pl.noun.wiec"
+                  ]
+                },
+                {
+                  "prompt": "Rada w „Panu Tadeuszu”: „Tamci: «Nie pozwalamy!» — ci krzyczą: «Prosiemy!» / Maciek stary w pośrodku jeden siedział ___”. (taki, który nic nie mówi; słowo rymuje się z końcem poprzedniego wersu)",
+                  "answers": [
+                    "niemy",
+                    "Niemy",
+                    "siedział niemy",
+                    "jeden siedział niemy",
+                    "Maciek stary w pośrodku jeden siedział niemy",
+                    "Tamci: «Nie pozwalamy!» — ci krzyczą: «Prosiemy!» / Maciek stary w pośrodku jeden siedział niemy",
+                    "Tamci: «Nie pozwalamy!» — ci krzyczą: «Prosiemy!» Maciek stary w pośrodku jeden siedział niemy"
+                  ],
+                  "items": [
+                    "pl.word.niemy"
+                  ]
+                },
+                {
+                  "prompt": "Paderewski o Polakach: „[…] od szczytnych porywów do upadków ducha dzieli nas często jeden krok tylko, jedno oka ___”. (rzeczownik ze zwrotu, który znaczy „bardzo szybko”: w … oka)",
+                  "answers": [
+                    "mgnienie",
+                    "Mgnienie",
+                    "oka mgnienie",
+                    "jedno oka mgnienie",
+                    "[…] od szczytnych porywów do upadków ducha dzieli nas często jeden krok tylko, jedno oka mgnienie.",
+                    "od szczytnych porywów do upadków ducha dzieli nas często jeden krok tylko, jedno oka mgnienie.",
+                    "Od szczytnych porywów do upadków ducha dzieli nas często jeden krok tylko, jedno oka mgnienie."
+                  ],
+                  "items": [
+                    "pl.chunk.w-mgnieniu-oka"
+                  ]
+                },
+                {
+                  "prompt": "Uczeń w „Bezgrzesznych latach” Makuszyńskiego: „[…] zresztą znamy się wszyscy, jak łyse ___”. (duże zwierzęta, liczba mnoga)",
+                  "answers": [
+                    "konie",
+                    "Konie",
+                    "łyse konie",
+                    "jak łyse konie",
+                    "znamy się wszyscy, jak łyse konie",
+                    "[…] zresztą znamy się wszyscy, jak łyse konie.",
+                    "zresztą znamy się wszyscy, jak łyse konie.",
+                    "Zresztą znamy się wszyscy, jak łyse konie."
+                  ],
+                  "items": [
+                    "pl.chunk.znac-sie-jak-lyse-konie"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Rano pan Wacław mówił w biegu do telefonu. Pierwsze cztery zdania zapisano tak, jak je słychać w szybkiej mowie. Napisz każde zdanie poprawnie. Liczby napisz słowami. W dwóch ostatnich zdaniach coś zatrzeszczało. Znak […] pokazuje, gdzie umknęło ci jedno słowo. Zapytaj tylko o to słowo. Napisz pytanie z dwóch słów. Zacznij je od słowa, które stoi na końcu w nawiasie.",
+                "english": "In the morning Wacław was talking into the telephone on the run. The first four sentences are written as they are heard in quick speech. Write each sentence correctly. Write the numbers as words. In the last two sentences something crackled. The mark […] shows where one word slipped past you. Ask only for that word. Write a question of two words. Begin it with the word that stands in parentheses at the end."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Psze pani, czeba zadzwonić do pierszych drzwi.",
+                  "answers": [
+                    "Proszę pani, trzeba zadzwonić do pierwszych drzwi.",
+                    "Proszę Pani, trzeba zadzwonić do pierwszych drzwi."
+                  ],
+                  "items": [
+                    "pl.rule.careless-forms-heard",
+                    "pl.rule.sounds-dropped-by-rule"
+                  ]
+                },
+                {
+                  "prompt": "Zaczeli o szóstej, bo ktoś wzioł klucz.",
+                  "answers": [
+                    "Zaczęli o szóstej, bo ktoś wziął klucz."
+                  ],
+                  "items": [
+                    "pl.rule.nasal-vowel-not-overdone"
+                  ]
+                },
+                {
+                  "prompt": "Mamy szejset pisiont kluczy i czy walizki.",
+                  "answers": [
+                    "Mamy sześćset pięćdziesiąt kluczy i trzy walizki."
+                  ],
+                  "items": [
+                    "pl.rule.careless-forms-heard"
+                  ]
+                },
+                {
+                  "prompt": "Poedział, że zegar wogle nie chodzi, tyko bije.",
+                  "answers": [
+                    "Powiedział, że zegar w ogóle nie chodzi, tylko bije."
+                  ],
+                  "items": [
+                    "pl.rule.careless-forms-heard"
+                  ]
+                },
+                {
+                  "prompt": "Klucz do drzwi leży w szafie numer […]. (w)",
+                  "answers": [
+                    "W której?",
+                    "w której?",
+                    "W jakiej?",
+                    "w jakiej?",
+                    "W której szafie?",
+                    "w której szafie?",
+                    "W jakiej szafie?",
+                    "w jakiej szafie?"
+                  ],
+                  "items": [
+                    "pl.rule.asking-for-the-missing-word"
+                  ]
+                },
+                {
+                  "prompt": "Będę w muzeum między ósmą a […]. (do)",
+                  "answers": [
+                    "Do której?",
+                    "do której?",
+                    "Do której godziny?",
+                    "do której godziny?",
+                    "Do której pan będzie?",
+                    "Do której Pan będzie?",
+                    "do której pan będzie?"
+                  ],
+                  "items": [
+                    "pl.rule.asking-for-the-missing-word"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Po południu zaczyna się egzamin. W trzech pierwszych przykładach ktoś robi jeden błąd i zaraz się poprawia. Błąd stoi tu celowo. Uzupełnij lukę: zacznij od przyimka i napisz całą grupę słów z nawiasu w odpowiedniej formie. W czwartym przykładzie wybierz z nawiasu słowa, które pasują do tej sytuacji. W piątym i szóstym napisz osoby z nawiasu w odpowiednim przypadku. We wszystkich sześciu możesz napisać tylko to, czego brakuje, albo całe zdanie z luką. W dwóch ostatnich przykładach pani Teodora pyta Norberta. Powtórz jej pytanie jego słowami. Zacznij od „Pyta pani” i napisz jedno zdanie. Zmień osobę czasownika. Opuść słowo „pan”, a reszty nie zmieniaj. Dodaj „czy”, jeśli jest potrzebne.",
+                "english": "In the afternoon the examination begins. In the first three examples someone makes one mistake and corrects it at once. The mistake stands here on purpose. Fill in the gap: begin with the preposition, and write the whole group of words in the parentheses in the right form. In the fourth example choose from the parentheses the words that fit the situation. In the fifth and the sixth write the people in the parentheses in the right case. In all six you can write only what is missing or the whole sentence with the gap. In the last two examples Teodora asks Norbert a question. Say her question again in his words. Begin with „Pyta pani”, and write one sentence. Change the person of the verb. Leave out the word „pan”, and change nothing else. Add „czy” if it is needed."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Norbert: „Zacznę od pierwszą salę, to znaczy ___”. (pierwsza sala)",
+                  "answers": [
+                    "od pierwszej sali",
+                    "Od pierwszej sali",
+                    "to znaczy od pierwszej sali",
+                    "Zacznę od pierwszą salę, to znaczy od pierwszej sali.",
+                    "Norbert: „Zacznę od pierwszą salę, to znaczy od pierwszej sali”."
+                  ],
+                  "items": [
+                    "pl.rule.back-to-the-preposition"
+                  ]
+                },
+                {
+                  "prompt": "Kalina: „Opowiem o pewną rękawiczkę, przepraszam, ___”. (pewna rękawiczka)",
+                  "answers": [
+                    "o pewnej rękawiczce",
+                    "O pewnej rękawiczce",
+                    "przepraszam, o pewnej rękawiczce",
+                    "Opowiem o pewną rękawiczkę, przepraszam, o pewnej rękawiczce.",
+                    "Kalina: „Opowiem o pewną rękawiczkę, przepraszam, o pewnej rękawiczce”."
+                  ],
+                  "items": [
+                    "pl.rule.back-to-the-preposition"
+                  ]
+                },
+                {
+                  "prompt": "Pan Wacław: „Ten zegar stał na peronie z trzy walizki, to znaczy ___”. (trzy walizki)",
+                  "answers": [
+                    "z trzema walizkami",
+                    "Z trzema walizkami",
+                    "to znaczy z trzema walizkami",
+                    "Ten zegar stał na peronie z trzy walizki, to znaczy z trzema walizkami.",
+                    "Pan Wacław: „Ten zegar stał na peronie z trzy walizki, to znaczy z trzema walizkami”."
+                  ],
+                  "items": [
+                    "pl.rule.back-to-the-preposition",
+                    "pl.rule.slips-that-stay-longest"
+                  ]
+                },
+                {
+                  "prompt": "Norbert mówi do pani Teodory: „Siadaj bliżej okna! Przepraszam, ___. Niech pani siada bliżej okna”. (zapędziłem się, zgubiłem wątek)",
+                  "answers": [
+                    "zapędziłem się",
+                    "Zapędziłem się",
+                    "Przepraszam, zapędziłem się.",
+                    "Siadaj bliżej okna! Przepraszam, zapędziłem się. Niech pani siada bliżej okna.",
+                    "Norbert mówi do pani Teodory: „Siadaj bliżej okna! Przepraszam, zapędziłem się. Niech pani siada bliżej okna”."
+                  ],
+                  "items": [
+                    "pl.chunk.zapedzilem-sie",
+                    "pl.rule.mending-meaning-and-manners"
+                  ]
+                },
+                {
+                  "prompt": "Zegar zaczął bić i wszedł ___ w słowo. (cała komisja)",
+                  "answers": [
+                    "całej komisji",
+                    "Całej komisji",
+                    "wszedł całej komisji w słowo",
+                    "Zegar zaczął bić i wszedł całej komisji w słowo."
+                  ],
+                  "items": [
+                    "pl.rule.case-of-the-person-interrupted",
+                    "pl.chunk.wchodzic-w-slowo"
+                  ]
+                },
+                {
+                  "prompt": "Potem pan Wacław przez kwadrans nie dopuszczał ___ do głosu. (pani Ida)",
+                  "answers": [
+                    "pani Idy",
+                    "Pani Idy",
+                    "nie dopuszczał pani Idy do głosu",
+                    "Potem pan Wacław przez kwadrans nie dopuszczał pani Idy do głosu."
+                  ],
+                  "items": [
+                    "pl.rule.case-of-the-person-interrupted",
+                    "pl.chunk.dopuszczac-do-glosu"
+                  ]
+                },
+                {
+                  "prompt": "Od czego zaczyna pan zwiedzanie?",
+                  "answers": [
+                    "Pyta pani, od czego zaczynam zwiedzanie.",
+                    "Pyta Pani, od czego zaczynam zwiedzanie."
+                  ],
+                  "items": [
+                    "pl.rule.giving-back-a-question"
+                  ]
+                },
+                {
+                  "prompt": "Zna pan historię tego zegara?",
+                  "answers": [
+                    "Pyta pani, czy znam historię tego zegara.",
+                    "Pyta Pani, czy znam historię tego zegara."
+                  ],
+                  "items": [
+                    "pl.rule.giving-back-a-question"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Wieczorem pani Ida pisze sprawozdanie. Uzupełnij lukę. W dwóch pierwszych przykładach zrób z czasownika w nawiasie rzeczownik, wybierz ten najczęstszy i napisz go w odpowiedniej formie. W trzecim napisz czasownik w formie na „-no” albo „-to”. W czwartym wybierz z nawiasu czasownik, który pasuje. Możesz napisać tylko brakujące słowo albo całe zdanie. Dwa ostatnie przykłady to streszczenia. W sali dla dzieci wisi cytat z książki Korczaka „Jak kochać dziecko”: „Pomyłki być muszą. Nie trwóżmy się ich: korrygować je będzie samo ze zdumiewającą czujnością […]”. „Trwożyć się” to dawne „bać się”, a „korrygować” to dawna pisownia słowa „korygować”. Korczak pisze o pomyłkach dorosłych, a „samo” to dziecko. Oceń każde streszczenie jednym słowem: „dobre”, „spłyca”, „zniekształca” albo „opinia”.",
+                "english": "In the evening Ida writes the report. Fill in the gap. In the first two examples make a noun from the verb in parentheses, choose the most common one, and write it in the right form. In the third write the verb in the form in „-no” or „-to”. In the fourth choose from the parentheses the verb that fits. You can write only the missing word or the whole sentence. The last two examples are summaries. In the children’s room hangs a quotation from Korczak’s book „Jak kochać dziecko”: „Pomyłki być muszą. Nie trwóżmy się ich: korrygować je będzie samo ze zdumiewającą czujnością […]”. „Trwożyć się” is an old word for „bać się”, and „korrygować” is the old spelling of „korygować”. Korczak is writing about the mistakes of adults, and „samo” is the child. Judge each summary in one word: „dobre”, _good_, „spłyca”, _it makes shallow_, „zniekształca”, _it distorts_, or „opinia”, _an opinion_."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Punkt pierwszy to ___ nowego przewodnika. (wybrać)",
+                  "answers": [
+                    "wybór",
+                    "Wybór",
+                    "wybranie",
+                    "Punkt pierwszy to wybór nowego przewodnika.",
+                    "Punkt pierwszy to wybranie nowego przewodnika."
+                  ],
+                  "items": [
+                    "pl.rule.noun-for-a-clause-in-a-summary"
+                  ]
+                },
+                {
+                  "prompt": "Komisja zgodziła się na ___ muzeum na dwa tygodnie w styczniu. (zamknąć)",
+                  "answers": [
+                    "zamknięcie",
+                    "Zamknięcie",
+                    "na zamknięcie",
+                    "Komisja zgodziła się na zamknięcie muzeum na dwa tygodnie w styczniu."
+                  ],
+                  "items": [
+                    "pl.rule.noun-for-a-clause-in-a-summary"
+                  ]
+                },
+                {
+                  "prompt": "Po długiej rozmowie ___, że pracę dostaną oboje. (ustalić)",
+                  "answers": [
+                    "ustalono",
+                    "Ustalono",
+                    "Po długiej rozmowie ustalono, że pracę dostaną oboje."
+                  ],
+                  "items": [
+                    "pl.rule.tenses-of-a-summary"
+                  ]
+                },
+                {
+                  "prompt": "Kalina ___ kiedyś taki egzamin w innym muzeum, ale go nie zdała. (zdawała, zdała)",
+                  "answers": [
+                    "zdawała",
+                    "Zdawała",
+                    "Kalina zdawała",
+                    "Kalina zdawała kiedyś taki egzamin w innym muzeum, ale go nie zdała."
+                  ],
+                  "items": [
+                    "pl.verb.zdawac",
+                    "pl.rule.taking-and-passing-an-examination"
+                  ]
+                },
+                {
+                  "prompt": "Dorośli będą się mylić, a dziecko samo poprawi ich pomyłki.",
+                  "answers": [
+                    "dobre",
+                    "Dobre"
+                  ],
+                  "items": [
+                    "pl.rule.faults-of-a-summary"
+                  ]
+                },
+                {
+                  "prompt": "Dziecko nigdy nie zauważy pomyłek dorosłych.",
+                  "answers": [
+                    "zniekształca",
+                    "Zniekształca"
+                  ],
+                  "items": [
+                    "pl.rule.faults-of-a-summary",
+                    "pl.verb.znieksztalcac"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The loudspeaker crackled, and the last word slipped past me.",
+                  "answers": [
+                    "Megafon trzeszczał i umknęło mi ostatnie słowo.",
+                    "Megafon trzeszczał i ostatnie słowo mi umknęło.",
+                    "Megafon trzeszczał, a ostatnie słowo mi umknęło.",
+                    "Megafon zatrzeszczał i umknęło mi ostatnie słowo.",
+                    "Megafon zatrzeszczał i ostatnie słowo mi umknęło.",
+                    "Megafon zatrzeszczał, a ostatnie słowo mi umknęło.",
+                    "Głośnik trzeszczał i umknęło mi ostatnie słowo.",
+                    "Głośnik trzeszczał i ostatnie słowo mi umknęło.",
+                    "Głośnik zatrzeszczał i umknęło mi ostatnie słowo.",
+                    "Głośnik zatrzeszczał i ostatnie słowo mi umknęło."
+                  ],
+                  "items": [
+                    "pl.verb.trzeszczec",
+                    "pl.noun.megafon",
+                    "pl.verb.umykac"
+                  ]
+                },
+                {
+                  "prompt": "The guide lost the thread but saved face. (The guide is a woman.)",
+                  "answers": [
+                    "Przewodniczka zgubiła wątek, ale wyszła z twarzą.",
+                    "Przewodniczka zgubiła wątek, ale wyszła z tego z twarzą.",
+                    "Przewodniczka zgubiła wątek, lecz wyszła z twarzą.",
+                    "Przewodniczka zgubiła wątek, lecz wyszła z tego z twarzą.",
+                    "Przewodniczka straciła wątek, ale wyszła z twarzą.",
+                    "Przewodniczka straciła wątek, ale wyszła z tego z twarzą.",
+                    "Ta przewodniczka zgubiła wątek, ale wyszła z twarzą."
+                  ],
+                  "items": [
+                    "pl.chunk.zgubic-watek",
+                    "pl.chunk.wyjsc-z-twarza"
+                  ]
+                },
+                {
+                  "prompt": "The guard is a chatterbox, and no one gets a chance to speak. (The guard is a man.)",
+                  "answers": [
+                    "Strażnik jest gadułą i nikt nie dochodzi do głosu.",
+                    "Strażnik to gaduła i nikt nie dochodzi do głosu.",
+                    "Strażnik jest gadułą, więc nikt nie dochodzi do głosu.",
+                    "Strażnik jest gadułą i nikt nie może dojść do głosu.",
+                    "Strażnik to gaduła i nikt nie może dojść do głosu.",
+                    "Strażnik jest gadułą i nikt nie dochodzi do słowa.",
+                    "Strażnik jest gadułą i nikt nie może dojść do słowa.",
+                    "Ten strażnik jest gadułą i nikt nie dochodzi do głosu.",
+                    "Ten strażnik to gaduła i nikt nie dochodzi do głosu."
+                  ],
+                  "items": [
+                    "pl.noun.gadula",
+                    "pl.chunk.dochodzic-do-glosu"
+                  ]
+                },
+                {
+                  "prompt": "The report distorts her words and leaves out the gist.",
+                  "answers": [
+                    "Sprawozdanie zniekształca jej słowa i pomija sedno.",
+                    "Raport zniekształca jej słowa i pomija sedno.",
+                    "To sprawozdanie zniekształca jej słowa i pomija sedno.",
+                    "Ten raport zniekształca jej słowa i pomija sedno.",
+                    "Sprawozdanie zniekształca jej słowa i pomija sedno sprawy.",
+                    "Raport zniekształca jej słowa i pomija sedno sprawy.",
+                    "Sprawozdanie zniekształca jej słowa i pomija istotę rzeczy.",
+                    "Raport zniekształca jej słowa i pomija istotę rzeczy."
+                  ],
+                  "items": [
+                    "pl.verb.znieksztalcac",
+                    "pl.noun.sedno"
+                  ]
+                },
+                {
+                  "prompt": "The candidate collected his thoughts and took a position on the question.",
+                  "answers": [
+                    "Zdający zebrał myśli i ustosunkował się do pytania.",
+                    "Kandydat zebrał myśli i ustosunkował się do pytania.",
+                    "Zdający zebrał myśli i ustosunkował się do tego pytania.",
+                    "Kandydat zebrał myśli i ustosunkował się do tego pytania.",
+                    "Zdający zebrał myśli i się ustosunkował do pytania.",
+                    "Zdający pozbierał myśli i ustosunkował się do pytania.",
+                    "Zdający zebrał myśli i odniósł się do pytania.",
+                    "Kandydat zebrał myśli i odniósł się do pytania."
+                  ],
+                  "items": [
+                    "pl.noun.zdajacy",
+                    "pl.chunk.zebrac-mysli",
+                    "pl.verb.ustosunkowac-sie"
+                  ]
+                },
+                {
+                  "prompt": "It is a thing for drying gloves. What do you call it?",
+                  "answers": [
+                    "To takie coś do suszenia rękawiczek. Jak się na to mówi?",
+                    "To takie coś do suszenia rękawiczek. Jak się to nazywa?",
+                    "To takie coś do suszenia rękawiczek. Jak to się nazywa?",
+                    "To coś do suszenia rękawiczek. Jak się na to mówi?",
+                    "To coś do suszenia rękawiczek. Jak się to nazywa?",
+                    "To jest takie coś do suszenia rękawiczek. Jak się na to mówi?",
+                    "To jest takie coś do suszenia rękawiczek. Jak się to nazywa?",
+                    "To jest coś do suszenia rękawiczek. Jak się na to mówi?",
+                    "To rzecz do suszenia rękawiczek. Jak się na to mówi?",
+                    "To rzecz do suszenia rękawiczek. Jak się to nazywa?"
+                  ],
+                  "items": [
+                    "pl.rule.describing-a-missing-word"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Po kolei, proszę, bo nie nadążam. Która sala i o której godzinie?",
+                  "answers": [
+                    "One thing at a time, please, because I can’t keep up. Which room, and at what time?",
+                    "One thing at a time, please, because I cannot keep up. Which room, and at what time?",
+                    "One thing at a time, please, because I’m not keeping up. Which room, and at what time?",
+                    "One thing at a time, please, because I am not keeping up. Which room, and at what time?",
+                    "One thing at a time, please. I can’t keep up. Which room, and at what time?",
+                    "One thing at a time, please, because I can’t keep up. Which room, and what time?",
+                    "One thing at a time, please, because I cannot keep up. Which room, and what time?",
+                    "One thing at a time, please, I can’t keep up. Which room, and what time?",
+                    "One thing at a time, please, because I can’t keep up. Which hall, and at what time?",
+                    "One at a time, please, because I can’t keep up. Which room, and at what time?"
+                  ],
+                  "items": [
+                    "pl.chunk.po-kolei",
+                    "pl.chunk.nie-nadazam"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Strażnik się zarumienił, ale szybko obrócił swój lapsus w żart.",
+                  "answers": [
+                    "The guard blushed but quickly turned his lapse into a joke.",
+                    "The guard blushed, but he quickly turned his lapse into a joke.",
+                    "The guard blushed but quickly turned his slip into a joke.",
+                    "The guard blushed, but he quickly turned his slip into a joke.",
+                    "The guard blushed but quickly turned his slip of the tongue into a joke.",
+                    "The guard blushed, but he quickly turned his slip of the tongue into a joke.",
+                    "The guard blushed but soon turned his lapse into a joke.",
+                    "The guard blushed but quickly made a joke of his lapse.",
+                    "The guard blushed but quickly made a joke of his slip."
+                  ],
+                  "items": [
+                    "pl.verb.rumienic-sie",
+                    "pl.noun.lapsus",
+                    "pl.chunk.obrocic-w-zart"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Dyrektorka taktownie ucięła tyradę o cenie biletów.",
+                  "answers": [
+                    "The director tactfully cut short the tirade about the price of tickets.",
+                    "The director tactfully cut short a tirade about the price of tickets.",
+                    "The director tactfully cut the tirade about the price of tickets short.",
+                    "The director tactfully cut short the tirade about ticket prices.",
+                    "The director tactfully cut short a tirade about ticket prices.",
+                    "The director tactfully cut the tirade about ticket prices short.",
+                    "The director tactfully cut short the tirade about the price of the tickets.",
+                    "The director tactfully cut off the tirade about the price of tickets.",
+                    "The director tactfully cut off the tirade about ticket prices."
+                  ],
+                  "items": [
+                    "pl.word.taktowny",
+                    "pl.verb.ucinac",
+                    "pl.noun.tyrada"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Kwintesencja całej wystawy zmieściła się na jednej kartce.",
+                  "answers": [
+                    "The quintessence of the whole exhibition fit on one sheet of paper.",
+                    "The quintessence of the whole exhibition fit on a single sheet of paper.",
+                    "The quintessence of the whole exhibition fit on one sheet.",
+                    "The quintessence of the whole exhibition fit on one card.",
+                    "The quintessence of the whole exhibition fit on one page.",
+                    "The quintessence of the entire exhibition fit on one sheet of paper.",
+                    "The quintessence of the whole exhibition fitted on one sheet of paper.",
+                    "The quintessence of the whole exhibit fit on one sheet of paper.",
+                    "The essence of the whole exhibition fit on one sheet of paper.",
+                    "The essence of the whole exhibition fit on a single sheet of paper."
+                  ],
+                  "items": [
+                    "pl.noun.kwintesencja"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Zdająca spojrzała kątem oka na zegar i raptownie zmieniła temat.",
+                  "answers": [
+                    "The candidate looked at the clock out of the corner of her eye and abruptly changed the subject.",
+                    "The candidate looked out of the corner of her eye at the clock and abruptly changed the subject.",
+                    "The candidate glanced at the clock out of the corner of her eye and abruptly changed the subject.",
+                    "The candidate looked at the clock from the corner of her eye and abruptly changed the subject.",
+                    "The candidate glanced at the clock from the corner of her eye and abruptly changed the subject.",
+                    "The candidate looked at the clock out of the corner of her eye and changed the subject abruptly.",
+                    "The candidate looked at the clock out of the corner of her eye and suddenly changed the subject.",
+                    "The candidate glanced at the clock out of the corner of her eye and suddenly changed the subject.",
+                    "The candidate looked at the clock out of the corner of her eye and abruptly changed the topic."
+                  ],
+                  "items": [
+                    "pl.noun.zdajacy",
+                    "pl.chunk.katem-oka",
+                    "pl.word.raptownie"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Następnego dnia ludzie z muzeum wspominają egzamin i każdy mówi jedno zdanie. Ktoś cytuje przy tym żonę, która w „Ich czworo” Zapolskiej kłóci się z mężem przy stole. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "The next day the people from the museum remember the examination, and each of them says one sentence. One of them quotes the wife who quarrels with her husband at the table in Zapolska’s „Ich czworo”. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Strażnik połyka końcówki, ale liczby mówi powoli i wyraźnie.",
+                "Mamy trzysta czterdzieści osiem rękawiczek i wszystkie są lewe.",
+                "W takim razie i ty mógłbyś mniej mówić.",
+                "Nie dosłyszałam pytania, więc poprosiłam o powtórzenie.",
+                "Zegar wszedł egzaminatorce w słowo, a ona spokojnie czekała, aż skończy.",
+                "W największym skrócie, oboje zdali i od maja pracują w muzeum."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Napisz dwa teksty. Pierwszy to streszczenie. Pan Wacław nagrał w biegu wiadomość dla dyrektorki. Słychać w niej tak: „Psze pani, tu Wacław. Rano byłem na targu, rzodkiewka droga, ale ładna. Aha, co ja chciałem powiedzieć. Zegar wogle nie chodzi, a bije całą noc. Sąsiadka poedziała, że napisze skargę. Czeba wezwać zegarmistrza do czwartku, wróć, do piontku. Jego numer jes u mnie na biurku. I kot sąsiadki znowu spał w pierszej sali”. Pani Teodora wychodzi na pociąg i ma minutę. Streść jej tę wiadomość w trzech zdaniach i w poprawnej pisowni. Zacznij od tego, co trzeba zrobić i do kiedy. Potem podaj powód, a na końcu powiedz, gdzie jest numer. Wątki poboczne pomiń. Drugi tekst to twoja odpowiedź przed komisją, od dziesięciu do dwunastu zdań. Pani Ida mówi: „Dziś każdy ma w telefonie mapę i opis wystawy. Po co więc muzeum przewodnik?”. Napisz to, co jej powiesz. Najpierw jednym zdaniem zyskaj na czasie i powtórz pytanie własnymi słowami. Przyznaj pani Idzie rację w jednym punkcie. Potem powiedz, że patrzysz na to inaczej, i zapowiedz dwa powody. Do każdego dodaj jeden przykład z muzeum. Jedną rzecz z muzeum opisz tak, jak się opisuje coś, czego nazwy brakuje: co to jest i do czego służy. Przy drugim powodzie pan Wacław wchodzi ci w słowo. Utrzymaj się grzecznie przy głosie i wróć do tematu. Zakończ jednym krótkim zdaniem. Mów do komisji „pan” i „pani” i używaj form, które do ciebie pasują.",
+                "english": "Write two texts. The first is a summary. Wacław recorded a message for the director on the run. It sounds like this: „Psze pani, tu Wacław. Rano byłem na targu, rzodkiewka droga, ale ładna. Aha, co ja chciałem powiedzieć. Zegar wogle nie chodzi, a bije całą noc. Sąsiadka poedziała, że napisze skargę. Czeba wezwać zegarmistrza do czwartku, wróć, do piontku. Jego numer jes u mnie na biurku. I kot sąsiadki znowu spał w pierszej sali”. Teodora is leaving for her train and has a minute. Sum up this message for her in three sentences and in correct spelling. Begin with what has to be done and by when. Then give the reason, and at the end say where the number is. Leave out the side issues. The second text is your answer before the board, ten to twelve sentences long. Ida says: „Dziś każdy ma w telefonie mapę i opis wystawy. Po co więc muzeum przewodnik?” Write what you will say to her. First gain time with one sentence, and say the question again in your own words. Grant that Ida is right on one point. Then say that you see it differently, and announce two reasons. To each of them add one example from the museum. Describe one thing from the museum as one describes a thing whose name is missing: what it is and what it is for. At the second reason Wacław cuts in on you. Keep the floor politely, and come back to the subject. End with one short sentence. Say „pan” and „pani” to the board, and use the forms that fit you."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.careless-forms-heard",
+                    "pl.rule.order-of-a-spoken-summary",
+                    "pl.chunk.watek-poboczny",
+                    "pl.rule.describing-a-missing-word",
+                    "pl.rule.keeping-and-returning-the-turn",
+                    "pl.rule.address-when-cutting-in",
+                    "pl.rule.niech-for-oneself",
+                    "pl.rule.giving-back-a-question",
+                    "pl.rule.disagreeing-with-an-examiner",
+                    "pl.rule.announcing-ones-own-next-step"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
