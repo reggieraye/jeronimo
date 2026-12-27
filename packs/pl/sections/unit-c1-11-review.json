@@ -1,0 +1,636 @@
+{
+  "id": "unit-c1-11-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: ostatni wieczór w kinie „Echo”",
+        "english": "Test: the last evening at the cinema Echo"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o jednym wieczorze. W małym miasteczku zamykają stare kino „Echo”. Ostatniego wieczoru mieszkańcy grają w nim sceny i czytają wiersze czterech poetów. Kino i mieszkańcy są wymyśleni, ale każdy wers poety jest prawdziwy i znasz go z lekcji. Zaproszenie napisał pan Edmund. Ma dziewięćdziesiąt lat i lubi dawną polszczyznę, więc to są jego słowa, a nie słowa poety. Obok każdego zdania stoi to samo w dzisiejszej polszczyźnie, ale z luką. Uzupełnij lukę. Możesz napisać tylko to, czego brakuje, albo całe zdanie.",
+                "english": "This test tells of one evening. In a small town the old cinema Echo is being closed. On the last evening the people of the town act scenes in it and read the poems of four poets. The cinema and the people are invented, but every line by a poet is real, and you know it from the lessons. Mr. Edmund wrote the invitation. He is ninety years old and likes the Polish of long ago, so these are his words and not the words of a poet. Beside each sentence stands the same in the Polish of today, but with a gap. Fill in the gap. You can write only what is missing or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„W całej Polszcze nie ma drugiego takiego kina”. — W całej ___ nie ma drugiego takiego kina.",
+                  "answers": [
+                    "Polsce",
+                    "W całej Polsce",
+                    "W całej Polsce nie ma drugiego takiego kina."
+                  ],
+                  "items": [
+                    "pl.rule.old-words-of-telling"
+                  ]
+                },
+                {
+                  "prompt": "„Niemasz w nim wygodnych krzeseł, ale jest echo”. — ___ w nim wygodnych krzeseł, ale jest echo.",
+                  "answers": [
+                    "Nie ma",
+                    "nie ma",
+                    "Nie ma w nim wygodnych krzeseł, ale jest echo."
+                  ],
+                  "items": [
+                    "pl.rule.old-forms-of-the-ballads"
+                  ]
+                },
+                {
+                  "prompt": "„Jam w tym kinie pierwszy raz widział morze”. — Ja w tym kinie pierwszy raz ___ morze.",
+                  "answers": [
+                    "widziałem",
+                    "Widziałem",
+                    "Ja w tym kinie pierwszy raz widziałem morze."
+                  ],
+                  "items": [
+                    "pl.rule.old-endings-in-verse"
+                  ]
+                },
+                {
+                  "prompt": "„Jeśli mię nie usłyszycie, podnieście rękę”. — Jeśli ___ nie usłyszycie, podnieście rękę.",
+                  "answers": [
+                    "mnie",
+                    "Mnie",
+                    "Jeśli mnie nie usłyszycie, podnieście rękę."
+                  ],
+                  "items": [
+                    "pl.rule.old-endings-in-verse",
+                    "pl.rule.old-words-of-telling"
+                  ]
+                },
+                {
+                  "prompt": "„Igorze, wiem, żeś zajęty, ale weź ze sobą róg”. — Igorze, wiem, że ___ zajęty, ale weź ze sobą róg.",
+                  "answers": [
+                    "jesteś",
+                    "Jesteś",
+                    "że jesteś",
+                    "Igorze, wiem, że jesteś zajęty, ale weź ze sobą róg."
+                  ],
+                  "items": [
+                    "pl.rule.old-endings-in-verse"
+                  ]
+                },
+                {
+                  "prompt": "„Tymi słowy kończę i czekam na was”. — ___ kończę i czekam na was.",
+                  "answers": [
+                    "Tymi słowami",
+                    "tymi słowami",
+                    "Tymi słowami kończę i czekam na was."
+                  ],
+                  "items": [
+                    "pl.rule.old-forms-of-the-ballads"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Na początku wieczoru mieszkańcy grają dwie sceny. Pierwsza jest z „Pana Tadeusza”, a druga z ballady. Uzupełnij lukę. Jeśli w nawiasie stoi tytuł, napisz go w odpowiedniej formie. Jeśli stoi przymiotnik, napisz jego dawną krótką formę, taką jak „wesół”. Jeśli są dwa słowa, wybierz to, które pasuje. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "At the start of the evening the people of the town act two scenes. The first is from *Pan Tadeusz*, and the second is from a ballad. Fill in the gap. If a title stands in the parentheses, write it in the right form. If an adjective stands there, write its old short form, such as *wesół*. If there are two words, choose the one that fits. You can write one word or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Igor, listonosz, gra ___ i przyniósł prawdziwy róg. (Wojski)",
+                  "answers": [
+                    "Wojskiego",
+                    "wojskiego",
+                    "Igor, listonosz, gra Wojskiego i przyniósł prawdziwy róg."
+                  ],
+                  "items": [
+                    "pl.noun.wojski",
+                    "pl.rule.offices-declined"
+                  ]
+                },
+                {
+                  "prompt": "Piekarz gra Klucznika i nie chce podać ręki ___. (Sędzia)",
+                  "answers": [
+                    "Sędziemu",
+                    "sędziemu",
+                    "Piekarz gra Klucznika i nie chce podać ręki Sędziemu."
+                  ],
+                  "items": [
+                    "pl.noun.klucznik",
+                    "pl.rule.offices-declined"
+                  ]
+                },
+                {
+                  "prompt": "Igor był ___ już w południe. (gotowy)",
+                  "answers": [
+                    "gotów",
+                    "Gotów",
+                    "Igor był gotów już w południe."
+                  ],
+                  "items": [
+                    "pl.rule.short-adjectives"
+                  ]
+                },
+                {
+                  "prompt": "O siódmej balkon był ___ dzieci. (pełny)",
+                  "answers": [
+                    "pełen",
+                    "Pełen",
+                    "O siódmej balkon był pełen dzieci."
+                  ],
+                  "items": [
+                    "pl.rule.short-adjectives"
+                  ]
+                },
+                {
+                  "prompt": "Na scenie leżało jezioro z papieru. ___ wyszła z niego rusałka w okularach. (wtem, zaledwie)",
+                  "answers": [
+                    "Wtem",
+                    "wtem",
+                    "Wtem wyszła z niego rusałka w okularach.",
+                    "Na scenie leżało jezioro z papieru. Wtem wyszła z niego rusałka w okularach."
+                  ],
+                  "items": [
+                    "pl.rule.words-that-turn-a-story",
+                    "pl.noun.rusalka"
+                  ]
+                },
+                {
+                  "prompt": "___ rusałka zaczęła mówić, ktoś krzyknął na balkonie. (oto, zaledwie)",
+                  "answers": [
+                    "Zaledwie",
+                    "zaledwie",
+                    "Zaledwie rusałka zaczęła mówić, ktoś krzyknął na balkonie."
+                  ],
+                  "items": [
+                    "pl.rule.words-that-turn-a-story"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Za sceną trwa próba, bo druga część wieczoru to czytanie na głos. W pierwszych czterech zadaniach stoi jeden wers. W nawiasie podano, skąd jest i ile ma sylab. Znajdź średniówkę i napisz ostatnie słowo przed nią albo całą pierwszą połowę wersu. W trzech ostatnich zadaniach w cytacie albo w zdaniu z programu brakuje jednego słowa. Uzupełnij lukę: napisz to słowo albo całe zdanie z luką.",
+                "english": "Behind the stage a rehearsal is going on, since the second part of the evening is reading aloud. In the first four tasks there stands one line of verse. The parentheses say where it is from and how many syllables it has. Find the pause, and write the last word before it or the whole first half of the line. In the last three tasks one word is missing from the quotation or from the sentence in the printed program. Fill in the gap: write that word or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Starzec cały kunszt, którym niegdyś w lasach słynął („Pan Tadeusz”, 13)",
+                  "answers": [
+                    "którym",
+                    "Którym",
+                    "Starzec cały kunszt, którym"
+                  ],
+                  "items": [
+                    "pl.rule.the-line-of-seven-and-six",
+                    "pl.noun.trzynastozgloskowiec"
+                  ]
+                },
+                {
+                  "prompt": "Jeden podróżny siedział w milczeniu na stronie („Burza”, 13)",
+                  "answers": [
+                    "siedział",
+                    "Siedział",
+                    "Jeden podróżny siedział"
+                  ],
+                  "items": [
+                    "pl.rule.the-line-of-seven-and-six",
+                    "pl.rule.counting-syllables"
+                  ]
+                },
+                {
+                  "prompt": "Jam jest posąg człowieka na posągu świata („Kordian”, 13)",
+                  "answers": [
+                    "człowieka",
+                    "Człowieka",
+                    "Jam jest posąg człowieka"
+                  ],
+                  "items": [
+                    "pl.rule.the-line-of-seven-and-six",
+                    "pl.rule.counting-syllables"
+                  ]
+                },
+                {
+                  "prompt": "A czasem smutny jako pieśń stepowa („Beniowski”, 11)",
+                  "answers": [
+                    "smutny",
+                    "Smutny",
+                    "A czasem smutny"
+                  ],
+                  "items": [
+                    "pl.rule.lines-of-eleven-and-eight",
+                    "pl.noun.jedenastozgloskowiec"
+                  ]
+                },
+                {
+                  "prompt": "Norwid: „runął... Twój fortepian. […] Ten sam — runął —” Prozą: Ten sam ___ runął.",
+                  "answers": [
+                    "fortepian",
+                    "Fortepian",
+                    "Ten sam fortepian runął."
+                  ],
+                  "items": [
+                    "pl.rule.supplying-what-is-left-out"
+                  ]
+                },
+                {
+                  "prompt": "Norwid: „patrz! Twoje gniazdo” Prozą: Patrz, to ___ twoje gniazdo.",
+                  "answers": [
+                    "jest",
+                    "Jest",
+                    "to jest",
+                    "Patrz, to jest twoje gniazdo."
+                  ],
+                  "items": [
+                    "pl.rule.supplying-what-is-left-out"
+                  ]
+                },
+                {
+                  "prompt": "Program: Mickiewicz napisał epopeję, a Norwid — rapsod. Pełnym zdaniem: Norwid ___ rapsod.",
+                  "answers": [
+                    "napisał",
+                    "Napisał",
+                    "Norwid napisał rapsod."
+                  ],
+                  "items": [
+                    "pl.rule.dash-for-a-missing-word",
+                    "pl.noun.rapsod"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "O dziewiątej przyszła burza i w kinie zgasło światło. Ludzie nie poszli do domu. Rozmawiali po ciemku i co chwilę ktoś mówił słowami poetów. Uzupełnij lukę. Wybierz wyrażenie z listy: „ideał sięgnął bruku”, „język giętki”, „kraj lat dziecinnych”, „paw narodów”, „poloneza czas zacząć”, „późny wnuk”, „szkiełko i oko”. Każdego możesz użyć tylko raz, a jedno zostanie. Napisz je w odpowiedniej formie. Możesz napisać tylko to, czego brakuje, albo całe zdanie z luką.",
+                "english": "At nine a storm came, and the light went out in the cinema. The people did not go home. They talked in the dark, and every so often someone spoke in the words of the poets. Fill in the gap. Choose a phrase from the list: *ideał sięgnął bruku*, *język giętki*, *kraj lat dziecinnych*, *paw narodów*, *poloneza czas zacząć*, *późny wnuk*, and *szkiełko i oko*. You can use each one only once, and one will be left over. Write it in the right form. You can write only what is missing or the whole sentence with the gap."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Marta z banku sprawdziła trzy prognozy i mówi, że burzy nie ma. Marta ufa tylko ___.",
+                  "answers": [
+                    "szkiełku i oku",
+                    "Szkiełku i oku",
+                    "oku i szkiełku",
+                    "Marta ufa tylko szkiełku i oku.",
+                    "Marta ufa tylko oku i szkiełku."
+                  ],
+                  "items": [
+                    "pl.chunk.szkielko-i-oko",
+                    "pl.rule.feeling-against-the-lens"
+                  ]
+                },
+                {
+                  "prompt": "Kierowca autobusu w dzieciństwie mieszkał nad kinem. Mówi: „To jest mój ___”.",
+                  "answers": [
+                    "kraj lat dziecinnych",
+                    "Kraj lat dziecinnych",
+                    "To jest mój kraj lat dziecinnych.",
+                    "Mówi: „To jest mój kraj lat dziecinnych”."
+                  ],
+                  "items": [
+                    "pl.chunk.kraj-lat-dziecinnych"
+                  ]
+                },
+                {
+                  "prompt": "Tu grano najlepsze filmy świata, a od poniedziałku będzie tu magazyn dywanów. Nauczycielka mówi: „___”.",
+                  "answers": [
+                    "Ideał sięgnął bruku",
+                    "ideał sięgnął bruku",
+                    "Nauczycielka mówi: „Ideał sięgnął bruku”."
+                  ],
+                  "items": [
+                    "pl.chunk.siegnac-bruku",
+                    "pl.noun.ideal"
+                  ]
+                },
+                {
+                  "prompt": "Igor czyta swój wiersz o paczkach i nikt go nie rozumie. „Nie szkodzi” — mówi Igor. — „Piszę dla ___”.",
+                  "answers": [
+                    "późnego wnuka",
+                    "Późnego wnuka",
+                    "dla późnego wnuka",
+                    "Piszę dla późnego wnuka."
+                  ],
+                  "items": [
+                    "pl.chunk.pozny-wnuk"
+                  ]
+                },
+                {
+                  "prompt": "Nowe kino ma francuskie krzesła i angielską nazwę, tak jak wszystkie. Pan Edmund mówi: „Znowu jesteśmy ___”.",
+                  "answers": [
+                    "pawiem narodów",
+                    "Pawiem narodów",
+                    "Znowu jesteśmy pawiem narodów.",
+                    "Pan Edmund mówi: „Znowu jesteśmy pawiem narodów”."
+                  ],
+                  "items": [
+                    "pl.chunk.paw-narodow"
+                  ]
+                },
+                {
+                  "prompt": "Światło wraca, a orkiestra już stoi na scenie. Pan Edmund woła: „Wszyscy są? No to ___!”",
+                  "answers": [
+                    "poloneza czas zacząć",
+                    "Poloneza czas zacząć",
+                    "No to poloneza czas zacząć!",
+                    "Wszyscy są? No to poloneza czas zacząć!",
+                    "Pan Edmund woła: „Wszyscy są? No to poloneza czas zacząć!”"
+                  ],
+                  "items": [
+                    "pl.chunk.poloneza-czas-zaczac"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The mailman blew the hunting horn, and an echo answered from the balcony.",
+                  "answers": [
+                    "Listonosz zadął w róg myśliwski, a z balkonu odpowiedziało echo.",
+                    "Listonosz zadął w róg myśliwski, a echo odpowiedziało z balkonu.",
+                    "Listonosz zadął w róg myśliwski i z balkonu odpowiedziało echo.",
+                    "Listonosz zadął w róg myśliwski i echo odpowiedziało z balkonu.",
+                    "Listonosz zadął w róg myśliwski, a z balkonu odpowiedziało mu echo.",
+                    "Listonosz zadął w myśliwski róg, a z balkonu odpowiedziało echo.",
+                    "Listonosz zagrał na rogu myśliwskim, a z balkonu odpowiedziało echo.",
+                    "Listonosz zagrał na rogu myśliwskim, a echo odpowiedziało z balkonu."
+                  ],
+                  "items": [
+                    "pl.verb.dac-zadac",
+                    "pl.chunk.rog-mysliwski"
+                  ]
+                },
+                {
+                  "prompt": "The water nymph lost her glasses, but the crowd did not jeer at her.",
+                  "answers": [
+                    "Rusałka zgubiła okulary, ale gawiedź z niej nie szydziła.",
+                    "Rusałka zgubiła okulary, ale gawiedź nie szydziła z niej.",
+                    "Rusałka zgubiła okulary, ale tłum z niej nie szydził.",
+                    "Rusałka zgubiła okulary, ale tłum nie szydził z niej.",
+                    "Rusałka zgubiła okulary, lecz gawiedź z niej nie szydziła.",
+                    "Rusałka zgubiła okulary, lecz tłum z niej nie szydził.",
+                    "Rusałka zgubiła swoje okulary, ale gawiedź z niej nie szydziła.",
+                    "Rusałka zgubiła swoje okulary, ale tłum z niej nie szydził."
+                  ],
+                  "items": [
+                    "pl.noun.rusalka",
+                    "pl.verb.szydzic",
+                    "pl.noun.gawiedz"
+                  ]
+                },
+                {
+                  "prompt": "I prefer Słowacki to Mickiewicz, because I value him for his artistry. (Use cenić.)",
+                  "answers": [
+                    "Wolę Słowackiego od Mickiewicza, bo cenię go za kunszt.",
+                    "Wolę Słowackiego niż Mickiewicza, bo cenię go za kunszt.",
+                    "Wolę Słowackiego od Mickiewicza, bo cenię go za jego kunszt.",
+                    "Wolę Słowackiego niż Mickiewicza, bo cenię go za jego kunszt.",
+                    "Wolę Słowackiego od Mickiewicza, ponieważ cenię go za kunszt.",
+                    "Wolę Słowackiego niż Mickiewicza, ponieważ cenię go za kunszt.",
+                    "Ja wolę Słowackiego od Mickiewicza, bo cenię go za kunszt.",
+                    "Ja wolę Słowackiego niż Mickiewicza, bo cenię go za kunszt."
+                  ],
+                  "items": [
+                    "pl.noun.kunszt",
+                    "pl.rule.preferring-one-poet"
+                  ]
+                },
+                {
+                  "prompt": "This poem requires concentration, but it is not incomprehensible.",
+                  "answers": [
+                    "Ten wiersz wymaga skupienia, ale nie jest niezrozumiały.",
+                    "Ten wiersz wymaga skupienia, lecz nie jest niezrozumiały.",
+                    "Wiersz ten wymaga skupienia, ale nie jest niezrozumiały.",
+                    "Ten poemat wymaga skupienia, ale nie jest niezrozumiały.",
+                    "Ten wiersz wymaga koncentracji, ale nie jest niezrozumiały.",
+                    "Ten wiersz wymaga skupienia, ale niezrozumiały nie jest."
+                  ],
+                  "items": [
+                    "pl.noun.skupienie",
+                    "pl.rule.speaking-of-a-hard-text"
+                  ]
+                },
+                {
+                  "prompt": "The baker took a breath and declaimed the whole sonnet in a low voice.",
+                  "answers": [
+                    "Piekarz nabrał powietrza i zadeklamował cały sonet półgłosem.",
+                    "Piekarz nabrał powietrza i zadeklamował półgłosem cały sonet.",
+                    "Piekarz nabrał powietrza i półgłosem zadeklamował cały sonet.",
+                    "Piekarz wziął oddech i zadeklamował cały sonet półgłosem.",
+                    "Piekarz wziął oddech i półgłosem zadeklamował cały sonet.",
+                    "Piekarka nabrała powietrza i zadeklamowała cały sonet półgłosem.",
+                    "Piekarka nabrała powietrza i zadeklamowała półgłosem cały sonet.",
+                    "Piekarka nabrała powietrza i półgłosem zadeklamowała cały sonet."
+                  ],
+                  "items": [
+                    "pl.chunk.nabierac-powietrza",
+                    "pl.verb.deklamowac",
+                    "pl.word.polglosem"
+                  ]
+                },
+                {
+                  "prompt": "Years ago people danced the polonaise here. (Begin with the old instrumental, two words.)",
+                  "answers": [
+                    "Przed laty tańczono tu poloneza.",
+                    "Przed laty tańczono tutaj poloneza.",
+                    "Przed laty tu tańczono poloneza.",
+                    "Przed laty tutaj tańczono poloneza.",
+                    "Przed laty ludzie tańczyli tu poloneza.",
+                    "Przed laty ludzie tańczyli tutaj poloneza.",
+                    "Przed laty tańczyło się tu poloneza.",
+                    "Przed laty tańczyło się tutaj poloneza."
+                  ],
+                  "items": [
+                    "pl.rule.old-forms-of-the-ballads",
+                    "pl.noun.polonez"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Klucznik nie pamiętał już, od czego zaczęła się waśń, i podał Sędziemu rękę.",
+                  "answers": [
+                    "The steward no longer remembered what the feud had begun with, and he gave the Judge his hand.",
+                    "The steward no longer remembered what the feud had begun with, and he shook the Judge’s hand.",
+                    "The steward no longer remembered how the feud had begun, and he gave the Judge his hand.",
+                    "The steward no longer remembered how the feud had begun, and he shook the Judge’s hand.",
+                    "The steward no longer remembered how the feud had started, and he gave the Judge his hand.",
+                    "The steward no longer remembered how the feud had started, and he shook the Judge’s hand.",
+                    "The steward no longer remembered what had started the feud, and he shook the Judge’s hand.",
+                    "The steward no longer remembered how the feud began, and he shook the Judge’s hand.",
+                    "The steward did not remember any more how the feud had begun, and he gave the Judge his hand."
+                  ],
+                  "items": [
+                    "pl.noun.klucznik",
+                    "pl.noun.wasn",
+                    "pl.rule.offices-declined"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Strach pomyśleć, co zrobi zjawa, kiedy wróci światło.",
+                  "answers": [
+                    "I dread to think what the apparition will do when the light comes back.",
+                    "I dread to think what the apparition will do when the lights come back on.",
+                    "I dread to think what the apparition will do when the light comes back on.",
+                    "I dread to think what the apparition will do when the light returns.",
+                    "I dread to think what the ghost will do when the light comes back.",
+                    "I dread to think what the ghost will do when the lights come back on.",
+                    "It is frightening to think what the apparition will do when the light comes back.",
+                    "One dreads to think what the apparition will do when the light comes back."
+                  ],
+                  "items": [
+                    "pl.chunk.strach-pomyslec",
+                    "pl.noun.zjawa"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Dentysta wygłosił monolog Kordiana z takim rozmachem, że spadł z krzesła.",
+                  "answers": [
+                    "The dentist delivered Kordian’s monologue with such verve that he fell off his chair.",
+                    "The dentist delivered Kordian’s monologue with such verve that he fell off the chair.",
+                    "The dentist delivered Kordian’s monologue with such verve that he fell off a chair.",
+                    "The dentist delivered Kordian’s monologue with such verve that he fell from his chair.",
+                    "The dentist delivered Kordian’s monologue with such panache that he fell off his chair.",
+                    "The dentist delivered Kordian’s monologue with such energy that he fell off his chair.",
+                    "The dentist gave Kordian’s monologue with such verve that he fell off his chair.",
+                    "The dentist performed Kordian’s monologue with such verve that he fell off his chair."
+                  ],
+                  "items": [
+                    "pl.noun.monolog",
+                    "pl.noun.rozmach"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Krytyk napisał o Igorze krótko, ale treściwie: „Niedoceniony”.",
+                  "answers": [
+                    "The critic wrote about Igor briefly and to the point: “Underrated.”",
+                    "The critic wrote about Igor briefly but to the point: “Underrated.”",
+                    "What the critic wrote about Igor was short and to the point: “Underrated.”",
+                    "The critic’s words about Igor were short and to the point: “Underrated.”",
+                    "The critic was short and to the point about Igor: “Underrated.”",
+                    "The critic wrote about Igor briefly and to the point: “Underappreciated.”",
+                    "The critic wrote about Igor briefly but to the point: “Underappreciated.”"
+                  ],
+                  "items": [
+                    "pl.chunk.krotko-ale-tresciwie",
+                    "pl.word.niedoceniony"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Trema zjadała Martę, więc czytała monotonnym głosem i gubiła średniówkę.",
+                  "answers": [
+                    "Marta was sick with stage fright, so she read in a monotonous voice and lost the pause.",
+                    "Marta was sick with stage fright, so she read in a monotonous voice and kept losing the pause.",
+                    "Marta was sick with stage fright, so she was reading in a monotonous voice and losing the pause.",
+                    "Marta was sick with stage fright, so she read in a monotonous voice and missed the pause.",
+                    "Marta was sick with stage fright, so she read in a monotonous voice and lost the caesura.",
+                    "Marta was sick with stage fright, so she read in a monotone and lost the pause.",
+                    "Marta had terrible stage fright, so she read in a monotonous voice and lost the pause.",
+                    "Marta had terrible stage fright, so she read in a monotonous voice and kept losing the pause."
+                  ],
+                  "items": [
+                    "pl.chunk.trema-mnie-zjada",
+                    "pl.word.monotonny",
+                    "pl.rule.the-line-of-seven-and-six"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Rano lokalne radio opowiada o wieczorze w kinie „Echo”. Jedno zdanie to dwa wersy z Epilogu „Pana Tadeusza”. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "In the morning the local radio tells about the evening at the cinema Echo. One sentence is two lines from the Epilogue of *Pan Tadeusz*. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Zanim zgasło światło, listonosz zagrał na rogu trzy razy.",
+                "Piorun uderzył w chwili, kiedy Kordian stał na szczycie góry.",
+                "Wtem drzwi się otworzyły i do kina wbiegła rusałka.",
+                "Długi wers ma siedem sylab, pauzę i jeszcze sześć.",
+                "Współcześni nie rozumieli Norwida, a wczoraj dostał największe brawa.",
+                "Kraj lat dziecinnych! On zawsze zostanie święty i czysty jak pierwsze kochanie."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przy drzwiach kina leży zeszyt dla gości. Napisz w nim trzy teksty i używaj form, które do ciebie pasują. Pierwszy: pan Edmund przeczytał cztery wersy z księgi X, a dzieci ich nie zrozumiały: „I łany zbóż, co wprzódy kładąc się na ziemi / I znowu w górę trzęsąc kłosami złotemi / Wrzały jak fale, teraz stoją nieruchome / I poglądają w niebo najeżywszy słomę.” Opowiedz im to prozą, w dwóch albo trzech zdaniach i w dzisiejszej polszczyźnie. „Łany” to wielkie pola, „wprzódy” znaczy „przedtem”, a „najeżywszy słomę” mówi, że słoma stoi prosto jak igły. Drugi: piekarz przeczytał pięć wersów z „Fortepianu Szopena”: „Twoje gniazdo, / Ówdzie patrycyalne domy stare / Jak Pospolita Rzecz, / Bruki placów głuche i szare / I Zygmuntowy w chmurze miecz.” Zapisz je prozą i dopowiedz w nawiasach kwadratowych czasowniki, których brakuje. „Ówdzie” znaczy „tam”, a „patrycyalne domy” to domy bogatych mieszczan. Dodaj jedno zdanie o tym, co robią wielkie litery w słowach „Pospolita Rzecz”. Trzeci ma od dziesięciu do dwunastu zdań. Najpierw opowiedz jak w balladzie, co się stało w kinie, kiedy zgasło światło. Możesz wszystko wymyślić, ale użyj słowa „wtem”. Potem napisz, którego z czterech poetów przeczytasz jeszcze raz i dlaczego. Użyj czasownika „woleć” albo „cenić”. Zacytuj jeden wers albo jedno wyrażenie poety w zdaniu o dzisiejszym życiu. W jednym zdaniu postaw myślnik zamiast czasownika. Na końcu poradź następnemu gościowi, jak czytać wiersz na głos.",
+                "english": "By the door of the cinema lies a notebook for guests. Write three texts in it, and use the forms that fit you. The first: Mr. Edmund read four lines from Book X, and the children did not understand them: „I łany zbóż, co wprzódy kładąc się na ziemi / I znowu w górę trzęsąc kłosami złotemi / Wrzały jak fale, teraz stoją nieruchome / I poglądają w niebo najeżywszy słomę.” Tell it to them in prose, in two or three sentences and in the Polish of today. *Łany* are great fields, *wprzódy* means _before that_, and *najeżywszy słomę* says that the straw stands straight like needles. The second: the baker read five lines from „Fortepian Szopena”: „Twoje gniazdo, / Ówdzie patrycyalne domy stare / Jak Pospolita Rzecz, / Bruki placów głuche i szare / I Zygmuntowy w chmurze miecz.” Write them in prose, and supply in square brackets the verbs that are missing. *Ówdzie* means _there_, and *patrycyalne domy* are the houses of rich townspeople. Add one sentence about what the capital letters do in the words *Pospolita Rzecz*. The third has ten to twelve sentences. First tell, as in a ballad, what happened in the cinema when the light went out. You can make everything up, but use the word *wtem*. Then write which of the four poets you will read again, and why. Use the verb *woleć* or *cenić*. Quote one line or one phrase of a poet in a sentence about life today. In one sentence put a dash in place of a verb. At the end advise the next guest how to read a poem aloud."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.homeric-simile-and-prose",
+                    "pl.rule.spelling-of-1834",
+                    "pl.rule.supplying-what-is-left-out",
+                    "pl.rule.marks-inside-the-sentence",
+                    "pl.rule.opening-and-judgment-of-a-ballad",
+                    "pl.rule.words-that-turn-a-story",
+                    "pl.rule.preferring-one-poet",
+                    "pl.rule.dash-for-a-missing-word",
+                    "pl.rule.following-the-sentence-in-verse",
+                    "pl.chunk.zawieszenie-glosu",
+                    "pl.verb.skandowac"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

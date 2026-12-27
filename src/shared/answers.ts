@@ -9,7 +9,8 @@ function tidy(text: string): string {
     // Quotation marks are typed in many ways, and none of them is what an exercise tests.
     .replace(/[„”“"«»]/g, '')
     // A colon and a dash cannot be heard in a dictation, and no exercise turns on them.
-    .replace(/[.!?;,:—–]+/g, ' ')
+    // The sign for three periods is dropped as the periods are.
+    .replace(/[.!?;,:—–…]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }

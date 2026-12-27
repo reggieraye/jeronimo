@@ -1122,7 +1122,7 @@
               "fixed": true,
               "instruction": {
                 "target": "Ile sylab ma słowo? Policz tak, jak liczymy dzisiaj, i napisz liczbę.",
-                "english": "How many syllables has the word? Count as we count today, and write the number."
+                "english": "How many syllables does the word have? Count as we count today, and write the number."
               },
               "prompts": [
                 {
@@ -1785,7 +1785,8 @@
                   "answers": [
                     "kapelusza",
                     "Kapelusza",
-                    "Strzelił i trafił… blisko, w środek kapelusza."
+                    "Strzelił i trafił… blisko, w środek kapelusza.",
+                    "Strzelił i trafił... blisko, w środek kapelusza."
                   ],
                   "items": [
                     "pl.rule.counting-syllables",
@@ -1970,8 +1971,8 @@
               "type": "exercise",
               "long": true,
               "instruction": {
-                "target": "Zadanie ma dwie części. Część pierwsza. Oto osiem wersów burzy: „Ptastwo skryło się w lasy, pod strzechy, w głąb trawy; / Tylko wrony, stadami obstąpiwszy stawy, / Przechadzają się sobie poważnymi kroki, / Czarne oczy kierują na czarne obłoki, / Wytknąwszy język z suchej szerokiej gardzieli / I skrzydła roztaczając, czekają kąpieli; / Lecz i te, przewidując nazbyt mocną burzę, / Już w las ciągną, podobne wznoszącej się chmurze.”. Przepisz każdy wers w nowej linijce. Podziel słowa na sylaby, na przykład „chmu-ra”, i zaznacz średniówkę znakiem ||. Ważna jest liczba sylab, a nie to, do której z nich należy spółgłoska. Pod spodem napisz cztery pary rymów i jedno zdanie: jaki to rym i jaki układ. Część druga. Napisz własne cztery wersy po trzynaście sylab o czekaniu na tramwaj. Każdy ma mieć siedem sylab, pauzę i sześć, a rymy mają być parzyste. Zakończ jednym zdaniem o tym, jak te wersy czytać na głos.",
-                "english": "The task has two parts. Part one. Here are eight lines of the storm: „Ptastwo skryło się w lasy, pod strzechy, w głąb trawy; / Tylko wrony, stadami obstąpiwszy stawy, / Przechadzają się sobie poważnymi kroki, / Czarne oczy kierują na czarne obłoki, / Wytknąwszy język z suchej szerokiej gardzieli / I skrzydła roztaczając, czekają kąpieli; / Lecz i te, przewidując nazbyt mocną burzę, / Już w las ciągną, podobne wznoszącej się chmurze.”. Copy each line on a line of its own. Divide the words into syllables, for example *chmu-ra*, and mark the pause with the sign ||. What matters is the number of syllables, and not to which of them a consonant belongs. Under them write the four pairs of rhymes and one sentence that says what kind of rhyme it is and what the scheme is. Part two. Write four lines of your own, of thirteen syllables each, about waiting for a streetcar. Each is to have seven syllables, a pause, and six, and the rhymes are to be in pairs. End with one sentence that says how to read these lines aloud."
+                "target": "Zadanie ma dwie części. Część pierwsza. Oto osiem wersów o burzy: „Ptastwo skryło się w lasy, pod strzechy, w głąb trawy; / Tylko wrony, stadami obstąpiwszy stawy, / Przechadzają się sobie poważnymi kroki, / Czarne oczy kierują na czarne obłoki, / Wytknąwszy język z suchej szerokiej gardzieli / I skrzydła roztaczając, czekają kąpieli; / Lecz i te, przewidując nazbyt mocną burzę, / Już w las ciągną, podobne wznoszącej się chmurze”. Przepisz każdy wers w nowej linijce. Podziel słowa na sylaby, na przykład „chmu-ra”, i zaznacz średniówkę znakiem ||. Ważna jest liczba sylab, a nie to, do której z nich należy spółgłoska. Pod spodem napisz cztery pary rymów i jedno zdanie: jaki to rym i jaki układ. Część druga. Napisz własne cztery wersy po trzynaście sylab o czekaniu na tramwaj. Każdy ma mieć siedem sylab, pauzę i sześć, a rymy mają być parzyste. Zakończ jednym zdaniem o tym, jak te wersy czytać na głos.",
+                "english": "The task has two parts. Part one. Here are eight lines about the storm: „Ptastwo skryło się w lasy, pod strzechy, w głąb trawy; / Tylko wrony, stadami obstąpiwszy stawy, / Przechadzają się sobie poważnymi kroki, / Czarne oczy kierują na czarne obłoki, / Wytknąwszy język z suchej szerokiej gardzieli / I skrzydła roztaczając, czekają kąpieli; / Lecz i te, przewidując nazbyt mocną burzę, / Już w las ciągną, podobne wznoszącej się chmurze”. Copy each line on a line of its own. Divide the words into syllables, for example *chmu-ra*, and mark the pause with the sign ||. What matters is the number of syllables, and not to which of them a consonant belongs. Under them write the four pairs of rhymes and one sentence that says what kind of rhyme it is and what the scheme is. Part two. Write four lines of your own, of thirteen syllables each, about waiting for a streetcar. Each is to have seven syllables, a pause, and six, and the rhymes are to be in pairs. End with one sentence that says how to read these lines aloud."
               },
               "prompts": [
                 {

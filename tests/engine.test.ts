@@ -307,6 +307,8 @@ describe('checking answers', () => {
     // A colon and a dash cannot be heard in a dictation.
     expect(matches('Przypis to prosta rzecz, mówi czytelnikowi skąd to wiadomo', ['Przypis to prosta rzecz: mówi czytelnikowi, skąd to wiadomo.'], true)).toBe(true);
     expect(matches('To on, mój brat', ['To on — mój brat.'], true)).toBe(true);
+    // Three periods and the single sign for them are the same pause.
+    expect(matches('Strzelił i trafił... blisko', ['Strzelił i trafił… blisko.'], true)).toBe(true);
     // Quotation marks of any kind are not part of an answer.
     expect(matches('"Mój mundur jest nowy."', ['„Mój mundur jest nowy”.'], true)).toBe(true);
     expect(matches('Mój mundur jest nowy', ['„Mój mundur jest nowy”.'], true)).toBe(true);
