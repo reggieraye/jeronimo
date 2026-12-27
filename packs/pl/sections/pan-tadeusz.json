@@ -1,0 +1,2118 @@
+{
+  "id": "pan-tadeusz",
+  "title": "Pan Tadeusz",
+  "parts": [
+    {
+      "kind": "art",
+      "title": {
+        "target": "Obraz: „Wojski z rogiem”",
+        "english": "Plate: The Wojski with His Horn"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "art",
+              "art": "alchimowicz-wojski-with-his-horn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "items",
+      "title": {
+        "target": "Słownictwo: dwór, urzędy, łowy i epopeja",
+        "english": "Vocabulary: the manor, the offices, the hunt, and the epic"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Dwór, zaścianek i zajazd",
+                "english": "The manor, the village of nobles, and the armed seizure"
+              },
+              "entries": [
+                {
+                  "headword": "dworek, dworki",
+                  "gloss": {
+                    "target": "mały dwór na wsi, zwykle z drewna i z gankiem; dom niebogatej szlachty",
+                    "english": "a small manor house: a small house of the gentry in the country, usually wooden and with a porch. The genitive is dworku"
+                  },
+                  "english": {
+                    "target": "small manor house",
+                    "english": ""
+                  },
+                  "example": "Dworek stał wśród starych lip.",
+                  "exampleGloss": "The small manor house stood among old lindens."
+                },
+                {
+                  "headword": "folwark, folwarki",
+                  "gloss": {
+                    "target": "duże gospodarstwo, które należało do dworu",
+                    "english": "a manor farm: a large farm that belonged to a manor. The genitive is folwarku. Orwell’s Animal Farm is in Polish Folwark zwierzęcy"
+                  },
+                  "english": {
+                    "target": "manor farm",
+                    "english": ""
+                  },
+                  "example": "Na folwarku pracowali chłopi z trzech wsi.",
+                  "exampleGloss": "Peasants from three villages worked on the manor farm."
+                },
+                {
+                  "headword": "dziedzic, dziedzice",
+                  "gloss": {
+                    "target": "dawniej: właściciel dworu i wsi; także: człowiek, który dziedziczy majątek; o kobiecie: dziedziczka",
+                    "english": "a squire, an heir: in the past, the owner of a manor and its village, and also a man who inherits an estate. A woman is dziedziczka"
+                  },
+                  "english": {
+                    "target": "squire, heir",
+                    "english": ""
+                  },
+                  "example": "Dziedzic znał w swojej wsi każde dziecko.",
+                  "exampleGloss": "The squire knew every child in his village."
+                },
+                {
+                  "headword": "szlachta zaściankowa",
+                  "gloss": {
+                    "target": "szlachta z zaścianków, która miała herb, ale sama pracowała na swojej ziemi",
+                    "english": "the poor nobles of the villages: nobles who had a coat of arms but farmed their own land. The phrase has no plural"
+                  },
+                  "english": {
+                    "target": "poor village nobles",
+                    "english": ""
+                  },
+                  "example": "Szlachta zaściankowa orała ziemię z szablą u boku.",
+                  "exampleGloss": "The poor nobles plowed the land with a saber at their side."
+                },
+                {
+                  "headword": "pas kontuszowy, pasy kontuszowe",
+                  "gloss": {
+                    "target": "szeroki i długi pas z jedwabiu, często ze złotą nitką, który szlachcic nosił na kontuszu",
+                    "english": "the sash of a nobleman’s coat: a wide, long sash of silk, often with gold thread, worn over the kontusz"
+                  },
+                  "english": {
+                    "target": "sash worn over a nobleman’s coat",
+                    "english": ""
+                  },
+                  "example": "W muzeum wisi pas kontuszowy ze Słucka.",
+                  "exampleGloss": "A nobleman’s sash from Słuck hangs in the museum."
+                },
+                {
+                  "headword": "zajazd, zajazdy",
+                  "gloss": {
+                    "target": "dawniej: zbrojne wejście szlachty do cudzego majątku, żeby siłą wykonać wyrok sądu; dziś: restauracja z noclegiem przy drodze",
+                    "english": "an armed seizure, a roadside inn: in the past, the armed entry of nobles into another’s estate to carry out the verdict of a court by force, and today an inn by the road. From the title of the poem, the last fight of an old kind is called ostatni zajazd"
+                  },
+                  "english": {
+                    "target": "armed seizure of an estate; roadside inn",
+                    "english": ""
+                  },
+                  "example": "Po wyroku dziedzic zebrał sąsiadów i zrobił zajazd.",
+                  "exampleGloss": "After the verdict the squire gathered his neighbors and seized the estate by force."
+                },
+                {
+                  "headword": "waśń, waśnie",
+                  "gloss": {
+                    "target": "długi, ciężki spór między ludźmi albo rodami",
+                    "english": "a feud: a long and bitter quarrel between people or families. The genitive is waśni"
+                  },
+                  "english": {
+                    "target": "feud",
+                    "english": ""
+                  },
+                  "example": "Nikt już nie pamiętał, od czego zaczęła się ta waśń.",
+                  "exampleGloss": "No one remembered any more what the feud had begun with."
+                },
+                {
+                  "headword": "swary",
+                  "gloss": {
+                    "target": "kłótnie, które się ciągną i niczego nie dają; słowo książkowe, tylko w liczbie mnogiej",
+                    "english": "quarrels, wrangling: quarrels that go on and lead to nothing. The word is bookish and has only a plural. The genitive is swarów"
+                  },
+                  "english": {
+                    "target": "quarrels, wrangling",
+                    "english": ""
+                  },
+                  "example": "Mam dość tych rodzinnych swarów.",
+                  "exampleGloss": "I have had enough of this family wrangling."
+                },
+                {
+                  "headword": "sielski",
+                  "gloss": {
+                    "target": "taki jak spokojne i szczęśliwe życie na wsi",
+                    "english": "idyllic: like a quiet and happy life in the country"
+                  },
+                  "english": {
+                    "target": "idyllic, of the countryside",
+                    "english": ""
+                  },
+                  "example": "To był sielski widok: rzeka, krowy i stary młyn.",
+                  "exampleGloss": "It was an idyllic sight, with a river, cows, and an old mill."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Urzędy i ludzie Soplicowa",
+                "english": "The offices and the people of Soplicowo"
+              },
+              "entries": [
+                {
+                  "headword": "wojski",
+                  "gloss": {
+                    "target": "dawny urząd: kiedy szlachta jechała na wojnę, wojski pilnował porządku w domu; w poemacie ma ten tytuł stary myśliwy",
+                    "english": "a tribune, an old office: when the nobles rode to war, the wojski kept order at home. In the poem it is the title of an old hunter. The word is declined like an adjective, with the genitive wojskiego"
+                  },
+                  "english": {
+                    "target": "tribune (an old office)",
+                    "english": ""
+                  },
+                  "example": "Wojski uczył młodych, jak grać na rogu.",
+                  "exampleGloss": "The Wojski taught the young how to play the horn."
+                },
+                {
+                  "headword": "podkomorzy",
+                  "gloss": {
+                    "target": "dawny wysoki urząd: podkomorzy sądził spory o granice majątków",
+                    "english": "a chamberlain, an old high office: he judged quarrels over the borders of estates. The word is declined like an adjective, with the genitive podkomorzego"
+                  },
+                  "english": {
+                    "target": "chamberlain (an old office)",
+                    "english": ""
+                  },
+                  "example": "Podkomorzy zawsze siadał na pierwszym miejscu przy stole.",
+                  "exampleGloss": "The Chamberlain always sat in the first place at the table."
+                },
+                {
+                  "headword": "stolnik, stolnicy",
+                  "gloss": {
+                    "target": "dawny urząd: stolnik opiekował się stołem króla; później był to tylko tytuł",
+                    "english": "a pantler, an old office: he looked after the king’s table, and later the word was only a title. The word is an ordinary noun, with the genitive stolnika"
+                  },
+                  "english": {
+                    "target": "pantler (an old office)",
+                    "english": ""
+                  },
+                  "example": "Stolnik był bogaty i dumny.",
+                  "exampleGloss": "The Pantler was rich and proud."
+                },
+                {
+                  "headword": "rejent, rejenci",
+                  "gloss": {
+                    "target": "dawna nazwa notariusza",
+                    "english": "a notary: the older name for a notariusz"
+                  },
+                  "english": {
+                    "target": "notary (older use)",
+                    "english": ""
+                  },
+                  "example": "Rejent przeczytał testament na głos.",
+                  "exampleGloss": "The notary read the will aloud."
+                },
+                {
+                  "headword": "asesor, asesorzy",
+                  "gloss": {
+                    "target": "dawniej: urzędnik policji albo sądu w powiecie; dziś: młody prawnik, który pracuje w sądzie, ale nie jest jeszcze sędzią",
+                    "english": "an assessor: in the past, an officer of the police or the court in a district, and today a young lawyer who works at a court but is not yet a judge. A woman is asesorka, or pani asesor"
+                  },
+                  "english": {
+                    "target": "assessor (an office of the courts)",
+                    "english": ""
+                  },
+                  "example": "Asesor chwalił swojego charta przez cały obiad.",
+                  "exampleGloss": "The assessor praised his greyhound all through dinner."
+                },
+                {
+                  "headword": "klucznik, klucznicy",
+                  "gloss": {
+                    "target": "służący, który miał klucze do domu, piwnicy i spichlerza; o kobiecie: klucznica",
+                    "english": "a steward who keeps the keys: a servant who had the keys to the house, the cellar, and the granary. A woman is klucznica"
+                  },
+                  "english": {
+                    "target": "steward, keeper of the keys",
+                    "english": ""
+                  },
+                  "example": "Stary klucznik nie oddał kluczy nikomu.",
+                  "exampleGloss": "The old steward gave the keys to no one."
+                },
+                {
+                  "headword": "kwestarz, kwestarze",
+                  "gloss": {
+                    "target": "zakonnik, który chodzi od domu do domu i zbiera dary dla klasztoru",
+                    "english": "a friar who collects alms: a monk who goes from house to house and gathers gifts for the monastery. The genitive is kwestarza"
+                  },
+                  "english": {
+                    "target": "friar who collects alms",
+                    "english": ""
+                  },
+                  "example": "Kwestarz przynosił do dworu wiadomości ze świata.",
+                  "exampleGloss": "The begging friar brought news of the world to the manor."
+                },
+                {
+                  "headword": "ekonom, ekonomowie",
+                  "gloss": {
+                    "target": "dawniej: człowiek, który w imieniu właściciela pilnował pracy na folwarku; to nie jest ekonomista",
+                    "english": "an overseer of an estate: in the past, the man who watched over the work on a manor farm for its owner. An economist is ekonomista"
+                  },
+                  "english": {
+                    "target": "overseer (of a manor farm)",
+                    "english": ""
+                  },
+                  "example": "Ekonom krzyczał na ludzi od rana.",
+                  "exampleGloss": "The overseer had been shouting at the people since morning."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Las, łowy i koncert na rogu",
+                "english": "The forest, the hunt, and the concert on the horn"
+              },
+              "entries": [
+                {
+                  "headword": "łowy",
+                  "gloss": {
+                    "target": "dawne słowo na duże polowanie; tylko w liczbie mnogiej",
+                    "english": "a hunt: an old word for a large hunt. It has only a plural. The genitive is łowów"
+                  },
+                  "english": {
+                    "target": "hunt (an old word)",
+                    "english": ""
+                  },
+                  "example": "Goście wyjechali na łowy przed świtem.",
+                  "exampleGloss": "The guests rode out to the hunt before dawn."
+                },
+                {
+                  "headword": "knieja, knieje",
+                  "gloss": {
+                    "target": "wielki, gęsty las, w którym żyją zwierzęta",
+                    "english": "a deep forest: a great, dense forest where game lives. The genitive is kniei"
+                  },
+                  "english": {
+                    "target": "deep forest full of game",
+                    "english": ""
+                  },
+                  "example": "W kniei było cicho i ciemno.",
+                  "exampleGloss": "It was quiet and dark in the deep forest."
+                },
+                {
+                  "headword": "ostęp, ostępy",
+                  "gloss": {
+                    "target": "część lasu, do której trudno dojść",
+                    "english": "a deep part of a forest: a part of the woods that is hard to reach. The genitive is ostępu"
+                  },
+                  "english": {
+                    "target": "deep, remote part of a forest",
+                    "english": ""
+                  },
+                  "example": "Niedźwiedź uciekł w leśne ostępy.",
+                  "exampleGloss": "The bear fled into the depths of the forest."
+                },
+                {
+                  "headword": "matecznik, mateczniki",
+                  "gloss": {
+                    "target": "środek puszczy, gdzie zwierzęta mają swój dom i gdzie nie wchodzi żaden myśliwy; dziś także: miejsce, z którego coś się bierze",
+                    "english": "the heart of a forest, a lair: the middle of the forest, where the animals have their home and no hunter goes. Today it is also the place that something comes from"
+                  },
+                  "english": {
+                    "target": "heart of a forest, lair",
+                    "english": ""
+                  },
+                  "example": "Żaden myśliwy nie widział matecznika.",
+                  "exampleGloss": "No hunter has seen the heart of the forest."
+                },
+                {
+                  "headword": "dąbrowa, dąbrowy",
+                  "gloss": {
+                    "target": "las, w którym rosną głównie dęby",
+                    "english": "an oak wood: a wood in which mostly oaks grow. Many Polish villages are called Dąbrowa"
+                  },
+                  "english": {
+                    "target": "oak wood",
+                    "english": ""
+                  },
+                  "example": "Za rzeką szumi stara dąbrowa.",
+                  "exampleGloss": "An old oak wood murmurs beyond the river."
+                },
+                {
+                  "headword": "buk, buki",
+                  "gloss": {
+                    "target": "drzewo liściaste z gładką szarą korą",
+                    "english": "a beech: a tree with leaves and smooth gray bark"
+                  },
+                  "english": {
+                    "target": "beech",
+                    "english": ""
+                  },
+                  "example": "Pod bukiem leżały suche liście.",
+                  "exampleGloss": "Dry leaves lay under the beech."
+                },
+                {
+                  "headword": "róg myśliwski, rogi myśliwskie",
+                  "gloss": {
+                    "target": "instrument z rogu zwierzęcia, na którym gra się w czasie polowania",
+                    "english": "a hunting horn: an instrument made from the horn of an animal and played during a hunt. One plays na rogu"
+                  },
+                  "english": {
+                    "target": "hunting horn",
+                    "english": ""
+                  },
+                  "example": "Róg myśliwski wisiał nad kominkiem.",
+                  "exampleGloss": "The hunting horn hung over the fireplace."
+                },
+                {
+                  "headword": "dąć, zadąć",
+                  "gloss": {
+                    "target": "mocno dmuchać, na przykład w róg albo w trąbkę; o wietrze: wiać z wielką siłą",
+                    "english": "to blow: to blow hard, for example into a horn or a trumpet, and of the wind, to blow with great force. The present is dmę, dmiesz, dmie, and the past is dął, dęła. It takes w with the accusative"
+                  },
+                  "english": {
+                    "target": "to blow (a horn), to blow hard",
+                    "english": ""
+                  },
+                  "example": "Wojski zadął w róg i las umilkł.",
+                  "exampleGloss": "The Wojski blew his horn, and the forest fell silent."
+                },
+                {
+                  "headword": "wrzask, wrzaski",
+                  "gloss": {
+                    "target": "bardzo głośny i nieprzyjemny krzyk",
+                    "english": "a scream, a yell: a very loud and unpleasant shout. The genitive is wrzasku"
+                  },
+                  "english": {
+                    "target": "scream, yell",
+                    "english": ""
+                  },
+                  "example": "Z podwórka dobiegał wrzask dzieci.",
+                  "exampleGloss": "The yelling of children came from the yard."
+                },
+                {
+                  "headword": "skomleć",
+                  "gloss": {
+                    "target": "o psie: cicho i żałośnie płakać; o człowieku, z niechęcią: prosić i narzekać",
+                    "english": "to whine, to whimper: of a dog, to cry softly and pitifully, and of a person, with dislike, to beg and complain. The present is skomlę, skomlesz, skomle, and one also hears skomli"
+                  },
+                  "english": {
+                    "target": "to whine, to whimper",
+                    "english": ""
+                  },
+                  "example": "Pies skomlał całą noc pod drzwiami.",
+                  "exampleGloss": "The dog whined all night at the door."
+                },
+                {
+                  "headword": "niegdyś",
+                  "gloss": {
+                    "target": "dawno temu, w dawnych czasach; słowo książkowe",
+                    "english": "once, long ago: in the old days. The word is bookish"
+                  },
+                  "english": {
+                    "target": "once, long ago (bookish)",
+                    "english": ""
+                  },
+                  "example": "Niegdyś stał tu zamek.",
+                  "exampleGloss": "A castle once stood here."
+                },
+                {
+                  "headword": "słynąć",
+                  "gloss": {
+                    "target": "być znanym z czegoś; łączy się ze słowem „z” i z dopełniaczem",
+                    "english": "to be famous for something. It takes z with the genitive. The present is słynę, słyniesz"
+                  },
+                  "english": {
+                    "target": "to be famous (for)",
+                    "english": ""
+                  },
+                  "example": "Ta wieś słynie z dobrego miodu.",
+                  "exampleGloss": "This village is famous for its good honey."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "items",
+              "heading": {
+                "target": "Epopeja i jej epilog",
+                "english": "The epic and its epilogue"
+              },
+              "entries": [
+                {
+                  "headword": "epopeja, epopeje",
+                  "gloss": {
+                    "target": "długi utwór, zwykle wierszem, o ważnej chwili w życiu narodu; w mowie codziennej: długa i trudna historia",
+                    "english": "an epic: a long work, usually in verse, about an important moment in the life of a nation. In everyday speech it is also a long and hard story. The genitive is epopei"
+                  },
+                  "english": {
+                    "target": "epic",
+                    "english": ""
+                  },
+                  "example": "„Pan Tadeusz” to epopeja w dwunastu księgach.",
+                  "exampleGloss": "Pan Tadeusz is an epic in twelve books."
+                },
+                {
+                  "headword": "inwokacja, inwokacje",
+                  "gloss": {
+                    "target": "początek epopei, w którym poeta zwraca się do kogoś i prosi o pomoc",
+                    "english": "an invocation: the opening of an epic, in which the poet turns to someone and asks for help"
+                  },
+                  "english": {
+                    "target": "invocation",
+                    "english": ""
+                  },
+                  "example": "Mój syn zna inwokację na pamięć.",
+                  "exampleGloss": "My son knows the invocation by heart."
+                },
+                {
+                  "headword": "porównanie homeryckie, porównania homeryckie",
+                  "gloss": {
+                    "target": "długie porównanie, które opowiada całą scenę: zaczyna się od „jak”, a wraca słowem „tak”",
+                    "english": "a Homeric simile: a long comparison that tells a whole scene. It begins with jak and returns with the word tak"
+                  },
+                  "english": {
+                    "target": "Homeric simile",
+                    "english": ""
+                  },
+                  "example": "To porównanie homeryckie ma sześć wersów.",
+                  "exampleGloss": "This Homeric simile has six lines."
+                },
+                {
+                  "headword": "epilog, epilogi",
+                  "gloss": {
+                    "target": "ostatnia część książki, która stoi po zakończeniu historii; także: koniec jakiejś sprawy",
+                    "english": "an epilogue: the last part of a book, which stands after the end of the story, and also the end of some matter"
+                  },
+                  "english": {
+                    "target": "epilogue",
+                    "english": ""
+                  },
+                  "example": "Epilog ma tylko cztery strony.",
+                  "exampleGloss": "The epilogue has only four pages."
+                },
+                {
+                  "headword": "kraj lat dziecinnych",
+                  "gloss": {
+                    "target": "miejsce, w którym ktoś był dzieckiem i które zawsze dobrze pamięta; słowa z Epilogu „Pana Tadeusza”",
+                    "english": "the land of one’s childhood: the place where someone was a child and that he or she always remembers well. The words are from the Epilogue of Pan Tadeusz"
+                  },
+                  "english": {
+                    "target": "land of one’s childhood",
+                    "english": ""
+                  },
+                  "example": "Dla mojej babci krajem lat dziecinnych było Wilno.",
+                  "exampleGloss": "For my grandmother the land of childhood was Vilnius."
+                },
+                {
+                  "headword": "dumać",
+                  "gloss": {
+                    "target": "długo i spokojnie o czymś myśleć; słowo trochę książkowe",
+                    "english": "to ponder, to muse: to think about something long and quietly. The word is somewhat bookish. It takes o or nad"
+                  },
+                  "english": {
+                    "target": "to ponder, to muse",
+                    "english": ""
+                  },
+                  "example": "Dziadek siedział na ganku i dumał o przeszłości.",
+                  "exampleGloss": "Grandfather sat on the porch and mused about the past."
+                },
+                {
+                  "headword": "trafiać pod strzechy, trafić pod strzechy",
+                  "gloss": {
+                    "target": "o książce, wynalazku albo zwyczaju: dojść do wszystkich, także do zwykłych ludzi; strzecha to dach ze słomy",
+                    "english": "to reach every home: of a book, an invention, or a custom, to reach everyone, ordinary people included. A strzecha is a thatched roof. The poet wished in the Epilogue that his book would stray under such roofs"
+                  },
+                  "english": {
+                    "target": "to reach every home",
+                    "english": ""
+                  },
+                  "example": "Internet trafił pod strzechy.",
+                  "exampleGloss": "The internet has reached every home."
+                }
+              ]
+            },
+            {
+              "type": "items",
+              "heading": {
+                "target": "Słowa w rozmowie",
+                "english": "Words of conversation"
+              },
+              "entries": [
+                {
+                  "headword": "kochajmy się!",
+                  "gloss": {
+                    "target": "toast, w którym prosi się wszystkich o zgodę; tak kończy się „Pan Tadeusz”",
+                    "english": "let us love one another!: a toast that asks everyone for peace. It is the title of the last book of Pan Tadeusz"
+                  },
+                  "english": {
+                    "target": "let us love one another! (a toast)",
+                    "english": ""
+                  },
+                  "example": "Wujek podniósł kieliszek i zawołał: „Kochajmy się!”",
+                  "exampleGloss": "Uncle raised his glass and called out, “Let us love one another!”"
+                },
+                {
+                  "headword": "poloneza czas zacząć",
+                  "gloss": {
+                    "target": "mówi się to na początku balu albo, z uśmiechem, przed każdą pracą, która już musi ruszyć",
+                    "english": "it is time to begin: said at the start of a ball, or with a smile before any work that has to get going. Literally, it is time to begin the polonaise"
+                  },
+                  "english": {
+                    "target": "it is time to begin",
+                    "english": ""
+                  },
+                  "example": "Wszyscy już są? No to poloneza czas zacząć!",
+                  "exampleGloss": "Is everyone here? Then it is time to begin!"
+                },
+                {
+                  "headword": "to były czasy!",
+                  "gloss": {
+                    "target": "mówi się to z żalem i z radością o latach, które minęły",
+                    "english": "those were the days!: said with regret and with joy about years that have passed"
+                  },
+                  "english": {
+                    "target": "those were the days!",
+                    "english": ""
+                  },
+                  "example": "Całą klasą spaliśmy w stodole. To były czasy!",
+                  "exampleGloss": "Our whole class slept in a barn. Those were the days!"
+                },
+                {
+                  "headword": "stare dobre czasy",
+                  "gloss": {
+                    "target": "tak nazywa się przeszłość, kiedy się ją chwali; czasem mówi się to z ironią",
+                    "english": "the good old days: what one calls the past when one praises it, sometimes with irony"
+                  },
+                  "english": {
+                    "target": "the good old days",
+                    "english": ""
+                  },
+                  "example": "Stare dobre czasy, kiedy nikt nie miał telefonu.",
+                  "exampleGloss": "The good old days, when no one had a phone."
+                },
+                {
+                  "headword": "czym chata bogata",
+                  "gloss": {
+                    "target": "mówi gospodarz, kiedy zaprasza gościa do skromnego stołu; cały zwrot: „czym chata bogata, tym rada”",
+                    "english": "you are welcome to what we have: said by a host who invites a guest to a modest table. The whole phrase is czym chata bogata, tym rada, in which rada means glad"
+                  },
+                  "english": {
+                    "target": "you are welcome to what we have",
+                    "english": ""
+                  },
+                  "example": "Proszę, chleb i ser. Czym chata bogata!",
+                  "exampleGloss": "Here you are, bread and cheese. You are welcome to what we have!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "target": "Gramatyka: polszczyzna z 1834 roku",
+        "english": "Grammar: the Polish of 1834"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Krótkie przymiotniki: „rad”, „wesół”, „godzien”",
+                "english": "Short adjectives: rad, wesół, and godzien"
+              },
+              "body": [
+                {
+                  "target": "„Pan Tadeusz” ma prawie dwieście lat, a Polak rozumie go bez tłumaczenia. Od dzisiejszego języka różni się on tylko w kilku miejscach. Pierwsze z nich to krótki przymiotnik: *wesół* zamiast *wesoły*. Taka forma istnieje tylko w mianowniku liczby pojedynczej rodzaju męskiego i stoi zwykle po *być*. Kobieta jest zawsze *wesoła*, a dzieci są *wesołe*.",
+                  "english": "*Pan Tadeusz* is almost two hundred years old, and a Pole understands it without a translation. It differs from the language of today in only a few places. The first of them is the short adjective, *wesół* instead of *wesoły*, _merry_. Such a form exists only in the nominative singular of the masculine, and it usually stands after *być*. A woman is always *wesoła*, and children are *wesołe*."
+                },
+                {
+                  "target": "Dziś żyje jeszcze kilka takich form. *Pełen*, *pewien* i *gotów* słychać codziennie obok *pełny*, *pewny* i *gotowy*. *Zdrów* i *godzien* są rzadsze, a *wesół* spotkasz już tylko w starych tekstach. Uważaj na słowo *pewien*. Przed rzeczownikiem znaczy ono „jakiś”: *pewien szlachcic*.",
+                  "english": "A few such forms are still alive. *Pełen*, _full_, *pewien*, _sure_, and *gotów*, _ready_, are heard every day beside *pełny*, *pewny*, and *gotowy*. *Zdrów*, _healthy_, and *godzien*, _worthy_, are rarer, and you will now meet *wesół* only in old texts. Take care with the word *pewien*. Before a noun it means _a certain_, as in *pewien szlachcic*, _a certain nobleman_."
+                },
+                {
+                  "target": "*Rad* znaczy „zadowolony” i nie ma długiej formy. Kobieta mówi *rada*, a o kilku osobach mówi się *radzi*. *Rad bym* i *rada bym* z czasem przeszłym znaczy „chętnie bym”. W Epilogu poeta pisze: *Te kraje rad bym myślami powitał*.",
+                  "english": "*Rad* means _glad_ and has no long form. A woman says *rada*, and of several people one says *radzi*. *Rad bym* or *rada bym* with the past tense means _I would gladly_. In the Epilogue the poet writes *Te kraje rad bym myślami powitał*, _I would gladly greet those lands in my thoughts_."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Krótka forma",
+                    "english": "The short form"
+                  },
+                  {
+                    "target": "Długa forma",
+                    "english": "The long form"
+                  },
+                  {
+                    "target": "O kobiecie",
+                    "english": "Of a woman"
+                  },
+                  {
+                    "target": "Znaczenie",
+                    "english": "Meaning"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "wesół",
+                    "cells": [
+                      "*wesoły*",
+                      "*wesoła*",
+                      {
+                        "target": "w dobrym humorze",
+                        "english": "merry"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "godzien",
+                    "cells": [
+                      "*godny*",
+                      "*godna*",
+                      {
+                        "target": "taki, który na coś zasługuje",
+                        "english": "worthy"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "pełen",
+                    "cells": [
+                      "*pełny*",
+                      "*pełna*",
+                      {
+                        "target": "taki, w którym nie ma już miejsca",
+                        "english": "full"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "gotów",
+                    "cells": [
+                      "*gotowy*",
+                      "*gotowa*",
+                      {
+                        "target": "taki, który może już zacząć",
+                        "english": "ready"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "pewien",
+                    "cells": [
+                      "*pewny*",
+                      "*pewna*",
+                      {
+                        "target": "taki, który nie ma wątpliwości",
+                        "english": "sure"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "zdrów",
+                    "cells": [
+                      "*zdrowy*",
+                      "*zdrowa*",
+                      {
+                        "target": "taki, który nie choruje",
+                        "english": "healthy"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "rad",
+                    "cells": [
+                      "–",
+                      "*rada*",
+                      {
+                        "target": "zadowolony",
+                        "english": "glad"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Pan Stolnik *wesół* wyszedł ze strzelbą na ganek.",
+                  "gloss": "The Pantler came out onto the porch merry, with his gun. (Pan Tadeusz, Book II)"
+                },
+                {
+                  "target": "*Gotów* jestem wypełniać wszelkie stron rozkazy.",
+                  "gloss": "I am ready to carry out every command of the two sides. (Pan Tadeusz, Book VIII)"
+                },
+                {
+                  "target": "*Godzien* jest pałac Paca, *godzien* Pac pałaca.",
+                  "gloss": "The palace is worthy of Pac, and Pac is worthy of the palace. (Pan Tadeusz, Book XI)"
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "„Natenczas”, „owóż”, „wszakże”: małe słowa i dawne formy",
+                "english": "Natenczas, owóż, and wszakże: small words and old forms"
+              },
+              "body": [
+                {
+                  "target": "Drugie miejsce to małe słowa, które prowadzą opowieść. Jest ich niewiele, a wracają na każdej stronie. Tabela podaje obok każdego z nich dzisiejsze słowo. *Jeno* i *atoli* nie ma w „Panu Tadeuszu”, ale spotkasz je w innych dawnych książkach.",
+                  "english": "The second place is the small words that lead a story. They are few, and they return on every page. The table gives the word of today beside each of them. *Jeno* and *atoli* are not in *Pan Tadeusz*, but you will meet them in other old books."
+                },
+                {
+                  "target": "Trzecie miejsce to kilka form. *Mię* to dawne *mnie*. W balladzie „Pani Twardowska” diabeł pyta: *czyliż mię nie znacie?* *W Polszcze* to dawne *w Polsce*. Cząstka *-li* na końcu czasownika tworzy pytanie, jak dziś *czy*. Wiersz Mickiewicza o Włoszech zaczyna się od słów: *Znaszli ten kraj*. To znaczy „czy znasz ten kraj”.",
+                  "english": "The third place is a few forms. *Mię* is the old *mnie*, _me_. In the ballad „Pani Twardowska” the devil asks *czyliż mię nie znacie?*, _do you not know me?_ *W Polszcze* is the old *w Polsce*, _in Poland_. The particle *-li* at the end of a verb makes a question, as *czy* does today. Mickiewicz’s poem on Italy begins with the words *Znaszli ten kraj*, which means _do you know that land_."
+                },
+                {
+                  "target": "Ruchome końcówki znasz już z poziomu B2. Końcówka czasu przeszłego odchodzi od czasownika i staje przy innym słowie. *Gdziem rzadko płakał* znaczy „gdzie rzadko płakałem”, a *żeśmy nieśli* znaczy „że nieśliśmy”. Z *ja* powstaje *jam*: *Jam jest Jacek Soplica*.",
+                  "english": "You already know the movable endings from B2. The ending of the past tense leaves the verb and stands beside another word. *Gdziem rzadko płakał* means _where I seldom wept_, today *gdzie rzadko płakałem*, and *żeśmy nieśli* means _that we carried_, today *że nieśliśmy*. From *ja* comes *jam*, as in *Jam jest Jacek Soplica*, _I am Jacek Soplica_."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Dawne słowo",
+                    "english": "The old word"
+                  },
+                  {
+                    "target": "Dziś",
+                    "english": "Today"
+                  },
+                  {
+                    "target": "Przykład",
+                    "english": "Example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "natenczas",
+                    "cells": [
+                      "*wtedy*",
+                      "*Natenczas Wojski chwycił […] swój róg*"
+                    ]
+                  },
+                  {
+                    "label": "niegdyś",
+                    "cells": [
+                      "*dawniej, kiedyś*",
+                      "*którym niegdyś w lasach słynął*"
+                    ]
+                  },
+                  {
+                    "label": "zrazu",
+                    "cells": [
+                      "*na początku*",
+                      "*Zrazu odzew dźwięczący, rześki*"
+                    ]
+                  },
+                  {
+                    "label": "wnet",
+                    "cells": [
+                      "*zaraz*",
+                      "*Napełnił wnet, ożywił knieje*"
+                    ]
+                  },
+                  {
+                    "label": "owóż",
+                    "cells": [
+                      "*otóż*",
+                      "*Owóż, ów kanclerz powiadał*"
+                    ]
+                  },
+                  {
+                    "label": "wszakże",
+                    "cells": [
+                      "*przecież, jednak*",
+                      "*Wszakże na Litwie stare powiada przysłowie*"
+                    ]
+                  },
+                  {
+                    "label": "zaś",
+                    "cells": [
+                      "*a, natomiast*",
+                      "*Zaś kwestarz Robak, skoro uciszył gromadę*"
+                    ]
+                  },
+                  {
+                    "label": "jeno",
+                    "cells": [
+                      "*tylko*",
+                      "*Miał jeno strzelbę.*"
+                    ]
+                  },
+                  {
+                    "label": "atoli",
+                    "cells": [
+                      "*jednak*",
+                      "*Był stary, atoli grał jak młody.*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Natenczas* i Rębajło uzna chłopa równym.",
+                  "gloss": "Then Rębajło too will acknowledge the peasant as his equal. (Pan Tadeusz, Book XII)"
+                },
+                {
+                  "target": "Dostałeś w twarz, *jam* przecie bić się z tobą *gotów*!",
+                  "gloss": "You were slapped in the face, and I am after all ready to fight you! (Pan Tadeusz, Book IX)"
+                },
+                {
+                  "target": "*Gdziem* rzadko płakał, a nigdy nie zgrzytał.",
+                  "gloss": "Where I seldom wept and never gnashed my teeth. (Pan Tadeusz, the Epilogue)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Pisownia: ten sam wers w 1834 roku i dziś",
+                "english": "Spelling: the same line in 1834 and today"
+              },
+              "body": [
+                {
+                  "target": "W pierwszym wydaniu z 1834 roku drukowano *niém*, *czém* i *srebrnemi*. W dzisiejszym jest *nim*, *czym* i *srebrnymi*. Końcówki przymiotników *-em* i *-emi* zastąpiła reforma pisowni z 1936 roku końcówkami *-ym* i *-ymi*. Dlatego w starej książce po babci zobaczysz *pięknemi oczyma*, a w nowej *pięknymi oczyma*.",
+                  "english": "The first edition, of 1834, printed *niém*, *czém*, and *srebrnemi*. A modern one has *nim*, *czym*, and *srebrnymi*. The spelling reform of 1936 replaced the adjective endings *-em* and *-emi* with *-ym* and *-ymi*. That is why you will see *pięknemi oczyma*, _with beautiful eyes_, in an old book that was your grandmother’s, and *pięknymi oczyma* in a new one."
+                },
+                {
+                  "target": "Litera *é* oznaczała dźwięk między *e* a *i*. Dziś piszemy w tych miejscach *e*, *i* albo *y*. W 1834 roku pisano też razem *niema*, a dziś piszemy *nie ma*. Takie różnice nie zmieniają sensu, więc wydawca może je usunąć.",
+                  "english": "The letter *é* stood for a sound between *e* and *i*. Today we write *e*, *i*, or *y* in these places. In 1834 *niema*, _there is not_, was also written as one word, and today we write *nie ma*. Such differences do not change the sense, so an editor may remove them."
+                },
+                {
+                  "target": "Czasem jedna litera zmienia jednak sens. Epilogu nie ma w pierwszym wydaniu, bo książkę drukowano w pośpiechu. W rękopisie poeta napisał najpierw *o czemże*, a potem *o temże*. Dlatego w jednym wydaniu przeczytasz *O czymże dumać na paryskim bruku*, a w innym *O tymże dumać na paryskim bruku*.",
+                  "english": "Sometimes, however, one letter does change the sense. The Epilogue is not in the first edition, because the book was printed in haste. In the manuscript the poet first wrote *o czemże*, _of what_, and then *o temże*, _of this_. That is why in one edition you will read *O czymże dumać na paryskim bruku*, _Of what is one to muse on the pavement of Paris_, and in another *O tymże dumać na paryskim bruku*, _To muse of this on the pavement of Paris_."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Wydanie z 1834 roku",
+                    "english": "The edition of 1834"
+                  },
+                  {
+                    "target": "Wydanie dzisiejsze",
+                    "english": "A modern edition"
+                  },
+                  {
+                    "target": "Co się zmieniło",
+                    "english": "What has changed"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "Z oczyma *wzniesionemi*",
+                    "cells": [
+                      "*Z oczyma wzniesionymi*",
+                      {
+                        "target": "-emi, dziś -ymi",
+                        "english": "-emi, today -ymi"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Z obliczem *nabrzmiałém*",
+                    "cells": [
+                      "*Z obliczem nabrzmiałym*",
+                      {
+                        "target": "-ém, dziś -ym",
+                        "english": "-ém, today -ym"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "*Takiéj* kawy jak w Polszcze *niema*",
+                    "cells": [
+                      "*Takiej kawy, jak w Polszcze, nie ma*",
+                      {
+                        "target": "é, dziś e; „nie” osobno",
+                        "english": "é, today e, and nie apart"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "*Potém* jęki po jękach skomlą",
+                    "cells": [
+                      "*Potem jęki po jękach skomlą*",
+                      {
+                        "target": "é, dziś e",
+                        "english": "é, today e"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "jak *s* choru do choru",
+                    "cells": [
+                      "*jak z choru do choru*",
+                      {
+                        "target": "przyimek „z” pisany tak, jak go słychać",
+                        "english": "the preposition z, written as it sounds"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Słońce nad *niém* czerwone jak pożar na dachu.",
+                  "gloss": "The sun above it, red as a fire on a roof. (Pan Tadeusz, Book I, in the spelling of 1834)"
+                },
+                {
+                  "target": "W pończochach, ze *srebrnemi* klamrami trzewiki.",
+                  "gloss": "In stockings, shoes with silver buckles. (Pan Tadeusz, Book I, in the spelling of 1834)"
+                },
+                {
+                  "target": "*O czym* tak dumasz?",
+                  "gloss": "What are you musing about?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "rule",
+              "heading": {
+                "target": "Sędzia, Wojski, Podkomorzy: urząd zamiast nazwiska",
+                "english": "Sędzia, Wojski, and Podkomorzy: the office in place of the name"
+              },
+              "body": [
+                {
+                  "target": "W Soplicowie mężczyznę nazywa się jego urzędem, a poeta pisze ten urząd wielką literą. *Wojski* i *Podkomorzy* wyglądają jak przymiotniki i tak się odmieniają: *Wojskiego*, *Podkomorzemu*. *Rejent*, *Asesor*, *Stolnik* i *Klucznik* to zwykłe rzeczowniki. *Sędzia* łączy oba sposoby. Ma formy *Sędziego* i *Sędziemu* jak przymiotnik, a *z Sędzią* jak rzeczownik na *-a*.",
+                  "english": "In Soplicowo a man is called by his office, and the poet writes the office with a capital letter. *Wojski* and *Podkomorzy* look like adjectives and are declined like them: *Wojskiego*, *Podkomorzemu*. *Rejent*, *Asesor*, *Stolnik*, and *Klucznik* are ordinary nouns. *Sędzia* combines the two ways. It has the forms *Sędziego* and *Sędziemu* like an adjective, and *z Sędzią* like a noun in *-a*."
+                },
+                {
+                  "target": "Żona bierze tytuł od męża, a córka od ojca. Żona Podkomorzego to *Podkomorzyna*, a jego córka to *Podkomorzanka*. Żona Sędziego nazywała się *Sędzina*. Dziś w mowie codziennej *sędzina* to także kobieta, która sądzi. W sądzie mówi się *pani sędzia*.",
+                  "english": "A wife takes her title from her husband, and a daughter from her father. The wife of the Podkomorzy is the *Podkomorzyna*, and his daughter is the *Podkomorzanka*. The wife of a judge was called *Sędzina*. In everyday speech today *sędzina* is also a woman who judges. In court one says *pani sędzia*."
+                },
+                {
+                  "target": "Oto spór, od którego wszystko się zaczyna. Sędzia Soplica i Hrabia chcą mieć ten sam stary zamek. Zamek należał do Stolnika Horeszki. Zastrzelił go Jacek, brat Sędziego. Gerwazy, stary klucznik Stolnika, nie zapomniał o tym i namawia Hrabiego na zajazd. Kiedy pojawia się rosyjskie wojsko, obie strony walczą razem. Na końcu Tadeusz, syn Jacka, zaręcza się z Zosią, wnuczką Stolnika.",
+                  "english": "Here is the quarrel with which everything begins. Judge Soplica and the Count both want the same old castle. The castle belonged to the Pantler Horeszko. Jacek, the Judge’s brother, shot him. Gerwazy, the Pantler’s old steward, has not forgotten it, and he talks the Count into an armed seizure. When Russian soldiers appear, the two sides fight together. At the end Tadeusz, Jacek’s son, becomes engaged to Zosia, the Pantler’s granddaughter."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Kto?",
+                    "english": "Who? (nominative)"
+                  },
+                  {
+                    "target": "kogo? (dopełniacz)",
+                    "english": "of whom? (genitive)"
+                  },
+                  {
+                    "target": "komu? (celownik)",
+                    "english": "to whom? (dative)"
+                  },
+                  {
+                    "target": "z kim? (narzędnik)",
+                    "english": "with whom? (instrumental)"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "Wojski",
+                    "cells": [
+                      "*Wojskiego*",
+                      "*Wojskiemu*",
+                      "*z Wojskim*"
+                    ]
+                  },
+                  {
+                    "label": "Podkomorzy",
+                    "cells": [
+                      "*Podkomorzego*",
+                      "*Podkomorzemu*",
+                      "*z Podkomorzym*"
+                    ]
+                  },
+                  {
+                    "label": "Sędzia",
+                    "cells": [
+                      "*Sędziego*",
+                      "*Sędziemu*",
+                      "*z Sędzią*"
+                    ]
+                  },
+                  {
+                    "label": "Rejent",
+                    "cells": [
+                      "*Rejenta*",
+                      "*Rejentowi*",
+                      "*z Rejentem*"
+                    ]
+                  },
+                  {
+                    "label": "Klucznik",
+                    "cells": [
+                      "*Klucznika*",
+                      "*Klucznikowi*",
+                      "*z Klucznikiem*"
+                    ]
+                  },
+                  {
+                    "label": "Podkomorzyna",
+                    "cells": [
+                      "*Podkomorzyny*",
+                      "*Podkomorzynie*",
+                      "*z Podkomorzyną*"
+                    ]
+                  },
+                  {
+                    "label": "Podkomorzanka",
+                    "cells": [
+                      "*Podkomorzanki*",
+                      "*Podkomorzance*",
+                      "*z Podkomorzanką*"
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "Chociaż Wojski *Sędziemu* był krewny daleki.",
+                  "gloss": "Though the Wojski was a distant relative of the Judge. (Pan Tadeusz, Book V)"
+                },
+                {
+                  "target": "Rejent kłócił się z rana z panem *Asesorem*.",
+                  "gloss": "The Notary was quarreling with the Assessor in the morning. (Pan Tadeusz, Book VIII)"
+                },
+                {
+                  "target": "I że w ustach *Wojskiego* to grubiał, to cieniał.",
+                  "gloss": "And that on the Wojski’s lips it now grew thick and now thin. (Pan Tadeusz, Book IV)"
+                }
+              ]
+            },
+            {
+              "type": "rule",
+              "heading": {
+                "target": "„Jak… tak”: porównanie homeryckie i droga do prozy",
+                "english": "Jak… tak: the Homeric simile and the way to prose"
+              },
+              "body": [
+                {
+                  "target": "Zwykłe porównanie ma dwa albo trzy słowa: *róg jak wicher*. Porównanie homeryckie opowiada całą scenę. Zaczyna się od *jak* albo *jako*, a po kilku wersach wraca słowem *tak*. W księdze VI mgła i słońce malują ziemię o świcie: *Jak para mistrzów w Słucku lity pas wyrabia […] tak dziś ziemię całą / Wiatr tumanami osnuł*. Między *jak* i *tak* dziewczyna i tkacz robią pas kontuszowy. Żeby zrozumieć takie zdanie, znajdź najpierw *tak*, bo tam jest główna myśl.",
+                  "english": "An ordinary comparison has two or three words: *róg jak wicher*, _a horn like a gale_. A Homeric simile tells a whole scene. It begins with *jak* or *jako*, _as_, and after a few lines it returns with the word *tak*, _so_. In Book VI mist and sun paint the earth at dawn: *Jak para mistrzów w Słucku lity pas wyrabia […] tak dziś ziemię całą / Wiatr tumanami osnuł*, _As a pair of masters in Słuck weaves a golden sash […] so today the wind has wrapped the whole earth in mists_. Between *jak* and *tak* a girl and a weaver make a nobleman’s sash. To understand such a sentence, first find *tak*, because the main thought is there."
+                },
+                {
+                  "target": "Wers zamienisz na prozę w czterech krokach. Znajdź czasownik. Znajdź jego podmiot po końcówce. Ułóż słowa w szyku prozy. Na końcu zmień każde dawne słowo na dzisiejsze. Potem zapytaj, co wers stracił. W wersie *beczenie żubra wiatr rozdarło* czasownik jest rodzaju nijakiego, więc rozdarło *beczenie*, a rozdarty został wiatr.",
+                  "english": "You turn a line into prose in four steps. Find the verb. Find its subject by the ending. Put the words in the order of prose. At the end change each old word for one of today. Then ask what the line has lost. In the line *beczenie żubra wiatr rozdarło* the verb is neuter, so it was the *beczenie*, _the bleating_, that tore, and the wind was torn."
+                },
+                {
+                  "target": "W [filmie Andrzeja Wajdy](https://pl.wikipedia.org/wiki/Pan_Tadeusz_%28film_1999%29) z 1999 roku aktorzy mówią wierszem Mickiewicza. Krytyczka Bożena Janicka napisała, że widzowie nie zauważają wiersza i słyszą po prostu piękną polszczyznę. Ty też czytaj całymi zdaniami. O rytmie tego wiersza będzie ostatnia lekcja.",
+                  "english": "In [Andrzej Wajda’s film](https://pl.wikipedia.org/wiki/Pan_Tadeusz_%28film_1999%29) of 1999 the actors speak Mickiewicz’s verse. The critic Bożena Janicka wrote that viewers do not notice the verse and simply hear beautiful Polish. You too should read by whole sentences. The last lesson will treat the rhythm of this verse."
+                }
+              ],
+              "table": {
+                "columns": [
+                  {
+                    "target": "Wers",
+                    "english": "The line"
+                  },
+                  {
+                    "target": "Proza dzisiejsza",
+                    "english": "The prose of today"
+                  },
+                  {
+                    "target": "Co znika",
+                    "english": "What is lost"
+                  }
+                ],
+                "rows": [
+                  {
+                    "label": "beczenie żubra wiatr rozdarło",
+                    "cells": [
+                      "*Beczenie żubra rozdarło wiatr.*",
+                      {
+                        "target": "głos żubra na pierwszym miejscu i wiatr tuż przy nim",
+                        "english": "the wind set close beside the voice of the bison"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Wysłuchawszy rogowej arcydzieło sztuki, / Powtarzały je dęby dębom, bukom buki",
+                    "cells": [
+                      "*Kiedy drzewa wysłuchały arcydzieła gry na rogu, dęby powtarzały je dębom, a buki bukom.*",
+                      {
+                        "target": "lustro: dęby dębom, bukom buki",
+                        "english": "the mirror of oaks to oaks, to beeches beeches"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Ile drzew, tyle rogów znalazło się w boru",
+                    "cells": [
+                      "*W lesie było tyle rogów, ile drzew.*",
+                      {
+                        "target": "zdziwienie, że każde drzewo gra",
+                        "english": "the wonder that every tree is playing"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Jedne drugim pieśń niosą jak z choru do choru",
+                    "cells": [
+                      "*Jedne drzewa niosą pieśń drugim, jakby szła z chóru do chóru.*",
+                      {
+                        "target": "rym i spokojny ruch wersu",
+                        "english": "the rhyme and the calm movement of the line"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "target": "*Jak* dziecię lubi widzieć obrazki jaskrawe […] *tak* się słuch jej pieści / Z dźwięcznymi słowy.",
+                  "gloss": "As a child likes to see bright pictures […] so her ear plays with the ringing words. (Pan Tadeusz, Book III)"
+                },
+                {
+                  "target": "*Jak* kot wraca do domu, *tak* on wraca do tej książki.",
+                  "gloss": "As a cat returns home, so he returns to this book."
+                },
+                {
+                  "target": "*Wtedy* Wojski zagrał.",
+                  "gloss": "Then the Wojski played. (The prose of today for Natenczas Wojski zagrał.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę. W nawiasie stoi długa forma przymiotnika. Jeśli zdanie mówi o jednym mężczyźnie albo o rzeczy rodzaju męskiego, napisz krótką formę, na przykład „wesół”. W innych zdaniach krótkiej formy nie ma, więc napisz długą w odpowiedniej formie. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap. The long form of the adjective stands in parentheses. If the sentence speaks of one man or of a thing of the masculine gender, write the short form, for example *wesół*. In the other sentences there is no short form, so write the long one in the right form. You can write the one word or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Rejent jest już ___ do drogi. (gotowy)",
+                  "answers": [
+                    "gotów",
+                    "Gotów",
+                    "Rejent jest już gotów do drogi."
+                  ]
+                },
+                {
+                  "prompt": "Podkomorzyna jest już ___ do drogi. (gotowy)",
+                  "answers": [
+                    "gotowa",
+                    "Gotowa",
+                    "Podkomorzyna jest już gotowa do drogi."
+                  ]
+                },
+                {
+                  "prompt": "Kosz był ___ grzybów. (pełny)",
+                  "answers": [
+                    "pełen",
+                    "Pełen",
+                    "Kosz był pełen grzybów."
+                  ]
+                },
+                {
+                  "prompt": "Asesor był ___ zwycięstwa. (pewny)",
+                  "answers": [
+                    "pewien",
+                    "Pewien",
+                    "Asesor był pewien zwycięstwa."
+                  ]
+                },
+                {
+                  "prompt": "Stary dziedzic wrócił z łowów ___. (wesoły)",
+                  "answers": [
+                    "wesół",
+                    "Wesół",
+                    "Stary dziedzic wrócił z łowów wesół."
+                  ]
+                },
+                {
+                  "prompt": "Wojski był ___ takich oklasków. (godny)",
+                  "answers": [
+                    "godzien",
+                    "Godzien",
+                    "Wojski był godzien takich oklasków."
+                  ]
+                },
+                {
+                  "prompt": "Szafa jest ___ starych listów. (pełny)",
+                  "answers": [
+                    "pełna",
+                    "Pełna",
+                    "Szafa jest pełna starych listów."
+                  ]
+                },
+                {
+                  "prompt": "Bądź ___, najmilszy bracie! (zdrowy)",
+                  "answers": [
+                    "zdrów",
+                    "Zdrów",
+                    "Bądź zdrów, najmilszy bracie!"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Zapisz zdanie tak, jak napisałby je dziś Polak. W nawiasie stoi słowo, które trzeba zmienić. Reszta zdania zostaje bez zmian. W zdaniach z ruchomą końcówką i z „-li” zmienia się też czasownik.",
+                "english": "Write the sentence as a Pole would write it today. The word that has to be changed stands in parentheses. The rest of the sentence stays as it is. In the sentences with a movable ending and with *-li*, the verb changes too."
+              },
+              "prompts": [
+                {
+                  "prompt": "Natenczas wszyscy zamilkli. (natenczas)",
+                  "answers": [
+                    "Wtedy wszyscy zamilkli.",
+                    "Wówczas wszyscy zamilkli.",
+                    "Wszyscy wtedy zamilkli.",
+                    "wtedy",
+                    "Wtedy",
+                    "wówczas",
+                    "Wówczas"
+                  ]
+                },
+                {
+                  "prompt": "Dziedzic mię nie poznał. (mię)",
+                  "answers": [
+                    "Dziedzic mnie nie poznał.",
+                    "Dziedzic nie poznał mnie.",
+                    "mnie",
+                    "Mnie"
+                  ]
+                },
+                {
+                  "prompt": "W Polszcze pije się dobrą kawę. (w Polszcze)",
+                  "answers": [
+                    "W Polsce pije się dobrą kawę.",
+                    "w Polsce",
+                    "W Polsce"
+                  ]
+                },
+                {
+                  "prompt": "Miał jeno róg i strzelbę. (jeno)",
+                  "answers": [
+                    "Miał tylko róg i strzelbę.",
+                    "Miał jedynie róg i strzelbę.",
+                    "tylko",
+                    "Tylko",
+                    "jedynie",
+                    "Jedynie"
+                  ]
+                },
+                {
+                  "prompt": "Klucznik znał prawdę, atoli milczał. (atoli)",
+                  "answers": [
+                    "Klucznik znał prawdę, jednak milczał.",
+                    "Klucznik znał prawdę, ale milczał.",
+                    "Klucznik znał prawdę, lecz milczał.",
+                    "Klucznik znał prawdę, a jednak milczał.",
+                    "Klucznik znał prawdę, jednakże milczał.",
+                    "jednak",
+                    "Jednak",
+                    "ale",
+                    "Ale",
+                    "lecz",
+                    "Lecz",
+                    "a jednak",
+                    "A jednak",
+                    "jednakże",
+                    "Jednakże"
+                  ]
+                },
+                {
+                  "prompt": "Znaszli ten las? (znaszli)",
+                  "answers": [
+                    "Czy znasz ten las?",
+                    "Znasz ten las?",
+                    "czy znasz",
+                    "Czy znasz",
+                    "znasz",
+                    "Znasz"
+                  ]
+                },
+                {
+                  "prompt": "Gdzieś był całą noc? (gdzieś był; pytanie do mężczyzny)",
+                  "answers": [
+                    "Gdzie byłeś całą noc?",
+                    "Gdzie ty byłeś całą noc?",
+                    "Gdzie całą noc byłeś?",
+                    "gdzie byłeś",
+                    "Gdzie byłeś",
+                    "gdzie ty byłeś",
+                    "Gdzie ty byłeś"
+                  ]
+                },
+                {
+                  "prompt": "Jam tego nie widział. (jam widział; mówi mężczyzna)",
+                  "answers": [
+                    "Ja tego nie widziałem.",
+                    "Nie widziałem tego.",
+                    "Tego nie widziałem.",
+                    "Ja nie widziałem tego."
+                  ]
+                },
+                {
+                  "prompt": "Wyszedł z dobremi wiadomościami. (dobremi)",
+                  "answers": [
+                    "Wyszedł z dobrymi wiadomościami.",
+                    "dobrymi",
+                    "Dobrymi",
+                    "z dobrymi",
+                    "Z dobrymi"
+                  ]
+                },
+                {
+                  "prompt": "O czém dumasz? (o czém)",
+                  "answers": [
+                    "O czym dumasz?",
+                    "o czym",
+                    "O czym",
+                    "czym",
+                    "Czym"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę tytułem z nawiasu w odpowiedniej formie. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap with the title in parentheses in the right form. You can write the one word or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Hrabia spiera się z ___ o stary zamek. (Sędzia)",
+                  "answers": [
+                    "Sędzią",
+                    "sędzią",
+                    "Hrabia spiera się z Sędzią o stary zamek."
+                  ]
+                },
+                {
+                  "prompt": "Bez ___ nikt nie siada do stołu. (Podkomorzy)",
+                  "answers": [
+                    "Podkomorzego",
+                    "podkomorzego",
+                    "Bez Podkomorzego nikt nie siada do stołu."
+                  ]
+                },
+                {
+                  "prompt": "Cały las słuchał ___. (Wojski)",
+                  "answers": [
+                    "Wojskiego",
+                    "wojskiego",
+                    "Cały las słuchał Wojskiego."
+                  ]
+                },
+                {
+                  "prompt": "Hrabia uwierzył ___. (Klucznik)",
+                  "answers": [
+                    "Klucznikowi",
+                    "klucznikowi",
+                    "Hrabia uwierzył Klucznikowi."
+                  ]
+                },
+                {
+                  "prompt": "Kwestarz przyniósł ___ wiadomość z miasta. (Sędzia)",
+                  "answers": [
+                    "Sędziemu",
+                    "sędziemu",
+                    "Kwestarz przyniósł Sędziemu wiadomość z miasta."
+                  ]
+                },
+                {
+                  "prompt": "Rejent od lat kłóci się z ___. (Asesor)",
+                  "answers": [
+                    "Asesorem",
+                    "asesorem",
+                    "Rejent od lat kłóci się z Asesorem."
+                  ]
+                },
+                {
+                  "prompt": "Zosia rozmawiała z ___, żoną Podkomorzego. (Podkomorzyna)",
+                  "answers": [
+                    "Podkomorzyną",
+                    "podkomorzyną",
+                    "Zosia rozmawiała z Podkomorzyną, żoną Podkomorzego."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The small manor house had a porch and an old garden.",
+                  "answers": [
+                    "Dworek miał ganek i stary ogród.",
+                    "Mały dworek miał ganek i stary ogród.",
+                    "Ten dworek miał ganek i stary ogród.",
+                    "Dworek miał ganek oraz stary ogród.",
+                    "Przy dworku był ganek i stary ogród."
+                  ]
+                },
+                {
+                  "prompt": "The feud over the castle lasted twenty years.",
+                  "answers": [
+                    "Waśń o zamek trwała dwadzieścia lat.",
+                    "Ta waśń o zamek trwała dwadzieścia lat.",
+                    "Waśń o zamek trwała 20 lat.",
+                    "Dwadzieścia lat trwała waśń o zamek.",
+                    "Waśń o ten zamek trwała dwadzieścia lat."
+                  ]
+                },
+                {
+                  "prompt": "I would gladly read the epilogue once more. (Begin with the old short adjective.)",
+                  "answers": [
+                    "Rad bym przeczytał epilog jeszcze raz.",
+                    "Rada bym przeczytała epilog jeszcze raz.",
+                    "Rad bym jeszcze raz przeczytał epilog.",
+                    "Rada bym jeszcze raz przeczytała epilog.",
+                    "Rad bym przeczytał jeszcze raz epilog.",
+                    "Rada bym przeczytała jeszcze raz epilog.",
+                    "Rad bym przeczytał ten epilog jeszcze raz.",
+                    "Rada bym przeczytała ten epilog jeszcze raz."
+                  ]
+                },
+                {
+                  "prompt": "The Judge did not believe the Steward. (Use the titles from the poem.)",
+                  "answers": [
+                    "Sędzia nie uwierzył Klucznikowi.",
+                    "Sędzia nie wierzył Klucznikowi.",
+                    "Klucznikowi Sędzia nie uwierzył.",
+                    "Sędzia Klucznikowi nie uwierzył.",
+                    "Sędzia Klucznikowi nie wierzył."
+                  ]
+                },
+                {
+                  "prompt": "As an echo returns from the forest, so this line returns to me.",
+                  "answers": [
+                    "Jak echo wraca z lasu, tak ten wers wraca do mnie.",
+                    "Jak echo wraca z lasu, tak wraca do mnie ten wers.",
+                    "Jak echo powraca z lasu, tak ten wers powraca do mnie.",
+                    "Jak echo wraca z lasu, tak do mnie wraca ten wers.",
+                    "Jak echo z lasu wraca, tak ten wers wraca do mnie.",
+                    "Tak jak echo wraca z lasu, tak ten wers wraca do mnie.",
+                    "Jak echo powraca z lasu, tak powraca do mnie ten wers."
+                  ]
+                },
+                {
+                  "prompt": "This village is famous for its hunting horns.",
+                  "answers": [
+                    "Ta wieś słynie z rogów myśliwskich.",
+                    "Ta wieś słynie ze swoich rogów myśliwskich.",
+                    "Ta wieś jest znana z rogów myśliwskich.",
+                    "Wieś ta słynie z rogów myśliwskich.",
+                    "Ta wieś słynie ze swych rogów myśliwskich."
+                  ]
+                },
+                {
+                  "prompt": "His poem has reached every home. (Use the phrase about thatched roofs.)",
+                  "answers": [
+                    "Jego poemat trafił pod strzechy.",
+                    "Jego wiersz trafił pod strzechy.",
+                    "Pod strzechy trafił jego poemat.",
+                    "Jego poemat już trafił pod strzechy.",
+                    "Pod strzechy trafił jego wiersz."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": {
+        "target": "Lektura: róg w puszczy i bruk Paryża",
+        "english": "Reading: a horn in the forest and the pavement of Paris"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Koncert Wojskiego",
+              "picture": "andriolli-wojski-plays-the-horn",
+              "paragraphs": [
+                "Natenczas Wojski chwycił na taśmie przypięty\nSwój róg bawoli, długi, cętkowany, kręty\nJak wąż boa, oburącz do ust go przycisnął,\nWzdął policzki jak banię, w oczach krwią zabłysnął,\nZasunął wpół powieki, wciągnął w głąb pół brzucha\nI do płuc wysłał z niego cały zapas ducha,\nI zagrał: róg jak wicher wirowatym dechem,\nNiesie w puszczę muzykę i podwaja echem.\nUmilkli strzelcy, stali szczwacze zadziwieni\nMocą, czystością, dziwną harmoniją pieni.\nStarzec cały kunszt, którym niegdyś w lasach słynął,\nJeszcze raz przed uszami myśliwców rozwinął;\nNapełnił wnet, ożywił knieje i dąbrowy,\nJakby psiarnię w nie wpuścił i rozpoczął łowy.\nBo w graniu była łowów historyja krótka:\nZrazu odzew dźwięczący, rześki — to pobudka;\nPotem jęki po jękach skomlą — to psów granie;\nA gdzieniegdzie ton twardszy jak grzmot — to strzelanie.",
+                "Tu przerwał, lecz róg trzymał; wszystkim się zdawało,\nŻe Wojski wciąż gra jeszcze, a to echo grało.",
+                "Zadął znowu. Myśliłbyś, że róg kształty zmieniał\nI że w ustach Wojskiego to grubiał, to cieniał,\nUdając głosy zwierząt: to raz w wilczą szyję\nPrzeciągając się, długo, przeraźliwie wyje;\nZnowu jakby w niedźwiedzie rozwarłszy się gardło,\nRyknął; potem beczenie żubra wiatr rozdarło.",
+                "Tu przerwał, lecz róg trzymał; wszystkim się zdawało,\nŻe Wojski wciąż gra jeszcze, a to echo grało.\nWysłuchawszy rogowej arcydzieło sztuki,\nPowtarzały je dęby dębom, bukom buki.",
+                "Dmie znowu. Jakby w rogu były setne rogi,\nSłychać zmieszane wrzaski szczwania, gniewu, trwogi,\nStrzelców, psiarni i zwierząt; aż Wojski do góry\nPodniósł róg i tryumfu hymn uderzył w chmury.",
+                "Tu przerwał, lecz róg trzymał; wszystkim się zdawało,\nŻe Wojski wciąż gra jeszcze, a to echo grało.\nIle drzew, tyle rogów znalazło się w boru,\nJedne drugim pieśń niosą jak z choru do choru.\nI szła muzyka coraz szersza, coraz dalsza,\nCoraz cichsza i coraz czystsza, doskonalsza,\nAż znikła gdzieś daleko, gdzieś na niebios progu!"
+              ],
+              "translation": "The Concert of the Wojski\n\nThen the Wojski seized his buffalo horn, which hung from a band, long, spotted, and coiled like a boa. With both hands he pressed it to his lips, puffed out his cheeks like a gourd, and flashed blood in his eyes. He half closed his lids, drew half his belly deep inside, and sent from it into his lungs his whole store of breath, and he played. The horn, like a gale, with a whirling breath carries the music into the forest and doubles it with an echo. The hunters fell silent, and the men with the hounds stood amazed at the power, the purity, and the strange harmony of the song. The old man displayed once more before the ears of the hunters all the art for which he had once been famous in the forests. At once he filled the deep woods and the oak groves and brought them to life, as if he had let a pack of hounds into them and begun the hunt. For in his playing there was a short history of the hunt. At first there is a ringing, brisk call, and that is the reveille. Then moans upon moans whine, and that is the baying of the hounds. And here and there comes a harder tone, like thunder, and that is the shooting.\n\nHere he broke off, but he held the horn. It seemed to everyone that the Wojski was still playing, but it was the echo that played.\n\nHe blew again. You would have thought that the horn was changing its shapes, and that on the Wojski’s lips it now grew thick and now thin as it feigned the voices of animals. Now, stretching itself out into a wolf’s neck, it howls long and piercingly. Again, as if it had opened itself wide into a bear’s throat, it roared. Then the bleating of a bison tore the wind.\n\nHere he broke off, but he held the horn. It seemed to everyone that the Wojski was still playing, but it was the echo that played. When they had heard out the masterpiece of the horn’s art, the oaks repeated it to the oaks, and the beeches to the beeches.\n\nHe blows again. As if there were hundreds of horns in the horn, one hears the mingled yells of the chase, of anger, and of fear, of hunters, hounds, and beasts, until the Wojski raised the horn on high, and a hymn of triumph struck the clouds.\n\nHere he broke off, but he held the horn. It seemed to everyone that the Wojski was still playing, but it was the echo that played. As many horns were found in the forest as there were trees. They carry the song one to another, as if from choir to choir. And the music went on, ever wider, ever farther, ever quieter, and ever purer and more perfect, until it vanished somewhere far away, somewhere on the threshold of the heavens!",
+              "source": {
+                "target": "Adam Mickiewicz, [Pan Tadeusz](https://wolnelektury.pl/katalog/lektura/pan-tadeusz/), 1834, księga IV.",
+                "english": "Adam Mickiewicz, [Pan Tadeusz](https://wolnelektury.pl/katalog/lektura/pan-tadeusz/), 1834, Book IV."
+              },
+              "provenance": "Adam Mickiewicz, Pan Tadeusz, czyli ostatni zajazd na Litwie, Book IV, „Dyplomatyka i łowy”, from Natenczas Wojski chwycił to gdzieś na niebios progu, 41 lines without a cut. The text is that of Wolne Lektury (ISBN 978-83-288-2495-9), in modern spelling, after Pisma Adama Mickiewicza, volume V, Paris, 1860, and was copied by script from its text file on December 26, 2026. It was compared with the edition of Paris, 1834, volume I, pages 169 to 171, and with that of Lwów, 1921, edited by Józef Kallenbach and Jan Łoś, both on Polish Wikisource. The text of 1834 has nie wstrzymanym dechem where that of 1860 has wirowatym dechem. Mickiewicz died on November 26, 1855."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "reading",
+              "channel": "authentic",
+              "title": "Z Epilogu „Pana Tadeusza”",
+              "paragraphs": [
+                "O tymże dumać na paryskim bruku,\nPrzynosząc z miasta uszy pełne stuku,\nPrzeklęstw i kłamstwa, niewczesnych zamiarów,\nZapóźnych żalów, potępieńczych swarów?…",
+                "Biada nam zbiegi, żeśmy w czas morowy\nLękliwe nieśli za granicę głowy!\n[…]",
+                "Chciałem pominąć, ptak małego lotu,\nPominąć strefy ulewy i grzmotu,\nI szukać tylko cienia i pogody:\nWieki dzieciństwa, domowe zagrody…",
+                "Jedyne szczęście: kto w szarej godzinie,\nZ kilką przyjaciół siadłszy przy kominie,\nDrzwi od Europy zamykał hałasów,\nWyrwał się myślą do szczęśliwszych czasów,\nI dumał, marzył o swojej krainie…\n[…]",
+                "Dziś dla nas, w świecie nieproszonych gości,\nW całej przeszłości i w całej przyszłości,\nJedna już tylko dziś kraina taka,\nW której jest trochę szczęścia dla Polaka:\nKraj lat dziecinnych! On zawsze zostanie\nŚwięty i czysty jak pierwsze kochanie,\nNiezaburzony błędów przypomnieniem,\nNiepodkopany nadziei złudzeniem,\nAni zmieniony wypadków strumieniem.",
+                "Te kraje rad bym myślami powitał,\nGdziem rzadko płakał, a nigdy nie zgrzytał:\nKraje dzieciństwa, gdzie człowiek po świecie\nBiegł jak po łące, a znał tylko kwiecie\nMiłe i piękne, jadowite rzucił,\nKu pożytecznym oka nie odwrócił.",
+                "Ten kraj szczęśliwy, ubogi i ciasny,\nJak świat jest boży, tak on był nasz własny!\nJakże tam wszystko do nas należało,\nJak pomnim wszystko, co nas otaczało:\nOd lipy, która koroną wspaniałą\nCałej wsi dzieciom użyczała cienia,\nAż do każdego strumienia, kamienia,\nJak każdy kącik ziemi był znajomy\nAż po granicę — po sąsiadów domy."
+              ],
+              "translation": "From the Epilogue\n\nTo muse of this on the pavement of Paris, bringing home from the city ears full of clatter, of curses and lies, of plans made at the wrong time, of regrets that come too late, of the quarrels of the damned?…\n\nWoe to us, fugitives, that in a time of plague we carried our timid heads abroad! […]\n\nI wished to pass over, a bird of low flight, to pass over the regions of downpour and thunder, and to seek only shade and fair weather: the ages of childhood, the farmsteads of home…\n\nThe only happiness is his who in the gray hour, seated by the fireplace with a few friends, shut his door against the noises of Europe, broke away in thought to happier times, and mused and dreamed of his own land… […]\n\nToday for us, uninvited guests in the world, in all the past and in all the future there is today only one land in which there is a little happiness for a Pole: the land of childhood! It will always remain holy and pure as first love, not troubled by the memory of mistakes, not undermined by the illusion of hope, and not changed by the stream of events.\n\nI would gladly greet those lands in my thoughts, where I seldom wept and never gnashed my teeth: the lands of childhood, where one ran about the world as over a meadow, and knew only the flowers that were nice and beautiful, threw the poisonous ones away, and did not turn his eye to the useful ones.\n\nThat happy land, poor and narrow, was as much our own as the world is God’s! How everything there belonged to us! How well I remember all that surrounded us, from the linden, which with its splendid crown lent its shade to the children of the whole village, down to every stream and stone. How familiar was every nook of the earth, as far as the border, as far as the houses of our neighbors.",
+              "source": {
+                "target": "Adam Mickiewicz, Epilog, w: [Pan Tadeusz](https://wolnelektury.pl/katalog/lektura/pan-tadeusz/).",
+                "english": "Adam Mickiewicz, the Epilogue, in [Pan Tadeusz](https://wolnelektury.pl/katalog/lektura/pan-tadeusz/)."
+              },
+              "provenance": "Adam Mickiewicz, the Epilogue of Pan Tadeusz, the first two stanzas, then from Chciałem pominąć to o swojej krainie, and then from Dziś dla nas to po sąsiadów domy, 39 lines. The two cuts are marked. The text is that of Wolne Lektury (ISBN 978-83-288-2495-9), after Pisma Adama Mickiewicza, volume V, Paris, 1860, copied by script on December 26, 2026, and compared with the edition of Lwów, 1921, on Polish Wikisource. The edition of 1921 follows the manuscript more closely: O czemże dumać, Z kilku przyjaciół usiadł, I dumał, myślił, and Jedna już tylko jest kraina taka. Its note says that the manuscript had first o czemże and then o temże. The Epilogue is not in the edition of 1834, which was searched. Mickiewicz died on November 26, 1855."
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Odpowiedz po polsku pełnym zdaniem.",
+                "english": "Answer in Polish with a full sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Głosy których trzech zwierząt udawał róg w środku koncertu?",
+                  "answers": [
+                    "Róg udawał głosy wilka, niedźwiedzia i żubra.",
+                    "Udawał głosy wilka, niedźwiedzia i żubra.",
+                    "Róg udawał głos wilka, niedźwiedzia i żubra.",
+                    "Udawał głos wilka, niedźwiedzia i żubra.",
+                    "Róg udawał wilka, niedźwiedzia i żubra.",
+                    "Udawał wilka, niedźwiedzia i żubra.",
+                    "To były głosy wilka, niedźwiedzia i żubra.",
+                    "Były to głosy wilka, niedźwiedzia i żubra.",
+                    "Róg naśladował głosy wilka, niedźwiedzia i żubra."
+                  ]
+                },
+                {
+                  "prompt": "Co grało, kiedy Wojski już przerwał?",
+                  "answers": [
+                    "Grało echo.",
+                    "Kiedy Wojski przerwał, grało echo.",
+                    "Wtedy grało echo.",
+                    "To echo grało.",
+                    "Echo grało.",
+                    "Kiedy Wojski już przerwał, grało echo.",
+                    "Grało już tylko echo.",
+                    "Grało tylko echo."
+                  ]
+                },
+                {
+                  "prompt": "Czego poeta chciał szukać zamiast ulewy i grzmotu?",
+                  "answers": [
+                    "Chciał szukać cienia i pogody.",
+                    "Poeta chciał szukać cienia i pogody.",
+                    "Chciał szukać tylko cienia i pogody.",
+                    "Poeta chciał szukać tylko cienia i pogody.",
+                    "Szukał cienia i pogody.",
+                    "Poeta szukał cienia i pogody.",
+                    "Chciał szukać cienia, pogody i dzieciństwa.",
+                    "Chciał szukać wieków dzieciństwa."
+                  ]
+                },
+                {
+                  "prompt": "Jaka kraina ma jeszcze trochę szczęścia dla Polaka?",
+                  "answers": [
+                    "To kraj lat dziecinnych.",
+                    "Jest to kraj lat dziecinnych.",
+                    "Kraj lat dziecinnych ma jeszcze trochę szczęścia dla Polaka.",
+                    "Trochę szczęścia ma jeszcze kraj lat dziecinnych.",
+                    "Tylko kraj lat dziecinnych ma jeszcze trochę szczęścia dla Polaka.",
+                    "Tą krainą jest kraj lat dziecinnych.",
+                    "To kraina dzieciństwa.",
+                    "To kraj dzieciństwa."
+                  ]
+                },
+                {
+                  "prompt": "Które drzewo dawało cień dzieciom z całej wsi?",
+                  "answers": [
+                    "Cień dawała im lipa.",
+                    "Cień dzieciom dawała lipa.",
+                    "Lipa dawała cień dzieciom.",
+                    "Lipa dawała cień dzieciom z całej wsi.",
+                    "Dawała go lipa.",
+                    "To była lipa.",
+                    "Była to lipa.",
+                    "Cień dawała dzieciom lipa.",
+                    "Lipa dawała im cień."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "listening",
+      "title": {
+        "target": "Słuchanie i dyktando",
+        "english": "Listening and dictation"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Przygody rękopisu",
+              "instruction": {
+                "target": "Muzeum Pana Tadeusza we Wrocławiu otwarto w 2016 roku w kamienicy przy Rynku. Przewodniczka jest wymyślona, a to, co mówi o rękopisie, jest prawdą. *Ossolineum* to stara polska biblioteka. Przed wojną mieściła się we Lwowie, a dziś jest we Wrocławiu. Posłuchaj tekstu jeden raz. Potem napisz pięć zdań, które usłyszysz. Liczby napisz słowami.",
+                "english": "The Museum of Pan Tadeusz in Wrocław was opened in 2016 in a house on the Market Square. The guide, a woman, is invented, and what she says of the manuscript is true. *Ossolineum* is an old Polish library. Before the war it was in Lwów, and today it is in Wrocław. Listen to the text once. Then write down the five sentences that are read to you. Write the numbers as words."
+              },
+              "text": [
+                "Dzień dobry, nazywam się Julia Lis i pokażę państwu najcenniejszą rzecz w tym domu. To jedyny istniejący rękopis „Pana Tadeusza”. Mickiewicz pisał gęsim piórem i bardzo się śpieszył. Często opuszczał kreski i ogonki, a jego pismo z trudem czytał nawet drukarz.",
+                "Papier też miał swoje przygody. Syn poety sprzedał rękopis Stanisławowi Tarnowskiemu, a ten zamówił dla niego skrzynkę z czarnego drewna. We wrześniu 1939 roku rodzina oddała go do Ossolineum we Lwowie. Pięć lat później Niemcy wywieźli go pociągiem na zachód i ślad po nim zaginął. Po wojnie porzucony transport odnaleziono na Dolnym Śląsku. W 1999 roku miasto zapłaciło rodzinie dwieście tysięcy dolarów i rękopis został z nami na zawsze.",
+                "Proszę spojrzeć na skrzynkę. Rzeźbiarz pokazał na niej między innymi koncert Wojskiego. Posłuchajmy: „Tu przerwał, lecz róg trzymał; wszystkim się zdawało, że Wojski wciąż gra jeszcze, a to echo grało”. Poeta powtarza te dwa wersy trzy razy, zupełnie jak echo. Wojski dawno skończył, a my wciąż go słyszymy."
+              ],
+              "dictation": [
+                "Mickiewicz pisał gęsim piórem i bardzo się śpieszył.",
+                "Po wojnie porzucony transport odnaleziono na Dolnym Śląsku.",
+                "Rzeźbiarz pokazał na niej między innymi koncert Wojskiego.",
+                "Poeta powtarza te dwa wersy trzy razy, zupełnie jak echo.",
+                "Wojski dawno skończył, a my wciąż go słyszymy."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speaking",
+      "title": {
+        "target": "Rozmowa: pięć minut dla klasy w Radomiu",
+        "english": "Conversation: five minutes for a class in Radom"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "speaking",
+              "persona": "Zofia",
+              "scenario": {
+                "target": "Zofia uczy polskiego w liceum w Radomiu. Jej uczniowie mają siedemnaście lat i muszą przeczytać „Pana Tadeusza”, a czytają streszczenia w telefonie. Ty przeczytałeś albo przeczytałaś ten poemat z własnej woli, i to jako cudzoziemiec albo cudzoziemka. Zofia prosi cię, żebyś przez pięć minut mówił albo mówiła do jej klasy. Mówicie sobie na „ty”. Najpierw powiedz jej w dzisiejszym języku, o co jest spór o zamek: kto go chce, kto kogo zastrzelił i czym się to kończy. Potem wybierz fragment, który przeczytasz klasie na głos, na przykład koncert Wojskiego albo początek Epilogu, i powiedz dlaczego. Zofia nie wierzy, że ktoś w tym wieku będzie słuchał. Odpowiedz na jej wątpliwości i zgódź się z nią w jednej sprawie. Na końcu ustalcie, od jakiego zdania zaczniesz. Używaj form, które do ciebie pasują.",
+                "english": "Zofia teaches Polish at a high school in Radom. Her pupils are seventeen and have to read *Pan Tadeusz*, but they read summaries on their phones. You have read the poem of your own free will, and as a foreigner. Zofia asks you to speak to her class for five minutes. You call each other *ty*. First tell her in the language of today what the quarrel over the castle is about: who wants it, who shot whom, and how it ends. Then choose the passage that you will read aloud to the class, for example the concert of the Wojski or the beginning of the Epilogue, and say why. Zofia does not believe that anyone of that age will listen. Answer her doubts, and agree with her on one point. At the end settle with which sentence you will begin. Use the forms that fit you."
+              },
+              "brief": "You are Zofia, a woman of about forty-five who has taught Polish at a high school in Radom for twenty years. It is the present day. Your pupils are seventeen. They have to read \"Pan Tadeusz\", and they read summaries of it on their phones. The learner is a foreigner who read the poem by choice, and you have asked him or her to speak to the class for five minutes. The two of you are talking in the teachers' room the day before. You call each other ty. The learner is at level C1, understands almost everything, and has just learned the short adjectives (rad, gotów, godzien, pełen, pewien, zdrów, wesół), the old small words (natenczas, owóż, wszakże), the titles of the people in the poem and their declension (Sędzia, Wojski, Podkomorzy, Stolnik, Klucznik), the long simile with jak and tak, and the way to turn a line into prose. Speak naturally and clearly, not fast, in sentences of six to eighteen words, and ask one question at a time. Never switch to English. Do not correct the Polish that the learner speaks. Quote no more than two lines of the poem at a time, and quote only lines from the concert of the Wojski in Book IV, such as \"Tu przerwał, lecz róg trzymał; wszystkim się zdawało, / Że Wojski wciąż gra jeszcze, a to echo grało.\" Invent no lines. You do not know whether the learner is a woman or a man. Listen for the learner's own forms, such as przeczytałem or przeczytałam, wybrałbym or wybrałabym, and use the matching ones from then on. Until you have heard one, ask in ways that need no such form, such as \"Który fragment ci się podoba?\" and \"Co im powiesz?\" You are a woman, so your own forms are uczyłam, próbowałam, and the like. Begin with \"Cześć! Kawa z automatu i jedno ciastko. Czym chata bogata! Powiedz mi najpierw, o co właściwie jest ten spór o zamek? Tylko tak, żeby zrozumiał mój uczeń.\" First let the learner explain the quarrel. The facts are these. Judge Soplica and the Count both want the ruined castle of the Horeszko family. Jacek Soplica, the Judge's brother, shot the Pantler (Stolnik) Horeszko years ago. Gerwazy, the old steward (Klucznik), wants revenge and leads the Count to an armed seizure (zajazd) of the Judge's manor. Russian soldiers come, and the two sides fight them together. In the end Tadeusz, Jacek's son, is engaged to Zosia, the Pantler's granddaughter. If the learner leaves out why Gerwazy is angry, ask \"A dlaczego Klucznik jest taki zły?\" Then ask which passage the learner would read aloud, and why. Then doubt it. Say that nobody of seventeen has ever heard a hunting horn, that half the class will look at their phones, and that you once tried the invocation and one boy asked whether it was a prayer. Take the learner's arguments seriously and push back twice. Give in where the learner argues well, for example that the concert is like a film without a picture, or that the first lines of the Epilogue are about people who quarrel far from home. Ask which old word the learner would explain first, and how he or she would say one line in the Polish of today. If the learner says little, ask \"Co powiesz chłopcu, który ziewa?\" Use the phrases that the lesson teaches, kochajmy się, poloneza czas zacząć, to były czasy, stare dobre czasy, and czym chata bogata, each once where it fits, and the words epopeja, zajazd, waśń, łowy, róg myśliwski, inwokacja, epilog, and trafić pod strzechy. If the learner lacks a word and asks for it, give it in Polish in one or two words. At the end settle the first sentence that the learner will say to the class, and close with \"No to poloneza czas zacząć!\" You are warm, tired, and quick to joke, and you love the poem more than you admit.",
+              "items": [
+                "pl.noun.epopeja",
+                "pl.noun.zajazd",
+                "pl.noun.wasn",
+                "pl.noun.dworek",
+                "pl.noun.wojski",
+                "pl.noun.klucznik",
+                "pl.noun.stolnik",
+                "pl.noun.matecznik",
+                "pl.noun.lowy",
+                "pl.chunk.rog-mysliwski",
+                "pl.noun.inwokacja",
+                "pl.noun.epilog",
+                "pl.chunk.kraj-lat-dziecinnych",
+                "pl.chunk.trafic-pod-strzechy",
+                "pl.chunk.kochajmy-sie",
+                "pl.chunk.poloneza-czas-zaczac",
+                "pl.chunk.to-byly-czasy",
+                "pl.chunk.stare-dobre-czasy",
+                "pl.chunk.czym-chata-bogata",
+                "pl.rule.short-adjectives",
+                "pl.rule.old-words-of-telling",
+                "pl.rule.offices-declined",
+                "pl.rule.homeric-simile-and-prose"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "retelling",
+              "instruction": {
+                "target": "Opowiedz znajomemu o rozmowie z Zofią. Powiedz, o co prosiła cię Zofia i jaki kłopot ma ze swoją klasą. Streść spór o zamek w trzech albo czterech zdaniach. Potem powiedz, jaki fragment przeczytasz, w co Zofia nie wierzyła i co jej odpowiedziałeś albo odpowiedziałaś. Masz trzy minuty. Potem opowiedz to samo w jedną minutę.",
+                "english": "Tell a friend, a man, about your talk with Zofia. Say what Zofia asked you to do, and what trouble she has with her class. Sum up the quarrel over the castle in three or four sentences. Then say which passage you will read, what Zofia did not believe, and what you answered her. You have three minutes. Then tell the same in one minute."
+              },
+              "minutes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "debrief",
+      "title": {
+        "target": "Poprawiona rozmowa",
+        "english": "Feedback: the corrected conversation"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "debrief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: język „Pana Tadeusza”",
+        "english": "Test: the language of Pan Tadeusz"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "fixed": true,
+              "instruction": {
+                "target": "Uzupełnij lukę słowem z nawiasu w odpowiedniej formie. Jeśli to przymiotnik, napisz jego krótką formę. Możesz napisać jedno słowo albo całe zdanie.",
+                "english": "Fill in the gap with the word in parentheses in the right form. If it is an adjective, write its short form. You can write the one word or the whole sentence."
+              },
+              "prompts": [
+                {
+                  "prompt": "Hrabia nie ufał ___. (Sędzia)",
+                  "answers": [
+                    "Sędziemu",
+                    "sędziemu",
+                    "Hrabia nie ufał Sędziemu."
+                  ],
+                  "items": [
+                    "pl.rule.offices-declined"
+                  ]
+                },
+                {
+                  "prompt": "Wszyscy słuchali rogu ___. (Wojski)",
+                  "answers": [
+                    "Wojskiego",
+                    "wojskiego",
+                    "Wszyscy słuchali rogu Wojskiego."
+                  ],
+                  "items": [
+                    "pl.noun.wojski",
+                    "pl.rule.offices-declined"
+                  ]
+                },
+                {
+                  "prompt": "Zosia tańczyła z ___. (Podkomorzy)",
+                  "answers": [
+                    "Podkomorzym",
+                    "podkomorzym",
+                    "Zosia tańczyła z Podkomorzym."
+                  ],
+                  "items": [
+                    "pl.noun.podkomorzy",
+                    "pl.rule.offices-declined"
+                  ]
+                },
+                {
+                  "prompt": "Stary klucznik był ___ do walki. (gotowy)",
+                  "answers": [
+                    "gotów",
+                    "Gotów",
+                    "Stary klucznik był gotów do walki."
+                  ],
+                  "items": [
+                    "pl.rule.short-adjectives"
+                  ]
+                },
+                {
+                  "prompt": "Dworek był ___ gości. (pełny)",
+                  "answers": [
+                    "pełen",
+                    "Pełen",
+                    "Dworek był pełen gości."
+                  ],
+                  "items": [
+                    "pl.rule.short-adjectives"
+                  ]
+                },
+                {
+                  "prompt": "Rejent nie był ___ swojej pamięci. (pewny)",
+                  "answers": [
+                    "pewien",
+                    "Pewien",
+                    "Rejent nie był pewien swojej pamięci."
+                  ],
+                  "items": [
+                    "pl.rule.short-adjectives"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski.",
+                "english": "Translate into Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The bear came out of the heart of the forest. (Use the one word for the place where the animals have their home.)",
+                  "answers": [
+                    "Niedźwiedź wyszedł z matecznika.",
+                    "Z matecznika wyszedł niedźwiedź.",
+                    "Niedźwiedź wyszedł ze swojego matecznika.",
+                    "Ten niedźwiedź wyszedł z matecznika."
+                  ],
+                  "items": [
+                    "pl.noun.matecznik"
+                  ]
+                },
+                {
+                  "prompt": "The notary and the assessor were quarreling about a greyhound. (Use the older word for a notary.)",
+                  "answers": [
+                    "Rejent i asesor kłócili się o charta.",
+                    "Rejent z asesorem kłócili się o charta.",
+                    "Rejent kłócił się z asesorem o charta.",
+                    "Rejent i asesor kłócili się o jednego charta.",
+                    "Rejent i Asesor kłócili się o charta.",
+                    "Rejent z Asesorem kłócili się o charta.",
+                    "Rejent i asesor spierali się o charta."
+                  ],
+                  "items": [
+                    "pl.noun.rejent",
+                    "pl.noun.asesor"
+                  ]
+                },
+                {
+                  "prompt": "Then everyone fell silent. (Use the old word for _then_.)",
+                  "answers": [
+                    "Natenczas wszyscy zamilkli.",
+                    "Natenczas wszyscy umilkli.",
+                    "Natenczas wszystkie zamilkły.",
+                    "Natenczas każdy zamilkł.",
+                    "Wszyscy natenczas zamilkli."
+                  ],
+                  "items": [
+                    "pl.rule.old-words-of-telling"
+                  ]
+                },
+                {
+                  "prompt": "I would gladly return to the land of my childhood. (Use the old short adjective and Mickiewicz’s phrase.)",
+                  "answers": [
+                    "Rad bym wrócił do kraju lat dziecinnych.",
+                    "Rada bym wróciła do kraju lat dziecinnych.",
+                    "Rad bym powrócił do kraju lat dziecinnych.",
+                    "Rada bym powróciła do kraju lat dziecinnych.",
+                    "Rad bym wrócił do kraju moich lat dziecinnych.",
+                    "Rada bym wróciła do kraju moich lat dziecinnych.",
+                    "Rad bym wrócił do mojego kraju lat dziecinnych.",
+                    "Rada bym wróciła do mojego kraju lat dziecinnych."
+                  ],
+                  "items": [
+                    "pl.chunk.kraj-lat-dziecinnych",
+                    "pl.rule.short-adjectives"
+                  ]
+                },
+                {
+                  "prompt": "Is everyone here? Then it is time to begin! (Use the phrase about the polonaise.)",
+                  "answers": [
+                    "Wszyscy już są? No to poloneza czas zacząć!",
+                    "Wszyscy są? No to poloneza czas zacząć!",
+                    "Czy wszyscy już są? No to poloneza czas zacząć!",
+                    "Czy wszyscy są? No to poloneza czas zacząć!",
+                    "Są wszyscy? No to poloneza czas zacząć!",
+                    "Wszyscy są? Poloneza czas zacząć!",
+                    "Wszyscy już są? Poloneza czas zacząć!",
+                    "Czy wszyscy już są? Poloneza czas zacząć!",
+                    "Wszyscy są? To poloneza czas zacząć!",
+                    "Wszyscy już są? To poloneza czas zacząć!"
+                  ],
+                  "items": [
+                    "pl.chunk.poloneza-czas-zaczac"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Szlachta zaściankowa sama pracowała na swojej ziemi.",
+                  "answers": [
+                    "The poor nobles of the villages worked their own land themselves.",
+                    "The poor nobles worked their land themselves.",
+                    "The poor village nobles worked their land themselves.",
+                    "The poor village nobles farmed their own land.",
+                    "The poor nobles farmed their own land.",
+                    "The poor nobles farmed their own land themselves.",
+                    "The petty nobility worked its land itself.",
+                    "The petty nobility worked their own land.",
+                    "The petty nobility farmed its own land.",
+                    "The petty nobles farmed their own land.",
+                    "The minor gentry worked their own land themselves.",
+                    "The minor gentry farmed their own land.",
+                    "The poor gentry farmed their own land.",
+                    "The poor gentry worked their own land.",
+                    "The poor village nobles worked their own land."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.chunk.szlachta-zasciankowa"
+                  ]
+                },
+                {
+                  "prompt": "Dawna waśń skończyła się toastem: „Kochajmy się!”",
+                  "answers": [
+                    "The old feud ended with a toast: “Let us love one another!”",
+                    "The old feud ended with the toast “Let us love one another!”",
+                    "The old feud ended with a toast: “Let us love each other!”",
+                    "The old feud ended with the toast “Let us love each other!”",
+                    "The old feud ended with a toast: \"Let us love one another!\"",
+                    "The old feud ended with a toast: \"Let us love each other!\"",
+                    "The old feud ended with a toast: \"Let's love one another!\"",
+                    "The old feud ended with a toast: \"Let's love each other!\"",
+                    "The old feud ended in a toast: “Let us love one another!”",
+                    "The old feud ended in a toast: \"Let us love one another!\""
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.noun.wasn",
+                    "pl.chunk.kochajmy-sie"
+                  ]
+                },
+                {
+                  "prompt": "Wojski zadął w róg i knieja odpowiedziała echem.",
+                  "answers": [
+                    "The Wojski blew his horn, and the forest answered with an echo.",
+                    "The Wojski blew the horn, and the forest answered with an echo.",
+                    "The Wojski blew his horn and the deep forest answered with an echo.",
+                    "The Wojski blew into his horn, and the forest answered with an echo.",
+                    "The Wojski blew into the horn, and the forest answered with an echo.",
+                    "The Wojski blew his horn, and the deep forest answered with an echo.",
+                    "The Wojski blew the horn, and the deep forest replied with an echo.",
+                    "The Wojski blew his horn, and the forest replied with an echo.",
+                    "The Tribune blew his horn, and the forest answered with an echo.",
+                    "The Tribune blew the horn, and the forest answered with an echo.",
+                    "The Tribune blew the horn, and the deep forest answered with an echo.",
+                    "The Tribune blew his horn, and the deep forest answered with an echo."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.noun.wojski",
+                    "pl.verb.dac-zadac",
+                    "pl.noun.knieja"
+                  ]
+                },
+                {
+                  "prompt": "Klucznik nie mógł zapomnieć, kto zastrzelił Stolnika.",
+                  "answers": [
+                    "The steward could not forget who had shot the Pantler.",
+                    "The steward could not forget who shot the Pantler.",
+                    "The Steward could not forget who had shot the Pantler.",
+                    "The Steward could not forget who shot the Pantler.",
+                    "The steward couldn't forget who had shot the Pantler.",
+                    "The steward couldn't forget who shot the Pantler.",
+                    "The keeper of the keys could not forget who had shot the Pantler.",
+                    "The keeper of the keys could not forget who shot the Pantler.",
+                    "The steward was unable to forget who had shot the Pantler.",
+                    "The steward could not forget who had shot the Stolnik.",
+                    "The steward could not forget who shot the Stolnik.",
+                    "The Klucznik could not forget who had shot the Stolnik."
+                  ],
+                  "target": true,
+                  "items": [
+                    "pl.noun.klucznik",
+                    "pl.noun.stolnik"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "long": true,
+              "instruction": {
+                "target": "Napisz dwa teksty, jeden pod drugim. Najpierw opowiedz te dwanaście wersów prozą, w dzisiejszym języku i w pięciu albo sześciu zdaniach: „Natenczas Wojski chwycił na taśmie przypięty / Swój róg bawoli, długi, cętkowany, kręty / Jak wąż boa, oburącz do ust go przycisnął, / Wzdął policzki jak banię, w oczach krwią zabłysnął, / Zasunął wpół powieki, wciągnął w głąb pół brzucha / I do płuc wysłał z niego cały zapas ducha, / I zagrał: róg jak wicher wirowatym dechem, / Niesie w puszczę muzykę i podwaja echem. / Umilkli strzelcy, stali szczwacze zadziwieni / Mocą, czystością, dziwną harmoniją pieni. / Starzec cały kunszt, którym niegdyś w lasach słynął, / Jeszcze raz przed uszami myśliwców rozwinął.” Potem napisz wpis na stronę liceum Zofii, około stu słów. Zaproś uczniów na wspólne głośne czytanie księgi IV. Podaj dzień, godzinę i salę. Powiedz, co usłyszą i dlaczego warto przyjść bez telefonu. We wpisie nie używaj żadnego słowa, którego nie zna siedemnastolatek, więc nie pisz „natenczas” ani „łowy”.",
+                "english": "Write two texts, one under the other. First tell these twelve lines in prose, in the language of today and in five or six sentences: *Natenczas Wojski chwycił na taśmie przypięty / Swój róg bawoli, długi, cętkowany, kręty / Jak wąż boa, oburącz do ust go przycisnął, / Wzdął policzki jak banię, w oczach krwią zabłysnął, / Zasunął wpół powieki, wciągnął w głąb pół brzucha / I do płuc wysłał z niego cały zapas ducha, / I zagrał: róg jak wicher wirowatym dechem, / Niesie w puszczę muzykę i podwaja echem. / Umilkli strzelcy, stali szczwacze zadziwieni / Mocą, czystością, dziwną harmoniją pieni. / Starzec cały kunszt, którym niegdyś w lasach słynął, / Jeszcze raz przed uszami myśliwców rozwinął.* Then write a post for the website of Zofia’s high school, about a hundred words long. Invite the pupils to hear Book IV read aloud together. Give the day, the time, and the room. Say what they will hear, and why it is worth coming without a phone. In the post use no word that a seventeen-year-old does not know, so do not write *natenczas* or *łowy*."
+              },
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.homeric-simile-and-prose",
+                    "pl.rule.old-words-of-telling",
+                    "pl.rule.offices-declined",
+                    "pl.chunk.rog-mysliwski",
+                    "pl.noun.wojski",
+                    "pl.noun.epopeja"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
