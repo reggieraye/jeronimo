@@ -1,0 +1,681 @@
+{
+  "id": "unit-c1-9-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": {
+        "target": "Test: głosy w nocnym pociągu",
+        "english": "Test: voices on the night train"
+      },
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Ten test opowiada o jednej nocy. W grudniu nocny pociąg z Krakowa do Gdyni stanął w polu, bo spadło za dużo śniegu. Pociąg i wszyscy pasażerowie są wymyśleni, ale ich słowa znasz z lekcji. W wagonie zgasło światło, więc ludzi można poznać tylko po mowie. Skąd jest ten, kto tak mówi? Wybierz z listy: „z Krakowa”, „ze Lwowa”, „z Łodzi”, „z Podhala”, „z Poznania”, „ze Śląska”, „z Warszawy”, „spod Wilna”. Każde miejsce pasuje najwyżej raz, a dwa zostaną.",
+                "english": "This test tells of one night. In December the night train from Kraków to Gdynia stopped in the middle of a field, because too much snow had fallen. The train and all the passengers are invented, but you know their words from the lessons. The light in the train car has gone out, so people can be known only by their speech. Where does the person who talks like this come from? Choose from the list: *z Krakowa*, from Kraków; *ze Lwowa*, from Lwów; *z Łodzi*, from Łódź; *z Podhala*, from Podhale; *z Poznania*, from Poznań; *ze Śląska*, from Silesia; *z Warszawy*, from Warsaw; and *spod Wilna*, from near Wilno. Each place fits at most once, and two will be left over."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Ta gdzie moje meszty?”",
+                  "answers": [
+                    "ze Lwowa",
+                    "Ze Lwowa",
+                    "Lwów"
+                  ],
+                  "items": [
+                    "pl.noun.meszty",
+                    "pl.rule.speech-of-lwow"
+                  ]
+                },
+                {
+                  "prompt": "„Kaj je bajtel?”",
+                  "answers": [
+                    "ze Śląska",
+                    "Ze Śląska",
+                    "Śląsk",
+                    "z Górnego Śląska",
+                    "Z Górnego Śląska",
+                    "Górny Śląsk"
+                  ],
+                  "items": [
+                    "pl.noun.bajtel",
+                    "pl.rule.silesian-past-tense"
+                  ]
+                },
+                {
+                  "prompt": "„Obudźcie mnie na krańcówce, a migawkę mam w kieszeni”.",
+                  "answers": [
+                    "z Łodzi",
+                    "Z Łodzi",
+                    "Łódź"
+                  ],
+                  "items": [
+                    "pl.noun.krancowka",
+                    "pl.rule.poznan-and-lodz-words"
+                  ]
+                },
+                {
+                  "prompt": "„Cy to hań znocie?”",
+                  "answers": [
+                    "z Podhala",
+                    "Z Podhala",
+                    "Podhale"
+                  ],
+                  "items": [
+                    "pl.rule.little-words-of-podhale",
+                    "pl.rule.sounds-of-podhale"
+                  ]
+                },
+                {
+                  "prompt": "„Tej, kto zjadł moją sznekę?”",
+                  "answers": [
+                    "z Poznania",
+                    "Z Poznania",
+                    "Poznań"
+                  ],
+                  "items": [
+                    "pl.chunk.tej",
+                    "pl.noun.szneka",
+                    "pl.rule.poznan-and-lodz-words"
+                  ]
+                },
+                {
+                  "prompt": "„Goście już wstawszy”.",
+                  "answers": [
+                    "spod Wilna",
+                    "Spod Wilna",
+                    "z Wilna",
+                    "Z Wilna",
+                    "Wilno",
+                    "z okolic Wilna",
+                    "Z okolic Wilna"
+                  ],
+                  "items": [
+                    "pl.rule.northern-participle-and-dla",
+                    "pl.rule.north-and-south-of-the-borderlands"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "W tym samym przedziale siedzą Krakuska i Warszawiak. Mówią o tych samych rzeczach, ale on powtarza każde jej zdanie po swojemu. Uzupełnij lukę. Wybierz słowo z listy: „dwór”, „jagoda”, „jeżyna”, „kafelek”, „kapcie”, „obejrzeć”, „wafel”. Każdego słowa możesz użyć tylko raz, a dwa zostaną. Napisz je w odpowiedniej formie. Możesz napisać tylko to, czego brakuje, albo całe zdanie Warszawiaka.",
+                "english": "In the same compartment sit a woman from Kraków and a man from Warsaw. They speak of the same things, but he repeats each of her sentences in his own way. Fill in the gap. Choose a word from the list: *dwór*, *jagoda*, *jeżyna*, *kafelek*, *kapcie*, *obejrzeć*, and *wafel*. You can use each word only once, and two will be left over. Write it in the right form. You can write only what is missing or the man’s whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Krakuska: „Pan przy oknie oglądnął w nocy cały film”. Warszawiak: „Pan przy oknie ___ w nocy cały film”.",
+                  "answers": [
+                    "obejrzał",
+                    "Obejrzał",
+                    "Pan przy oknie obejrzał w nocy cały film."
+                  ],
+                  "items": [
+                    "pl.verb.ogladnac",
+                    "pl.rule.krakow-verbs"
+                  ]
+                },
+                {
+                  "prompt": "Krakuska: „Proszę nie wychodzić na pole bez czapki!” Warszawiak: „Proszę nie wychodzić na ___ bez czapki!”",
+                  "answers": [
+                    "dwór",
+                    "Dwór",
+                    "na dwór",
+                    "Na dwór",
+                    "Proszę nie wychodzić na dwór bez czapki!"
+                  ],
+                  "items": [
+                    "pl.chunk.na-pole",
+                    "pl.rule.krakow-and-warsaw-pairs"
+                  ]
+                },
+                {
+                  "prompt": "Krakuska: „W pudełku jest jeszcze osiem andrutów”. Warszawiak: „W pudełku jest jeszcze osiem ___”.",
+                  "answers": [
+                    "wafli",
+                    "Wafli",
+                    "W pudełku jest jeszcze osiem wafli."
+                  ],
+                  "items": [
+                    "pl.noun.andrut",
+                    "pl.noun.wafel",
+                    "pl.rule.krakow-and-warsaw-pairs"
+                  ]
+                },
+                {
+                  "prompt": "Krakuska: „Ta czarna plama to sok z ostrężyn”. Warszawiak: „Ta czarna plama to sok z ___”.",
+                  "answers": [
+                    "jeżyn",
+                    "Jeżyn",
+                    "z jeżyn",
+                    "Ta czarna plama to sok z jeżyn."
+                  ],
+                  "items": [
+                    "pl.noun.ostrezyna",
+                    "pl.noun.jezyna",
+                    "pl.rule.krakow-and-warsaw-pairs"
+                  ]
+                },
+                {
+                  "prompt": "Krakuska: „Zostały nam tylko pierogi z borówkami”. Warszawiak: „Zostały nam tylko pierogi z ___”.",
+                  "answers": [
+                    "jagodami",
+                    "Jagodami",
+                    "z jagodami",
+                    "Zostały nam tylko pierogi z jagodami."
+                  ],
+                  "items": [
+                    "pl.noun.borowka",
+                    "pl.rule.krakow-and-warsaw-pairs"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Światło wróciło i cały wagon rozmawia. Konduktor pochodzi z Gdyni i co chwilę prosi: „A teraz jeszcze raz, ale polszczyzną ogólną”. Obok każdego zdania stoi to samo w polszczyźnie ogólnej, ale z luką. Uzupełnij ją. Możesz napisać tylko to, czego brakuje, albo całe zdanie w polszczyźnie ogólnej. Najpierw słyszysz Ślązaków, potem górali, a na końcu ludzi z Kresów.",
+                "english": "The light has come back, and the whole train car is talking. The conductor comes from Gdynia, and every few moments he asks, “And now once more, but in standard Polish.” Beside each sentence stands the same in standard Polish, but with a gap. Fill it in. You can write only what is missing or the whole sentence in standard Polish. First you hear Silesians, then highlanders, and at the end people from the eastern borderlands."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "„Zymby mie bolōm”. — ___ mnie bolą.",
+                  "answers": [
+                    "Zęby",
+                    "zęby",
+                    "Zęby mnie bolą.",
+                    "Bolą mnie zęby."
+                  ],
+                  "items": [
+                    "pl.rule.silesian-vowels"
+                  ]
+                },
+                {
+                  "prompt": "„Jo żech tego niy godoł”. — Ja tego nie ___.",
+                  "answers": [
+                    "mówiłem",
+                    "Mówiłem",
+                    "Ja tego nie mówiłem.",
+                    "Tego nie mówiłem.",
+                    "Nie mówiłem tego.",
+                    "powiedziałem",
+                    "Ja tego nie powiedziałem."
+                  ],
+                  "items": [
+                    "pl.rule.silesian-past-tense"
+                  ]
+                },
+                {
+                  "prompt": "„Opa robił na grubie”. — Dziadek pracował ___.",
+                  "answers": [
+                    "w kopalni",
+                    "W kopalni",
+                    "kopalni",
+                    "w kopalni węgla",
+                    "Dziadek pracował w kopalni.",
+                    "Dziadek pracował w kopalni węgla."
+                  ],
+                  "items": [
+                    "pl.rule.german-words-in-silesian"
+                  ]
+                },
+                {
+                  "prompt": "„Jędrek, psy scekajom!” — Jędrek, psy ___!",
+                  "answers": [
+                    "szczekają",
+                    "Szczekają",
+                    "Jędrek, psy szczekają!"
+                  ],
+                  "items": [
+                    "pl.rule.sounds-of-podhale",
+                    "pl.rule.endings-of-podhale"
+                  ]
+                },
+                {
+                  "prompt": "„Nigdzie takik figlów nie widziałek”. — Nigdzie takich figlów nie ___.",
+                  "answers": [
+                    "widziałem",
+                    "Widziałem",
+                    "nie widziałem",
+                    "Nigdzie takich figlów nie widziałem."
+                  ],
+                  "items": [
+                    "pl.rule.endings-of-podhale"
+                  ]
+                },
+                {
+                  "prompt": "„Rano my wstawali przed słońcem”. — Rano ___ przed słońcem.",
+                  "answers": [
+                    "wstawaliśmy",
+                    "Wstawaliśmy",
+                    "my wstawaliśmy",
+                    "myśmy wstawali",
+                    "Rano wstawaliśmy przed słońcem.",
+                    "Rano my wstawaliśmy przed słońcem.",
+                    "Rano myśmy wstawali przed słońcem."
+                  ],
+                  "items": [
+                    "pl.rule.past-without-its-ending"
+                  ]
+                },
+                {
+                  "prompt": "„Tato już napaliwszy w piecu”. — Tato już ___ w piecu.",
+                  "answers": [
+                    "napalił",
+                    "Napalił",
+                    "Tato już napalił w piecu."
+                  ],
+                  "items": [
+                    "pl.rule.northern-participle-and-dla"
+                  ]
+                },
+                {
+                  "prompt": "„Pierwszy bochenek mama dawała dla sąsiadki”. — Pierwszy bochenek mama dawała ___.",
+                  "answers": [
+                    "sąsiadce",
+                    "Sąsiadce",
+                    "Pierwszy bochenek mama dawała sąsiadce."
+                  ],
+                  "items": [
+                    "pl.rule.northern-participle-and-dla",
+                    "pl.noun.bochenek"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przy oknie siedzi rybak z Kaszub. Pisze palcem na zimnym oknie kaszubskie słowa, a reszta przedziału zgaduje. Napisz po polsku, co znaczy każde słowo. Trzy słowa zgadniesz z reguł. Dwa ostatnie oszukują: wyglądają znajomo, ale znaczą co innego i trzeba je pamiętać.",
+                "english": "By the window sits a fisherman from Kashubia. He is writing Kashubian words on the cold window with his finger, and the rest of the compartment is guessing. Write in Polish what each word means. You can guess three of the words from the rules. The last two are tricky: they look familiar but mean something else, and you have to remember them."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "sedzec",
+                  "answers": [
+                    "siedzieć",
+                    "Siedzieć"
+                  ],
+                  "items": [
+                    "pl.rule.kashubian-sound-rules"
+                  ]
+                },
+                {
+                  "prompt": "swiãti",
+                  "answers": [
+                    "święty",
+                    "Święty"
+                  ],
+                  "items": [
+                    "pl.rule.kashubian-sound-rules",
+                    "pl.rule.kashubian-letters"
+                  ]
+                },
+                {
+                  "prompt": "taczi",
+                  "answers": [
+                    "taki",
+                    "Taki"
+                  ],
+                  "items": [
+                    "pl.rule.kashubian-sound-rules"
+                  ]
+                },
+                {
+                  "prompt": "szkólny",
+                  "answers": [
+                    "nauczyciel",
+                    "Nauczyciel"
+                  ],
+                  "items": [
+                    "pl.rule.kashubian-to-be-and-greetings"
+                  ]
+                },
+                {
+                  "prompt": "bùlwa",
+                  "answers": [
+                    "ziemniak",
+                    "Ziemniak",
+                    "kartofel",
+                    "Kartofel"
+                  ],
+                  "items": [
+                    "pl.rule.kashubian-to-be-and-greetings"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na polski. Pisz polszczyzną ogólną.",
+                "english": "Translate into Polish. Write standard Polish."
+              },
+              "prompts": [
+                {
+                  "prompt": "The woman from Poznań divided one sweet bun into eight parts.",
+                  "answers": [
+                    "Poznanianka podzieliła jedną drożdżówkę na osiem części.",
+                    "Poznanianka podzieliła drożdżówkę na osiem części.",
+                    "Poznanianka podzieliła jedną drożdżówkę na osiem kawałków.",
+                    "Poznanianka podzieliła na osiem części jedną drożdżówkę.",
+                    "Ta Poznanianka podzieliła jedną drożdżówkę na osiem części.",
+                    "Jedną drożdżówkę Poznanianka podzieliła na osiem części.",
+                    "Poznanianka podzieliła jedną słodką bułkę na osiem części.",
+                    "Kobieta z Poznania podzieliła jedną drożdżówkę na osiem części.",
+                    "Kobieta z Poznania podzieliła jedną drożdżówkę na osiem kawałków.",
+                    "Pani z Poznania podzieliła jedną drożdżówkę na osiem części."
+                  ],
+                  "items": [
+                    "pl.noun.poznaniak",
+                    "pl.noun.drozdzowka"
+                  ]
+                },
+                {
+                  "prompt": "The retired foreman took a beef roulade and red cabbage out of his backpack. (The foreman worked in a mine.)",
+                  "answers": [
+                    "Emerytowany sztygar wyjął z plecaka roladę i modrą kapustę.",
+                    "Emerytowany sztygar wyjął z plecaka roladę i czerwoną kapustę.",
+                    "Emerytowany sztygar wyjął roladę i modrą kapustę z plecaka.",
+                    "Emerytowany sztygar wyjął roladę i czerwoną kapustę z plecaka.",
+                    "Emerytowany sztygar wyjął ze swojego plecaka roladę i modrą kapustę.",
+                    "Emerytowany sztygar wyjął z plecaka roladę wołową i modrą kapustę.",
+                    "Emerytowany sztygar wyciągnął z plecaka roladę i modrą kapustę.",
+                    "Emerytowany sztygar wyciągnął z plecaka roladę i czerwoną kapustę.",
+                    "Sztygar na emeryturze wyjął z plecaka roladę i modrą kapustę.",
+                    "Ten emerytowany sztygar wyjął z plecaka roladę i modrą kapustę."
+                  ],
+                  "items": [
+                    "pl.noun.sztygar",
+                    "pl.noun.rolada",
+                    "pl.chunk.modra-kapusta"
+                  ]
+                },
+                {
+                  "prompt": "The shepherd’s hut stands below the ridge, just above a precipice.",
+                  "answers": [
+                    "Bacówka stoi pod granią, tuż nad przepaścią.",
+                    "Bacówka stoi poniżej grani, tuż nad przepaścią.",
+                    "Ta bacówka stoi pod granią, tuż nad przepaścią.",
+                    "Bacówka stoi pod granią, zaraz nad przepaścią.",
+                    "Bacówka jest pod granią, tuż nad przepaścią.",
+                    "Bacówka znajduje się pod granią, tuż nad przepaścią.",
+                    "Bacówka znajduje się poniżej grani, tuż nad przepaścią.",
+                    "Pod granią stoi bacówka, tuż nad przepaścią.",
+                    "Pod granią, tuż nad przepaścią, stoi bacówka."
+                  ],
+                  "items": [
+                    "pl.noun.bacowka",
+                    "pl.noun.gran",
+                    "pl.noun.przepasc"
+                  ]
+                },
+                {
+                  "prompt": "Her family was expelled from Lwów, and all their belongings fit on one cart.",
+                  "answers": [
+                    "Jej rodzinę wysiedlono ze Lwowa, a cały dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzinę wysiedlono ze Lwowa, a cały ich dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzinę wysiedlono ze Lwowa, a cały jej dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzinę wysiedlono ze Lwowa i cały dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzinę wysiedlono ze Lwowa i cały ich dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzina została wysiedlona ze Lwowa, a cały dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzina została wysiedlona ze Lwowa, a cały ich dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzina została wysiedlona ze Lwowa, a cały jej dobytek zmieścił się na jednym wozie.",
+                    "Jej rodzina została wysiedlona ze Lwowa i cały dobytek zmieścił się na jednym wozie.",
+                    "Wysiedlono jej rodzinę ze Lwowa, a cały dobytek zmieścił się na jednym wozie."
+                  ],
+                  "items": [
+                    "pl.verb.wysiedlac",
+                    "pl.noun.dobytek"
+                  ]
+                },
+                {
+                  "prompt": "Few people speak this language, but it is not dying out, because children are learning it.",
+                  "answers": [
+                    "Niewielu ludzi mówi w tym języku, ale on nie wymiera, bo uczą się go dzieci.",
+                    "Niewielu ludzi mówi w tym języku, ale nie wymiera on, bo uczą się go dzieci.",
+                    "Niewielu ludzi mówi w tym języku, ale nie wymiera, bo uczą się go dzieci.",
+                    "Niewielu ludzi mówi w tym języku, ale on nie wymiera, bo dzieci się go uczą.",
+                    "Niewielu ludzi mówi w tym języku, ale on nie wymiera, bo dzieci uczą się go.",
+                    "Niewielu ludzi mówi w tym języku, ale on nie wymiera, ponieważ uczą się go dzieci.",
+                    "Niewielu ludzi mówi tym językiem, ale on nie wymiera, bo uczą się go dzieci.",
+                    "Niewielu ludzi mówi tym językiem, ale on nie wymiera, bo dzieci się go uczą.",
+                    "Mało ludzi mówi w tym języku, ale on nie wymiera, bo uczą się go dzieci.",
+                    "Mało ludzi mówi w tym języku, ale on nie wymiera, bo dzieci się go uczą.",
+                    "Mało kto mówi w tym języku, ale on nie wymiera, bo uczą się go dzieci."
+                  ],
+                  "items": [
+                    "pl.verb.wymierac"
+                  ]
+                },
+                {
+                  "prompt": "For a hundred years scholars argued about whether this was a dialect or a separate language.",
+                  "answers": [
+                    "Przez sto lat uczeni spierali się, czy to dialekt, czy odrębny język.",
+                    "Przez sto lat uczeni spierali się, czy to jest dialekt, czy odrębny język.",
+                    "Przez sto lat uczeni spierali się, czy to dialekt, czy osobny język.",
+                    "Przez sto lat uczeni spierali się, czy to jest dialekt, czy osobny język.",
+                    "Przez sto lat uczeni spierali się o to, czy to dialekt, czy odrębny język.",
+                    "Przez sto lat uczeni spierali się o to, czy to jest dialekt, czy odrębny język.",
+                    "Przez sto lat uczeni spierali się o to, czy jest to dialekt, czy odrębny język.",
+                    "Uczeni spierali się przez sto lat, czy to dialekt, czy odrębny język.",
+                    "Uczeni spierali się przez sto lat o to, czy to dialekt, czy odrębny język.",
+                    "Uczeni przez sto lat spierali się, czy to dialekt, czy odrębny język.",
+                    "Uczeni przez sto lat spierali się o to, czy to dialekt, czy odrębny język.",
+                    "Przez sto lat naukowcy spierali się, czy to dialekt, czy odrębny język.",
+                    "Przez sto lat uczeni kłócili się, czy to dialekt, czy odrębny język.",
+                    "Przez sto lat uczeni kłócili się o to, czy to dialekt, czy odrębny język."
+                  ],
+                  "items": [
+                    "pl.word.odrebny",
+                    "pl.rule.regional-word-dialect-language",
+                    "pl.rule.regional-language-in-law"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Przetłumacz na angielski.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "„Weźże wekę i grysik!”, powiedziała rodowita Krakuska, a przyjezdny nic nie zrozumiał.",
+                  "answers": [
+                    "“Do take the white loaf and the semolina!” said the native of Kraków, and the visitor did not understand a thing.",
+                    "“Do take the white loaf and the semolina!” said the native of Kraków, and the visitor understood nothing.",
+                    "“Do take a white loaf and semolina!” said the native of Kraków, and the visitor did not understand anything.",
+                    "“Do take a white loaf and some semolina!” said the native of Kraków, and the visitor didn’t understand a thing.",
+                    "“Do take the loaf and the semolina!” said the native Cracovian, and the visitor did not understand anything.",
+                    "“Do take the white loaf and the semolina!” said the native Cracovian, and the newcomer did not understand a thing.",
+                    "“Do take the white loaf and the semolina!” said the native Cracovian, and the newcomer understood nothing.",
+                    "“Do take the white loaf and the semolina!” said the woman born in Kraków, but the visitor did not understand a thing.",
+                    "“Come on, take the white loaf and the semolina!” said the native of Kraków, and the visitor did not understand a thing."
+                  ],
+                  "items": [
+                    "pl.chunk.wezze",
+                    "pl.noun.weka",
+                    "pl.noun.grysik",
+                    "pl.noun.krakus",
+                    "pl.word.rodowity",
+                    "pl.noun.przyjezdny"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Po szychcie hajer wracał baną do familoka i jadł żymłę z krupniokiem.",
+                  "answers": [
+                    "After his shift the miner would take the streetcar back to the tenement and eat a roll with blood sausage.",
+                    "After his shift the miner would ride the streetcar back to his tenement and eat a roll with blood sausage.",
+                    "After his shift the miner took the streetcar back to the tenement and ate a roll with blood sausage.",
+                    "After the shift the miner took the streetcar back to the tenement and ate a roll with blood sausage.",
+                    "After the shift the miner returned to the tenement by streetcar and ate a roll with blood sausage.",
+                    "After his shift the miner went back to the tenement by streetcar and ate a roll with blood sausage.",
+                    "After his shift the miner went back to the tenement by train and ate a roll with blood sausage.",
+                    "After the shift the miner returned to the tenement by train and ate a roll with blood sausage.",
+                    "After his shift the miner took the tram back to the tenement and ate a roll with blood sausage.",
+                    "After his shift the miner used to go back to the tenement by streetcar and eat a roll with blood sausage."
+                  ],
+                  "items": [
+                    "pl.noun.szychta",
+                    "pl.noun.hajer",
+                    "pl.noun.bana-streetcar",
+                    "pl.noun.familok",
+                    "pl.noun.zymla",
+                    "pl.noun.krupniok"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Ceper w klapkach zszedł z perci, a z turni patrzyła na niego zdziwiona kozica.",
+                  "answers": [
+                    "The tourist in flip-flops left the mountain path, and a surprised chamois was watching him from a crag.",
+                    "The tourist in flip-flops left the mountain path, and a surprised chamois watched him from a crag.",
+                    "The tourist in flip-flops left the path, and a surprised chamois looked at him from the crag.",
+                    "The tourist in flip-flops stepped off the mountain path, and a surprised chamois looked at him from a crag.",
+                    "The tourist in flip-flops strayed from the mountain path, and a surprised chamois watched him from a crag.",
+                    "The lowlander in flip-flops left the mountain path, and a surprised chamois was looking at him from a crag.",
+                    "The lowlander in flip-flops left the mountain path, and a surprised chamois watched him from a crag.",
+                    "The lowlander in flip-flops came down from the mountain path, and a surprised chamois looked at him from a crag.",
+                    "A tourist in flip-flops left the mountain path, and an astonished chamois was watching him from a crag."
+                  ],
+                  "items": [
+                    "pl.noun.ceper",
+                    "pl.noun.perc",
+                    "pl.noun.turnia",
+                    "pl.noun.kozica"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Kresowiacy przywieźli z rodzinnych stron śpiewny akcent i słowa, które ich wnuki hołubią do dziś.",
+                  "answers": [
+                    "The people from the eastern borderlands brought from their native parts a singsong accent and words that their grandchildren cherish to this day.",
+                    "The people from the eastern borderlands brought a singsong accent from their native parts and words that their grandchildren cherish to this day.",
+                    "The people of the borderlands brought from their native parts a melodious accent and words that their grandchildren cherish to this day.",
+                    "The people of the eastern borderlands brought with them from their native parts a melodious accent and words that their grandchildren still cherish.",
+                    "The people from the borderlands brought from their homeland a singsong accent and words that their grandchildren still cherish today.",
+                    "People from the eastern borderlands brought from their native parts a singsong accent and words which their grandchildren cherish to this day.",
+                    "The borderlanders brought from their native parts a singsong accent and words that their grandchildren cherish to this day.",
+                    "The borderlanders brought a melodious accent and words from their native parts that their grandchildren cherish to this day."
+                  ],
+                  "items": [
+                    "pl.noun.kresowiak",
+                    "pl.chunk.rodzinne-strony",
+                    "pl.word.spiewny",
+                    "pl.verb.holubic"
+                  ],
+                  "target": true
+                },
+                {
+                  "prompt": "Rybak zażył tabaki i kichnął tak głośno, że obudził całą zatokę.",
+                  "answers": [
+                    "The fisherman took snuff and sneezed so loudly that he woke the whole bay.",
+                    "The fisherman took snuff and sneezed so loudly that he woke up the whole bay.",
+                    "The fisherman took some snuff and sneezed so loudly that he woke the whole bay.",
+                    "The fisherman took some snuff and sneezed so loudly that he woke up the whole bay.",
+                    "The fisherman took some snuff and sneezed so loudly that he woke the entire bay.",
+                    "The fisherman took a pinch of snuff and sneezed so loudly that he woke the whole bay.",
+                    "The fisherman took a pinch of snuff and sneezed so loudly that he woke up the whole bay.",
+                    "The fisherman took snuff and sneezed so loud that he woke the whole bay.",
+                    "The fisherman took snuff and sneezed so loudly he woke the whole bay."
+                  ],
+                  "items": [
+                    "pl.verb.zazywac",
+                    "pl.noun.tabaka",
+                    "pl.noun.zatoka"
+                  ],
+                  "target": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": {
+                "target": "Dyktando",
+                "english": "Dictation"
+              },
+              "instruction": {
+                "target": "Jedna osoba z wagonu zapisała tę noc w dzienniku. Teraz ktoś czyta go na głos. Posłuchaj każdego zdania i napisz je. Liczby napisz słowami. Możesz słuchać zdania tyle razy, ile chcesz.",
+                "english": "One person from the train car wrote about this night in a diary. Now someone is reading it aloud. Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Nocny pociąg z Krakowa do Gdyni stoi w polu od trzech godzin.",
+                "Stary sztygar gra w karty z Poznanianką o ostatnią drożdżówkę.",
+                "Baca czeka na halny, chociaż do najbliższych gór jest pięćset kilometrów.",
+                "Babcia z Kresów opowiada o kurhanach i nikt już nie śpi.",
+                "Konduktor prosi, żeby nikogo nie naśladować i nikogo nie poprawiać.",
+                "Rybak zobaczył przez okno latarnię morską, ale to było tylko światło innego pociągu."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Rano pociąg ruszył. Napisz trzy krótkie teksty polszczyzną ogólną i używaj form, które do ciebie pasują. Pierwszy: mieszkania Krakuski pilnuje przez święta jej zięć z Warszawy. Zostawiła mu w kuchni kartkę: „Oglądnij flizy przy oknie, bo jedna pękła. Ubierz pantofle, bo podłoga jest zimna. Weźże sobie z lodówki borówki i grysik, a wekę daj sąsiadce. Kota nie wypuszczaj na pole, nawet kiedy bardzo prosi”. Zięć zrozumiał tylko słowo „kot”. Napisz tę kartkę jeszcze raz tak, żeby Warszawiak zrozumiał każde słowo. Drugi: opisz znajomej albo znajomemu tę noc w pociągu, w sześciu albo siedmiu zdaniach. Wybierz dwie osoby z dwóch różnych stron: ze Śląska, z Podhala, z Kresów albo z Kaszub. O każdej napisz, po czym można poznać jej mowę, podaj jedno słowo albo jedno zdanie, które znasz z lekcji, i powiedz to samo polszczyzną ogólną. Cudze słowa postaw w cudzysłowie i nie układaj własnych zdań gwarą. Trzeci: konduktor pyta cię, czym różnią się regionalizm, gwara i język regionalny. Odpowiedz mu w pięciu albo sześciu zdaniach i do każdej z tych trzech nazw podaj przykład. Napisz też, co mówi polskie prawo o kaszubskim, a co stało się z ustawami o śląskim. Podaj fakty i nie rozstrzygaj sporu.",
+                "english": "In the morning the train moved off. Write three short texts in standard Polish, and use the forms that fit you. The first: over the holidays the son-in-law of the woman from Kraków, a man from Warsaw, is looking after her apartment. She left him a note in the kitchen: *Oglądnij flizy przy oknie, bo jedna pękła. Ubierz pantofle, bo podłoga jest zimna. Weźże sobie z lodówki borówki i grysik, a wekę daj sąsiadce. Kota nie wypuszczaj na pole, nawet kiedy bardzo prosi.* The son-in-law understood only the word *kot*. Write the note again so that a man from Warsaw will understand every word. The second: describe this night on the train to a friend, in six or seven sentences. Choose two people from two different parts: from Silesia, from Podhale, from the eastern borderlands, or from Kashubia. Write about each how one can recognize his or her speech, give one word or one sentence that you know from the lessons, and say the same in standard Polish. Put the other person’s words in quotation marks, and do not make up sentences of your own in dialect. The third: the conductor asks you how a *regionalizm*, a *gwara*, and a *język regionalny* differ. Answer him in five or six sentences, and give an example for each of these three names. Write also what Polish law says about Kashubian, and what happened to the laws on Silesian. Give the facts, and do not settle the dispute."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "pl.rule.krakow-and-warsaw-pairs",
+                    "pl.rule.krakow-verbs",
+                    "pl.rule.regional-word-dialect-language",
+                    "pl.rule.silesian-speech-and-its-name",
+                    "pl.rule.silesian-past-tense",
+                    "pl.rule.sounds-of-podhale",
+                    "pl.rule.endings-of-podhale",
+                    "pl.rule.past-without-its-ending",
+                    "pl.rule.speech-of-lwow",
+                    "pl.rule.kashubian-sound-rules",
+                    "pl.rule.regional-language-in-law",
+                    "pl.chunk.na-pole",
+                    "pl.verb.ogladnac",
+                    "pl.noun.flizy",
+                    "pl.noun.regionalizm",
+                    "pl.chunk.jezyk-regionalny"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Odpowiedzi do powtórki",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

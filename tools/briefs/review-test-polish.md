@@ -29,3 +29,4 @@ Rules:
 Before you finish: parse the file (python3 -m json.tool); check every item id by script; reread every Polish sentence for the nine letters, case, gender, and verb form; and reread every answer list. Read src/shared/validate.ts and check by hand that your file would pass.
 
 Final message, under 150 words: what the test holds, and anything doubtful.
+- A line the test quotes from a lesson stands on a page the learner reads or in a recording the learner hears. A line that stands only in a partner's `brief` is not quoted.

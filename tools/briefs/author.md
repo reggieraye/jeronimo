@@ -57,6 +57,9 @@ Your supplement gives the exact wording of the repeated instructions in your lan
 - Where the learner picks out the one word that does not fit, only that word stands out. No other word of the sentence carries a mark of style or feeling.
 - A story that returns in a later lesson keeps its causes and the order of its events.
 - In a fixed exercise that rewrites a sentence, the answers keep or drop a small word of the source, such as *też*, and both are listed.
+- An instruction for a fixed exercise is one that the listed answers obey. The answer that follows the instruction to the letter is listed.
+- An example of a regional or an old form is one that standard Polish does not also allow, by the test the rule itself gives.
+- A passage of the lesson is quoted word for word, and a cut inside the quotation is marked.
 - A question on a passage asserts nothing that the passage leaves in doubt, and a rule's statement about a passage of the lesson is true of that passage.
 - A link, written [name](https://…), works in the body of a rule and in the credit under a reading, and nowhere else.
 - Every dictation that holds a number says "Write the numbers as words." in its instruction.
