@@ -28,6 +28,22 @@
   box-sizing: border-box;
 }
 
+/* A paragraph in a script that is written from right to left, such as Arabic, runs from the right and stands at the
+   right edge of its column. The first letter of each paragraph decides, so nothing changes for the other languages. */
+p,
+li,
+td,
+th,
+h1,
+h2,
+h3,
+label,
+input,
+textarea,
+figcaption {
+  unicode-bidi: plaintext;
+}
+
 html,
 body,
 #root {
