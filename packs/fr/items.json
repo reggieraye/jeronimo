@@ -2711,5 +2711,3236 @@
         ]
       }
     }
+  },
+  {
+    "id": "fr.word.bonjour",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bonjour",
+        "promptIsTarget": true,
+        "answers": [
+          "hello, good morning",
+          "hello",
+          "good morning",
+          "good day",
+          "good afternoon",
+          "hi"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "hello, good morning (said by day, to anyone)",
+        "answers": [
+          "bonjour",
+          "Bonjour"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.bonsoir",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bonsoir",
+        "promptIsTarget": true,
+        "answers": [
+          "good evening",
+          "hello"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "good evening",
+        "answers": [
+          "bonsoir",
+          "Bonsoir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.salut",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "salut",
+        "promptIsTarget": true,
+        "answers": [
+          "hi, and also bye",
+          "hi",
+          "bye",
+          "hello",
+          "hi, bye",
+          "hi and bye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "hi, and also bye (among friends)",
+        "answers": [
+          "salut",
+          "Salut"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ca-va",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ça va ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How are you?",
+          "how are you",
+          "How is it going?",
+          "How's it going?",
+          "Are you OK?",
+          "Are you all right?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How are you? (to a friend, in two words)",
+        "answers": [
+          "ça va ?",
+          "Ça va ?",
+          "comment ça va ?",
+          "Comment ça va ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tres-bien",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 200,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "très bien",
+        "promptIsTarget": true,
+        "answers": [
+          "very well",
+          "very good"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "very well",
+        "answers": [
+          "très bien",
+          "Très bien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.au-revoir",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "au revoir",
+        "promptIsTarget": true,
+        "answers": [
+          "goodbye",
+          "bye"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "goodbye (to anyone)",
+        "answers": [
+          "au revoir",
+          "Au revoir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.a-bientot",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "à bientôt",
+        "promptIsTarget": true,
+        "answers": [
+          "see you soon"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "see you soon",
+        "answers": [
+          "à bientôt",
+          "À bientôt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.a-tout-a-lheure",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "à tout à l’heure",
+        "promptIsTarget": true,
+        "answers": [
+          "see you later",
+          "see you later today",
+          "see you in a while",
+          "see you in a bit",
+          "see you soon"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "see you later (on the same day)",
+        "answers": [
+          "à tout à l’heure",
+          "À tout à l’heure"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bonne-nuit",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bonne nuit",
+        "promptIsTarget": true,
+        "answers": [
+          "good night",
+          "goodnight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "good night (before sleep)",
+        "answers": [
+          "bonne nuit",
+          "Bonne nuit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.jarrive",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 800,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "J’arrive !",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm coming!",
+          "I'm coming",
+          "I am coming",
+          "I'm on my way",
+          "I am on my way",
+          "on my way",
+          "I'll be right there"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I’m coming!, I’m on my way!",
+        "answers": [
+          "j’arrive !",
+          "J’arrive !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.comment-tu-tappelles",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Comment tu t’appelles ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What's your name?",
+          "What is your name?",
+          "what are you called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What’s your name? (to someone of your own age)",
+        "answers": [
+          "comment tu t’appelles ?",
+          "Comment tu t’appelles ?",
+          "comment t’appelles-tu ?",
+          "Comment t’appelles-tu ?",
+          "tu t’appelles comment ?",
+          "Tu t’appelles comment ?",
+          "comment est-ce que tu t’appelles ?",
+          "Comment est-ce que tu t’appelles ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-mappelle",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 400,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Je m’appelle …",
+        "promptIsTarget": true,
+        "answers": [
+          "My name is ...",
+          "my name is",
+          "I am called",
+          "I'm called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "My name is …",
+        "answers": [
+          "je m’appelle …",
+          "Je m’appelle …",
+          "je m’appelle",
+          "Je m’appelle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.enchante",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "enchanté, enchantée",
+        "promptIsTarget": true,
+        "answers": [
+          "pleased to meet you",
+          "nice to meet you",
+          "good to meet you",
+          "glad to meet you",
+          "delighted to meet you",
+          "delighted"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "pleased to meet you (the form that fits you, or both)",
+        "answers": [
+          "enchanté",
+          "Enchanté",
+          "enchantée",
+          "Enchantée",
+          "enchanté, enchantée",
+          "Enchanté, enchantée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tu-es-dou",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 700,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tu es d’où ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Where are you from?",
+          "where do you come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Where are you from? (to someone of your own age)",
+        "answers": [
+          "tu es d’où ?",
+          "Tu es d’où ?",
+          "d’où es-tu ?",
+          "D’où es-tu ?",
+          "tu viens d’où ?",
+          "Tu viens d’où ?",
+          "d’où viens-tu ?",
+          "D’où viens-tu ?",
+          "d’où est-ce que tu viens ?",
+          "D’où est-ce que tu viens ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-suis-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Je suis de …",
+        "promptIsTarget": true,
+        "answers": [
+          "I'm from ...",
+          "I'm from",
+          "I am from",
+          "I come from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I’m from … (a city)",
+        "answers": [
+          "je suis de …",
+          "Je suis de …",
+          "je suis de",
+          "Je suis de",
+          "je viens de",
+          "Je viens de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.et-toi",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Et toi ?",
+        "promptIsTarget": true,
+        "answers": [
+          "And you?",
+          "what about you",
+          "how about you"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "And you? (to a friend)",
+        "answers": [
+          "et toi ?",
+          "Et toi ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.oui",
+    "type": "word",
+    "level": "A1",
+    "rank": 40,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oui",
+        "promptIsTarget": true,
+        "answers": [
+          "yes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "yes",
+        "answers": [
+          "oui",
+          "Oui"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.non",
+    "type": "word",
+    "level": "A1",
+    "rank": 40,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "non",
+        "promptIsTarget": true,
+        "answers": [
+          "no"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "no",
+        "answers": [
+          "non",
+          "Non"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.aussi",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aussi",
+        "promptIsTarget": true,
+        "answers": [
+          "also, too",
+          "also",
+          "too",
+          "as well"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "also, too",
+        "answers": [
+          "aussi",
+          "Aussi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.ville",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la ville",
+        "promptIsTarget": true,
+        "answers": [
+          "city, town",
+          "city",
+          "town"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "city, town",
+        "answers": [
+          "la ville",
+          "la ville, les villes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.train",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le train",
+        "promptIsTarget": true,
+        "answers": [
+          "train"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "train",
+        "answers": [
+          "le train",
+          "le train, les trains"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-ne-comprends-pas",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Je ne comprends pas.",
+        "promptIsTarget": true,
+        "answers": [
+          "I don't understand.",
+          "I do not understand.",
+          "I can't understand",
+          "I don't get it"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I don’t understand.",
+        "answers": [
+          "je ne comprends pas.",
+          "Je ne comprends pas."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.zero",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "zéro",
+        "promptIsTarget": true,
+        "answers": [
+          "zero",
+          "nought"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "zero",
+        "answers": [
+          "zéro",
+          "Zéro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.un",
+    "type": "word",
+    "level": "A1",
+    "rank": 5,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "un, une",
+        "promptIsTarget": true,
+        "answers": [
+          "one, and also a or an",
+          "one",
+          "a",
+          "an",
+          "a, an",
+          "one, a, an"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "one",
+        "answers": [
+          "un, une",
+          "Un, une",
+          "un",
+          "Un",
+          "une",
+          "Une"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.deux",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "deux",
+        "promptIsTarget": true,
+        "answers": [
+          "two"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "two",
+        "answers": [
+          "deux",
+          "Deux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.trois",
+    "type": "word",
+    "level": "A1",
+    "rank": 120,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trois",
+        "promptIsTarget": true,
+        "answers": [
+          "three"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "three",
+        "answers": [
+          "trois",
+          "Trois"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.quatre",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quatre",
+        "promptIsTarget": true,
+        "answers": [
+          "four"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "four",
+        "answers": [
+          "quatre",
+          "Quatre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.cinq",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cinq",
+        "promptIsTarget": true,
+        "answers": [
+          "five"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "five",
+        "answers": [
+          "cinq",
+          "Cinq"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.six",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "six",
+        "promptIsTarget": true,
+        "answers": [
+          "six"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "six (the number)",
+        "answers": [
+          "six",
+          "Six"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.sept",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sept",
+        "promptIsTarget": true,
+        "answers": [
+          "seven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "seven",
+        "answers": [
+          "sept",
+          "Sept"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.huit",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "huit",
+        "promptIsTarget": true,
+        "answers": [
+          "eight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "eight",
+        "answers": [
+          "huit",
+          "Huit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.neuf",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "neuf",
+        "promptIsTarget": true,
+        "answers": [
+          "nine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "nine (the number)",
+        "answers": [
+          "neuf",
+          "Neuf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.dix",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dix",
+        "promptIsTarget": true,
+        "answers": [
+          "ten"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "ten",
+        "answers": [
+          "dix",
+          "Dix"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.onze",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "onze",
+        "promptIsTarget": true,
+        "answers": [
+          "eleven"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "eleven",
+        "answers": [
+          "onze",
+          "Onze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.douze",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "douze",
+        "promptIsTarget": true,
+        "answers": [
+          "twelve"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "twelve",
+        "answers": [
+          "douze",
+          "Douze"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.u-and-ou",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which French word has the same vowel, tu or tout.",
+        "prompt": "douze",
+        "promptIsTarget": true,
+        "answers": [
+          "tout"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowel, which is u or ou. Type the whole word, or only the missing letters.",
+        "prompt": "sal_t (hi)",
+        "answers": [
+          "salut",
+          "Salut",
+          "u",
+          "U",
+          "U"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.e",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which French word has the same vowel, zéro or très.",
+        "prompt": "sept",
+        "promptIsTarget": true,
+        "answers": [
+          "très"
+        ]
+      },
+      "production": {
+        "instruction": "Two words are given. Type the one that has the sound é, as in zéro.",
+        "prompt": "le, les",
+        "answers": [
+          "les",
+          "Les"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.eu",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which French word has the same vowel, deux or doux.",
+        "prompt": "bleu",
+        "promptIsTarget": true,
+        "answers": [
+          "deux"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowel. Type the whole word, or only the missing letters.",
+        "prompt": "n_f (nine)",
+        "answers": [
+          "neuf",
+          "Neuf",
+          "eu",
+          "EU",
+          "Eu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.oi-and-ui",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Say which is heard at the end of this word, wa or we.",
+        "prompt": "toi",
+        "promptIsTarget": true,
+        "answers": [
+          "wa"
+        ]
+      },
+      "production": {
+        "instruction": "Fill in the missing vowel. Type the whole word, or only the missing letters.",
+        "prompt": "h_t (eight)",
+        "answers": [
+          "huit",
+          "Huit",
+          "ui",
+          "UI",
+          "Ui"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.even-weight",
+    "type": "sound",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "production": {
+        "instruction": "Say how many syllables the word has when it is said aloud. Type the number.",
+        "prompt": "Toulouse",
+        "answers": [
+          "2",
+          "two",
+          "Two"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.script.marks",
+    "type": "script",
+    "level": "A1",
+    "rank": 1,
+    "section": "vowels-and-accents-fr",
+    "cards": {
+      "production": {
+        "instruction": "The phrase is written here without its marks. Type it as it should be written.",
+        "prompt": "a bientot (see you soon)",
+        "answers": [
+          "à bientôt",
+          "À bientôt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pain",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le pain",
+        "promptIsTarget": true,
+        "answers": [
+          "bread",
+          "a loaf of bread",
+          "loaf of bread",
+          "loaf",
+          "a loaf"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "bread",
+        "answers": [
+          "le pain",
+          "un pain",
+          "du pain"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.baguette",
+    "type": "word",
+    "level": "A1",
+    "rank": 6500,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la baguette",
+        "promptIsTarget": true,
+        "answers": [
+          "baguette",
+          "French bread",
+          "a loaf of French bread",
+          "stick of French bread"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "baguette",
+        "answers": [
+          "la baguette",
+          "une baguette"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.croissant",
+    "type": "word",
+    "level": "A1",
+    "rank": 7500,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le croissant",
+        "promptIsTarget": true,
+        "answers": [
+          "croissant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "croissant",
+        "answers": [
+          "le croissant",
+          "un croissant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pain-au-chocolat",
+    "type": "word",
+    "level": "A1",
+    "rank": 8500,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le pain au chocolat",
+        "promptIsTarget": true,
+        "answers": [
+          "chocolate pastry",
+          "chocolate croissant",
+          "pain au chocolat",
+          "chocolatine",
+          "pastry with chocolate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "chocolate pastry",
+        "answers": [
+          "le pain au chocolat",
+          "un pain au chocolat",
+          "la chocolatine",
+          "une chocolatine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cafe",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le café",
+        "promptIsTarget": true,
+        "answers": [
+          "coffee",
+          "café",
+          "cafe",
+          "coffee, café",
+          "coffee shop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "coffee",
+        "answers": [
+          "le café",
+          "un café",
+          "du café"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.the",
+    "type": "word",
+    "level": "A1",
+    "rank": 2200,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le thé",
+        "promptIsTarget": true,
+        "answers": [
+          "tea"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "tea",
+        "answers": [
+          "le thé",
+          "un thé",
+          "du thé"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.eau",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’eau (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "water",
+          "some water"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "water",
+        "answers": [
+          "l’eau (f.)",
+          "l’eau",
+          "de l’eau"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.lait",
+    "type": "word",
+    "level": "A1",
+    "rank": 2000,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le lait",
+        "promptIsTarget": true,
+        "answers": [
+          "milk"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "milk",
+        "answers": [
+          "le lait",
+          "du lait"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.sucre",
+    "type": "word",
+    "level": "A1",
+    "rank": 2800,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le sucre",
+        "promptIsTarget": true,
+        "answers": [
+          "sugar"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "sugar",
+        "answers": [
+          "le sucre",
+          "du sucre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fromage",
+    "type": "word",
+    "level": "A1",
+    "rank": 3000,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le fromage",
+        "promptIsTarget": true,
+        "answers": [
+          "cheese"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "cheese",
+        "answers": [
+          "le fromage",
+          "du fromage",
+          "un fromage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.jambon",
+    "type": "word",
+    "level": "A1",
+    "rank": 4800,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le jambon",
+        "promptIsTarget": true,
+        "answers": [
+          "ham"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "ham",
+        "answers": [
+          "le jambon",
+          "du jambon",
+          "un jambon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.bon",
+    "type": "word",
+    "level": "A1",
+    "rank": 80,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bon, bonne",
+        "promptIsTarget": true,
+        "answers": [
+          "good"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "good (Give the form that goes with pain, and then the form that goes with baguette.)",
+        "answers": [
+          "bon, bonne",
+          "Bon, bonne",
+          "bon et bonne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.sil-vous-plait",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "s’il vous plaît",
+        "promptIsTarget": true,
+        "answers": [
+          "please",
+          "if you please"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "please (to a shopkeeper)",
+        "answers": [
+          "s’il vous plaît",
+          "S’il vous plaît"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.merci",
+    "type": "word",
+    "level": "A1",
+    "rank": 260,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "merci",
+        "promptIsTarget": true,
+        "answers": [
+          "thank you",
+          "thanks"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "thank you",
+        "answers": [
+          "merci",
+          "Merci",
+          "merci beaucoup",
+          "Merci beaucoup"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.de-rien",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1500,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "de rien",
+        "promptIsTarget": true,
+        "answers": [
+          "you’re welcome",
+          "you are welcome",
+          "don’t mention it",
+          "not at all",
+          "no problem",
+          "it’s nothing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "you’re welcome",
+        "answers": [
+          "de rien",
+          "De rien",
+          "je vous en prie",
+          "Je vous en prie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.pardon",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pardon",
+        "promptIsTarget": true,
+        "answers": [
+          "excuse me",
+          "sorry",
+          "pardon",
+          "pardon me",
+          "I am sorry",
+          "I’m sorry",
+          "excuse me; sorry"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "excuse me",
+        "answers": [
+          "pardon",
+          "Pardon",
+          "excusez-moi",
+          "Excusez-moi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-voudrais",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 350,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Je voudrais …",
+        "promptIsTarget": true,
+        "answers": [
+          "I would like …",
+          "I would like",
+          "I’d like …",
+          "I’d like"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I would like …",
+        "answers": [
+          "Je voudrais …",
+          "Je voudrais",
+          "je voudrais …",
+          "je voudrais",
+          "J’aimerais …",
+          "J’aimerais",
+          "j’aimerais"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.cest-combien",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1300,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "C’est combien ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much is it?",
+          "How much is that?",
+          "How much is this?",
+          "How much does it cost?",
+          "How much?",
+          "How much does that cost?",
+          "What does it cost?",
+          "How much do I owe you?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How much is it?",
+        "answers": [
+          "C’est combien ?",
+          "c’est combien ?",
+          "Combien c’est ?",
+          "Ça fait combien ?",
+          "ça fait combien ?",
+          "Ça coûte combien ?",
+          "Combien ça coûte ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.euro",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "un euro, deux euros",
+        "promptIsTarget": true,
+        "answers": [
+          "one euro, two euros",
+          "a euro, two euros",
+          "euro",
+          "euros",
+          "one euro",
+          "a euro, some euros"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "one euro, two euros",
+        "answers": [
+          "un euro, deux euros",
+          "Un euro, deux euros",
+          "un euro et deux euros"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.avec",
+    "type": "word",
+    "level": "A1",
+    "rank": 25,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "avec",
+        "promptIsTarget": true,
+        "answers": [
+          "with"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "with",
+        "answers": [
+          "avec",
+          "Avec"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.sans",
+    "type": "word",
+    "level": "A1",
+    "rank": 70,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sans",
+        "promptIsTarget": true,
+        "answers": [
+          "without"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "without",
+        "answers": [
+          "sans",
+          "Sans"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.et",
+    "type": "word",
+    "level": "A1",
+    "rank": 4,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "et",
+        "promptIsTarget": true,
+        "answers": [
+          "and"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "and",
+        "answers": [
+          "et",
+          "Et"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.treize",
+    "type": "word",
+    "level": "A1",
+    "rank": 3200,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "treize",
+        "promptIsTarget": true,
+        "answers": [
+          "thirteen",
+          "13"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "thirteen",
+        "answers": [
+          "treize",
+          "Treize"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.dix-sept",
+    "type": "word",
+    "level": "A1",
+    "rank": 3400,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dix-sept",
+        "promptIsTarget": true,
+        "answers": [
+          "seventeen",
+          "17"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "seventeen",
+        "answers": [
+          "dix-sept",
+          "Dix-sept"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.vingt",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vingt",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty",
+          "20"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "twenty",
+        "answers": [
+          "vingt",
+          "Vingt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.vingt-et-un",
+    "type": "word",
+    "level": "A1",
+    "rank": 3500,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vingt et un",
+        "promptIsTarget": true,
+        "answers": [
+          "twenty-one",
+          "twenty one",
+          "21"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "twenty-one",
+        "answers": [
+          "vingt et un",
+          "Vingt et un",
+          "vingt-et-un",
+          "Vingt-et-un"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.trente",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trente",
+        "promptIsTarget": true,
+        "answers": [
+          "thirty",
+          "30"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "thirty",
+        "answers": [
+          "trente",
+          "Trente"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.quarante",
+    "type": "word",
+    "level": "A1",
+    "rank": 1700,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quarante",
+        "promptIsTarget": true,
+        "answers": [
+          "forty",
+          "40"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "forty",
+        "answers": [
+          "quarante",
+          "Quarante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.cinquante",
+    "type": "word",
+    "level": "A1",
+    "rank": 1600,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cinquante",
+        "promptIsTarget": true,
+        "answers": [
+          "fifty",
+          "50"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "fifty",
+        "answers": [
+          "cinquante",
+          "Cinquante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.soixante",
+    "type": "word",
+    "level": "A1",
+    "rank": 2300,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "soixante",
+        "promptIsTarget": true,
+        "answers": [
+          "sixty",
+          "60"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "sixty",
+        "answers": [
+          "soixante",
+          "Soixante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.an",
+    "type": "sound",
+    "level": "A1",
+    "rank": 200,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "un croiss_t (a croissant; the gap stands for two letters)",
+        "answers": [
+          "un croissant",
+          "Un croissant",
+          "croissant",
+          "Croissant",
+          "an"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.en",
+    "type": "sound",
+    "level": "A1",
+    "rank": 210,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "tr_te (thirty; the gap stands for two letters)",
+        "answers": [
+          "trente",
+          "Trente",
+          "en"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.on",
+    "type": "sound",
+    "level": "A1",
+    "rank": 220,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "jamb_ (ham; the gap stands for two letters)",
+        "answers": [
+          "jambon",
+          "Jambon",
+          "on"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.ain",
+    "type": "sound",
+    "level": "A1",
+    "rank": 230,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "p_ (bread; the gap stands for three letters)",
+        "answers": [
+          "pain",
+          "Pain",
+          "ain"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.nn",
+    "type": "sound",
+    "level": "A1",
+    "rank": 240,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "une bo_e baguette (a good baguette; the gap stands for two letters)",
+        "answers": [
+          "une bonne baguette",
+          "Une bonne baguette",
+          "bonne",
+          "nn"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.ch",
+    "type": "sound",
+    "level": "A1",
+    "rank": 250,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "un pain au _ocolat (a chocolate pastry; the gap stands for two letters)",
+        "answers": [
+          "un pain au chocolat",
+          "Un pain au chocolat",
+          "pain au chocolat",
+          "chocolat",
+          "ch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.g",
+    "type": "sound",
+    "level": "A1",
+    "rank": 260,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "le froma_e (cheese, with the sound of s in measure)",
+        "answers": [
+          "le fromage",
+          "Le fromage",
+          "fromage",
+          "Fromage",
+          "g"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.gu",
+    "type": "sound",
+    "level": "A1",
+    "rank": 270,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "la ba_ette (baguette; the gap stands for two letters)",
+        "answers": [
+          "la baguette",
+          "La baguette",
+          "baguette",
+          "Baguette",
+          "gu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.c",
+    "type": "sound",
+    "level": "A1",
+    "rank": 280,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "mer_i (thank you)",
+        "answers": [
+          "merci",
+          "Merci",
+          "c"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.qu",
+    "type": "sound",
+    "level": "A1",
+    "rank": 290,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_atorze (fourteen; the gap stands for two letters)",
+        "answers": [
+          "quatorze",
+          "Quatorze",
+          "qu",
+          "Qu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.ss",
+    "type": "sound",
+    "level": "A1",
+    "rank": 300,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "un croi_ant (a croissant; the gap stands for two letters)",
+        "answers": [
+          "un croissant",
+          "Un croissant",
+          "croissant",
+          "Croissant",
+          "ss"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.th",
+    "type": "sound",
+    "level": "A1",
+    "rank": 310,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "_é (tea; the gap stands for two letters)",
+        "answers": [
+          "thé",
+          "Thé",
+          "th",
+          "Th"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.script.i-circumflex",
+    "type": "script",
+    "level": "A1",
+    "rank": 320,
+    "section": "nasal-vowels-and-consonants-fr",
+    "cards": {
+      "production": {
+        "instruction": "Fill in the missing letters. Type the whole word, or only the missing letters.",
+        "prompt": "s’il vous pla_t (please)",
+        "answers": [
+          "s’il vous plaît",
+          "S’il vous plaît",
+          "plaît",
+          "î"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.famille",
+    "type": "word",
+    "level": "A1",
+    "rank": 230,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la famille",
+        "promptIsTarget": true,
+        "answers": [
+          "family",
+          "the family"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "family",
+        "answers": [
+          "la famille",
+          "une famille"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mon",
+    "type": "word",
+    "level": "A1",
+    "rank": 25,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mon, ma",
+        "promptIsTarget": true,
+        "answers": [
+          "my"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "my (with père, and then with mère)",
+        "answers": [
+          "mon, ma",
+          "mon ma",
+          "mon et ma"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.mere",
+    "type": "word",
+    "level": "A1",
+    "rank": 220,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la mère",
+        "promptIsTarget": true,
+        "answers": [
+          "mother",
+          "the mother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "mother",
+        "answers": [
+          "la mère"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pere",
+    "type": "word",
+    "level": "A1",
+    "rank": 210,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le père",
+        "promptIsTarget": true,
+        "answers": [
+          "father",
+          "the father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "father",
+        "answers": [
+          "le père"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.maman",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "maman",
+        "promptIsTarget": true,
+        "answers": [
+          "mom",
+          "mum",
+          "mommy",
+          "mama",
+          "mother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "mom",
+        "answers": [
+          "maman",
+          "Maman",
+          "ma maman",
+          "Ma maman"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.papa",
+    "type": "word",
+    "level": "A1",
+    "rank": 610,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "papa",
+        "promptIsTarget": true,
+        "answers": [
+          "dad",
+          "daddy",
+          "papa",
+          "father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "dad",
+        "answers": [
+          "papa",
+          "Papa",
+          "mon papa",
+          "Mon papa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.frere",
+    "type": "word",
+    "level": "A1",
+    "rank": 340,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le frère",
+        "promptIsTarget": true,
+        "answers": [
+          "brother",
+          "the brother"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "brother",
+        "answers": [
+          "le frère"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.soeur",
+    "type": "word",
+    "level": "A1",
+    "rank": 420,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la sœur",
+        "promptIsTarget": true,
+        "answers": [
+          "sister",
+          "the sister"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "sister",
+        "answers": [
+          "la sœur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fils",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le fils",
+        "promptIsTarget": true,
+        "answers": [
+          "son",
+          "the son"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "son",
+        "answers": [
+          "le fils"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fille",
+    "type": "word",
+    "level": "A1",
+    "rank": 240,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la fille",
+        "promptIsTarget": true,
+        "answers": [
+          "daughter",
+          "the daughter",
+          "girl",
+          "the girl",
+          "daughter, girl"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "daughter, girl",
+        "answers": [
+          "la fille"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.grand-pere",
+    "type": "word",
+    "level": "A1",
+    "rank": 1300,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le grand-père, les grands-pères",
+        "promptIsTarget": true,
+        "answers": [
+          "grandfather",
+          "the grandfather",
+          "grandpa",
+          "granddad"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "grandfather",
+        "answers": [
+          "le grand-père, les grands-pères",
+          "le grand-père"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.grand-mere",
+    "type": "word",
+    "level": "A1",
+    "rank": 1250,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la grand-mère, les grands-mères",
+        "promptIsTarget": true,
+        "answers": [
+          "grandmother",
+          "the grandmother",
+          "grandma",
+          "granny"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "grandmother",
+        "answers": [
+          "la grand-mère, les grands-mères",
+          "la grand-mère",
+          "la grand-mère, les grand-mères"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.lundi",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lundi",
+        "promptIsTarget": true,
+        "answers": [
+          "Monday",
+          "on Monday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Monday",
+        "answers": [
+          "lundi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mardi",
+    "type": "word",
+    "level": "A1",
+    "rank": 1110,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mardi",
+        "promptIsTarget": true,
+        "answers": [
+          "Tuesday",
+          "on Tuesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Tuesday",
+        "answers": [
+          "mardi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mercredi",
+    "type": "word",
+    "level": "A1",
+    "rank": 1120,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mercredi",
+        "promptIsTarget": true,
+        "answers": [
+          "Wednesday",
+          "on Wednesday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Wednesday",
+        "answers": [
+          "mercredi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.jeudi",
+    "type": "word",
+    "level": "A1",
+    "rank": 1130,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jeudi",
+        "promptIsTarget": true,
+        "answers": [
+          "Thursday",
+          "on Thursday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Thursday",
+        "answers": [
+          "jeudi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.vendredi",
+    "type": "word",
+    "level": "A1",
+    "rank": 1140,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vendredi",
+        "promptIsTarget": true,
+        "answers": [
+          "Friday",
+          "on Friday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Friday",
+        "answers": [
+          "vendredi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.samedi",
+    "type": "word",
+    "level": "A1",
+    "rank": 1150,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "samedi",
+        "promptIsTarget": true,
+        "answers": [
+          "Saturday",
+          "on Saturday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Saturday",
+        "answers": [
+          "samedi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.dimanche",
+    "type": "word",
+    "level": "A1",
+    "rank": 1160,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dimanche",
+        "promptIsTarget": true,
+        "answers": [
+          "Sunday",
+          "on Sunday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Sunday",
+        "answers": [
+          "dimanche"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.aujourdhui",
+    "type": "word",
+    "level": "A1",
+    "rank": 280,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aujourd’hui",
+        "promptIsTarget": true,
+        "answers": [
+          "today"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "today",
+        "answers": [
+          "aujourd’hui",
+          "Aujourd’hui"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.demain",
+    "type": "word",
+    "level": "A1",
+    "rank": 520,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "demain",
+        "promptIsTarget": true,
+        "answers": [
+          "tomorrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "tomorrow",
+        "answers": [
+          "demain",
+          "Demain"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.allo",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Allô ?",
+        "promptIsTarget": true,
+        "answers": [
+          "hello?",
+          "hello"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Hello? (on the telephone)",
+        "answers": [
+          "Allô ?",
+          "allô ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.prenom",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le prénom",
+        "promptIsTarget": true,
+        "answers": [
+          "first name",
+          "the first name",
+          "name",
+          "given name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "first name",
+        "answers": [
+          "le prénom"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-sappelle",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 460,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "il s’appelle …, elle s’appelle …",
+        "promptIsTarget": true,
+        "answers": [
+          "his name is …, her name is …",
+          "his name is",
+          "her name is",
+          "he is called",
+          "she is called",
+          "he is called, she is called"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "his name is …, her name is …",
+        "answers": [
+          "il s’appelle …, elle s’appelle …",
+          "Il s’appelle …, elle s’appelle …",
+          "Il s’appelle …, Elle s’appelle …",
+          "il s’appelle, elle s’appelle",
+          "il s’appelle",
+          "elle s’appelle",
+          "Il s’appelle",
+          "Elle s’appelle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.nom",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le nom",
+        "promptIsTarget": true,
+        "answers": [
+          "name",
+          "the name",
+          "last name",
+          "surname",
+          "family name",
+          "the last name",
+          "name, last name"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "name, last name",
+        "answers": [
+          "le nom"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ca-secrit-comment",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 950,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ça s’écrit comment ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How is that spelled?",
+          "How is it spelled?",
+          "How do you spell that?",
+          "How do you spell it?",
+          "How is that written?",
+          "How is it written?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How is that spelled?",
+        "answers": [
+          "Ça s’écrit comment ?",
+          "ça s’écrit comment ?",
+          "Comment ça s’écrit ?",
+          "comment ça s’écrit ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.numero",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le numéro",
+        "promptIsTarget": true,
+        "answers": [
+          "number",
+          "the number",
+          "telephone number",
+          "phone number"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "number",
+        "answers": [
+          "le numéro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.table",
+    "type": "word",
+    "level": "A1",
+    "rank": 480,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la table",
+        "promptIsTarget": true,
+        "answers": [
+          "table",
+          "the table",
+          "a table"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "table",
+        "answers": [
+          "la table",
+          "une table"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.personne",
+    "type": "word",
+    "level": "A1",
+    "rank": 190,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la personne",
+        "promptIsTarget": true,
+        "answers": [
+          "person",
+          "the person",
+          "a person"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "person",
+        "answers": [
+          "la personne",
+          "une personne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.reservation",
+    "type": "word",
+    "level": "A1",
+    "rank": 1600,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la réservation",
+        "promptIsTarget": true,
+        "answers": [
+          "reservation",
+          "the reservation",
+          "a reservation",
+          "booking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "reservation",
+        "answers": [
+          "la réservation",
+          "une réservation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.pour",
+    "type": "word",
+    "level": "A1",
+    "rank": 15,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pour",
+        "promptIsTarget": true,
+        "answers": [
+          "for"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "for",
+        "answers": [
+          "pour",
+          "Pour"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.soixante-dix",
+    "type": "word",
+    "level": "A1",
+    "rank": 2100,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "soixante-dix",
+        "promptIsTarget": true,
+        "answers": [
+          "seventy",
+          "70"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "seventy",
+        "answers": [
+          "soixante-dix",
+          "Soixante-dix"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.quatre-vingts",
+    "type": "word",
+    "level": "A1",
+    "rank": 2110,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quatre-vingts",
+        "promptIsTarget": true,
+        "answers": [
+          "eighty",
+          "80"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "eighty",
+        "answers": [
+          "quatre-vingts",
+          "Quatre-vingts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.quatre-vingt-dix",
+    "type": "word",
+    "level": "A1",
+    "rank": 2120,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quatre-vingt-dix",
+        "promptIsTarget": true,
+        "answers": [
+          "ninety",
+          "90"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "ninety",
+        "answers": [
+          "quatre-vingt-dix",
+          "Quatre-vingt-dix"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.cent",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cent",
+        "promptIsTarget": true,
+        "answers": [
+          "a hundred",
+          "one hundred",
+          "hundred",
+          "100"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a hundred",
+        "answers": [
+          "cent",
+          "Cent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.silent-final",
+    "type": "sound",
+    "level": "A1",
+    "rank": 50,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This word has lost its last letter, which is silent. Type the whole word, or only the letter.",
+        "prompt": "troi_ (three)",
+        "answers": [
+          "trois",
+          "Trois",
+          "s"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.final-e",
+    "type": "sound",
+    "level": "A1",
+    "rank": 52,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "In which of the two words is the final t heard? Write that word.",
+        "prompt": "petit, petite",
+        "answers": [
+          "petite",
+          "Petite"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.liaison",
+    "type": "sound",
+    "level": "A1",
+    "rank": 54,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "This phrase is written as it is said. Write it as it is spelled.",
+        "prompt": "deu‑zeu‑ro (two euros)",
+        "answers": [
+          "deux euros",
+          "Deux euros"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.elision",
+    "type": "sound",
+    "level": "A1",
+    "rank": 56,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "Write the two words together as French writes them.",
+        "prompt": "je + arrive",
+        "answers": [
+          "j’arrive",
+          "J’arrive"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.sound.question-rise",
+    "type": "sound",
+    "level": "A1",
+    "rank": 60,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "Does the voice rise at the end? Answer yes or no.",
+        "prompt": "Pour samedi ?",
+        "answers": [
+          "yes",
+          "Yes",
+          "oui",
+          "Oui"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.script.letter-names",
+    "type": "script",
+    "level": "A1",
+    "rank": 40,
+    "section": "silent-letters-liaison-and-the-alphabet",
+    "cards": {
+      "production": {
+        "instruction": "Write the word that is spelled out.",
+        "prompt": "té, a, bé, elle, e",
+        "answers": [
+          "table",
+          "Table"
+        ]
+      }
+    }
   }
 ]

@@ -45,6 +45,31 @@
   "farewell": "Félicitations et bonne chance pour la suite !",
   "course": [
     {
+      "level": "A1",
+      "units": [
+        {
+          "title": "Sounds and Spelling",
+          "sections": [
+            {
+              "title": "The Vowels and the Accents",
+              "file": "sections/vowels-and-accents-fr.json",
+              "draft": true
+            },
+            {
+              "title": "The Nasal Vowels and the Consonants",
+              "file": "sections/nasal-vowels-and-consonants-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Silent Letters, Liaison, and the Alphabet",
+              "file": "sections/silent-letters-liaison-and-the-alphabet.json",
+              "draft": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "level": "A2",
       "units": [
         {
