@@ -106,6 +106,11 @@ export function Contents({
           <div className="column contents">
             <div className="contents-head">
               <h1 className="t-section-title">{pack.manifest.name}</h1>
+              {sections.length > 0 && <SearchField value={query} onChange={setQuery} />}
+            </div>
+            {/* What there is to say about the course, and the day's reviews, stand between the search and the levels. */}
+            {found === null && (note || due > 0) && (
+            <div className="contents-notes">
               {note && <p className="t-body">{note}</p>}
               {due > 0 && (
                 <div className="contents-due">
@@ -117,13 +122,14 @@ export function Contents({
                       <p className="t-gloss">Reviews bring back words from your sections, and sentences in which you made an error, shortly before you would forget them.</p>
                     )}
                   </div>
-                  <button className="tool" onClick={onReview}>
+                  {/* Reviews come before new material, so while any are due theirs is the one dark button on the page. */}
+                  <button className="action" onClick={onReview}>
                     Review
                   </button>
                 </div>
               )}
-              {sections.length > 0 && <SearchField value={query} onChange={setQuery} />}
             </div>
+            )}
             {found !== null && (
               <SearchResults pack={pack} groups={found} ahead={(id) => placed && id !== current && !behind.includes(id)} onOpen={onOpen} />
             )}
@@ -145,7 +151,9 @@ export function Contents({
                     </span>
                   </button>
                 </h2>
-                {shown && level.units.map((unit) => (
+                {shown && (
+                <div className="contents-units">
+                {level.units.map((unit) => (
                   <div key={unit.number} className="contents-unit">
                     <div className="contents-unit-head">
                       <h3 className="t-unit">
@@ -163,7 +171,7 @@ export function Contents({
                                 {section.title}
                                 {section.draft && <span className="t-gloss"> Draft</span>}
                               </span>
-                              <button className="action" onClick={() => onOpen(id)}>
+                              <button className={due > 0 ? 'tool' : 'action'} onClick={() => onOpen(id)}>
                                 {opened ? 'Continue' : 'Begin'}
                               </button>
                             </li>
@@ -191,6 +199,8 @@ export function Contents({
                     </ol>
                   </div>
                 ))}
+                </div>
+                )}
               </section>
               );
             })}

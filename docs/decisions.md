@@ -4,6 +4,11 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- A lesson no longer says what a conversation cost. The spend meter in Settings is enough. `src/renderer/src/parts/conversation.tsx`.
+- On the Contents page the search field always stands under the language's name, and the day's reviews under it. While reviews are due, Review is the dark button and Continue is outlined, because reviews come before new material. A page has one dark button. `docs/design.md`, "Rules that follow".
+- The Contents page follows the rule of doubling: lessons 8 apart, units 24, and an open level about 48 clear of the next. They were 18, 41, and 81. `docs/design.md`, "Space".
+- With more than three languages, the tiles of the landing page fill their rows from the left. `docs/brief.md`.
+- The two lines of the caption under an enlarged work stand 4 apart, as the lines of one thing.
 - A language's tile always opens the Contents page. The day's reviews are begun from one line there, "23 reviews, about 8 minutes", and never by themselves. Continue opens the lesson at the first page of the part the learner left, in the ordinary lesson screen. This reverses the brief's rule that a tile opens the day's reviews first. `docs/brief.md`, "Contents".
 - The review screen has the left column of a lesson: the learner's place, a rule, the name Review, and a line that counts the reviews. It names no lesson, because the reviews come from every lesson behind the learner. `docs/brief.md`, "Review screen".
 - In Settings, a language offered in one accent shows no accent choice. `src/renderer/src/screens/LanguageEditor.tsx`.

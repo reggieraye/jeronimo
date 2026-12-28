@@ -408,7 +408,6 @@ export function Debrief() {
           </div>
         </div>
       )}
-      <p className="t-gloss">This conversation cost ${latest.cost.toFixed(2)}.</p>
     </>
   );
 }

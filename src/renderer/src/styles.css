@@ -570,9 +570,12 @@ textarea.field:focus {
   justify-content: flex-start;
 }
 
-/* More than one row of tiles fills the window, so the rows keep clear of the logotype. */
+/* More than one row of tiles fills the window, so the rows keep clear of the logotype. The rows fill from the left,
+   in a block three tiles wide, so that a short last row begins under the first tile. */
 .tiles.rows {
   margin-top: var(--space-group);
+  justify-content: flex-start;
+  width: min(100%, calc(900px + 2 * var(--space-item)));
 }
 .tiles {
   display: flex;
@@ -832,7 +835,7 @@ textarea.field:focus {
 /* The contents are wider than other columns, so that the name of a lesson keeps to one line. Where one still runs over, its two lines are balanced. */
 .column.contents {
   max-width: 620px;
-  gap: var(--space-margin);
+  gap: var(--space-group);
   padding-bottom: var(--space-block);
 }
 .contents-head {
@@ -845,14 +848,27 @@ textarea.field:focus {
   display: flex;
   flex-direction: column;
 }
+/* The distances of the contents double at each step. Lessons stand 8 apart, units 24, and an open level about 48 clear
+   of the level after it. The name of a level stands 24 above its first unit: the line it sits on is 64 high, which gives
+   16 of that, above the name and below it. */
 .contents-level {
   display: flex;
   flex-direction: column;
-  gap: var(--space-item);
+  gap: var(--space-label);
 }
-/* An open level stands clear of the level after it. */
 .contents-level.open {
-  padding-bottom: var(--space-margin);
+  padding-bottom: var(--space-item);
+}
+.contents-units {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-text);
+}
+/* A remark about the course, and the day's reviews. */
+.contents-notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-text);
 }
 /* The name of a level is the whole line, with the mark that opens and closes it at the right edge, where the checks stand. */
 .contents-level-head {
@@ -893,21 +909,26 @@ textarea.field:focus {
 .contents-unit {
   display: flex;
   flex-direction: column;
-  gap: var(--space-label);
+  gap: var(--space-line);
 }
 .contents-sections {
   list-style: none;
   margin: 0;
   padding: 0;
 }
-/* Every row is as tall as the Continue button, so the list keeps an even rhythm. The rows have no rules between them:
-   they are the lines of one list, and a rule would touch the button. */
+/* A row is one line of the text and half the distance to its neighbors, above and below. The rows have no rules between
+   them: they are the lines of one list. A button is taller than a line, and is let into the space around its row,
+   so that every row is the same height and the list keeps an even rhythm. */
 .contents-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-beside);
-  min-height: 48px;
+  padding: var(--space-line) 0;
+}
+.contents-row .action,
+.contents-row .tool {
+  margin: calc(var(--space-line) * -1) 0;
 }
 .contents-row .t-body {
   text-wrap: balance;
@@ -939,7 +960,7 @@ textarea.field:focus {
 /* The Review button stands on the line that says how long the reviews take, at the right edge, where Continue stands in the rows below. */
 .contents-due {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: var(--space-beside);
 }
@@ -1837,6 +1858,10 @@ img.in-line {
 .artwork-one .quiet {
   padding: 0;
   white-space: normal;
+}
+/* The two lines of its caption are the lines of one thing. */
+.artwork-one figcaption {
+  gap: var(--space-line);
 }
 
 /* A thing marked hidden is not drawn, whatever its layout. */

@@ -101,6 +101,7 @@ The logotype is a drawing and sits outside the system.
 - **A caption stands below its picture,** as a note of one line. It does not appear on hover.
 - **Attributions all look alike.** Who said it, who wrote it, and where it comes from are all notes: small, plain, and quiet.
 - **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A lesson's place is "Level A1, Unit 2". The names of units and lessons are titles, in title case.
+- **A page has one dark button,** for what the learner should do next. On the contents that is Review while reviews are due, and Continue is then outlined. With no reviews due, Continue is the dark one.
 - **In the contents, the next lesson is marked by the Continue button on its row,** not by weight or color. Lessons behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Lessons ahead are faint.
 - **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
 - **The outline says where you are.** The lesson's name stands over its parts at the size of the text, strong, in a shade a little paler than the quiet color. The part being read has the full color of the text, parts already met are quiet, and parts ahead are faint. No part is strong, so that none outweighs the others. Every part is a link. The body carries no second copy of the part's name. The review screen has the same column: the learner's place, a rule, the name Review, and one line that counts the reviews.
@@ -152,7 +153,8 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 - Blocks on a page are 64 pixels apart; lines inside a block are 20 apart.
 - **The rule of the grid.** Every distance is a multiple of 4 pixels, and is one of the ten above. No part of the app keeps a measure of its own.
 - **The rule of doubling.** Each step up in relation at least doubles the distance. The lines of one thing stand closest, things of one kind stand twice as far apart or more, and groups stand twice as far again. The eye reads the difference at a glance only when it is that large.
-- **Lines of text.** Text at 20 pixels stands on lines of 30, which is one and a half times its size. Text at 15 stands on lines of 20.
+- **Lines of text.** Running text and notes stand on lines one and a half times their size, which is 30 for text at 20. Labels and the left column, which are single lines or short names, stand on lines of about 20.
+- **The contents of a course** follow the rule of doubling. Lessons stand 8 apart, units 24, and an open level about 48 clear of the level after it. The name of a level stands 24 above its first unit, and the name of a unit 8 above its first lesson.
 - The left column keeps to two distances, 20 and 40. Two parts in the outline stand 20 apart, and the lines of one part stay together. The lesson's name stands 20 above its parts, because it belongs to them. 40 separates the logotype, the place, the search box, and the lesson's name.
 - A source stands 48 pixels clear of the text it credits.
 - Every page begins at the same height, whether it is short or long. A long page scrolls; content that belongs together is not broken up to fit.
