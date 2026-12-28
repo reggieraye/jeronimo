@@ -14,6 +14,8 @@ Jeronimo is a desktop language-learning app. Reggie Raye directs, and Claude bui
 
 `docs/archive/` holds the original specification. It is history, and the documents above win.
 
+A session run by someone other than Reggie follows `CONTRIBUTING.md` as well. A contributor writes course material and changes nothing else, and Reggie's decisions are not theirs to record.
+
 ## Working with Reggie
 
 - After any build or change, report in one or two sentences: what he needs to do next, plus any caution. Never a wall of text.

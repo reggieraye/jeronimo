@@ -30,7 +30,7 @@ Last written on December 27, 2026.
 - **German B2** has no written units yet. When they are outlined, their conversations and listening pieces get a little everyday slang.
 - **The outlines of Spanish B2, Units 3 to 8, and of all German B2** are written with this in mind, and `docs/outlines/sequence.md` is checked against it.
 - **C1** is covered in the sequence as it stands: Spanish has units on the Spanish of Mexico, of Colombia and the Caribbean, of Argentina, and of Spain, and German has "Colloquial and Regional Speech". Their outlines must give slang a lesson, and must not leave it to the regional grammar alone.
-- **The supplements** `tools/briefs/language-spanish.md` and `language-german.md` do not yet tell an author this. Add it before the next Spanish or German unit is written.
+- **The supplements** `tools/briefs/language-spanish.md` and `language-german.md` tell an author this, since December 28.
 
 **Built on December 25, and waiting for Reggie's judgment:**
 
@@ -40,6 +40,10 @@ Last written on December 27, 2026.
 - **A profile can be removed** from "Your data" in Settings.
 - Claude saw search and the Artwork page working in the app. Nobody has pressed the removal of a profile in the running app.
 - The mockups for search are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.
+
+**For contributors, written on December 28:** `CONTRIBUTING.md` says what someone other than Reggie may change and how they send it, `AGENTS.md` points any assistant to it, and the `vet-contribution` skill with `tools/vet-pack.py` is how Reggie and Claude check a contributor's branch before it is merged. None of it has been used on a real contribution yet. Reggie's partner is to write the Spanish course with Claude Code on her own account.
+
+**Before the download link is published,** Claude's list of what is still untested or open: the microphone and a conversation in the notarized app, opening the disk image on a Mac that has never run the app, the update from one release to the next, a start with no network, and the end of the free period on February 1, 2027, after which a new learner needs keys of their own. The app loads every pack whole at its start, which took 1.9 seconds with one full course and will grow with each course. The packaged app does not set Electron's fuses. `npm audit` reports two moderate findings in a library that the updater brings.
 
 **Built on December 28:** the line of choices on the Course Art page, the name "Course art" on its link, the left column of a lesson on distances of 20 and 40, the paler shade of the lesson's name, and the gloss box in the language's ink. Claude saw the choices work and measured the column in the app. Also built that day, and seen working in the app by Claude: the Contents page with the search field first, Review as the dark button while reviews are due, and its distances on 8, 24, and 52. The landing page filling its rows from the left. The closer caption under an enlarged work. The line that gave a conversation's cost is removed from lessons, which Claude did not see, because a conversation is paid. Earlier that day: a language's tile always opens Contents, the reviews begin from one line there ("72 reviews, about 10 minutes"), Continue opens the lesson at the first page of the part the learner left with the furthest place kept, the review screen has the learner's place and a count in its left column, and Settings shows no accent choice for a language with one accent. The test app closed once during these checks for no reason found, and stayed open when the same steps were repeated. Reggie has not yet judged any of it there. The mockups are at https://claude.ai/artifact/Knf8KVPJ6YnKVwDPU9vLJR.
 

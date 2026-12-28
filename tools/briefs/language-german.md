@@ -9,6 +9,7 @@
 - **Ids** look like `de.noun.wald`, `de.verb.erinnern`, `de.word.frueher`, `de.chunk.es-war-einmal`, and `de.rule.short-name`, with ä, ö, ü, and ß written ae, oe, ue, and ss.
 - **Headwords.** A noun is one item with its article and plural, as "der Tisch, die Tische". A strong verb is headed with its principal parts once the simple past has been taught, as "gehen, ging, ist gegangen".
 - **Instructions from A2 on,** word for word: "Übersetze ins Deutsche." / "Translate into German."; "Übersetze ins Englische." / "Translate into English."; "Ergänze die Lücke." / "Fill in the gap."; "Schreibe den Satz neu." / "Write the sentence again."; "Antworte auf Englisch." / "Answer in English."; "Höre den Text einmal. Schreibe dann die fünf Sätze, die du hörst." / "Listen to the text once. Then write down the five sentences that are read to you.". German quotation marks are „…“.
+- **Slang.** Every course teaches the slang of the learner's variety: a little in B2, and at least one unit at C1. It is brief, and for understanding first. From B2, put a few of the commonest colloquial words of Germany into a lesson's conversation and listening piece, a few at a time, each with a gloss.
 - **Words of conversation from B1:** such as *na ja*, *eben*, *ach so*, *echt?*, and *genau*.
 
 ## Answers
