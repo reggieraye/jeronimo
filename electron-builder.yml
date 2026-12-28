@@ -44,6 +44,15 @@ mac:
   gatekeeperAssess: false
   extendInfo:
     NSMicrophoneUsageDescription: Jeronimo listens while you hold the button to speak.
+# Windows: a first package, unsigned and untried. `npx electron-builder --win --x64 --publish never -c.directories.output=dist-win`
+# makes an installer and a zip. Nobody has run either on a PC, and Windows warns before it opens an unsigned app.
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: zip
+      arch: [x64]
+  artifactName: Jeronimo-windows.${ext}
 # Where the app looks for a newer version of itself. `npm run dist` uploads nothing.
 publish:
   provider: github
