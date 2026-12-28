@@ -34,7 +34,7 @@ This app is provided as a free service. However, to access the speech and listen
 
 ### The Mac app
 
-The app runs on any Mac with macOS 13 or later, with Apple silicon or an Intel processor.
+The app runs on any Mac with macOS 12 or later, with Apple silicon or an Intel processor. That covers MacBooks from 2015 on.
 
 1. Download [Jeronimo-mac.dmg](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-mac.dmg) and open it.
 2. Drag Jeronimo to the Applications folder, and open it from there.

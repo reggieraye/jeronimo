@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- The app is built on Electron 43 in place of 45, so that it runs on macOS 12 and reaches Macs from 2015 on. Reggie means to give his mother a MacBook of about that age. Electron 44 and later need macOS 13. The cost is that Electron 43 is the oldest version still maintained, and stops receiving security fixes when Electron 46 is released. Then the choice is to move on and drop macOS 12, or to stay. `package.json`, `docs/brief.md`, "Release".
 - The authoring tools run on Windows as well as on a Mac, so that Andrea can write the Spanish course on her own computer. Their picture work goes through `tools/picture.mjs`, which uses `sharp`, a new development dependency that `npm install` brings. `tools/merge-unit.sh` became `tools/merge-unit.py`. Packaging the app still needs a Mac. `CONTRIBUTING.md`.
 - Version 0.1.0 is published on GitHub as the first release, on Reggie's word.
 - Arabic, Italian, Russian, Ukrainian, and Mandarin have placement tests, so every language has one. Each was written by one agent and proofread by another, and none has been read by a native speaker. The Arabic test is in Modern Standard Arabic without vowel marks. The Mandarin test is in simplified characters with no pinyin, and accepts traditional characters in answers. Claude chose both, and Reggie may change them. `packs/<language>/placement.json`.
