@@ -35,6 +35,24 @@ The documents write commands as `python3 tools/...`. On Windows the command is `
 
 As of December 28, 2026, nobody has yet written a unit on Windows. If a tool fails there, send Reggie the message it prints.
 
+## Starting with Claude Code
+
+You do not need to be a programmer. Claude does the setup and the writing, and you steer it and read what it makes. Open the project's folder in VS Code, open Claude Code there, and choose the model Fable.
+
+**The first time,** paste this:
+
+> I am a contributor, not Reggie, and I am not a developer. My computer runs [Windows or macOS]. Check that Git, Node 22.12 or later, and Python 3 are installed. If one is missing, tell me exactly what to download and click, one step at a time. Then run npm install and npm test, and start the app with npm run dev. Tell me in plain words what happened. If something fails, do not change the project to work around it. Show me the message so that I can send it to Reggie.
+
+**For each unit,** start a new conversation and paste this, with the language, the level, and the unit changed:
+
+> I am a contributor, not Reggie. Read CLAUDE.md, CONTRIBUTING.md, and docs/status.md. Make a branch named spanish-a1-unit-2. Write Spanish A1, Unit 2, as docs/outlines/sequence.md names it, with the write-unit skill. Do not stop for my approval between steps. Run no more than six agents at a time. When the unit is merged on the branch, proofread, and walked through, run npm test, commit, push the branch, and give me a short report.
+
+A unit takes a few hours. If Claude stops because of a usage limit, wait for the limit to reset and type "Please continue." The first time it pushes, a browser window asks you to sign in to GitHub. To send work back, Reggie must first have added your GitHub account to the project.
+
+When Claude reports, run `npm run dev`, open the language, choose "Choose where to begin", and read the new lessons as a learner would. Play the recordings. Tell Claude in plain words about anything that seems wrong.
+
+Three rules keep you safe. If Claude wants to change the app itself, install something new, or change a setting, say no and ask Reggie. Never paste a password or a key into the chat. Nothing you do on your branch can break anyone else's copy.
+
 ## The order of work
 
 The `write-unit` skill is the process. With Claude Code it runs as written: say "write the next unit of Spanish with the write-unit skill". With another assistant, follow the same steps by hand. Each step that the skill gives to an agent is a separate job with the brief it names: write the outline, write each lesson from `tools/briefs/author.md`, merge with `tools/merge-unit.py`, write the review test, proofread each lesson with the proofreading brief, and walk through the unit as a learner with `tools/audit-brief.md`. Do not skip the proofreading or the walk-through. They found a real fault in every unit of the Polish course.

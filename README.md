@@ -39,9 +39,19 @@ The app runs on any Mac with macOS 12 or later, with Apple silicon or an Intel p
 1. Download [Jeronimo-mac.dmg](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-mac.dmg) and open it.
 2. Drag Jeronimo to the Applications folder, and open it from there.
 
-### From the source
+### From the source, on a Mac or on Windows
 
-This is the way to change the app or to add a language. It needs Git and Node 22.12 or later.
+This is the way to write a course or to change the app. On Windows it is the only way to run Jeronimo for now, since no Windows installer has been released.
+
+You need three free programs. Install any that you lack, with the choices each installer suggests.
+
+| Program | Where to get it | Note |
+| --- | --- | --- |
+| Git | [git-scm.com](https://git-scm.com/downloads) | A Mac offers to install it the first time you use it |
+| Node, 22.12 or later | [nodejs.org](https://nodejs.org), the version marked LTS | |
+| Python 3 | [python.org](https://www.python.org/downloads/) | Only for writing courses. On Windows, tick "Add python.exe to PATH" in the installer |
+
+Then, in a terminal:
 
 ```
 git clone https://github.com/reggieraye/jeronimo.git
@@ -50,9 +60,13 @@ npm install
 npm run dev
 ```
 
-`npm test` runs the automated tests, which need no network and no service keys. The app is built and tested on a Mac. Windows is not yet supported.
+Jeronimo opens in a window of its own. Make a profile, add a language, and leave the service keys empty until the free period ends. To start it again later, run `npm run dev` in the same folder.
 
-A language is a folder of plain files in `packs/`, and `packs/README.md` describes the format. The documents in `docs/` describe what is being built and how the courses are written.
+`npm test` runs the automated tests, which need no network and no service keys.
+
+The app is built and tested on a Mac. As of December 28, 2026, nobody has run it from the source on Windows, so the first person to do so may meet a fault. Please report what the terminal prints.
+
+To write a course, read [CONTRIBUTING.md](CONTRIBUTING.md) next. A language is a folder of plain files in `packs/`, and `packs/README.md` describes the format. The documents in `docs/` describe what is being built and how the courses are written.
 
 ## License
 
