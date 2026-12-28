@@ -2,6 +2,10 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 28, 2026
+
+- Reggie approved all the artwork of the Polish course, numbers 48 to 385 on the review page. `packs/pl/art/art.json`.
+
 ## December 26, 2026
 
 - The lesson's name in the left column is strong again, in the quiet color. `docs/design.md`, "The outline says where you are".

@@ -13,7 +13,7 @@ Last written on December 27, 2026.
 | --- | --- | --- |
 | German | A1, all five units (16 lessons). A2, Unit 1 (5 lessons) | None |
 | Spanish | A1, Unit 1 (3 lessons). A2, Unit 1: the lesson on object pronouns. B2, Units 1 and 2 (10 lessons) | A2, "The Preterite and the Imperfect", and B1, "The Present Subjunctive", both written for a class on December 17 |
-| Polish | The placement test. The four partners' portraits. All art of A1, Unit 1, and A2, Unit 1 | The whole course, A1 through C1: 41 units. A1 through B2 have the draft labels off, and C1 carries them. See "The next step" |
+| Polish | The placement test. The four partners' portraits. All the artwork, approved on December 28 | The whole course, A1 through C1: 41 units. A1 through B2 have the draft labels off, and C1 carries them. See "The next step" |
 | French | Three plates and the tile | Three lessons written for a class on December 17 |
 
 - **Every reading** in German, Spanish, and French has a one-line credit with a link, and its full record in `provenance`.
@@ -22,7 +22,7 @@ Last written on December 27, 2026.
 
 ## The next step
 
-**Polish is written through C1.** The last of its 41 units was finished on December 27. Reggie reads Polish C1 and the art, and gives his list of small faults in the app. Those are fixed next. The check of the older German and Spanish lessons against the author's brief is in phase 9.
+**Polish is written through C1.** The last of its 41 units was finished on December 27. Reggie reads Polish C1, and gives his list of small faults in the app. Those are fixed next. The check of the older German and Spanish lessons against the author's brief is in phase 9.
 
 **Slang in Spanish and German, to do in phase 9.** Reggie decided on December 26 that every course teaches the slang of the learner's variety, a little in B2 and at least one unit at C1 (`docs/course.md`, "Levels, units, and lessons"). Polish fits. Spanish and German do not yet:
 
@@ -81,7 +81,6 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 - **Two changes to the app,** raised on December 24 and not built. The first makes the example words in the tables of the sounds lessons say themselves on a click, in every course. The second makes a language's tile always open the Contents page, with the day's reviews started from one line there, and makes Continue open the lesson at the first page of the part the learner left. The second reverses the brief's rule that a tile opens the day's reviews first. They belong with the small faults that Reggie is collecting.
 - **Apple.** Reggie's developer account is approved. To sign and notarize, he installs a Developer ID Application certificate, stores notarization credentials in the keychain with `xcrun notarytool store-credentials`, and gives Claude only the Team ID and the name of the profile.
 
-- **The art.** The review page holds every unapproved Polish artwork, numbers 48 to 385, for A1, Units 2 to 5, A2, Units 2 to 5, all of B1, all of B2, and all of C1. He has not answered on any of them.
 - **Vulgar words.** The lesson "Vulgar Words, and Their Strength" in B1, Unit 8, is written as its outline planned. It names sixteen words plainly and ranks them. The rude and the very strong ones are for recognition only: no task asks the learner to say or write one, no recording holds one, and their two lists are marked `silent`, a new mark that stops the app from saying a list aloud. A proofreader made five English renderings as strong as the Polish. Reggie has not read it.
 - **The units themselves.** He has clicked through almost all of Polish A1 to B2 and has approved no unit. He has not seen C1.
 - **Three questions from Polish C1, Unit 15.** In the first exercise of `fast-speech` the learner writes out reduced forms such as *czeba* in full, and a hover over the form shows a gloss that names the full form. The unit's test repeats the task with no hover. Hiding the hover in such an exercise would need a change to the app. The site of the state examination board, certyfikatpolski.pl, refuses automated requests, so `the-oral-examination` only points to it, and someone should open it in a browser. The page that closes the course has been seen only through a temporary switch, and nobody has reached it by finishing the last test.
