@@ -6,6 +6,7 @@ The file holds one gloss to a line, as `key<TAB>text`. The text is added to the 
 A text that begins with = replaces the gloss. A key the pack lacks is reported and left out.
 """
 import json, sys
+if hasattr(__import__('sys').stdout, 'reconfigure'): __import__('sys').stdout.reconfigure(encoding='utf-8')  # a Windows console is not UTF-8
 
 lang, source = sys.argv[1], sys.argv[2]
 path = f'packs/{lang}/glosses.json'

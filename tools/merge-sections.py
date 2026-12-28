@@ -1,5 +1,6 @@
 """Merges authors' folders into a pack. Usage: merge.py ROOT LANG FOLDER... ; with --dry only reports."""
 import json, sys, os, shutil, collections
+if hasattr(__import__('sys').stdout, 'reconfigure'): __import__('sys').stdout.reconfigure(encoding='utf-8')  # a Windows console is not UTF-8
 dry = '--dry' in sys.argv; args = [a for a in sys.argv[1:] if a != '--dry']
 ROOT, LANG, folders = args[0], args[1], args[2:]
 P = f'{ROOT}/packs/{LANG}'

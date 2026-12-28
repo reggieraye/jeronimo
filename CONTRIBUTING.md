@@ -25,9 +25,19 @@ Leave everything else alone: the app's code, the tools, the briefs, the skills, 
 | `docs/outlines/sequence.md` | The units of Spanish and German, in order |
 | `docs/design.md`, "Writing rules that go with it" | How the prose reads |
 
+## What your computer needs
+
+A Mac or a Windows PC, with three free programs: Git, Node 22.12 or later, and Python 3. Run `npm install` once in the project's folder. It brings everything else, including the program the tools use for pictures.
+
+The documents write commands as `python3 tools/...`. On Windows the command is `python tools/...`. The tools read and write every file as UTF-8, whatever the computer's own setting.
+
+`npm run dev` opens the app from the source, which is how you read the lessons you write. Packaging the app for download is done on Reggie's Mac, and a contributor does not need it.
+
+As of December 28, 2026, nobody has yet written a unit on Windows. If a tool fails there, send Reggie the message it prints.
+
 ## The order of work
 
-The `write-unit` skill is the process. With Claude Code it runs as written: say "write the next unit of Spanish with the write-unit skill". With another assistant, follow the same steps by hand. Each step that the skill gives to an agent is a separate job with the brief it names: write the outline, write each lesson from `tools/briefs/author.md`, merge with `tools/merge-unit.sh`, write the review test, proofread each lesson with the proofreading brief, and walk through the unit as a learner with `tools/audit-brief.md`. Do not skip the proofreading or the walk-through. They found a real fault in every unit of the Polish course.
+The `write-unit` skill is the process. With Claude Code it runs as written: say "write the next unit of Spanish with the write-unit skill". With another assistant, follow the same steps by hand. Each step that the skill gives to an agent is a separate job with the brief it names: write the outline, write each lesson from `tools/briefs/author.md`, merge with `tools/merge-unit.py`, write the review test, proofread each lesson with the proofreading brief, and walk through the unit as a learner with `tools/audit-brief.md`. Do not skip the proofreading or the walk-through. They found a real fault in every unit of the Polish course.
 
 ## Rules for a contributor
 

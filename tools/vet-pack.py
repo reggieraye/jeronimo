@@ -10,6 +10,7 @@ A line that begins MUST FIX fails the run. A line that begins LOOK is for a pers
 The `vet-contribution` skill says what comes after this: the language, the editorial rules, and the art.
 """
 import json, os, re, subprocess, sys
+if hasattr(__import__('sys').stdout, 'reconfigure'): __import__('sys').stdout.reconfigure(encoding='utf-8')  # a Windows console is not UTF-8
 
 lang = sys.argv[1]
 base = sys.argv[2] if len(sys.argv) > 2 else 'origin/main'
@@ -38,7 +39,7 @@ for status, *paths in changed:
                 must.append(f'{p}: looks like it holds a service key')
 
 # New lessons are drafts until Reggie approves them.
-manifest = json.load(open(f'{pack}/pack.json'))
+manifest = json.load(open(f'{pack}/pack.json', encoding='utf-8'))
 before = at_base(f'{pack}/pack.json') or {'course': []}
 # A lesson that is planned and not yet written has no file.
 files = lambda m: {s['file']: s for level in m['course'] for unit in level['units'] for s in unit['sections'] if s.get('file')}
@@ -49,13 +50,13 @@ for f, s in new_lessons.items():
     if not os.path.exists(f'{pack}/{f}'): must.append(f'{f}: named in pack.json and missing')
 
 # New art is recorded in full, is not yet approved, and is large enough.
-art = json.load(open(f'{pack}/art/art.json'))
+art = json.load(open(f'{pack}/art/art.json', encoding='utf-8'))
 old_ids = {a['id'] for a in (at_base(f'{pack}/art/art.json') or [])}
 new_art = [a for a in art if a['id'] not in old_ids]
 plates = set()
 for f in new_lessons:
     if os.path.exists(f'{pack}/{f}'):
-        for part in json.load(open(f'{pack}/{f}'))['parts']:
+        for part in json.load(open(f'{pack}/{f}', encoding='utf-8'))['parts']:
             for page in part['pages']:
                 plates |= {b['art'] for b in page['blocks'] if b.get('type') == 'art'}
 print(f'{len(new_art)} new artworks, {len([a for a in new_art if a["id"] in plates])} of them plates')
@@ -70,15 +71,15 @@ for a in new_art:
     path = f"{pack}/{a.get('file', '')}"
     if not os.path.isfile(path):
         must.append(f'art {i}: the file {path} is missing'); continue
-    width = re.search(r'pixelWidth: (\d+)', subprocess.run(['sips', '-g', 'pixelWidth', path], capture_output=True, text=True).stdout)
-    if width and i in plates and int(width.group(1)) < 1600: look.append(f'art {i}: a plate {width.group(1)} pixels wide, where 1,600 to 1,920 is asked for')
+    size = subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'picture.mjs'), 'size', path], capture_output=True, text=True).stdout.split()
+    if size and i in plates and int(size[0]) < 1600: look.append(f'art {i}: a plate {size[0]} pixels wide, where 1,600 to 1,920 is asked for')
     died = re.search(r'died in (\d{4})', a.get('publicDomainBasis', ''))
     if died and int(died.group(1)) > 1955: look.append(f'art {i}: the maker died in {died.group(1)}, and the rule is before 1956')
 
 # Readings say where they come from.
 for f in new_lessons:
     if not os.path.exists(f'{pack}/{f}'): continue
-    for part in json.load(open(f'{pack}/{f}'))['parts']:
+    for part in json.load(open(f'{pack}/{f}', encoding='utf-8'))['parts']:
         for page in part['pages']:
             for b in page['blocks']:
                 if b.get('type') == 'reading':

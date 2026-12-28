@@ -4,38 +4,41 @@ Usage: python3 tools/art-review-page.py <folder> [first number]
 It writes index.html and the images into the folder, and files.json, the list to publish as an artifact.
 """
 import json,glob,subprocess,os,html,shutil
+if hasattr(__import__('sys').stdout, 'reconfigure'): __import__('sys').stdout.reconfigure(encoding='utf-8')  # a Windows console is not UTF-8
 import sys
 S=sys.argv[1]  # the folder to build the page in
 START=int(sys.argv[2]) if len(sys.argv)>2 else 1  # the first number, which goes on from the last page
 os.makedirs(S,exist_ok=True)
 NAMES={'de':'German','es':'Spanish','pl':'Polish','fr':'French','zh':'Mandarin'}
-e=html.escape; rows=[]
+e=html.escape; rows=[]; small=[]
 T=lambda v: v.get('english') if isinstance(v,dict) else v
 for l in NAMES:
     if not os.path.exists(f'packs/{l}/art/art.json'): continue
-    m=json.load(open(f'packs/{l}/pack.json')); place={}
+    m=json.load(open(f'packs/{l}/pack.json', encoding='utf-8')); place={}
     for lv in m.get('course',[]):
         for i,u in enumerate(lv['units']):
             for sec in u['sections']:
                 if sec.get('file'): place[sec['file'].split('/')[-1][:-5]]=f"{lv['level']}, Unit {i+1}, {sec['title']}"
     used={}
     for f in glob.glob(f'packs/{l}/sections/*.json'):
-        s=json.load(open(f)); sid=f.split('/')[-1][:-5]
+        s=json.load(open(f, encoding='utf-8')); sid=os.path.basename(f)[:-5]
         for p in s['parts']:
             for pg in p['pages']:
                 for b in pg['blocks']:
                     if b['type']=='art': used[b['art']]=('Plate',place.get(sid,sid),'')
                     if b.get('picture'): used[b['picture']]=('Picture in line',place.get(sid,sid),('Before the reading “' if b['type']=='reading' else 'Over the list “')+str(T(b.get('title') if b['type']=='reading' else b.get('heading'))).split('\n')[0][:60]+'”')
-    v=json.load(open(f'packs/{l}/voices.json')) if os.path.exists(f'packs/{l}/voices.json') else []
+    v=json.load(open(f'packs/{l}/voices.json', encoding='utf-8')) if os.path.exists(f'packs/{l}/voices.json') else []
     for x in v:
         if x.get('figure'): used[x['figure']['art']]=('Portrait of a partner',x['name'],'')
     tile=(m.get('tile') or {}).get('art')
-    for r in json.load(open(f'packs/{l}/art/art.json')):
+    for r in json.load(open(f'packs/{l}/art/art.json', encoding='utf-8')):
         if r['approved']: continue
         kind,where,spot=used.get(r['id'],('Tile of the language','The landing page','') if r['id']==tile else ('Not placed','',''))
         out=f"{l}-{r['id']}.jpg"
-        subprocess.run(['sips','-Z','1000','-s','format','jpeg','-s','formatOptions','80',f"packs/{l}/{r['file']}",'--out',f'{S}/{out}'],capture_output=True)
+        small.append([f"packs/{l}/{r['file']}",f'{S}/{out}'])
         rows.append((NAMES[l],kind,where,spot,r,out))
+# The small copies for the page are made by tools/picture.mjs, which runs on any computer.
+subprocess.run(['node',os.path.join(os.path.dirname(os.path.abspath(__file__)),'picture.mjs'),'fit','1000','80'],input=json.dumps(small),text=True,check=True)
 order={'Picture in line':0,'Plate':1,'Portrait of a partner':2,'Tile of the language':3,'Not placed':4}
 rows.sort(key=lambda x:(list(NAMES.values()).index(x[0]),order[x[1]],x[2]))
 sections={}
@@ -76,6 +79,6 @@ a{{color:var(--ink)}}
 <p class="lede">Every artwork that is in the app and not yet approved, numbered for your reply. Pictures in line are shown as the app draws them, in gray with their paper dropped. Click a picture to see the file itself.</p>
 {body}
 </main></body></html>'''
-open(S+'/index.html','w').write(page)
-json.dump([{"as":"index.html","path":S+"/index.html"}]+[{"as":o,"path":S+'/'+o} for *_,o in rows],open(S+'/files.json','w'))
+open(S+'/index.html','w', encoding='utf-8').write(page)
+json.dump([{"as":"index.html","path":S+"/index.html"}]+[{"as":o,"path":S+'/'+o} for *_,o in rows],open(S+'/files.json','w', encoding='utf-8'))
 for i,(lang,kind,where,spot,r,out) in enumerate(rows,START): print(i,lang,kind,'|',r['id'])

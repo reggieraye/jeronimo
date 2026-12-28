@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- The authoring tools run on Windows as well as on a Mac, so that Andrea can write the Spanish course on her own computer. Their picture work goes through `tools/picture.mjs`, which uses `sharp`, a new development dependency that `npm install` brings. `tools/merge-unit.sh` became `tools/merge-unit.py`. Packaging the app still needs a Mac. `CONTRIBUTING.md`.
+- Version 0.1.0 is published on GitHub as the first release, on Reggie's word.
 - Arabic, Italian, Russian, Ukrainian, and Mandarin have placement tests, so every language has one. Each was written by one agent and proofread by another, and none has been read by a native speaker. The Arabic test is in Modern Standard Arabic without vowel marks. The Mandarin test is in simplified characters with no pinyin, and accepts traditional characters in answers. Claude chose both, and Reggie may change them. `packs/<language>/placement.json`.
 - One Mac app runs on Apple silicon and on Intel Macs, with macOS 13 or later. `electron-builder.yml`.
 - The app holds every language without its lessons and reads a course whole the first time it is wanted, so that it starts in the same time however many courses it carries. `src/main/packs.ts`.

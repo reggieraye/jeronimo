@@ -7,20 +7,21 @@ its place in the level, where it replaces a unit listed ahead of time with no fi
 (picture.json) are copied into <first folder>/../pictures with one pictures.json, ready for tools/place-pictures.py.
 """
 import json, os, shutil, sys
+if hasattr(__import__('sys').stdout, 'reconfigure'): __import__('sys').stdout.reconfigure(encoding='utf-8')  # a Windows console is not UTF-8
 
 lang, level, place, title, folders = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4], sys.argv[5:]
 path = f'packs/{lang}/pack.json'
-pack = json.load(open(path))
+pack = json.load(open(path, encoding='utf-8'))
 lessons, pictures = [], []
 out = os.path.join(os.path.dirname(folders[0].rstrip('/')), 'pictures')
 os.makedirs(out, exist_ok=True)
 for folder in folders:
-    section = json.load(open(f'{folder}/section.json'))
+    section = json.load(open(f'{folder}/section.json', encoding='utf-8'))
     file = f"sections/{section['id']}.json"
     assert os.path.exists(f'packs/{lang}/{file}'), f'{file} is not merged'
     lessons.append({'title': section['title'], 'file': file, 'draft': True})
     if os.path.exists(f'{folder}/picture.json'):
-        picture = json.load(open(f'{folder}/picture.json'))
+        picture = json.load(open(f'{folder}/picture.json', encoding='utf-8'))
         picture['section'] = section['id']
         # An author may have kept the picture in a folder of its own.
         name = os.path.basename(picture['file'])
@@ -28,7 +29,7 @@ for folder in folders:
         shutil.copy(source, f'{out}/{name}')
         picture['file'] = name
         pictures.append(picture)
-json.dump(pictures, open(f'{out}/pictures.json', 'w'), ensure_ascii=False, indent=2)
+json.dump(pictures, open(f'{out}/pictures.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 order = ['A1', 'A2', 'B1', 'B2', 'C1']
 found = next((l for l in pack['course'] if l['level'] == level), None)
 if not found:
@@ -41,5 +42,5 @@ if ahead and not any(s.get('file') for s in ahead['sections']):
     found['units'][place - 1] = {'title': title, 'sections': lessons}
 else:
     found['units'].insert(place - 1, {'title': title, 'sections': lessons})
-open(path, 'w').write(json.dumps(pack, ensure_ascii=False, indent=2) + '\n')
+open(path, 'w', encoding='utf-8').write(json.dumps(pack, ensure_ascii=False, indent=2) + '\n')
 print(f'{level}, unit {place}, "{title}": {len(lessons)} lessons, {len(pictures)} pictures in line, in {out}')

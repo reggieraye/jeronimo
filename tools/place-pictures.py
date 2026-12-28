@@ -14,11 +14,12 @@ source need two source addresses, such as the same address with `#page=2`.
 Usage: python3 tools/place-pictures.py <language code> <folder> [--dry]
 """
 import json, os, shutil, sys
+if hasattr(__import__('sys').stdout, 'reconfigure'): __import__('sys').stdout.reconfigure(encoding='utf-8')  # a Windows console is not UTF-8
 
 lang, folder = sys.argv[1], sys.argv[2]
 dry = '--dry' in sys.argv
 pack = f'packs/{lang}'
-art = json.load(open(f'{pack}/art/art.json'))
+art = json.load(open(f'{pack}/art/art.json', encoding='utf-8'))
 ids = {a['id'] for a in art}
 # A picture whose source is already in the pack is the same picture under another name, and is left out.
 sources = {a.get('source') for a in art}
@@ -26,9 +27,9 @@ sources = {a.get('source') for a in art}
 texts = lambda v: [v.get('target'), v.get('english')] if isinstance(v, dict) else [v]
 left_out = 0
 
-for p in json.load(open(f'{folder}/pictures.json')):
+for p in json.load(open(f'{folder}/pictures.json', encoding='utf-8')):
     path = f"{pack}/sections/{p['section']}.json"
-    section = json.load(open(path))
+    section = json.load(open(path, encoding='utf-8'))
     key = 'title' if p['block'] == 'reading' else 'heading'
     found = [b for part in section['parts'] if part['kind'] != 'test' for page in part['pages'] for b in page['blocks'] if b['type'] == p['block'] and p['match'] in texts(b.get(key))]
     record = p['record']
@@ -51,8 +52,8 @@ for p in json.load(open(f'{folder}/pictures.json')):
     record['file'] = f"art/{record['id']}.jpg"
     shutil.copy(f"{folder}/{p['file']}", f"{pack}/{record['file']}")
     art.append(record); ids.add(record['id'])
-    open(path, 'w').write(json.dumps(section, ensure_ascii=False, indent=2) + '\n')
+    open(path, 'w', encoding='utf-8').write(json.dumps(section, ensure_ascii=False, indent=2) + '\n')
 if not dry:
-    open(f'{pack}/art/art.json', 'w').write(json.dumps(art, ensure_ascii=False, indent=2) + '\n')
+    open(f'{pack}/art/art.json', 'w', encoding='utf-8').write(json.dumps(art, ensure_ascii=False, indent=2) + '\n')
 if left_out:
     sys.exit(f'{left_out} pictures found no place. Correct pictures.json and run again.')
