@@ -305,13 +305,53 @@ Conversation scenarios and listening use contemporary speech (interviews, film d
 
 ### Artwork
 
-No image ships without Reggie's approval. A course shows the best art of its culture. Where the rights in a work cannot be settled, the work may still be used, and its file is kept in the pack's `art/held/` folder, which is not committed to the public repository. A work plainly still in copyright is linked and not copied. For each lesson Claude proposes five candidates from named sources and Reggie picks one. Every image has a record: first caption line (what it is), second caption line (book or collection), maker, year, source address, and the basis for its public-domain status.
+A course shows the best art of its culture. The author of a lesson chooses its artwork by the standards below, and does not wait for anyone. The work is recorded with `"approved": false`, and it is shown in the app with the draft course it belongs to. Reggie approves artwork when he certifies a course, and a work he turns down is replaced then.
+
+Every image has a record: first caption line (what it is, its maker, and its year, in at most 89 characters), second caption line (the collection or the book), maker, year, source address, and the basis for its public-domain status.
+
+**Rights, for every image.**
+
+- The work is in the public domain: its maker died before 1956, and it was made before 1931. The record says so in a sentence.
+- It is human-made. No image is generated.
+- There are no photographs of places, people, or things. A photograph of a painting is how a painting is shown, and it must be a faithful one.
+- Where the rights in a work cannot be settled, the work may still be used, and its file is kept in the pack's `art/held/` folder, which is not committed. A work plainly still in copyright is linked and not copied.
+
+**The plate that opens a lesson.**
+
+- It is a painting in oils, in the academic or romantic manner: people and places painted as they look, with depth and finish, from about 1780 to 1930. It is not modernist, abstract, a poster, or a cartoon.
+- A course keeps one look. A plate that would stand out from its neighbors is the wrong plate, however good it is.
+- It answers the subject of the lesson, even by allusion or metaphor. A lesson on the past tense may open on a ruin.
+- It is by a painter of the country or the region where one can be found. The look of the course comes before the painter's nationality.
+- A horizontal work is preferred, because it fits the window.
+- Nudity in the academic manner is acceptable. Nothing is lecherous, and nothing dwells on gore.
+- The file is a JPEG, 1,600 to 1,920 pixels wide where the source allows. A plate under 1,200 pixels wide is named in the notes on what was not verified.
+- The photograph is clean: no glare, no reflection, no frame, no gallery wall, no slant, and no color cast. The author looks at the file before accepting it, and takes another photograph or another work if it fails.
+- No work appears twice in a course.
+- An exception to the first rule is allowed where the subject of the lesson calls for it, such as an engraving by Dürer for a lesson on him. The author says so in the notes.
+
+**The picture in line,** at the head of a reading or a list of words.
+
+- It is a wood engraving, an etching, a lithograph, a pen drawing, or a folk print, in black and white, by a maker of the country.
+- It shows what the reading or the list is about.
+- It is trimmed to the edges of its ink with `tools/trim-picture.py`.
+- None is better than a poor one. A lesson may have no picture in line.
+
+**The tile of a language and the portraits of its partners** are chosen with Reggie, by the rules in `docs/design.md` and `tools/briefs/partner-portraits.md`. A contributor does not change them.
 
 | Language | Starting sources |
 | --- | --- |
 | Spanish | Gustave Doré's Don Quixote illustrations (1863); the Ibarra Quixote of 1780; Goya's Caprichos (1799) |
 | German | Ludwig Richter's woodcuts; Wilhelm Busch's drawings; Dürer's prints |
 | Russian | Ivan Bilibin's fairy-tale illustrations, which are in the public domain. He died in 1942, and they were published between 1899 and 1910 |
+
+### Draft and certified courses
+
+A course may be written by anyone, with any assistant, as `CONTRIBUTING.md` describes. Reggie's review is not a gate on its use.
+
+- **A draft** is a lesson that Reggie has not certified. It carries `"draft": true` in `pack.json`, and the app shows the word Draft beside its name. Its artwork carries `"approved": false`.
+- **Everyone may use a draft.** A draft course is merged once the automated checks pass, and it is in the app from the next version that is published. The label tells the learner what it is.
+- **Reggie certifies a course** when he has reviewed it: the language, the lessons against the rules of this document, and the artwork. The draft marks then come off and the art is approved. He may certify a level at a time.
+- **He hears that work is ready through a pull request.** A contributor opens one when a level or a whole course is complete, and GitHub sends him word. He then decides whether and how to make the course official.
 
 ## Voice, conversation, and feedback
 

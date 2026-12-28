@@ -22,6 +22,19 @@ Last written on December 27, 2026.
 
 ## The next step
 
+**The plan from December 28, which is phase 9 of the brief.** The next people to use Jeronimo are a class whose students take Mandarin, Spanish, and French. So Levels A1 and A2 of those three come first, and German after them.
+
+| Language | Who | Where it stands | First step |
+| --- | --- | --- | --- |
+| Spanish | Andrea, on her own Claude account and a Windows PC | A1, Unit 1, is written. A2 has two lessons of its first unit, and B1 one. B2, Units 1 and 2, are written | She sets up from the README and `CONTRIBUTING.md`, then writes A1, Units 2 to 5, and A2, Units 1 to 5, on the branch `spanish` |
+| Mandarin | Reggie, as his usage allows | A placement test and a tile, and no lesson | Decide how the course treats characters, pinyin, and tones, write `tools/briefs/language-mandarin.md` and a sequence of units, and choose a model lesson |
+| French | Reggie, as his usage allows | Three lessons and a placement test | Write `tools/briefs/language-french.md` and a sequence of units |
+| German | Reggie, after the three | A1 whole, and A2, Unit 1 | Nothing until the three are through A2 |
+
+No new version of the app is built or published for this work until the A1 and A2 of one language are complete. Version 0.1.2, which was asked for before this plan, is the last before then.
+
+A contributor's course is merged as a draft once the automated checks pass, and is used with its label before Reggie reviews it. He hears that a level is ready through a pull request, and certifies it when he chooses. Artwork is chosen by the author from written standards and waits for him only at certification. `docs/course.md`, "Artwork" and "Draft and certified courses".
+
 **Polish is written through C1.** The last of its 41 units was finished on December 27. Reggie approved it to ship on December 28. He gives his list of small faults in the app. Those are fixed next. The check of the older German and Spanish lessons against the author's brief is in phase 9.
 
 **Slang in Spanish and German, to do in phase 9.** Reggie decided on December 26 that every course teaches the slang of the learner's variety, a little in B2 and at least one unit at C1 (`docs/course.md`, "Levels, units, and lessons"). Polish fits. Spanish and German do not yet:

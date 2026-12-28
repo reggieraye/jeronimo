@@ -28,7 +28,7 @@ The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, 
 - Spanish ink is `#C6361C` for now.
 - Outside the lessons the app says as little as possible. It gives no advice, encouragement, reminders, or suggestions about how the learner is doing. It speaks up only when the learner must do something before going on, such as entering a key.
 - No streaks, badges, mascots, reward sounds, or grade remarks on finished items. Scores appear only on the Scores page, which is reached from "Your data" in Settings. No other page shows a number for how well the learner did, the end of a test included. Learning a language means being comfortable making mistakes, so the app corrects them without keeping a visible tally.
-- Artwork is human-made and public domain, approved by Reggie one image at a time, each with a one-line caption that says what it is. The portrait of a conversation partner is the exception, and carries no caption. The book or collection is kept in the image's record, for the credits in the library.
+- Artwork is human-made and public domain, chosen by the standards in `docs/course.md`, "Artwork", and approved by Reggie when he certifies a course. Each has a one-line caption that says what it is. The portrait of a conversation partner is the exception, and carries no caption. The book or collection is kept in the image's record, for the credits in the library.
 - The caption stands below the artwork, set as a note. It does not appear on hover.
 - The credit under a reading is one short note. A name in it that leads to a page carries no underline, and takes the ink under the pointer.
 - A gap to fill in is drawn as one line on the baseline, three ems wide.
