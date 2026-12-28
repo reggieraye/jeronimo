@@ -339,7 +339,11 @@ void app.whenReady().then(() => {
       { role: 'quit', label: 'Quit Jeronimo' },
     ],
   };
-  Menu.setApplicationMenu(Menu.buildFromTemplate([...(process.platform === 'darwin' ? [named] : []), edit, view, { role: 'windowMenu' }]));
+  // On a Mac the menus stand in the bar at the top of the screen, where every app has them. On Windows they would be a
+  // row of words inside the app's own window, and they offer a learner nothing, so the packaged app has none there.
+  // Copy, paste, and undo answer to their keys in a field all the same.
+  if (process.platform !== 'darwin' && app.isPackaged) Menu.setApplicationMenu(null);
+  else Menu.setApplicationMenu(Menu.buildFromTemplate([...(process.platform === 'darwin' ? [named] : []), edit, view, { role: 'windowMenu' }]));
 
   createWindow();
   app.on('activate', () => {
