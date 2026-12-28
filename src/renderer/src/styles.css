@@ -305,7 +305,8 @@ a {
   font-size: var(--size-text);
   font-weight: var(--weight-strong);
   line-height: 26px;
-  color: var(--muted);
+  /* A shade between the quiet color and the faint one, kept for this name. */
+  color: color-mix(in srgb, var(--muted) 88%, var(--paper));
 }
 .t-rail {
   font-family: var(--font-rail);
@@ -1032,7 +1033,6 @@ input[type='radio']:checked {
    Space between things is a half, one, or two of them, and grows with the
    distance in meaning: least inside a name, most where the subject changes. */
 .rail {
-  --line: 22px;
   display: flex;
   flex-direction: column;
   /* The foot is set so the progress bar shares a center line with Back and Continue. */
@@ -1065,7 +1065,7 @@ input[type='radio']:checked {
 }
 /* Where the section sits in the course. It leads back to the contents. */
 .rail-place {
-  margin-top: calc(var(--line) * 2);
+  margin-top: var(--space-column);
   text-align: left;
   color: var(--muted);
 }
@@ -1077,19 +1077,19 @@ input[type='radio']:checked {
 }
 /* The review and the placement test have a name in place of a lesson. */
 .rail .t-rail-title {
-  margin-top: calc(var(--line) * 2);
+  margin-top: var(--space-column);
   text-wrap: balance;
 }
 /* The rule stands midway between the place and the name of the lesson. */
 .rail-rule {
   flex: none;
   height: 1px;
-  margin: calc(var(--line) * 1.5) 0;
+  margin: var(--space-text) 0;
   background: var(--rule);
 }
-/* The name of the lesson, and a line below it the parts. */
+/* The name of the lesson stands as far above its parts as one part stands from the next. Half of that is the first part's own. */
 .rail .t-rail-title.rail-title {
-  margin: 0 0 var(--line);
+  margin: 0 0 calc(var(--space-text) / 2);
 }
 .rail-item {
   display: flex;
@@ -1097,8 +1097,8 @@ input[type='radio']:checked {
   justify-content: space-between;
   gap: var(--space-edge);
   flex: none;
-  /* Half a line above and below: two names stand a full line apart, and the lines of one name stay together. */
-  padding: calc(var(--line) / 2) 0;
+  /* Half the distance above and below: two names stand 20 apart, and the lines of one name stay together. */
+  padding: calc(var(--space-text) / 2) 0;
   text-wrap: balance;
   text-align: left;
   text-decoration: none;
@@ -1711,11 +1711,12 @@ img.in-line {
 .search.boxed input {
   font-family: var(--font-rail);
   font-size: var(--size-small);
-  line-height: var(--line);
+  /* With its padding and border, the box is 40 high. */
+  line-height: 22px;
 }
 .rail-search {
   flex: none;
-  margin: calc(var(--line) * 1.5) 0;
+  margin: var(--space-column) 0;
 }
 /* What a search from a lesson found, in the column of the lesson's text. */
 .search-page {
@@ -1730,6 +1731,34 @@ img.in-line {
 }
 
 /* ---------- Artwork ---------- */
+
+/* One line that narrows the artwork: the levels at the left, and the two kinds of picture at the right. */
+.narrow,
+.narrow div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: var(--space-beside);
+  row-gap: var(--space-label);
+}
+/* A choice is set as a label. The one chosen has the full color of the text and a line of the language's ink. */
+.narrow-choice {
+  font-family: var(--font-sans);
+  font-size: var(--size-small);
+  font-weight: var(--weight-strong);
+  line-height: 1.4;
+  color: var(--muted);
+  padding-bottom: var(--space-line);
+  border-bottom: 2px solid transparent;
+  transition: color 120ms ease-out;
+}
+.narrow-choice:hover {
+  color: var(--ink);
+}
+.narrow-choice[aria-pressed='true'] {
+  color: var(--text);
+  border-bottom-color: var(--ink);
+}
 
 /* On the contents the artwork stands apart from the levels: a link, and a row of small pictures. */
 .contents-art {

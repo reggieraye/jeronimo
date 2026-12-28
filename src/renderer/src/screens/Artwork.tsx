@@ -27,7 +27,22 @@ export function Artwork({
   const index = useMemo(() => buildIndex(pack), [pack]);
   const [query, setQuery] = useState('');
   const [one, setOne] = useState<Hit | null>(null);
-  const works = useMemo(() => searchArtworks(index, query), [index, query]);
+  /** The level shown, or none for every level. */
+  const [level, setLevel] = useState<string | null>(null);
+  /** Plates open a lesson. Pictures in lessons are the small ones in line. */
+  const [kind, setKind] = useState<'all' | 'plates' | 'in-line'>('all');
+  const works = useMemo(
+    () =>
+      searchArtworks(index, query).filter(
+        (work) => (level === null || work.place.startsWith(`Level ${level},`)) && (kind === 'all' || (kind === 'in-line') === (work.inLine === true)),
+      ),
+    [index, query, level, kind],
+  );
+  const choice = (label: string, chosen: boolean, choose: () => void) => (
+    <button key={label} className="narrow-choice" aria-pressed={chosen} onClick={choose}>
+      {label}
+    </button>
+  );
   const page = useRef<HTMLDivElement>(null);
   const left = useRef(0);
 
@@ -63,7 +78,7 @@ export function Artwork({
           {one && record && (
             <div className="column artwork">
               <button className="quiet artwork-back" onClick={() => setOne(null)}>
-                Artwork
+                Course art
               </button>
               <figure className="artwork-one">
                 <img className={one.inLine ? 'in-line' : undefined} src={artUrl(pack, record.id)} alt={record.caption[0]} />
@@ -83,8 +98,19 @@ export function Artwork({
                 <button className="quiet artwork-back" onClick={onContents}>
                   {pack.manifest.name}
                 </button>
-                <h1 className="t-section-title">Artwork</h1>
+                <h1 className="t-section-title">Course Art</h1>
                 <SearchField value={query} onChange={setQuery} label="Search the artwork" />
+                <div className="narrow">
+                  <div>
+                    {choice('All levels', level === null, () => setLevel(null))}
+                    {pack.manifest.course.map((c) => choice(c.level, level === c.level, () => setLevel(c.level)))}
+                  </div>
+                  <div>
+                    {choice('All artwork', kind === 'all', () => setKind('all'))}
+                    {choice('Plates', kind === 'plates', () => setKind('plates'))}
+                    {choice('Pictures in lessons', kind === 'in-line', () => setKind('in-line'))}
+                  </div>
+                </div>
               </div>
               {groups.length === 0 && <p className="t-gloss">Nothing was found.</p>}
               {groups.map((group) => (

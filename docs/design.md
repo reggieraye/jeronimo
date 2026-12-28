@@ -84,7 +84,7 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 | Field name | Names a setting or a field of a form | Serif, 20, strong. Beside its value, plain and quiet |
 | Label | Names a column of a table; also the text of a button | Sans, 15, strong |
 | Outline | In the left column: the lesson's level, unit, and lesson, then its eight parts | Serif, 15 |
-| Outline name | In the left column: the lesson's name, over its parts | Serif, 20, strong, quiet color |
+| Outline name | In the left column: the lesson's name, over its parts | Serif, 20, strong, in a shade a little paler than the quiet color, kept for this name |
 | Contents entry | The name of a lesson in the contents of a course | Serif, 20, plain. Faint when the lesson is still ahead |
 
 The logotype is a drawing and sits outside the system.
@@ -103,7 +103,7 @@ The logotype is a drawing and sits outside the system.
 - **The divisions of a course are always named the same way.** A level is "Level A1". A unit is "Unit 2: Nouns and Verbs". A lesson's place is "Level A1, Unit 2". The names of units and lessons are titles, in title case.
 - **In the contents, the next lesson is marked by the Continue button on its row,** not by weight or color. Lessons behind the learner, finished or placed out of, are full color, carry a check in the language's ink, and can be opened. Lessons ahead are faint.
 - **Titles are in title case; headings and everything else are in sentence case.** "The Gender of Nouns" is a title; "The plural of nouns" is a heading inside it.
-- **The outline says where you are.** The lesson's name stands over its parts at the size of the text, strong, in the quiet color. The part being read has the full color of the text, parts already met are quiet, and parts ahead are faint. No part is strong, so that none outweighs the others. Every part is a link. The body carries no second copy of the part's name.
+- **The outline says where you are.** The lesson's name stands over its parts at the size of the text, strong, in a shade a little paler than the quiet color. The part being read has the full color of the text, parts already met are quiet, and parts ahead are faint. No part is strong, so that none outweighs the others. Every part is a link. The body carries no second copy of the part's name.
 - **Nothing is centered for effect.** The plate that opens a lesson is centered, with the lesson's title under it, and so is the portrait of a conversation partner. Everything else keeps one left edge.
 
 ## Writing rules that go with it
@@ -150,7 +150,10 @@ Every distance on a page is one of ten, and each is named for the relation betwe
 | block | 64 | One block of a page and the next |
 
 - Blocks on a page are 64 pixels apart; lines inside a block are 20 apart.
-- The left column keeps to one measure, 22 pixels, the height of a line of its text. Two names in the outline stand one measure apart, and the lines of one name stay together. The rule stands midway between the place and the name of the lesson, a measure and a half from each, and the parts begin the same distance below the name. Two measures separate the place from the logotype.
+- **The rule of the grid.** Every distance is a multiple of 4 pixels, and is one of the ten above. No part of the app keeps a measure of its own.
+- **The rule of doubling.** Each step up in relation at least doubles the distance. The lines of one thing stand closest, things of one kind stand twice as far apart or more, and groups stand twice as far again. The eye reads the difference at a glance only when it is that large.
+- **Lines of text.** Text at 20 pixels stands on lines of 30, which is one and a half times its size. Text at 15 stands on lines of 20.
+- The left column keeps to two distances, 20 and 40. Two parts in the outline stand 20 apart, and the lines of one part stay together. The lesson's name stands 20 above its parts, because it belongs to them. 40 separates the logotype, the place, the search box, and the lesson's name.
 - A source stands 48 pixels clear of the text it credits.
 - Every page begins at the same height, whether it is short or long. A long page scrolls; content that belongs together is not broken up to fit.
 - **Near and far.** Things that belong together stand at most half as far apart as the groups they form. A word and its buttons are a label apart, and one word stands an item from the next. Short rows of one kind, such as pairs of words to tell apart, stand an edge apart.

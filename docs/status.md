@@ -41,6 +41,8 @@ Last written on December 27, 2026.
 - Claude saw search and the Artwork page working in the app. Nobody has pressed the removal of a profile in the running app.
 - The mockups for search are at https://claude.ai/artifact/BX4iWer5KM5PwX2Q5MrZNJ.
 
+**Built on December 28:** the line of choices on the Course Art page, the name "Course art" on its link, the left column of a lesson on distances of 20 and 40, the paler shade of the lesson's name, and the gloss box in the language's ink. Claude saw the choices work and measured the column in the app. Reggie has not yet judged them there. The mockups are at https://claude.ai/artifact/Knf8KVPJ6YnKVwDPU9vLJR.
+
 **Built on December 26:** the page that closes a course (`src/renderer/src/screens/Farewell.tsx`), which no course can reach until its C1 is whole, and which Claude saw only through a temporary switch. "Retake the test" and "Not written yet" in Settings. The Artwork page keeps its list under an enlarged work, so that closing the work returns to the same place. Reggie has approved search and the Artwork page.
 
 **The matcher** of typed answers now ignores a colon and a dash as well, because a dictation cannot make them heard (`src/shared/answers.ts`).

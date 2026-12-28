@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- Space follows two rules. Every distance is a multiple of 4 and one of the ten named spaces, and each step up in relation at least doubles the distance. The left column gives up its own measure of 22 and keeps to 20 and 40. `docs/design.md`, "Space".
+- The lesson's name in the left column takes a shade a little paler than the quiet color, the quiet color mixed 88% with the paper. `docs/design.md`, "Outline name".
+- The Artwork page has one line of choices under its search field: the levels, and all artwork, plates, or pictures in lessons. `docs/brief.md`.
+- The link to the artwork reads "Course art", and the page is named Course Art. `docs/brief.md`.
 - The draft labels come off all of Polish for good, C1 included. Reggie found no faults, and the course is good enough to ship. Faults that native speakers find are corrected as they come in. `packs/pl/pack.json`.
 - The box that gives a word's English under the pointer takes the ink of the language, and so does the line under the word. The complementary color is kept for corrections. `src/renderer/src/styles.css`.
 - Reggie approved all the artwork of the Polish course, numbers 48 to 385 on the review page. `packs/pl/art/art.json`.

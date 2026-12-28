@@ -198,7 +198,7 @@ export function Contents({
             )}
             {found === null && plates.length > 0 && (
               <button className="contents-art" onClick={onArtwork}>
-                <span className="quiet">Artwork</span>
+                <span className="quiet">Course art</span>
                 <span className="contents-art-row">
                   {plates.map((work) => (
                     <img key={work.art} src={artUrl(pack, work.art!, 320)} alt="" />

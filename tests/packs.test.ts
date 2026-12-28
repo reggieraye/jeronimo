@@ -111,7 +111,7 @@ describe('space', () => {
   it('separates things only by the named distances', () => {
     const css = readFileSync(join(__dirname, '..', 'src/renderer/src/styles.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
     const loose = [...css.matchAll(/^\s*((?:margin|padding|(?:row-|column-)?gap)[a-z-]*):\s*([^;]+);/gm)]
-      .filter(([, , value]) => !/^(0|auto|\s|var\(--(space-[a-z]+|line)\)|calc\([^;]*var\(--(space-[a-z]+|line)\)[^;]*\))+$/.test(value!))
+      .filter(([, , value]) => !/^(0|auto|\s|var\(--space-[a-z]+\)|calc\([^;]*var\(--space-[a-z]+\)[^;]*\))+$/.test(value!))
       .map(([, name, value]) => `${name}: ${value}`);
     // A tick is centered on its place by half its own width.
     expect(loose).toEqual(['margin-left: -1px']);
