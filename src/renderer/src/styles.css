@@ -187,6 +187,8 @@ a {
   font-size: var(--size-title);
   font-weight: var(--weight-plain);
   line-height: 1.15;
+  /* A title that runs over is set in two lines of like length, so that no single word is left on the second. */
+  text-wrap: balance;
 }
 
 /* HEADING. Names what follows it within a part: a grammar rule, a reading. */
