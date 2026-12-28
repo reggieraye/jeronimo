@@ -6,6 +6,10 @@ function tidy(text: string): string {
   return text
     .normalize('NFC')
     .replace(/[‘’]/g, "'")
+    // French joins o and e in sœur and œuf, and few keyboards have the joined letter, so the two letters typed apart are the same word.
+    .replace(/œ/g, 'oe')
+    .replace(/Œ/g, 'Oe')
+    .replace(/æ/g, 'ae')
     // Quotation marks are typed in many ways, and none of them is what an exercise tests.
     .replace(/[„”“"«»]/g, '')
     // A colon and a dash cannot be heard in a dictation, and no exercise turns on them.

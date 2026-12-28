@@ -309,6 +309,8 @@ describe('checking answers', () => {
     expect(matches('To on, mój brat', ['To on — mój brat.'], true)).toBe(true);
     // Three periods and the single sign for them are the same pause.
     expect(matches('Strzelił i trafił... blisko', ['Strzelił i trafił… blisko.'], true)).toBe(true);
+    // The joined letter of French, typed as two.
+    expect(matches('Ma soeur a deux oeufs', ['Ma sœur a deux œufs.'], true)).toBe(true);
     // Arabic marks, and vowel marks that a learner adds.
     expect(matches('أين المحطة', ['أين المحطة؟'], true)).toBe(true);
     expect(matches('كَتَبَ الولدُ رسالةً', ['كتب الولد رسالة'], true)).toBe(true);

@@ -1,0 +1,83 @@
+{
+  "id": "unit-a1-1-review",
+  "title": "Review Test",
+  "passMark": 90,
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: sounds and spelling",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Begin each sentence with a capital letter, and write the numbers as words. Write the accents, the cedilla, the apostrophes, and the hyphens, because a word is wrong without them. Write *œ* as one letter.",
+              "text": [],
+              "dictation": [
+                "Comment tu t’appelles ?",
+                "Au revoir et à bientôt !",
+                "Je ne comprends pas.",
+                "Je voudrais un café et deux croissants.",
+                "C’est combien, le fromage ?",
+                "C’est quatorze euros vingt.",
+                "Ma sœur s’appelle Emma.",
+                "Mon grand-père est de Nîmes.",
+                "Une réservation pour vendredi, s’il vous plaît.",
+                "Ça s’écrit comment ?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "say",
+              "instruction": "Read each sentence aloud. You may hear it first. This page is practice, and it does not count toward the result of the test.",
+              "words": [
+                {
+                  "word": "Ça va très bien, merci. Et toi ?"
+                },
+                {
+                  "word": "Je suis de Chicago. Tu es d’où ?"
+                },
+                {
+                  "word": "J’arrive ! À tout à l’heure !"
+                },
+                {
+                  "word": "Je voudrais un pain au chocolat et un thé sans sucre."
+                },
+                {
+                  "word": "De l’eau et un café au lait, s’il vous plaît."
+                },
+                {
+                  "word": "Cent croissants, c’est quatre-vingt-dix euros."
+                },
+                {
+                  "word": "Mon frère s’appelle Hugo, et ma mère s’appelle Claire."
+                },
+                {
+                  "word": "Une table pour dimanche ? Oui, pour six personnes."
+                },
+                {
+                  "word": "Mon nom est Morel. Ça s’écrit M, O, R, E, L."
+                },
+                {
+                  "word": "Mon fils arrive aujourd’hui, et ma fille arrive demain."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
