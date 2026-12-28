@@ -1,0 +1,841 @@
+{
+  "words": {
+    "A1": [
+      "finestra",
+      "ieri",
+      "sedia",
+      "chiave",
+      "pioggia",
+      "scarpa",
+      "fratello",
+      "comprare"
+    ],
+    "A2": [
+      "cucchiaio",
+      "valigia",
+      "sporco",
+      "regalo",
+      "capelli",
+      "prestare",
+      "zaino",
+      "compleanno"
+    ],
+    "B1": [
+      "trasloco",
+      "risparmiare",
+      "sviluppo",
+      "orgoglioso",
+      "raggiungere",
+      "ginocchio",
+      "abitudine",
+      "attraversare"
+    ],
+    "B2": [
+      "scarso",
+      "sfida",
+      "esaurire",
+      "crepa",
+      "seminare",
+      "rimprovero",
+      "pentirsi",
+      "ingombrante"
+    ],
+    "C1": [
+      "inficiare",
+      "incuria",
+      "dirimere",
+      "esiguo",
+      "ravvisare",
+      "acredine",
+      "pretestuoso",
+      "vagliare"
+    ]
+  },
+  "invented": [
+    "cungillo",
+    "rinfalpare",
+    "fardolente",
+    "pontrigno",
+    "mestorda",
+    "disfrevare",
+    "ormezza",
+    "zufrigno",
+    "svelparire",
+    "calubbia",
+    "goventoso",
+    "tramboglio",
+    "stiverna",
+    "spandrigo"
+  ],
+  "passages": {
+    "A1": {
+      "text": [
+        "Ciao Sara, sono al mercato con la nonna. Torniamo a casa all'una. Il pane è sul tavolo e il latte è in frigo. Oggi pomeriggio arriva lo zio Carlo da Napoli. Per favore, compra un dolce in pasticceria. A dopo, Matteo"
+      ],
+      "questions": [
+        {
+          "question": "Where is Matteo now?",
+          "options": [
+            "At home",
+            "In Naples",
+            "At the market",
+            "At the pastry shop"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does he ask Sara to do?",
+          "options": [
+            "Buy a dessert",
+            "Put the milk away",
+            "Call their grandmother",
+            "Meet their uncle at the station"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Il mese scorso sono andata a Orvieto con due amici. Siamo arrivati in treno e poi abbiamo preso la funicolare per salire in città. Volevamo visitare subito il Duomo, ma c'era una messa. Così siamo scesi nel Pozzo di San Patrizio, che ha 248 scalini. Il pozzo mi è piaciuto più di tutto."
+      ],
+      "questions": [
+        {
+          "question": "Why did they not visit the cathedral first?",
+          "options": [
+            "It was closed for repairs.",
+            "A mass was being held.",
+            "They arrived too late.",
+            "The line was too long."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What did the writer like best?",
+          "options": [
+            "The train ride",
+            "The cathedral",
+            "The view from the funicular",
+            "The well"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Gentile signora Conti,",
+        "la ringraziamo per aver prenotato due notti nel nostro agriturismo. La camera sarà pronta dalle quindici, ma se arriva prima può lasciare i bagagli alla reception. Purtroppo il corso di cucina di sabato è già al completo. Se vuole, possiamo iscriverla a quello di domenica mattina, a condizione che ce lo faccia sapere entro giovedì. La cena è compresa nel prezzo, mentre le bevande si pagano a parte. Nel caso in cui non mangi carne, ce lo scriva qualche giorno prima, così il cuoco potrà prepararle qualcosa di diverso."
+      ],
+      "questions": [
+        {
+          "question": "What must Ms. Conti do to join the cooking class on Sunday?",
+          "options": [
+            "Pay for it in advance",
+            "Arrive before three o’clock",
+            "Write to the cook",
+            "Reply by Thursday"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What costs extra?",
+          "options": [
+            "Dinner",
+            "Drinks",
+            "A meal without meat",
+            "Leaving luggage at the reception desk"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Nell'estate del 1984 il comune di Livorno fece dragare un canale della città. Secondo una vecchia storia, Amedeo Modigliani vi aveva gettato alcune sculture di cui era scontento. Dal fango emersero davvero tre teste di pietra, e diversi critici illustri le attribuirono all'artista. Qualche settimana dopo, tre studenti raccontarono a un settimanale di averne scolpita una in giardino con un trapano elettrico. Per dimostrare che ne erano capaci, ne realizzarono un'altra in televisione, davanti a milioni di spettatori. Le altre due erano opera di un artista livornese, il quale disse di aver voluto mostrare quanto fosse facile influenzare le convinzioni della gente."
+      ],
+      "questions": [
+        {
+          "question": "Why was the canal dredged?",
+          "options": [
+            "To look for sculptures by Modigliani",
+            "To clean the water",
+            "To make room for larger boats",
+            "To recover a stolen work of art"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Why did the students make another head on television?",
+          "options": [
+            "A museum had ordered it.",
+            "They wanted to become famous.",
+            "They wanted to prove that they could do it.",
+            "The first head had been damaged."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Del caffè preso al banco si dice che duri trenta secondi, e per quanto riguarda il caffè è senz'altro vero. Chi viene da fuori vi scorge la prova della nostra fretta, e non avrebbe tutti i torti, se non fosse che nessuno, una volta uscito, pare avere un posto dove andare. Quei trenta secondi, semmai, servono da pretesto: ci si lamenta del tempo, si finge di litigare per pagare, si viene a sapere chi si è sposato e chi avrebbe fatto meglio a non farlo. Tempo fa proposi a un amico di sederci a un tavolino. Mi guardò come se gli avessi confessato un debito, e capii che da seduti ci sarebbe toccato parlare sul serio."
+      ],
+      "questions": [
+        {
+          "question": "Why does the writer doubt that the quick coffee is a sign of haste?",
+          "options": [
+            "Most people drink it sitting down.",
+            "The coffee itself takes far longer to drink.",
+            "Foreigners drink theirs even faster.",
+            "Those who leave seem to have nowhere to go."
+          ],
+          "answer": 3
+        },
+        {
+          "question": "Why was the friend alarmed by the suggestion to sit down?",
+          "options": [
+            "Coffee costs more at a table.",
+            "It would have meant a serious conversation.",
+            "He was late for an appointment.",
+            "He owed the writer money."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  "recordings": {
+    "A1": {
+      "text": [
+        "Buongiorno. Abito a Torino con due amici. La sera lavoro in un ristorante vicino alla stazione. La mattina studio francese. Il lunedì il ristorante è chiuso e vado in piscina."
+      ],
+      "questions": [
+        {
+          "question": "What does the speaker do in the morning?",
+          "options": [
+            "Study French",
+            "Work at a restaurant",
+            "Go swimming",
+            "Take the train"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "When is the restaurant closed?",
+          "options": [
+            "On Saturday",
+            "On Sunday",
+            "On Monday",
+            "On Tuesday"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "A2": {
+      "text": [
+        "Ciao, sono io. Ti chiamo dal supermercato. Ho dimenticato la lista della spesa a casa. Puoi guardare sul tavolo della cucina e dirmi che cosa devo comprare? Mi ricordo solo le uova e il formaggio. Ah, ieri ho invitato Paolo a cena, quindi prendo anche una torta."
+      ],
+      "questions": [
+        {
+          "question": "What is the problem?",
+          "options": [
+            "The supermarket is closed.",
+            "The shopping list is at home.",
+            "There is no cheese left.",
+            "The speaker has no money."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Why is the speaker buying a cake?",
+          "options": [
+            "It is Paolo’s birthday.",
+            "It is on the list.",
+            "The cakes are cheap today.",
+            "A guest is coming to dinner."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "B1": {
+      "text": [
+        "Gentili passeggeri, a causa del mare mosso il traghetto delle dieci per Capri non partirà. Chi ha già il biglietto può prendere quello delle quattordici, sempre che il tempo migliori, oppure chiedere il rimborso in biglietteria. Se decidete di aspettare, potete lasciare i bagagli nella sala accanto al bar, senza pagare nulla. A mezzogiorno vi faremo sapere se il traghetto delle quattordici partirà. Ci scusiamo per il disagio."
+      ],
+      "questions": [
+        {
+          "question": "Why is the ten o’clock ferry not leaving?",
+          "options": [
+            "The engine is broken.",
+            "The crew is late.",
+            "The sea is rough.",
+            "Too few tickets were sold."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What will happen at noon?",
+          "options": [
+            "Passengers will hear whether the next ferry is leaving.",
+            "The ferry will leave.",
+            "The ticket office will close.",
+            "The luggage will be put on board."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "text": [
+        "Quando ho lasciato la scuola per costruire violini a Cremona, i miei colleghi pensavano che non sopportassi più i ragazzi. In realtà mi mancano ancora oggi. È che passavo le serate a correggere compiti, e mi chiedevo se qualcuno li avrebbe mai riletti. Un violino, se è fatto bene, suona ancora tra duecento anni. Per finirne uno ci metto circa tre mesi. Se avessi dato retta a chi mi consigliava di lavorare più in fretta, ne avrei venduti di più, ma dormirei peggio."
+      ],
+      "questions": [
+        {
+          "question": "What did the speaker’s colleagues wrongly believe?",
+          "options": [
+            "That violins were easy to sell",
+            "That the speaker could no longer stand the pupils",
+            "That the speaker was moving away from Cremona",
+            "That the pay at the school was too low"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What advice did the speaker not follow?",
+          "options": [
+            "To return to teaching",
+            "To ask for higher prices",
+            "To hire an assistant",
+            "To work faster"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "C1": {
+      "text": [
+        "Che il mercato coperto sia stato restaurato con gusto nessuno lo mette in dubbio, e chi ricorda l'acqua che filtrava dal tetto non può che rallegrarsene. Resta da capire dove siano finiti i banchi della frutta. Al loro posto si servono ostriche a prezzi che scoraggerebbero un notaio, e gli abitanti del quartiere, ai quali pure era stato garantito che nulla sarebbe cambiato, la spesa la fanno ormai altrove. Più che di una rinascita, insomma, parlerei di uno sfratto."
+      ],
+      "questions": [
+        {
+          "question": "What does the speaker criticize?",
+          "options": [
+            "The market no longer serves the people who live nearby.",
+            "The restoration is in poor taste.",
+            "The roof still leaks.",
+            "The fruit is of poor quality."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What had the residents been promised?",
+          "options": [
+            "Lower prices",
+            "A new supermarket",
+            "That nothing would change",
+            "That the work would soon be finished"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  },
+  "dictation": {
+    "A1": "Oggi il caffè è troppo caldo.",
+    "A2": "Sabato abbiamo visitato una città bellissima, però faceva freddo.",
+    "B1": "Non so se il medico potrà ricevermi prima di giovedì.",
+    "B2": "Se me l'avessi detto prima, ti avrei tenuto un posto in prima fila.",
+    "C1": "Benché gli abitanti avessero protestato più volte, nessuno ritenne opportuno rinviare la demolizione."
+  },
+  "translations": {
+    "A1": [
+      {
+        "prompt": "My sister lives in Rome.",
+        "answers": [
+          "Mia sorella vive a Roma.",
+          "Mia sorella abita a Roma."
+        ]
+      },
+      {
+        "prompt": "The coffee is cold.",
+        "answers": [
+          "Il caffè è freddo."
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "prompt": "Yesterday I went to the beach with my friends.",
+        "answers": [
+          "Ieri sono andato in spiaggia con i miei amici.",
+          "Ieri sono andato in spiaggia con le mie amiche.",
+          "Ieri sono andato in spiaggia coi miei amici.",
+          "Ieri sono andato in spiaggia con gli amici.",
+          "Ieri sono andato in spiaggia con le amiche.",
+          "Ieri sono andato al mare con i miei amici.",
+          "Ieri sono andato al mare con le mie amiche.",
+          "Ieri sono andato al mare coi miei amici.",
+          "Ieri sono andato al mare con gli amici.",
+          "Ieri sono andato al mare con le amiche.",
+          "Ieri sono andato alla spiaggia con i miei amici.",
+          "Ieri sono andato alla spiaggia con le mie amiche.",
+          "Ieri sono andato alla spiaggia coi miei amici.",
+          "Ieri sono andato alla spiaggia con gli amici.",
+          "Ieri sono andato alla spiaggia con le amiche.",
+          "Ieri sono andata in spiaggia con i miei amici.",
+          "Ieri sono andata in spiaggia con le mie amiche.",
+          "Ieri sono andata in spiaggia coi miei amici.",
+          "Ieri sono andata in spiaggia con gli amici.",
+          "Ieri sono andata in spiaggia con le amiche.",
+          "Ieri sono andata al mare con i miei amici.",
+          "Ieri sono andata al mare con le mie amiche.",
+          "Ieri sono andata al mare coi miei amici.",
+          "Ieri sono andata al mare con gli amici.",
+          "Ieri sono andata al mare con le amiche.",
+          "Ieri sono andata alla spiaggia con i miei amici.",
+          "Ieri sono andata alla spiaggia con le mie amiche.",
+          "Ieri sono andata alla spiaggia coi miei amici.",
+          "Ieri sono andata alla spiaggia con gli amici.",
+          "Ieri sono andata alla spiaggia con le amiche.",
+          "Sono andato in spiaggia ieri con i miei amici.",
+          "Sono andato in spiaggia ieri con le mie amiche.",
+          "Sono andato in spiaggia ieri coi miei amici.",
+          "Sono andato in spiaggia ieri con gli amici.",
+          "Sono andato in spiaggia ieri con le amiche.",
+          "Sono andato al mare ieri con i miei amici.",
+          "Sono andato al mare ieri con le mie amiche.",
+          "Sono andato al mare ieri coi miei amici.",
+          "Sono andato al mare ieri con gli amici.",
+          "Sono andato al mare ieri con le amiche.",
+          "Sono andato alla spiaggia ieri con i miei amici.",
+          "Sono andato alla spiaggia ieri con le mie amiche.",
+          "Sono andato alla spiaggia ieri coi miei amici.",
+          "Sono andato alla spiaggia ieri con gli amici.",
+          "Sono andato alla spiaggia ieri con le amiche.",
+          "Sono andata in spiaggia ieri con i miei amici.",
+          "Sono andata in spiaggia ieri con le mie amiche.",
+          "Sono andata in spiaggia ieri coi miei amici.",
+          "Sono andata in spiaggia ieri con gli amici.",
+          "Sono andata in spiaggia ieri con le amiche.",
+          "Sono andata al mare ieri con i miei amici.",
+          "Sono andata al mare ieri con le mie amiche.",
+          "Sono andata al mare ieri coi miei amici.",
+          "Sono andata al mare ieri con gli amici.",
+          "Sono andata al mare ieri con le amiche.",
+          "Sono andata alla spiaggia ieri con i miei amici.",
+          "Sono andata alla spiaggia ieri con le mie amiche.",
+          "Sono andata alla spiaggia ieri coi miei amici.",
+          "Sono andata alla spiaggia ieri con gli amici.",
+          "Sono andata alla spiaggia ieri con le amiche.",
+          "Sono andato ieri in spiaggia con i miei amici.",
+          "Sono andato ieri in spiaggia con le mie amiche.",
+          "Sono andato ieri in spiaggia coi miei amici.",
+          "Sono andato ieri in spiaggia con gli amici.",
+          "Sono andato ieri in spiaggia con le amiche.",
+          "Sono andato ieri al mare con i miei amici.",
+          "Sono andato ieri al mare con le mie amiche.",
+          "Sono andato ieri al mare coi miei amici.",
+          "Sono andato ieri al mare con gli amici.",
+          "Sono andato ieri al mare con le amiche.",
+          "Sono andato ieri alla spiaggia con i miei amici.",
+          "Sono andato ieri alla spiaggia con le mie amiche.",
+          "Sono andato ieri alla spiaggia coi miei amici.",
+          "Sono andato ieri alla spiaggia con gli amici.",
+          "Sono andato ieri alla spiaggia con le amiche.",
+          "Sono andata ieri in spiaggia con i miei amici.",
+          "Sono andata ieri in spiaggia con le mie amiche.",
+          "Sono andata ieri in spiaggia coi miei amici.",
+          "Sono andata ieri in spiaggia con gli amici.",
+          "Sono andata ieri in spiaggia con le amiche.",
+          "Sono andata ieri al mare con i miei amici.",
+          "Sono andata ieri al mare con le mie amiche.",
+          "Sono andata ieri al mare coi miei amici.",
+          "Sono andata ieri al mare con gli amici.",
+          "Sono andata ieri al mare con le amiche.",
+          "Sono andata ieri alla spiaggia con i miei amici.",
+          "Sono andata ieri alla spiaggia con le mie amiche.",
+          "Sono andata ieri alla spiaggia coi miei amici.",
+          "Sono andata ieri alla spiaggia con gli amici.",
+          "Sono andata ieri alla spiaggia con le amiche.",
+          "Io ieri sono andato in spiaggia con i miei amici.",
+          "Io ieri sono andato in spiaggia con le mie amiche.",
+          "Io ieri sono andato al mare con i miei amici.",
+          "Io ieri sono andato al mare con le mie amiche.",
+          "Io ieri sono andato alla spiaggia con i miei amici.",
+          "Io ieri sono andato alla spiaggia con le mie amiche.",
+          "Io ieri sono andata in spiaggia con i miei amici.",
+          "Io ieri sono andata in spiaggia con le mie amiche.",
+          "Io ieri sono andata al mare con i miei amici.",
+          "Io ieri sono andata al mare con le mie amiche.",
+          "Io ieri sono andata alla spiaggia con i miei amici.",
+          "Io ieri sono andata alla spiaggia con le mie amiche.",
+          "Ieri io sono andato in spiaggia con i miei amici.",
+          "Ieri io sono andato in spiaggia con le mie amiche.",
+          "Ieri io sono andato al mare con i miei amici.",
+          "Ieri io sono andato al mare con le mie amiche.",
+          "Ieri io sono andato alla spiaggia con i miei amici.",
+          "Ieri io sono andato alla spiaggia con le mie amiche.",
+          "Ieri io sono andata in spiaggia con i miei amici.",
+          "Ieri io sono andata in spiaggia con le mie amiche.",
+          "Ieri io sono andata al mare con i miei amici.",
+          "Ieri io sono andata al mare con le mie amiche.",
+          "Ieri io sono andata alla spiaggia con i miei amici.",
+          "Ieri io sono andata alla spiaggia con le mie amiche."
+        ]
+      },
+      {
+        "prompt": "I can’t come because I have to work.",
+        "answers": [
+          "Non posso venire perché devo lavorare.",
+          "Non posso venire perché io devo lavorare.",
+          "Io non posso venire perché devo lavorare.",
+          "Io non posso venire perché io devo lavorare.",
+          "Non riesco a venire perché devo lavorare.",
+          "Non riesco a venire perché io devo lavorare."
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "prompt": "When I was a child, we lived near the sea.",
+        "answers": [
+          "Quando ero bambino, abitavamo vicino al mare.",
+          "Quando ero bambino, vivevamo vicino al mare.",
+          "Quando ero bambina, abitavamo vicino al mare.",
+          "Quando ero bambina, vivevamo vicino al mare.",
+          "Quando ero un bambino, abitavamo vicino al mare.",
+          "Quando ero un bambino, vivevamo vicino al mare.",
+          "Quando ero una bambina, abitavamo vicino al mare.",
+          "Quando ero una bambina, vivevamo vicino al mare.",
+          "Quando ero piccolo, abitavamo vicino al mare.",
+          "Quando ero piccolo, vivevamo vicino al mare.",
+          "Quando ero piccola, abitavamo vicino al mare.",
+          "Quando ero piccola, vivevamo vicino al mare.",
+          "Quand'ero bambino, abitavamo vicino al mare.",
+          "Quand'ero bambino, vivevamo vicino al mare.",
+          "Quand'ero bambina, abitavamo vicino al mare.",
+          "Quand'ero bambina, vivevamo vicino al mare.",
+          "Quand'ero un bambino, abitavamo vicino al mare.",
+          "Quand'ero un bambino, vivevamo vicino al mare.",
+          "Quand'ero una bambina, abitavamo vicino al mare.",
+          "Quand'ero una bambina, vivevamo vicino al mare.",
+          "Quand'ero piccolo, abitavamo vicino al mare.",
+          "Quand'ero piccolo, vivevamo vicino al mare.",
+          "Quand'ero piccola, abitavamo vicino al mare.",
+          "Quand'ero piccola, vivevamo vicino al mare.",
+          "Quando io ero bambino, abitavamo vicino al mare.",
+          "Quando io ero bambino, vivevamo vicino al mare.",
+          "Quando io ero bambina, abitavamo vicino al mare.",
+          "Quando io ero bambina, vivevamo vicino al mare.",
+          "Quando io ero un bambino, abitavamo vicino al mare.",
+          "Quando io ero un bambino, vivevamo vicino al mare.",
+          "Quando io ero una bambina, abitavamo vicino al mare.",
+          "Quando io ero una bambina, vivevamo vicino al mare.",
+          "Quando io ero piccolo, abitavamo vicino al mare.",
+          "Quando io ero piccolo, vivevamo vicino al mare.",
+          "Quando io ero piccola, abitavamo vicino al mare.",
+          "Quando io ero piccola, vivevamo vicino al mare.",
+          "Da bambino, abitavamo vicino al mare.",
+          "Da bambino, vivevamo vicino al mare.",
+          "Da bambina, abitavamo vicino al mare.",
+          "Da bambina, vivevamo vicino al mare.",
+          "Da piccolo, abitavamo vicino al mare.",
+          "Da piccolo, vivevamo vicino al mare.",
+          "Da piccola, abitavamo vicino al mare.",
+          "Da piccola, vivevamo vicino al mare."
+        ]
+      },
+      {
+        "prompt": "I hope you can come on Saturday.",
+        "answers": [
+          "Spero che tu possa venire sabato.",
+          "Spero che possa venire sabato.",
+          "Spero che Lei possa venire sabato.",
+          "Spero che lei possa venire sabato.",
+          "Spero che possiate venire sabato.",
+          "Spero che voi possiate venire sabato.",
+          "Spero che tu riesca a venire sabato.",
+          "Spero che riesca a venire sabato.",
+          "Spero che Lei riesca a venire sabato.",
+          "Spero che lei riesca a venire sabato.",
+          "Spero che riusciate a venire sabato.",
+          "Spero che voi riusciate a venire sabato.",
+          "Spero che sabato tu possa venire.",
+          "Spero che sabato possa venire.",
+          "Spero che sabato Lei possa venire.",
+          "Spero che sabato lei possa venire.",
+          "Spero che sabato possiate venire.",
+          "Spero che sabato voi possiate venire.",
+          "Spero che sabato tu riesca a venire.",
+          "Spero che sabato riesca a venire.",
+          "Spero che sabato Lei riesca a venire.",
+          "Spero che sabato lei riesca a venire.",
+          "Spero che sabato riusciate a venire.",
+          "Spero che sabato voi riusciate a venire.",
+          "Spero che tu potrai venire sabato.",
+          "Spero che sabato tu potrai venire.",
+          "Spero che potrai venire sabato.",
+          "Spero che sabato potrai venire.",
+          "Spero che potrà venire sabato.",
+          "Spero che sabato potrà venire.",
+          "Spero che Lei potrà venire sabato.",
+          "Spero che sabato Lei potrà venire.",
+          "Spero che lei potrà venire sabato.",
+          "Spero che sabato lei potrà venire.",
+          "Spero che potrete venire sabato.",
+          "Spero che sabato potrete venire.",
+          "Spero che voi potrete venire sabato.",
+          "Spero che sabato voi potrete venire.",
+          "Spero che riuscirai a venire sabato.",
+          "Spero che sabato riuscirai a venire.",
+          "Spero che riuscirà a venire sabato.",
+          "Spero che sabato riuscirà a venire.",
+          "Spero che riuscirete a venire sabato.",
+          "Spero che sabato riuscirete a venire."
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "prompt": "If I had known that, I would have stayed at home.",
+        "answers": [
+          "Se l'avessi saputo, sarei rimasto a casa.",
+          "Se l'avessi saputo, sarei rimasto in casa.",
+          "Se l'avessi saputo, sarei rimasta a casa.",
+          "Se l'avessi saputo, sarei rimasta in casa.",
+          "Se l'avessi saputo, sarei restato a casa.",
+          "Se l'avessi saputo, sarei restato in casa.",
+          "Se l'avessi saputo, sarei restata a casa.",
+          "Se l'avessi saputo, sarei restata in casa.",
+          "Se lo avessi saputo, sarei rimasto a casa.",
+          "Se lo avessi saputo, sarei rimasto in casa.",
+          "Se lo avessi saputo, sarei rimasta a casa.",
+          "Se lo avessi saputo, sarei rimasta in casa.",
+          "Se lo avessi saputo, sarei restato a casa.",
+          "Se lo avessi saputo, sarei restato in casa.",
+          "Se lo avessi saputo, sarei restata a casa.",
+          "Se lo avessi saputo, sarei restata in casa.",
+          "Se avessi saputo questo, sarei rimasto a casa.",
+          "Se avessi saputo questo, sarei rimasto in casa.",
+          "Se avessi saputo questo, sarei rimasta a casa.",
+          "Se avessi saputo questo, sarei rimasta in casa.",
+          "Se avessi saputo questo, sarei restato a casa.",
+          "Se avessi saputo questo, sarei restato in casa.",
+          "Se avessi saputo questo, sarei restata a casa.",
+          "Se avessi saputo questo, sarei restata in casa.",
+          "Se io l'avessi saputo, sarei rimasto a casa.",
+          "Se io l'avessi saputo, sarei rimasto in casa.",
+          "Se io l'avessi saputo, sarei rimasta a casa.",
+          "Se io l'avessi saputo, sarei rimasta in casa.",
+          "Se io l'avessi saputo, sarei restato a casa.",
+          "Se io l'avessi saputo, sarei restato in casa.",
+          "Se io l'avessi saputo, sarei restata a casa.",
+          "Se io l'avessi saputo, sarei restata in casa.",
+          "Se io lo avessi saputo, sarei rimasto a casa.",
+          "Se io lo avessi saputo, sarei rimasto in casa.",
+          "Se io lo avessi saputo, sarei rimasta a casa.",
+          "Se io lo avessi saputo, sarei rimasta in casa.",
+          "Se io lo avessi saputo, sarei restato a casa.",
+          "Se io lo avessi saputo, sarei restato in casa.",
+          "Se io lo avessi saputo, sarei restata a casa.",
+          "Se io lo avessi saputo, sarei restata in casa.",
+          "Se io avessi saputo questo, sarei rimasto a casa.",
+          "Se io avessi saputo questo, sarei rimasto in casa.",
+          "Se io avessi saputo questo, sarei rimasta a casa.",
+          "Se io avessi saputo questo, sarei rimasta in casa.",
+          "Se io avessi saputo questo, sarei restato a casa.",
+          "Se io avessi saputo questo, sarei restato in casa.",
+          "Se io avessi saputo questo, sarei restata a casa.",
+          "Se io avessi saputo questo, sarei restata in casa.",
+          "Sarei rimasto a casa se l'avessi saputo.",
+          "Sarei rimasto a casa se lo avessi saputo.",
+          "Sarei rimasto a casa se avessi saputo questo.",
+          "Sarei rimasto in casa se l'avessi saputo.",
+          "Sarei rimasto in casa se lo avessi saputo.",
+          "Sarei rimasto in casa se avessi saputo questo.",
+          "Sarei rimasta a casa se l'avessi saputo.",
+          "Sarei rimasta a casa se lo avessi saputo.",
+          "Sarei rimasta a casa se avessi saputo questo.",
+          "Sarei rimasta in casa se l'avessi saputo.",
+          "Sarei rimasta in casa se lo avessi saputo.",
+          "Sarei rimasta in casa se avessi saputo questo.",
+          "Sarei restato a casa se l'avessi saputo.",
+          "Sarei restato a casa se lo avessi saputo.",
+          "Sarei restato a casa se avessi saputo questo.",
+          "Sarei restato in casa se l'avessi saputo.",
+          "Sarei restato in casa se lo avessi saputo.",
+          "Sarei restato in casa se avessi saputo questo.",
+          "Sarei restata a casa se l'avessi saputo.",
+          "Sarei restata a casa se lo avessi saputo.",
+          "Sarei restata a casa se avessi saputo questo.",
+          "Sarei restata in casa se l'avessi saputo.",
+          "Sarei restata in casa se lo avessi saputo.",
+          "Sarei restata in casa se avessi saputo questo."
+        ]
+      },
+      {
+        "prompt": "She asked me for the book, but I had already lent it to my brother.",
+        "answers": [
+          "Mi ha chiesto il libro, ma l'avevo già prestato a mio fratello.",
+          "Mi ha chiesto il libro, ma lo avevo già prestato a mio fratello.",
+          "Mi ha chiesto il libro, però l'avevo già prestato a mio fratello.",
+          "Mi ha chiesto il libro, però lo avevo già prestato a mio fratello.",
+          "Mi ha chiesto il libro, ma io l'avevo già prestato a mio fratello.",
+          "Mi ha chiesto il libro, ma io lo avevo già prestato a mio fratello.",
+          "Lei mi ha chiesto il libro, ma l'avevo già prestato a mio fratello.",
+          "Lei mi ha chiesto il libro, ma lo avevo già prestato a mio fratello.",
+          "Lei mi ha chiesto il libro, però l'avevo già prestato a mio fratello.",
+          "Lei mi ha chiesto il libro, però lo avevo già prestato a mio fratello.",
+          "Lei mi ha chiesto il libro, ma io l'avevo già prestato a mio fratello.",
+          "Lei mi ha chiesto il libro, ma io lo avevo già prestato a mio fratello.",
+          "Mi chiese il libro, ma l'avevo già prestato a mio fratello.",
+          "Mi chiese il libro, ma lo avevo già prestato a mio fratello.",
+          "Mi chiese il libro, però l'avevo già prestato a mio fratello.",
+          "Mi chiese il libro, però lo avevo già prestato a mio fratello.",
+          "Mi chiese il libro, ma io l'avevo già prestato a mio fratello.",
+          "Mi chiese il libro, ma io lo avevo già prestato a mio fratello.",
+          "Lei mi chiese il libro, ma l'avevo già prestato a mio fratello.",
+          "Lei mi chiese il libro, ma lo avevo già prestato a mio fratello.",
+          "Lei mi chiese il libro, però l'avevo già prestato a mio fratello.",
+          "Lei mi chiese il libro, però lo avevo già prestato a mio fratello.",
+          "Lei mi chiese il libro, ma io l'avevo già prestato a mio fratello.",
+          "Lei mi chiese il libro, ma io lo avevo già prestato a mio fratello."
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "prompt": "He spoke to us as if nothing had happened.",
+        "answers": [
+          "Ci ha parlato come se niente fosse.",
+          "Ci ha parlato come se nulla fosse.",
+          "Ci ha parlato come se non fosse successo niente.",
+          "Ci ha parlato come se non fosse successo nulla.",
+          "Ci ha parlato come se non fosse accaduto niente.",
+          "Ci ha parlato come se non fosse accaduto nulla.",
+          "Ci ha parlato come se niente fosse successo.",
+          "Ci ha parlato come se nulla fosse successo.",
+          "Ci ha parlato come se niente fosse accaduto.",
+          "Ci ha parlato come se nulla fosse accaduto.",
+          "Lui ci ha parlato come se niente fosse.",
+          "Lui ci ha parlato come se nulla fosse.",
+          "Lui ci ha parlato come se non fosse successo niente.",
+          "Lui ci ha parlato come se non fosse successo nulla.",
+          "Lui ci ha parlato come se non fosse accaduto niente.",
+          "Lui ci ha parlato come se non fosse accaduto nulla.",
+          "Lui ci ha parlato come se niente fosse successo.",
+          "Lui ci ha parlato come se nulla fosse successo.",
+          "Lui ci ha parlato come se niente fosse accaduto.",
+          "Lui ci ha parlato come se nulla fosse accaduto.",
+          "Ci parlò come se niente fosse.",
+          "Ci parlò come se nulla fosse.",
+          "Ci parlò come se non fosse successo niente.",
+          "Ci parlò come se non fosse successo nulla.",
+          "Ci parlò come se non fosse accaduto niente.",
+          "Ci parlò come se non fosse accaduto nulla.",
+          "Ci parlò come se niente fosse successo.",
+          "Ci parlò come se nulla fosse successo.",
+          "Ci parlò come se niente fosse accaduto.",
+          "Ci parlò come se nulla fosse accaduto.",
+          "Lui ci parlò come se niente fosse.",
+          "Lui ci parlò come se nulla fosse.",
+          "Lui ci parlò come se non fosse successo niente.",
+          "Lui ci parlò come se non fosse successo nulla.",
+          "Lui ci parlò come se non fosse accaduto niente.",
+          "Lui ci parlò come se non fosse accaduto nulla.",
+          "Lui ci parlò come se niente fosse successo.",
+          "Lui ci parlò come se nulla fosse successo.",
+          "Lui ci parlò come se niente fosse accaduto.",
+          "Lui ci parlò come se nulla fosse accaduto.",
+          "Ha parlato con noi come se niente fosse.",
+          "Ha parlato con noi come se nulla fosse.",
+          "Ha parlato con noi come se non fosse successo niente.",
+          "Ha parlato con noi come se non fosse successo nulla.",
+          "Ha parlato con noi come se non fosse accaduto niente.",
+          "Ha parlato con noi come se non fosse accaduto nulla.",
+          "Parlò con noi come se niente fosse.",
+          "Parlò con noi come se nulla fosse.",
+          "Parlò con noi come se non fosse successo niente.",
+          "Parlò con noi come se non fosse successo nulla.",
+          "Parlò con noi come se non fosse accaduto niente.",
+          "Parlò con noi come se non fosse accaduto nulla."
+        ]
+      },
+      {
+        "prompt": "However much they insist, I am not going to change my mind.",
+        "answers": [
+          "Per quanto insistano, non cambierò idea.",
+          "Per quanto insistano, non cambio idea.",
+          "Per quanto insistano, non cambierò opinione.",
+          "Per quanto insistano, non ho intenzione di cambiare idea.",
+          "Per quanto insistano, non ho nessuna intenzione di cambiare idea.",
+          "Per quanto insistano, non ho alcuna intenzione di cambiare idea.",
+          "Per quanto insistano, non intendo cambiare idea.",
+          "Per quanto insistano, non ho intenzione di cambiare opinione.",
+          "Per quanto loro insistano, non cambierò idea.",
+          "Per quanto loro insistano, non cambio idea.",
+          "Per quanto loro insistano, non cambierò opinione.",
+          "Per quanto loro insistano, non ho intenzione di cambiare idea.",
+          "Per quanto loro insistano, non ho nessuna intenzione di cambiare idea.",
+          "Per quanto loro insistano, non ho alcuna intenzione di cambiare idea.",
+          "Per quanto loro insistano, non intendo cambiare idea.",
+          "Per quanto loro insistano, non ho intenzione di cambiare opinione.",
+          "Per quanto possano insistere, non cambierò idea.",
+          "Per quanto possano insistere, non cambio idea.",
+          "Per quanto possano insistere, non cambierò opinione.",
+          "Per quanto possano insistere, non ho intenzione di cambiare idea.",
+          "Per quanto possano insistere, non ho nessuna intenzione di cambiare idea.",
+          "Per quanto possano insistere, non ho alcuna intenzione di cambiare idea.",
+          "Per quanto possano insistere, non intendo cambiare idea.",
+          "Per quanto possano insistere, non ho intenzione di cambiare opinione.",
+          "Possono insistere quanto vogliono, non cambierò idea.",
+          "Possono insistere quanto vogliono, non cambio idea.",
+          "Possono insistere quanto vogliono, non cambierò opinione.",
+          "Possono insistere quanto vogliono, non ho intenzione di cambiare idea.",
+          "Possono insistere quanto vogliono, non ho nessuna intenzione di cambiare idea.",
+          "Possono insistere quanto vogliono, non ho alcuna intenzione di cambiare idea.",
+          "Possono insistere quanto vogliono, non intendo cambiare idea.",
+          "Possono insistere quanto vogliono, non ho intenzione di cambiare opinione.",
+          "Possono insistere quanto vogliono, ma non cambierò idea.",
+          "Possono insistere quanto vogliono, ma non cambio idea.",
+          "Possono insistere quanto vogliono, ma non cambierò opinione.",
+          "Possono insistere quanto vogliono, ma non ho intenzione di cambiare idea.",
+          "Possono insistere quanto vogliono, ma non ho nessuna intenzione di cambiare idea.",
+          "Possono insistere quanto vogliono, ma non ho alcuna intenzione di cambiare idea.",
+          "Possono insistere quanto vogliono, ma non intendo cambiare idea.",
+          "Possono insistere quanto vogliono, ma non ho intenzione di cambiare opinione."
+        ]
+      }
+    ]
+  },
+  "message": "Write four or five sentences to the owner of an apartment in Italy that you have rented for a week. Say when you will arrive, ask about something you need, and describe something that went wrong on your last trip.",
+  "repeats": {
+    "A1": [
+      "Oggi fa molto freddo.",
+      "I miei amici abitano a Firenze."
+    ],
+    "A2": [
+      "Domenica abbiamo pranzato dai nonni.",
+      "Stasera ceniamo tardi perché papà lavora."
+    ],
+    "B1": [
+      "Quando siamo arrivati, il treno era già partito.",
+      "Non credo che il negozio apra prima delle nove."
+    ],
+    "B2": [
+      "Se avessimo preso il treno, saremmo già a casa.",
+      "Mi dà fastidio che nessuno abbia risposto."
+    ],
+    "C1": [
+      "Avrebbe fatto meglio a non dirglielo subito.",
+      "Pur sapendolo, non ne ha fatto parola con nessuno."
+    ]
+  },
+  "conversation": {
+    "persona": "Giulia",
+    "scenario": "Talk with Giulia about your life, and about something that has happened to you recently. Say as much as you can.",
+    "brief": "You and the learner have just met at a friend's house. You are curious about them: where they live, what they do, what they did last weekend, and, if their Italian allows it, what they hope to do, what they would change about the place where they live, and why."
+  }
+}

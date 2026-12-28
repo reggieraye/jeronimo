@@ -204,6 +204,8 @@ export function validatePack(pack: LoadedPack): string[] {
 
 /** In words. Tests of this kind keep to about 19 syllables, beyond which most learners cannot go whatever their level. */
 const LONGEST_REPEATED = 10;
+/** The same limit for a sentence in Chinese characters. */
+const LONGEST_REPEATED_HAN = 14;
 
 function validatePlacement(p: PackPlacement, voices: Voice[]): string[] {
   const problems: string[] = [];
@@ -212,7 +214,9 @@ function validatePlacement(p: PackPlacement, voices: Voice[]): string[] {
     if (!p.dictation?.[level]) problems.push(`level ${level} needs a sentence for dictation`);
     if (!p.repeats?.[level]?.length) problems.push(`level ${level} needs sentences to repeat`);
     for (const sentence of p.repeats?.[level] ?? []) {
-      if (sentence.split(/\s+/).length > LONGEST_REPEATED) problems.push(`"${sentence}" is too long to repeat, and would test memory more than the language`);
+      // Chinese writes no spaces, so its sentences are measured in characters.
+      const han = sentence.match(/\p{Script=Han}/gu)?.length ?? 0;
+      if (sentence.split(/\s+/).length > LONGEST_REPEATED || han > LONGEST_REPEATED_HAN) problems.push(`"${sentence}" is too long to repeat, and would test memory more than the language`);
     }
     if (!p.translations?.[level]?.length || p.translations[level].some((t) => !t.prompt || !t.answers?.length)) {
       problems.push(`level ${level} needs sentences to translate, each with an answer`);

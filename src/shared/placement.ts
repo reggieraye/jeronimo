@@ -21,8 +21,17 @@ const tidy = (text: string): string[] =>
     .toLowerCase()
     .replace(/ß/g, 'ss')
     .normalize('NFD')
-    .replace(/\p{M}/gu, '')
+    // An accent on a Latin letter is left out of account. In Cyrillic the same step would turn й into и and ї into і,
+    // which are different letters and different sounds, so Cyrillic keeps its marks. Russian ё is the exception,
+    // because Russians themselves write е for it.
+    .replace(/(\p{Script=Latin})\p{M}+/gu, '$1')
+    // Arabic is written without its vowel marks, and a learner who adds them is not wrong.
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .normalize('NFC')
+    .replace(/ё/g, 'е')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    // Chinese writes no spaces, so each character is counted as a word. A whole sentence would otherwise be one word, and one wrong character would lose all of it.
+    .replace(/\p{Script=Han}/gu, ' $& ')
     .trim()
     .split(' ')
     .filter(Boolean);

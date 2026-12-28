@@ -95,6 +95,15 @@ describe('the rules of the test', () => {
     expect(kept('Hoy hace mucho calor.', 'hoy mucho')).toBe(0.5);
     expect(kept('un mercado grande', 'un mercardo grande')).toBeCloseTo(2 / 3);
     expect(kept('un mercado grande', 'un mercardo grande', true)).toBe(1);
+    // Cyrillic keeps its letters apart: й is not и, and ї is not і. Russian ё may be written е.
+    expect(kept('мой дом', 'мои дом')).toBe(0.5);
+    expect(kept('їжак їсть', 'іжак їсть')).toBe(0.5);
+    expect(kept('ещё раз', 'еще раз')).toBe(1);
+    // Arabic vowel marks are left out of account.
+    expect(kept('كتب الولد', 'كَتَبَ الولدُ')).toBe(1);
+    // Chinese is counted character by character, and its marks are left out.
+    expect(kept('今天天气很好。', '今天天气很好')).toBe(1);
+    expect(kept('今天天气很好。', '今天，天汽很好')).toBeCloseTo(5 / 6);
     expect(kept('Hoy hace mucho calor.', '')).toBe(0);
   });
 
