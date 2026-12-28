@@ -9,7 +9,7 @@ The spiritual inspiration is a mid-1990s DK book. For the purposes of this app, 
 - Less is more: close to one element per screen, easy wayfinding, never a black background.
 - The files in `docs/archive/mockups/` gesture toward the interface and its information structure. They are a direction, not a specification. Do not copy their markup or pixel values as final.
 - Pages outside a language use ochre, from wheat to goldenrod. Inside a language one ink predominates; a complementary color appears only where contrast is needed. The inks are Spanish orange-leaning red, German Prussian blue, Russian russet brown, French purple, Italian olive, Polish crimson, Ukrainian sky blue, Mandarin emerald green, and Arabic goldenrod. An ink need not be a national color. What matters most is that the nine look good side by side on the landing page.
-- Type follows the system below: four sizes (40, 26, 20, 15), two weights, Source Serif 4 for reading and IBM Plex Sans for labels and buttons. Every piece of text takes one role from that document and looks the same wherever it appears. Do not introduce a size, weight, or style outside it; if a screen seems to need one, raise it with Reggie.
+- Type follows the system below: four sizes (40, 26, 20, 15), two weights, Source Serif 4 for reading and IBM Plex Sans for labels, buttons, notes, and the left column of a lesson. Every piece of text takes one role from that document and looks the same wherever it appears. Do not introduce a size, weight, or style outside it; if a screen seems to need one, raise it with Reggie.
 - Text in the language being learned is set at the same size as the English that explains it, tables included. A form is picked out by weight, never by color, and its English companion differs only by a quieter color. In an exercise the instruction is full color and every prompt is the quieter color, whichever language the prompt is in.
 - Italics only for a word that is mentioned and not used; never for headings. No small capitals.
 - A heading is never smaller than the text under it. The groups on the Settings page take the heading role.
@@ -61,7 +61,7 @@ The aim is that the look of a piece of text tells the reader what kind of text i
 
 - **Four sizes:** 40, 26, 20, and 15 pixels. Nothing is set at any other size.
 - **Two weights:** plain and strong.
-- **Two faces:** Source Serif 4 for everything that is read; IBM Plex Sans for labels and buttons, in sentence case.
+- **Two faces:** Source Serif 4 for the text of a course and of a page; IBM Plex Sans for labels and buttons, in sentence case, and for notes and the left column of a lesson.
 - **Three colors of text:** full, quiet, and faint. The language's ink is kept for the logotype and for things that are clicked.
 - **One alignment:** a single text column, flush left. Only the plate that opens a lesson is centered.
 
@@ -80,11 +80,11 @@ Every piece of text takes exactly one role. A role looks the same wherever it ap
 | The language | Anything in the language being learned, tables included | Serif, 20, plain |
 | Its English | The translation beside a word or sentence of the language | Serif, 20, plain, quiet color |
 | Prompt | What an exercise asks about, in either language | Serif, 20, plain, quiet color |
-| Note | Any attribution (a source, a speaker, a persona and accent, a caption), or a remark about the app itself | Serif, 15, plain, quiet color |
+| Note | Any attribution (a source, a speaker, a persona and accent, a caption), or a remark about the app itself | Sans, 15, plain, quiet color |
 | Field name | Names a setting or a field of a form | Serif, 20, strong. Beside its value, plain and quiet |
 | Label | Names a column of a table; also the text of a button | Sans, 15, strong |
-| Outline | In the left column: the lesson's level, unit, and lesson, then its eight parts | Serif, 15 |
-| Outline name | In the left column: the lesson's name, over its parts | Serif, 20, strong, in a shade a little paler than the quiet color, kept for this name |
+| Outline | In the left column: the lesson's level, unit, and lesson, then its eight parts | Sans, 15 |
+| Outline name | In the left column: the lesson's name, over its parts | Sans, 20, strong, in a shade a little paler than the quiet color, kept for this name |
 | Contents entry | The name of a lesson in the contents of a course | Serif, 20, plain. Faint when the lesson is still ahead |
 
 The logotype is a drawing and sits outside the system.

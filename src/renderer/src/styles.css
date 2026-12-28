@@ -4,9 +4,9 @@
 :root {
   --font-serif: 'Source Serif 4 Variable', Georgia, serif;
   --font-sans: 'IBM Plex Sans', 'Helvetica Neue', sans-serif;
-  /* The two places where the sans is still a live alternative. */
-  --font-gloss: var(--font-serif);
-  --font-rail: var(--font-serif);
+  /* Notes and the left column of a lesson are set in the sans, as labels and buttons are. Reggie settled this on December 28, 2026. */
+  --font-gloss: var(--font-sans);
+  --font-rail: var(--font-sans);
 
   --ink: #8a5f00;
   --paper: #f5ecd3;
@@ -19,10 +19,6 @@
   --contrast: #2c4a68;
 }
 
-:root[data-type='plex-small'] {
-  --font-gloss: var(--font-sans);
-  --font-rail: var(--font-sans);
-}
 
 * {
   box-sizing: border-box;

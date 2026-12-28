@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- Notes and the left column of a lesson are set in IBM Plex Sans. An early choice between the sans and the serif for them was never settled: Reggie's own copy remembered the sans, and every new install showed the serif. He had judged the left column in the sans throughout, so the sans is now what everyone sees, and the choice is removed from the code. Released as 0.1.2. `docs/design.md`, "Roles".
 - The app is built on Electron 43 in place of 45, so that it runs on macOS 12 and reaches Macs from 2015 on. Reggie means to give his mother a MacBook of about that age. Electron 44 and later need macOS 13. The cost is that Electron 43 is the oldest version still maintained, and stops receiving security fixes when Electron 46 is released. Then the choice is to move on and drop macOS 12, or to stay. `package.json`, `docs/brief.md`, "Release".
 - The authoring tools run on Windows as well as on a Mac, so that Andrea can write the Spanish course on her own computer. Their picture work goes through `tools/picture.mjs`, which uses `sharp`, a new development dependency that `npm install` brings. `tools/merge-unit.sh` became `tools/merge-unit.py`. Packaging the app still needs a Mac. `CONTRIBUTING.md`.
 - Versions 0.1.0 and 0.1.1 are published on GitHub, on Reggie's word to take the releases from there. The second exists to reach macOS 12 and to prove that an installed copy updates itself, which it did.

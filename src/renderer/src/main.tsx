@@ -7,9 +7,7 @@ import '@fontsource/ibm-plex-sans/500.css';
 import '@fontsource/ibm-plex-sans/600.css';
 import './styles.css';
 import { App } from './App';
-import { applyTypeChoice, readTypeChoice } from './theme';
 
-applyTypeChoice(readTypeChoice());
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

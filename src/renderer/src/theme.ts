@@ -27,20 +27,3 @@ export function paletteVars(p: Palette): CSSProperties {
     '--contrast': p.contrast,
   } as CSSProperties;
 }
-
-export type TypeChoice = 'serif' | 'plex-small';
-
-export const TYPE_CHOICES: { id: TypeChoice; label: string }[] = [
-  { id: 'serif', label: 'Notes and the outline in Source Serif 4' },
-  { id: 'plex-small', label: 'Notes and the outline in IBM Plex Sans' },
-];
-
-export function readTypeChoice(): TypeChoice {
-  const saved = globalThis.localStorage?.getItem('typeChoice');
-  return saved === 'plex-small' ? saved : 'serif';
-}
-
-export function applyTypeChoice(choice: TypeChoice): void {
-  document.documentElement.dataset['type'] = choice;
-  localStorage.setItem('typeChoice', choice);
-}
