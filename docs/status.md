@@ -28,10 +28,12 @@ Last written on December 27, 2026.
 | --- | --- | --- | --- |
 | Spanish | Andrea, on her own Claude account and a Windows PC | A1, Unit 1, is written. A2 has two lessons of its first unit, and B1 one. B2, Units 1 and 2, are written | She sets up from the README and `CONTRIBUTING.md`, then writes A1, Units 2 to 5, and A2, Units 1 to 5, on the branch `spanish` |
 | Mandarin | Reggie, as his usage allows | A placement test and a tile, and no lesson | Decide how the course treats characters, pinyin, and tones, write `tools/briefs/language-mandarin.md` and a sequence of units, and choose a model lesson |
-| French | Reggie, as his usage allows | Three lessons and a placement test | Write `tools/briefs/language-french.md` and a sequence of units |
+| French | Reggie, as his usage allows | The supplement `tools/briefs/language-french.md`, the sequence `docs/outlines/sequence-french.md` (5, 5, 8, 8, and 12 units), and the outlines of A1, Units 1 and 2, are written. A1, Unit 1, "Sounds and Spelling", is written, proofread, given its review test, and walked through, as drafts. Three older lessons stand in A2, B1, and B2 | Write A1, Unit 2, from its outline, with `tools/briefs/author.md`. Then outline and write A1, Units 3 to 5, and A2. What was not verified is in `docs/unverified-french.md` |
 | German | Reggie, after the three | A1 whole, and A2, Unit 1 | Nothing until the three are through A2 |
 
 No new version of the app is built or published for this work until the A1 and A2 of one language are complete. Version 0.1.2, which was asked for before this plan, is the last before then.
+
+**Typing letters with marks on Windows.** The app and three lessons tell a learner how to type é, ç, or ą on a Mac only (`src/renderer/src/parts/TypingNote.tsx`). A Windows app is now released, so a learner there is told nothing and cannot pass an exercise that needs such a letter. Claude proposed a row of the language's letters beside an answer field, and waits for Reggie's word.
 
 A contributor's course is merged as a draft once the automated checks pass, and is used with its label before Reggie reviews it. He hears that a level is ready through a pull request, and certifies it when he chooses. Artwork is chosen by the author from written standards and waits for him only at certification. `docs/course.md`, "Artwork" and "Draft and certified courses".
 
