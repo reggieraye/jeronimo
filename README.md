@@ -36,8 +36,8 @@ This app is provided as a free service. However, to access the speech and listen
 
 The app runs on a Mac with Apple silicon.
 
-1. Download [Jeronimo-mac.zip](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-mac.zip) and open it.
-2. Move Jeronimo to the Applications folder, and open it.
+1. Download [Jeronimo-mac.dmg](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-mac.dmg) and open it.
+2. Drag Jeronimo to the Applications folder, and open it from there.
 
 ### From the source
 

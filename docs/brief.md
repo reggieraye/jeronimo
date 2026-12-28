@@ -73,7 +73,7 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 
 ## Release
 
-- The app is signed with an Apple Developer ID and notarized, so that a Mac opens it without a warning. It is not offered in the Mac App Store.
+- The app is signed with an Apple Developer ID and notarized, so that a Mac opens it without a warning. It is downloaded as a disk image, from which the learner drags it into Applications. It is not offered in the Mac App Store for the time being.
 - Adults download it from a page of its own, with a few paragraphs by Reggie about the app.
 - Students at SLS get it from the school's Self Service.
 - Mac comes first, for Apple silicon. Windows follows.

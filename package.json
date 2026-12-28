@@ -17,7 +17,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "simulate": "vitest run tests/engine.test.ts -t \"sixty days\" --silent=false --reporter=verbose",
     "recordings": "electron-vite build && electron . --check=recordings",
-    "dist": "electron-vite build && electron-builder --mac --publish never"
+    "dist": "electron-vite build && APPLE_KEYCHAIN_PROFILE=jeronimo-notary electron-builder --mac --publish never"
   },
   "dependencies": {
     "@fontsource-variable/source-serif-4": "^5.3.2",

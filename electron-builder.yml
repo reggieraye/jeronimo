@@ -25,12 +25,16 @@ npmRebuild: false
 mac:
   category: public.app-category.education
   target:
-    - target: zip
+    # A disk image, from which the learner drags the app into Applications.
+    - target: dmg
       arch: [arm64]
-  artifactName: Jeronimo-mac.zip
-  # Signed for this computer only. macOS asks the first time whether to open it.
-  identity: '-'
-  hardenedRuntime: false
+  artifactName: Jeronimo-mac.dmg
+  # Signed with the Developer ID Application certificate in the keychain, and notarized by Apple.
+  # The notarization credentials are in the keychain, under the profile that `npm run dist` names.
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  notarize: true
   gatekeeperAssess: false
   extendInfo:
     NSMicrophoneUsageDescription: Jeronimo listens while you hold the button to speak.

@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- Jeronimo is not placed in the Mac App Store for the time being. The store requires the App Sandbox, which means porting and retesting where the app keeps its data, a second certificate and an installer, and a review of every release, and a reviewer may question an app that takes a learner's own keys or uses a relay. A notarized download opens with one dialog, which is enough for now. This is not permanent. `docs/brief.md`, "Release".
+- The Mac app is downloaded as a disk image, in place of a zip. `electron-builder.yml`.
+- The Mac app is signed with Reggie's Developer ID certificate and notarized through the keychain profile `jeronimo-notary`. No secret is in the repository. `electron-builder.yml`, `package.json`.
 - Space follows two rules. Every distance is a multiple of 4 and one of the ten named spaces, and each step up in relation at least doubles the distance. The left column gives up its own measure of 22 and keeps to 20 and 40. `docs/design.md`, "Space".
 - The lesson's name in the left column takes a shade a little paler than the quiet color, the quiet color mixed 88% with the paper. `docs/design.md`, "Outline name".
 - The Artwork page has one line of choices under its search field: the levels, and all artwork, plates, or pictures in lessons. `docs/brief.md`.
