@@ -1,0 +1,667 @@
+{
+  "id": "unit-a1-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: articles, verbs, and adjectives",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *un*, *une*, *des*, *le*, *la*, *l’*, or *les*. The English word in parentheses tells you which meaning is needed.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "C’est ___ fenêtre. (a)",
+                  "answers": [
+                    "une",
+                    "Une",
+                    "C’est une fenêtre."
+                  ],
+                  "items": [
+                    "fr.rule.un-une",
+                    "fr.rule.noun-endings",
+                    "fr.noun.fenetre"
+                  ]
+                },
+                {
+                  "prompt": "C’est ___ homme célèbre. (a)",
+                  "answers": [
+                    "un",
+                    "Un",
+                    "C’est un homme célèbre."
+                  ],
+                  "items": [
+                    "fr.rule.un-une",
+                    "fr.noun.homme"
+                  ]
+                },
+                {
+                  "prompt": "Voici ___ crayon de Paul. (the)",
+                  "answers": [
+                    "le",
+                    "Le",
+                    "Voici le crayon de Paul."
+                  ],
+                  "items": [
+                    "fr.rule.un-une",
+                    "fr.rule.de-owner",
+                    "fr.noun.crayon"
+                  ]
+                },
+                {
+                  "prompt": "Voici ___ école de mon frère. (the)",
+                  "answers": [
+                    "l’",
+                    "L’",
+                    "Voici l’école de mon frère.",
+                    "l’école"
+                  ],
+                  "items": [
+                    "fr.rule.l-before-vowel",
+                    "fr.noun.ecole"
+                  ]
+                },
+                {
+                  "prompt": "Il y a ___ livres sur la table. (some)",
+                  "answers": [
+                    "des",
+                    "Des",
+                    "Il y a des livres sur la table."
+                  ],
+                  "items": [
+                    "fr.rule.les-and-des",
+                    "fr.chunk.il-y-a",
+                    "fr.noun.livre"
+                  ]
+                },
+                {
+                  "prompt": "Où sont ___ clés ? (the)",
+                  "answers": [
+                    "les",
+                    "Les",
+                    "Où sont les clés ?"
+                  ],
+                  "items": [
+                    "fr.rule.les-and-des",
+                    "fr.noun.cle"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the present tense, in the form that fits the sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Je ne ___ pas de Paris. (être)",
+                  "answers": [
+                    "suis",
+                    "Suis",
+                    "Je ne suis pas de Paris."
+                  ],
+                  "items": [
+                    "fr.rule.etre-singular",
+                    "fr.rule.ne-pas",
+                    "fr.verb.etre"
+                  ]
+                },
+                {
+                  "prompt": "Vous ___ canadienne ? (être)",
+                  "answers": [
+                    "êtes",
+                    "Êtes",
+                    "Vous êtes canadienne ?",
+                    "vous êtes",
+                    "Vous êtes"
+                  ],
+                  "items": [
+                    "fr.rule.etre-plural",
+                    "fr.verb.etre",
+                    "fr.word.canadien"
+                  ]
+                },
+                {
+                  "prompt": "Mon père ___ cinquante ans. (avoir)",
+                  "answers": [
+                    "a",
+                    "A",
+                    "Mon père a cinquante ans."
+                  ],
+                  "items": [
+                    "fr.rule.avoir-present",
+                    "fr.rule.age-with-avoir",
+                    "fr.verb.avoir"
+                  ]
+                },
+                {
+                  "prompt": "Les enfants ___ faim. (avoir)",
+                  "answers": [
+                    "ont",
+                    "Ont",
+                    "Les enfants ont faim."
+                  ],
+                  "items": [
+                    "fr.rule.avoir-present",
+                    "fr.verb.avoir",
+                    "fr.chunk.avoir-faim"
+                  ]
+                },
+                {
+                  "prompt": "Nous ___ une chanson. (écouter)",
+                  "answers": [
+                    "écoutons",
+                    "Écoutons",
+                    "Nous écoutons une chanson.",
+                    "nous écoutons",
+                    "Nous écoutons"
+                  ],
+                  "items": [
+                    "fr.rule.er-present",
+                    "fr.verb.ecouter",
+                    "fr.noun.chanson"
+                  ]
+                },
+                {
+                  "prompt": "Tu ___ souvent ? (danser)",
+                  "answers": [
+                    "danses",
+                    "Danses",
+                    "Tu danses souvent ?",
+                    "tu danses",
+                    "Tu danses"
+                  ],
+                  "items": [
+                    "fr.rule.er-present",
+                    "fr.verb.danser",
+                    "fr.word.souvent"
+                  ]
+                },
+                {
+                  "prompt": "Ils ___ au Québec. (habiter)",
+                  "answers": [
+                    "habitent",
+                    "Habitent",
+                    "Ils habitent au Québec.",
+                    "ils habitent",
+                    "Ils habitent"
+                  ],
+                  "items": [
+                    "fr.rule.er-present",
+                    "fr.verb.habiter"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Say that it is not so, with *ne* and *pas*. Change the article where it has to change.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "J’étudie l’anglais.",
+                  "answers": [
+                    "Je n’étudie pas l’anglais."
+                  ],
+                  "items": [
+                    "fr.rule.ne-pas-with-er-verbs",
+                    "fr.verb.etudier",
+                    "fr.noun.anglais"
+                  ]
+                },
+                {
+                  "prompt": "Il y a un chien dans le jardin.",
+                  "answers": [
+                    "Il n’y a pas de chien dans le jardin."
+                  ],
+                  "items": [
+                    "fr.rule.pas-de",
+                    "fr.chunk.il-y-a",
+                    "fr.noun.chien"
+                  ]
+                },
+                {
+                  "prompt": "Elle a des frères.",
+                  "answers": [
+                    "Elle n’a pas de frères.",
+                    "Elle n’a pas de frère."
+                  ],
+                  "items": [
+                    "fr.rule.pas-de",
+                    "fr.rule.avoir-present",
+                    "fr.verb.avoir"
+                  ]
+                },
+                {
+                  "prompt": "C’est une amie de Camille.",
+                  "answers": [
+                    "Ce n’est pas une amie de Camille."
+                  ],
+                  "items": [
+                    "fr.rule.ne-pas",
+                    "fr.rule.pas-de",
+                    "fr.noun.ami"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Where an adjective stands in parentheses, write it in the form that fits. Where there is none, read the answer, and write *où*, *qui*, *comment*, or *est-ce que*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "La maison est très ___. (joli)",
+                  "answers": [
+                    "jolie",
+                    "Jolie",
+                    "La maison est très jolie."
+                  ],
+                  "items": [
+                    "fr.rule.adjective-feminine",
+                    "fr.word.joli",
+                    "fr.noun.maison"
+                  ]
+                },
+                {
+                  "prompt": "Les murs sont ___. (blanc)",
+                  "answers": [
+                    "blancs",
+                    "Blancs",
+                    "Les murs sont blancs."
+                  ],
+                  "items": [
+                    "fr.rule.adjective-plural",
+                    "fr.word.blanc",
+                    "fr.noun.mur"
+                  ]
+                },
+                {
+                  "prompt": "Ma sœur a une voiture ___. (vert)",
+                  "answers": [
+                    "verte",
+                    "Verte",
+                    "Ma sœur a une voiture verte."
+                  ],
+                  "items": [
+                    "fr.rule.adjective-feminine",
+                    "fr.word.vert",
+                    "fr.noun.voiture"
+                  ]
+                },
+                {
+                  "prompt": "Les fleurs sont ___. (cher)",
+                  "answers": [
+                    "chères",
+                    "Chères",
+                    "Les fleurs sont chères."
+                  ],
+                  "items": [
+                    "fr.rule.adjective-feminine",
+                    "fr.rule.adjective-plural",
+                    "fr.word.cher",
+                    "fr.noun.fleur"
+                  ]
+                },
+                {
+                  "prompt": "___ est la voiture ? Elle est petite et noire.",
+                  "answers": [
+                    "Comment",
+                    "comment",
+                    "Comment est la voiture ?",
+                    "Comment est la voiture ? Elle est petite et noire."
+                  ],
+                  "items": [
+                    "fr.rule.question-words",
+                    "fr.word.comment",
+                    "fr.noun.voiture"
+                  ]
+                },
+                {
+                  "prompt": "___ habite ici ? C’est ma grand-mère.",
+                  "answers": [
+                    "Qui",
+                    "qui",
+                    "Qui habite ici ?",
+                    "Qui habite ici ? C’est ma grand-mère."
+                  ],
+                  "items": [
+                    "fr.rule.question-words",
+                    "fr.word.qui",
+                    "fr.verb.habiter"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into French.",
+              "prompts": [
+                {
+                  "prompt": "What is this? It is Emma’s notebook.",
+                  "answers": [
+                    "Qu’est-ce que c’est ? C’est le cahier d’Emma.",
+                    "C’est quoi ? C’est le cahier d’Emma.",
+                    "C’est quoi, ça ? C’est le cahier d’Emma.",
+                    "Qu’est-ce que c’est que ça ? C’est le cahier d’Emma."
+                  ],
+                  "items": [
+                    "fr.chunk.quest-ce-que-cest",
+                    "fr.rule.cest-noun",
+                    "fr.rule.de-owner",
+                    "fr.noun.cahier"
+                  ]
+                },
+                {
+                  "prompt": "I am not French. I am American.",
+                  "answers": [
+                    "Je ne suis pas française. Je suis américaine.",
+                    "Je ne suis pas française. Moi, je suis américaine.",
+                    "Moi, je ne suis pas française. Je suis américaine.",
+                    "Moi, je ne suis pas française. Moi, je suis américaine.",
+                    "Je ne suis pas français. Je suis américain.",
+                    "Je ne suis pas français. Moi, je suis américain.",
+                    "Moi, je ne suis pas français. Je suis américain.",
+                    "Moi, je ne suis pas français. Moi, je suis américain."
+                  ],
+                  "items": [
+                    "fr.rule.etre-singular",
+                    "fr.rule.ne-pas",
+                    "fr.word.francais",
+                    "fr.word.americain"
+                  ]
+                },
+                {
+                  "prompt": "We have two bedrooms and a living room, but we do not have a garden.",
+                  "answers": [
+                    "Nous avons deux chambres et un salon, mais nous n’avons pas de jardin.",
+                    "Nous avons deux chambres et un salon, mais on n’a pas de jardin.",
+                    "On a deux chambres et un salon, mais nous n’avons pas de jardin.",
+                    "On a deux chambres et un salon, mais on n’a pas de jardin."
+                  ],
+                  "items": [
+                    "fr.rule.avoir-present",
+                    "fr.rule.pas-de",
+                    "fr.noun.chambre",
+                    "fr.noun.salon",
+                    "fr.noun.jardin"
+                  ]
+                },
+                {
+                  "prompt": "My sister is sixteen years old, and she likes to sing.",
+                  "answers": [
+                    "Ma sœur a seize ans, et elle aime chanter.",
+                    "Ma sœur a seize ans, et elle aime bien chanter.",
+                    "Ma sœur a seize ans et aime chanter.",
+                    "Ma sœur a seize ans et aime bien chanter."
+                  ],
+                  "items": [
+                    "fr.rule.age-with-avoir",
+                    "fr.rule.aimer-with-infinitive",
+                    "fr.verb.aimer",
+                    "fr.verb.chanter"
+                  ]
+                },
+                {
+                  "prompt": "Where is the white cat? It is under the table.",
+                  "answers": [
+                    "Où est le chat blanc ? Il est sous la table.",
+                    "Il est où, le chat blanc ? Il est sous la table.",
+                    "Le chat blanc est où ? Il est sous la table.",
+                    "Le chat blanc, il est où ? Il est sous la table.",
+                    "Où est-ce qu’il est, le chat blanc ? Il est sous la table."
+                  ],
+                  "items": [
+                    "fr.rule.question-words",
+                    "fr.rule.adjective-place",
+                    "fr.word.ou-lieu",
+                    "fr.word.blanc",
+                    "fr.noun.chat",
+                    "fr.word.sous"
+                  ]
+                },
+                {
+                  "prompt": "What are you watching? I am watching an interesting movie.",
+                  "answers": [
+                    "Qu’est-ce que tu regardes ? Je regarde un film intéressant.",
+                    "Qu’est-ce que vous regardez ? Je regarde un film intéressant.",
+                    "Tu regardes quoi ? Je regarde un film intéressant.",
+                    "Vous regardez quoi ? Je regarde un film intéressant.",
+                    "Que regardes-tu ? Je regarde un film intéressant.",
+                    "Que regardez-vous ? Je regarde un film intéressant."
+                  ],
+                  "items": [
+                    "fr.rule.quest-ce-que",
+                    "fr.rule.adjective-place",
+                    "fr.verb.regarder",
+                    "fr.word.interessant",
+                    "fr.noun.film"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Qui est-ce ? C’est une amie de Paul. Elle est canadienne.",
+                  "target": true,
+                  "answers": [
+                    "Who is this? She is a friend of Paul’s. She is Canadian.",
+                    "Who is this? She is a friend of Paul. She is Canadian.",
+                    "Who is this? It is a friend of Paul’s. She is Canadian.",
+                    "Who is this? It is a friend of Paul. She is Canadian.",
+                    "Who is this? This is a friend of Paul’s. She is Canadian.",
+                    "Who is this? This is a friend of Paul. She is Canadian.",
+                    "Who is that? She is a friend of Paul’s. She is Canadian.",
+                    "Who is that? She is a friend of Paul. She is Canadian.",
+                    "Who is that? It is a friend of Paul’s. She is Canadian.",
+                    "Who is that? It is a friend of Paul. She is Canadian.",
+                    "Who is that? This is a friend of Paul’s. She is Canadian.",
+                    "Who is that? This is a friend of Paul. She is Canadian.",
+                    "Who is it? She is a friend of Paul’s. She is Canadian.",
+                    "Who is it? She is a friend of Paul. She is Canadian.",
+                    "Who is it? It is a friend of Paul’s. She is Canadian.",
+                    "Who is it? It is a friend of Paul. She is Canadian.",
+                    "Who is it? This is a friend of Paul’s. She is Canadian.",
+                    "Who is it? This is a friend of Paul. She is Canadian.",
+                    "Who is this? She’s a friend of Paul’s. She’s Canadian.",
+                    "Who is this? She’s a friend of Paul. She’s Canadian.",
+                    "Who is this? It’s a friend of Paul’s. She’s Canadian.",
+                    "Who is this? It’s a friend of Paul. She’s Canadian.",
+                    "Who’s this? She’s a friend of Paul’s. She’s Canadian.",
+                    "Who’s this? She’s a friend of Paul. She’s Canadian.",
+                    "Who’s this? It’s a friend of Paul’s. She’s Canadian.",
+                    "Who’s this? It’s a friend of Paul. She’s Canadian.",
+                    "Who is it? She’s a friend of Paul’s. She’s Canadian.",
+                    "Who is it? She’s a friend of Paul. She’s Canadian.",
+                    "Who is it? It’s a friend of Paul’s. She’s Canadian.",
+                    "Who is it? It’s a friend of Paul. She’s Canadian."
+                  ],
+                  "items": [
+                    "fr.chunk.qui-est-ce",
+                    "fr.rule.cest-or-il-est",
+                    "fr.noun.ami",
+                    "fr.word.canadien"
+                  ]
+                },
+                {
+                  "prompt": "La clé est dans le sac, et les livres sont sur la chaise.",
+                  "target": true,
+                  "answers": [
+                    "The key is in the bag, and the books are on the chair.",
+                    "The key is inside the bag, and the books are on the chair.",
+                    "The key’s in the bag, and the books are on the chair.",
+                    "The key is in the bag, the books are on the chair."
+                  ],
+                  "items": [
+                    "fr.noun.cle",
+                    "fr.noun.sac",
+                    "fr.noun.chaise",
+                    "fr.word.dans",
+                    "fr.word.sur",
+                    "fr.rule.les-and-des"
+                  ]
+                },
+                {
+                  "prompt": "Ils n’ont pas d’animaux, mais ils aiment les chiens.",
+                  "target": true,
+                  "answers": [
+                    "They do not have any animals, but they like dogs.",
+                    "They do not have animals, but they like dogs.",
+                    "They don’t have any animals, but they like dogs.",
+                    "They don’t have animals, but they like dogs.",
+                    "They have no animals, but they like dogs.",
+                    "They do not have any pets, but they like dogs.",
+                    "They do not have pets, but they like dogs.",
+                    "They don’t have any pets, but they like dogs.",
+                    "They don’t have pets, but they like dogs.",
+                    "They have no pets, but they like dogs.",
+                    "They do not have any animals, but they love dogs.",
+                    "They do not have animals, but they love dogs.",
+                    "They don’t have any animals, but they love dogs.",
+                    "They don’t have animals, but they love dogs.",
+                    "They have no animals, but they love dogs.",
+                    "They do not have any pets, but they love dogs.",
+                    "They do not have pets, but they love dogs.",
+                    "They don’t have any pets, but they love dogs.",
+                    "They don’t have pets, but they love dogs.",
+                    "They have no pets, but they love dogs."
+                  ],
+                  "items": [
+                    "fr.rule.pas-de",
+                    "fr.rule.avoir-present",
+                    "fr.noun.animal",
+                    "fr.verb.aimer",
+                    "fr.rule.aimer-with-article"
+                  ]
+                },
+                {
+                  "prompt": "On parle anglais à la maison, et on étudie le français à l’école.",
+                  "target": true,
+                  "answers": [
+                    "We speak English at home, and we study French at school.",
+                    "We speak English at home, and we are studying French at school.",
+                    "We speak English at home, and we’re studying French at school.",
+                    "We are speaking English at home, and we are studying French at school.",
+                    "We’re speaking English at home, and we’re studying French at school.",
+                    "We talk English at home, and we study French at school.",
+                    "One speaks English at home, and one studies French at school.",
+                    "People speak English at home, and people study French at school.",
+                    "They speak English at home, and they study French at school.",
+                    "We speak English at home, and study French at school."
+                  ],
+                  "items": [
+                    "fr.word.on",
+                    "fr.rule.er-present",
+                    "fr.verb.parler",
+                    "fr.verb.etudier",
+                    "fr.noun.francais",
+                    "fr.chunk.a-la-maison"
+                  ]
+                },
+                {
+                  "prompt": "Elle est comment, la ville ? Elle est petite, mais très jolie.",
+                  "target": true,
+                  "answers": [
+                    "What is the city like? It is small, but very pretty.",
+                    "What is the city like? It is small, but very lovely.",
+                    "What is the city like? It is small, but very beautiful.",
+                    "What is the city like? It’s small, but very pretty.",
+                    "What is the city like? It’s small, but very lovely.",
+                    "What is the city like? It’s small, but very beautiful.",
+                    "What’s the city like? It’s small, but very pretty.",
+                    "What’s the city like? It’s small, but very lovely.",
+                    "What’s the city like? It’s small, but very beautiful.",
+                    "What is the city like? It is small, but it is very pretty.",
+                    "What is the city like? It is small, but it is very lovely.",
+                    "What is the city like? It is small, but it is very beautiful.",
+                    "What is the town like? It is small, but very pretty.",
+                    "What is the town like? It is small, but very lovely.",
+                    "What is the town like? It is small, but very beautiful.",
+                    "What is the town like? It’s small, but very pretty.",
+                    "What is the town like? It’s small, but very lovely.",
+                    "What is the town like? It’s small, but very beautiful.",
+                    "What’s the town like? It’s small, but very pretty.",
+                    "What’s the town like? It’s small, but very lovely.",
+                    "What’s the town like? It’s small, but very beautiful.",
+                    "What is the town like? It is small, but it is very pretty.",
+                    "What is the town like? It is small, but it is very lovely.",
+                    "What is the town like? It is small, but it is very beautiful."
+                  ],
+                  "items": [
+                    "fr.rule.question-words",
+                    "fr.word.comment",
+                    "fr.word.petit",
+                    "fr.word.joli",
+                    "fr.rule.adjective-feminine"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the numbers as words.",
+              "text": [],
+              "dictation": [
+                "Qu’est-ce que c’est ? C’est l’ordinateur d’Étienne.",
+                "Je suis américaine, mais maintenant j’habite à Lyon.",
+                "Ils ont deux enfants, un garçon et une fille.",
+                "Nous étudions le français, et nous regardons souvent des films.",
+                "La voiture de mon père est petite et grise.",
+                "Où est-ce que tu travailles aujourd’hui ?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French about yourself. Say who you are, and give your nationality in the form that fits you, such as *américaine* or *américain*. Say how old you are, with *J’ai … ans*. Say where you live, what languages you speak, and what you like to do, with *aimer* and a second verb. Say what your home is like, and what there is in it, with *il y a*. Use *ne … pas* once, and use at least three adjectives. You may invent the person.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.un-une",
+                    "fr.rule.etre-singular",
+                    "fr.rule.no-article-after-etre",
+                    "fr.rule.ne-pas",
+                    "fr.rule.les-and-des",
+                    "fr.rule.age-with-avoir",
+                    "fr.rule.er-present",
+                    "fr.rule.aimer-with-infinitive",
+                    "fr.rule.adjective-feminine",
+                    "fr.rule.adjective-place"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
