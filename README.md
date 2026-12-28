@@ -64,10 +64,6 @@ Jeronimo opens in a window of its own. Make a profile, add a language, and leave
 
 `npm test` runs the automated tests, which need no network and no service keys.
 
-The app is built and tested on a Mac. As of December 28, 2026, nobody has run it from the source on Windows, so the first person to do so may meet a fault. Please report what the terminal prints.
-
-To write a course, read [CONTRIBUTING.md](CONTRIBUTING.md) next. A language is a folder of plain files in `packs/`, and `packs/README.md` describes the format. The documents in `docs/` describe what is being built and how the courses are written.
-
 ## License
 
 The code is available for noncommercial use under the PolyForm Noncommercial License 1.0.0. See `LICENSE` and `NOTICE`. The language packs in `packs/` carry a share-alike Creative Commons license of their own.
