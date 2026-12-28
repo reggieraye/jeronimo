@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- A Windows installer is released with version 0.1.2, unsigned, and Reggie tests it on his own PC. The README says how to pass the warning that Windows shows for an unsigned installer. This reverses, for Windows, the earlier rule that the README does not tell people how to open an unsigned app. `README.md`, "Install".
 - The course work that comes next is Levels A1 and A2 of Spanish, Mandarin, and French, for Reggie's class, whose students take those three. Andrea writes the Spanish over a few weeks. Reggie writes the Mandarin and the French, and then the German, as his usage allows. German comes after the three. No new version is built or published for this until the A1 and A2 of one language are complete. `docs/brief.md`, "Build phases", 9.
 - Artwork is not a bottleneck. An author chooses it by written standards and does not wait for Reggie, and it is used unapproved with a draft course. He approves it when he certifies the course. The standards are written out as a list. `docs/course.md`, "Artwork".
 - A course by anyone is merged and used as a draft before Reggie reviews it, with the word Draft where it applies. He hears that a level or a course is ready through a pull request, and then decides whether and how to make it official. `docs/course.md`, "Draft and certified courses", `CONTRIBUTING.md`, and the `vet-contribution` skill.

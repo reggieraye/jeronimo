@@ -39,9 +39,19 @@ The app runs on any Mac with macOS 12 or later, with Apple silicon or an Intel p
 1. Download [Jeronimo-mac.dmg](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-mac.dmg) and open it.
 2. Drag Jeronimo to the Applications folder, and open it from there.
 
+### The Windows app
+
+The app runs on a PC with a 64-bit version of Windows 10 or 11.
+
+1. Download [Jeronimo-windows.exe](https://github.com/reggieraye/jeronimo/releases/latest/download/Jeronimo-windows.exe) and open it.
+2. Windows shows a blue screen that says "Windows protected your PC", because the installer is not yet signed. Choose "More info", and then "Run anyway".
+3. Jeronimo installs itself and opens. After that it is in the Start menu.
+
+The Windows app is new and has been tested far less than the Mac app.
+
 ### From the source, on a Mac or on Windows
 
-This is the way to write a course or to change the app. On Windows it is the only way to run Jeronimo for now, since no Windows installer has been released.
+This is the way to write a course or to change the app.
 
 You need three free programs. Install any that you lack, with the choices each installer suggests.
 
