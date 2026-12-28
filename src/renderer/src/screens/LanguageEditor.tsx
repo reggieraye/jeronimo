@@ -70,7 +70,8 @@ export function LanguageEditor({
             <span className="t-body language-name">
               {nameFor(enrollment.code)}
             </span>
-            {manifest?.variants && (
+            {/* A language offered in one accent has no choice to show. */}
+            {manifest?.variants && manifest.variants.length > 1 && (
               <div className="accent">
               <span className="t-label">Accent</span>
               <Dropdown

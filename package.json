@@ -17,11 +17,12 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "simulate": "vitest run tests/engine.test.ts -t \"sixty days\" --silent=false --reporter=verbose",
     "recordings": "electron-vite build && electron . --check=recordings",
-    "dist": "electron-vite build && APPLE_KEYCHAIN_PROFILE=jeronimo-notary electron-builder --mac --publish never"
+    "dist": "electron-vite build && node tools/stage-packs.mjs && APPLE_KEYCHAIN_PROFILE=jeronimo-notary electron-builder --mac --publish never"
   },
   "dependencies": {
     "@fontsource-variable/source-serif-4": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
+    "electron-updater": "^6.8.11",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-fsrs": "^6.0.1"

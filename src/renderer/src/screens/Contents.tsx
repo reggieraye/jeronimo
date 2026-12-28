@@ -111,7 +111,7 @@ export function Contents({
                 <div className="contents-due">
                   <div className="labeled">
                     <p className="t-body">
-                      Today’s reviews take about {reviewMinutes} {reviewMinutes === 1 ? 'minute' : 'minutes'}.
+                      {due} {due === 1 ? 'review' : 'reviews'}, about {reviewMinutes} {reviewMinutes === 1 ? 'minute' : 'minutes'}.
                     </p>
                     {explainReviews && (
                       <p className="t-gloss">Reviews bring back words from your sections, and sentences in which you made an error, shortly before you would forget them.</p>

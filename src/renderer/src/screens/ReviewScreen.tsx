@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import type { Place } from '../../../shared/course';
 import type { LoadedPack, ReviewCard, ReviewResult, ReviewSession } from '../../../shared/types';
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
@@ -13,11 +14,16 @@ interface Queued extends ReviewCard {
 /**
  * One review per screen. A right answer shows a check for a moment and moves on. A wrong one shows
  * the accepted answer at once, and the card returns later in the session.
+ *
+ * The left column is laid out as a lesson's is: the learner's place in the course, a rule, the name Review, and one
+ * line that counts the reviews. The reviews come from every lesson behind that place, so no one lesson is named.
  */
 export function ReviewScreen({
   pack,
   profileId,
   session,
+  place,
+  level,
   onDone,
   onBack,
   onLeave,
@@ -25,6 +31,10 @@ export function ReviewScreen({
   pack: LoadedPack;
   profileId: number;
   session: ReviewSession;
+  /** The learner's place in the course, or null where the next section is not written. */
+  place: Place | null;
+  /** The level the learner is in. */
+  level: string;
   onDone: () => void;
   /** Leaves the reviews for the contents of the course. Answers already given are kept, and the rest stay due. */
   onBack: () => void;
@@ -98,11 +108,26 @@ export function ReviewScreen({
   return (
     <div className="theme section" style={paletteVars(pack.manifest.palette)}>
       <nav className="rail" aria-label="Review">
-        <button className="mark" onClick={onLeave}>
-          <Logotype />
+        <div className="rail-top">
+          <button className="mark" onClick={onLeave}>
+            <Logotype />
+          </button>
+        </div>
+        <button className="t-rail rail-place" onClick={onBack}>
+          <span>Level {place?.level ?? level}</span>
+          {place && (
+            <>
+              <span>
+                Unit {place.unit} of {place.units}
+              </span>
+              <span>{place.lesson > 0 ? `Lesson ${place.lesson} of ${place.lessons}` : 'Review test'}</span>
+            </>
+          )}
         </button>
-        <p className="t-rail-title">Review</p>
         <div className="rail-rule" />
+        <p className="t-rail-title rail-title">Review</p>
+        {/* A card missed earlier comes again after the day's reviews, and is not counted a second time. */}
+        <div className="rail-item t-rail here">{card.again ? 'Missed reviews' : `Review ${Math.min(index + 1, session.cards.length)} of ${session.cards.length}`}</div>
         <div className="rail-spacer" />
         <div className="bar" role="img" aria-label="Review progress">
           <div style={{ width: `${(index / queue.length) * 100}%` }} />

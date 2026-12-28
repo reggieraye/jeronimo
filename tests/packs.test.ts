@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { loadPacks, resolvePackFile } from '../src/main/packs';
+import { loadPacks, resolvePackFile, resolvePicture } from '../src/main/packs';
 import { locate, outline, placeName } from '../src/shared/course';
 import { validatePack } from '../src/shared/validate';
 import { tokenize } from '../src/shared/tokens';
@@ -103,6 +104,20 @@ describe('language packs', () => {
   it('refuses a file path that leaves the packs folder', () => {
     expect(resolvePackFile(root, 'de/pack.json')).not.toBeNull();
     expect(resolvePackFile(root, '../package.json')).toBeNull();
+  });
+
+  it('finds a picture as AVIF where the app carries it so, and its small copy', () => {
+    const staged = mkdtempSync(join(tmpdir(), 'packs-'));
+    mkdirSync(join(staged, 'pl/art/small/640'), { recursive: true });
+    writeFileSync(join(staged, 'pl/art/storks.avif'), '');
+    writeFileSync(join(staged, 'pl/art/small/640/storks.avif'), '');
+    expect(resolvePicture(staged, 'pl/art/storks.jpg')).toEqual({ file: join(staged, 'pl/art/storks.avif'), small: false });
+    expect(resolvePicture(staged, 'pl/art/storks.jpg', 640)).toEqual({ file: join(staged, 'pl/art/small/640/storks.avif'), small: true });
+    // A narrower request is served by the same small copy, and a wider one by the whole picture.
+    expect(resolvePicture(staged, 'pl/art/storks.jpg', 320)).toEqual({ file: join(staged, 'pl/art/small/640/storks.avif'), small: true });
+    expect(resolvePicture(staged, 'pl/art/storks.jpg', 1200)).toEqual({ file: join(staged, 'pl/art/storks.avif'), small: false });
+    expect(resolvePicture(staged, 'pl/art/missing.jpg')).toBeNull();
+    expect(resolvePicture(staged, '../outside.jpg', 640)).toBeNull();
     expect(resolvePackFile(root, 'de/../../package.json')).toBeNull();
   });
 });

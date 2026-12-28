@@ -16,7 +16,7 @@ const HOW_TO_CHANGE = 'To go on to new sections, change the study pattern in Set
 type Stage =
   | { name: 'loading' }
   | { name: 'placement'; placed: boolean }
-  | { name: 'review'; session: ReviewSession }
+  | { name: 'review'; session: ReviewSession; state: StudyState }
   | { name: 'contents'; state: StudyState }
   | { name: 'artwork'; state: StudyState }
   | { name: 'farewell' }
@@ -40,9 +40,9 @@ function remark(pack: LoadedPack, state: StudyState, term: boolean): string | un
 
 /**
  * One sitting with one language. A learner with no place in the course yet is
- * offered the placement test. After that, reviews come first. Then the contents of the
- * course, where the learner continues with the next section. Finishing a
- * section returns to the contents.
+ * offered the placement test. After that, a language always opens at the contents of the
+ * course. The day's reviews are begun from one line there, and never by themselves. The
+ * learner continues with the next section from there too. Finishing a section returns to the contents.
  */
 export function Study({
   pack,
@@ -65,19 +65,20 @@ export function Study({
     setStage({ name: 'contents', state: await bridge().study(profile.id, code) });
   }, [profile.id, code]);
 
-  const startReview = useCallback(async () => {
-    setStage({ name: 'review', session: await bridge().reviewSession(profile.id, code) });
-  }, [profile.id, code]);
+  const startReview = useCallback(
+    async (state: StudyState) => {
+      setStage({ name: 'review', session: await bridge().reviewSession(profile.id, code), state });
+    },
+    [profile.id, code],
+  );
 
   useEffect(() => {
     void (async () => {
       const state = await bridge().study(profile.id, code);
       if (pack.placement && (placement || !state.placed)) setStage({ name: 'placement', placed: state.placed });
-      // The first reviews are explained in the contents before they are begun.
-      else if (state.due > 0 && state.reviewed) await startReview();
       else setStage({ name: 'contents', state });
     })();
-  }, [profile.id, code, pack.placement, placement, startReview]);
+  }, [profile.id, code, pack.placement, placement]);
 
   switch (stage.name) {
     case 'loading':
@@ -87,7 +88,18 @@ export function Study({
       return <Placement pack={pack} profile={profile} placed={stage.placed} onDone={() => void showContents()} onChoose={() => void showContents()} onLeave={onHome} />;
 
     case 'review':
-      return <ReviewScreen pack={pack} profileId={profile.id} session={stage.session} onDone={() => void showContents()} onBack={() => void showContents()} onLeave={onHome} />;
+      return (
+        <ReviewScreen
+          pack={pack}
+          profileId={profile.id}
+          session={stage.session}
+          place={stage.state.next === null ? null : locate(pack, stage.state.next)}
+          level={stage.state.level}
+          onDone={() => void showContents()}
+          onBack={() => void showContents()}
+          onLeave={onHome}
+        />
+      );
 
     case 'contents': {
       const { state } = stage;
@@ -108,8 +120,13 @@ export function Study({
           due={state.due}
           reviewMinutes={state.reviewMinutes}
           explainReviews={!state.reviewed}
-          onReview={() => void startReview()}
-          onOpen={(id, at) => setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, ...(at ? { openAt: at } : {}), state })}
+          onReview={() => void startReview(state)}
+          onOpen={(id, at) => {
+            // Continue opens the lesson at the first page of the part the learner left, so that they see where they are
+            // before they go on. Their furthest place is kept, and going on to it is not counted twice.
+            const resumed = id === state.next && !at ? { part: state.position.part, page: 0 } : at;
+            setStage({ name: 'section', id, position: id === state.next ? state.position : { part: 0, page: 0 }, ...(resumed ? { openAt: resumed } : {}), state });
+          }}
           onArtwork={() => setStage({ name: 'artwork', state })}
           onHome={onHome}
           onSettings={onSettings}

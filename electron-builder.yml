@@ -7,7 +7,9 @@ directories:
   buildResources: build
 files:
   - out/**
-  - packs/**
+  # The packs as `tools/stage-packs.mjs` leaves them, with the pictures as AVIF.
+  - from: dist-packs
+    to: packs
   # The page about the app, which the About window shows.
   - site/index.html
   - site/assets/**
@@ -28,7 +30,10 @@ mac:
     # A disk image, from which the learner drags the app into Applications.
     - target: dmg
       arch: [arm64]
-  artifactName: Jeronimo-mac.dmg
+    # The zip is what the app downloads when it updates itself.
+    - target: zip
+      arch: [arm64]
+  artifactName: Jeronimo-mac.${ext}
   # Signed with the Developer ID Application certificate in the keychain, and notarized by Apple.
   # The notarization credentials are in the keychain, under the profile that `npm run dist` names.
   hardenedRuntime: true
@@ -38,3 +43,8 @@ mac:
   gatekeeperAssess: false
   extendInfo:
     NSMicrophoneUsageDescription: Jeronimo listens while you hold the button to speak.
+# Where the app looks for a newer version of itself. `npm run dist` uploads nothing.
+publish:
+  provider: github
+  owner: reggieraye
+  repo: jeronimo

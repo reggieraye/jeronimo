@@ -1,7 +1,8 @@
 import { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, protocol, safeStorage, session, shell, systemPreferences } from 'electron';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { loadPacks, resolvePackFile } from './packs';
+import { autoUpdater } from 'electron-updater';
+import { loadPacks, resolvePicture } from './packs';
 import { Store } from './store';
 import { KeyVault } from './keys';
 import { Engine } from './engine';
@@ -101,13 +102,24 @@ function createWindow(): void {
 const trialFolder = join(process.resourcesPath, 'trial');
 
 void app.whenReady().then(() => {
+  // The app updates itself and says nothing. At launch it asks whether a newer version has been released,
+  // downloads it in the background, and becomes it when the learner next quits. Nothing about the learner is sent.
+  // Without the network, or with no newer version, nothing happens.
+  if (app.isPackaged) {
+    autoUpdater.autoInstallOnAppQuit = true;
+    autoUpdater.on('error', () => undefined);
+    void autoUpdater.checkForUpdates().catch(() => undefined);
+  }
+
   protocol.handle('pack', (request) => {
     const url = new URL(request.url);
-    const file = resolvePackFile(packsRoot, join(url.hostname, decodeURIComponent(url.pathname)));
-    if (!file) return new Response('Not found', { status: 404 });
-    // A page of many pictures asks for small copies, as ?w=640. Each is made once and kept beside the learner's data.
+    // A page of many pictures asks for small copies, as ?w=640.
     const width = Number(url.searchParams.get('w'));
-    if (width >= 80 && width <= 1600) {
+    const found = resolvePicture(packsRoot, join(url.hostname, decodeURIComponent(url.pathname)), width || undefined);
+    if (!found) return new Response('Not found', { status: 404 });
+    const { file } = found;
+    // The app carries its small copies. From the repository each is made once and kept beside the learner's data.
+    if (!found.small && !file.endsWith('.avif') && width >= 80 && width <= 1600) {
       const folder = join(app.getPath('userData'), 'small-pictures');
       const small = join(folder, `${createHash('sha1').update(`${file}:${statSync(file).mtimeMs}:${width}`).digest('hex')}.jpg`);
       if (!existsSync(small)) {

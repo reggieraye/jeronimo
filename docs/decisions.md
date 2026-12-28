@@ -4,6 +4,12 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- A language's tile always opens the Contents page. The day's reviews are begun from one line there, "23 reviews, about 8 minutes", and never by themselves. Continue opens the lesson at the first page of the part the learner left, in the ordinary lesson screen. This reverses the brief's rule that a tile opens the day's reviews first. `docs/brief.md`, "Contents".
+- The review screen has the left column of a lesson: the learner's place, a rule, the name Review, and a line that counts the reviews. It names no lesson, because the reviews come from every lesson behind the learner. `docs/brief.md`, "Review screen".
+- In Settings, a language offered in one accent shows no accent choice. `src/renderer/src/screens/LanguageEditor.tsx`.
+- The app updates itself and says nothing. At launch it asks whether a newer version has been released, downloads it in the background, and becomes it at the next quit. `electron-updater` is added for this. Reggie accepts updates of up to about 3 GB a few times a year. `docs/brief.md`, "Release".
+- The update check is not described on the page about the app or anywhere a learner reads. It sends nothing about the learner, and the page already carries more technical detail than most readers want.
+- The app carries its artwork as AVIF at quality 75. The JPEG files in the repository stay as the masters, and `tools/stage-packs.mjs` makes the copies when the app is packaged, with one small copy of each picture, 640 pixels wide.
 - Courses stay inside the app, and are not downloaded one by one. Reggie can live with an app of 3 GB that holds everything, and the estimate for nine full courses is about 3.2 GB with the art as JPEG and about 2.3 GB with it as AVIF at quality 75. The plan for downloading languages is set aside unless the estimate passes about 3.5 GB.
 - The app does not warn about privacy or offer switches for it. It is built to send as little as possible, so that no warning is warranted. What it does send is said once, plainly, where the app describes itself.
 - AVIF at quality 45 is rejected for the artwork. Quality 60 was almost indistinguishable from JPEG to Reggie, and he wants a margin above it for sharper eyes.

@@ -1,5 +1,5 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
-import { join, resolve, sep } from 'node:path';
+import { basename, dirname, join, resolve, sep } from 'node:path';
 import { sectionFiles } from '../shared/course';
 import { inVersion } from '../shared/coursetext';
 import type { ArtRecord, GlossEntry, Item, LoadedPack, PackManifest, PackPlacement, Voice } from '../shared/types';
@@ -43,6 +43,24 @@ export function loadPacks(root: string): LoadedPack[] {
 }
 
 /** Resolves a file inside the packs folder, refusing any path that escapes it. */
+/** The width of the one small copy the app carries of each picture. Narrower requests are served by it too. */
+const SMALL_WIDTH = 640;
+
+/**
+ * The file of a picture, at the width asked for if there is one.
+ * In the app the pictures are AVIF, with small copies beside them, made by `tools/stage-packs.mjs`.
+ * In the repository they are JPEG. `small` says whether the file is already the small copy.
+ */
+export function resolvePicture(root: string, relative: string, width?: number): { file: string; small: boolean } | null {
+  const avif = relative.replace(/\.jpe?g$/i, '.avif');
+  if (width && width <= SMALL_WIDTH && avif !== relative) {
+    const small = resolvePackFile(root, join(dirname(avif), 'small', String(SMALL_WIDTH), basename(avif)));
+    if (small) return { file: small, small: true };
+  }
+  const file = resolvePackFile(root, relative) ?? (avif !== relative ? resolvePackFile(root, avif) : null);
+  return file ? { file, small: false } : null;
+}
+
 export function resolvePackFile(root: string, relative: string): string | null {
   const base = resolve(root);
   const target = resolve(base, relative);

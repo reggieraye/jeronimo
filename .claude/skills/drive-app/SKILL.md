@@ -32,6 +32,8 @@ Lists that open, such as the list of languages, need `press`. Ordinary buttons a
 
 `tools/drive/walk.js` presses Continue through a lesson and prints one line a page. It stops where Continue changes nothing or is missing.
 
+`tools/drive/pictures.js` counts the pictures on the Course Art page and names those that did not load. Run it in the packaged app after a change to how its pictures are made.
+
 ## Cautions
 
 - Play, Check answers on an open exercise, and Begin on a conversation call paid services through Reggie's relay. Press them only for a test with a stated aim, inside his budget of 10 dollars a day.
