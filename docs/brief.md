@@ -79,7 +79,7 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 - The app carries its artwork as AVIF. The JPEG files in the repository are the masters.
 - Adults download it from a page of its own, with a few paragraphs by Reggie about the app.
 - Students at SLS get it from the school's Self Service.
-- Mac comes first, for Apple silicon. Windows follows.
+- Mac comes first. One app runs on Apple silicon and on Intel Macs, with macOS 13 or later. Windows follows.
 
 ## Where the build stands
 
