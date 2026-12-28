@@ -684,6 +684,20 @@ textarea.field:focus {
   padding: var(--space-edge) 0;
   background: var(--paper);
 }
+/* The band reaches the foot of the window, so that nothing shows through between it and the edge. */
+.column > .footer::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: var(--space-margin);
+  background: var(--paper);
+}
+/* A page of first-run setup is laid out as the Settings page is: its title stands a block above what follows, and its settings an item apart. */
+.column.setup > .t-section-title {
+  margin-bottom: var(--space-item);
+}
 .choice {
   display: flex;
   align-items: center;

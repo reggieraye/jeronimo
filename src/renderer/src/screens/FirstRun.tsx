@@ -10,7 +10,10 @@ import { Logotype } from '../parts/Logotype';
 const STEPS = ['Profile', 'Languages', 'Preferences', 'Keys'] as const;
 const LATER = 'This can be changed later in Settings.';
 
-/** Four steps, each on its own screen: a profile, its languages, preferences, service keys. */
+/**
+ * Four steps, each on its own screen: a profile, its languages, preferences, service keys.
+ * Each step is laid out as a group of the Settings page is: a setting is its name, its control, and its note.
+ */
 export function FirstRun({
   packs,
   onDone,
@@ -103,7 +106,8 @@ export function FirstRun({
             </button>
           )}
         </div>
-        <div className="page-center">
+        {/* Every step begins at the same height, so that the row of steps does not move from one to the next. */}
+        <div className="page-center from-top">
           <div className="steps">
             {STEPS.map((label, index) => (
               <button
@@ -119,13 +123,11 @@ export function FirstRun({
             ))}
           </div>
 
-          <div className="column">
+          <div className="column setup">
             {step === 0 && (
               <>
                 <h1 className="t-section-title">Create a Profile</h1>
-                <p className="t-body">
-                  Each learner gets their own private profile, stored on their own machine. Only you have access to your data.
-                </p>
+                <p className="t-body">A profile is stored on your computer. Only you have access to your data.</p>
                 <input
                   className="field"
                   autoFocus
@@ -145,24 +147,34 @@ export function FirstRun({
             {step === 2 && (
               <>
                 <h1 className="t-section-title">Global Preferences</h1>
-                <label className="labeled">
-                  <span className="t-label">Minutes a day, from {FULL_MINUTES.join(' to ')}</span>
-                  <input className="field" inputMode="numeric" value={dailyMinutes} onChange={(e) => setDailyMinutes(e.target.value)} />
-                </label>
-                <label className="labeled">
-                  <span className="t-label">Monthly spending limit on the AI tech that runs this app</span>
-                  <span className="with-unit">
-                    <input className="field" inputMode="decimal" value={monthlyLimit} onChange={(e) => setMonthlyLimit(e.target.value)} />
-                    <span className="t-body">USD</span>
-                  </span>
-                </label>
-                <label className="labeled">
-                  <span className="t-label">Passing threshold for tests</span>
-                  <span className="with-unit">
-                    <input className="field" inputMode="numeric" value={passMark} onChange={(e) => setPassMark(e.target.value)} />
-                    <span className="t-body">%</span>
-                  </span>
-                </label>
+                <div className="setting">
+                  <label className="labeled">
+                    <span className="t-label">Minutes a day</span>
+                    <span className="with-unit">
+                      <input className="field short" inputMode="numeric" value={dailyMinutes} onChange={(e) => setDailyMinutes(e.target.value)} />
+                      <span className="t-body">minutes</span>
+                    </span>
+                  </label>
+                  <p className="t-gloss">From {FULL_MINUTES.join(' to ')} minutes.</p>
+                </div>
+                <div className="setting">
+                  <label className="labeled">
+                    <span className="t-label">Monthly spending limit on the AI tech that runs this app</span>
+                    <span className="with-unit">
+                      <input className="field short" inputMode="decimal" value={monthlyLimit} onChange={(e) => setMonthlyLimit(e.target.value)} />
+                      <span className="t-body">USD</span>
+                    </span>
+                  </label>
+                </div>
+                <div className="setting">
+                  <label className="labeled">
+                    <span className="t-label">Passing threshold for tests</span>
+                    <span className="with-unit">
+                      <input className="field short" inputMode="numeric" value={passMark} onChange={(e) => setPassMark(e.target.value)} />
+                      <span className="t-body">%</span>
+                    </span>
+                  </label>
+                </div>
                 <BackupFolder folder={backupFolder} onChange={setBackupFolder} />
                 <p className="t-gloss">{LATER}</p>
               </>
@@ -176,22 +188,11 @@ export function FirstRun({
                     them, and the server keeps none of it. To keep it from passing through, enter keys of your own, here or later.
                   </p>
                 )}
-                  <>
-                <p className="t-body">
-                  Jeronimo needs outside services to run, and each has its own service key. The good news is that this keeps Jeronimo
-                  free, with its source public, and means your data is never stored anywhere but this computer. The “bad” news is that
-                  you have to set up and pay for these services yourself, and each has its own approach to your data.
-                </p>
-                <p className="t-body">
-                  Paste each key, and it is checked at once. Reviews, readings, and drills work without keys. Grading and new audio require
-                  them, and conversation requires all four.
-                </p>
                 <KeyFields
                   status={entered}
                   onAccept={async (service, choice) => setKeys((now) => ({ ...now, [service]: choice }))}
                   onBusy={setChecking}
                 />
-                  </>
                 <p className="t-gloss">{LATER}</p>
               </>
             )}
