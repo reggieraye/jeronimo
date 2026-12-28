@@ -13,7 +13,7 @@ Last written on December 27, 2026.
 | --- | --- | --- |
 | German | A1, all five units (16 lessons). A2, Unit 1 (5 lessons) | None |
 | Spanish | A1, Unit 1 (3 lessons). A2, Unit 1: the lesson on object pronouns. B2, Units 1 and 2 (10 lessons) | A2, "The Preterite and the Imperfect", and B1, "The Present Subjunctive", both written for a class on December 17 |
-| Polish | The placement test. The four partners' portraits. All the artwork, approved on December 28 | The whole course, A1 through C1: 41 units. A1 through B2 have the draft labels off, and C1 carries them. See "The next step" |
+| Polish | The placement test. The four partners' portraits. All the artwork, approved on December 28 | The whole course, A1 through C1: 41 units. No lesson carries the draft label. See "The next step" |
 | French | Three plates and the tile | Three lessons written for a class on December 17 |
 
 - **Every reading** in German, Spanish, and French has a one-line credit with a link, and its full record in `provenance`.
@@ -22,7 +22,7 @@ Last written on December 27, 2026.
 
 ## The next step
 
-**Polish is written through C1.** The last of its 41 units was finished on December 27. Reggie reads Polish C1, and gives his list of small faults in the app. Those are fixed next. The check of the older German and Spanish lessons against the author's brief is in phase 9.
+**Polish is written through C1.** The last of its 41 units was finished on December 27. Reggie approved it to ship on December 28. He gives his list of small faults in the app. Those are fixed next. The check of the older German and Spanish lessons against the author's brief is in phase 9.
 
 **Slang in Spanish and German, to do in phase 9.** Reggie decided on December 26 that every course teaches the slang of the learner's variety, a little in B2 and at least one unit at C1 (`docs/course.md`, "Levels, units, and lessons"). Polish fits. Spanish and German do not yet:
 
@@ -51,7 +51,7 @@ Last written on December 27, 2026.
 
 **Known weaknesses of search:** a short English word such as "by" brings a long list, because it stands in most captions. A form of a word is traced to its dictionary form only when the whole form is typed.
 
-**Polish has no draft labels, and is not yet approved.** On December 25 Reggie had the labels taken off all of Polish for the time being. He has clicked through almost all of it and listened to it, and a native speaker will review it soon. Until he approves the units, treat them as drafts in every other way: no line in `docs/decisions.md` says they are approved. If the review finds faults, the mark `"draft": true` goes back on a lesson in `packs/pl/pack.json` only if he asks.
+**Polish is approved to ship.** On December 28 Reggie had the draft labels taken off all of Polish for good. He found no faults, and he will pass on any that native speakers find, to be corrected then.
 
 The pass over the early answer lists is done. The tales that rest on one source stay as they are told, by Reggie's decision of December 26 that stories stay stories.
 
@@ -59,8 +59,8 @@ Polish stands complete through C1. It is a Christmas present for Reggie's mother
 
 | Units | Where they stand |
 | --- | --- |
-| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 8 | Written, merged, proofread, given review tests, and walked through. The draft labels are off, and Reggie has not yet approved them. Twenty-six units, 128 lessons. A1 through B2 are complete |
-| C1, Units 1 to 15 | Written, merged, proofread, given review tests, and walked through between December 26 and 27. Fifteen units, 75 lessons, and 15 review tests. Their files are drafts and carry the label. What was not verified in each unit is under "Unfinished". The course now ends, so the page that closes a course shows after the last test of C1, Unit 15 |
+| A1, Units 1 to 5. A2, Units 1 to 5. B1, Units 1 to 8. B2, Units 1 to 8 | Written, merged, proofread, given review tests, and walked through. The draft labels are off. Twenty-six units, 128 lessons. A1 through B2 are complete |
+| C1, Units 1 to 15 | Written, merged, proofread, given review tests, and walked through between December 26 and 27. Fifteen units, 75 lessons, and 15 review tests. The draft labels are off. What was not verified in each unit is under "Unfinished". The course now ends, so the page that closes a course shows after the last test of C1, Unit 15 |
 
 ### How a unit is written now
 

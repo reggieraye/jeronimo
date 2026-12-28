@@ -496,7 +496,7 @@ textarea.field:focus {
 /* The mark appears only under the pointer, so a page of text stays quiet. */
 .w:hover,
 .w:focus-visible {
-  border-bottom-color: var(--contrast);
+  border-bottom-color: var(--ink);
 }
 .w .tip {
   display: none;
@@ -507,7 +507,7 @@ textarea.field:focus {
   z-index: 5;
   white-space: nowrap;
   background: color-mix(in srgb, var(--paper) 55%, white);
-  border: 1px solid var(--contrast);
+  border: 1px solid var(--ink);
   border-left-width: 3px;
   padding: var(--space-label) var(--space-edge);
   font-family: var(--font-gloss);

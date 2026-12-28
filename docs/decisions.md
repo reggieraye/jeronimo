@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- The draft labels come off all of Polish for good, C1 included. Reggie found no faults, and the course is good enough to ship. Faults that native speakers find are corrected as they come in. `packs/pl/pack.json`.
+- The box that gives a word's English under the pointer takes the ink of the language, and so does the line under the word. The complementary color is kept for corrections. `src/renderer/src/styles.css`.
 - Reggie approved all the artwork of the Polish course, numbers 48 to 385 on the review page. `packs/pl/art/art.json`.
 
 ## December 26, 2026
