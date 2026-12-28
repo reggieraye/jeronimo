@@ -15,6 +15,7 @@ The detail and examples are below, under "Editorial vision". These rules cover r
 - From B1 the course teaches the vulgar words a learner needs in order to follow ordinary speech. It uses them sparingly, and leaves out the strongest.
 - Facts are real and can be checked. Folklore is the actual folklore of a named people or place, with its source. Invented scenes are plainly invented, and no invented words are presented as a real quotation.
 - A figure from the past may be played in conversation. A living person may be discussed and is not played.
+- Sensitive material is not avoided. It is approached sensitively, and the course does not dwell on atrocities. See "Hard subjects, hostility, and jokes about real people".
 - A writer still in copyright, such as Borges, is discussed, and linked where the text is online. The text itself is not copied in.
 
 ## Writing a lesson
@@ -275,6 +276,18 @@ Limits:
 - Facts are real and carry a source. Folklore is the actual folklore of a named people or place.
 - Invented scenes are plainly invented. No invented words are presented as a real quotation.
 - A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
+
+### Hard subjects, hostility, and jokes about real people
+
+Reggie set these rules on December 28, 2026, after the Polish course, where such passages were cut one by one after they were written. An author applies them while writing.
+
+- **Do not avoid sensitive material. Approach it sensitively.** The course is not on a hair trigger. An author uses reasonable discretion.
+- **Hostility is often fine.** A story hostile to a fictional people, such as the Lilliputians, is fine. A hostile tone toward the Nazis or the guards of the Gulag is fine. A text that criticizes some bandits who come from the east is fine.
+- **Discretion is for contempt aimed at a real people for what they are.** This follows from the rule above on words that insult people for what they are. Where a passage worth reading has such lines, another page is chosen, or the lines are cut and the cut is marked, as the Polish course did.
+- **Jokes about real people are welcome when they are commonly told and not terribly off-color.** A Russian course without Stalin jokes would be senseless, because the learner would lose all sense of Russian humor.
+- **A joke about a living tyrant is allowed, within bounds.** Reggie's example is Putin, in his words "a mass-murderer and an evil man". With someone like him a joke is fine if it is not overtly mean-spirited. His own sayings, and the like from others, may be taught, as long as the context makes it clear that the course does not celebrate the man or endorse his views.
+- **The course does not dwell on atrocities.** In Reggie's words, Jeronimo is "a joyous celebration of culture and patrimony", and dwelling on the low points of human history is not in keeping with its voice. The Katyn massacre, and events like it, can be mentioned in passing, because it is a turning point in Polish history. It is not the focal point of a reading.
+- **No invented line is given to a living figure.** There are already so many real lines that are both innocuous and hilarious, and those are what a course uses.
 - A writer still in copyright is discussed, and linked where the text is online. Borges, who died in 1986, is one. The text is not copied in.
 - The Polish course is the exception, by Reggie's decisions of December 24, 2026. A work that is free in Poland, because its author died more than seventy years ago, may be quoted briefly, copied exactly, with a credit and a link, even where it is still protected in the United States. Julian Tuwim, Konstanty Ildefons Gałczyński, and Witold Pilecki's report of 1945 are the first cases. A writer still protected in Poland is discussed and linked.
 
