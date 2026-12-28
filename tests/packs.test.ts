@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { loadPacks, resolvePackFile, resolvePicture } from '../src/main/packs';
+import { loadPacks, PackShelf, resolvePackFile, resolvePicture } from '../src/main/packs';
 import { locate, outline, placeName } from '../src/shared/course';
 import { validatePack } from '../src/shared/validate';
 import { promptsInEnglish, tokenize } from '../src/shared/tokens';
@@ -195,5 +195,25 @@ describe('prompts in English', () => {
   it('leave a prompt in the language alone when it has a word of English in brackets', () => {
     expect(promptsInEnglish(['t_ (you)', 'trz_ (three)', 'm_asto (city)', 'do w_dzenia'])).toBe(false);
     expect(promptsInEnglish(['Good evening!', 'What’s your name?', 'Where are you from?', 'nine, ten, eleven, twelve'])).toBe(true);
+  });
+});
+
+describe('the shelf of packs', () => {
+  const shelf = new PackShelf(root);
+
+  it('knows every language without its lessons, and reads a course whole when it is wanted', () => {
+    const light = shelf.light();
+    expect(light.map((p) => p.manifest.code)).toEqual(packs.map((p) => p.manifest.code));
+    expect(light.every((p) => p.sections.length === 0 && p.items.length === 0 && Object.keys(p.glosses).length === 0)).toBe(true);
+    // The tile, the list of languages, and Settings need these.
+    const polish = light.find((p) => p.manifest.code === 'pl')!;
+    expect(polish.art.some((a) => a.id === polish.manifest.tile?.art)).toBe(true);
+    expect(polish.placement).toBeDefined();
+
+    const whole = shelf.whole('pl')!;
+    expect(whole.sections.length).toBe(packs.find((p) => p.manifest.code === 'pl')!.sections.length);
+    expect(shelf.whole('pl')).toBe(whole);
+    expect(shelf.whole('xx')).toBeUndefined();
+    expect(shelf.wholeOf(['pl', 'de', 'pl']).map((p) => p.manifest.code)).toEqual(['de', 'pl']);
   });
 });

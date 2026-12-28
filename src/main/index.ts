@@ -2,7 +2,7 @@ import { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, protocol, 
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { autoUpdater } from 'electron-updater';
-import { loadPacks, resolvePicture } from './packs';
+import { PackShelf, resolvePicture } from './packs';
 import { Store } from './store';
 import { KeyVault } from './keys';
 import { Engine } from './engine';
@@ -141,8 +141,11 @@ void app.whenReady().then(() => {
   });
 
   // Packs are read once at launch. They are plain files, so a restart picks up any change.
-  const packs = loadPacks(packsRoot);
-  const engine = new Engine(store, () => packs);
+  // Every language is known at once, without its lessons. The engine and the services see whole the languages that some
+  // learner has added, and each is read from disk the first time it is wanted.
+  const shelf = new PackShelf(packsRoot);
+  const packs = () => shelf.wholeOf(store.profiles().flatMap((p) => p.enrollments.map((e) => e.code)));
+  const engine = new Engine(store, packs);
   // This copy of the app has a name made at random, by which the relay counts what it uses.
   const installation = store.appState('installation') ?? randomUUID();
   store.setAppState('installation', installation);
@@ -151,9 +154,9 @@ void app.whenReady().then(() => {
   const services = new Services(store, vault, fetch, () => new Date(), relayUrl ? { url: relayUrl, installation } : undefined);
   const speech = new Speech(join(app.getPath('userData'), 'audio'), services, join(trialFolder, 'audio'));
   const recordings = new Recordings(join(app.getPath('userData'), 'recordings'));
-  const conversations = new Conversations(store, () => packs, services, speech, recordings, engine);
-  const placements = new Placements(store, () => packs, services, conversations);
-  const assessor = new Assessor(store, () => packs, services, engine);
+  const conversations = new Conversations(store, packs, services, speech, recordings, engine);
+  const placements = new Placements(store, packs, services, conversations);
+  const assessor = new Assessor(store, packs, services, engine);
 
   if (check) {
     void (async () => {
@@ -161,11 +164,11 @@ void app.whenReady().then(() => {
         if (check === 'recordings') {
           const owner = store.current();
           if (owner === null) throw new Error('Recordings are made with the keys of a profile, and there is none');
-          console.log(await prepareRecordings(join(app.getAppPath(), 'trial'), owner, services, packs.filter((p) => p.sections.length > 0)));
+          console.log(await prepareRecordings(join(app.getAppPath(), 'trial'), owner, services, shelf.all().filter((p) => p.sections.length > 0)));
           store.close();
           return app.exit(0);
         }
-        const context = { store, services, vault, fetcher: fetch, packs, packsRoot, folder: join(app.getPath('userData'), 'checks') };
+        const context = { store, services, vault, fetcher: fetch, packs: shelf.all(), packsRoot, folder: join(app.getPath('userData'), 'checks') };
         const report = await (check === 'voices' ? checkVoices(context) : check === 'conversation' ? checkConversation(context) : checkGrading(context));
         console.log(`Report: ${report}`);
         await shell.openPath(report);
@@ -206,10 +209,12 @@ void app.whenReady().then(() => {
     return result.canceled ? null : (result.filePaths[0] ?? null);
   };
 
-  ipcMain.handle('packs', () => packs);
+  // The pages outside a course are given every language without its lessons. A course is given whole when it is opened.
+  ipcMain.handle('packs', () => shelf.light());
+  ipcMain.handle('pack', (_e, code: string) => shelf.whole(code) ?? null);
   ipcMain.handle('study', (_e, id: number, code: string) => engine.study(id, code, new Date()));
   ipcMain.handle('progress', (_e, id: number) =>
-    Object.fromEntries(store.profile(id).enrollments.map((e) => [e.code, packs.some((p) => p.manifest.code === e.code) ? engine.progress(id, e.code) : 0])),
+    Object.fromEntries(store.profile(id).enrollments.map((e) => [e.code, shelf.light().some((p) => p.manifest.code === e.code) ? engine.progress(id, e.code) : 0])),
   );
   ipcMain.handle('saveProgress', (_e, id: number, code: string, sectionId: string, position: Position, finished: boolean) =>
     engine.saveProgress(id, code, sectionId, position, finished, new Date()),
@@ -276,10 +281,10 @@ void app.whenReady().then(() => {
   });
   ipcMain.handle('sponsorshipTold', (_e, id: number) => store.setParameter(id, 'sponsorshipEndTold', true));
   ipcMain.handle('tryKey', (_e, service: Service, choice: KeyChoice) => services.tryKey(service, choice));
-  ipcMain.handle('scores', (_e, id: number) => scores(store, packs, id));
+  ipcMain.handle('scores', (_e, id: number) => scores(store, packs(), id));
   ipcMain.handle('spending', (_e, id: number) => services.spent(id));
   ipcMain.handle('speak', async (_e, id: number, code: string, text: string, turn: number): Promise<Spoken> => {
-    const pack = packs.find((p) => p.manifest.code === code);
+    const pack = shelf.whole(code);
     if (!pack) throw new Error(`No language pack "${code}"`);
     const variant = store.profile(id).enrollments.find((e) => e.code === code)?.variant ?? null;
     const voice = speakerFor(pack, variant, text, turn);

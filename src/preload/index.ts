@@ -3,6 +3,7 @@ import type { Bridge } from '../shared/types';
 
 const bridge: Bridge = {
   packs: () => ipcRenderer.invoke('packs'),
+  pack: (code) => ipcRenderer.invoke('pack', code),
   profiles: () => ipcRenderer.invoke('profiles'),
   createProfile: (input) => ipcRenderer.invoke('createProfile', input),
   selectProfile: (id) => ipcRenderer.invoke('selectProfile', id),

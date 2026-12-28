@@ -605,7 +605,10 @@ export type Spoken = { url: string; speaker: string; accent: string } | { proble
 
 /** What the preload bridge exposes to the interface. */
 export interface Bridge {
+  /** Every language, without its lessons, words, and glosses. */
   packs(): Promise<LoadedPack[]>;
+  /** One language whole, for the course itself. */
+  pack(code: string): Promise<LoadedPack | null>;
   profiles(): Promise<{ profiles: Profile[]; current: number | null }>;
   createProfile(input: NewProfile): Promise<Profile>;
   selectProfile(id: number): Promise<void>;

@@ -309,6 +309,12 @@ describe('checking answers', () => {
     expect(matches('To on, mój brat', ['To on — mój brat.'], true)).toBe(true);
     // Three periods and the single sign for them are the same pause.
     expect(matches('Strzelił i trafił... blisko', ['Strzelił i trafił… blisko.'], true)).toBe(true);
+    // Arabic marks, and vowel marks that a learner adds.
+    expect(matches('أين المحطة', ['أين المحطة؟'], true)).toBe(true);
+    expect(matches('كَتَبَ الولدُ رسالةً', ['كتب الولد رسالة'], true)).toBe(true);
+    // Chinese marks, and spaces typed between characters.
+    expect(matches('你好 我是学生', ['你好，我是学生。'], true)).toBe(true);
+    expect(matches('我是老师', ['我是学生。'], true)).toBe(false);
     // Quotation marks of any kind are not part of an answer.
     expect(matches('"Mój mundur jest nowy."', ['„Mój mundur jest nowy”.'], true)).toBe(true);
     expect(matches('Mój mundur jest nowy', ['„Mój mundur jest nowy”.'], true)).toBe(true);

@@ -8,6 +8,7 @@ import { Profiles } from './screens/Profiles';
 import { Scores } from './screens/Scores';
 import { Settings } from './screens/Settings';
 import { Study } from './screens/Study';
+import { paletteVars } from './theme';
 
 type Route =
   | { name: 'loading' }
@@ -21,7 +22,9 @@ type Route =
 
 export function App() {
   const [route, setRoute] = useState<Route>({ name: 'loading' });
+  // Every language is held without its lessons. A course is fetched whole when the learner opens it, and kept.
   const [packs, setPacks] = useState<LoadedPack[]>([]);
+  const [courses, setCourses] = useState<Record<string, LoadedPack>>({});
   const [profiles, setProfiles] = useState<Profile[]>([]);
   const [profileId, setProfileId] = useState<number | null>(null);
   const [progress, setProgress] = useState<Record<string, number>>({});
@@ -44,6 +47,14 @@ export function App() {
   useEffect(() => {
     if (route.name === 'landing' && profileId !== null) void bridge().progress(profileId).then(setProgress);
   }, [route.name, profileId, profile?.enrollments]);
+
+  const opened = route.name === 'language' ? route.code : null;
+  useEffect(() => {
+    if (opened === null || courses[opened]) return;
+    void bridge()
+      .pack(opened)
+      .then((pack) => pack && setCourses((all) => ({ ...all, [opened]: pack })));
+  }, [opened, courses]);
 
   const finishSetup = async (input: NewProfile, keys: KeyEntry) => {
     const created = await bridge().createProfile(input);
@@ -156,8 +167,12 @@ export function App() {
       return <Scores packs={packs} profile={profile} onBack={() => setRoute({ name: 'settings' })} onHome={home} />;
 
     case 'language': {
-      const pack = packs.find((p) => p.manifest.code === route.code);
-      if (!pack) return <div className="theme" />;
+      const pack = courses[route.code];
+      // The course is being read from disk. The page waits in the colors of the language.
+      if (!pack) {
+        const palette = packs.find((p) => p.manifest.code === route.code)?.manifest.palette;
+        return <div className="theme" style={palette ? paletteVars(palette) : undefined} />;
+      }
       return <Study key={pack.manifest.code} pack={pack} profile={profile} placement={route.placement} onHome={endSession} onSettings={settingsFromCourse} />;
     }
   }

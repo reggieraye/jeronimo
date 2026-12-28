@@ -11,6 +11,13 @@ function tidy(text: string): string {
     // A colon and a dash cannot be heard in a dictation, and no exercise turns on them.
     // The sign for three periods is dropped as the periods are.
     .replace(/[.!?;,:—–…]+/g, ' ')
+    // The same marks as Arabic writes them.
+    .replace(/[،؛؟]+/g, ' ')
+    // Arabic is written without its vowel marks, and a learner who adds them, or the stroke that lengthens a word, is not wrong.
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    // Chinese sets its marks full width and writes no spaces, so its marks and any spaces beside a character are dropped.
+    .replace(/[。，、？！；：「」『』《》（）]+/g, '')
+    .replace(/(?<=\p{Script=Han})\s+|\s+(?=\p{Script=Han})/gu, '')
     .replace(/\s+/g, ' ')
     .trim();
 }
