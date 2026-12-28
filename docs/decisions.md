@@ -4,6 +4,9 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- Courses stay inside the app, and are not downloaded one by one. Reggie can live with an app of 3 GB that holds everything, and the estimate for nine full courses is about 3.2 GB with the art as JPEG and about 2.3 GB with it as AVIF at quality 75. The plan for downloading languages is set aside unless the estimate passes about 3.5 GB.
+- The app does not warn about privacy or offer switches for it. It is built to send as little as possible, so that no warning is warranted. What it does send is said once, plainly, where the app describes itself.
+- AVIF at quality 45 is rejected for the artwork. Quality 60 was almost indistinguishable from JPEG to Reggie, and he wants a margin above it for sharper eyes.
 - Jeronimo is not placed in the Mac App Store for the time being. The store requires the App Sandbox, which means porting and retesting where the app keeps its data, a second certificate and an installer, and a review of every release, and a reviewer may question an app that takes a learner's own keys or uses a relay. A notarized download opens with one dialog, which is enough for now. This is not permanent. `docs/brief.md`, "Release".
 - The Mac app is downloaded as a disk image, in place of a zip. `electron-builder.yml`.
 - The Mac app is signed with Reggie's Developer ID certificate and notarized through the keychain profile `jeronimo-notary`. No secret is in the repository. `electron-builder.yml`, `package.json`.
