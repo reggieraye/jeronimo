@@ -53,7 +53,7 @@ A list of words or a reading may name a `picture`, which is the `id` of a record
 
 ## Exercises
 
-A prompt may list `answers` that are known to be right. They are accepted at once, with no call to a language model, and any other answer is sent to be graded. An exercise marked `fixed` accepts the listed answers and no others, so it is checked without a connection. Mark an exercise `fixed` only when no other answer is right. Outside a test, a word in a prompt shows its gloss on hover. A prompt in a test may list `items`, which return to the learner's reviews when the answer is wrong.
+A prompt may list `answers` that are known to be right. They are accepted at once, with no call to a language model, and any other answer is sent to be graded. An exercise marked `fixed` accepts the listed answers and no others, so it is checked without a connection. Mark an exercise `fixed` only when no other answer is right. Outside a test, a word in a prompt shows its gloss on hover. A prompt in a test may list `items`, which return to the learner's reviews when the answer is wrong. An exercise marked `"glosses": false` draws its prompts without glosses on hover. It is for an exercise where a gloss would give the answer away, such as one that asks the learner to correct a misspelled form whose gloss names the right word. Prompts in a test never show glosses, and prompts in English never do: the app tells them from prompts in the language.
 
 ## The placement test
 

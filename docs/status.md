@@ -87,7 +87,7 @@ A wave of about twenty agents uses most of a five-hour allowance, and the limit 
 
 - **Vulgar words.** The lesson "Vulgar Words, and Their Strength" in B1, Unit 8, is written as its outline planned. It names sixteen words plainly and ranks them. The rude and the very strong ones are for recognition only: no task asks the learner to say or write one, no recording holds one, and their two lists are marked `silent`, a new mark that stops the app from saying a list aloud. A proofreader made five English renderings as strong as the Polish. Reggie has not read it.
 - **The units themselves.** He has clicked through almost all of Polish A1 to B2 and has approved no unit. He has not seen C1.
-- **Three questions from Polish C1, Unit 15.** In the first exercise of `fast-speech` the learner writes out reduced forms such as *czeba* in full, and a hover over the form shows a gloss that names the full form. The unit's test repeats the task with no hover. Hiding the hover in such an exercise would need a change to the app. The site of the state examination board, certyfikatpolski.pl, refuses automated requests, so `the-oral-examination` only points to it, and someone should open it in a browser. The page that closes the course has been seen only through a temporary switch, and nobody has reached it by finishing the last test.
+- **One question from Polish C1, Unit 15.** The page that closes the course has been seen only through a temporary switch, and nobody has reached it by finishing the last test. The other two are settled: the two exercises of `fast-speech` now show no gloss on hover, and Reggie opened certyfikatpolski.pl and found that it works.
 
 After the small faults: the Mac app for his mother. Telling her how to open an unsigned app is a last resort.
 

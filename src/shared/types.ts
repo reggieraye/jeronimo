@@ -130,6 +130,8 @@ export type Block =
       long?: boolean;
       /** Nothing but the listed answers is right, so the exercise is checked without a language model. */
       fixed?: boolean;
+      /** False where a gloss on a prompt would give the answer away. The prompts are then drawn without glosses. */
+      glosses?: boolean;
     }
   /** From B1 the gloss is a definition in the language, and the English is shown on hover. */
   /** `picture` names a small picture in line from the art records. It stands over the list. */

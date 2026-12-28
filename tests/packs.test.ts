@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { loadPacks, resolvePackFile, resolvePicture } from '../src/main/packs';
 import { locate, outline, placeName } from '../src/shared/course';
 import { validatePack } from '../src/shared/validate';
-import { tokenize } from '../src/shared/tokens';
+import { promptsInEnglish, tokenize } from '../src/shared/tokens';
 
 const root = join(__dirname, '..', 'packs');
 const packs = loadPacks(root);
@@ -165,5 +165,35 @@ describe('letters that need a held key', () => {
     expect(listed(['ä', 'ö', 'ß'])).toBe('ä, ö, or ß');
     expect(optionMarks(['¡Hola! ¿Cómo te llamas?']).map((m) => m.mark)).toEqual(['¡', '¿']);
     expect(optionMarks(['Guten Tag!'])).toEqual([]);
+  });
+});
+
+describe('prompts in English', () => {
+  // Every exercise that says "Translate into <the language>" has English prompts, and every one that says "Translate into English" has not.
+  const exercises = packs.flatMap((pack) =>
+    pack.sectionsInEnglish.flatMap((section) =>
+      section.parts.flatMap((part) =>
+        part.pages.flatMap((page) =>
+          page.blocks.flatMap((block) => (block.type === 'exercise' ? [{ where: `${pack.manifest.code} ${section.id}`, name: pack.manifest.name, block }] : [])),
+        ),
+      ),
+    ),
+  );
+
+  it('are told from prompts in the language', () => {
+    const wrong: string[] = [];
+    for (const { where, name, block } of exercises) {
+      const prompts = block.prompts.filter((p) => !p.target).map((p) => p.prompt);
+      if (prompts.length === 0) continue;
+      const found = promptsInEnglish(prompts);
+      if (block.instruction.startsWith(`Translate into ${name}`) && !found) wrong.push(`${where}: taken for the language: ${prompts[0]}`);
+      if (block.instruction.startsWith('Translate into English') && found) wrong.push(`${where}: taken for English: ${prompts[0]}`);
+    }
+    expect(wrong).toEqual([]);
+  });
+
+  it('leave a prompt in the language alone when it has a word of English in brackets', () => {
+    expect(promptsInEnglish(['t_ (you)', 'trz_ (three)', 'm_asto (city)', 'do w_dzenia'])).toBe(false);
+    expect(promptsInEnglish(['Good evening!', 'What’s your name?', 'Where are you from?', 'nine, ten, eleven, twelve'])).toBe(true);
   });
 });

@@ -1,5 +1,6 @@
 import { useContext, type ReactNode } from 'react';
 import { answerPlaces, placeOf } from '../../../shared/places';
+import { promptsInEnglish } from '../../../shared/tokens';
 import type { Block, LoadedPack, Page, PartKind, Section, TableData } from '../../../shared/types';
 import { Credit, PackContext, Prose, Target } from '../text';
 import { Feedback, useAnswers } from './answers';
@@ -82,6 +83,10 @@ function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: Pa
   const toCheck = places.filter((place) => answers.value(place).trim() && !answers.attempt(place));
   const waiting = places.some((place) => answers.attempt(place)?.grade === null);
   const readOnly = test && !answers.taking;
+  // A prompt shows no gloss in a test, where the exercise says a gloss would give the answer away, or where the prompt
+  // is in English. A prompt marked `target` is in the language, whatever its neighbors are.
+  const english = promptsInEnglish(block.prompts.filter((p) => !p.target).map((p) => p.prompt));
+  const plainPrompt = (prompt: { target?: boolean }) => test || block.glosses === false || (english && !prompt.target);
   return (
     <div className="block">
       <p className="t-instruction">
@@ -104,7 +109,7 @@ function Exercise({ block, kind, page, index }: { block: ExerciseBlock; kind: Pa
               <label className="labeled">
                 {prompt.prompt && (
                   <span className="t-prompt">
-                    <Target plain={test}>{prompt.prompt}</Target>
+                    <Target plain={plainPrompt(prompt)}>{prompt.prompt}</Target>
                   </span>
                 )}
                 {block.long ? <textarea aria-label={prompt.prompt ? undefined : block.instruction} {...field} /> : <input {...field} />}
