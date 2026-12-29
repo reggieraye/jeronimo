@@ -654,7 +654,7 @@
               "type": "rule",
               "heading": "Nouns with no ending, and two nouns from one verb",
               "body": [
-                "Some nouns have none of these endings. They are close to the beginning of the verb, and some add a silent *e*. No ending gives their gender, so it is learned with each one.",
+                "Some nouns have none of these endings. Most of them are close to the beginning of the verb, and some add a silent *e*. No ending gives their gender, so it is learned with each one.",
                 "In the table, the nouns that end in *-e* are feminine and the others are masculine, except *la fin*. This is not a rule for every noun. *Le voyage* and *le doute* end in *-e* and are masculine.",
                 "One verb can have two nouns with two meanings. *Arrêter* has *l’arrêt*, which is a stop, and *l’arrestation*, which is what the police do. The noun *le vol* belongs to the two verbs *voler*, and it is both _theft_ and _flight_."
               ],
@@ -965,51 +965,61 @@
                 {
                   "prompt": "Le musée ferme.",
                   "answers": [
-                    "Fermeture du musée"
+                    "Fermeture du musée",
+                    "fermeture du musée"
                   ]
                 },
                 {
                   "prompt": "On a construit un pont.",
                   "answers": [
-                    "Construction d’un pont"
+                    "Construction d’un pont",
+                    "construction d’un pont"
                   ]
                 },
                 {
                   "prompt": "Une statue a disparu.",
                   "answers": [
-                    "Disparition d’une statue"
+                    "Disparition d’une statue",
+                    "disparition d’une statue"
                   ]
                 },
                 {
                   "prompt": "On lance un nouveau quotidien.",
                   "answers": [
-                    "Lancement d’un nouveau quotidien"
+                    "Lancement d’un nouveau quotidien",
+                    "lancement d’un nouveau quotidien"
                   ]
                 },
                 {
                   "prompt": "La police a arrêté trois voleurs.",
                   "answers": [
                     "Arrestation de trois voleurs par la police",
-                    "Arrestation par la police de trois voleurs"
+                    "Arrestation par la police de trois voleurs",
+                    "arrestation de trois voleurs par la police",
+                    "arrestation par la police de trois voleurs"
                   ]
                 },
                 {
                   "prompt": "Les loyers augmentent fortement.",
                   "answers": [
                     "Forte augmentation des loyers",
-                    "Augmentation forte des loyers"
+                    "Augmentation forte des loyers",
+                    "forte augmentation des loyers",
+                    "augmentation forte des loyers"
                   ]
                 },
                 {
                   "prompt": "La reine arrive.",
                   "answers": [
-                    "Arrivée de la reine"
+                    "Arrivée de la reine",
+                    "arrivée de la reine"
                   ]
                 },
                 {
                   "prompt": "On a publié la lettre de Zola.",
                   "answers": [
-                    "Publication de la lettre de Zola"
+                    "Publication de la lettre de Zola",
+                    "publication de la lettre de Zola"
                   ]
                 }
               ]
@@ -1160,11 +1170,11 @@
               "paragraphs": [
                 "En 1894, la justice militaire a condamné un officier français, le capitaine Alfred Dreyfus. Il était accusé d’avoir donné des secrets à l’Allemagne. On l’a envoyé pour toute la vie sur l’île du Diable, près de l’Amérique du Sud. Mais Dreyfus était innocent. Il était juif, et la haine des Juifs a eu sa part dans cette condamnation.",
                 "La preuve la plus importante était une lettre sans nom. En 1896, le colonel Picquart a découvert qu’un autre officier, Esterhazy, l’avait écrite. L’armée n’a pas voulu l’entendre. Au procès d’Esterhazy, en janvier 1898, les juges l’ont déclaré innocent.",
-                "Deux jours plus tard, le 13 janvier, le quotidien L’Aurore a donné toute sa une à une lettre du romancier Émile Zola au président de la République. Zola y accusait plusieurs généraux par leur nom. Son titre était trop long, parce que les vendeurs criaient les titres dans la rue. Georges Clemenceau, qui écrivait dans ce journal, en a trouvé un plus court dans la lettre : « J’accuse…! » D’habitude, L’Aurore vendait moins de trente mille exemplaires. Ce jour-là, on en a vendu au moins deux cent mille en quelques heures.",
+                "Deux jours plus tard, le 13 janvier, le quotidien L’Aurore a donné toute sa une à une lettre du romancier Émile Zola au président de la République. Zola y accusait plusieurs généraux par leur nom. Son titre était trop long, parce que les vendeurs criaient les titres dans la rue. Georges Clemenceau, qui écrivait dans ce journal, en a trouvé un plus court dans la lettre : « J’accuse…! » D’habitude, L’Aurore vendait moins de trente mille exemplaires. Ce jour-là, on en a vendu au moins deux cent mille.",
                 "Zola a été condamné à son tour, et il s’est enfui en Angleterre. L’affaire divisait le pays et les familles. En octobre 1898, la justice a accepté d’étudier l’affaire de nouveau, et L’Aurore a mis à sa une un seul mot, en lettres énormes : « Victoire ». Dreyfus est rentré en 1899. Il a été condamné une deuxième fois, puis libéré par le président. La justice l’a déclaré innocent en 1906. Zola était mort en 1902.",
                 "Voici l’affaire en cinq titres, écrits pour ce cours. 1894 : condamnation du capitaine Dreyfus. 1898 : publication de la lettre de Zola. La même année : départ de Zola pour l’Angleterre. 1899 : retour du capitaine en France. 1906 : Dreyfus déclaré innocent."
               ],
-              "translation": "A Letter on the Front Page\n\nIn 1894, the military courts convicted a French officer, Captain Alfred Dreyfus. He was accused of having given secrets to Germany. He was sent for life to Devil’s Island, near South America. But Dreyfus was innocent. He was Jewish, and hatred of Jews had its part in this conviction.\n\nThe most important evidence was a letter with no name. In 1896, Colonel Picquart discovered that another officer, Esterhazy, had written it. The army did not want to hear him. At Esterhazy’s trial, in January 1898, the judges declared him innocent.\n\nTwo days later, on January 13, the daily newspaper L’Aurore gave its whole front page to a letter from the novelist Émile Zola to the president of the Republic. In it Zola accused several generals by name. His title was too long, because the newspaper sellers shouted the headlines in the street. Georges Clemenceau, who wrote for this newspaper, found a shorter one in the letter: “I accuse…!” Usually, L’Aurore sold fewer than thirty thousand copies. That day, at least two hundred thousand were sold in a few hours.\n\nZola was convicted in his turn, and he fled to England. The affair divided the country and its families. In October 1898, the courts agreed to study the case again, and L’Aurore put a single word on its front page, in enormous letters: “Victory.” Dreyfus came back in 1899. He was convicted a second time, then freed by the president. The courts declared him innocent in 1906. Zola had died in 1902.\n\nHere is the affair in five headlines, written for this course. 1894: conviction of Captain Dreyfus. 1898: publication of Zola’s letter. The same year: departure of Zola for England. 1899: return of the captain to France. 1906: Dreyfus declared innocent.\n\nFour of the five headlines begin with a noun that has no article. The fifth has a participle and no verb. In the story itself, each event is told with a verb.",
+              "translation": "A Letter on the Front Page\n\nIn 1894, the military courts convicted a French officer, Captain Alfred Dreyfus. He was accused of having given secrets to Germany. He was sent for life to Devil’s Island, near South America. But Dreyfus was innocent. He was Jewish, and hatred of Jews had its part in this conviction.\n\nThe most important evidence was a letter with no name. In 1896, Colonel Picquart discovered that another officer, Esterhazy, had written it. The army did not want to hear him. At Esterhazy’s trial, in January 1898, the judges declared him innocent.\n\nTwo days later, on January 13, the daily newspaper L’Aurore gave its whole front page to a letter from the novelist Émile Zola to the president of the Republic. In it Zola accused several generals by name. His title was too long, because the newspaper sellers shouted the headlines in the street. Georges Clemenceau, who wrote for this newspaper, found a shorter one in the letter: “I accuse…!” Usually, L’Aurore sold fewer than thirty thousand copies. That day, at least two hundred thousand were sold.\n\nZola was convicted in his turn, and he fled to England. The affair divided the country and its families. In October 1898, the courts agreed to study the case again, and L’Aurore put a single word on its front page, in enormous letters: “Victory.” Dreyfus came back in 1899. He was convicted a second time, then freed by the president. The courts declared him innocent in 1906. Zola had died in 1902.\n\nHere is the affair in five headlines, written for this course. 1894: conviction of Captain Dreyfus. 1898: publication of Zola’s letter. The same year: departure of Zola for England. 1899: return of the captain to France. 1906: Dreyfus declared innocent.\n\nFour of the five headlines begin with a noun that has no article. The fifth has a participle and no verb. In the story itself, each event is told with a verb.",
               "source": "Written for this course, based on the Wikipedia articles [Affaire Dreyfus](https://fr.wikipedia.org/wiki/Affaire_Dreyfus) and [J’accuse…!](https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6!).",
               "provenance": "Checked on December 29, 2026, against French Wikipedia, Affaire Dreyfus, J’accuse…!, and L’Aurore (journal français, 1897-1914). Dreyfus was convicted by a court-martial on December 22, 1894, on a charge of passing secret documents to Germany, and deported for life to Devil’s Island in French Guiana. The case rested on the handwriting of a single document, the bordereau, and a secret file was given to the judges illegally. Picquart found in 1896 that the hand was that of Esterhazy, and he was sent away to Tunisia. Esterhazy was acquitted on January 11, 1898, and later admitted that he had written the document. The letter appeared on January 13 and filled the front page and a part of page two. Zola’s own title was Lettre à M. Félix Faure, Président de la République. Ernest Vaughan, the director, wanted a title that could be shouted, and Vaughan himself tells that Clemenceau found it. The article Affaire Dreyfus credits Vaughan, and the two others credit Clemenceau. Usual print runs were below 30,000. The article J’accuse…! gives 200,000 to 300,000 copies for that day, so the reading says at least 200,000. The letter names the generals Mercier, Billot, Boisdeffre, Gonse, and Pellieux. Zola was tried in February 1898 and left for England in July. The high court accepted the request for a review on October 29, 1898, and L’Aurore printed Victoire in the same type as J’accuse…! (Affaire Dreyfus, after Boussel, L’Affaire Dreyfus et la presse, page 194). The article dates that number October 29. Dreyfus was convicted again at Rennes on September 9, 1899, was pardoned on September 19, and was cleared on July 12, 1906. Zola died on September 29, 1902. The five headlines at the end are the course’s own."
             }
@@ -1303,13 +1313,13 @@
                 "english": "Listen to the text once without reading it. Then write down the five sentences that are read to you. Write the numbers as words. These are the morning headlines of a French radio station. After each headline without a verb, a full sentence tells the news. The events are invented."
               },
               "text": [
-                "Bonjour à tous, il est sept heures. Voici les titres de ce mercredi. Ouverture d’une nouvelle ligne de train en Bretagne. Le premier train est parti ce matin à six heures. Hausse du prix du pain. À Lyon, la baguette coûte dix centimes de plus.",
+                "Bonjour à tous, il est sept heures. Voici les titres de ce mercredi. Ouverture d’une nouvelle ligne de train en Bretagne. Le premier train est parti ce matin à six heures. Hausse du prix du pain. À Lyon, la baguette coûte maintenant un euro vingt.",
                 "Arrestation de deux voleurs dans un musée de Nantes. La police a trouvé les deux hommes derrière un grand rideau. Ils avaient éteint la lumière, mais un téléphone a sonné. Grève des bus à Dijon. Les chauffeurs ne travailleront pas jeudi. Beaucoup d’élèves iront au lycée à pied.",
-                "Et enfin, football : victoire d’un petit club de montagne en Coupe. La petite équipe a gagné le match trois à deux. Son gardien est boulanger. Remarque, lui, il est content : le prix du pain augmente ! C’étaient les titres de sept heures. Bonne journée à tous."
+                "Et enfin, football : victoire d’un petit club de montagne en Coupe. La petite équipe a gagné le match trois à deux. Son gardien est boulanger. Remarquez, lui, il est content : le prix du pain augmente ! C’étaient les titres de sept heures. Bonne journée à tous."
               ],
               "dictation": [
                 "Le premier train est parti ce matin à six heures.",
-                "À Lyon, la baguette coûte dix centimes de plus.",
+                "À Lyon, la baguette coûte maintenant un euro vingt.",
                 "La police a trouvé les deux hommes derrière un grand rideau.",
                 "Les chauffeurs ne travailleront pas jeudi.",
                 "La petite équipe a gagné le match trois à deux."
