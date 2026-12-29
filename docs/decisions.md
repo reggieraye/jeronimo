@@ -4,6 +4,7 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 29, 2026
 
+- On the Contents page, the Review button stands on the line that counts the reviews, with its middle on the middle of that line. The sentence that says what reviews are stands beneath the two, in lines of even length. `src/renderer/src/styles.css`, `.contents-due`.
 - French goes on to Level B1 as soon as its A2 is written, without waiting for the A1 and A2 of Spanish and Mandarin. `docs/status.md`.
 
 ## December 28, 2026

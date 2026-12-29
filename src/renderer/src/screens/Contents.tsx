@@ -114,18 +114,18 @@ export function Contents({
               {note && <p className="t-body">{note}</p>}
               {due > 0 && (
                 <div className="contents-due">
-                  <div className="labeled">
+                  {/* Reviews come before new material, so while any are due theirs is the one dark button on the page. */}
+                  <div className="contents-due-line">
                     <p className="t-body">
                       {due} {due === 1 ? 'review' : 'reviews'}, about {reviewMinutes} {reviewMinutes === 1 ? 'minute' : 'minutes'}.
                     </p>
-                    {explainReviews && (
-                      <p className="t-gloss">Reviews bring back words from your sections, and sentences in which you made an error, shortly before you would forget them.</p>
-                    )}
+                    <button className="action" onClick={onReview}>
+                      Review
+                    </button>
                   </div>
-                  {/* Reviews come before new material, so while any are due theirs is the one dark button on the page. */}
-                  <button className="action" onClick={onReview}>
-                    Review
-                  </button>
+                  {explainReviews && (
+                    <p className="t-gloss">Reviews bring back words from your sections, and sentences in which you made an error, shortly before you would forget them.</p>
+                  )}
                 </div>
               )}
             </div>

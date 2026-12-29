@@ -1000,12 +1000,22 @@ textarea.field:focus {
   justify-content: space-between;
   gap: var(--space-beside);
 }
-/* The Review button stands on the line that says how long the reviews take, at the right edge, where Continue stands in the rows below. */
+/* The Review button stands on the line that says how long the reviews take, at the right edge, where Continue stands in
+   the rows below, and its middle is the middle of that line. What reviews are is said beneath the two, a label's
+   distance below, in lines of even length. */
 .contents-due {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-label);
+}
+.contents-due-line {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-beside);
+}
+.contents-due .t-gloss {
+  text-wrap: balance;
 }
 
 /* ---------- The placement test ---------- */
