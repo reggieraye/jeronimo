@@ -45,7 +45,8 @@
       "Enchantée",
       "Désolée",
       "[Qq]uand j[’']étais petite",
-      "[Jj]e (ne )?me suis (pas )?\\p{L}+(ée|ie|ise)(?!\\p{L})"
+      "[Jj]e (ne )?me suis (pas )?\\p{L}+(ée|ie|ise)(?!\\p{L})",
+      "[Jj][’']y suis allée"
     ],
     "male": [
       "([Jj]e m[’']appelle|[Jj]e suis|[Mm]oi, c[’']est|[Mm]on prénom est) (Julien|Étienne|Hugo|Louis|Paul|Lucas|Pierre|Jean|Marc|Thomas|Nicolas|Antoine|Léo|Jules|Karim)(?!\\p{L})",
@@ -54,7 +55,8 @@
       "Désolé(?!e)",
       "[Qq]uand j[’']étais petit(?!e)",
       "C[’']est papi|Bises de papi",
-      "[Jj]e (ne )?me suis (pas )?\\p{L}+(é|i|is)(?!\\p{L})(?! (le|la|les|l[’'])\\b)"
+      "[Jj]e (ne )?me suis (pas )?\\p{L}+(é|i|is)(?!\\p{L})(?! (le|la|les|l[’'])\\b)",
+      "[Jj][’']y suis allé(?!e)"
     ]
   },
   "welcome": {
@@ -303,6 +305,36 @@
             {
               "title": "Review Test",
               "file": "sections/unit-a2-2-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "The Future and Giving Orders",
+          "sections": [
+            {
+              "title": "The Simple Future",
+              "file": "sections/simple-future-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Si and Quand with the Future",
+              "file": "sections/si-and-quand-future-fr.json",
+              "draft": true
+            },
+            {
+              "title": "The Imperative with Pronouns",
+              "file": "sections/imperative-with-pronouns-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Y and En, a First Meeting",
+              "file": "sections/y-and-en-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Polite Requests and Advice",
+              "file": "sections/polite-requests-and-advice-fr.json",
               "draft": true
             }
           ]
