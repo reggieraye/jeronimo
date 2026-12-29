@@ -52,7 +52,6 @@ const NOT_YET: Record<string, Measure[]> = {
   'es/perfect-infinitive': ['test'],
   'es/ways-to-guess': ['test'],
   'es/sequence-of-tenses': ['test'],
-  'fr/present-subjunctive-fr': ['test'],
   'fr/unreal-conditions-fr': ['vocabulary', 'exercises', 'test'],
 };
 
