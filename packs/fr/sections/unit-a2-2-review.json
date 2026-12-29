@@ -1,0 +1,789 @@
+{
+  "id": "unit-a2-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: negation, adverbs, and clauses",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Where a verb stands in parentheses, write it in the passé composé. Write a reflexive verb with its pronoun. Where there is no verb in parentheses, write *depuis*, *pendant*, *il y a*, or *dans*. Each of these four is used once. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mes cousines ___ les mains avant le repas. (se laver)",
+                  "answers": [
+                    "se sont lavé",
+                    "Se sont lavé",
+                    "mes cousines se sont lavé",
+                    "Mes cousines se sont lavé",
+                    "Mes cousines se sont lavé les mains avant le repas."
+                  ],
+                  "items": [
+                    "fr.chunk.se-laver-les-mains",
+                    "fr.rule.reflexive-passe-compose-body-part"
+                  ]
+                },
+                {
+                  "prompt": "Ma grand-mère ___ à côté de moi. (s’asseoir)",
+                  "answers": [
+                    "s’est assise",
+                    "S’est assise",
+                    "ma grand-mère s’est assise",
+                    "Ma grand-mère s’est assise",
+                    "Ma grand-mère s’est assise à côté de moi."
+                  ],
+                  "items": [
+                    "fr.verb.s-asseoir",
+                    "fr.rule.reflexive-passe-compose",
+                    "fr.rule.s-asseoir-s-endormir-s-ennuyer"
+                  ]
+                },
+                {
+                  "prompt": "À sept heures, Hugo ___ sa petite sœur. (réveiller)",
+                  "answers": [
+                    "a réveillé",
+                    "A réveillé",
+                    "Hugo a réveillé",
+                    "À sept heures, Hugo a réveillé sa petite sœur."
+                  ],
+                  "items": [
+                    "fr.rule.reflexive-or-avoir"
+                  ]
+                },
+                {
+                  "prompt": "La tante de Julien ___ il y a cinq ans. (mourir)",
+                  "answers": [
+                    "est morte",
+                    "Est morte",
+                    "la tante de Julien est morte",
+                    "La tante de Julien est morte",
+                    "La tante de Julien est morte il y a cinq ans."
+                  ],
+                  "items": [
+                    "fr.verb.mourir",
+                    "fr.rule.naitre-mourir-vivre"
+                  ]
+                },
+                {
+                  "prompt": "Ma cousine travaille dans cet hôpital ___ deux ans, et elle aime son travail.",
+                  "answers": [
+                    "depuis",
+                    "Depuis",
+                    "depuis deux ans",
+                    "Depuis deux ans",
+                    "Ma cousine travaille dans cet hôpital depuis deux ans, et elle aime son travail."
+                  ],
+                  "items": [
+                    "fr.word.depuis",
+                    "fr.noun.travail",
+                    "fr.rule.depuis-with-present",
+                    "fr.rule.depuis-pendant-il-y-a-dans"
+                  ]
+                },
+                {
+                  "prompt": "J’ai acheté ce vélo ___ trois semaines.",
+                  "answers": [
+                    "il y a",
+                    "Il y a",
+                    "il y a trois semaines",
+                    "Il y a trois semaines",
+                    "J’ai acheté ce vélo il y a trois semaines."
+                  ],
+                  "items": [
+                    "fr.chunk.il-y-a-deux-ans",
+                    "fr.rule.depuis-pendant-il-y-a-dans"
+                  ]
+                },
+                {
+                  "prompt": "Paul a habité en Belgique ___ six mois, de janvier à juin.",
+                  "answers": [
+                    "pendant",
+                    "Pendant",
+                    "pendant six mois",
+                    "Pendant six mois",
+                    "Paul a habité en Belgique pendant six mois, de janvier à juin."
+                  ],
+                  "items": [
+                    "fr.word.pendant",
+                    "fr.rule.depuis-pendant-il-y-a-dans"
+                  ]
+                },
+                {
+                  "prompt": "Vite ! Le bus part ___ cinq minutes.",
+                  "answers": [
+                    "dans",
+                    "Dans",
+                    "dans cinq minutes",
+                    "Dans cinq minutes",
+                    "Le bus part dans cinq minutes.",
+                    "Vite ! Le bus part dans cinq minutes."
+                  ],
+                  "items": [
+                    "fr.word.dans",
+                    "fr.rule.dans-from-now",
+                    "fr.rule.depuis-pendant-il-y-a-dans"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again with the negative in parentheses. Where words from the sentence stand before it, the negative takes their place. Change the article if the negative calls for it. Keep the rest as it is. For example, *Paul voit Léa. (Léa : ne … personne)* becomes *Paul ne voit personne.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Emma s’est réveillée à l’heure. (ne … pas)",
+                  "answers": [
+                    "Emma ne s’est pas réveillée à l’heure."
+                  ],
+                  "items": [
+                    "fr.chunk.a-lheure",
+                    "fr.rule.reflexive-passe-compose-negative"
+                  ]
+                },
+                {
+                  "prompt": "Mes parents se sont disputés. (ne … jamais)",
+                  "answers": [
+                    "Mes parents ne se sont jamais disputés."
+                  ],
+                  "items": [
+                    "fr.verb.se-disputer",
+                    "fr.chunk.ne-jamais",
+                    "fr.rule.negatives-in-the-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Il y a du savon dans la salle de bains. (ne … plus)",
+                  "answers": [
+                    "Il n’y a plus de savon dans la salle de bains."
+                  ],
+                  "items": [
+                    "fr.noun.savon",
+                    "fr.chunk.ne-plus",
+                    "fr.rule.de-after-a-negative"
+                  ]
+                },
+                {
+                  "prompt": "Julien a acheté un gâteau ce matin. (un gâteau : ne … rien)",
+                  "answers": [
+                    "Julien n’a rien acheté ce matin.",
+                    "Ce matin, Julien n’a rien acheté."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-rien",
+                    "fr.rule.negatives-in-the-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Hugo a rencontré ses amis au parc. (ses amis : ne … personne)",
+                  "answers": [
+                    "Hugo n’a rencontré personne au parc."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-personne",
+                    "fr.rule.negatives-in-the-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Le facteur est venu ce matin. (le facteur : personne ne)",
+                  "answers": [
+                    "Personne n’est venu ce matin.",
+                    "Ce matin, personne n’est venu."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-personne",
+                    "fr.rule.personne-and-rien-as-subject"
+                  ]
+                },
+                {
+                  "prompt": "Cette chambre a seulement une fenêtre. (seulement : ne … que)",
+                  "answers": [
+                    "Cette chambre n’a qu’une fenêtre."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-que",
+                    "fr.word.seulement",
+                    "fr.rule.ne-que"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Make an adverb from the adjective in parentheses, and put it into its place. Do not put it first. Two of these adverbs do not end in *-ment*. For example, *Hugo mange. (rapide)* becomes *Hugo mange rapidement.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ma tante conduit. (prudent)",
+                  "answers": [
+                    "Ma tante conduit prudemment."
+                  ],
+                  "items": [
+                    "fr.word.prudemment",
+                    "fr.word.prudent",
+                    "fr.rule.adverb-in-emment",
+                    "fr.rule.adverb-after-verb"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons joué. (mauvais)",
+                  "answers": [
+                    "Nous avons mal joué."
+                  ],
+                  "items": [
+                    "fr.word.mal",
+                    "fr.rule.adverb-in-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Elle a fermé la porte. (doux)",
+                  "answers": [
+                    "Elle a fermé la porte doucement.",
+                    "Elle a fermé doucement la porte.",
+                    "Elle a doucement fermé la porte."
+                  ],
+                  "items": [
+                    "fr.word.doucement",
+                    "fr.word.doux",
+                    "fr.rule.adverb-in-ment",
+                    "fr.rule.adverb-in-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Camille a compris la question. (bon)",
+                  "answers": [
+                    "Camille a bien compris la question."
+                  ],
+                  "items": [
+                    "fr.word.bien",
+                    "fr.rule.adverb-in-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Le serveur a répondu. (poli)",
+                  "answers": [
+                    "Le serveur a répondu poliment.",
+                    "Le serveur a poliment répondu."
+                  ],
+                  "items": [
+                    "fr.word.poliment",
+                    "fr.word.poli",
+                    "fr.rule.adverb-in-ment",
+                    "fr.rule.adverb-in-passe-compose"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Make one sentence of the two. Keep the first sentence whole, and join the second to it with *qui*, *que*, *qu’*, or *où*. Leave out the words that the new word replaces.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "J’ai une voisine. Elle est infirmière.",
+                  "answers": [
+                    "J’ai une voisine qui est infirmière."
+                  ],
+                  "items": [
+                    "fr.noun.infirmier",
+                    "fr.rule.qui-in-a-clause",
+                    "fr.rule.qui-or-que"
+                  ]
+                },
+                {
+                  "prompt": "C’est un instrument. Mon oncle fabrique cet instrument.",
+                  "answers": [
+                    "C’est un instrument que mon oncle fabrique.",
+                    "C’est un instrument que fabrique mon oncle."
+                  ],
+                  "items": [
+                    "fr.noun.instrument",
+                    "fr.verb.fabriquer",
+                    "fr.rule.que-in-a-clause",
+                    "fr.rule.qui-or-que"
+                  ]
+                },
+                {
+                  "prompt": "Voici le parc. Les enfants jouent dans ce parc.",
+                  "answers": [
+                    "Voici le parc où les enfants jouent.",
+                    "Voici le parc où jouent les enfants."
+                  ],
+                  "items": [
+                    "fr.rule.ou-in-a-clause"
+                  ]
+                },
+                {
+                  "prompt": "Nous regardons le film. Il a choisi ce film.",
+                  "answers": [
+                    "Nous regardons le film qu’il a choisi."
+                  ],
+                  "items": [
+                    "fr.rule.que-in-a-clause",
+                    "fr.rule.qui-or-que"
+                  ]
+                },
+                {
+                  "prompt": "Voici le train. Il part à midi.",
+                  "answers": [
+                    "Voici le train qui part à midi."
+                  ],
+                  "items": [
+                    "fr.rule.qui-in-a-clause",
+                    "fr.rule.qui-or-que"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "I went to bed early, but I did not sleep well.",
+                  "answers": [
+                    "Je me suis couché tôt, mais je n’ai pas bien dormi.",
+                    "Je me suis couché tôt, mais j’ai mal dormi.",
+                    "Je me suis couché de bonne heure, mais je n’ai pas bien dormi.",
+                    "Je me suis couché de bonne heure, mais j’ai mal dormi.",
+                    "Je me suis couchée tôt, mais je n’ai pas bien dormi.",
+                    "Je me suis couchée tôt, mais j’ai mal dormi.",
+                    "Je me suis couchée de bonne heure, mais je n’ai pas bien dormi.",
+                    "Je me suis couchée de bonne heure, mais j’ai mal dormi.",
+                    "Je suis allé me coucher tôt, mais je n’ai pas bien dormi.",
+                    "Je suis allé me coucher tôt, mais j’ai mal dormi.",
+                    "Je suis allé me coucher de bonne heure, mais je n’ai pas bien dormi.",
+                    "Je suis allé me coucher de bonne heure, mais j’ai mal dormi.",
+                    "Je suis allée me coucher tôt, mais je n’ai pas bien dormi.",
+                    "Je suis allée me coucher tôt, mais j’ai mal dormi.",
+                    "Je suis allée me coucher de bonne heure, mais je n’ai pas bien dormi.",
+                    "Je suis allée me coucher de bonne heure, mais j’ai mal dormi.",
+                    "Je suis allé au lit tôt, mais je n’ai pas bien dormi.",
+                    "Je suis allé au lit tôt, mais j’ai mal dormi.",
+                    "Je suis allé au lit de bonne heure, mais je n’ai pas bien dormi.",
+                    "Je suis allé au lit de bonne heure, mais j’ai mal dormi.",
+                    "Je suis allée au lit tôt, mais je n’ai pas bien dormi.",
+                    "Je suis allée au lit tôt, mais j’ai mal dormi.",
+                    "Je suis allée au lit de bonne heure, mais je n’ai pas bien dormi.",
+                    "Je suis allée au lit de bonne heure, mais j’ai mal dormi."
+                  ],
+                  "items": [
+                    "fr.verb.se-coucher",
+                    "fr.chunk.de-bonne-heure",
+                    "fr.word.bien",
+                    "fr.rule.reflexive-passe-compose",
+                    "fr.rule.adverb-in-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "My aunt was born in Belgium, and she has lived in Paris for ten years.",
+                  "answers": [
+                    "Ma tante est née en Belgique, et elle habite à Paris depuis dix ans.",
+                    "Ma tante est née en Belgique, et elle habite à Paris depuis 10 ans.",
+                    "Ma tante est née en Belgique, et elle habite Paris depuis dix ans.",
+                    "Ma tante est née en Belgique, et elle habite Paris depuis 10 ans.",
+                    "Ma tante est née en Belgique, et elle vit à Paris depuis dix ans.",
+                    "Ma tante est née en Belgique, et elle vit à Paris depuis 10 ans.",
+                    "Ma tante est née en Belgique, et habite à Paris depuis dix ans.",
+                    "Ma tante est née en Belgique, et habite à Paris depuis 10 ans.",
+                    "Ma tante est née en Belgique, et vit à Paris depuis dix ans.",
+                    "Ma tante est née en Belgique, et vit à Paris depuis 10 ans.",
+                    "Ma tante est née en Belgique, et ça fait dix ans qu’elle habite à Paris.",
+                    "Ma tante est née en Belgique, et ça fait dix ans qu’elle vit à Paris.",
+                    "Ma tante est née en Belgique, et ça fait 10 ans qu’elle habite à Paris.",
+                    "Ma tante est née en Belgique, et ça fait 10 ans qu’elle vit à Paris.",
+                    "Ma tante est née en Belgique, et cela fait dix ans qu’elle habite à Paris.",
+                    "Ma tante est née en Belgique, et cela fait dix ans qu’elle vit à Paris.",
+                    "Ma tante est née en Belgique, et cela fait 10 ans qu’elle habite à Paris.",
+                    "Ma tante est née en Belgique, et cela fait 10 ans qu’elle vit à Paris.",
+                    "Ma tante est née en Belgique, et depuis dix ans, elle habite à Paris.",
+                    "Ma tante est née en Belgique, et depuis dix ans, elle habite Paris.",
+                    "Ma tante est née en Belgique, et depuis dix ans, elle vit à Paris.",
+                    "Ma tante est née en Belgique, et depuis 10 ans, elle habite à Paris.",
+                    "Ma tante est née en Belgique, et depuis 10 ans, elle habite Paris.",
+                    "Ma tante est née en Belgique, et depuis 10 ans, elle vit à Paris."
+                  ],
+                  "items": [
+                    "fr.verb.naitre",
+                    "fr.word.depuis",
+                    "fr.rule.naitre-mourir-vivre",
+                    "fr.rule.depuis-with-present"
+                  ]
+                },
+                {
+                  "prompt": "Nobody called this morning, and the package has not arrived yet.",
+                  "answers": [
+                    "Personne n’a téléphoné ce matin, et le colis n’est pas encore arrivé.",
+                    "Personne n’a téléphoné ce matin, et le colis n’est toujours pas arrivé.",
+                    "Personne n’a téléphoné ce matin, et le paquet n’est pas encore arrivé.",
+                    "Personne n’a téléphoné ce matin, et le paquet n’est toujours pas arrivé.",
+                    "Personne n’a appelé ce matin, et le colis n’est pas encore arrivé.",
+                    "Personne n’a appelé ce matin, et le colis n’est toujours pas arrivé.",
+                    "Personne n’a appelé ce matin, et le paquet n’est pas encore arrivé.",
+                    "Personne n’a appelé ce matin, et le paquet n’est toujours pas arrivé.",
+                    "Ce matin, personne n’a téléphoné, et le colis n’est pas encore arrivé.",
+                    "Ce matin, personne n’a téléphoné, et le colis n’est toujours pas arrivé.",
+                    "Ce matin, personne n’a téléphoné, et le paquet n’est pas encore arrivé.",
+                    "Ce matin, personne n’a téléphoné, et le paquet n’est toujours pas arrivé.",
+                    "Ce matin, personne n’a appelé, et le colis n’est pas encore arrivé.",
+                    "Ce matin, personne n’a appelé, et le colis n’est toujours pas arrivé.",
+                    "Ce matin, personne n’a appelé, et le paquet n’est pas encore arrivé.",
+                    "Ce matin, personne n’a appelé, et le paquet n’est toujours pas arrivé."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-personne",
+                    "fr.chunk.ne-pas-encore",
+                    "fr.noun.colis",
+                    "fr.rule.personne-and-rien-as-subject",
+                    "fr.rule.negatives-in-the-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "We never eat meat, and we drink only water.",
+                  "answers": [
+                    "Nous ne mangeons jamais de viande, et nous ne buvons que de l’eau.",
+                    "Nous ne mangeons jamais de viande, et nous buvons seulement de l’eau.",
+                    "Nous ne mangeons jamais de viande, et ne buvons que de l’eau.",
+                    "On ne mange jamais de viande, et on ne boit que de l’eau.",
+                    "On ne mange jamais de viande, et on boit seulement de l’eau."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-jamais",
+                    "fr.chunk.ne-que",
+                    "fr.rule.de-after-a-negative",
+                    "fr.rule.ne-que"
+                  ]
+                },
+                {
+                  "prompt": "My sister is a baker, and the cakes she makes are very good.",
+                  "answers": [
+                    "Ma sœur est boulangère, et les gâteaux qu’elle fait sont très bons.",
+                    "Ma sœur est boulangère, et les gâteaux qu’elle prépare sont très bons.",
+                    "Ma sœur est boulangère, et les gâteaux qu’elle fabrique sont très bons."
+                  ],
+                  "items": [
+                    "fr.noun.boulanger",
+                    "fr.rule.trades-of-men-and-women",
+                    "fr.rule.no-article-after-etre",
+                    "fr.rule.que-in-a-clause"
+                  ]
+                },
+                {
+                  "prompt": "It was raining the day they got married.",
+                  "answers": [
+                    "Il pleuvait le jour où ils se sont mariés.",
+                    "Il pleuvait le jour où elles se sont mariées.",
+                    "Le jour où ils se sont mariés, il pleuvait.",
+                    "Le jour où elles se sont mariées, il pleuvait."
+                  ],
+                  "items": [
+                    "fr.verb.se-marier",
+                    "fr.rule.ou-in-a-clause",
+                    "fr.rule.reflexive-passe-compose"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Mon voisin s’est cassé la jambe il y a deux semaines, et il ne sort plus.",
+                  "target": true,
+                  "answers": [
+                    "My neighbor broke his leg two weeks ago, and he no longer goes out.",
+                    "My neighbor broke his leg two weeks ago, and he does not go out anymore.",
+                    "My neighbor broke his leg two weeks ago, and he doesn’t go out anymore.",
+                    "My neighbor broke his leg two weeks ago, and he does not go out any more.",
+                    "My neighbor broke his leg two weeks ago, and he doesn’t go out any more.",
+                    "My neighbor broke his leg two weeks ago, and he does not go out any longer.",
+                    "My neighbor broke his leg two weeks ago, and he doesn’t go out any longer.",
+                    "My neighbour broke his leg two weeks ago, and he no longer goes out.",
+                    "My neighbour broke his leg two weeks ago, and he does not go out anymore.",
+                    "My neighbour broke his leg two weeks ago, and he doesn’t go out anymore.",
+                    "My neighbour broke his leg two weeks ago, and he does not go out any more.",
+                    "My neighbour broke his leg two weeks ago, and he doesn’t go out any more.",
+                    "My neighbour broke his leg two weeks ago, and he does not go out any longer.",
+                    "My neighbour broke his leg two weeks ago, and he doesn’t go out any longer."
+                  ],
+                  "items": [
+                    "fr.verb.se-casser",
+                    "fr.noun.jambe",
+                    "fr.chunk.il-y-a-deux-ans",
+                    "fr.chunk.ne-plus"
+                  ]
+                },
+                {
+                  "prompt": "Malheureusement, le médecin que tu cherches n’est pas encore arrivé.",
+                  "target": true,
+                  "answers": [
+                    "Unfortunately, the doctor you are looking for has not arrived yet.",
+                    "Unfortunately, the doctor you are looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor you are looking for has not yet arrived.",
+                    "Unfortunately, the doctor you are looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor you are looking for has not come yet.",
+                    "Unfortunately, the doctor you are looking for is not here yet.",
+                    "Unfortunately, the doctor you’re looking for has not arrived yet.",
+                    "Unfortunately, the doctor you’re looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor you’re looking for has not yet arrived.",
+                    "Unfortunately, the doctor you’re looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor you’re looking for has not come yet.",
+                    "Unfortunately, the doctor you’re looking for is not here yet.",
+                    "Unfortunately, the doctor that you are looking for has not arrived yet.",
+                    "Unfortunately, the doctor that you are looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor that you are looking for has not yet arrived.",
+                    "Unfortunately, the doctor that you are looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor that you are looking for has not come yet.",
+                    "Unfortunately, the doctor that you are looking for is not here yet.",
+                    "Unfortunately, the doctor that you’re looking for has not arrived yet.",
+                    "Unfortunately, the doctor that you’re looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor that you’re looking for has not yet arrived.",
+                    "Unfortunately, the doctor that you’re looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor that you’re looking for has not come yet.",
+                    "Unfortunately, the doctor that you’re looking for is not here yet.",
+                    "Unfortunately, the doctor who you are looking for has not arrived yet.",
+                    "Unfortunately, the doctor who you are looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor who you are looking for has not yet arrived.",
+                    "Unfortunately, the doctor who you are looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor who you are looking for has not come yet.",
+                    "Unfortunately, the doctor who you are looking for is not here yet.",
+                    "Unfortunately, the doctor who you’re looking for has not arrived yet.",
+                    "Unfortunately, the doctor who you’re looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor who you’re looking for has not yet arrived.",
+                    "Unfortunately, the doctor who you’re looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor who you’re looking for has not come yet.",
+                    "Unfortunately, the doctor who you’re looking for is not here yet.",
+                    "Unfortunately, the doctor whom you are looking for has not arrived yet.",
+                    "Unfortunately, the doctor whom you are looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor whom you are looking for has not yet arrived.",
+                    "Unfortunately, the doctor whom you are looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor whom you are looking for has not come yet.",
+                    "Unfortunately, the doctor whom you are looking for is not here yet.",
+                    "Unfortunately, the doctor whom you’re looking for has not arrived yet.",
+                    "Unfortunately, the doctor whom you’re looking for hasn’t arrived yet.",
+                    "Unfortunately, the doctor whom you’re looking for has not yet arrived.",
+                    "Unfortunately, the doctor whom you’re looking for hasn’t yet arrived.",
+                    "Unfortunately, the doctor whom you’re looking for has not come yet.",
+                    "Unfortunately, the doctor whom you’re looking for is not here yet."
+                  ],
+                  "items": [
+                    "fr.word.malheureusement",
+                    "fr.noun.medecin",
+                    "fr.chunk.ne-pas-encore",
+                    "fr.rule.que-in-a-clause"
+                  ]
+                },
+                {
+                  "prompt": "Ma cousine est une musicienne qui a vécu dans beaucoup de pays.",
+                  "target": true,
+                  "answers": [
+                    "My cousin is a musician who has lived in many countries.",
+                    "My cousin is a musician who has lived in a lot of countries.",
+                    "My cousin is a musician who has lived in lots of countries.",
+                    "My cousin is a musician who lived in many countries.",
+                    "My cousin is a musician who lived in a lot of countries.",
+                    "My cousin is a musician who lived in lots of countries.",
+                    "My cousin is a musician that has lived in many countries.",
+                    "My cousin is a musician that has lived in a lot of countries.",
+                    "My cousin is a musician that has lived in lots of countries.",
+                    "My cousin is a musician that lived in many countries.",
+                    "My cousin is a musician that lived in a lot of countries.",
+                    "My cousin is a musician that lived in lots of countries."
+                  ],
+                  "items": [
+                    "fr.noun.musicien",
+                    "fr.verb.vivre",
+                    "fr.rule.qui-in-a-clause"
+                  ]
+                },
+                {
+                  "prompt": "Vous n’avez pas d’outils ? Si, ils sont quelque part dans le jardin.",
+                  "target": true,
+                  "answers": [
+                    "You don’t have any tools? Yes, they are somewhere in the garden.",
+                    "You don’t have any tools? Yes, they are somewhere in the yard.",
+                    "You don’t have any tools? Yes, they’re somewhere in the garden.",
+                    "You don’t have any tools? Yes, they’re somewhere in the yard.",
+                    "You don’t have any tools? Yes, we do, they are somewhere in the garden.",
+                    "You don’t have any tools? Yes, we do, they are somewhere in the yard.",
+                    "You don’t have any tools? Yes, we do, they’re somewhere in the garden.",
+                    "You don’t have any tools? Yes, we do, they’re somewhere in the yard.",
+                    "You don’t have any tools? Yes, I do, they are somewhere in the garden.",
+                    "You don’t have any tools? Yes, I do, they are somewhere in the yard.",
+                    "You don’t have any tools? Yes, I do, they’re somewhere in the garden.",
+                    "You don’t have any tools? Yes, I do, they’re somewhere in the yard.",
+                    "You do not have any tools? Yes, they are somewhere in the garden.",
+                    "You do not have any tools? Yes, they are somewhere in the yard.",
+                    "You do not have any tools? Yes, they’re somewhere in the garden.",
+                    "You do not have any tools? Yes, they’re somewhere in the yard.",
+                    "You do not have any tools? Yes, we do, they are somewhere in the garden.",
+                    "You do not have any tools? Yes, we do, they are somewhere in the yard.",
+                    "You do not have any tools? Yes, we do, they’re somewhere in the garden.",
+                    "You do not have any tools? Yes, we do, they’re somewhere in the yard.",
+                    "You do not have any tools? Yes, I do, they are somewhere in the garden.",
+                    "You do not have any tools? Yes, I do, they are somewhere in the yard.",
+                    "You do not have any tools? Yes, I do, they’re somewhere in the garden.",
+                    "You do not have any tools? Yes, I do, they’re somewhere in the yard.",
+                    "You don’t have tools? Yes, they are somewhere in the garden.",
+                    "You don’t have tools? Yes, they are somewhere in the yard.",
+                    "You don’t have tools? Yes, they’re somewhere in the garden.",
+                    "You don’t have tools? Yes, they’re somewhere in the yard.",
+                    "You don’t have tools? Yes, we do, they are somewhere in the garden.",
+                    "You don’t have tools? Yes, we do, they are somewhere in the yard.",
+                    "You don’t have tools? Yes, we do, they’re somewhere in the garden.",
+                    "You don’t have tools? Yes, we do, they’re somewhere in the yard.",
+                    "You don’t have tools? Yes, I do, they are somewhere in the garden.",
+                    "You don’t have tools? Yes, I do, they are somewhere in the yard.",
+                    "You don’t have tools? Yes, I do, they’re somewhere in the garden.",
+                    "You don’t have tools? Yes, I do, they’re somewhere in the yard.",
+                    "You have no tools? Yes, they are somewhere in the garden.",
+                    "You have no tools? Yes, they are somewhere in the yard.",
+                    "You have no tools? Yes, they’re somewhere in the garden.",
+                    "You have no tools? Yes, they’re somewhere in the yard.",
+                    "You have no tools? Yes, we do, they are somewhere in the garden.",
+                    "You have no tools? Yes, we do, they are somewhere in the yard.",
+                    "You have no tools? Yes, we do, they’re somewhere in the garden.",
+                    "You have no tools? Yes, we do, they’re somewhere in the yard.",
+                    "You have no tools? Yes, I do, they are somewhere in the garden.",
+                    "You have no tools? Yes, I do, they are somewhere in the yard.",
+                    "You have no tools? Yes, I do, they’re somewhere in the garden.",
+                    "You have no tools? Yes, I do, they’re somewhere in the yard.",
+                    "Don’t you have any tools? Yes, they are somewhere in the garden.",
+                    "Don’t you have any tools? Yes, they are somewhere in the yard.",
+                    "Don’t you have any tools? Yes, they’re somewhere in the garden.",
+                    "Don’t you have any tools? Yes, they’re somewhere in the yard.",
+                    "Don’t you have any tools? Yes, we do, they are somewhere in the garden.",
+                    "Don’t you have any tools? Yes, we do, they are somewhere in the yard.",
+                    "Don’t you have any tools? Yes, we do, they’re somewhere in the garden.",
+                    "Don’t you have any tools? Yes, we do, they’re somewhere in the yard.",
+                    "Don’t you have any tools? Yes, I do, they are somewhere in the garden.",
+                    "Don’t you have any tools? Yes, I do, they are somewhere in the yard.",
+                    "Don’t you have any tools? Yes, I do, they’re somewhere in the garden.",
+                    "Don’t you have any tools? Yes, I do, they’re somewhere in the yard."
+                  ],
+                  "items": [
+                    "fr.noun.outil",
+                    "fr.chunk.mais-si",
+                    "fr.chunk.quelque-part",
+                    "fr.rule.si-after-a-negative"
+                  ]
+                },
+                {
+                  "prompt": "Rien n’est facile au début, mais on apprend vite.",
+                  "target": true,
+                  "answers": [
+                    "Nothing is easy at the beginning, but you learn quickly.",
+                    "Nothing is easy at the beginning, but you learn fast.",
+                    "Nothing is easy at the beginning, but one learns quickly.",
+                    "Nothing is easy at the beginning, but one learns fast.",
+                    "Nothing is easy at the beginning, but we learn quickly.",
+                    "Nothing is easy at the beginning, but we learn fast.",
+                    "Nothing is easy at the beginning, but people learn quickly.",
+                    "Nothing is easy at the beginning, but people learn fast.",
+                    "Nothing is easy in the beginning, but you learn quickly.",
+                    "Nothing is easy in the beginning, but you learn fast.",
+                    "Nothing is easy in the beginning, but one learns quickly.",
+                    "Nothing is easy in the beginning, but one learns fast.",
+                    "Nothing is easy in the beginning, but we learn quickly.",
+                    "Nothing is easy in the beginning, but we learn fast.",
+                    "Nothing is easy in the beginning, but people learn quickly.",
+                    "Nothing is easy in the beginning, but people learn fast.",
+                    "Nothing is easy at first, but you learn quickly.",
+                    "Nothing is easy at first, but you learn fast.",
+                    "Nothing is easy at first, but one learns quickly.",
+                    "Nothing is easy at first, but one learns fast.",
+                    "Nothing is easy at first, but we learn quickly.",
+                    "Nothing is easy at first, but we learn fast.",
+                    "Nothing is easy at first, but people learn quickly.",
+                    "Nothing is easy at first, but people learn fast.",
+                    "Nothing is easy at the start, but you learn quickly.",
+                    "Nothing is easy at the start, but you learn fast.",
+                    "Nothing is easy at the start, but one learns quickly.",
+                    "Nothing is easy at the start, but one learns fast.",
+                    "Nothing is easy at the start, but we learn quickly.",
+                    "Nothing is easy at the start, but we learn fast.",
+                    "Nothing is easy at the start, but people learn quickly.",
+                    "Nothing is easy at the start, but people learn fast."
+                  ],
+                  "items": [
+                    "fr.chunk.ne-rien",
+                    "fr.noun.debut",
+                    "fr.word.vite",
+                    "fr.rule.personne-and-rien-as-subject"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Ma sœur s’est assise devant le miroir, et elle s’est coiffée.",
+                "Mon oncle est mort il y a longtemps, à l’âge de cinquante ans.",
+                "Personne n’a entendu le bruit, sauf le chien.",
+                "Le train est déjà parti, et il n’y a plus personne ici.",
+                "Le bus est rarement à l’heure, surtout en hiver.",
+                "Voici l’endroit où mon père travaille depuis dix ans."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French. First tell your morning yesterday, with two reflexive verbs in the passé composé. Say one thing that you did not do. Then tell the life of someone in your family. Say when and where this person was born, and say what this person did, with a date or an age. Use *depuis*, *pendant*, or *il y a* once. Last, name a trade that you would like, as in *Je voudrais être médecin*. Say what such a person does, with *C’est une personne qui*, and say where such a person works, with *C’est un endroit où*. In your sentences, use one adverb in *-ment*, and use *jamais*, *rien*, *personne*, or *plus* once. If you write a clause with *que*, put its verb in the present. Write the forms that fit you, such as *je me suis levé* or *je me suis levée*. You may invent what you tell.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.reflexive-passe-compose",
+                    "fr.rule.reflexive-passe-compose-negative",
+                    "fr.rule.naitre-mourir-vivre",
+                    "fr.rule.depuis-pendant-il-y-a-dans",
+                    "fr.rule.years-centuries-and-ages",
+                    "fr.rule.other-negatives",
+                    "fr.rule.adverb-in-ment",
+                    "fr.rule.qui-in-a-clause",
+                    "fr.rule.ou-in-a-clause",
+                    "fr.rule.saying-what-a-word-means"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

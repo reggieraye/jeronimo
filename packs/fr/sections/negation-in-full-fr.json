@@ -345,7 +345,7 @@
                     "label": "*plus*",
                     "cells": [
                       "*Elle n’a plus téléphoné.*",
-                      "She did not call any more."
+                      "She did not call anymore."
                     ]
                   },
                   {
@@ -588,12 +588,14 @@
                   ]
                 },
                 {
-                  "prompt": "Il n’y a ___ dans la rue. Tout le monde dort.",
+                  "prompt": "Qui est dans la rue ? Il n’y a ___. Tout le monde dort.",
                   "answers": [
                     "personne",
                     "Personne",
-                    "Il n’y a personne dans la rue.",
-                    "Il n’y a personne dans la rue. Tout le monde dort."
+                    "Il n’y a personne.",
+                    "Qui est dans la rue ? Il n’y a personne.",
+                    "Il n’y a personne. Tout le monde dort.",
+                    "Qui est dans la rue ? Il n’y a personne. Tout le monde dort."
                   ]
                 },
                 {
@@ -722,7 +724,8 @@
                 {
                   "prompt": "Il y a seulement une clé.",
                   "answers": [
-                    "Il n’y a qu’une clé."
+                    "Il n’y a qu’une clé.",
+                    "Il n’y a qu’une clef."
                   ]
                 },
                 {
@@ -889,7 +892,7 @@
               },
               "prompts": [
                 {
-                  "prompt": "What was Captain Cook’s name for the land that he found?",
+                  "prompt": "What was Captain Cook’s name for this land?",
                   "answers": [
                     "The Island of Desolation.",
                     "Island of Desolation.",
@@ -1001,10 +1004,10 @@
               ],
               "dictation": [
                 "D’abord, il n’y a plus d’eau chaude.",
-                "Nous n’avons qu’une clé.",
                 "Il n’y a rien dans la cuisine, sauf une petite carotte.",
                 "Le gardien n’est jamais là.",
-                "Personne ne répond au téléphone."
+                "Personne ne répond au téléphone.",
+                "Nous n’avons pas encore dormi."
               ]
             }
           ]
