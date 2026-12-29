@@ -188,7 +188,7 @@
                 {
                   "headword": "l’emblème (m.)",
                   "gloss": {
-                    "target": "une image ou un objet officiel qui montre un pays, une ville ou une équipe",
+                    "target": "une image ou un objet qui montre un pays, une ville ou une équipe",
                     "english": "emblem"
                   },
                   "english": {
@@ -436,7 +436,7 @@
               "heading": "Parce que and puisque: a new reason and a known one",
               "body": [
                 "*Parce que* gives a cause that the listener does not know yet. It answers *Pourquoi ?*, as in *Pourquoi est-ce que tu restes ? Parce qu’il pleut.*",
-                "*Puisque* gives a cause that the listener already knows or can see, and it draws a conclusion from it. *Puisque tu es là, aide-moi* is _Since you are here, help me_. The listener knows that he is there. The new part is the request.",
+                "*Puisque* gives a cause that the listener already knows or can see, and it draws a conclusion from it. *Puisque tu es là, aide-moi* is _Since you are here, help me_. The listener knows that already. The new part is the request.",
                 "*Puisque* cannot answer *Pourquoi ?*, because the person who asks does not know the cause. It is often followed by an order, a proposal, or a question.",
                 "The clause with *puisque* usually comes first, and it can also come second, as in *Restons ici, puisqu’il pleut*. *Parce que* usually comes second. Before a vowel, write *parce qu’* and *puisqu’*."
               ],
@@ -901,37 +901,43 @@
                 {
                   "prompt": "J’ai réussi mon examen parce que tu m’as donné des conseils. (tes conseils)",
                   "answers": [
-                    "J’ai réussi mon examen grâce à tes conseils."
+                    "J’ai réussi mon examen grâce à tes conseils.",
+                    "Grâce à tes conseils, j’ai réussi mon examen."
                   ]
                 },
                 {
                   "prompt": "Nous avons raté l’avion parce qu’il y avait un embouteillage. (un embouteillage)",
                   "answers": [
-                    "Nous avons raté l’avion à cause d’un embouteillage."
+                    "Nous avons raté l’avion à cause d’un embouteillage.",
+                    "À cause d’un embouteillage, nous avons raté l’avion."
                   ]
                 },
                 {
                   "prompt": "Il a guéri parce que le médecin l’a aidé. (le médecin)",
                   "answers": [
-                    "Il a guéri grâce au médecin."
+                    "Il a guéri grâce au médecin.",
+                    "Grâce au médecin, il a guéri."
                   ]
                 },
                 {
                   "prompt": "Elle a mal dormi parce que les voisins faisaient du bruit. (le bruit des voisins)",
                   "answers": [
-                    "Elle a mal dormi à cause du bruit des voisins."
+                    "Elle a mal dormi à cause du bruit des voisins.",
+                    "À cause du bruit des voisins, elle a mal dormi."
                   ]
                 },
                 {
                   "prompt": "Nous avons gagné parce que les joueurs ont fait des efforts. (les efforts des joueurs)",
                   "answers": [
-                    "Nous avons gagné grâce aux efforts des joueurs."
+                    "Nous avons gagné grâce aux efforts des joueurs.",
+                    "Grâce aux efforts des joueurs, nous avons gagné."
                   ]
                 },
                 {
                   "prompt": "Le bateau s’est perdu parce qu’il y avait du brouillard. (le brouillard)",
                   "answers": [
-                    "Le bateau s’est perdu à cause du brouillard."
+                    "Le bateau s’est perdu à cause du brouillard.",
+                    "À cause du brouillard, le bateau s’est perdu."
                   ]
                 }
               ]
@@ -1091,13 +1097,13 @@
               "picture": "cantando-triumphat-gallus",
               "paragraphs": [
                 "« Cocorico ! » C’est le cri du coq. C’est aussi ce que disent les Français, souvent pour rire, quand leur équipe gagne. Sur le maillot de l’équipe de France de rugby, il y a un coq. Mais pourquoi un coq, et pas un lion ?",
-                "C’est à cause d’un jeu de mots. En latin, « gallus » voulait dire « coq », et « Gallus » voulait dire « Gaulois », c’est-à-dire un habitant de la Gaule. Une grande partie de ce pays est devenue la France. Comme les deux mots étaient pareils, les poètes romains en riaient déjà. Au douzième siècle, les ennemis du roi de France ont repris la blague. Puisque les Français étaient des Gaulois, c’étaient des coqs, et ils étaient trop fiers !",
+                "C’est à cause d’un jeu de mots. En latin, « gallus » voulait dire « coq », et « Gallus » voulait dire « Gaulois », c’est-à-dire un habitant de la Gaule. Une grande partie de ce pays est devenue la France. Comme les deux mots étaient pareils, les poètes romains faisaient déjà ce jeu de mots. Au douzième siècle, les ennemis du roi de France ont repris la blague. Selon eux, puisque les Français étaient des Gaulois, c’étaient des coqs, et ils étaient trop fiers !",
                 "Pourtant, le coq est resté. À partir de la Renaissance, on le voit sur des images du roi, car c’était un symbole chrétien : le coq annonce la lumière du jour. La Révolution l’a aimé aussi. Napoléon, lui, l’a refusé. Selon lui, le coq « n’a point de force ». Il a préféré l’aigle.",
                 "En juillet 1830, après une autre révolution, le coq est revenu sur les drapeaux de la garde nationale. Ensuite, la Troisième République l’a mis sur ses pièces d’or. C’est aussi grâce à elle qu’on voit un grand coq sur une grille du palais de l’Élysée, chez le président.",
                 "Le coq des clochers a une autre histoire. On le trouve partout en Europe de l’Ouest, et pas seulement en France. Une des explications vient des Évangiles : Pierre dit trois fois qu’il ne connaît pas Jésus, et un coq chante.",
                 "Le coq est-il l’emblème officiel de la nation ? Non. La Constitution de 1958 parle du drapeau, de l’hymne et de la devise, mais elle ne dit rien du coq. Les supporters, eux, ont déjà choisi."
               ],
-              "translation": "Why a Rooster?\n\n“Cock-a-doodle-doo!” That is the cry of the rooster. It is also what the French say, often as a joke, when their team wins. On the jersey of the French rugby team there is a rooster. But why a rooster, and not a lion?\n\nIt is because of a play on words. In Latin, *gallus* meant “rooster,” and *Gallus* meant “Gaul,” that is, an inhabitant of the country of Gaul. A large part of this country became France. As the two words were the same, the Roman poets were already laughing about it. In the twelfth century, the enemies of the king of France took up the joke again. Since the French were Gauls, they were roosters, and they were too proud!\n\nAnd yet the rooster stayed. From the Renaissance on, it can be seen in images of the king, for it was a Christian symbol. The rooster announces the light of day. The Revolution liked it too. Napoleon refused it. According to him, the rooster “has no strength.” He preferred the eagle.\n\nIn July 1830, after another revolution, the rooster came back on the flags of the National Guard. Then the Third Republic put it on its gold coins. It is also thanks to the Third Republic that one sees a large rooster on a gate of the Élysée palace, where the president lives.\n\nThe rooster of the church towers has another history. It is found everywhere in Western Europe, and not only in France. One of the explanations comes from the Gospels. Peter says three times that he does not know Jesus, and a rooster crows.\n\nIs the rooster the official emblem of the nation? No. The Constitution of 1958 speaks of the flag, the anthem, and the motto, but it says nothing of the rooster. The supporters have already chosen.\n\nLook at the words of cause. *Comme* opens its sentence, *car* stands in the middle, and *puisque* gives a reason that the enemies of the king took for granted. *Ne … point* is an old form of *ne … pas*.",
+              "translation": "Why a Rooster?\n\n“Cock-a-doodle-doo!” That is the cry of the rooster. It is also what the French say, often as a joke, when their team wins. On the jersey of the French rugby team there is a rooster. But why a rooster, and not a lion?\n\nIt is because of a play on words. In Latin, *gallus* meant “rooster,” and *Gallus* meant “Gaul,” that is, an inhabitant of the country of Gaul. A large part of this country became France. As the two words were the same, the Roman poets were already making this play on words. In the twelfth century, the enemies of the king of France took up the joke again. According to them, since the French were Gauls, they were roosters, and they were too proud!\n\nAnd yet the rooster stayed. From the Renaissance on, it can be seen in images of the king, for it was a Christian symbol. The rooster announces the light of day. The Revolution liked it too. Napoleon refused it. According to him, the rooster “has no strength.” He preferred the eagle.\n\nIn July 1830, after another revolution, the rooster came back on the flags of the National Guard. Then the Third Republic put it on its gold coins. It is also thanks to the Third Republic that one sees a large rooster on a gate of the Élysée palace, where the president lives.\n\nThe rooster of the church towers has another history. It is found everywhere in Western Europe, and not only in France. One of the explanations comes from the Gospels. Peter says three times that he does not know Jesus, and a rooster crows.\n\nIs the rooster the official emblem of the nation? No. The Constitution of 1958 speaks of the flag, the anthem, and the motto, but it says nothing of the rooster. The supporters have already chosen.\n\nLook at the words of cause. *Comme* opens its sentence, *car* stands in the middle, and *puisque* gives a reason that the enemies of the king took for granted. *Ne … point* is an old form of *ne … pas*.",
               "source": "Written for this course, based on the page [Le coq](https://www.elysee.fr/la-presidence/le-coq) of the French presidency.",
               "provenance": "Checked on December 29, 2026. Site of the French presidency, Le coq (updated December 14, 2022): the play on the Latin word gallus, both Gaulish and rooster; the rooster in images of the king from the Renaissance on; its popularity from the Revolution on; the words of Napoleon, Le coq n’a point de force, il ne peut être l’image d’un empire tel que la France; the ordinance of July 30, 1830, that put it on the buttons and the flags of the National Guard; the seal and the gold coins of the Third Republic, and the gate of the park of the Élysée. French Wikipedia, Symbolisme du coq: the Roman poets who made the play on words, the writers of the twelfth century in the service of the king of England or of the German emperor who took it up to say that the French were as proud as the bird, and the roosters of church towers all over Western Europe, with the denial of Peter in the Gospels as one of several explanations. English Wikipedia, Gallic rooster: the Christian symbol taken up by the kings of France, the rooster that announces the day, the jersey of the rugby team, the 20-franc gold coins of 1899 to 1914, and the eagle of Napoleon. French Wikipedia, Coq gaulois and Emblèmes de la France: cocorico, often ironic; the rooster was never chosen as an official symbol; article 2 of the Constitution of 1958 names the flag, the anthem, and the motto."
             }
@@ -1110,7 +1116,7 @@
               "channel": "authentic",
               "title": "Voilà justement ce qui fait que votre fille est muette.",
               "paragraphs": [],
-              "translation": "That is exactly what makes your daughter unable to speak.\n\nThe line is from *Le Médecin malgré lui*, _The Doctor in Spite of Himself_, a comedy by Molière. It was first played in Paris in August 1666. Sganarelle cuts wood for a living, and he has been forced to play the doctor. A rich man, Géronte, asks him why his daughter has lost her voice. Sganarelle has no idea. He gives a long explanation in Latin that makes no sense, and he ends it with this line.\n\n*Ce qui fait que* is a way to give a cause. It is followed by the indicative, and word for word it is _what makes it that_. *Muet*, *muette* is said of a person who cannot speak. *Justement* means _exactly_ here.\n\nThe French still say *Et voilà pourquoi votre fille est muette* after an explanation that explains nothing.",
+              "translation": "That is exactly what makes your daughter unable to speak.\n\nThe line is from *Le Médecin malgré lui*, _The Doctor in Spite of Himself_, a comedy by Molière. It was first played in Paris in August 1666. Sganarelle cuts wood for a living, and he has been forced to play the doctor. A rich man, Géronte, asks him why his daughter has lost her voice. Sganarelle has no idea. He gives a long explanation, full of false Latin, that makes no sense, and he ends it with this line.\n\n*Ce qui fait que* is a way to give a cause. It is followed by the indicative, and word for word it is _what makes it that_. *Muet*, *muette* is said of a person who cannot speak. *Justement* means _exactly_ here.\n\nThe French still say *Et voilà pourquoi votre fille est muette* after an explanation that explains nothing.",
               "source": "Molière, [Le Médecin malgré lui](https://fr.wikisource.org/wiki/Le_M%C3%A9decin_malgr%C3%A9_lui/Acte_II), Act II, from the edition of Charles Louandre, 1910.",
               "provenance": "Copied on December 29, 2026, from French Wikisource, Molière, Œuvres complètes, Charles Louandre, 1910, volume 2, Le Médecin malgré lui, Act II, in the scene of the consultation, which is scene 4 in the outline and in French Wikipedia. The line ends a speech of Sganarelle and is a whole sentence there. First performance on August 6, 1666, at the Théâtre du Palais-Royal, according to French Wikipedia. The saying Voilà pourquoi votre fille est muette, and its use of a muddled argument, are in the French Wiktionary, which gives this line as its origin. Molière died in 1673."
             }
@@ -1260,14 +1266,14 @@
               "text": [
                 "Allô, Nadia ? Je suis encore à la gare, sur le quai. Mon train a quarante minutes de retard à cause d’une panne d’électricité. Tu entends l’annonce derrière moi ? « En raison d’une panne, le train pour Lyon partira à neuf heures dix. » Ils la répètent toutes les cinq minutes !",
                 "La réunion est à dix heures, n’est-ce pas ? Puisque la réunion ne peut pas commencer sans moi, est-ce qu’on peut attendre onze heures ? Il y a un autre train dans dix minutes. Comme ce train est plein, je n’ai pas le choix. J’ai demandé, et il n’y a plus une seule place.",
-                "Merci d’avoir préparé les dossiers. Grâce à toi, les dossiers seront prêts quand j’arriverai. Sans toi, il faudrait tout annuler. Bon, puisque j’ai le temps, je vais prendre un café. Il faut dire que mon réveil a sonné à cinq heures ! À tout à l’heure, Nadia."
+                "Merci d’avoir préparé les dossiers. Grâce à toi, les dossiers seront prêts quand j’arriverai. Sans toi, il faudrait tout annuler. Bon, puisque j’ai le temps, je vais prendre un café. Il faut dire que ma journée a commencé à cinq heures ! À tout à l’heure, Nadia."
               ],
               "dictation": [
                 "Mon train a quarante minutes de retard à cause d’une panne d’électricité.",
                 "Puisque la réunion ne peut pas commencer sans moi, est-ce qu’on peut attendre onze heures ?",
                 "J’ai demandé, et il n’y a plus une seule place.",
                 "Grâce à toi, les dossiers seront prêts quand j’arriverai.",
-                "Il faut dire que mon réveil a sonné à cinq heures !"
+                "Il faut dire que ma journée a commencé à cinq heures !"
               ]
             }
           ]

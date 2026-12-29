@@ -542,8 +542,8 @@
                   "gloss": "Although the island is small, it has an airport."
                 },
                 {
-                  "target": "L’île a un aéroport, *alors que* sa voisine *est* sans route.",
-                  "gloss": "The island has an airport, whereas its neighbor is without a road."
+                  "target": "L’île a un aéroport, *alors que* sa voisine n’*a* pas de route.",
+                  "gloss": "The island has an airport, whereas its neighbor has no road."
                 }
               ]
             }
@@ -831,7 +831,8 @@
                   "answers": [
                     "malgré",
                     "Malgré",
-                    "Malgré la nuit, les enfants jouent encore dehors."
+                    "Malgré la nuit, les enfants jouent encore dehors.",
+                    "malgré la nuit, les enfants jouent encore dehors."
                   ]
                 },
                 {
@@ -850,7 +851,8 @@
                   "answers": [
                     "au lieu de",
                     "Au lieu de",
-                    "Au lieu de prendre l’ascenseur, je monte à pied."
+                    "Au lieu de prendre l’ascenseur, je monte à pied.",
+                    "au lieu de prendre l’ascenseur, je monte à pied."
                   ]
                 },
                 {
@@ -862,7 +864,8 @@
                     "contrairement à",
                     "Contrairement à",
                     "contrairement à mes voisins",
-                    "Contrairement à mes voisins"
+                    "Contrairement à mes voisins",
+                    "contrairement à mes voisins, je n’aime pas le ski."
                   ]
                 },
                 {
@@ -898,7 +901,8 @@
                     "Au lieu d’",
                     "Au lieu d’écouter le guide, il regarde les cocotiers.",
                     "au lieu d’écouter",
-                    "Au lieu d’écouter"
+                    "Au lieu d’écouter",
+                    "au lieu d’écouter le guide, il regarde les cocotiers."
                   ]
                 },
                 {
@@ -1121,11 +1125,11 @@
               "paragraphs": [
                 "La France est une république. En 1793, elle a même coupé la tête de son ancien roi, Louis XVI. Pourtant, il y a trois royaumes sur son territoire. Ils sont à Wallis et à Futuna, des îles lointaines du Pacifique, entre les Fidji et les Samoa. Malgré les seize mille kilomètres qui les séparent de Paris, leurs habitants sont des citoyens français. En 2023, ils étaient environ onze mille.",
                 "En 1887 et en 1888, une reine de Wallis et deux rois de Futuna ont demandé la protection de la France. En 1959, les habitants ont voté, et presque tous ont choisi la République. Au lieu de faire disparaître les royaumes, une loi de 1961 a reconnu les rois et promis de respecter les coutumes.",
-                "C’est pourquoi la vie est si différente là-bas. En France, chaque village a un maire, alors qu’à Wallis il a un chef coutumier. En France, on peut vendre son jardin, tandis qu’à Wallis il est impossible de vendre une terre. La plupart des terres appartiennent à des familles. Et en 2021, il n’y avait pas d’impôt sur le salaire.",
+                "C’est pourquoi la vie est si différente là-bas. En France, chaque village a un maire, alors qu’à Wallis il a un chef coutumier. En France, on peut vendre son jardin, tandis qu’à Wallis il est impossible de vendre une terre. La plupart des terres appartiennent à des familles. Et en 2021, il n’y avait pas d’impôt sur le revenu.",
                 "Contrairement aux rois d’autrefois, un roi de Wallis ou de Futuna ne reçoit pas le trône de son père. Ce sont les familles nobles qui le choisissent, et elles peuvent aussi lui enlever la couronne. C’est déjà arrivé plusieurs fois. Quatre femmes ont régné à Wallis. L’État a un préfet dans les îles. Il préside un conseil où les trois rois sont vice-présidents.",
-                "Cependant, la première place n’est pas toujours pour le préfet. En 2014, des sénateurs français sont venus à la fête du Territoire. On a préparé le kava, une boisson qu’on fait avec une plante du Pacifique. À la cérémonie, la première coupe était pour le roi, et la dernière pour le préfet. Ce sont les deux places les plus importantes."
+                "Cependant, la première place n’est pas toujours pour le préfet. En 2014, des sénateurs français sont venus à la fête du Territoire. On a préparé le kava, une boisson qu’on fait avec une plante du Pacifique. À la cérémonie, la première coupe était pour le roi de Wallis, et la dernière pour le préfet. Ce sont les deux places les plus importantes."
               ],
-              "translation": "Three Kings in the Republic\n\nFrance is a republic. In 1793, it even cut off the head of its former king, Louis XVI. And yet there are three kingdoms on its territory. They are in Wallis and in Futuna, faraway islands in the Pacific, between Fiji and Samoa. In spite of the sixteen thousand kilometers that separate them from Paris, their inhabitants are French citizens. In 2023, there were about eleven thousand of them.\n\nIn 1887 and 1888, a queen of Wallis and two kings of Futuna asked for the protection of France. In 1959, the inhabitants voted, and almost all of them chose the Republic. Instead of making the kingdoms disappear, a law of 1961 recognized the kings and promised to respect the customs.\n\nThat is why life is so different there. In France, every village has a mayor, whereas in Wallis it has a customary chief. In France, one can sell one’s garden, while in Wallis it is impossible to sell land. Most of the land belongs to families. And in 2021, there was no tax on wages.\n\nUnlike the kings of the past, a king of Wallis or of Futuna does not receive the throne from his father. It is the noble families who choose him, and they can also take the crown away from him. This has already happened several times. Four women have reigned in Wallis. The state has a prefect in the islands. He presides over a council where the three kings are vice presidents.\n\nHowever, the first place is not always for the prefect. In 2014, French senators came to the festival of the Territory. People prepared kava, a drink that is made with a plant of the Pacific. At the ceremony, the first cup was for the king, and the last was for the prefect. Those are the two most important places.\n\n*Roi* is a French translation. The kings are called *hau* in the language of Wallis and *sau* in the language of Futuna. The prefect’s own title in the islands is *administrateur supérieur*.",
+              "translation": "Three Kings in the Republic\n\nFrance is a republic. In 1793, it even cut off the head of its former king, Louis XVI. And yet there are three kingdoms on its territory. They are in Wallis and in Futuna, faraway islands in the Pacific, between Fiji and Samoa. In spite of the sixteen thousand kilometers that separate them from Paris, their inhabitants are French citizens. In 2023, there were about eleven thousand of them.\n\nIn 1887 and 1888, a queen of Wallis and two kings of Futuna asked for the protection of France. In 1959, the inhabitants voted, and almost all of them chose the Republic. Instead of making the kingdoms disappear, a law of 1961 recognized the kings and promised to respect the customs.\n\nThat is why life is so different there. In France, every village has a mayor, whereas in Wallis it has a customary chief. In France, one can sell one’s garden, while in Wallis it is impossible to sell land. Most of the land belongs to families. And in 2021, there was no income tax.\n\nUnlike the kings of the past, a king of Wallis or of Futuna does not receive the throne from his father. It is the noble families who choose him, and they can also take the crown away from him. This has already happened several times. Four women have reigned in Wallis. The state has a prefect in the islands. He presides over a council where the three kings are vice presidents.\n\nHowever, the first place is not always for the prefect. In 2014, French senators came to the festival of the Territory. People prepared kava, a drink that is made with a plant of the Pacific. At the ceremony, the first cup was for the king of Wallis, and the last was for the prefect. Those are the two most important places.\n\n*Roi* is a French translation. The kings are called *hau* in the language of Wallis and *sau* in the language of Futuna. The prefect’s own title in the islands is *administrateur supérieur*.",
               "source": "Written for this course, based on the Wikipedia article [Rois coutumiers de Wallis-et-Futuna](https://fr.wikipedia.org/wiki/Rois_coutumiers_de_Wallis-et-Futuna).",
               "provenance": "Checked on December 29, 2026. Three customary kingdoms, Uvea on Wallis, and Alo and Sigave on Futuna and Alofi; 16,000 km from metropolitan France; Fiji to the southwest and Samoa to the east; 11,151 inhabitants in 2023; treaty of protectorate signed by the queen of Wallis and ratified on April 5, 1887, and the request of the two kings of Futuna a year later; the noble families choose the kings and can remove them; no communes, but village chiefs (French Wikipedia, Wallis-et-Futuna, Royaumes coutumiers de Wallis-et-Futuna, and Statut de Wallis-et-Futuna de 1961). The office does not pass by inheritance; depositions are common; four women have held the office in Uvea (French Wikipedia, Rois coutumiers de Wallis-et-Futuna). It is impossible to sell land (French Wikipedia, Politique à Wallis-et-Futuna; Senate report no. 103, 2014-2015, which adds that the greater part of the island territory is divided into family properties). Law no. 61-814 of July 29, 1961, consolidated text on the site of the administration of the islands: article 2, French nationality and the rights of a French citizen; article 3, respect for beliefs and customs; the law names the kings as the three traditional chiefs, Hau or Sau; article 10, a territorial council presided over by the administrateur supérieur, with the three traditional chiefs (Hau or Sau) as vice presidents. Referendum of December 22, 1959: 94.12 percent of the votes for entry into the Republic; since 1987 the administrateur supérieur has come from the corps of prefects; at the ceremony of the kava for the festival of the Territory, to which the senators were invited for its fifty-third anniversary, the first cup is served to the Lavelua and the last to the administrateur supérieur, and these are the two most important ranks (Senate report no. 103, 2014-2015). No income tax in 2021 (IEOM, annual report on Wallis-et-Futuna for 2021). Louis XVI was guillotined on January 21, 1793 (French Wikipedia, Exécution de Louis XVI). No king is named, because the offices change hands, and one of the three thrones was given as vacant on the day of the check."
             }
@@ -1254,12 +1258,12 @@
                 "english": "Listen to the text once without reading it. Then write down the five sentences that are read to you. Write the numbers as words. A person from Tunis, the capital of Tunisia, lives in Lyon and compares the two cities. In Tunisia, many people speak Arabic and French."
               },
               "text": [
-                "Je viens de Tunis, et j’habite à Lyon depuis dix ans. Ma mère me demande souvent de comparer les deux villes. D’un côté, elles se ressemblent. On y mange bien, et tout le monde parle de football. Cela dit, il y a des différences.",
-                "En été, à Tunis, on dîne tard, et la rue est encore pleine à minuit. À Lyon, beaucoup de magasins ferment à sept heures, alors qu’à Tunis les gens sortent. À Tunis, la mer est tout près, tandis que Lyon est loin de la plage.",
+                "Je viens de Tunis, et j’habite à Lyon depuis dix ans. Ma mère me demande souvent de comparer les deux villes. D’un côté, elles se ressemblent. À Tunis comme à Lyon, je mange bien, et mes amis parlent de football. Cela dit, il y a des différences.",
+                "En été, à Tunis, ma famille dîne tard, et la rue de mes parents est encore pleine à minuit. À Lyon, les magasins de ma rue ferment à sept heures, alors qu’à Tunis ma famille sort après le dîner. À Tunis, la mer est tout près, tandis que Lyon est loin de la plage.",
                 "Et l’hiver ? Malgré le froid, j’aime l’hiver de Lyon. Contrairement à mes voisins, je ne fais pas de ski. Et en août, au lieu d’aller à la montagne, je rentre à Tunis. Ma mère dit que je suis de Lyon maintenant. N’empêche, elle garde ma chambre."
               ],
               "dictation": [
-                "À Lyon, beaucoup de magasins ferment à sept heures, alors qu’à Tunis les gens sortent.",
+                "À Lyon, les magasins de ma rue ferment à sept heures, alors qu’à Tunis ma famille sort après le dîner.",
                 "À Tunis, la mer est tout près, tandis que Lyon est loin de la plage.",
                 "Malgré le froid, j’aime l’hiver de Lyon.",
                 "Contrairement à mes voisins, je ne fais pas de ski.",
@@ -1280,8 +1284,8 @@
               "type": "speaking",
               "persona": "Étienne",
               "scenario": {
-                "target": "Vous êtes dans un restaurant de Montréal avec Étienne, à la fin du repas. Il est québécois, et il parle le français du Québec. Au Québec, « le déjeuner » est le repas du matin, « le dîner » est le repas de midi, et « le souper » est le repas du soir. Comparez les coutumes du Québec avec celles de la France et de votre pays. Dites d’abord comment s’appelle le repas du soir dans chaque pays, et à quelle heure on le mange. Par exemple, « Au Québec on soupe, alors qu’en France on dîne ». Demandez ensuite à Étienne « Combien est-ce qu’on laisse de pourboire ici ? » En France, « le service est compris », c’est-à-dire que le service est déjà dans le prix. Dites une chose que vous faites chez vous au lieu de ce qu’on fait ici. Dites ce que vous aimez au Québec malgré l’hiver. Dites enfin en quoi le français du Québec et celui de la France se ressemblent, et donnez une différence. Vous pouvez aussi dire « cela dit », « n’empêche », « tout de même » et « d’un côté ». Vous vous dites « tu ».",
-                "english": "You are in a restaurant in Montreal with Étienne, at the end of the meal. He is from Quebec, and he speaks the French of Quebec. In Quebec, *le déjeuner* is the morning meal, *le dîner* is the midday meal, and *le souper* is the evening meal. Compare the customs of Quebec with those of France and of your own country. First say what the evening meal is called in each country, and at what time people eat it, as in *Au Québec on soupe, alors qu’en France on dîne*. Then ask Étienne *Combien est-ce qu’on laisse de pourboire ici ?*, _How much of a tip does one leave here?_ In France, *le service est compris*, which means that the service is already in the price. Say one thing that you do at home instead of what people do here. Say what you like in Quebec in spite of the winter. Finally, say in what way the French of Quebec and the French of France are alike, and give one difference. You can also say *cela dit*, *n’empêche*, *tout de même*, and *d’un côté*. You say *tu* to each other."
+                "target": "Vous êtes dans un restaurant de Montréal avec Étienne, à la fin du repas. Il est québécois, et il parle le français du Québec. Au Québec, « le déjeuner » est le repas du matin, « le dîner » est le repas de midi, et « le souper » est le repas du soir. Comparez les coutumes du Québec avec celles de la France et de votre pays. Dites d’abord comment s’appelle le repas du soir dans chaque pays, et à quelle heure on le mange. Par exemple, « Au Québec on soupe, alors qu’en France on dîne ». Demandez ensuite à Étienne « Combien est-ce qu’on laisse de pourboire ici ? » En France, « le service est compris », c’est-à-dire que le service est déjà dans le prix. « Quinze pour cent » veut dire 15 %. Dites une chose que vous faites chez vous au lieu de ce qu’on fait ici. Dites ce que vous aimez au Québec malgré l’hiver. Dites enfin en quoi le français du Québec et celui de la France se ressemblent, et donnez une différence. Vous pouvez aussi dire « cela dit », « n’empêche », « tout de même » et « d’un côté ». Vous vous dites « tu ».",
+                "english": "You are in a restaurant in Montreal with Étienne, at the end of the meal. He is from Quebec, and he speaks the French of Quebec. In Quebec, *le déjeuner* is the morning meal, *le dîner* is the midday meal, and *le souper* is the evening meal. Compare the customs of Quebec with those of France and of your own country. First say what the evening meal is called in each country, and at what time people eat it, as in *Au Québec on soupe, alors qu’en France on dîne*. Then ask Étienne *Combien est-ce qu’on laisse de pourboire ici ?*, _How much of a tip does one leave here?_ In France, *le service est compris*, which means that the service is already in the price. *Quinze pour cent* is _fifteen percent_. Say one thing that you do at home instead of what people do here. Say what you like in Quebec in spite of the winter. Finally, say in what way the French of Quebec and the French of France are alike, and give one difference. You can also say *cela dit*, *n’empêche*, *tout de même*, and *d’un côté*. You say *tu* to each other."
               },
               "brief": "You are Étienne, a student of twenty-one from the city of Quebec. You speak the French of Quebec, clearly and simply. The learner is a friend from abroad, and you say tu to each other. You are sitting together in a restaurant in Montreal, at the end of the evening meal. It is winter. The learner is in the sixth unit of B1, the third level of French, and may understand more than they can say. They have just learned alors que and tandis que with the indicative, as in Paul aime la mer, alors que sa sœur préfère la montagne, malgré with a noun, as in malgré la pluie, au lieu de with an infinitive or a noun, as in Au lieu de dormir, il lit, contrairement à, as in contrairement à moi, and se ressembler. The conversation is built so that the learner needs these forms. Speak slowly, in sentences of two to twelve words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Do not correct the learner. You do not know whether the learner is a woman or a man, so say nothing of the learner that needs an adjective or a participle in one form or the other, until the learner uses a form that shows it, such as je suis content or je suis contente. Then use the matching forms. You are a man, so your own forms are je suis content and je suis né à Québec. Use only these facts about the customs, and if you are asked for another, say \"Ça, je ne sais pas.\" In Quebec the morning meal is le déjeuner, the midday meal is le dîner, and the evening meal is le souper. In France they are le petit-déjeuner, le déjeuner, and le dîner. In Quebec a customer usually leaves between fifteen and twenty percent as a tip, and no law makes them do so. In France the law puts the service in the price, and people may leave a little more if they like. At your parents’ house one has supper at six o’clock, and you find that people in France eat late. The learner has been told the three names of the meals, and that le service est compris means that the service is in the price. Fifteen percent is quinze pour cent. Begin with \"C’était bon ! Chez nous, on dit « souper ». Et toi, comment tu appelles le repas du soir ?\" Take one thing at a time, in this order. First, the evening meal. Ask \"Et en France, c’est pareil ?\" and \"À quelle heure est-ce qu’on mange chez toi ?\", one at a time and only if the learner has not said it. Say \"Chez mes parents, on soupe à six heures.\" Second, the tip. Say \"Bon, l’addition est là.\" and wait for the learner’s question. When the learner asks, say \"Ici, on laisse quinze ou vingt pour cent.\" If the learner asks nothing, say \"Il faut laisser un pourboire. Tu fais comment, chez toi ?\" If the learner says that the service is in the price in France, say \"C’est plus simple, tout de même !\" Third, a thing done differently at home. Ask \"Qu’est-ce que tu fais chez toi, au lieu de ce qu’on fait ici ?\" If the learner has no idea, ask \"Par exemple, le matin, qu’est-ce que tu manges ?\" Fourth, the winter. Say \"Il fait froid, cet hiver.\" and then \"Qu’est-ce que tu aimes ici, malgré l’hiver ?\" Fifth, the two kinds of French. Ask \"Et notre français ? Il ressemble au français de France ?\" and then \"Tu as une différence ?\" If the learner has none, say \"Moi, je dis « le char ». En France, on dit « la voiture ».\" End with \"Allez, on y va. Mets ton manteau !\" The whole conversation takes about twelve turns by the learner. If the learner has already told you something, do not ask for it again. If the learner uses mais where alors que would do, that is good French, and you go on. Use the words of conversation of this lesson, cela dit, n’empêche, tout de même, and d’un côté, once or twice each. You may also use tu sais, bien sûr, and voilà once. Use the present, the imperfect, the passé composé, aller with an infinitive, the simple future, the conditional of common verbs, and the imperative. Do not use the past conditional, the passé simple, or a relative pronoun after a preposition. Do not use après que, en revanche, néanmoins, or toutefois. Keep ne in every negative. Do not speak of politics or of the independence of Quebec. Keep to everyday words and to these: le repas, le déjeuner, le dîner, le souper, souper, le restaurant, le serveur, la serveuse, l’addition, le pourboire, le prix, le service, le pays, la coutume, la différence, comparer, se ressembler, semblable, différent, pareil, l’hiver, la neige, le froid, le ski, la ville, la rue, la langue, le mot, l’accent, le café, le pain, le fromage, le sirop d’érable, tôt, tard, chaud, cher, gentil, and drôle. If the learner lacks another word and asks for it, give it in French in one or two words. You are cheerful and proud of your winter, and you like to compare.",
               "items": [
@@ -1355,7 +1359,8 @@
                   "answers": [
                     "malgré",
                     "Malgré",
-                    "Malgré son âge, ma grand-mère nage dans le lagon."
+                    "Malgré son âge, ma grand-mère nage dans le lagon.",
+                    "malgré son âge, ma grand-mère nage dans le lagon."
                   ],
                   "items": [
                     "fr.word.malgre",
@@ -1385,7 +1390,8 @@
                   "answers": [
                     "au lieu de",
                     "Au lieu de",
-                    "Au lieu de laisser un pourboire, il a offert des fleurs à la serveuse."
+                    "Au lieu de laisser un pourboire, il a offert des fleurs à la serveuse.",
+                    "au lieu de laisser un pourboire, il a offert des fleurs à la serveuse."
                   ],
                   "items": [
                     "fr.chunk.au-lieu-de",
@@ -1401,7 +1407,9 @@
                     "Bien que la cérémonie soit longue, personne ne s’en va.",
                     "quoique",
                     "Quoique",
-                    "Quoique la cérémonie soit longue, personne ne s’en va."
+                    "Quoique la cérémonie soit longue, personne ne s’en va.",
+                    "bien que la cérémonie soit longue, personne ne s’en va.",
+                    "quoique la cérémonie soit longue, personne ne s’en va."
                   ],
                   "items": [
                     "fr.noun.ceremonie",
@@ -1418,7 +1426,8 @@
                     "contrairement à",
                     "Contrairement à",
                     "contrairement à ma sœur",
-                    "Contrairement à ma sœur"
+                    "Contrairement à ma sœur",
+                    "contrairement à ma sœur, je déteste les comparaisons."
                   ],
                   "items": [
                     "fr.chunk.contrairement-a",
