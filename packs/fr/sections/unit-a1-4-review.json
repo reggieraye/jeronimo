@@ -1,0 +1,1026 @@
+{
+  "id": "unit-a1-4-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: food, quantities, and more verbs",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the present tense, in the form that fits the sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mon oncle ___ des fraises au marché. (acheter)",
+                  "answers": [
+                    "achète",
+                    "Achète",
+                    "Mon oncle achète des fraises au marché."
+                  ],
+                  "items": [
+                    "fr.rule.manger-and-acheter",
+                    "fr.verb.acheter",
+                    "fr.noun.fraise"
+                  ]
+                },
+                {
+                  "prompt": "Mes parents ___ toujours le train. (prendre)",
+                  "answers": [
+                    "prennent",
+                    "Prennent",
+                    "Mes parents prennent toujours le train."
+                  ],
+                  "items": [
+                    "fr.rule.prendre-present",
+                    "fr.verb.prendre"
+                  ]
+                },
+                {
+                  "prompt": "Qu’est-ce que vous ___ le matin ? (boire)",
+                  "answers": [
+                    "buvez",
+                    "Buvez",
+                    "vous buvez",
+                    "Vous buvez",
+                    "Qu’est-ce que vous buvez le matin ?"
+                  ],
+                  "items": [
+                    "fr.rule.boire-present",
+                    "fr.verb.boire"
+                  ]
+                },
+                {
+                  "prompt": "Mes voisins ___ leur maison. (vendre)",
+                  "answers": [
+                    "vendent",
+                    "Vendent",
+                    "Mes voisins vendent leur maison."
+                  ],
+                  "items": [
+                    "fr.rule.re-present",
+                    "fr.verb.vendre"
+                  ]
+                },
+                {
+                  "prompt": "Les élèves ___ un livre à la bibliothèque. (choisir)",
+                  "answers": [
+                    "choisissent",
+                    "Choisissent",
+                    "Les élèves choisissent un livre à la bibliothèque."
+                  ],
+                  "items": [
+                    "fr.rule.finir-present",
+                    "fr.verb.choisir"
+                  ]
+                },
+                {
+                  "prompt": "Le bébé de ma tante ne ___ pas la nuit. (dormir)",
+                  "answers": [
+                    "dort",
+                    "Dort",
+                    "ne dort",
+                    "Ne dort",
+                    "ne dort pas",
+                    "Ne dort pas",
+                    "Le bébé de ma tante ne dort pas la nuit."
+                  ],
+                  "items": [
+                    "fr.rule.dormir-present",
+                    "fr.verb.dormir"
+                  ]
+                },
+                {
+                  "prompt": "Nous ___ attendre nos parents à l’aéroport. (devoir)",
+                  "answers": [
+                    "devons",
+                    "Devons",
+                    "nous devons",
+                    "Nous devons",
+                    "Nous devons attendre nos parents à l’aéroport."
+                  ],
+                  "items": [
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.verb.devoir",
+                    "fr.noun.aeroport"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. For an amount of a thing, write *du*, *de la*, *de l’*, *des*, *de*, or *d’*. For the thing in general, write *le*, *la*, or *les*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Au déjeuner, nous mangeons souvent ___ viande.",
+                  "answers": [
+                    "de la",
+                    "De la",
+                    "de la viande",
+                    "De la viande",
+                    "Au déjeuner, nous mangeons souvent de la viande."
+                  ],
+                  "items": [
+                    "fr.rule.partitive",
+                    "fr.word.du",
+                    "fr.noun.viande",
+                    "fr.rule.au-with-meal"
+                  ]
+                },
+                {
+                  "prompt": "Ma cousine n’aime pas ___ riz.",
+                  "answers": [
+                    "le",
+                    "Le",
+                    "le riz",
+                    "Le riz",
+                    "Ma cousine n’aime pas le riz."
+                  ],
+                  "items": [
+                    "fr.rule.le-or-du",
+                    "fr.noun.riz"
+                  ]
+                },
+                {
+                  "prompt": "Il prend son thé avec ___ lait, mais sans sucre.",
+                  "answers": [
+                    "du",
+                    "Du",
+                    "du lait",
+                    "Du lait",
+                    "Il prend son thé avec du lait, mais sans sucre."
+                  ],
+                  "items": [
+                    "fr.rule.partitive-negative",
+                    "fr.word.du"
+                  ]
+                },
+                {
+                  "prompt": "Je voudrais ___ eau, s’il vous plaît.",
+                  "answers": [
+                    "de l’",
+                    "De l’",
+                    "de l’eau",
+                    "De l’eau",
+                    "Je voudrais de l’eau, s’il vous plaît."
+                  ],
+                  "items": [
+                    "fr.rule.partitive",
+                    "fr.word.du"
+                  ]
+                },
+                {
+                  "prompt": "Mon père achète une douzaine ___ œufs.",
+                  "answers": [
+                    "d’",
+                    "D’",
+                    "d’œufs",
+                    "D’œufs",
+                    "Mon père achète une douzaine d’œufs."
+                  ],
+                  "items": [
+                    "fr.rule.de-after-quantity",
+                    "fr.chunk.une-douzaine-de",
+                    "fr.noun.oeuf"
+                  ]
+                },
+                {
+                  "prompt": "Nous n’avons pas assez ___ pommes pour le gâteau.",
+                  "answers": [
+                    "de",
+                    "De",
+                    "de pommes",
+                    "De pommes",
+                    "Nous n’avons pas assez de pommes pour le gâteau."
+                  ],
+                  "items": [
+                    "fr.rule.trop-and-assez",
+                    "fr.word.assez",
+                    "fr.noun.pomme"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *ce*, *cet*, *cette*, or *ces*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Je ne comprends pas ___ mot.",
+                  "answers": [
+                    "ce",
+                    "Ce",
+                    "ce mot",
+                    "Ce mot",
+                    "Je ne comprends pas ce mot."
+                  ],
+                  "items": [
+                    "fr.rule.ce-before-noun",
+                    "fr.word.ce"
+                  ]
+                },
+                {
+                  "prompt": "___ hôtel est près de la mer.",
+                  "answers": [
+                    "cet",
+                    "Cet",
+                    "cet hôtel",
+                    "Cet hôtel",
+                    "Cet hôtel est près de la mer."
+                  ],
+                  "items": [
+                    "fr.rule.ce-before-noun",
+                    "fr.word.ce",
+                    "fr.noun.hotel"
+                  ]
+                },
+                {
+                  "prompt": "Qui vend ___ gâteaux ?",
+                  "answers": [
+                    "ces",
+                    "Ces",
+                    "ces gâteaux",
+                    "Ces gâteaux",
+                    "Qui vend ces gâteaux ?"
+                  ],
+                  "items": [
+                    "fr.rule.ce-before-noun",
+                    "fr.word.ce",
+                    "fr.noun.gateau"
+                  ]
+                },
+                {
+                  "prompt": "___ entrée est trop chère.",
+                  "answers": [
+                    "cette",
+                    "Cette",
+                    "cette entrée",
+                    "Cette entrée",
+                    "Cette entrée est trop chère."
+                  ],
+                  "items": [
+                    "fr.rule.ce-before-noun",
+                    "fr.word.ce",
+                    "fr.noun.entree"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Where *ne … pas* stands in parentheses, say that it is not so, and change the article where it has to change. Where a verb stands there, use that verb in the present tense, and put the other verb into the infinitive. For example, *Je danse. (vouloir)* becomes *Je veux danser.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Elle boit du lait. (ne … pas)",
+                  "answers": [
+                    "Elle ne boit pas de lait."
+                  ],
+                  "items": [
+                    "fr.rule.partitive-negative",
+                    "fr.verb.boire"
+                  ]
+                },
+                {
+                  "prompt": "C’est de la viande. (ne … pas)",
+                  "answers": [
+                    "Ce n’est pas de la viande."
+                  ],
+                  "items": [
+                    "fr.rule.partitive-negative",
+                    "fr.noun.viande"
+                  ]
+                },
+                {
+                  "prompt": "Nous voulons partir demain. (ne … pas)",
+                  "answers": [
+                    "Nous ne voulons pas partir demain."
+                  ],
+                  "items": [
+                    "fr.rule.ne-pas-with-infinitive",
+                    "fr.verb.vouloir"
+                  ]
+                },
+                {
+                  "prompt": "Nina apprend l’anglais. (vouloir)",
+                  "answers": [
+                    "Nina veut apprendre l’anglais."
+                  ],
+                  "items": [
+                    "fr.rule.infinitive-after-vouloir",
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.verb.vouloir",
+                    "fr.verb.apprendre"
+                  ]
+                },
+                {
+                  "prompt": "Vous remplissez les verres. (pouvoir)",
+                  "answers": [
+                    "Vous pouvez remplir les verres."
+                  ],
+                  "items": [
+                    "fr.rule.infinitive-after-vouloir",
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.verb.pouvoir",
+                    "fr.verb.remplir"
+                  ]
+                },
+                {
+                  "prompt": "Mes frères servent le dessert. (devoir)",
+                  "answers": [
+                    "Mes frères doivent servir le dessert."
+                  ],
+                  "items": [
+                    "fr.rule.infinitive-after-vouloir",
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.verb.devoir",
+                    "fr.verb.servir"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into French.",
+              "prompts": [
+                {
+                  "prompt": "What do you want to drink? I would like a glass of water, please.",
+                  "answers": [
+                    "Qu’est-ce que tu veux boire ? Je voudrais un verre d’eau, s’il vous plaît.",
+                    "Qu’est-ce que tu veux boire ? Je voudrais un verre d’eau, s’il te plaît.",
+                    "Qu’est-ce que tu veux boire ? J’aimerais un verre d’eau, s’il vous plaît.",
+                    "Qu’est-ce que tu veux boire ? J’aimerais un verre d’eau, s’il te plaît.",
+                    "Qu’est-ce que vous voulez boire ? Je voudrais un verre d’eau, s’il vous plaît.",
+                    "Qu’est-ce que vous voulez boire ? Je voudrais un verre d’eau, s’il te plaît.",
+                    "Qu’est-ce que vous voulez boire ? J’aimerais un verre d’eau, s’il vous plaît.",
+                    "Qu’est-ce que vous voulez boire ? J’aimerais un verre d’eau, s’il te plaît.",
+                    "Que veux-tu boire ? Je voudrais un verre d’eau, s’il vous plaît.",
+                    "Que veux-tu boire ? Je voudrais un verre d’eau, s’il te plaît.",
+                    "Que veux-tu boire ? J’aimerais un verre d’eau, s’il vous plaît.",
+                    "Que veux-tu boire ? J’aimerais un verre d’eau, s’il te plaît.",
+                    "Que voulez-vous boire ? Je voudrais un verre d’eau, s’il vous plaît.",
+                    "Que voulez-vous boire ? Je voudrais un verre d’eau, s’il te plaît.",
+                    "Que voulez-vous boire ? J’aimerais un verre d’eau, s’il vous plaît.",
+                    "Que voulez-vous boire ? J’aimerais un verre d’eau, s’il te plaît.",
+                    "Tu veux boire quoi ? Je voudrais un verre d’eau, s’il vous plaît.",
+                    "Tu veux boire quoi ? Je voudrais un verre d’eau, s’il te plaît.",
+                    "Tu veux boire quoi ? J’aimerais un verre d’eau, s’il vous plaît.",
+                    "Tu veux boire quoi ? J’aimerais un verre d’eau, s’il te plaît.",
+                    "Vous voulez boire quoi ? Je voudrais un verre d’eau, s’il vous plaît.",
+                    "Vous voulez boire quoi ? Je voudrais un verre d’eau, s’il te plaît.",
+                    "Vous voulez boire quoi ? J’aimerais un verre d’eau, s’il vous plaît.",
+                    "Vous voulez boire quoi ? J’aimerais un verre d’eau, s’il te plaît."
+                  ],
+                  "items": [
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.rule.veux-or-voudrais",
+                    "fr.verb.boire",
+                    "fr.chunk.un-verre-de",
+                    "fr.rule.de-after-quantity"
+                  ]
+                },
+                {
+                  "prompt": "This cheese is too expensive. It is twenty euros a kilo.",
+                  "answers": [
+                    "Ce fromage est trop cher. C’est vingt euros le kilo.",
+                    "Ce fromage est trop cher. C’est 20 euros le kilo.",
+                    "Ce fromage est trop cher. Il coûte vingt euros le kilo.",
+                    "Ce fromage est trop cher. Il coûte 20 euros le kilo.",
+                    "Ce fromage est trop cher. Il coute vingt euros le kilo.",
+                    "Ce fromage est trop cher. Il coute 20 euros le kilo.",
+                    "Ce fromage est trop cher. Ça coûte vingt euros le kilo.",
+                    "Ce fromage est trop cher. Ça coûte 20 euros le kilo.",
+                    "Ce fromage est trop cher. Ça coute vingt euros le kilo.",
+                    "Ce fromage est trop cher. Ça coute 20 euros le kilo.",
+                    "Ce fromage est trop cher. Il est à vingt euros le kilo.",
+                    "Ce fromage est trop cher. Il est à 20 euros le kilo.",
+                    "Ce fromage coûte trop cher. C’est vingt euros le kilo.",
+                    "Ce fromage coûte trop cher. C’est 20 euros le kilo.",
+                    "Ce fromage coûte trop cher. Il coûte vingt euros le kilo.",
+                    "Ce fromage coûte trop cher. Il coûte 20 euros le kilo.",
+                    "Ce fromage coûte trop cher. Il coute vingt euros le kilo.",
+                    "Ce fromage coûte trop cher. Il coute 20 euros le kilo.",
+                    "Ce fromage coûte trop cher. Ça coûte vingt euros le kilo.",
+                    "Ce fromage coûte trop cher. Ça coûte 20 euros le kilo.",
+                    "Ce fromage coûte trop cher. Ça coute vingt euros le kilo.",
+                    "Ce fromage coûte trop cher. Ça coute 20 euros le kilo.",
+                    "Ce fromage coûte trop cher. Il est à vingt euros le kilo.",
+                    "Ce fromage coûte trop cher. Il est à 20 euros le kilo.",
+                    "Ce fromage coute trop cher. C’est vingt euros le kilo.",
+                    "Ce fromage coute trop cher. C’est 20 euros le kilo.",
+                    "Ce fromage coute trop cher. Il coûte vingt euros le kilo.",
+                    "Ce fromage coute trop cher. Il coûte 20 euros le kilo.",
+                    "Ce fromage coute trop cher. Il coute vingt euros le kilo.",
+                    "Ce fromage coute trop cher. Il coute 20 euros le kilo.",
+                    "Ce fromage coute trop cher. Ça coûte vingt euros le kilo.",
+                    "Ce fromage coute trop cher. Ça coûte 20 euros le kilo.",
+                    "Ce fromage coute trop cher. Ça coute vingt euros le kilo.",
+                    "Ce fromage coute trop cher. Ça coute 20 euros le kilo.",
+                    "Ce fromage coute trop cher. Il est à vingt euros le kilo.",
+                    "Ce fromage coute trop cher. Il est à 20 euros le kilo.",
+                    "Il est trop cher, ce fromage. C’est vingt euros le kilo.",
+                    "Il est trop cher, ce fromage. C’est 20 euros le kilo.",
+                    "Il est trop cher, ce fromage. Il coûte vingt euros le kilo.",
+                    "Il est trop cher, ce fromage. Il coûte 20 euros le kilo.",
+                    "Il est trop cher, ce fromage. Il coute vingt euros le kilo.",
+                    "Il est trop cher, ce fromage. Il coute 20 euros le kilo.",
+                    "Il est trop cher, ce fromage. Ça coûte vingt euros le kilo.",
+                    "Il est trop cher, ce fromage. Ça coûte 20 euros le kilo.",
+                    "Il est trop cher, ce fromage. Ça coute vingt euros le kilo.",
+                    "Il est trop cher, ce fromage. Ça coute 20 euros le kilo.",
+                    "Il est trop cher, ce fromage. Il est à vingt euros le kilo.",
+                    "Il est trop cher, ce fromage. Il est à 20 euros le kilo.",
+                    "C’est trop cher, ce fromage. C’est vingt euros le kilo.",
+                    "C’est trop cher, ce fromage. C’est 20 euros le kilo.",
+                    "C’est trop cher, ce fromage. Il coûte vingt euros le kilo.",
+                    "C’est trop cher, ce fromage. Il coûte 20 euros le kilo.",
+                    "C’est trop cher, ce fromage. Il coute vingt euros le kilo.",
+                    "C’est trop cher, ce fromage. Il coute 20 euros le kilo.",
+                    "C’est trop cher, ce fromage. Ça coûte vingt euros le kilo.",
+                    "C’est trop cher, ce fromage. Ça coûte 20 euros le kilo.",
+                    "C’est trop cher, ce fromage. Ça coute vingt euros le kilo.",
+                    "C’est trop cher, ce fromage. Ça coute 20 euros le kilo.",
+                    "C’est trop cher, ce fromage. Il est à vingt euros le kilo.",
+                    "C’est trop cher, ce fromage. Il est à 20 euros le kilo."
+                  ],
+                  "items": [
+                    "fr.rule.ce-before-noun",
+                    "fr.chunk.cest-trop-cher",
+                    "fr.chunk.trois-euros-le-kilo"
+                  ]
+                },
+                {
+                  "prompt": "How many eggs do you eat for breakfast? I do not eat eggs.",
+                  "answers": [
+                    "Tu manges combien d’œufs au petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges au petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu au petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, tu manges combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, combien d’œufs est-ce que tu manges ? Je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs au petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges au petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu au petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Au petit déjeuner, tu manges combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Au petit déjeuner, combien d’œufs est-ce que tu manges ? Je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs pour le petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges pour le petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu pour le petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, tu manges combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, combien d’œufs est-ce que tu manges ? Je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs pour le petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges pour le petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu pour le petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, tu manges combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, combien d’œufs est-ce que tu manges ? Je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs au petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez au petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous au petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, vous mangez combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, combien d’œufs est-ce que vous mangez ? Je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs au petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez au petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous au petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Au petit déjeuner, vous mangez combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Au petit déjeuner, combien d’œufs est-ce que vous mangez ? Je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs pour le petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez pour le petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous pour le petit-déjeuner ? Je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, vous mangez combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, combien d’œufs est-ce que vous mangez ? Je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs pour le petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez pour le petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous pour le petit déjeuner ? Je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, vous mangez combien d’œufs ? Je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, combien d’œufs est-ce que vous mangez ? Je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs au petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges au petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu au petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, tu manges combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, combien d’œufs est-ce que tu manges ? Moi, je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs au petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges au petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu au petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Au petit déjeuner, tu manges combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Au petit déjeuner, combien d’œufs est-ce que tu manges ? Moi, je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs pour le petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges pour le petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu pour le petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, tu manges combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, combien d’œufs est-ce que tu manges ? Moi, je ne mange pas d’œufs.",
+                    "Tu manges combien d’œufs pour le petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que tu manges pour le petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs manges-tu pour le petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, tu manges combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, combien d’œufs est-ce que tu manges ? Moi, je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs au petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez au petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous au petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, vous mangez combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Au petit-déjeuner, combien d’œufs est-ce que vous mangez ? Moi, je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs au petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez au petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous au petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Au petit déjeuner, vous mangez combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Au petit déjeuner, combien d’œufs est-ce que vous mangez ? Moi, je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs pour le petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez pour le petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous pour le petit-déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, vous mangez combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit-déjeuner, combien d’œufs est-ce que vous mangez ? Moi, je ne mange pas d’œufs.",
+                    "Vous mangez combien d’œufs pour le petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs est-ce que vous mangez pour le petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Combien d’œufs mangez-vous pour le petit déjeuner ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, vous mangez combien d’œufs ? Moi, je ne mange pas d’œufs.",
+                    "Pour le petit déjeuner, combien d’œufs est-ce que vous mangez ? Moi, je ne mange pas d’œufs."
+                  ],
+                  "items": [
+                    "fr.rule.combien-de-noun",
+                    "fr.chunk.combien-de",
+                    "fr.noun.oeuf",
+                    "fr.chunk.au-petit-dejeuner",
+                    "fr.rule.partitive-negative",
+                    "fr.verb.manger"
+                  ]
+                },
+                {
+                  "prompt": "We are leaving tomorrow morning, but my suitcase is not ready.",
+                  "answers": [
+                    "Nous partons demain matin, mais ma valise n’est pas prête.",
+                    "On part demain matin, mais ma valise n’est pas prête.",
+                    "Demain matin, nous partons, mais ma valise n’est pas prête.",
+                    "Demain matin, on part, mais ma valise n’est pas prête."
+                  ],
+                  "items": [
+                    "fr.rule.partir-sortir-present",
+                    "fr.noun.valise",
+                    "fr.word.pret"
+                  ]
+                },
+                {
+                  "prompt": "My brothers cannot come to the party because they have to finish their homework.",
+                  "answers": [
+                    "Mes frères ne peuvent pas venir à la fête parce qu’ils doivent finir leurs devoirs.",
+                    "Mes frères ne peuvent pas venir à la fête parce qu’ils doivent terminer leurs devoirs.",
+                    "Mes frères ne peuvent pas venir à la fête car ils doivent finir leurs devoirs.",
+                    "Mes frères ne peuvent pas venir à la fête car ils doivent terminer leurs devoirs."
+                  ],
+                  "items": [
+                    "fr.rule.ne-pas-with-infinitive",
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.verb.pouvoir",
+                    "fr.verb.devoir",
+                    "fr.verb.finir",
+                    "fr.noun.fete"
+                  ]
+                },
+                {
+                  "prompt": "The students do not understand the question, and they do not answer.",
+                  "answers": [
+                    "Les élèves ne comprennent pas la question, et ils ne répondent pas.",
+                    "Les élèves ne comprennent pas la question, et ne répondent pas.",
+                    "Les étudiants ne comprennent pas la question, et ils ne répondent pas.",
+                    "Les étudiants ne comprennent pas la question, et ne répondent pas.",
+                    "Les étudiantes ne comprennent pas la question, et elles ne répondent pas.",
+                    "Les étudiantes ne comprennent pas la question, et ne répondent pas.",
+                    "Les élèves ne comprennent pas la question, et elles ne répondent pas."
+                  ],
+                  "items": [
+                    "fr.rule.prendre-present",
+                    "fr.rule.re-present",
+                    "fr.verb.comprendre",
+                    "fr.verb.repondre"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Il y a trois tranches de jambon et un peu de beurre dans ce sandwich.",
+                  "target": true,
+                  "answers": [
+                    "There are three slices of ham and a little butter in this sandwich.",
+                    "There are three slices of ham and a little butter in that sandwich.",
+                    "There are three slices of ham and a bit of butter in this sandwich.",
+                    "There are three slices of ham and a bit of butter in that sandwich.",
+                    "There are three slices of ham and a little bit of butter in this sandwich.",
+                    "There are three slices of ham and a little bit of butter in that sandwich.",
+                    "There are 3 slices of ham and a little butter in this sandwich.",
+                    "There are 3 slices of ham and a little butter in that sandwich.",
+                    "There are 3 slices of ham and a bit of butter in this sandwich.",
+                    "There are 3 slices of ham and a bit of butter in that sandwich.",
+                    "There are 3 slices of ham and a little bit of butter in this sandwich.",
+                    "There are 3 slices of ham and a little bit of butter in that sandwich.",
+                    "In this sandwich, there are three slices of ham and a little butter.",
+                    "In this sandwich, there are three slices of ham and a bit of butter.",
+                    "In this sandwich, there are three slices of ham and a little bit of butter.",
+                    "In that sandwich, there are three slices of ham and a little butter.",
+                    "In that sandwich, there are three slices of ham and a bit of butter.",
+                    "In that sandwich, there are three slices of ham and a little bit of butter."
+                  ],
+                  "items": [
+                    "fr.rule.de-after-quantity",
+                    "fr.chunk.une-tranche-de",
+                    "fr.noun.beurre",
+                    "fr.noun.sandwich",
+                    "fr.rule.ce-before-noun"
+                  ]
+                },
+                {
+                  "prompt": "Il ne faut pas être en retard, parce que le train n’attend pas.",
+                  "target": true,
+                  "answers": [
+                    "You must not be late, because the train does not wait.",
+                    "You must not be late, because the train doesn’t wait.",
+                    "You must not be late, because the train will not wait.",
+                    "You must not be late, because the train won’t wait.",
+                    "You must not be late, because the train is not waiting.",
+                    "You must not be late, because the train isn’t waiting.",
+                    "You mustn’t be late, because the train does not wait.",
+                    "You mustn’t be late, because the train doesn’t wait.",
+                    "You mustn’t be late, because the train will not wait.",
+                    "You mustn’t be late, because the train won’t wait.",
+                    "You mustn’t be late, because the train is not waiting.",
+                    "You mustn’t be late, because the train isn’t waiting.",
+                    "We must not be late, because the train does not wait.",
+                    "We must not be late, because the train doesn’t wait.",
+                    "We must not be late, because the train will not wait.",
+                    "We must not be late, because the train won’t wait.",
+                    "We must not be late, because the train is not waiting.",
+                    "We must not be late, because the train isn’t waiting.",
+                    "We mustn’t be late, because the train does not wait.",
+                    "We mustn’t be late, because the train doesn’t wait.",
+                    "We mustn’t be late, because the train will not wait.",
+                    "We mustn’t be late, because the train won’t wait.",
+                    "We mustn’t be late, because the train is not waiting.",
+                    "We mustn’t be late, because the train isn’t waiting.",
+                    "One must not be late, because the train does not wait.",
+                    "One must not be late, because the train doesn’t wait.",
+                    "One must not be late, because the train will not wait.",
+                    "One must not be late, because the train won’t wait.",
+                    "One must not be late, because the train is not waiting.",
+                    "One must not be late, because the train isn’t waiting.",
+                    "You can’t be late, because the train does not wait.",
+                    "You can’t be late, because the train doesn’t wait.",
+                    "You can’t be late, because the train will not wait.",
+                    "You can’t be late, because the train won’t wait.",
+                    "You can’t be late, because the train is not waiting.",
+                    "You can’t be late, because the train isn’t waiting.",
+                    "You cannot be late, because the train does not wait.",
+                    "You cannot be late, because the train doesn’t wait.",
+                    "You cannot be late, because the train will not wait.",
+                    "You cannot be late, because the train won’t wait.",
+                    "You cannot be late, because the train is not waiting.",
+                    "You cannot be late, because the train isn’t waiting.",
+                    "We can’t be late, because the train does not wait.",
+                    "We can’t be late, because the train doesn’t wait.",
+                    "We can’t be late, because the train will not wait.",
+                    "We can’t be late, because the train won’t wait.",
+                    "We can’t be late, because the train is not waiting.",
+                    "We can’t be late, because the train isn’t waiting.",
+                    "We cannot be late, because the train does not wait.",
+                    "We cannot be late, because the train doesn’t wait.",
+                    "We cannot be late, because the train will not wait.",
+                    "We cannot be late, because the train won’t wait.",
+                    "We cannot be late, because the train is not waiting.",
+                    "We cannot be late, because the train isn’t waiting."
+                  ],
+                  "items": [
+                    "fr.chunk.il-ne-faut-pas",
+                    "fr.rule.il-faut-or-devoir",
+                    "fr.chunk.en-retard",
+                    "fr.verb.attendre"
+                  ]
+                },
+                {
+                  "prompt": "Ce restaurant sert de la viande, mais on peut choisir du poisson.",
+                  "target": true,
+                  "answers": [
+                    "This restaurant serves meat, but you can choose fish.",
+                    "This restaurant serves meat, but you can choose some fish.",
+                    "This restaurant serves meat, but you can pick fish.",
+                    "This restaurant serves meat, but you can pick some fish.",
+                    "This restaurant serves meat, but we can choose fish.",
+                    "This restaurant serves meat, but we can choose some fish.",
+                    "This restaurant serves meat, but we can pick fish.",
+                    "This restaurant serves meat, but we can pick some fish.",
+                    "This restaurant serves meat, but one can choose fish.",
+                    "This restaurant serves meat, but one can choose some fish.",
+                    "This restaurant serves meat, but one can pick fish.",
+                    "This restaurant serves meat, but one can pick some fish.",
+                    "This restaurant serves meat, but people can choose fish.",
+                    "This restaurant serves meat, but people can choose some fish.",
+                    "This restaurant serves meat, but people can pick fish.",
+                    "This restaurant serves meat, but people can pick some fish.",
+                    "That restaurant serves meat, but you can choose fish.",
+                    "That restaurant serves meat, but you can choose some fish.",
+                    "That restaurant serves meat, but you can pick fish.",
+                    "That restaurant serves meat, but you can pick some fish.",
+                    "That restaurant serves meat, but we can choose fish.",
+                    "That restaurant serves meat, but we can choose some fish.",
+                    "That restaurant serves meat, but we can pick fish.",
+                    "That restaurant serves meat, but we can pick some fish.",
+                    "That restaurant serves meat, but one can choose fish.",
+                    "That restaurant serves meat, but one can choose some fish.",
+                    "That restaurant serves meat, but one can pick fish.",
+                    "That restaurant serves meat, but one can pick some fish.",
+                    "That restaurant serves meat, but people can choose fish.",
+                    "That restaurant serves meat, but people can choose some fish.",
+                    "That restaurant serves meat, but people can pick fish.",
+                    "That restaurant serves meat, but people can pick some fish."
+                  ],
+                  "items": [
+                    "fr.verb.servir",
+                    "fr.verb.pouvoir",
+                    "fr.verb.choisir",
+                    "fr.rule.infinitive-after-vouloir",
+                    "fr.noun.viande",
+                    "fr.noun.poisson"
+                  ]
+                },
+                {
+                  "prompt": "On descend du bus devant l’hôtel, et on prend un café en terrasse.",
+                  "target": true,
+                  "answers": [
+                    "We get off the bus in front of the hotel, and we have a coffee outside.",
+                    "We get off the bus in front of the hotel, and we have a coffee on the terrace.",
+                    "We get off the bus in front of the hotel, and we have a coffee at a table outside.",
+                    "We get off the bus in front of the hotel, and we have a coffee at an outside table.",
+                    "We get off the bus in front of the hotel, and we have a coffee at an outdoor table.",
+                    "We get off the bus in front of the hotel, and we have a coffee on the patio.",
+                    "We get off the bus in front of the hotel, and we drink a coffee outside.",
+                    "We get off the bus in front of the hotel, and we drink a coffee on the terrace.",
+                    "We get off the bus in front of the hotel, and we drink a coffee at a table outside.",
+                    "We get off the bus in front of the hotel, and we drink a coffee at an outside table.",
+                    "We get off the bus in front of the hotel, and we drink a coffee at an outdoor table.",
+                    "We get off the bus in front of the hotel, and we drink a coffee on the patio.",
+                    "We get off the bus in front of the hotel, and we get a coffee outside.",
+                    "We get off the bus in front of the hotel, and we get a coffee on the terrace.",
+                    "We get off the bus in front of the hotel, and we get a coffee at a table outside.",
+                    "We get off the bus in front of the hotel, and we get a coffee at an outside table.",
+                    "We get off the bus in front of the hotel, and we get a coffee at an outdoor table.",
+                    "We get off the bus in front of the hotel, and we get a coffee on the patio.",
+                    "We are getting off the bus in front of the hotel, and we are having a coffee outside.",
+                    "We are getting off the bus in front of the hotel, and we are having a coffee on the terrace.",
+                    "We are getting off the bus in front of the hotel, and we are having a coffee at a table outside.",
+                    "We are getting off the bus in front of the hotel, and we are having a coffee at an outside table.",
+                    "We are getting off the bus in front of the hotel, and we are having a coffee at an outdoor table.",
+                    "We are getting off the bus in front of the hotel, and we are having a coffee on the patio.",
+                    "We are getting off the bus in front of the hotel, and we are drinking a coffee outside.",
+                    "We are getting off the bus in front of the hotel, and we are drinking a coffee on the terrace.",
+                    "We are getting off the bus in front of the hotel, and we are drinking a coffee at a table outside.",
+                    "We are getting off the bus in front of the hotel, and we are drinking a coffee at an outside table.",
+                    "We are getting off the bus in front of the hotel, and we are drinking a coffee at an outdoor table.",
+                    "We are getting off the bus in front of the hotel, and we are drinking a coffee on the patio.",
+                    "We are getting off the bus in front of the hotel, and we are getting a coffee outside.",
+                    "We are getting off the bus in front of the hotel, and we are getting a coffee on the terrace.",
+                    "We are getting off the bus in front of the hotel, and we are getting a coffee at a table outside.",
+                    "We are getting off the bus in front of the hotel, and we are getting a coffee at an outside table.",
+                    "We are getting off the bus in front of the hotel, and we are getting a coffee at an outdoor table.",
+                    "We are getting off the bus in front of the hotel, and we are getting a coffee on the patio.",
+                    "We get off the bus in front of the hotel, and have a coffee outside.",
+                    "We get off the bus in front of the hotel, and have a coffee on the terrace.",
+                    "We get off the bus in front of the hotel, and have a coffee at a table outside.",
+                    "We get off the bus in front of the hotel, and have a coffee at an outside table.",
+                    "We get off the bus in front of the hotel, and have a coffee at an outdoor table.",
+                    "We get off the bus in front of the hotel, and have a coffee on the patio.",
+                    "We get off the bus in front of the hotel, and drink a coffee outside.",
+                    "We get off the bus in front of the hotel, and drink a coffee on the terrace.",
+                    "We get off the bus in front of the hotel, and drink a coffee at a table outside.",
+                    "We get off the bus in front of the hotel, and drink a coffee at an outside table.",
+                    "We get off the bus in front of the hotel, and drink a coffee at an outdoor table.",
+                    "We get off the bus in front of the hotel, and drink a coffee on the patio.",
+                    "We get off the bus in front of the hotel, and get a coffee outside.",
+                    "We get off the bus in front of the hotel, and get a coffee on the terrace.",
+                    "We get off the bus in front of the hotel, and get a coffee at a table outside.",
+                    "We get off the bus in front of the hotel, and get a coffee at an outside table.",
+                    "We get off the bus in front of the hotel, and get a coffee at an outdoor table.",
+                    "We get off the bus in front of the hotel, and get a coffee on the patio.",
+                    "We are getting off the bus in front of the hotel, and having a coffee outside.",
+                    "We are getting off the bus in front of the hotel, and having a coffee on the terrace.",
+                    "We are getting off the bus in front of the hotel, and having a coffee at a table outside.",
+                    "We are getting off the bus in front of the hotel, and having a coffee at an outside table.",
+                    "We are getting off the bus in front of the hotel, and having a coffee at an outdoor table.",
+                    "We are getting off the bus in front of the hotel, and having a coffee on the patio.",
+                    "We are getting off the bus in front of the hotel, and drinking a coffee outside.",
+                    "We are getting off the bus in front of the hotel, and drinking a coffee on the terrace.",
+                    "We are getting off the bus in front of the hotel, and drinking a coffee at a table outside.",
+                    "We are getting off the bus in front of the hotel, and drinking a coffee at an outside table.",
+                    "We are getting off the bus in front of the hotel, and drinking a coffee at an outdoor table.",
+                    "We are getting off the bus in front of the hotel, and drinking a coffee on the patio.",
+                    "We are getting off the bus in front of the hotel, and getting a coffee outside.",
+                    "We are getting off the bus in front of the hotel, and getting a coffee on the terrace.",
+                    "We are getting off the bus in front of the hotel, and getting a coffee at a table outside.",
+                    "We are getting off the bus in front of the hotel, and getting a coffee at an outside table.",
+                    "We are getting off the bus in front of the hotel, and getting a coffee at an outdoor table.",
+                    "We are getting off the bus in front of the hotel, and getting a coffee on the patio.",
+                    "We’re getting off the bus in front of the hotel, and we’re having a coffee outside.",
+                    "We’re getting off the bus in front of the hotel, and we’re having a coffee on the terrace.",
+                    "We’re getting off the bus in front of the hotel, and we’re having a coffee at a table outside.",
+                    "We’re getting off the bus in front of the hotel, and we’re having a coffee at an outside table.",
+                    "We’re getting off the bus in front of the hotel, and we’re having a coffee at an outdoor table.",
+                    "We’re getting off the bus in front of the hotel, and we’re having a coffee on the patio.",
+                    "We’re getting off the bus in front of the hotel, and we’re drinking a coffee outside.",
+                    "We’re getting off the bus in front of the hotel, and we’re drinking a coffee on the terrace.",
+                    "We’re getting off the bus in front of the hotel, and we’re drinking a coffee at a table outside.",
+                    "We’re getting off the bus in front of the hotel, and we’re drinking a coffee at an outside table.",
+                    "We’re getting off the bus in front of the hotel, and we’re drinking a coffee at an outdoor table.",
+                    "We’re getting off the bus in front of the hotel, and we’re drinking a coffee on the patio.",
+                    "We’re getting off the bus in front of the hotel, and we’re getting a coffee outside.",
+                    "We’re getting off the bus in front of the hotel, and we’re getting a coffee on the terrace.",
+                    "We’re getting off the bus in front of the hotel, and we’re getting a coffee at a table outside.",
+                    "We’re getting off the bus in front of the hotel, and we’re getting a coffee at an outside table.",
+                    "We’re getting off the bus in front of the hotel, and we’re getting a coffee at an outdoor table.",
+                    "We’re getting off the bus in front of the hotel, and we’re getting a coffee on the patio.",
+                    "We’re getting off the bus in front of the hotel, and having a coffee outside.",
+                    "We’re getting off the bus in front of the hotel, and having a coffee on the terrace.",
+                    "We’re getting off the bus in front of the hotel, and having a coffee at a table outside.",
+                    "We’re getting off the bus in front of the hotel, and having a coffee at an outside table.",
+                    "We’re getting off the bus in front of the hotel, and having a coffee at an outdoor table.",
+                    "We’re getting off the bus in front of the hotel, and having a coffee on the patio.",
+                    "We’re getting off the bus in front of the hotel, and drinking a coffee outside.",
+                    "We’re getting off the bus in front of the hotel, and drinking a coffee on the terrace.",
+                    "We’re getting off the bus in front of the hotel, and drinking a coffee at a table outside.",
+                    "We’re getting off the bus in front of the hotel, and drinking a coffee at an outside table.",
+                    "We’re getting off the bus in front of the hotel, and drinking a coffee at an outdoor table.",
+                    "We’re getting off the bus in front of the hotel, and drinking a coffee on the patio.",
+                    "We’re getting off the bus in front of the hotel, and getting a coffee outside.",
+                    "We’re getting off the bus in front of the hotel, and getting a coffee on the terrace.",
+                    "We’re getting off the bus in front of the hotel, and getting a coffee at a table outside.",
+                    "We’re getting off the bus in front of the hotel, and getting a coffee at an outside table.",
+                    "We’re getting off the bus in front of the hotel, and getting a coffee at an outdoor table.",
+                    "We’re getting off the bus in front of the hotel, and getting a coffee on the patio.",
+                    "You get off the bus in front of the hotel, and you have a coffee outside.",
+                    "You get off the bus in front of the hotel, and you have a coffee on the terrace."
+                  ],
+                  "items": [
+                    "fr.chunk.descendre-du-bus",
+                    "fr.rule.attendre-and-repondre",
+                    "fr.rule.prendre-to-order",
+                    "fr.chunk.en-terrasse",
+                    "fr.noun.hotel"
+                  ]
+                },
+                {
+                  "prompt": "Désolée, je suis occupée ce soir. Tu veux venir samedi ?",
+                  "target": true,
+                  "answers": [
+                    "Sorry, I am busy this evening. Do you want to come on Saturday?",
+                    "Sorry, I am busy this evening. Do you want to come Saturday?",
+                    "Sorry, I am busy this evening. Would you like to come on Saturday?",
+                    "Sorry, I am busy this evening. Would you like to come Saturday?",
+                    "Sorry, I am busy tonight. Do you want to come on Saturday?",
+                    "Sorry, I am busy tonight. Do you want to come Saturday?",
+                    "Sorry, I am busy tonight. Would you like to come on Saturday?",
+                    "Sorry, I am busy tonight. Would you like to come Saturday?",
+                    "Sorry, I’m busy this evening. Do you want to come on Saturday?",
+                    "Sorry, I’m busy this evening. Do you want to come Saturday?",
+                    "Sorry, I’m busy this evening. Would you like to come on Saturday?",
+                    "Sorry, I’m busy this evening. Would you like to come Saturday?",
+                    "Sorry, I’m busy tonight. Do you want to come on Saturday?",
+                    "Sorry, I’m busy tonight. Do you want to come Saturday?",
+                    "Sorry, I’m busy tonight. Would you like to come on Saturday?",
+                    "Sorry, I’m busy tonight. Would you like to come Saturday?",
+                    "I’m sorry, I am busy this evening. Do you want to come on Saturday?",
+                    "I’m sorry, I am busy this evening. Do you want to come Saturday?",
+                    "I’m sorry, I am busy this evening. Would you like to come on Saturday?",
+                    "I’m sorry, I am busy this evening. Would you like to come Saturday?",
+                    "I’m sorry, I am busy tonight. Do you want to come on Saturday?",
+                    "I’m sorry, I am busy tonight. Do you want to come Saturday?",
+                    "I’m sorry, I am busy tonight. Would you like to come on Saturday?",
+                    "I’m sorry, I am busy tonight. Would you like to come Saturday?",
+                    "I’m sorry, I’m busy this evening. Do you want to come on Saturday?",
+                    "I’m sorry, I’m busy this evening. Do you want to come Saturday?",
+                    "I’m sorry, I’m busy this evening. Would you like to come on Saturday?",
+                    "I’m sorry, I’m busy this evening. Would you like to come Saturday?",
+                    "I’m sorry, I’m busy tonight. Do you want to come on Saturday?",
+                    "I’m sorry, I’m busy tonight. Do you want to come Saturday?",
+                    "I’m sorry, I’m busy tonight. Would you like to come on Saturday?",
+                    "I’m sorry, I’m busy tonight. Would you like to come Saturday?",
+                    "I am sorry, I am busy this evening. Do you want to come on Saturday?",
+                    "I am sorry, I am busy this evening. Do you want to come Saturday?",
+                    "I am sorry, I am busy this evening. Would you like to come on Saturday?",
+                    "I am sorry, I am busy this evening. Would you like to come Saturday?",
+                    "I am sorry, I am busy tonight. Do you want to come on Saturday?",
+                    "I am sorry, I am busy tonight. Do you want to come Saturday?",
+                    "I am sorry, I am busy tonight. Would you like to come on Saturday?",
+                    "I am sorry, I am busy tonight. Would you like to come Saturday?",
+                    "I am sorry, I’m busy this evening. Do you want to come on Saturday?",
+                    "I am sorry, I’m busy this evening. Do you want to come Saturday?",
+                    "I am sorry, I’m busy this evening. Would you like to come on Saturday?",
+                    "I am sorry, I’m busy this evening. Would you like to come Saturday?",
+                    "I am sorry, I’m busy tonight. Do you want to come on Saturday?",
+                    "I am sorry, I’m busy tonight. Do you want to come Saturday?",
+                    "I am sorry, I’m busy tonight. Would you like to come on Saturday?",
+                    "I am sorry, I’m busy tonight. Would you like to come Saturday?",
+                    "I’m sorry, but I am busy this evening. Do you want to come on Saturday?",
+                    "I’m sorry, but I am busy this evening. Do you want to come Saturday?",
+                    "I’m sorry, but I am busy this evening. Would you like to come on Saturday?",
+                    "I’m sorry, but I am busy this evening. Would you like to come Saturday?",
+                    "I’m sorry, but I am busy tonight. Do you want to come on Saturday?",
+                    "I’m sorry, but I am busy tonight. Do you want to come Saturday?",
+                    "I’m sorry, but I am busy tonight. Would you like to come on Saturday?",
+                    "I’m sorry, but I am busy tonight. Would you like to come Saturday?",
+                    "I’m sorry, but I’m busy this evening. Do you want to come on Saturday?",
+                    "I’m sorry, but I’m busy this evening. Do you want to come Saturday?",
+                    "I’m sorry, but I’m busy this evening. Would you like to come on Saturday?",
+                    "I’m sorry, but I’m busy this evening. Would you like to come Saturday?",
+                    "I’m sorry, but I’m busy tonight. Do you want to come on Saturday?",
+                    "I’m sorry, but I’m busy tonight. Do you want to come Saturday?",
+                    "I’m sorry, but I’m busy tonight. Would you like to come on Saturday?",
+                    "I’m sorry, but I’m busy tonight. Would you like to come Saturday?",
+                    "I am sorry, but I am busy this evening. Do you want to come on Saturday?",
+                    "I am sorry, but I am busy this evening. Do you want to come Saturday?",
+                    "I am sorry, but I am busy this evening. Would you like to come on Saturday?",
+                    "I am sorry, but I am busy this evening. Would you like to come Saturday?",
+                    "I am sorry, but I am busy tonight. Do you want to come on Saturday?",
+                    "I am sorry, but I am busy tonight. Do you want to come Saturday?",
+                    "I am sorry, but I am busy tonight. Would you like to come on Saturday?",
+                    "I am sorry, but I am busy tonight. Would you like to come Saturday?",
+                    "I am sorry, but I’m busy this evening. Do you want to come on Saturday?",
+                    "I am sorry, but I’m busy this evening. Do you want to come Saturday?",
+                    "I am sorry, but I’m busy this evening. Would you like to come on Saturday?",
+                    "I am sorry, but I’m busy this evening. Would you like to come Saturday?",
+                    "I am sorry, but I’m busy tonight. Do you want to come on Saturday?",
+                    "I am sorry, but I’m busy tonight. Do you want to come Saturday?",
+                    "I am sorry, but I’m busy tonight. Would you like to come on Saturday?",
+                    "I am sorry, but I’m busy tonight. Would you like to come Saturday?"
+                  ],
+                  "items": [
+                    "fr.word.desole",
+                    "fr.word.occupe",
+                    "fr.chunk.ce-soir",
+                    "fr.chunk.tu-veux-venir"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "J’achète un kilo de carottes et une bouteille de lait.",
+                "Cet homme ne mange pas de viande, et il ne boit pas de café.",
+                "Mes sœurs attendent le serveur, et elles ont très faim.",
+                "Ma cousine est toujours en retard, et sa valise n’est pas prête.",
+                "Nous ne dormons pas à l’hôtel parce que c’est trop cher.",
+                "Est-ce que vous pouvez apporter un gâteau à la fête ?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French about what you eat and about your weekend. Say what you eat for breakfast and for dinner. Name something that you like, and something that you do not eat or do not drink. You are also making a dinner for your friends this weekend. Say what you are buying for it, with an amount for at least two things, as in *un kilo de* or *une bouteille de*. Say what you want to do this weekend, and what you have to do. You can begin with *Ce week-end, je veux* and *Je dois*. Use *ne … pas* once, and use *je prends* or *je bois* once. You may invent the person.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.partitive",
+                    "fr.rule.partitive-negative",
+                    "fr.rule.le-or-du",
+                    "fr.rule.au-with-meal",
+                    "fr.rule.manger-and-acheter",
+                    "fr.rule.de-after-quantity",
+                    "fr.rule.ce-before-noun",
+                    "fr.rule.prendre-present",
+                    "fr.rule.boire-present",
+                    "fr.rule.vouloir-pouvoir-devoir-present",
+                    "fr.rule.infinitive-after-vouloir"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

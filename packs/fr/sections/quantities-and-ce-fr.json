@@ -794,7 +794,8 @@
                   "answers": [
                     "cet",
                     "Cet",
-                    "Cet oignon est très petit."
+                    "Cet oignon est très petit.",
+                    "Cet ognon est très petit."
                   ]
                 },
                 {
@@ -826,7 +827,8 @@
                   "answers": [
                     "ce",
                     "Ce",
-                    "On va au marché ce week-end ?"
+                    "On va au marché ce week-end ?",
+                    "On va au marché ce weekend ?"
                   ]
                 },
                 {
@@ -871,7 +873,9 @@
                   "prompt": "des oignons (3)",
                   "answers": [
                     "trois oignons",
-                    "Trois oignons"
+                    "Trois oignons",
+                    "trois ognons",
+                    "Trois ognons"
                   ]
                 },
                 {
@@ -947,6 +951,7 @@
                     "Combien de frères tu as ?",
                     "Combien de frères vous avez ?",
                     "Combien est-ce que tu as de frères ?",
+                    "Combien est-ce que vous avez de frères ?",
                     "Combien as-tu de frères ?",
                     "Combien avez-vous de frères ?"
                   ]
@@ -1037,7 +1042,7 @@
               "channel": "authentic",
               "title": "J’aime la galette\nSavez-vous comment ?\nQuand elle est bien faite\nAvec du beurre dedans.",
               "paragraphs": [],
-              "translation": "I like galette.\nDo you know how?\nWhen it is well made,\nWith butter inside.\n\nFrench children sing this song. It became popular in Paris in the 1820s. The first line has *la* after *aimer*, for a thing that one likes in general. The last line has *du*, for an amount of butter.",
+              "translation": "I like galette.\nDo you know how?\nWhen it is well made,\nWith butter inside.\n\nFrench children sing this song. It became popular in the 1820s. The first line has *la* after *aimer*, for a thing that one likes in general. The last line has *du*, for an amount of butter.",
               "source": "A French children’s song, from the Wikipedia article [J’aime la galette](https://fr.wikipedia.org/wiki/J%27aime_la_galette).",
               "provenance": "The first four lines, copied on December 28, 2026, from French Wikipedia, J’aime la galette, with its punctuation. The article says that the song was made popular in the 1820s. It quotes the Grand Dictionnaire universel du XIXe siècle of 1872, which says that the young Léontine Fay sang it in La Mansarde des artistes, and gives the older wording: Oui, j’aime la galette. Mais savez-vous comment ? C’est quand elle est bien faite. Et qu’ gnia du beurr’ dedans."
             }
@@ -1317,7 +1322,8 @@
                   "answers": [
                     "cet",
                     "Cet",
-                    "Cet oignon est pour la soupe."
+                    "Cet oignon est pour la soupe.",
+                    "Cet ognon est pour la soupe."
                   ],
                   "items": [
                     "fr.word.ce",
