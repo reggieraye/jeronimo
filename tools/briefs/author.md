@@ -64,7 +64,7 @@ Your supplement gives the exact wording of the repeated instructions in your lan
 - A link, written [name](https://…), works in the body of a rule and in the credit under a reading, and nowhere else.
 - Every dictation that holds a number says "Write the numbers as words." in its instruction.
 - A dictation sentence holds no word or form that sounds like another that would also fit the sentence, such as *ses* and *ces* in French. Where a form could be heard two ways, the rest of the sentence settles it.
-- A gap whose prompt has more than one sentence accepts the sentence with the gap by itself, as well as the missing words and the whole prompt.
+- A gap whose prompt has more than one sentence accepts the sentence with the gap by itself, as well as the missing words and the whole prompt. The same holds for one line of an exchange. The line is accepted without its dash and with its capital.
 - A gap that stands before a word joined to it in writing, as with French *l’* and *d’*, accepts the answer written with that word.
 - A sentence put into a dictation or a test by an editor after the lesson was written is checked as the author's were: its words are taught, and its instruction still fits it.
 - A recipe, a notice, or a piece of advice that you word yourself is given plainly, as the course's own text. It is never put in quotation marks or in the mouth of a cook, a doctor, or any other person made up to say it.
