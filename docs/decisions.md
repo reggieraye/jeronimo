@@ -4,6 +4,10 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 28, 2026
 
+- Version 0.1.3 is released at once for the Mac and for Windows, to mend what Reggie found on his PC. It goes out before he has seen the changes, by his word. `docs/status.md`.
+- On Windows a row of the letters that an English keyboard lacks stands at the foot of the page, between Back and Continue, while an answer is being written. A press puts the letter in at the caret, and the Shift key gives the capital. A pack lists its letters under `letters` in `pack.json`. A Mac shows no row, because it has the held key. `docs/brief.md`, `packs/README.md`.
+- A recording that holds no sound is not sent to a paid service. The app names the microphone that gave no sound. On a computer with more than one microphone, Settings offers the choice of one under "Microphone", and the choice is kept on that computer. `docs/brief.md`.
+- The Windows app has no menu bar. `docs/brief.md`.
 - A Windows installer is released with version 0.1.2, unsigned, and Reggie tests it on his own PC. The README says how to pass the warning that Windows shows for an unsigned installer. This reverses, for Windows, the earlier rule that the README does not tell people how to open an unsigned app. `README.md`, "Install".
 - The course work that comes next is Levels A1 and A2 of Spanish, Mandarin, and French, for Reggie's class, whose students take those three. Andrea writes the Spanish over a few weeks. Reggie writes the Mandarin and the French, and then the German, as his usage allows. German comes after the three. No new version is built or published for this until the A1 and A2 of one language are complete. `docs/brief.md`, "Build phases", 9.
 - Artwork is not a bottleneck. An author chooses it by written standards and does not wait for Reggie, and it is used unapproved with a draft course. He approves it when he certifies the course. The standards are written out as a list. `docs/course.md`, "Artwork".

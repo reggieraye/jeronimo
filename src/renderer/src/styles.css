@@ -676,6 +676,21 @@ textarea.field:focus {
   align-items: center;
   gap: var(--space-beside);
 }
+/* The letters an English keyboard lacks, between Back and Continue. */
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-line);
+}
+.tool.letter {
+  width: 32px;
+  padding: 0;
+  font-family: var(--font-serif);
+  font-size: var(--size-text);
+  font-weight: var(--weight-plain);
+}
+
 /* On a page that scrolls, Back and Continue stay in view at the foot of the window, on a band of the page's paper. */
 .column > .footer {
   position: sticky;

@@ -14,9 +14,10 @@ function Telling({ minutes, waiting, onBusy }: { minutes: number; waiting: boole
   const [passed, setPassed] = useState(0);
   const [problem, setProblem] = useState('');
   const { play, stop, playing } = usePlayer();
-  const microphone = useMicrophone((wav) => {
+  const microphone = useMicrophone((wav, silent) => {
     setBegan(null);
     onBusy(false);
+    if (silent) return setProblem(silent);
     setRecording(wav);
   }, length);
 

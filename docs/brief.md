@@ -79,7 +79,8 @@ This replaces two earlier rules: that every user supplies their own keys, and th
 - The app carries its artwork as AVIF. The JPEG files in the repository are the masters.
 - Adults download it from a page of its own, with a few paragraphs by Reggie about the app.
 - Students at SLS get it from the school's Self Service.
-- Mac comes first. One app runs on Apple silicon and on Intel Macs, with macOS 12 or later, which covers MacBooks from 2015 on. For that the app is built on Electron 43, the last version that runs on macOS 12. Windows follows.
+- Mac comes first. One app runs on Apple silicon and on Intel Macs, with macOS 12 or later, which covers MacBooks from 2015 on. For that the app is built on Electron 43, the last version that runs on macOS 12. A Windows installer is released beside it, unsigned. The Windows app has no menu bar. Because Windows has no held key for marked letters, a row of the letters that an English keyboard lacks stands at the foot of the page while an answer is being written.
+- A recording that holds no sound is not sent to a service. The app names the microphone that gave none, and Settings offers a choice of microphone on a computer that has more than one.
 
 ## Where the build stands
 

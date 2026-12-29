@@ -4,6 +4,7 @@ import type { LoadedPack, ReviewCard, ReviewResult, ReviewSession } from '../../
 import { bridge } from '../bridge';
 import { paletteVars } from '../theme';
 import { Corrected } from '../parts/Corrected';
+import { Letters } from '../parts/Letters';
 import { Logotype } from '../parts/Logotype';
 
 interface Queued extends ReviewCard {
@@ -175,6 +176,7 @@ export function ReviewScreen({
           <button type="button" className="quiet" onClick={onBack}>
             Back
           </button>
+          <Letters letters={pack.manifest.letters} />
           <button type="submit" className="action" disabled={busy || right || (!missed && !answer.trim())}>
             Continue
           </button>

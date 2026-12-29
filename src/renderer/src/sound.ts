@@ -28,6 +28,57 @@ async function toWav(recorded: Blob): Promise<Uint8Array> {
   return bytes;
 }
 
+/** The loudest moment of a recording, from 0 to 1. */
+function loudest(wav: Uint8Array): number {
+  const view = new DataView(wav.buffer, wav.byteOffset, wav.byteLength);
+  let peak = 0;
+  for (let at = 44; at + 1 < wav.byteLength; at += 2) peak = Math.max(peak, Math.abs(view.getInt16(at, true)));
+  return peak / 0x7fff;
+}
+
+/** A recording that never rises above this holds no voice. A dead microphone gives nothing at all, and a live one in a quiet room gives more. */
+const SILENCE = 0.002;
+
+const CHOSEN = 'microphone';
+
+/** The microphone the learner chose on this computer, or none for the one the system gives. */
+export function chosenMicrophone(): string {
+  try {
+    return localStorage.getItem(CHOSEN) ?? '';
+  } catch {
+    return '';
+  }
+}
+
+export function chooseMicrophone(id: string): void {
+  try {
+    if (id) localStorage.setItem(CHOSEN, id);
+    else localStorage.removeItem(CHOSEN);
+  } catch {
+    // The system's own microphone is used.
+  }
+}
+
+/** The microphones of this computer, without the system's two stand-ins for whichever is the default. */
+export async function microphones(): Promise<{ id: string; name: string }[]> {
+  try {
+    const all = await navigator.mediaDevices.enumerateDevices();
+    return all.filter((d) => d.kind === 'audioinput' && d.deviceId !== 'default' && d.deviceId !== 'communications' && d.label).map((d) => ({ id: d.deviceId, name: tidyName(d.label) }));
+  } catch {
+    return [];
+  }
+}
+
+/** A microphone's name without the system's additions, such as "Default - " before it and "(046d:0825)" after it. */
+export function tidyName(label: string): string {
+  return label
+    .replace(/^(Default|Communications) - /, '')
+    .replace(/\s*\([0-9a-f]{4}:[0-9a-f]{4}\)$/i, '')
+    .trim();
+}
+
+const SOUND = { channelCount: 1, echoCancellation: true, noiseSuppression: true };
+
 /** A turn in conversation longer than this is cut off, because the speech services accept no more at a time. */
 const LONGEST_MS = 55_000;
 
@@ -35,7 +86,7 @@ const LONGEST_MS = 55_000;
  * Push to talk. `open` asks for the microphone, which stays ready until the
  * page is left. `press` begins a recording, and `release` ends it and hands it on.
  */
-export function useMicrophone(onRecorded: (wav: Uint8Array) => void, longest = LONGEST_MS) {
+export function useMicrophone(onRecorded: (wav: Uint8Array, /** What to tell the learner when the recording holds no sound. Nothing is sent on then. */ silent?: string) => void, longest = LONGEST_MS) {
   const stream = useRef<MediaStream | null>(null);
   const recorder = useRef<MediaRecorder | null>(null);
   const held = useRef(false);
@@ -48,7 +99,9 @@ export function useMicrophone(onRecorded: (wav: Uint8Array) => void, longest = L
     if (stream.current) return true;
     if (!(await bridge().microphone())) return false;
     try {
-      const opened = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true } });
+      const chosen = chosenMicrophone();
+      // A chosen microphone that has been unplugged gives way to the system's own.
+      const opened = await (chosen ? navigator.mediaDevices.getUserMedia({ audio: { ...SOUND, deviceId: { exact: chosen } } }).catch(() => null) : null) ?? (await navigator.mediaDevices.getUserMedia({ audio: SOUND }));
       if (left.current) opened.getTracks().forEach((t) => t.stop());
       else stream.current = opened;
       return !left.current;
@@ -72,7 +125,15 @@ export function useMicrophone(onRecorded: (wav: Uint8Array) => void, longest = L
     current.onstop = () => {
       clearTimeout(limit);
       setRecording(false);
-      if (!left.current) void toWav(new Blob(pieces)).then((wav) => done.current(wav), () => done.current(new Uint8Array(44)));
+      if (left.current) return;
+      const name = tidyName(stream.current?.getAudioTracks()[0]?.label ?? '');
+      void toWav(new Blob(pieces))
+        .catch(() => new Uint8Array(44))
+        .then(async (wav) => {
+          if (loudest(wav) >= SILENCE) return done.current(wav);
+          const others = (await microphones()).length > 1;
+          done.current(wav, `No sound came from ${name ? `the microphone "${name}"` : 'the microphone'}. Check that it is switched on${others ? ', or choose another under Microphone in Settings' : ''}.`);
+        });
     };
     held.current = true;
     current.start();

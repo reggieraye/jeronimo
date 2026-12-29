@@ -127,8 +127,9 @@ export function Speaking({ block, pack, test = false }: { block: SpeakingBlock; 
     }
   };
 
-  const microphone = useMicrophone((wav) => {
-    if (said) void receive(bridge().say(profileId, said.conversation, wav));
+  const microphone = useMicrophone((wav, silent) => {
+    if (silent) setProblem(silent);
+    else if (said) void receive(bridge().say(profileId, said.conversation, wav));
   });
 
   const listen = async () => {
@@ -297,7 +298,8 @@ export function DrillLine({ sentence, turn, gloss }: { sentence: string; turn: n
   const { play, stop, playing } = usePlayer();
   const [result, setResult] = useState('');
   const [busy, setBusy] = useState(false);
-  const microphone = useMicrophone((wav) => {
+  const microphone = useMicrophone((wav, silent) => {
+    if (silent) return setResult(silent);
     setBusy(true);
     void bridge()
       .trySentence(profileId, code, sentence, wav)

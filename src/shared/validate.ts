@@ -17,6 +17,7 @@ export function validatePack(pack: LoadedPack): string[] {
   if (!m.name) problems.push(`${where}: name is missing`);
   if (!['active', 'dormant', 'planned'].includes(m.status)) problems.push(`${where}: status must be active, dormant, or planned`);
   if ((m.variants?.length ?? 0) > 8) problems.push(`${where}: a language offers at most eight variants`);
+  if (m.letters !== undefined && (typeof m.letters !== 'string' || [...m.letters].length > 16 || m.letters !== m.letters.toLowerCase())) problems.push(`${where}: letters must be at most sixteen letters in lower case`);
   if (!m.license) problems.push(`${where}: license is missing`);
 
   for (const key of PALETTE_KEYS) {

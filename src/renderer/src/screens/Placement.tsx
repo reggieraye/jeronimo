@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { LEVELS, type LevelName } from '../../../shared/levels';
 import { PLACEMENT_PARTS, partOf, testProgress, TRANSLATIONS_ASKED, wordList } from '../../../shared/placement';
 import type { LoadedPack, PackPlacement, PlacementAnswer, PlacementPart, PlacementResult, PlacementStart, PlacementStep, PlacementText, PlacementView, Profile } from '../../../shared/types';
@@ -6,6 +6,10 @@ import { bridge } from '../bridge';
 import { HoldButton, hasSpoken, Speaking, TalkProvider, useSectionTalk } from '../parts/conversation';
 import { Logotype } from '../parts/Logotype';
 import { useMicrophone, usePlayer } from '../sound';
+import { Letters } from '../parts/Letters';
+
+/** The letters of the language being tested that a keyboard lacks. */
+const LettersOffered = createContext<string | undefined>(undefined);
 import { Prose, Target } from '../text';
 import { paletteVars } from '../theme';
 
@@ -27,6 +31,7 @@ interface StepProps {
 
 /** One page of the test: what is asked, with Leave and Continue at the foot. */
 function Page({ children, onContinue, ready = true, busy, onLeave }: { children: ReactNode; onContinue: () => void; ready?: boolean; busy: boolean; onLeave: () => void }) {
+  const letters = useContext(LettersOffered);
   return (
     <>
       <div className="stage">{children}</div>
@@ -34,6 +39,7 @@ function Page({ children, onContinue, ready = true, busy, onLeave }: { children:
         <button type="button" className="quiet" onClick={onLeave}>
           Leave
         </button>
+        <Letters letters={letters} />
         <button type="button" className="action" disabled={busy || !ready} onClick={onContinue}>
           Continue
         </button>
@@ -210,7 +216,8 @@ function Repeat({ pack, placement, profileId, view, level, index, busy, onAnswer
   const [playing, setPlaying] = useState(false);
   const [sending, setSending] = useState(false);
   const [problem, setProblem] = useState('');
-  const microphone = useMicrophone((wav) => {
+  const microphone = useMicrophone((wav, silent) => {
+    if (silent) return setProblem(silent);
     setSending(true);
     setProblem('');
     void bridge()
@@ -403,7 +410,9 @@ function Test({ pack, placement, profileId, onDone, onLeave }: { pack: LoadedPac
       </nav>
       <div className="main" ref={main}>
         {view && step && step.kind !== 'result' && (
-          <StepPage key={key} step={step} pack={pack} placement={placement} profileId={profileId} view={view} busy={busy} onAnswer={(a) => void answer(a)} onView={setView} onLeave={onLeave} />
+          <LettersOffered.Provider value={pack.manifest.letters}>
+            <StepPage key={key} step={step} pack={pack} placement={placement} profileId={profileId} view={view} busy={busy} onAnswer={(a) => void answer(a)} onView={setView} onLeave={onLeave} />
+          </LettersOffered.Provider>
         )}
         {view && step?.kind === 'result' && view.result && <PlacementResults result={view.result} onDone={onDone} />}
         {view && step?.kind === 'result' && !view.result && (

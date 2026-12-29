@@ -6,6 +6,7 @@ import { KeyFields } from './KeyFields';
 import { LanguageEditor } from './LanguageEditor';
 import { Dropdown } from '../parts/Dropdown';
 import { Logotype } from '../parts/Logotype';
+import { chooseMicrophone, chosenMicrophone, microphones } from '../sound';
 
 const STRICTNESS_NAMES: Record<Strictness, string> = { lenient: 'Lenient', standard: 'Standard', strict: 'Strict' };
 const STRICTNESS_MEANS: Record<Strictness, string> = {
@@ -23,6 +24,37 @@ const COURSE_TEXT_NAMES: Record<CourseText, string> = {
   gradual: 'Gradually the language I am learning',
   english: 'English throughout',
 };
+
+/** Which microphone the app listens to. It is offered only on a computer that has more than one. */
+function MicrophoneSetting() {
+  const [found, setFound] = useState<{ id: string; name: string }[]>([]);
+  const [chosen, setChosen] = useState(chosenMicrophone);
+  useEffect(() => {
+    void microphones().then(setFound);
+  }, []);
+  if (found.length < 2) return null;
+  const options = [{ value: '', label: 'The one this computer uses' }, ...found.map((m) => ({ value: m.id, label: m.name }))];
+  return (
+    <section className="settings-group">
+      <h2 className="t-rule-heading">Microphone</h2>
+      <div className="setting">
+        <div className="labeled">
+          <span className="t-label">Microphone</span>
+          <Dropdown
+            label="Microphone"
+            value={found.some((m) => m.id === chosen) ? chosen : ''}
+            options={options}
+            onChange={(id) => {
+              chooseMicrophone(id);
+              setChosen(id);
+            }}
+            stretch
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
 
 /** A number that is saved when the learner leaves the field, if it is within range. */
 function NumberSetting({
@@ -224,6 +256,8 @@ export function Settings({
               </p>
               </div>
             </section>
+
+            <MicrophoneSetting />
 
             <section className="settings-group">
               <h2 className="t-rule-heading">Difficulty</h2>

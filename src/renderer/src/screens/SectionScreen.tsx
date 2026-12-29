@@ -9,6 +9,7 @@ import { AnswersProvider, useSectionAnswers } from '../parts/answers';
 import { hasSpoken, TalkProvider, useSectionTalk } from '../parts/conversation';
 import { usePreparedRecordings } from '../parts/Listening';
 import { PageView } from '../parts/pages';
+import { Letters } from '../parts/Letters';
 import { Logotype } from '../parts/Logotype';
 import { SearchField, SearchResults } from '../parts/Search';
 import { buildIndex, search } from '../../../shared/search';
@@ -307,6 +308,7 @@ export function SectionScreen({
             <button className="quiet" onClick={back}>
               Back
             </button>
+            <Letters letters={pack.manifest.letters} />
             <button className="action" onClick={() => void forward()} disabled={atEnd && answers.busy}>
               {mustTake ? (answers.saved.test ? 'Take the test again' : 'Take the test') : atEnd ? 'Finish' : handsIn ? 'Finish the test' : 'Continue'}
             </button>

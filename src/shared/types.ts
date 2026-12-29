@@ -52,6 +52,8 @@ export interface PackManifest {
   tile?: { art: string; focus: [number, number] };
   /** Outside dictionary opened on a click. Nothing of it is copied in. */
   dictionary?: { name: string; urlTemplate: string };
+  /** The letters and marks of the language that an English keyboard has no key for, in lower case, in the order of the alphabet. Offered as buttons where an answer is written. */
+  letters?: string;
   /** Regional variants a learner can prefer. The first is the default. */
   variants?: { id: string; name: string }[];
   /** Patterns that show a speaker is a woman or a man, such as a sentence that gives the speaker's name. A line that matches is read by a speaker of that sex. */
