@@ -360,7 +360,7 @@
               "body": [
                 "A question with a question word keeps that word, and *si* is not added. *Est-ce que* falls away, and the subject stands before the verb, as in *Il me demande où je vais*.",
                 "*Qu’est-ce que* becomes *ce que*, _what_. It is *ce qu’* before a vowel, as in *Il demande ce qu’elle dit*. The other uses of *ce que* are taught at B1.",
-                "Where the subject is a noun, the verb can also come before it, as in *Il demande quand part le train*. With *où* and *être* this is the usual order, as in *Elle demande où est la gare*. A pronoun stays before the verb, as in *Elle demande où il est*.",
+                "Where the subject is a noun, the verb can also come before it, as in *Il demande quand part le train*. This is never done after *pourquoi*. With *où* and *être* this is the usual order, as in *Elle demande où est la gare*. A pronoun stays before the verb, as in *Elle demande où il est*.",
                 "*Qui* and *quel* stay as they are, as in *Elle demande qui chante* and *Il demande quelle heure il est*."
               ],
               "table": {
@@ -601,6 +601,7 @@
                   "prompt": "« Attends ! » (elle me dit)",
                   "answers": [
                     "Elle me dit d’attendre.",
+                    "elle me dit d’attendre.",
                     "d’attendre",
                     "D’attendre"
                   ]
@@ -609,6 +610,7 @@
                   "prompt": "« Répète la phrase ! » (le professeur lui demande)",
                   "answers": [
                     "Le professeur lui demande de répéter la phrase.",
+                    "le professeur lui demande de répéter la phrase.",
                     "de répéter la phrase",
                     "De répéter la phrase"
                   ]
@@ -617,6 +619,7 @@
                   "prompt": "« Ferme la porte, s’il te plaît. » (il me demande)",
                   "answers": [
                     "Il me demande de fermer la porte.",
+                    "il me demande de fermer la porte.",
                     "de fermer la porte",
                     "De fermer la porte"
                   ]
@@ -625,6 +628,7 @@
                   "prompt": "« Ne criez pas ! » (ma mère nous dit)",
                   "answers": [
                     "Ma mère nous dit de ne pas crier.",
+                    "ma mère nous dit de ne pas crier.",
                     "de ne pas crier",
                     "De ne pas crier"
                   ]
@@ -640,6 +644,7 @@
                   "prompt": "« Est-ce que tu travailles demain ? » (elle me demande)",
                   "answers": [
                     "Elle me demande si je travaille demain.",
+                    "elle me demande si je travaille demain.",
                     "si je travaille demain",
                     "Si je travaille demain"
                   ]
@@ -664,6 +669,7 @@
                   "prompt": "« Qu’est-ce que tu fais ? » (ma mère me demande)",
                   "answers": [
                     "Ma mère me demande ce que je fais.",
+                    "ma mère me demande ce que je fais.",
                     "ce que je fais",
                     "Ce que je fais"
                   ]
@@ -680,6 +686,7 @@
                   "prompt": "« Est-ce qu’elles sont prêtes ? » (le chauffeur demande)",
                   "answers": [
                     "Le chauffeur demande si elles sont prêtes.",
+                    "le chauffeur demande si elles sont prêtes.",
                     "si elles sont prêtes",
                     "Si elles sont prêtes"
                   ]
@@ -688,6 +695,7 @@
                   "prompt": "« Pourquoi est-ce que tu ris ? » (le professeur me demande)",
                   "answers": [
                     "Le professeur me demande pourquoi je ris.",
+                    "le professeur me demande pourquoi je ris.",
                     "pourquoi je ris",
                     "Pourquoi je ris"
                   ]
@@ -696,6 +704,7 @@
                   "prompt": "« Qu’est-ce qu’il y a dans ton sac ? » (elle me demande)",
                   "answers": [
                     "Elle me demande ce qu’il y a dans mon sac.",
+                    "elle me demande ce qu’il y a dans mon sac.",
                     "ce qu’il y a dans mon sac",
                     "Ce qu’il y a dans mon sac"
                   ]
@@ -768,6 +777,8 @@
                   "answers": [
                     "ce que",
                     "Ce que",
+                    "ce que tu",
+                    "Ce que tu",
                     "ce que tu fais",
                     "Ce que tu fais",
                     "demande ce que",
@@ -812,6 +823,8 @@
                     "De",
                     "de ne pas",
                     "De ne pas",
+                    "de ne pas chuchoter",
+                    "De ne pas chuchoter",
                     "demande de",
                     "Demande de",
                     "demande de ne pas",
@@ -912,12 +925,12 @@
               "channel": "graded",
               "title": "Sous le balcon de Roxane",
               "paragraphs": [
-                "Edmond Rostand a écrit la pièce « Cyrano de Bergerac » en 1897. Cyrano est soldat et poète, et il a un très gros nez. Il est amoureux de sa cousine Roxane, mais il pense qu’elle ne peut pas l’aimer. Roxane aime Christian. Il est beau, mais timide, et ne trouve pas ses mots.",
-                "Un soir, Christian est sous son balcon. Cyrano est caché près de lui. Roxane demande qui l’appelle. Christian répond que c’est lui. Cyrano lui dit de parler à voix basse. Roxane répond qu’il parle trop mal, et elle lui dit de partir !",
+                "Edmond Rostand a écrit la pièce « Cyrano de Bergerac » en 1897. Cyrano est soldat et poète, et il a un très grand nez. Il est amoureux de sa cousine Roxane, mais il pense qu’elle ne peut pas l’aimer. Roxane aime Christian. Il est beau, mais timide, et ne trouve pas ses mots.",
+                "Un soir, Christian est sous le balcon. Cyrano est caché près de lui. Roxane demande qui l’appelle. Christian répond que c’est lui. Cyrano lui dit de parler à voix basse. Roxane répond qu’il parle trop mal, et elle lui dit de partir !",
                 "Cyrano chuchote des phrases, et Christian les répète. Roxane trouve que c’est mieux. Mais elle demande pourquoi il parle lentement.",
                 "C’est trop difficile. Cyrano prend sa place et parle à voix basse, comme lui. Roxane dit que sa voix est différente. Il répond que, dans la nuit, il ose enfin être sincère. Roxane dit qu’elle pleure et qu’elle l’aime. Elle ne sait pas que c’est Cyrano ! Christian demande un baiser. Cyrano lui dit de se taire."
               ],
-              "translation": "Under Roxane’s Balcony\n\nEdmond Rostand wrote the play “Cyrano de Bergerac” in 1897. Cyrano is a soldier and a poet, and he has a very big nose. He is in love with his cousin Roxane, but he thinks that she cannot love him. Roxane loves Christian. He is handsome but shy, and he cannot find his words.\n\nOne evening, Christian is under her balcony. Cyrano is hidden near him. Roxane asks who is calling her. Christian answers that it is he. Cyrano tells him to speak in a low voice. Roxane answers that he speaks too badly, and she tells him to leave!\n\nCyrano whispers sentences, and Christian repeats them. Roxane finds that this is better. But she asks why he is speaking slowly.\n\nIt is too difficult. Cyrano takes his place and speaks in a low voice, like him. Roxane says that his voice is different. He answers that, in the night, he dares at last to be sincere. Roxane says that she is crying and that she loves him. She does not know that it is Cyrano! Christian asks for a kiss. Cyrano tells him to be quiet.",
+              "translation": "Under Roxane’s Balcony\n\nEdmond Rostand wrote the play “Cyrano de Bergerac” in 1897. Cyrano is a soldier and a poet, and he has a very big nose. He is in love with his cousin Roxane, but he thinks that she cannot love him. Roxane loves Christian. He is handsome but shy, and he cannot find his words.\n\nOne evening, Christian is under the balcony. Cyrano is hidden near him. Roxane asks who is calling her. Christian answers that it is he. Cyrano tells him to speak in a low voice. Roxane answers that he speaks too badly, and she tells him to leave!\n\nCyrano whispers sentences, and Christian repeats them. Roxane finds that this is better. But she asks why he is speaking slowly.\n\nIt is too difficult. Cyrano takes his place and speaks in a low voice, like him. Roxane says that his voice is different. He answers that, in the night, he dares at last to be sincere. Roxane says that she is crying and that she loves him. She does not know that it is Cyrano! Christian asks for a kiss. Cyrano tells him to be quiet.",
               "source": "Written for this course, based on the third act of [Cyrano de Bergerac](https://fr.wikisource.org/wiki/Cyrano_de_Bergerac_(Rostand)/Acte_III) by Edmond Rostand.",
               "provenance": "Checked on December 29, 2026, against French Wikisource, Edmond Rostand, Cyrano de Bergerac, Paris, Fasquelle, edition of 1926. First given at the Théâtre de la Porte-Saint-Martin on December 28, 1897 (title page). Act I: Cyrano is a cadet of the guards, his cousin is Madeleine Robin, called Roxane, he thinks himself too ugly to be loved, and Christian calls himself a good, shy soldier. Act III, scene 1: Roxane says that Christian is handsome and that she loves him. Act III, scenes 6 and 7: “Qui donc m’appelle ?” “Moi.” “Presque à voix basse.” “Vous parlez trop mal. Allez-vous-en !” “C’est mieux !” “Mais pourquoi parlez-vous de façon peu hâtive ?” “Cela devient trop difficile !” “C’est vrai que vous avez une toute autre voix.” “dans la nuit qui me protège / J’ose être enfin moi-même”, and “c’est si nouveau pour moi … d’être sincère”. “Oui, je tremble, et je pleure, et je t’aime”. “Un baiser !” “Tais-toi, Christian !”"
             }
@@ -1060,7 +1073,7 @@
               "type": "speaking",
               "persona": "Camille",
               "scenario": "Camille and Julien have to write three pages together on *Cyrano de Bergerac* for school. On Monday Julien forgot their meeting. Camille no longer reads his messages, so he has sent them to you. You are on the telephone with her, and you say *tu* to each other. Julien’s words were written for Camille, so his *tu* is Camille. These are his three messages. *Je suis désolé. J’ai trouvé un bon titre.* Then *Est-ce que tu veux encore travailler avec moi ?* And then *Viens à la bibliothèque demain à midi, et apporte l’article, s’il te plaît.* Do not read them to her. Report them one at a time. Begin the first with *Il dit que*, the second with *Il demande si*, and the third with *Il te demande de*. In the second, *avec moi* becomes *avec lui*. Then ask Camille for her answer, as in *Qu’est-ce que tu réponds ?* Say her answer back to her, to be sure that you have understood it, as in *Alors, tu dis que …* At the end, tell her what you think of the quarrel, as in *Je pense qu’il est vraiment désolé*. She may give you a message for Julien. Repeat it, as in *D’accord, je lui dis de …*",
-              "brief": "You are Camille, a student of seventeen in France. You and Julien have to write three pages together on the play Cyrano de Bergerac for school. On Monday he forgot your meeting, and you waited for an hour. Now you no longer read his messages. The learner, a friend, calls you on the telephone, because Julien has sent the learner his messages for you. You say tu to each other. The learner is in the last unit of A2, the second level of French, and may understand more than they can say. They have just learned to report what someone says, in the present, with il dit que, il demande si, il demande où, il demande ce que, and il te demande de with an infinitive. Speak slowly, in sentences of two to twelve words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Do not correct the learner. You do not know whether the learner is a woman or a man, so say nothing of the learner that needs an adjective or a participle in one form or the other, until the learner uses a form that shows it. You are a woman, so your own forms are je suis contente and je suis désolée. These are Julien’s three messages, which the learner has in writing and you have not read. One: \"Je suis désolé. J’ai trouvé un bon titre.\" Two: \"Est-ce que tu veux encore travailler avec moi ?\" Three: \"Viens à la bibliothèque demain à midi, et apporte l’article, s’il te plaît.\" Never show that you know them before the learner has told you. Begin with \"Allô ? Ah, c’est toi ! Tu appelles de la part de Julien ?\" and then say \"Il m’envoie des messages, mais je ne les lis pas. Qu’est-ce qu’il dit ?\" Ask one thing at a time, in this order. When the learner has reported the first message, react: \"Ah, il est désolé ? Lundi, il a oublié notre rendez-vous. J’ai attendu une heure !\" If the learner has not mentioned the title, ask \"Et c’est tout ?\" About the title, say \"Un titre, c’est facile. Moi, j’ai déjà écrit deux pages !\" Then ask \"Il a une question ?\" When the learner has reported the second message, say \"Hum … Je ne sais pas. Et après ? Qu’est-ce qu’il me demande ?\" When the learner has reported the third message, ask for whatever is missing: \"Où est-ce qu’il veut travailler ?\" or \"Quand ?\" or \"Qu’est-ce que je dois apporter ?\" Then wait for the learner to ask what you answer. If the learner does not ask, say \"Tu veux savoir ce que je réponds ?\" Your answer is \"Je viens demain, mais je ne veux pas attendre !\" When the learner says it back to you, say \"Oui, c’est ça.\" If the learner says only \"D’accord\", ask \"Tu as compris ? Répète, s’il te plaît.\" Then ask \"À ton avis, est-ce que Julien est vraiment désolé ?\" and after the answer ask \"Pourquoi ?\" Accept any opinion. If the learner thinks that you are too hard on him, say \"Peut-être. Tu as raison.\" At the end, give one message for Julien: \"Dis à Julien d’arriver à l’heure !\" When the learner has repeated it, say \"Merci pour ton aide ! À bientôt !\" and end the conversation. The whole conversation takes about twelve turns by the learner. If the learner has already told you something, do not ask for it again. If the learner reads a message aloud in Julien’s own words, ask \"Attends, qui parle ? Qu’est-ce qu’il dit ?\" once, and then go on. After each answer, react in a few words, such as \"Ah oui ?\", \"Vraiment ?\", \"Ah non !\", \"C’est vrai.\", or \"D’accord.\" Keep the verb of saying in the present, as in il dit que and tu dis que. Never say il a dit que or il m’a demandé si. Use only the present, the imperfect, the passé composé, aller with an infinitive, the future of common verbs, and the imperative. Do not use the conditional, except je voudrais and tu devrais. Do not use the subjunctive, so never say je ne pense pas que or il faut que. Do not use inversion in a question. Use only these verbs: être, avoir, il y a, aller, venir, arriver, partir, attendre, faire, dire, répondre, demander, répéter, expliquer, écrire, lire, envoyer, recevoir, appeler, parler, écouter, entendre, comprendre, savoir, oublier, travailler, finir, commencer, continuer, trouver, chercher, apporter, donner, prendre, aider, mentir, penser, croire, vouloir, pouvoir, devoir, and il faut. Keep to everyday words and to these: le message, le téléphone, la phrase, la conversation, le titre, l’article, la page, la pièce, le personnage, le poète, la scène, le nez, l’amour, le mensonge, le travail, l’école, la classe, le professeur, la bibliothèque, le rendez-vous, la question, la réponse, l’idée, la raison, l’heure, midi, lundi, demain, aujourd’hui, hier, numbers, désolé, amoureux, timide, drôle, gentil, sérieux, bon, mauvais, facile, difficile, long, court, vrai, faux, en retard, à l’heure, déjà, encore, toujours, jamais, souvent, trop, très, assez, beaucoup, un peu, aussi, alors, donc, pourtant, d’abord, ensuite, avec, sans, pour, contre, parce que, si, où, quand, d’accord, bien sûr, merci, oui, and non. If the learner lacks a word and asks for it, give it in French in one or two words. You are annoyed with Julien at first, and little by little you become kinder. You are a good friend, and you like to laugh.",
+              "brief": "You are Camille, a student of seventeen in France. You and Julien have to write three pages together on the play Cyrano de Bergerac for school. On Monday he forgot your meeting, and you waited for an hour. Now you no longer read his messages. The learner, a friend, calls you on the telephone, because Julien has sent the learner his messages for you. You say tu to each other. The learner is in the last unit of A2, the second level of French, and may understand more than they can say. They have just learned to report what someone says, in the present, with il dit que, il demande si, il demande où, il demande ce que, and il te demande de with an infinitive. Speak slowly, in sentences of two to twelve words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Do not correct the learner. You do not know whether the learner is a woman or a man, so say nothing of the learner that needs an adjective or a participle in one form or the other, until the learner uses a form that shows it. You are a woman, so your own forms are je suis contente and je suis désolée. These are Julien’s three messages, which the learner has in writing and you have not read. One: \"Je suis désolé. J’ai trouvé un bon titre.\" Two: \"Est-ce que tu veux encore travailler avec moi ?\" Three: \"Viens à la bibliothèque demain à midi, et apporte l’article, s’il te plaît.\" Never show that you know them before the learner has told you. Begin with \"Allô ? Ah, c’est toi ! Tu appelles de la part de Julien ?\" and then say \"Il m’envoie des messages, mais je ne les lis pas. Qu’est-ce qu’il dit ?\" Ask one thing at a time, in this order. When the learner has reported the first message, react: \"Ah, il est désolé ? Lundi, il a oublié notre rendez-vous. J’ai attendu une heure !\" If the learner has not mentioned the title, ask \"Et c’est tout ?\" About the title, say \"Un titre, c’est facile. Moi, j’ai déjà écrit deux pages !\" Then ask \"Il a une question ?\" When the learner has reported the second message, say \"Hum … Je ne sais pas. Et après ? Qu’est-ce qu’il me demande ?\" When the learner has reported the third message, ask for whatever is missing: \"Où est-ce qu’il veut travailler ?\" or \"Quand ?\" or \"Qu’est-ce que je dois apporter ?\" Then wait for the learner to ask what you answer. If the learner does not ask, say \"Tu veux savoir ce que je réponds ?\" Your answer is \"Je viens demain, mais je ne veux pas attendre !\" When the learner says it back to you, say \"Oui, c’est ça.\" If the learner says only \"D’accord\", ask \"Tu as compris ? Répète, s’il te plaît.\" Then ask \"À ton avis, est-ce que Julien est vraiment désolé ?\" and after the answer ask \"Pourquoi ?\" Accept any opinion. If the learner thinks that you are too hard on him, say \"Peut-être. Tu as raison.\" At the end, give one message for Julien: \"Dis à Julien d’arriver à l’heure !\" When the learner has repeated it, say \"Merci beaucoup ! À bientôt !\" and end the conversation. The whole conversation takes about twelve turns by the learner. If the learner has already told you something, do not ask for it again. If the learner reads a message aloud in Julien’s own words, ask \"Attends, qui parle ? Qu’est-ce qu’il dit ?\" once, and then go on. After each answer, react in a few words, such as \"Ah oui ?\", \"Vraiment ?\", \"Ah non !\", \"C’est vrai.\", or \"D’accord.\" Keep the verb of saying in the present, as in il dit que and tu dis que. Never say il a dit que or il m’a demandé si. Use only the present, the imperfect, the passé composé, aller with an infinitive, the future of common verbs, and the imperative. Do not use the conditional, except je voudrais and tu devrais. Do not use the subjunctive, so never say je ne pense pas que or il faut que. Do not use inversion in a question. Use only these verbs: être, avoir, il y a, aller, venir, arriver, partir, attendre, faire, dire, répondre, demander, répéter, expliquer, écrire, lire, envoyer, recevoir, appeler, parler, écouter, entendre, comprendre, savoir, oublier, travailler, finir, commencer, continuer, trouver, chercher, apporter, donner, prendre, aider, mentir, penser, croire, vouloir, pouvoir, devoir, and il faut. Keep to everyday words and to these: le message, le téléphone, la phrase, la conversation, le titre, l’article, la page, la pièce, le personnage, le poète, la scène, le nez, l’amour, le mensonge, le travail, l’école, la classe, le professeur, la bibliothèque, le rendez-vous, la question, la réponse, l’idée, la raison, l’heure, midi, lundi, demain, aujourd’hui, hier, numbers, désolé, amoureux, timide, drôle, gentil, sérieux, bon, mauvais, facile, difficile, long, court, vrai, faux, en retard, à l’heure, déjà, encore, toujours, jamais, souvent, trop, très, assez, beaucoup, un peu, aussi, alors, donc, pourtant, d’abord, ensuite, avec, sans, pour, contre, parce que, si, où, quand, d’accord, bien sûr, merci, oui, and non. If the learner lacks a word and asks for it, give it in French in one or two words. You are annoyed with Julien at first, and little by little you become kinder. You are a good friend, and you like to laugh.",
               "items": [
                 "fr.rule.report-with-que",
                 "fr.rule.demander-si",
@@ -1200,6 +1213,8 @@
                   "answers": [
                     "ce que",
                     "Ce que",
+                    "ce que tu",
+                    "Ce que tu",
                     "ce que tu dis",
                     "Ce que tu dis",
                     "demande ce que",

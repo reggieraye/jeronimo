@@ -1,0 +1,1264 @@
+{
+  "id": "unit-a2-5-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: rules, opinions, and formal questions",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. In the first two sentences, use the verb and the tense given in parentheses. *Falloir* is the infinitive of *il faut*. In the third, write *de*, *d’*, *du*, or *de la*. No particular milk is meant there. In the fourth, a sign, write *interdit* in the right form. In the last two, write *ne dois pas* where the action is forbidden, and *n’es pas obligé de* or *n’es pas obligée de* where it is only not needed. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Autrefois, il ___ traverser le fleuve en bateau. (falloir, imperfect)",
+                  "answers": [
+                    "fallait",
+                    "Fallait",
+                    "il fallait",
+                    "Il fallait",
+                    "autrefois, il fallait",
+                    "Autrefois, il fallait",
+                    "Autrefois, il fallait traverser le fleuve en bateau."
+                  ],
+                  "items": [
+                    "fr.chunk.il-faut",
+                    "fr.rule.il-faut-with-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "Le bus n’est pas venu. Elles ___ prendre un taxi. (devoir, passé composé)",
+                  "answers": [
+                    "ont dû",
+                    "Ont dû",
+                    "elles ont dû",
+                    "Elles ont dû",
+                    "Elles ont dû prendre un taxi.",
+                    "Le bus n’est pas venu. Elles ont dû prendre un taxi."
+                  ],
+                  "items": [
+                    "fr.verb.devoir",
+                    "fr.rule.devoir-in-the-past"
+                  ]
+                },
+                {
+                  "prompt": "Pour les crêpes, nous avons besoin ___ lait.",
+                  "answers": [
+                    "de",
+                    "De",
+                    "de lait",
+                    "De lait",
+                    "besoin de",
+                    "Besoin de",
+                    "besoin de lait",
+                    "Besoin de lait",
+                    "nous avons besoin de",
+                    "Nous avons besoin de",
+                    "nous avons besoin de lait",
+                    "Nous avons besoin de lait",
+                    "Pour les crêpes, nous avons besoin de lait."
+                  ],
+                  "items": [
+                    "fr.chunk.avoir-besoin-de",
+                    "fr.rule.avoir-besoin-de-and-the-article"
+                  ]
+                },
+                {
+                  "prompt": "Voitures ___",
+                  "answers": [
+                    "interdites",
+                    "Interdites",
+                    "voitures interdites",
+                    "Voitures interdites"
+                  ],
+                  "items": [
+                    "fr.rule.forbidding-on-a-sign"
+                  ]
+                },
+                {
+                  "prompt": "Tu ___ nager dans cette rivière. C’est interdit.",
+                  "answers": [
+                    "ne dois pas",
+                    "Ne dois pas",
+                    "tu ne dois pas",
+                    "Tu ne dois pas",
+                    "ne dois pas nager",
+                    "Ne dois pas nager",
+                    "tu ne dois pas nager",
+                    "Tu ne dois pas nager",
+                    "Tu ne dois pas nager dans cette rivière.",
+                    "Tu ne dois pas nager dans cette rivière. C’est interdit."
+                  ],
+                  "items": [
+                    "fr.rule.must-not-or-need-not"
+                  ]
+                },
+                {
+                  "prompt": "Tu ___ signer. Ce n’est pas nécessaire.",
+                  "answers": [
+                    "n’es pas obligé de",
+                    "N’es pas obligé de",
+                    "tu n’es pas obligé de",
+                    "Tu n’es pas obligé de",
+                    "n’es pas obligé de signer",
+                    "N’es pas obligé de signer",
+                    "n’es pas obligée de",
+                    "N’es pas obligée de",
+                    "tu n’es pas obligée de",
+                    "Tu n’es pas obligée de",
+                    "n’es pas obligée de signer",
+                    "N’es pas obligée de signer",
+                    "Tu n’es pas obligé de signer.",
+                    "Tu n’es pas obligé de signer. Ce n’est pas nécessaire.",
+                    "Tu n’es pas obligée de signer.",
+                    "Tu n’es pas obligée de signer. Ce n’est pas nécessaire."
+                  ],
+                  "items": [
+                    "fr.chunk.etre-oblige-de",
+                    "fr.rule.must-not-or-need-not"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap with the infinitive in parentheses. Put *à*, *de*, or *d’* before it where the verb of the sentence takes one, and write the infinitive alone where the verb takes nothing. In the last sentence the infinitive is negative. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mon petit frère refuse ___ la porte. (ouvrir)",
+                  "answers": [
+                    "d’ouvrir",
+                    "D’ouvrir",
+                    "refuse d’ouvrir",
+                    "Refuse d’ouvrir",
+                    "d’ouvrir la porte",
+                    "D’ouvrir la porte",
+                    "refuse d’ouvrir la porte",
+                    "Refuse d’ouvrir la porte",
+                    "Mon petit frère refuse d’ouvrir la porte."
+                  ],
+                  "items": [
+                    "fr.verb.refuser",
+                    "fr.rule.infinitive-after-de"
+                  ]
+                },
+                {
+                  "prompt": "Nina n’arrive pas ___ ses clés. (trouver)",
+                  "answers": [
+                    "à trouver",
+                    "À trouver",
+                    "pas à trouver",
+                    "Pas à trouver",
+                    "n’arrive pas à trouver",
+                    "N’arrive pas à trouver",
+                    "à trouver ses clés",
+                    "À trouver ses clés",
+                    "n’arrive pas à trouver ses clés",
+                    "N’arrive pas à trouver ses clés",
+                    "Nina n’arrive pas à trouver ses clés."
+                  ],
+                  "items": [
+                    "fr.verb.arriver-a",
+                    "fr.rule.infinitive-after-a"
+                  ]
+                },
+                {
+                  "prompt": "Mes parents préfèrent ___ à l’hôtel. (rester)",
+                  "answers": [
+                    "rester",
+                    "Rester",
+                    "préfèrent rester",
+                    "Préfèrent rester",
+                    "rester à l’hôtel",
+                    "Rester à l’hôtel",
+                    "préfèrent rester à l’hôtel",
+                    "Préfèrent rester à l’hôtel",
+                    "Mes parents préfèrent rester à l’hôtel."
+                  ],
+                  "items": [
+                    "fr.verb.preferer",
+                    "fr.rule.infinitive-with-nothing"
+                  ]
+                },
+                {
+                  "prompt": "Le soir, ma tante évite ___ du café. (boire)",
+                  "answers": [
+                    "de boire",
+                    "De boire",
+                    "évite de boire",
+                    "Évite de boire",
+                    "de boire du café",
+                    "De boire du café",
+                    "évite de boire du café",
+                    "Évite de boire du café",
+                    "Le soir, ma tante évite de boire du café."
+                  ],
+                  "items": [
+                    "fr.verb.eviter",
+                    "fr.rule.infinitive-after-de"
+                  ]
+                },
+                {
+                  "prompt": "Hugo a décidé ___. (ne pas répondre)",
+                  "answers": [
+                    "de ne pas répondre",
+                    "De ne pas répondre",
+                    "décidé de ne pas répondre",
+                    "Décidé de ne pas répondre",
+                    "a décidé de ne pas répondre",
+                    "A décidé de ne pas répondre",
+                    "Hugo a décidé de ne pas répondre."
+                  ],
+                  "items": [
+                    "fr.verb.decider",
+                    "fr.rule.negative-before-an-infinitive"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. In the first sentence, write the present of the verb in parentheses. In the other sentences, write *donc*, *pourtant*, *parce que*, or *de*. Use each one once. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mes grands-parents ___ que la télévision est inutile. (croire)",
+                  "answers": [
+                    "croient",
+                    "Croient",
+                    "croient que",
+                    "Croient que",
+                    "mes grands-parents croient",
+                    "Mes grands-parents croient",
+                    "mes grands-parents croient que",
+                    "Mes grands-parents croient que",
+                    "Mes grands-parents croient que la télévision est inutile."
+                  ],
+                  "items": [
+                    "fr.verb.croire",
+                    "fr.rule.croire-present"
+                  ]
+                },
+                {
+                  "prompt": "Ce chanteur est célèbre. ___, il est très timide.",
+                  "answers": [
+                    "pourtant",
+                    "Pourtant",
+                    "Pourtant, il est très timide.",
+                    "Ce chanteur est célèbre. Pourtant, il est très timide.",
+                    "Ce chanteur est célèbre. pourtant, il est très timide."
+                  ],
+                  "items": [
+                    "fr.word.pourtant",
+                    "fr.word.timide",
+                    "fr.rule.donc-or-pourtant"
+                  ]
+                },
+                {
+                  "prompt": "Il n’y a plus de bus, ___ nous rentrons à pied.",
+                  "answers": [
+                    "donc",
+                    "Donc",
+                    "donc nous",
+                    "Donc nous",
+                    "donc nous rentrons",
+                    "Donc nous rentrons",
+                    "donc nous rentrons à pied",
+                    "Donc nous rentrons à pied",
+                    "Il n’y a plus de bus, donc nous rentrons à pied."
+                  ],
+                  "items": [
+                    "fr.word.donc",
+                    "fr.rule.donc-or-pourtant"
+                  ]
+                },
+                {
+                  "prompt": "C’est inutile ___ mentir à la police.",
+                  "answers": [
+                    "de",
+                    "De",
+                    "inutile de",
+                    "Inutile de",
+                    "de mentir",
+                    "De mentir",
+                    "inutile de mentir",
+                    "Inutile de mentir",
+                    "c’est inutile de",
+                    "C’est inutile de",
+                    "c’est inutile de mentir",
+                    "C’est inutile de mentir",
+                    "C’est inutile de mentir à la police."
+                  ],
+                  "items": [
+                    "fr.word.inutile",
+                    "fr.verb.mentir",
+                    "fr.rule.cest-important-de"
+                  ]
+                },
+                {
+                  "prompt": "Le directeur est contre ce projet ___ les billets coûtent trop cher.",
+                  "answers": [
+                    "parce que",
+                    "Parce que",
+                    "parce que les billets",
+                    "Parce que les billets",
+                    "parce que les billets coûtent trop cher",
+                    "Parce que les billets coûtent trop cher",
+                    "projet parce que",
+                    "Projet parce que",
+                    "Le directeur est contre ce projet parce que les billets coûtent trop cher."
+                  ],
+                  "items": [
+                    "fr.chunk.parce-que",
+                    "fr.word.contre",
+                    "fr.rule.donc-or-pourtant"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the words again as a report. Begin with the words in parentheses, and keep the tense. A statement takes *que* or *qu’*. A question loses *est-ce que*, and an order takes *de* or *d’* and an infinitive. Where the words are said to me, *tu* becomes *je*, and *ton* becomes *mon*. For example, *« Est-ce que tu as faim ? » (il me demande)* gives *Il me demande si j’ai faim*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "« J’ai perdu mon dossier. » (le directeur dit)",
+                  "answers": [
+                    "Le directeur dit qu’il a perdu son dossier.",
+                    "qu’il a perdu son dossier",
+                    "Qu’il a perdu son dossier"
+                  ],
+                  "items": [
+                    "fr.noun.directeur",
+                    "fr.noun.dossier",
+                    "fr.rule.report-with-que"
+                  ]
+                },
+                {
+                  "prompt": "« Est-ce qu’il y a une piscine ? » (Hugo demande)",
+                  "answers": [
+                    "Hugo demande s’il y a une piscine.",
+                    "s’il y a une piscine",
+                    "S’il y a une piscine"
+                  ],
+                  "items": [
+                    "fr.verb.demander",
+                    "fr.rule.demander-si"
+                  ]
+                },
+                {
+                  "prompt": "« Qu’est-ce que tu dessines ? » (ma mère me demande)",
+                  "answers": [
+                    "Ma mère me demande ce que je dessine.",
+                    "ce que je dessine",
+                    "Ce que je dessine"
+                  ],
+                  "items": [
+                    "fr.chunk.ce-que",
+                    "fr.rule.ce-que-in-a-report"
+                  ]
+                },
+                {
+                  "prompt": "« Attendez dehors ! » (le gardien nous dit)",
+                  "answers": [
+                    "Le gardien nous dit d’attendre dehors.",
+                    "d’attendre dehors",
+                    "D’attendre dehors"
+                  ],
+                  "items": [
+                    "fr.verb.attendre",
+                    "fr.rule.order-with-de"
+                  ]
+                },
+                {
+                  "prompt": "« N’oublie pas ton passeport ! » (mon père me dit)",
+                  "answers": [
+                    "Mon père me dit de ne pas oublier mon passeport.",
+                    "de ne pas oublier mon passeport",
+                    "De ne pas oublier mon passeport"
+                  ],
+                  "items": [
+                    "fr.verb.oublier",
+                    "fr.noun.passeport",
+                    "fr.rule.order-with-de"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the question again, with inversion. A question word stays first, and *qu’est-ce que* becomes *que*. For example, *Où est-ce que vous habitez ?* gives *Où habitez-vous ?*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Est-ce que vous cherchez un stage ?",
+                  "answers": [
+                    "Cherchez-vous un stage ?"
+                  ],
+                  "items": [
+                    "fr.noun.stage",
+                    "fr.rule.inversion"
+                  ]
+                },
+                {
+                  "prompt": "Est-ce qu’il y a un hôtel près de la gare ?",
+                  "answers": [
+                    "Y a-t-il un hôtel près de la gare ?"
+                  ],
+                  "items": [
+                    "fr.chunk.y-a-t-il",
+                    "fr.rule.inversion-with-t"
+                  ]
+                },
+                {
+                  "prompt": "Quand est-ce qu’elle commence son séjour ?",
+                  "answers": [
+                    "Quand commence-t-elle son séjour ?"
+                  ],
+                  "items": [
+                    "fr.noun.sejour",
+                    "fr.rule.inversion-with-t",
+                    "fr.rule.inversion-after-a-question-word"
+                  ]
+                },
+                {
+                  "prompt": "Qu’est-ce que vous voulez boire ?",
+                  "answers": [
+                    "Que voulez-vous boire ?"
+                  ],
+                  "items": [
+                    "fr.rule.inversion-after-a-question-word"
+                  ]
+                },
+                {
+                  "prompt": "Est-ce qu’ils ont confirmé notre réservation ?",
+                  "answers": [
+                    "Ont-ils confirmé notre réservation ?"
+                  ],
+                  "items": [
+                    "fr.verb.confirmer",
+                    "fr.noun.reservation",
+                    "fr.rule.inversion-in-the-passe-compose"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "I had to borrow a helmet, because it is required.",
+                  "answers": [
+                    "J’ai dû emprunter un casque, parce qu’il est obligatoire.",
+                    "J’ai dû emprunter un casque parce que c’est obligatoire.",
+                    "J’ai dû emprunter un casque parce que le casque est obligatoire.",
+                    "J’ai dû emprunter un casque, car c’est obligatoire.",
+                    "J’ai dû emprunter un casque, car le casque est obligatoire.",
+                    "J’ai été obligé d’emprunter un casque parce que c’est obligatoire.",
+                    "J’ai été obligé d’emprunter un casque parce que le casque est obligatoire.",
+                    "J’ai été obligé d’emprunter un casque, car c’est obligatoire.",
+                    "J’ai été obligé d’emprunter un casque, car le casque est obligatoire.",
+                    "J’ai été obligée d’emprunter un casque parce que c’est obligatoire.",
+                    "J’ai été obligée d’emprunter un casque parce que le casque est obligatoire.",
+                    "J’ai été obligée d’emprunter un casque, car c’est obligatoire.",
+                    "J’ai été obligée d’emprunter un casque, car le casque est obligatoire.",
+                    "J’ai dû emprunter un casque, car il est obligatoire.",
+                    "J’ai été obligé d’emprunter un casque parce qu’il est obligatoire.",
+                    "J’ai été obligé d’emprunter un casque, car il est obligatoire.",
+                    "J’ai été obligée d’emprunter un casque parce qu’il est obligatoire.",
+                    "J’ai été obligée d’emprunter un casque, car il est obligatoire."
+                  ],
+                  "items": [
+                    "fr.verb.emprunter",
+                    "fr.noun.casque",
+                    "fr.word.obligatoire",
+                    "fr.rule.devoir-in-the-past"
+                  ]
+                },
+                {
+                  "prompt": "She promised not to give up, and she trains every day.",
+                  "answers": [
+                    "Elle a promis de ne pas abandonner, et elle s’entraîne tous les jours.",
+                    "Elle a promis de ne pas abandonner, et elle s’entraîne chaque jour.",
+                    "Elle a promis de ne pas abandonner, et s’entraîne tous les jours.",
+                    "Elle a promis de ne pas abandonner, et s’entraîne chaque jour."
+                  ],
+                  "items": [
+                    "fr.verb.promettre",
+                    "fr.verb.abandonner",
+                    "fr.verb.s-entrainer",
+                    "fr.rule.negative-before-an-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "In my opinion, he is wrong. That is why I do not agree with him.",
+                  "answers": [
+                    "À mon avis, il a tort. C’est pourquoi je ne suis pas d’accord avec lui.",
+                    "À mon avis, il a tort. C’est pour ça que je ne suis pas d’accord avec lui.",
+                    "À mon avis, il a tort. C’est pour cela que je ne suis pas d’accord avec lui.",
+                    "À mon avis, il a tort. Voilà pourquoi je ne suis pas d’accord avec lui.",
+                    "À mon avis, il se trompe. C’est pourquoi je ne suis pas d’accord avec lui.",
+                    "À mon avis, il se trompe. C’est pour ça que je ne suis pas d’accord avec lui.",
+                    "À mon avis, il se trompe. C’est pour cela que je ne suis pas d’accord avec lui.",
+                    "À mon avis, il se trompe. Voilà pourquoi je ne suis pas d’accord avec lui.",
+                    "Selon moi, il a tort. C’est pourquoi je ne suis pas d’accord avec lui.",
+                    "Selon moi, il a tort. C’est pour ça que je ne suis pas d’accord avec lui.",
+                    "Selon moi, il a tort. C’est pour cela que je ne suis pas d’accord avec lui.",
+                    "Selon moi, il a tort. Voilà pourquoi je ne suis pas d’accord avec lui.",
+                    "Selon moi, il se trompe. C’est pourquoi je ne suis pas d’accord avec lui.",
+                    "Selon moi, il se trompe. C’est pour ça que je ne suis pas d’accord avec lui.",
+                    "Selon moi, il se trompe. C’est pour cela que je ne suis pas d’accord avec lui.",
+                    "Selon moi, il se trompe. Voilà pourquoi je ne suis pas d’accord avec lui.",
+                    "Pour moi, il a tort. C’est pourquoi je ne suis pas d’accord avec lui.",
+                    "Pour moi, il a tort. C’est pour ça que je ne suis pas d’accord avec lui.",
+                    "Pour moi, il a tort. C’est pour cela que je ne suis pas d’accord avec lui.",
+                    "Pour moi, il a tort. Voilà pourquoi je ne suis pas d’accord avec lui.",
+                    "Pour moi, il se trompe. C’est pourquoi je ne suis pas d’accord avec lui.",
+                    "Pour moi, il se trompe. C’est pour ça que je ne suis pas d’accord avec lui.",
+                    "Pour moi, il se trompe. C’est pour cela que je ne suis pas d’accord avec lui.",
+                    "Pour moi, il se trompe. Voilà pourquoi je ne suis pas d’accord avec lui."
+                  ],
+                  "items": [
+                    "fr.chunk.a-mon-avis",
+                    "fr.chunk.avoir-tort",
+                    "fr.chunk.cest-pourquoi",
+                    "fr.chunk.etre-daccord",
+                    "fr.rule.avoir-raison-and-etre-daccord"
+                  ]
+                },
+                {
+                  "prompt": "My neighbor asks where the key is, and she tells us to wait.",
+                  "answers": [
+                    "Ma voisine demande où est la clé, et elle nous dit d’attendre.",
+                    "Ma voisine demande où est la clé, et nous dit d’attendre.",
+                    "Ma voisine demande où est la clef, et elle nous dit d’attendre.",
+                    "Ma voisine demande où est la clef, et nous dit d’attendre.",
+                    "Ma voisine demande où la clé est, et elle nous dit d’attendre.",
+                    "Ma voisine demande où la clé est, et nous dit d’attendre.",
+                    "Ma voisine demande où se trouve la clé, et elle nous dit d’attendre.",
+                    "Ma voisine demande où se trouve la clé, et nous dit d’attendre.",
+                    "Ma voisine nous demande où est la clé, et elle nous dit d’attendre.",
+                    "Ma voisine nous demande où est la clé, et nous dit d’attendre.",
+                    "Ma voisine nous demande où est la clef, et elle nous dit d’attendre.",
+                    "Ma voisine nous demande où est la clef, et nous dit d’attendre.",
+                    "Ma voisine nous demande où la clé est, et elle nous dit d’attendre.",
+                    "Ma voisine nous demande où la clé est, et nous dit d’attendre.",
+                    "Ma voisine nous demande où se trouve la clé, et elle nous dit d’attendre.",
+                    "Ma voisine nous demande où se trouve la clé, et nous dit d’attendre."
+                  ],
+                  "items": [
+                    "fr.noun.voisine",
+                    "fr.noun.cle",
+                    "fr.rule.question-word-in-a-report",
+                    "fr.rule.order-with-de"
+                  ]
+                },
+                {
+                  "prompt": "Have you received my file? I am writing to you to cancel my internship.",
+                  "answers": [
+                    "Avez-vous reçu mon dossier ? Je vous écris pour annuler mon stage.",
+                    "Est-ce que vous avez reçu mon dossier ? Je vous écris pour annuler mon stage.",
+                    "Vous avez reçu mon dossier ? Je vous écris pour annuler mon stage.",
+                    "As-tu reçu mon dossier ? Je t’écris pour annuler mon stage.",
+                    "Est-ce que tu as reçu mon dossier ? Je t’écris pour annuler mon stage.",
+                    "Tu as reçu mon dossier ? Je t’écris pour annuler mon stage."
+                  ],
+                  "items": [
+                    "fr.noun.dossier",
+                    "fr.chunk.je-vous-ecris-pour",
+                    "fr.verb.annuler",
+                    "fr.noun.stage",
+                    "fr.rule.inversion-in-the-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "I think that he is lying, but I can’t manage to explain why.",
+                  "answers": [
+                    "Je pense qu’il ment, mais je n’arrive pas à expliquer pourquoi.",
+                    "Je pense qu’il ment, mais je ne réussis pas à expliquer pourquoi.",
+                    "Je pense qu’il ment, mais je ne peux pas expliquer pourquoi.",
+                    "Je pense qu’il est en train de mentir, mais je n’arrive pas à expliquer pourquoi.",
+                    "Je pense qu’il est en train de mentir, mais je ne réussis pas à expliquer pourquoi.",
+                    "Je pense qu’il est en train de mentir, mais je ne peux pas expliquer pourquoi.",
+                    "Je crois qu’il ment, mais je n’arrive pas à expliquer pourquoi.",
+                    "Je crois qu’il ment, mais je ne réussis pas à expliquer pourquoi.",
+                    "Je crois qu’il ment, mais je ne peux pas expliquer pourquoi.",
+                    "Je crois qu’il est en train de mentir, mais je n’arrive pas à expliquer pourquoi.",
+                    "Je crois qu’il est en train de mentir, mais je ne réussis pas à expliquer pourquoi.",
+                    "Je crois qu’il est en train de mentir, mais je ne peux pas expliquer pourquoi.",
+                    "Je trouve qu’il ment, mais je n’arrive pas à expliquer pourquoi.",
+                    "Je trouve qu’il ment, mais je ne réussis pas à expliquer pourquoi.",
+                    "Je trouve qu’il ment, mais je ne peux pas expliquer pourquoi.",
+                    "Je trouve qu’il est en train de mentir, mais je n’arrive pas à expliquer pourquoi.",
+                    "Je trouve qu’il est en train de mentir, mais je ne réussis pas à expliquer pourquoi.",
+                    "Je trouve qu’il est en train de mentir, mais je ne peux pas expliquer pourquoi."
+                  ],
+                  "items": [
+                    "fr.verb.penser",
+                    "fr.verb.mentir",
+                    "fr.verb.arriver-a",
+                    "fr.rule.opinion-with-que",
+                    "fr.rule.infinitive-after-a"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Pour pêcher ici, vous n’êtes pas obligés d’avoir un permis, mais il faut respecter le silence.",
+                  "target": true,
+                  "answers": [
+                    "To fish here, you do not have to have a permit, but you have to respect the silence.",
+                    "To fish here, you do not have to have a permit, but you have to be silent.",
+                    "To fish here, you do not have to have a permit, but you have to keep quiet.",
+                    "To fish here, you do not have to have a permit, but you have to be quiet.",
+                    "To fish here, you do not have to have a permit, but you must respect the silence.",
+                    "To fish here, you do not have to have a permit, but you must be silent.",
+                    "To fish here, you do not have to have a permit, but you must keep quiet.",
+                    "To fish here, you do not have to have a permit, but you must be quiet.",
+                    "To fish here, you do not have to have a permit, but you need to respect the silence.",
+                    "To fish here, you do not have to have a permit, but you need to be silent.",
+                    "To fish here, you do not have to have a permit, but you need to keep quiet.",
+                    "To fish here, you do not have to have a permit, but you need to be quiet.",
+                    "To fish here, you do not have to have a permit, but one must respect the silence.",
+                    "To fish here, you do not have to have a permit, but one must be silent.",
+                    "To fish here, you do not have to have a permit, but one must keep quiet.",
+                    "To fish here, you do not have to have a permit, but one must be quiet.",
+                    "To fish here, you don’t have to have a permit, but you have to respect the silence.",
+                    "To fish here, you don’t have to have a permit, but you have to be silent.",
+                    "To fish here, you don’t have to have a permit, but you have to keep quiet.",
+                    "To fish here, you don’t have to have a permit, but you have to be quiet.",
+                    "To fish here, you don’t have to have a permit, but you must respect the silence.",
+                    "To fish here, you don’t have to have a permit, but you must be silent.",
+                    "To fish here, you don’t have to have a permit, but you must keep quiet.",
+                    "To fish here, you don’t have to have a permit, but you must be quiet.",
+                    "To fish here, you don’t have to have a permit, but you need to respect the silence.",
+                    "To fish here, you don’t have to have a permit, but you need to be silent.",
+                    "To fish here, you don’t have to have a permit, but you need to keep quiet.",
+                    "To fish here, you don’t have to have a permit, but you need to be quiet.",
+                    "To fish here, you don’t have to have a permit, but one must respect the silence.",
+                    "To fish here, you don’t have to have a permit, but one must be silent.",
+                    "To fish here, you don’t have to have a permit, but one must keep quiet.",
+                    "To fish here, you don’t have to have a permit, but one must be quiet.",
+                    "To fish here, you are not required to have a permit, but you have to respect the silence.",
+                    "To fish here, you are not required to have a permit, but you have to be silent.",
+                    "To fish here, you are not required to have a permit, but you have to keep quiet.",
+                    "To fish here, you are not required to have a permit, but you have to be quiet.",
+                    "To fish here, you are not required to have a permit, but you must respect the silence.",
+                    "To fish here, you are not required to have a permit, but you must be silent.",
+                    "To fish here, you are not required to have a permit, but you must keep quiet.",
+                    "To fish here, you are not required to have a permit, but you must be quiet.",
+                    "To fish here, you are not required to have a permit, but you need to respect the silence.",
+                    "To fish here, you are not required to have a permit, but you need to be silent.",
+                    "To fish here, you are not required to have a permit, but you need to keep quiet.",
+                    "To fish here, you are not required to have a permit, but you need to be quiet.",
+                    "To fish here, you are not required to have a permit, but one must respect the silence.",
+                    "To fish here, you are not required to have a permit, but one must be silent.",
+                    "To fish here, you are not required to have a permit, but one must keep quiet.",
+                    "To fish here, you are not required to have a permit, but one must be quiet.",
+                    "To fish here, you aren’t required to have a permit, but you have to respect the silence.",
+                    "To fish here, you aren’t required to have a permit, but you have to be silent.",
+                    "To fish here, you aren’t required to have a permit, but you have to keep quiet.",
+                    "To fish here, you aren’t required to have a permit, but you have to be quiet.",
+                    "To fish here, you aren’t required to have a permit, but you must respect the silence.",
+                    "To fish here, you aren’t required to have a permit, but you must be silent.",
+                    "To fish here, you aren’t required to have a permit, but you must keep quiet.",
+                    "To fish here, you aren’t required to have a permit, but you must be quiet.",
+                    "To fish here, you aren’t required to have a permit, but you need to respect the silence.",
+                    "To fish here, you aren’t required to have a permit, but you need to be silent.",
+                    "To fish here, you aren’t required to have a permit, but you need to keep quiet.",
+                    "To fish here, you aren’t required to have a permit, but you need to be quiet.",
+                    "To fish here, you aren’t required to have a permit, but one must respect the silence.",
+                    "To fish here, you aren’t required to have a permit, but one must be silent.",
+                    "To fish here, you aren’t required to have a permit, but one must keep quiet.",
+                    "To fish here, you aren’t required to have a permit, but one must be quiet.",
+                    "To fish here, you are not obliged to have a permit, but you have to respect the silence.",
+                    "To fish here, you are not obliged to have a permit, but you have to be silent.",
+                    "To fish here, you are not obliged to have a permit, but you have to keep quiet.",
+                    "To fish here, you are not obliged to have a permit, but you have to be quiet.",
+                    "To fish here, you are not obliged to have a permit, but you must respect the silence.",
+                    "To fish here, you are not obliged to have a permit, but you must be silent.",
+                    "To fish here, you are not obliged to have a permit, but you must keep quiet.",
+                    "To fish here, you are not obliged to have a permit, but you must be quiet.",
+                    "To fish here, you are not obliged to have a permit, but you need to respect the silence.",
+                    "To fish here, you are not obliged to have a permit, but you need to be silent.",
+                    "To fish here, you are not obliged to have a permit, but you need to keep quiet.",
+                    "To fish here, you are not obliged to have a permit, but you need to be quiet.",
+                    "To fish here, you are not obliged to have a permit, but one must respect the silence.",
+                    "To fish here, you are not obliged to have a permit, but one must be silent.",
+                    "To fish here, you are not obliged to have a permit, but one must keep quiet.",
+                    "To fish here, you are not obliged to have a permit, but one must be quiet.",
+                    "To fish here, you do not need to have a permit, but you have to respect the silence.",
+                    "To fish here, you do not need to have a permit, but you have to be silent.",
+                    "To fish here, you do not need to have a permit, but you have to keep quiet.",
+                    "To fish here, you do not need to have a permit, but you have to be quiet.",
+                    "To fish here, you do not need to have a permit, but you must respect the silence.",
+                    "To fish here, you do not need to have a permit, but you must be silent.",
+                    "To fish here, you do not need to have a permit, but you must keep quiet.",
+                    "To fish here, you do not need to have a permit, but you must be quiet.",
+                    "To fish here, you do not need to have a permit, but you need to respect the silence.",
+                    "To fish here, you do not need to have a permit, but you need to be silent.",
+                    "To fish here, you do not need to have a permit, but you need to keep quiet.",
+                    "To fish here, you do not need to have a permit, but you need to be quiet.",
+                    "To fish here, you do not need to have a permit, but one must respect the silence.",
+                    "To fish here, you do not need to have a permit, but one must be silent.",
+                    "To fish here, you do not need to have a permit, but one must keep quiet.",
+                    "To fish here, you do not need to have a permit, but one must be quiet.",
+                    "To fish here, you don’t need to have a permit, but you have to respect the silence.",
+                    "To fish here, you don’t need to have a permit, but you have to be silent.",
+                    "To fish here, you don’t need to have a permit, but you have to keep quiet.",
+                    "To fish here, you don’t need to have a permit, but you have to be quiet.",
+                    "To fish here, you don’t need to have a permit, but you must respect the silence.",
+                    "To fish here, you don’t need to have a permit, but you must be silent.",
+                    "To fish here, you don’t need to have a permit, but you must keep quiet.",
+                    "To fish here, you don’t need to have a permit, but you must be quiet.",
+                    "To fish here, you don’t need to have a permit, but you need to respect the silence.",
+                    "To fish here, you don’t need to have a permit, but you need to be silent.",
+                    "To fish here, you don’t need to have a permit, but you need to keep quiet.",
+                    "To fish here, you don’t need to have a permit, but you need to be quiet.",
+                    "To fish here, you don’t need to have a permit, but one must respect the silence.",
+                    "To fish here, you don’t need to have a permit, but one must be silent.",
+                    "To fish here, you don’t need to have a permit, but one must keep quiet.",
+                    "To fish here, you don’t need to have a permit, but one must be quiet.",
+                    "To fish here, you do not need a permit, but you have to respect the silence.",
+                    "To fish here, you do not need a permit, but you have to be silent.",
+                    "To fish here, you do not need a permit, but you have to keep quiet.",
+                    "To fish here, you do not need a permit, but you have to be quiet.",
+                    "To fish here, you do not need a permit, but you must respect the silence.",
+                    "To fish here, you do not need a permit, but you must be silent.",
+                    "To fish here, you do not need a permit, but you must keep quiet.",
+                    "To fish here, you do not need a permit, but you must be quiet.",
+                    "To fish here, you do not need a permit, but you need to respect the silence.",
+                    "To fish here, you do not need a permit, but you need to be silent.",
+                    "To fish here, you do not need a permit, but you need to keep quiet.",
+                    "To fish here, you do not need a permit, but you need to be quiet.",
+                    "To fish here, you do not need a permit, but one must respect the silence.",
+                    "To fish here, you do not need a permit, but one must be silent.",
+                    "To fish here, you do not need a permit, but one must keep quiet.",
+                    "To fish here, you do not need a permit, but one must be quiet.",
+                    "To fish here, you don’t need a permit, but you have to respect the silence.",
+                    "To fish here, you don’t need a permit, but you have to be silent.",
+                    "To fish here, you don’t need a permit, but you have to keep quiet.",
+                    "To fish here, you don’t need a permit, but you have to be quiet.",
+                    "To fish here, you don’t need a permit, but you must respect the silence.",
+                    "To fish here, you don’t need a permit, but you must be silent.",
+                    "To fish here, you don’t need a permit, but you must keep quiet.",
+                    "To fish here, you don’t need a permit, but you must be quiet.",
+                    "To fish here, you don’t need a permit, but you need to respect the silence.",
+                    "To fish here, you don’t need a permit, but you need to be silent.",
+                    "To fish here, you don’t need a permit, but you need to keep quiet.",
+                    "To fish here, you don’t need a permit, but you need to be quiet.",
+                    "To fish here, you don’t need a permit, but one must respect the silence.",
+                    "To fish here, you don’t need a permit, but one must be silent.",
+                    "To fish here, you don’t need a permit, but one must keep quiet.",
+                    "To fish here, you don’t need a permit, but one must be quiet.",
+                    "In order to fish here, you do not have to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you do not have to have a permit, but you have to be silent.",
+                    "In order to fish here, you do not have to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you do not have to have a permit, but you have to be quiet.",
+                    "In order to fish here, you do not have to have a permit, but you must respect the silence.",
+                    "In order to fish here, you do not have to have a permit, but you must be silent.",
+                    "In order to fish here, you do not have to have a permit, but you must keep quiet.",
+                    "In order to fish here, you do not have to have a permit, but you must be quiet.",
+                    "In order to fish here, you do not have to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you do not have to have a permit, but you need to be silent.",
+                    "In order to fish here, you do not have to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you do not have to have a permit, but you need to be quiet.",
+                    "In order to fish here, you do not have to have a permit, but one must respect the silence.",
+                    "In order to fish here, you do not have to have a permit, but one must be silent.",
+                    "In order to fish here, you do not have to have a permit, but one must keep quiet.",
+                    "In order to fish here, you do not have to have a permit, but one must be quiet.",
+                    "In order to fish here, you don’t have to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you don’t have to have a permit, but you have to be silent.",
+                    "In order to fish here, you don’t have to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you don’t have to have a permit, but you have to be quiet.",
+                    "In order to fish here, you don’t have to have a permit, but you must respect the silence.",
+                    "In order to fish here, you don’t have to have a permit, but you must be silent.",
+                    "In order to fish here, you don’t have to have a permit, but you must keep quiet.",
+                    "In order to fish here, you don’t have to have a permit, but you must be quiet.",
+                    "In order to fish here, you don’t have to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you don’t have to have a permit, but you need to be silent.",
+                    "In order to fish here, you don’t have to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you don’t have to have a permit, but you need to be quiet.",
+                    "In order to fish here, you don’t have to have a permit, but one must respect the silence.",
+                    "In order to fish here, you don’t have to have a permit, but one must be silent.",
+                    "In order to fish here, you don’t have to have a permit, but one must keep quiet.",
+                    "In order to fish here, you don’t have to have a permit, but one must be quiet.",
+                    "In order to fish here, you are not required to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you are not required to have a permit, but you have to be silent.",
+                    "In order to fish here, you are not required to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you are not required to have a permit, but you have to be quiet.",
+                    "In order to fish here, you are not required to have a permit, but you must respect the silence.",
+                    "In order to fish here, you are not required to have a permit, but you must be silent.",
+                    "In order to fish here, you are not required to have a permit, but you must keep quiet.",
+                    "In order to fish here, you are not required to have a permit, but you must be quiet.",
+                    "In order to fish here, you are not required to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you are not required to have a permit, but you need to be silent.",
+                    "In order to fish here, you are not required to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you are not required to have a permit, but you need to be quiet.",
+                    "In order to fish here, you are not required to have a permit, but one must respect the silence.",
+                    "In order to fish here, you are not required to have a permit, but one must be silent.",
+                    "In order to fish here, you are not required to have a permit, but one must keep quiet.",
+                    "In order to fish here, you are not required to have a permit, but one must be quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you aren’t required to have a permit, but you have to be silent.",
+                    "In order to fish here, you aren’t required to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but you have to be quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but you must respect the silence.",
+                    "In order to fish here, you aren’t required to have a permit, but you must be silent.",
+                    "In order to fish here, you aren’t required to have a permit, but you must keep quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but you must be quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you aren’t required to have a permit, but you need to be silent.",
+                    "In order to fish here, you aren’t required to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but you need to be quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but one must respect the silence.",
+                    "In order to fish here, you aren’t required to have a permit, but one must be silent.",
+                    "In order to fish here, you aren’t required to have a permit, but one must keep quiet.",
+                    "In order to fish here, you aren’t required to have a permit, but one must be quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you are not obliged to have a permit, but you have to be silent.",
+                    "In order to fish here, you are not obliged to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but you have to be quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but you must respect the silence.",
+                    "In order to fish here, you are not obliged to have a permit, but you must be silent.",
+                    "In order to fish here, you are not obliged to have a permit, but you must keep quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but you must be quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you are not obliged to have a permit, but you need to be silent.",
+                    "In order to fish here, you are not obliged to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but you need to be quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but one must respect the silence.",
+                    "In order to fish here, you are not obliged to have a permit, but one must be silent.",
+                    "In order to fish here, you are not obliged to have a permit, but one must keep quiet.",
+                    "In order to fish here, you are not obliged to have a permit, but one must be quiet.",
+                    "In order to fish here, you do not need to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you do not need to have a permit, but you have to be silent.",
+                    "In order to fish here, you do not need to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you do not need to have a permit, but you have to be quiet.",
+                    "In order to fish here, you do not need to have a permit, but you must respect the silence.",
+                    "In order to fish here, you do not need to have a permit, but you must be silent.",
+                    "In order to fish here, you do not need to have a permit, but you must keep quiet.",
+                    "In order to fish here, you do not need to have a permit, but you must be quiet.",
+                    "In order to fish here, you do not need to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you do not need to have a permit, but you need to be silent.",
+                    "In order to fish here, you do not need to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you do not need to have a permit, but you need to be quiet.",
+                    "In order to fish here, you do not need to have a permit, but one must respect the silence.",
+                    "In order to fish here, you do not need to have a permit, but one must be silent.",
+                    "In order to fish here, you do not need to have a permit, but one must keep quiet.",
+                    "In order to fish here, you do not need to have a permit, but one must be quiet.",
+                    "In order to fish here, you don’t need to have a permit, but you have to respect the silence.",
+                    "In order to fish here, you don’t need to have a permit, but you have to be silent.",
+                    "In order to fish here, you don’t need to have a permit, but you have to keep quiet.",
+                    "In order to fish here, you don’t need to have a permit, but you have to be quiet.",
+                    "In order to fish here, you don’t need to have a permit, but you must respect the silence.",
+                    "In order to fish here, you don’t need to have a permit, but you must be silent.",
+                    "In order to fish here, you don’t need to have a permit, but you must keep quiet.",
+                    "In order to fish here, you don’t need to have a permit, but you must be quiet.",
+                    "In order to fish here, you don’t need to have a permit, but you need to respect the silence.",
+                    "In order to fish here, you don’t need to have a permit, but you need to be silent.",
+                    "In order to fish here, you don’t need to have a permit, but you need to keep quiet.",
+                    "In order to fish here, you don’t need to have a permit, but you need to be quiet.",
+                    "In order to fish here, you don’t need to have a permit, but one must respect the silence.",
+                    "In order to fish here, you don’t need to have a permit, but one must be silent.",
+                    "In order to fish here, you don’t need to have a permit, but one must keep quiet.",
+                    "In order to fish here, you don’t need to have a permit, but one must be quiet.",
+                    "In order to fish here, you do not need a permit, but you have to respect the silence.",
+                    "In order to fish here, you do not need a permit, but you have to be silent.",
+                    "In order to fish here, you do not need a permit, but you have to keep quiet.",
+                    "In order to fish here, you do not need a permit, but you have to be quiet.",
+                    "In order to fish here, you do not need a permit, but you must respect the silence.",
+                    "In order to fish here, you do not need a permit, but you must be silent.",
+                    "In order to fish here, you do not need a permit, but you must keep quiet.",
+                    "In order to fish here, you do not need a permit, but you must be quiet.",
+                    "In order to fish here, you do not need a permit, but you need to respect the silence.",
+                    "In order to fish here, you do not need a permit, but you need to be silent.",
+                    "In order to fish here, you do not need a permit, but you need to keep quiet.",
+                    "In order to fish here, you do not need a permit, but you need to be quiet.",
+                    "In order to fish here, you do not need a permit, but one must respect the silence.",
+                    "In order to fish here, you do not need a permit, but one must be silent.",
+                    "In order to fish here, you do not need a permit, but one must keep quiet.",
+                    "In order to fish here, you do not need a permit, but one must be quiet.",
+                    "In order to fish here, you don’t need a permit, but you have to respect the silence.",
+                    "In order to fish here, you don’t need a permit, but you have to be silent.",
+                    "In order to fish here, you don’t need a permit, but you have to keep quiet.",
+                    "In order to fish here, you don’t need a permit, but you have to be quiet.",
+                    "In order to fish here, you don’t need a permit, but you must respect the silence.",
+                    "In order to fish here, you don’t need a permit, but you must be silent.",
+                    "In order to fish here, you don’t need a permit, but you must keep quiet.",
+                    "In order to fish here, you don’t need a permit, but you must be quiet.",
+                    "In order to fish here, you don’t need a permit, but you need to respect the silence.",
+                    "In order to fish here, you don’t need a permit, but you need to be silent.",
+                    "In order to fish here, you don’t need a permit, but you need to keep quiet.",
+                    "In order to fish here, you don’t need a permit, but you need to be quiet.",
+                    "In order to fish here, you don’t need a permit, but one must respect the silence.",
+                    "In order to fish here, you don’t need a permit, but one must be silent.",
+                    "In order to fish here, you don’t need a permit, but one must keep quiet.",
+                    "In order to fish here, you don’t need a permit, but one must be quiet."
+                  ],
+                  "items": [
+                    "fr.verb.pecher",
+                    "fr.noun.permis",
+                    "fr.verb.respecter",
+                    "fr.chunk.etre-oblige-de",
+                    "fr.rule.must-not-or-need-not"
+                  ]
+                },
+                {
+                  "prompt": "Le champion a arrêté de s’entraîner, parce qu’il n’a plus le temps de dormir.",
+                  "target": true,
+                  "answers": [
+                    "The champion stopped training because he no longer has time to sleep.",
+                    "The champion stopped training because he no longer has the time to sleep.",
+                    "The champion stopped training because he doesn’t have time to sleep anymore.",
+                    "The champion stopped training because he does not have time to sleep anymore.",
+                    "The champion stopped training because he doesn’t have the time to sleep anymore.",
+                    "The champion stopped training because he does not have the time to sleep anymore.",
+                    "The champion stopped training because he doesn’t have time to sleep any more.",
+                    "The champion stopped training because he has no more time to sleep.",
+                    "The champion stopped training because he has no time to sleep anymore.",
+                    "The champion stopped practicing because he no longer has time to sleep.",
+                    "The champion stopped practicing because he no longer has the time to sleep.",
+                    "The champion stopped practicing because he doesn’t have time to sleep anymore.",
+                    "The champion stopped practicing because he does not have time to sleep anymore.",
+                    "The champion stopped practicing because he doesn’t have the time to sleep anymore.",
+                    "The champion stopped practicing because he does not have the time to sleep anymore.",
+                    "The champion stopped practicing because he doesn’t have time to sleep any more.",
+                    "The champion stopped practicing because he has no more time to sleep.",
+                    "The champion stopped practicing because he has no time to sleep anymore.",
+                    "The champion has stopped training because he no longer has time to sleep.",
+                    "The champion has stopped training because he no longer has the time to sleep.",
+                    "The champion has stopped training because he doesn’t have time to sleep anymore.",
+                    "The champion has stopped training because he does not have time to sleep anymore.",
+                    "The champion has stopped training because he doesn’t have the time to sleep anymore.",
+                    "The champion has stopped training because he does not have the time to sleep anymore.",
+                    "The champion has stopped training because he doesn’t have time to sleep any more.",
+                    "The champion has stopped training because he has no more time to sleep.",
+                    "The champion has stopped training because he has no time to sleep anymore.",
+                    "The champion has stopped practicing because he no longer has time to sleep.",
+                    "The champion has stopped practicing because he no longer has the time to sleep.",
+                    "The champion has stopped practicing because he doesn’t have time to sleep anymore.",
+                    "The champion has stopped practicing because he does not have time to sleep anymore.",
+                    "The champion has stopped practicing because he doesn’t have the time to sleep anymore.",
+                    "The champion has stopped practicing because he does not have the time to sleep anymore.",
+                    "The champion has stopped practicing because he doesn’t have time to sleep any more.",
+                    "The champion has stopped practicing because he has no more time to sleep.",
+                    "The champion has stopped practicing because he has no time to sleep anymore.",
+                    "The champion quit training because he no longer has time to sleep.",
+                    "The champion quit training because he no longer has the time to sleep.",
+                    "The champion quit training because he doesn’t have time to sleep anymore.",
+                    "The champion quit training because he does not have time to sleep anymore.",
+                    "The champion quit training because he doesn’t have the time to sleep anymore.",
+                    "The champion quit training because he does not have the time to sleep anymore.",
+                    "The champion quit training because he doesn’t have time to sleep any more.",
+                    "The champion quit training because he has no more time to sleep.",
+                    "The champion quit training because he has no time to sleep anymore.",
+                    "The champion quit practicing because he no longer has time to sleep.",
+                    "The champion quit practicing because he no longer has the time to sleep.",
+                    "The champion quit practicing because he doesn’t have time to sleep anymore.",
+                    "The champion quit practicing because he does not have time to sleep anymore.",
+                    "The champion quit practicing because he doesn’t have the time to sleep anymore.",
+                    "The champion quit practicing because he does not have the time to sleep anymore.",
+                    "The champion quit practicing because he doesn’t have time to sleep any more.",
+                    "The champion quit practicing because he has no more time to sleep.",
+                    "The champion quit practicing because he has no time to sleep anymore.",
+                    "The champion has quit training because he no longer has time to sleep.",
+                    "The champion has quit training because he no longer has the time to sleep.",
+                    "The champion has quit training because he doesn’t have time to sleep anymore.",
+                    "The champion has quit training because he does not have time to sleep anymore.",
+                    "The champion has quit training because he doesn’t have the time to sleep anymore.",
+                    "The champion has quit training because he does not have the time to sleep anymore.",
+                    "The champion has quit training because he doesn’t have time to sleep any more.",
+                    "The champion has quit training because he has no more time to sleep.",
+                    "The champion has quit training because he has no time to sleep anymore.",
+                    "The champion has quit practicing because he no longer has time to sleep.",
+                    "The champion has quit practicing because he no longer has the time to sleep.",
+                    "The champion has quit practicing because he doesn’t have time to sleep anymore.",
+                    "The champion has quit practicing because he does not have time to sleep anymore.",
+                    "The champion has quit practicing because he doesn’t have the time to sleep anymore.",
+                    "The champion has quit practicing because he does not have the time to sleep anymore.",
+                    "The champion has quit practicing because he doesn’t have time to sleep any more.",
+                    "The champion has quit practicing because he has no more time to sleep.",
+                    "The champion has quit practicing because he has no time to sleep anymore."
+                  ],
+                  "items": [
+                    "fr.noun.champion",
+                    "fr.word.arreter",
+                    "fr.verb.s-entrainer",
+                    "fr.chunk.avoir-le-temps-de",
+                    "fr.rule.infinitive-after-de"
+                  ]
+                },
+                {
+                  "prompt": "Selon ma sœur, ce débat est inutile, et pourtant elle en parle tous les jours.",
+                  "target": true,
+                  "answers": [
+                    "According to my sister, this debate is useless, and yet she talks about it every day.",
+                    "According to my sister, this debate is useless, and yet she speaks about it every day.",
+                    "According to my sister, this debate is useless, and yet she speaks of it every day.",
+                    "According to my sister, this debate is useless, yet she talks about it every day.",
+                    "According to my sister, this debate is useless, yet she speaks about it every day.",
+                    "According to my sister, this debate is useless, yet she speaks of it every day.",
+                    "According to my sister, this debate is useless. And yet she talks about it every day.",
+                    "According to my sister, this debate is useless. And yet she speaks about it every day.",
+                    "According to my sister, this debate is useless. And yet she speaks of it every day.",
+                    "According to my sister, this debate is useless. However, she talks about it every day.",
+                    "According to my sister, this debate is useless. However, she speaks about it every day.",
+                    "According to my sister, this debate is useless. However, she speaks of it every day.",
+                    "According to my sister, this debate is useless, but she talks about it every day.",
+                    "According to my sister, this debate is useless, but she speaks about it every day.",
+                    "According to my sister, this debate is useless, but she speaks of it every day.",
+                    "According to my sister, this debate is pointless, and yet she talks about it every day.",
+                    "According to my sister, this debate is pointless, and yet she speaks about it every day.",
+                    "According to my sister, this debate is pointless, and yet she speaks of it every day.",
+                    "According to my sister, this debate is pointless, yet she talks about it every day.",
+                    "According to my sister, this debate is pointless, yet she speaks about it every day.",
+                    "According to my sister, this debate is pointless, yet she speaks of it every day.",
+                    "According to my sister, this debate is pointless. And yet she talks about it every day.",
+                    "According to my sister, this debate is pointless. And yet she speaks about it every day.",
+                    "According to my sister, this debate is pointless. And yet she speaks of it every day.",
+                    "According to my sister, this debate is pointless. However, she talks about it every day.",
+                    "According to my sister, this debate is pointless. However, she speaks about it every day.",
+                    "According to my sister, this debate is pointless. However, she speaks of it every day.",
+                    "According to my sister, this debate is pointless, but she talks about it every day.",
+                    "According to my sister, this debate is pointless, but she speaks about it every day.",
+                    "According to my sister, this debate is pointless, but she speaks of it every day.",
+                    "According to my sister, that debate is useless, and yet she talks about it every day.",
+                    "According to my sister, that debate is useless, and yet she speaks about it every day.",
+                    "According to my sister, that debate is useless, and yet she speaks of it every day.",
+                    "According to my sister, that debate is useless, yet she talks about it every day.",
+                    "According to my sister, that debate is useless, yet she speaks about it every day.",
+                    "According to my sister, that debate is useless, yet she speaks of it every day.",
+                    "According to my sister, that debate is useless. And yet she talks about it every day.",
+                    "According to my sister, that debate is useless. And yet she speaks about it every day.",
+                    "According to my sister, that debate is useless. And yet she speaks of it every day.",
+                    "According to my sister, that debate is useless. However, she talks about it every day.",
+                    "According to my sister, that debate is useless. However, she speaks about it every day.",
+                    "According to my sister, that debate is useless. However, she speaks of it every day.",
+                    "According to my sister, that debate is useless, but she talks about it every day.",
+                    "According to my sister, that debate is useless, but she speaks about it every day.",
+                    "According to my sister, that debate is useless, but she speaks of it every day.",
+                    "According to my sister, that debate is pointless, and yet she talks about it every day.",
+                    "According to my sister, that debate is pointless, and yet she speaks about it every day.",
+                    "According to my sister, that debate is pointless, and yet she speaks of it every day.",
+                    "According to my sister, that debate is pointless, yet she talks about it every day.",
+                    "According to my sister, that debate is pointless, yet she speaks about it every day.",
+                    "According to my sister, that debate is pointless, yet she speaks of it every day.",
+                    "According to my sister, that debate is pointless. And yet she talks about it every day.",
+                    "According to my sister, that debate is pointless. And yet she speaks about it every day.",
+                    "According to my sister, that debate is pointless. And yet she speaks of it every day.",
+                    "According to my sister, that debate is pointless. However, she talks about it every day.",
+                    "According to my sister, that debate is pointless. However, she speaks about it every day.",
+                    "According to my sister, that debate is pointless. However, she speaks of it every day.",
+                    "According to my sister, that debate is pointless, but she talks about it every day.",
+                    "According to my sister, that debate is pointless, but she speaks about it every day.",
+                    "According to my sister, that debate is pointless, but she speaks of it every day.",
+                    "In my sister’s opinion, this debate is useless, and yet she talks about it every day.",
+                    "In my sister’s opinion, this debate is useless, and yet she speaks about it every day.",
+                    "In my sister’s opinion, this debate is useless, and yet she speaks of it every day.",
+                    "In my sister’s opinion, this debate is useless, yet she talks about it every day.",
+                    "In my sister’s opinion, this debate is useless, yet she speaks about it every day.",
+                    "In my sister’s opinion, this debate is useless, yet she speaks of it every day.",
+                    "In my sister’s opinion, this debate is useless. And yet she talks about it every day.",
+                    "In my sister’s opinion, this debate is useless. And yet she speaks about it every day.",
+                    "In my sister’s opinion, this debate is useless. And yet she speaks of it every day.",
+                    "In my sister’s opinion, this debate is useless. However, she talks about it every day.",
+                    "In my sister’s opinion, this debate is useless. However, she speaks about it every day.",
+                    "In my sister’s opinion, this debate is useless. However, she speaks of it every day.",
+                    "In my sister’s opinion, this debate is useless, but she talks about it every day.",
+                    "In my sister’s opinion, this debate is useless, but she speaks about it every day.",
+                    "In my sister’s opinion, this debate is useless, but she speaks of it every day.",
+                    "In my sister’s opinion, this debate is pointless, and yet she talks about it every day.",
+                    "In my sister’s opinion, this debate is pointless, and yet she speaks about it every day.",
+                    "In my sister’s opinion, this debate is pointless, and yet she speaks of it every day.",
+                    "In my sister’s opinion, this debate is pointless, yet she talks about it every day.",
+                    "In my sister’s opinion, this debate is pointless, yet she speaks about it every day.",
+                    "In my sister’s opinion, this debate is pointless, yet she speaks of it every day.",
+                    "In my sister’s opinion, this debate is pointless. And yet she talks about it every day.",
+                    "In my sister’s opinion, this debate is pointless. And yet she speaks about it every day.",
+                    "In my sister’s opinion, this debate is pointless. And yet she speaks of it every day.",
+                    "In my sister’s opinion, this debate is pointless. However, she talks about it every day.",
+                    "In my sister’s opinion, this debate is pointless. However, she speaks about it every day.",
+                    "In my sister’s opinion, this debate is pointless. However, she speaks of it every day.",
+                    "In my sister’s opinion, this debate is pointless, but she talks about it every day.",
+                    "In my sister’s opinion, this debate is pointless, but she speaks about it every day.",
+                    "In my sister’s opinion, this debate is pointless, but she speaks of it every day.",
+                    "In my sister’s opinion, that debate is useless, and yet she talks about it every day.",
+                    "In my sister’s opinion, that debate is useless, and yet she speaks about it every day.",
+                    "In my sister’s opinion, that debate is useless, and yet she speaks of it every day.",
+                    "In my sister’s opinion, that debate is useless, yet she talks about it every day.",
+                    "In my sister’s opinion, that debate is useless, yet she speaks about it every day.",
+                    "In my sister’s opinion, that debate is useless, yet she speaks of it every day.",
+                    "In my sister’s opinion, that debate is useless. And yet she talks about it every day.",
+                    "In my sister’s opinion, that debate is useless. And yet she speaks about it every day.",
+                    "In my sister’s opinion, that debate is useless. And yet she speaks of it every day.",
+                    "In my sister’s opinion, that debate is useless. However, she talks about it every day.",
+                    "In my sister’s opinion, that debate is useless. However, she speaks about it every day.",
+                    "In my sister’s opinion, that debate is useless. However, she speaks of it every day.",
+                    "In my sister’s opinion, that debate is useless, but she talks about it every day.",
+                    "In my sister’s opinion, that debate is useless, but she speaks about it every day.",
+                    "In my sister’s opinion, that debate is useless, but she speaks of it every day.",
+                    "In my sister’s opinion, that debate is pointless, and yet she talks about it every day.",
+                    "In my sister’s opinion, that debate is pointless, and yet she speaks about it every day.",
+                    "In my sister’s opinion, that debate is pointless, and yet she speaks of it every day.",
+                    "In my sister’s opinion, that debate is pointless, yet she talks about it every day.",
+                    "In my sister’s opinion, that debate is pointless, yet she speaks about it every day.",
+                    "In my sister’s opinion, that debate is pointless, yet she speaks of it every day.",
+                    "In my sister’s opinion, that debate is pointless. And yet she talks about it every day.",
+                    "In my sister’s opinion, that debate is pointless. And yet she speaks about it every day.",
+                    "In my sister’s opinion, that debate is pointless. And yet she speaks of it every day.",
+                    "In my sister’s opinion, that debate is pointless. However, she talks about it every day.",
+                    "In my sister’s opinion, that debate is pointless. However, she speaks about it every day.",
+                    "In my sister’s opinion, that debate is pointless. However, she speaks of it every day.",
+                    "In my sister’s opinion, that debate is pointless, but she talks about it every day.",
+                    "In my sister’s opinion, that debate is pointless, but she speaks about it every day.",
+                    "In my sister’s opinion, that debate is pointless, but she speaks of it every day."
+                  ],
+                  "items": [
+                    "fr.word.selon",
+                    "fr.noun.debat",
+                    "fr.word.inutile",
+                    "fr.word.pourtant",
+                    "fr.rule.donc-or-pourtant"
+                  ]
+                },
+                {
+                  "prompt": "Le journaliste demande au poète pourquoi son personnage est jaloux.",
+                  "target": true,
+                  "answers": [
+                    "The journalist asks the poet why his character is jealous.",
+                    "The journalist asks the poet why her character is jealous.",
+                    "The journalist asks the poet why their character is jealous.",
+                    "The journalist is asking the poet why his character is jealous.",
+                    "The journalist is asking the poet why her character is jealous.",
+                    "The journalist is asking the poet why their character is jealous.",
+                    "The reporter asks the poet why his character is jealous.",
+                    "The reporter asks the poet why her character is jealous.",
+                    "The reporter asks the poet why their character is jealous.",
+                    "The reporter is asking the poet why his character is jealous.",
+                    "The reporter is asking the poet why her character is jealous.",
+                    "The reporter is asking the poet why their character is jealous."
+                  ],
+                  "items": [
+                    "fr.noun.journaliste",
+                    "fr.noun.poete",
+                    "fr.noun.personnage",
+                    "fr.word.jaloux",
+                    "fr.rule.question-word-in-a-report"
+                  ]
+                },
+                {
+                  "prompt": "La secrétaire a-t-elle annulé le rendez-vous avec le directeur ?",
+                  "target": true,
+                  "answers": [
+                    "Did the secretary cancel the appointment with the director?",
+                    "Did the secretary cancel the appointment with the principal?",
+                    "Did the secretary cancel the appointment with the manager?",
+                    "Did the secretary cancel the appointment with the headmaster?",
+                    "Did the secretary cancel the meeting with the director?",
+                    "Did the secretary cancel the meeting with the principal?",
+                    "Did the secretary cancel the meeting with the manager?",
+                    "Did the secretary cancel the meeting with the headmaster?",
+                    "Has the secretary canceled the appointment with the director?",
+                    "Has the secretary canceled the appointment with the principal?",
+                    "Has the secretary canceled the appointment with the manager?",
+                    "Has the secretary canceled the appointment with the headmaster?",
+                    "Has the secretary canceled the meeting with the director?",
+                    "Has the secretary canceled the meeting with the principal?",
+                    "Has the secretary canceled the meeting with the manager?",
+                    "Has the secretary canceled the meeting with the headmaster?",
+                    "Has the secretary cancelled the appointment with the director?",
+                    "Has the secretary cancelled the appointment with the principal?",
+                    "Has the secretary cancelled the appointment with the manager?",
+                    "Has the secretary cancelled the appointment with the headmaster?",
+                    "Has the secretary cancelled the meeting with the director?",
+                    "Has the secretary cancelled the meeting with the principal?",
+                    "Has the secretary cancelled the meeting with the manager?",
+                    "Has the secretary cancelled the meeting with the headmaster?"
+                  ],
+                  "items": [
+                    "fr.noun.secretaire",
+                    "fr.verb.annuler",
+                    "fr.noun.directeur",
+                    "fr.rule.inversion-in-the-passe-compose"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Il faudra montrer une carte d’identité à la police.",
+                "La championne s’est mise à pleurer, parce qu’elle a gagné une médaille.",
+                "À mon avis, vous avez raison, mais ce projet a deux inconvénients.",
+                "Ma grand-mère me demande ce que je mange, et quand je vais me marier.",
+                "Y a-t-il une chambre disponible pour le mois d’août ?",
+                "Je vous écris pour confirmer l’arrivée de douze élèves."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write a formal email of eight to ten sentences in French. It goes to a school in Rennes, in France, and you do not know who will read it. You would like to study there for three months. Begin with a line *Objet* and the right opening. Say why you write, with *Je vous écris pour*. Say what you are trying to do or are learning to do in French, as in *J’essaie de lire un livre en français*. Say why you chose this school, with *je pense que* or *je trouve que*. Report one thing that your teacher says, as in *Mon professeur dit que votre ville est belle*. Then ask three questions. One is about the rules of the school, as in *Est-ce que les élèves ont le droit d’utiliser leur téléphone ?* The other two have inversion. You may ask whether there is a host family near the school, or where you can eat at noon. Make one request with *Pourriez-vous*. Then thank the reader, and close as a formal email closes. You may invent your name and what you tell.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.formal-email",
+                    "fr.chunk.je-vous-ecris-pour",
+                    "fr.rule.infinitive-after-a",
+                    "fr.rule.infinitive-after-de",
+                    "fr.rule.opinion-with-que",
+                    "fr.rule.report-with-que",
+                    "fr.rule.inversion",
+                    "fr.rule.inversion-after-a-question-word",
+                    "fr.rule.must-not-or-need-not",
+                    "fr.chunk.avoir-le-droit-de"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
