@@ -1,0 +1,989 @@
+{
+  "id": "unit-a2-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the future, orders, and advice",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the simple future or in the present. For a thing to come, write the simple future, unless the rule of *si* or *quand* calls for the present. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Demain, il ___ dans le sud. (pleuvoir)",
+                  "answers": [
+                    "pleuvra",
+                    "Pleuvra",
+                    "il pleuvra",
+                    "Il pleuvra",
+                    "demain, il pleuvra",
+                    "Demain, il pleuvra",
+                    "Demain, il pleuvra dans le sud."
+                  ],
+                  "items": [
+                    "fr.chunk.il-pleut",
+                    "fr.rule.simple-future-stems"
+                  ]
+                },
+                {
+                  "prompt": "La semaine prochaine, nous ___ des billets de train. (acheter)",
+                  "answers": [
+                    "achèterons",
+                    "Achèterons",
+                    "nous achèterons",
+                    "Nous achèterons",
+                    "La semaine prochaine, nous achèterons des billets de train."
+                  ],
+                  "items": [
+                    "fr.verb.acheter",
+                    "fr.rule.simple-future-spelling"
+                  ]
+                },
+                {
+                  "prompt": "Si tu ___ ton argent, tu pourras partir en vacances. (économiser)",
+                  "answers": [
+                    "économises",
+                    "Économises",
+                    "tu économises",
+                    "Tu économises",
+                    "si tu économises",
+                    "Si tu économises",
+                    "Si tu économises ton argent, tu pourras partir en vacances."
+                  ],
+                  "items": [
+                    "fr.verb.economiser",
+                    "fr.word.si",
+                    "fr.rule.si-with-the-future"
+                  ]
+                },
+                {
+                  "prompt": "Demain, téléphone-moi quand tu ___ à Lyon. (être)",
+                  "answers": [
+                    "seras",
+                    "Seras",
+                    "tu seras",
+                    "Tu seras",
+                    "quand tu seras",
+                    "Quand tu seras",
+                    "Demain, téléphone-moi quand tu seras à Lyon."
+                  ],
+                  "items": [
+                    "fr.rule.quand-with-the-future",
+                    "fr.rule.si-or-quand"
+                  ]
+                },
+                {
+                  "prompt": "D’habitude, quand il ___ chaud, les vaches restent sous les arbres. (faire)",
+                  "answers": [
+                    "fait",
+                    "Fait",
+                    "il fait",
+                    "Il fait",
+                    "quand il fait",
+                    "Quand il fait",
+                    "D’habitude, quand il fait chaud, les vaches restent sous les arbres."
+                  ],
+                  "items": [
+                    "fr.noun.vache",
+                    "fr.rule.si-or-quand"
+                  ]
+                },
+                {
+                  "prompt": "Dans dix ans, mes cousins ___ une grande ferme. (avoir)",
+                  "answers": [
+                    "auront",
+                    "Auront",
+                    "mes cousins auront",
+                    "Mes cousins auront",
+                    "Dans dix ans, mes cousins auront une grande ferme."
+                  ],
+                  "items": [
+                    "fr.noun.ferme",
+                    "fr.rule.simple-future-stems"
+                  ]
+                },
+                {
+                  "prompt": "Vous ___ le train si vous ne partez pas tout de suite. (manquer)",
+                  "answers": [
+                    "manquerez",
+                    "Manquerez",
+                    "vous manquerez",
+                    "Vous manquerez",
+                    "Vous manquerez le train si vous ne partez pas tout de suite."
+                  ],
+                  "items": [
+                    "fr.verb.manquer",
+                    "fr.rule.simple-future-endings",
+                    "fr.rule.si-with-the-future"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. If it tells someone to do a thing, tell the same person not to do it, with *ne … pas*. If it tells someone not to do a thing, tell the same person to do it. Where the sentence names a person or a thing, put a pronoun in its place. Where it has a pronoun already, keep the pronoun, and change its form where you must. For example, *Regarde le chien.* becomes *Ne le regarde pas.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Goûte la soupe.",
+                  "answers": [
+                    "Ne la goûte pas."
+                  ],
+                  "items": [
+                    "fr.verb.gouter",
+                    "fr.rule.pronoun-in-an-order-not-to"
+                  ]
+                },
+                {
+                  "prompt": "Ne jetez pas ces recettes.",
+                  "answers": [
+                    "Jetez-les."
+                  ],
+                  "items": [
+                    "fr.verb.jeter",
+                    "fr.noun.recette",
+                    "fr.rule.pronoun-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "Réponds à ton frère.",
+                  "answers": [
+                    "Ne lui réponds pas."
+                  ],
+                  "items": [
+                    "fr.verb.repondre",
+                    "fr.rule.pronoun-in-an-order-not-to"
+                  ]
+                },
+                {
+                  "prompt": "Ne t’assieds pas.",
+                  "answers": [
+                    "Assieds-toi.",
+                    "Assois-toi."
+                  ],
+                  "items": [
+                    "fr.verb.s-asseoir",
+                    "fr.rule.moi-toi-after-an-order",
+                    "fr.rule.orders-of-s-asseoir-and-se-taire"
+                  ]
+                },
+                {
+                  "prompt": "Ne m’écoute pas.",
+                  "answers": [
+                    "Écoute-moi."
+                  ],
+                  "items": [
+                    "fr.verb.ecouter",
+                    "fr.rule.moi-toi-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "Invite ta voisine.",
+                  "answers": [
+                    "Ne l’invite pas."
+                  ],
+                  "items": [
+                    "fr.verb.inviter",
+                    "fr.rule.pronoun-in-an-order-not-to"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap with *y*, *en*, *le*, *la*, or *les*. The missing word stands for something in the first sentence. Type the missing word, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "J’aime beaucoup cette plage. J’___ vais souvent.",
+                  "answers": [
+                    "y",
+                    "Y",
+                    "j’y",
+                    "J’y",
+                    "J’y vais souvent.",
+                    "J’aime beaucoup cette plage. J’y vais souvent."
+                  ],
+                  "items": [
+                    "fr.word.y",
+                    "fr.rule.y-for-a-place"
+                  ]
+                },
+                {
+                  "prompt": "Il reste du jus ? Oui, il ___ reste un litre.",
+                  "answers": [
+                    "en",
+                    "En",
+                    "il en",
+                    "Il en",
+                    "oui, il en",
+                    "Oui, il en",
+                    "Oui, il en reste un litre.",
+                    "Il reste du jus ? Oui, il en reste un litre."
+                  ],
+                  "items": [
+                    "fr.word.en",
+                    "fr.chunk.il-reste",
+                    "fr.rule.il-reste-il-manque"
+                  ]
+                },
+                {
+                  "prompt": "J’ai acheté ces assiettes au marché. Je ___ trouve très belles.",
+                  "answers": [
+                    "les",
+                    "Les",
+                    "je les",
+                    "Je les",
+                    "Je les trouve très belles.",
+                    "J’ai acheté ces assiettes au marché. Je les trouve très belles."
+                  ],
+                  "items": [
+                    "fr.noun.assiette",
+                    "fr.rule.en-or-le"
+                  ]
+                },
+                {
+                  "prompt": "Tu as une carte bancaire ? Non, je n’___ ai pas.",
+                  "answers": [
+                    "en",
+                    "En",
+                    "n’en",
+                    "N’en",
+                    "je n’en",
+                    "Je n’en",
+                    "non, je n’en",
+                    "Non, je n’en",
+                    "Non, je n’en ai pas.",
+                    "Tu as une carte bancaire ? Non, je n’en ai pas."
+                  ],
+                  "items": [
+                    "fr.word.en",
+                    "fr.noun.carte-bancaire",
+                    "fr.rule.en-for-an-amount"
+                  ]
+                },
+                {
+                  "prompt": "Où est le sel ? Je ne ___ trouve pas.",
+                  "answers": [
+                    "le",
+                    "Le",
+                    "ne le",
+                    "Ne le",
+                    "je ne le",
+                    "Je ne le",
+                    "Je ne le trouve pas.",
+                    "Où est le sel ? Je ne le trouve pas."
+                  ],
+                  "items": [
+                    "fr.noun.sel",
+                    "fr.rule.en-or-le"
+                  ]
+                },
+                {
+                  "prompt": "Julien a fait des crêpes. Il ___ a mangé six.",
+                  "answers": [
+                    "en",
+                    "En",
+                    "il en",
+                    "Il en",
+                    "Il en a mangé six.",
+                    "Julien a fait des crêpes. Il en a mangé six."
+                  ],
+                  "items": [
+                    "fr.word.en",
+                    "fr.noun.crepe",
+                    "fr.rule.en-for-an-amount",
+                    "fr.rule.place-of-y-and-en"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in its soft form, as in *tu devrais*, or in the form that follows *à ta place*, as in *je resterais*. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Excusez-moi, Monsieur. Est-ce que vous ___ m’expliquer ce mot ? (pouvoir)",
+                  "answers": [
+                    "pourriez",
+                    "Pourriez",
+                    "vous pourriez",
+                    "Vous pourriez",
+                    "est-ce que vous pourriez",
+                    "Est-ce que vous pourriez",
+                    "Est-ce que vous pourriez m’expliquer ce mot ?",
+                    "Excusez-moi, Monsieur. Est-ce que vous pourriez m’expliquer ce mot ?"
+                  ],
+                  "items": [
+                    "fr.chunk.pourriez-vous",
+                    "fr.rule.soft-forms",
+                    "fr.rule.polite-request"
+                  ]
+                },
+                {
+                  "prompt": "Julien a de la fièvre. Il ___ rester au lit. (devoir)",
+                  "answers": [
+                    "devrait",
+                    "Devrait",
+                    "il devrait",
+                    "Il devrait",
+                    "Il devrait rester au lit.",
+                    "Julien a de la fièvre. Il devrait rester au lit."
+                  ],
+                  "items": [
+                    "fr.noun.fievre",
+                    "fr.rule.soft-forms",
+                    "fr.rule.advice-with-devrais"
+                  ]
+                },
+                {
+                  "prompt": "Tu as mal à la gorge ? À ta place, je n’___ pas à l’école demain. (aller)",
+                  "answers": [
+                    "irais",
+                    "Irais",
+                    "n’irais",
+                    "N’irais",
+                    "je n’irais",
+                    "Je n’irais",
+                    "n’irais pas",
+                    "N’irais pas",
+                    "je n’irais pas",
+                    "Je n’irais pas",
+                    "à ta place, je n’irais",
+                    "À ta place, je n’irais",
+                    "À ta place, je n’irais pas à l’école demain.",
+                    "Tu as mal à la gorge ? À ta place, je n’irais pas à l’école demain."
+                  ],
+                  "items": [
+                    "fr.chunk.a-ta-place",
+                    "fr.noun.gorge",
+                    "fr.rule.a-ta-place-and-je"
+                  ]
+                },
+                {
+                  "prompt": "Il pleut. On ___ jouer aux cartes. (pouvoir)",
+                  "answers": [
+                    "pourrait",
+                    "Pourrait",
+                    "on pourrait",
+                    "On pourrait",
+                    "On pourrait jouer aux cartes.",
+                    "Il pleut. On pourrait jouer aux cartes."
+                  ],
+                  "items": [
+                    "fr.chunk.on-pourrait",
+                    "fr.rule.soft-forms"
+                  ]
+                },
+                {
+                  "prompt": "Bonjour, Madame. Je ___ deux kilos de farine, s’il vous plaît. (vouloir)",
+                  "answers": [
+                    "voudrais",
+                    "Voudrais",
+                    "je voudrais",
+                    "Je voudrais",
+                    "Je voudrais deux kilos de farine, s’il vous plaît.",
+                    "Bonjour, Madame. Je voudrais deux kilos de farine, s’il vous plaît."
+                  ],
+                  "items": [
+                    "fr.noun.farine",
+                    "fr.rule.soft-forms",
+                    "fr.rule.polite-request"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "I hope that it will not rain tomorrow.",
+                  "answers": [
+                    "J’espère qu’il ne pleuvra pas demain.",
+                    "J’espère qu’il ne va pas pleuvoir demain.",
+                    "J’espère que demain, il ne pleuvra pas.",
+                    "J’espère que demain, il ne va pas pleuvoir.",
+                    "J’espère qu’il n’y aura pas de pluie demain."
+                  ],
+                  "items": [
+                    "fr.verb.esperer",
+                    "fr.rule.esperer-que-with-future",
+                    "fr.rule.simple-future-stems"
+                  ]
+                },
+                {
+                  "prompt": "If you have time, we will go to the stadium.",
+                  "answers": [
+                    "Si tu as le temps, nous irons au stade.",
+                    "Si tu as le temps, on ira au stade.",
+                    "Si tu as le temps, nous allons aller au stade.",
+                    "Si tu as le temps, on va aller au stade.",
+                    "Si tu as du temps, nous irons au stade.",
+                    "Si tu as du temps, on ira au stade.",
+                    "Si tu as du temps, nous allons aller au stade.",
+                    "Si tu as du temps, on va aller au stade.",
+                    "Si vous avez le temps, nous irons au stade.",
+                    "Si vous avez le temps, on ira au stade.",
+                    "Si vous avez le temps, nous allons aller au stade.",
+                    "Si vous avez le temps, on va aller au stade.",
+                    "Si vous avez du temps, nous irons au stade.",
+                    "Si vous avez du temps, on ira au stade.",
+                    "Si vous avez du temps, nous allons aller au stade.",
+                    "Si vous avez du temps, on va aller au stade.",
+                    "Nous irons au stade si tu as le temps.",
+                    "On ira au stade si tu as le temps.",
+                    "Nous allons aller au stade si tu as le temps.",
+                    "On va aller au stade si tu as le temps.",
+                    "Nous irons au stade si tu as du temps.",
+                    "On ira au stade si tu as du temps.",
+                    "Nous allons aller au stade si tu as du temps.",
+                    "On va aller au stade si tu as du temps.",
+                    "Nous irons au stade si vous avez le temps.",
+                    "On ira au stade si vous avez le temps.",
+                    "Nous allons aller au stade si vous avez le temps.",
+                    "On va aller au stade si vous avez le temps.",
+                    "Nous irons au stade si vous avez du temps.",
+                    "On ira au stade si vous avez du temps.",
+                    "Nous allons aller au stade si vous avez du temps.",
+                    "On va aller au stade si vous avez du temps."
+                  ],
+                  "items": [
+                    "fr.word.si",
+                    "fr.noun.stade",
+                    "fr.rule.si-with-the-future",
+                    "fr.rule.simple-future-stems"
+                  ]
+                },
+                {
+                  "prompt": "When I arrive at the farm, I will feed the horses.",
+                  "answers": [
+                    "Quand j’arriverai à la ferme, je nourrirai les chevaux.",
+                    "Quand j’arriverai à la ferme, je vais nourrir les chevaux.",
+                    "Quand j’arriverai à la ferme, je donnerai à manger aux chevaux.",
+                    "Lorsque j’arriverai à la ferme, je nourrirai les chevaux.",
+                    "Lorsque j’arriverai à la ferme, je vais nourrir les chevaux.",
+                    "Lorsque j’arriverai à la ferme, je donnerai à manger aux chevaux.",
+                    "Je nourrirai les chevaux quand j’arriverai à la ferme.",
+                    "Je vais nourrir les chevaux quand j’arriverai à la ferme.",
+                    "Je donnerai à manger aux chevaux quand j’arriverai à la ferme.",
+                    "Je nourrirai les chevaux lorsque j’arriverai à la ferme.",
+                    "Je vais nourrir les chevaux lorsque j’arriverai à la ferme.",
+                    "Je donnerai à manger aux chevaux lorsque j’arriverai à la ferme."
+                  ],
+                  "items": [
+                    "fr.noun.ferme",
+                    "fr.noun.cheval",
+                    "fr.verb.nourrir",
+                    "fr.rule.quand-with-the-future"
+                  ]
+                },
+                {
+                  "prompt": "Give me the knife, and don’t move.",
+                  "answers": [
+                    "Donne-moi le couteau, et ne bouge pas.",
+                    "Donne-moi le couteau, et ne bouge plus.",
+                    "Donnez-moi le couteau, et ne bougez pas.",
+                    "Donnez-moi le couteau, et ne bougez plus.",
+                    "Passe-moi le couteau, et ne bouge pas.",
+                    "Passe-moi le couteau, et ne bouge plus.",
+                    "Passez-moi le couteau, et ne bougez pas.",
+                    "Passez-moi le couteau, et ne bougez plus."
+                  ],
+                  "items": [
+                    "fr.noun.couteau",
+                    "fr.verb.bouger",
+                    "fr.rule.moi-toi-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "She went to the pharmacy yesterday, and she is going back there today.",
+                  "answers": [
+                    "Elle est allée à la pharmacie hier, et elle y retourne aujourd’hui.",
+                    "Elle est allée à la pharmacie hier, et aujourd’hui, elle y retourne.",
+                    "Elle est allée à la pharmacie hier, et y retourne aujourd’hui.",
+                    "Elle est allée à la pharmacie hier, et elle va y retourner aujourd’hui.",
+                    "Elle est allée à la pharmacie hier, et aujourd’hui, elle va y retourner.",
+                    "Hier, elle est allée à la pharmacie, et elle y retourne aujourd’hui.",
+                    "Hier, elle est allée à la pharmacie, et aujourd’hui, elle y retourne.",
+                    "Hier, elle est allée à la pharmacie, et y retourne aujourd’hui.",
+                    "Hier, elle est allée à la pharmacie, et elle va y retourner aujourd’hui.",
+                    "Hier, elle est allée à la pharmacie, et aujourd’hui, elle va y retourner."
+                  ],
+                  "items": [
+                    "fr.noun.pharmacie",
+                    "fr.verb.retourner",
+                    "fr.word.y",
+                    "fr.rule.place-of-y-and-en"
+                  ]
+                },
+                {
+                  "prompt": "Excuse me, could you lend me a pen, please? (to a stranger)",
+                  "answers": [
+                    "Excusez-moi, pourriez-vous me prêter un stylo, s’il vous plaît ?",
+                    "Excusez-moi, est-ce que vous pourriez me prêter un stylo, s’il vous plaît ?",
+                    "Excusez-moi, vous pourriez me prêter un stylo, s’il vous plaît ?",
+                    "Pardon, pourriez-vous me prêter un stylo, s’il vous plaît ?",
+                    "Pardon, est-ce que vous pourriez me prêter un stylo, s’il vous plaît ?",
+                    "Pardon, vous pourriez me prêter un stylo, s’il vous plaît ?",
+                    "Excusez-moi, s’il vous plaît, pourriez-vous me prêter un stylo ?",
+                    "Excusez-moi, s’il vous plaît, est-ce que vous pourriez me prêter un stylo ?",
+                    "Excusez-moi, s’il vous plaît, vous pourriez me prêter un stylo ?",
+                    "Pardon, s’il vous plaît, pourriez-vous me prêter un stylo ?",
+                    "Pardon, s’il vous plaît, est-ce que vous pourriez me prêter un stylo ?",
+                    "Pardon, s’il vous plaît, vous pourriez me prêter un stylo ?"
+                  ],
+                  "items": [
+                    "fr.chunk.pourriez-vous",
+                    "fr.verb.preter",
+                    "fr.noun.stylo",
+                    "fr.rule.polite-request"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Ma sœur est sûre qu’un jour, les robots feront nos courses.",
+                  "target": true,
+                  "answers": [
+                    "My sister is sure that one day, robots will do our shopping.",
+                    "My sister is sure that robots will do our shopping one day.",
+                    "My sister is sure that someday, robots will do our shopping.",
+                    "My sister is sure that robots will do our shopping someday.",
+                    "My sister is sure that one day, robots will do our grocery shopping.",
+                    "My sister is sure that robots will do our grocery shopping one day.",
+                    "My sister is sure that someday, robots will do our grocery shopping.",
+                    "My sister is sure that robots will do our grocery shopping someday.",
+                    "My sister is sure that one day, robots will do the shopping for us.",
+                    "My sister is sure that robots will do the shopping for us one day.",
+                    "My sister is sure that someday, robots will do the shopping for us.",
+                    "My sister is sure that robots will do the shopping for us someday.",
+                    "My sister is sure that one day, robots will run our errands.",
+                    "My sister is sure that robots will run our errands one day.",
+                    "My sister is sure that someday, robots will run our errands.",
+                    "My sister is sure that robots will run our errands someday.",
+                    "My sister is sure that one day, the robots will do our shopping.",
+                    "My sister is sure that the robots will do our shopping one day.",
+                    "My sister is sure that someday, the robots will do our shopping.",
+                    "My sister is sure that the robots will do our shopping someday.",
+                    "My sister is sure that one day, the robots will do our grocery shopping.",
+                    "My sister is sure that the robots will do our grocery shopping one day.",
+                    "My sister is sure that someday, the robots will do our grocery shopping.",
+                    "My sister is sure that the robots will do our grocery shopping someday.",
+                    "My sister is sure that one day, the robots will do the shopping for us.",
+                    "My sister is sure that the robots will do the shopping for us one day.",
+                    "My sister is sure that someday, the robots will do the shopping for us.",
+                    "My sister is sure that the robots will do the shopping for us someday.",
+                    "My sister is sure that one day, the robots will run our errands.",
+                    "My sister is sure that the robots will run our errands one day.",
+                    "My sister is sure that someday, the robots will run our errands.",
+                    "My sister is sure that the robots will run our errands someday.",
+                    "My sister is sure one day, robots will do our shopping.",
+                    "My sister is sure robots will do our shopping one day.",
+                    "My sister is sure someday, robots will do our shopping.",
+                    "My sister is sure robots will do our shopping someday.",
+                    "My sister is sure one day, robots will do our grocery shopping.",
+                    "My sister is sure robots will do our grocery shopping one day.",
+                    "My sister is sure someday, robots will do our grocery shopping.",
+                    "My sister is sure robots will do our grocery shopping someday.",
+                    "My sister is sure one day, robots will do the shopping for us.",
+                    "My sister is sure robots will do the shopping for us one day.",
+                    "My sister is sure someday, robots will do the shopping for us.",
+                    "My sister is sure robots will do the shopping for us someday.",
+                    "My sister is sure one day, robots will run our errands.",
+                    "My sister is sure robots will run our errands one day.",
+                    "My sister is sure someday, robots will run our errands.",
+                    "My sister is sure robots will run our errands someday.",
+                    "My sister is sure one day, the robots will do our shopping.",
+                    "My sister is sure the robots will do our shopping one day.",
+                    "My sister is sure someday, the robots will do our shopping.",
+                    "My sister is sure the robots will do our shopping someday.",
+                    "My sister is sure one day, the robots will do our grocery shopping.",
+                    "My sister is sure the robots will do our grocery shopping one day.",
+                    "My sister is sure someday, the robots will do our grocery shopping.",
+                    "My sister is sure the robots will do our grocery shopping someday.",
+                    "My sister is sure one day, the robots will do the shopping for us.",
+                    "My sister is sure the robots will do the shopping for us one day.",
+                    "My sister is sure someday, the robots will do the shopping for us.",
+                    "My sister is sure the robots will do the shopping for us someday.",
+                    "My sister is sure one day, the robots will run our errands.",
+                    "My sister is sure the robots will run our errands one day.",
+                    "My sister is sure someday, the robots will run our errands.",
+                    "My sister is sure the robots will run our errands someday.",
+                    "My sister is certain that one day, robots will do our shopping.",
+                    "My sister is certain that robots will do our shopping one day.",
+                    "My sister is certain that someday, robots will do our shopping.",
+                    "My sister is certain that robots will do our shopping someday.",
+                    "My sister is certain that one day, robots will do our grocery shopping.",
+                    "My sister is certain that robots will do our grocery shopping one day.",
+                    "My sister is certain that someday, robots will do our grocery shopping.",
+                    "My sister is certain that robots will do our grocery shopping someday.",
+                    "My sister is certain that one day, robots will do the shopping for us.",
+                    "My sister is certain that robots will do the shopping for us one day.",
+                    "My sister is certain that someday, robots will do the shopping for us.",
+                    "My sister is certain that robots will do the shopping for us someday.",
+                    "My sister is certain that one day, robots will run our errands.",
+                    "My sister is certain that robots will run our errands one day.",
+                    "My sister is certain that someday, robots will run our errands.",
+                    "My sister is certain that robots will run our errands someday.",
+                    "My sister is certain that one day, the robots will do our shopping.",
+                    "My sister is certain that the robots will do our shopping one day.",
+                    "My sister is certain that someday, the robots will do our shopping.",
+                    "My sister is certain that the robots will do our shopping someday.",
+                    "My sister is certain that one day, the robots will do our grocery shopping.",
+                    "My sister is certain that the robots will do our grocery shopping one day.",
+                    "My sister is certain that someday, the robots will do our grocery shopping.",
+                    "My sister is certain that the robots will do our grocery shopping someday.",
+                    "My sister is certain that one day, the robots will do the shopping for us.",
+                    "My sister is certain that the robots will do the shopping for us one day.",
+                    "My sister is certain that someday, the robots will do the shopping for us.",
+                    "My sister is certain that the robots will do the shopping for us someday.",
+                    "My sister is certain that one day, the robots will run our errands.",
+                    "My sister is certain that the robots will run our errands one day.",
+                    "My sister is certain that someday, the robots will run our errands.",
+                    "My sister is certain that the robots will run our errands someday.",
+                    "My sister is certain one day, robots will do our shopping.",
+                    "My sister is certain robots will do our shopping one day.",
+                    "My sister is certain someday, robots will do our shopping.",
+                    "My sister is certain robots will do our shopping someday.",
+                    "My sister is certain one day, robots will do our grocery shopping.",
+                    "My sister is certain robots will do our grocery shopping one day.",
+                    "My sister is certain someday, robots will do our grocery shopping.",
+                    "My sister is certain robots will do our grocery shopping someday.",
+                    "My sister is certain one day, robots will do the shopping for us.",
+                    "My sister is certain robots will do the shopping for us one day.",
+                    "My sister is certain someday, robots will do the shopping for us.",
+                    "My sister is certain robots will do the shopping for us someday.",
+                    "My sister is certain one day, robots will run our errands.",
+                    "My sister is certain robots will run our errands one day.",
+                    "My sister is certain someday, robots will run our errands.",
+                    "My sister is certain robots will run our errands someday.",
+                    "My sister is certain one day, the robots will do our shopping.",
+                    "My sister is certain the robots will do our shopping one day.",
+                    "My sister is certain someday, the robots will do our shopping.",
+                    "My sister is certain the robots will do our shopping someday.",
+                    "My sister is certain one day, the robots will do our grocery shopping.",
+                    "My sister is certain the robots will do our grocery shopping one day.",
+                    "My sister is certain someday, the robots will do our grocery shopping.",
+                    "My sister is certain the robots will do our grocery shopping someday.",
+                    "My sister is certain one day, the robots will do the shopping for us.",
+                    "My sister is certain the robots will do the shopping for us one day.",
+                    "My sister is certain someday, the robots will do the shopping for us.",
+                    "My sister is certain the robots will do the shopping for us someday.",
+                    "My sister is certain one day, the robots will run our errands.",
+                    "My sister is certain the robots will run our errands one day.",
+                    "My sister is certain someday, the robots will run our errands.",
+                    "My sister is certain the robots will run our errands someday."
+                  ],
+                  "items": [
+                    "fr.word.sur-certain",
+                    "fr.noun.robot",
+                    "fr.chunk.faire-les-courses",
+                    "fr.rule.simple-future-stems"
+                  ]
+                },
+                {
+                  "prompt": "Quand Hugo sera grand, il élèvera des moutons, même si c’est difficile.",
+                  "target": true,
+                  "answers": [
+                    "When Hugo grows up, he will raise sheep, even if it is difficult.",
+                    "When Hugo grows up, he will raise sheep, even if it is hard.",
+                    "When Hugo grows up, he will raise sheep, even if it’s difficult.",
+                    "When Hugo grows up, he will raise sheep, even if it’s hard.",
+                    "When Hugo grows up, he’ll raise sheep, even if it is difficult.",
+                    "When Hugo grows up, he’ll raise sheep, even if it is hard.",
+                    "When Hugo grows up, he’ll raise sheep, even if it’s difficult.",
+                    "When Hugo grows up, he’ll raise sheep, even if it’s hard.",
+                    "When Hugo is grown up, he will raise sheep, even if it is difficult.",
+                    "When Hugo is grown up, he will raise sheep, even if it is hard.",
+                    "When Hugo is grown up, he will raise sheep, even if it’s difficult.",
+                    "When Hugo is grown up, he will raise sheep, even if it’s hard.",
+                    "When Hugo is grown up, he’ll raise sheep, even if it is difficult.",
+                    "When Hugo is grown up, he’ll raise sheep, even if it is hard.",
+                    "When Hugo is grown up, he’ll raise sheep, even if it’s difficult.",
+                    "When Hugo is grown up, he’ll raise sheep, even if it’s hard.",
+                    "When Hugo is older, he will raise sheep, even if it is difficult.",
+                    "When Hugo is older, he will raise sheep, even if it is hard.",
+                    "When Hugo is older, he will raise sheep, even if it’s difficult.",
+                    "When Hugo is older, he will raise sheep, even if it’s hard.",
+                    "When Hugo is older, he’ll raise sheep, even if it is difficult.",
+                    "When Hugo is older, he’ll raise sheep, even if it is hard.",
+                    "When Hugo is older, he’ll raise sheep, even if it’s difficult.",
+                    "When Hugo is older, he’ll raise sheep, even if it’s hard.",
+                    "When Hugo is big, he will raise sheep, even if it is difficult.",
+                    "When Hugo is big, he will raise sheep, even if it is hard.",
+                    "When Hugo is big, he will raise sheep, even if it’s difficult.",
+                    "When Hugo is big, he will raise sheep, even if it’s hard.",
+                    "When Hugo is big, he’ll raise sheep, even if it is difficult.",
+                    "When Hugo is big, he’ll raise sheep, even if it is hard.",
+                    "When Hugo is big, he’ll raise sheep, even if it’s difficult.",
+                    "When Hugo is big, he’ll raise sheep, even if it’s hard.",
+                    "When Hugo is an adult, he will raise sheep, even if it is difficult.",
+                    "When Hugo is an adult, he will raise sheep, even if it is hard.",
+                    "When Hugo is an adult, he will raise sheep, even if it’s difficult.",
+                    "When Hugo is an adult, he will raise sheep, even if it’s hard.",
+                    "When Hugo is an adult, he’ll raise sheep, even if it is difficult.",
+                    "When Hugo is an adult, he’ll raise sheep, even if it is hard.",
+                    "When Hugo is an adult, he’ll raise sheep, even if it’s difficult.",
+                    "When Hugo is an adult, he’ll raise sheep, even if it’s hard."
+                  ],
+                  "items": [
+                    "fr.verb.elever",
+                    "fr.noun.mouton",
+                    "fr.chunk.meme-si",
+                    "fr.rule.quand-with-the-future"
+                  ]
+                },
+                {
+                  "prompt": "Ne t’inquiète pas, et garde ton portefeuille dans ton sac.",
+                  "target": true,
+                  "answers": [
+                    "Don’t worry, and keep your wallet in your bag.",
+                    "Don’t worry, and keep your wallet in your backpack.",
+                    "Don’t worry, and keep your wallet in your purse.",
+                    "Don’t worry, and keep your wallet in your handbag.",
+                    "Do not worry, and keep your wallet in your bag.",
+                    "Do not worry, and keep your wallet in your backpack.",
+                    "Do not worry, and keep your wallet in your purse.",
+                    "Do not worry, and keep your wallet in your handbag."
+                  ],
+                  "items": [
+                    "fr.verb.s-inquieter",
+                    "fr.verb.garder",
+                    "fr.noun.portefeuille",
+                    "fr.rule.pronoun-in-an-order-not-to"
+                  ]
+                },
+                {
+                  "prompt": "Il reste des crêpes dans la poêle. Prends-en deux, et ajoute un peu de sucre.",
+                  "target": true,
+                  "answers": [
+                    "There are crêpes left in the pan. Take two, and add a little sugar.",
+                    "There are crêpes left in the pan. Take two, and add some sugar.",
+                    "There are crêpes left in the pan. Take two, and add a bit of sugar.",
+                    "There are crêpes left in the pan. Take two, and add a little bit of sugar.",
+                    "There are crêpes left in the pan. Take two of them, and add a little sugar.",
+                    "There are crêpes left in the pan. Take two of them, and add some sugar.",
+                    "There are crêpes left in the pan. Take two of them, and add a bit of sugar.",
+                    "There are crêpes left in the pan. Take two of them, and add a little bit of sugar.",
+                    "There are crêpes left in the frying pan. Take two, and add a little sugar.",
+                    "There are crêpes left in the frying pan. Take two, and add some sugar.",
+                    "There are crêpes left in the frying pan. Take two, and add a bit of sugar.",
+                    "There are crêpes left in the frying pan. Take two, and add a little bit of sugar.",
+                    "There are crêpes left in the frying pan. Take two of them, and add a little sugar.",
+                    "There are crêpes left in the frying pan. Take two of them, and add some sugar.",
+                    "There are crêpes left in the frying pan. Take two of them, and add a bit of sugar.",
+                    "There are crêpes left in the frying pan. Take two of them, and add a little bit of sugar.",
+                    "There are crepes left in the pan. Take two, and add a little sugar.",
+                    "There are crepes left in the pan. Take two, and add some sugar.",
+                    "There are crepes left in the pan. Take two, and add a bit of sugar.",
+                    "There are crepes left in the pan. Take two, and add a little bit of sugar.",
+                    "There are crepes left in the pan. Take two of them, and add a little sugar.",
+                    "There are crepes left in the pan. Take two of them, and add some sugar.",
+                    "There are crepes left in the pan. Take two of them, and add a bit of sugar.",
+                    "There are crepes left in the pan. Take two of them, and add a little bit of sugar.",
+                    "There are crepes left in the frying pan. Take two, and add a little sugar.",
+                    "There are crepes left in the frying pan. Take two, and add some sugar.",
+                    "There are crepes left in the frying pan. Take two, and add a bit of sugar.",
+                    "There are crepes left in the frying pan. Take two, and add a little bit of sugar.",
+                    "There are crepes left in the frying pan. Take two of them, and add a little sugar.",
+                    "There are crepes left in the frying pan. Take two of them, and add some sugar.",
+                    "There are crepes left in the frying pan. Take two of them, and add a bit of sugar.",
+                    "There are crepes left in the frying pan. Take two of them, and add a little bit of sugar.",
+                    "There are pancakes left in the pan. Take two, and add a little sugar.",
+                    "There are pancakes left in the pan. Take two, and add some sugar.",
+                    "There are pancakes left in the pan. Take two, and add a bit of sugar.",
+                    "There are pancakes left in the pan. Take two, and add a little bit of sugar.",
+                    "There are pancakes left in the pan. Take two of them, and add a little sugar.",
+                    "There are pancakes left in the pan. Take two of them, and add some sugar.",
+                    "There are pancakes left in the pan. Take two of them, and add a bit of sugar.",
+                    "There are pancakes left in the pan. Take two of them, and add a little bit of sugar.",
+                    "There are pancakes left in the frying pan. Take two, and add a little sugar.",
+                    "There are pancakes left in the frying pan. Take two, and add some sugar.",
+                    "There are pancakes left in the frying pan. Take two, and add a bit of sugar.",
+                    "There are pancakes left in the frying pan. Take two, and add a little bit of sugar.",
+                    "There are pancakes left in the frying pan. Take two of them, and add a little sugar.",
+                    "There are pancakes left in the frying pan. Take two of them, and add some sugar.",
+                    "There are pancakes left in the frying pan. Take two of them, and add a bit of sugar.",
+                    "There are pancakes left in the frying pan. Take two of them, and add a little bit of sugar.",
+                    "There are some crêpes left in the pan. Take two, and add a little sugar.",
+                    "There are some crêpes left in the pan. Take two, and add some sugar.",
+                    "There are some crêpes left in the pan. Take two, and add a bit of sugar.",
+                    "There are some crêpes left in the pan. Take two, and add a little bit of sugar.",
+                    "There are some crêpes left in the pan. Take two of them, and add a little sugar.",
+                    "There are some crêpes left in the pan. Take two of them, and add some sugar.",
+                    "There are some crêpes left in the pan. Take two of them, and add a bit of sugar.",
+                    "There are some crêpes left in the pan. Take two of them, and add a little bit of sugar.",
+                    "There are some crêpes left in the frying pan. Take two, and add a little sugar.",
+                    "There are some crêpes left in the frying pan. Take two, and add some sugar.",
+                    "There are some crêpes left in the frying pan. Take two, and add a bit of sugar.",
+                    "There are some crêpes left in the frying pan. Take two, and add a little bit of sugar.",
+                    "There are some crêpes left in the frying pan. Take two of them, and add a little sugar.",
+                    "There are some crêpes left in the frying pan. Take two of them, and add some sugar.",
+                    "There are some crêpes left in the frying pan. Take two of them, and add a bit of sugar.",
+                    "There are some crêpes left in the frying pan. Take two of them, and add a little bit of sugar.",
+                    "There are some crepes left in the pan. Take two, and add a little sugar.",
+                    "There are some crepes left in the pan. Take two, and add some sugar.",
+                    "There are some crepes left in the pan. Take two, and add a bit of sugar.",
+                    "There are some crepes left in the pan. Take two, and add a little bit of sugar.",
+                    "There are some crepes left in the pan. Take two of them, and add a little sugar.",
+                    "There are some crepes left in the pan. Take two of them, and add some sugar.",
+                    "There are some crepes left in the pan. Take two of them, and add a bit of sugar.",
+                    "There are some crepes left in the pan. Take two of them, and add a little bit of sugar.",
+                    "There are some crepes left in the frying pan. Take two, and add a little sugar.",
+                    "There are some crepes left in the frying pan. Take two, and add some sugar.",
+                    "There are some crepes left in the frying pan. Take two, and add a bit of sugar.",
+                    "There are some crepes left in the frying pan. Take two, and add a little bit of sugar.",
+                    "There are some crepes left in the frying pan. Take two of them, and add a little sugar.",
+                    "There are some crepes left in the frying pan. Take two of them, and add some sugar.",
+                    "There are some crepes left in the frying pan. Take two of them, and add a bit of sugar.",
+                    "There are some crepes left in the frying pan. Take two of them, and add a little bit of sugar.",
+                    "There are some pancakes left in the pan. Take two, and add a little sugar.",
+                    "There are some pancakes left in the pan. Take two, and add some sugar.",
+                    "There are some pancakes left in the pan. Take two, and add a bit of sugar.",
+                    "There are some pancakes left in the pan. Take two, and add a little bit of sugar.",
+                    "There are some pancakes left in the pan. Take two of them, and add a little sugar.",
+                    "There are some pancakes left in the pan. Take two of them, and add some sugar.",
+                    "There are some pancakes left in the pan. Take two of them, and add a bit of sugar.",
+                    "There are some pancakes left in the pan. Take two of them, and add a little bit of sugar.",
+                    "There are some pancakes left in the frying pan. Take two, and add a little sugar.",
+                    "There are some pancakes left in the frying pan. Take two, and add some sugar.",
+                    "There are some pancakes left in the frying pan. Take two, and add a bit of sugar.",
+                    "There are some pancakes left in the frying pan. Take two, and add a little bit of sugar.",
+                    "There are some pancakes left in the frying pan. Take two of them, and add a little sugar.",
+                    "There are some pancakes left in the frying pan. Take two of them, and add some sugar.",
+                    "There are some pancakes left in the frying pan. Take two of them, and add a bit of sugar.",
+                    "There are some pancakes left in the frying pan. Take two of them, and add a little bit of sugar."
+                  ],
+                  "items": [
+                    "fr.chunk.il-reste",
+                    "fr.noun.poele",
+                    "fr.word.en",
+                    "fr.verb.ajouter"
+                  ]
+                },
+                {
+                  "prompt": "À ta place, je dirais bonjour à la patronne.",
+                  "target": true,
+                  "answers": [
+                    "If I were you, I would say hello to the owner.",
+                    "If I were you, I would say hello to the boss.",
+                    "If I were you, I would say hi to the owner.",
+                    "If I were you, I would say hi to the boss.",
+                    "If I were you, I would greet the owner.",
+                    "If I were you, I would greet the boss.",
+                    "If I were you, I’d say hello to the owner.",
+                    "If I were you, I’d say hello to the boss.",
+                    "If I were you, I’d say hi to the owner.",
+                    "If I were you, I’d say hi to the boss.",
+                    "If I were you, I’d greet the owner.",
+                    "If I were you, I’d greet the boss.",
+                    "In your place, I would say hello to the owner.",
+                    "In your place, I would say hello to the boss.",
+                    "In your place, I would say hi to the owner.",
+                    "In your place, I would say hi to the boss.",
+                    "In your place, I would greet the owner.",
+                    "In your place, I would greet the boss.",
+                    "In your place, I’d say hello to the owner.",
+                    "In your place, I’d say hello to the boss.",
+                    "In your place, I’d say hi to the owner.",
+                    "In your place, I’d say hi to the boss.",
+                    "In your place, I’d greet the owner.",
+                    "In your place, I’d greet the boss.",
+                    "If I were in your place, I would say hello to the owner.",
+                    "If I were in your place, I would say hello to the boss.",
+                    "If I were in your place, I would say hi to the owner.",
+                    "If I were in your place, I would say hi to the boss.",
+                    "If I were in your place, I would greet the owner.",
+                    "If I were in your place, I would greet the boss.",
+                    "If I were in your place, I’d say hello to the owner.",
+                    "If I were in your place, I’d say hello to the boss.",
+                    "If I were in your place, I’d say hi to the owner.",
+                    "If I were in your place, I’d say hi to the boss.",
+                    "If I were in your place, I’d greet the owner.",
+                    "If I were in your place, I’d greet the boss."
+                  ],
+                  "items": [
+                    "fr.chunk.a-ta-place",
+                    "fr.noun.patron",
+                    "fr.rule.a-ta-place-and-je"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Demain, il y aura des nuages, et il neigera à la montagne.",
+                "Si nous avons de la chance, nous verrons des étoiles ce soir.",
+                "Asseyez-vous, les enfants, et ne bougez plus.",
+                "Des poires ? Il n’y en a plus, mais il reste cinq pommes.",
+                "Vous devriez prendre ce médicament avant le repas.",
+                "La cliente a de la fièvre, et elle a mal aux dents depuis trois jours."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French. First tell your life in ten years, in the simple future. Say where you will live, as in *J’habiterai à la campagne*, and what work you will do, as in *Je serai médecin*. Write one more sentence about that time with *quand*, as in *Quand j’aurai une maison, j’inviterai mes amis*. Then tell your plans for next weekend. Say what you will do if it rains, and what you will do if it does not rain. Last, give advice to a friend who is always tired, and say *tu*. Write one sentence with *tu devrais* or *tu ne devrais pas*, one with *à ta place*, and one order with a pronoun, as in *Couche-toi tôt*. Use *y* or *en* once in your eight sentences. You may invent what you tell.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.simple-future-endings",
+                    "fr.rule.simple-future-stems",
+                    "fr.rule.quand-with-the-future",
+                    "fr.rule.si-with-the-future",
+                    "fr.rule.moi-toi-after-an-order",
+                    "fr.rule.y-for-a-place",
+                    "fr.rule.en-for-an-amount",
+                    "fr.rule.advice-with-devrais",
+                    "fr.rule.a-ta-place-and-je"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

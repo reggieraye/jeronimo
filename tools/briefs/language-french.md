@@ -25,3 +25,9 @@ Elision is part of spelling: *j'aime*, *l'école*, *qu'il*, and an answer is wro
 
 ## Recordings
 A recording is read by a voice of either sex, so its speaker never says which they are, except as the part on the sex of the speaker allows.
+
+## What the app's matcher already does for French
+
+- It takes an i or a u with or without its circumflex (*connait*, *plait*, *diner*, *aout*), except in *sûr*, *dû*, *mûr*, and *jeûne*. No answer list needs the second spelling for that.
+- It takes *œ* typed as *oe*.
+- It does not drop a hyphen. An answer with *week-end* lists *weekend* as well.
