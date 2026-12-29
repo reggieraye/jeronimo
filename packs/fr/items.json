@@ -725,7 +725,7 @@
       },
       "production": {
         "instruction": "Give the French.",
-        "prompt": "to notice (Nobody noticed my mistake.)",
+        "prompt": "to notice (The guard did not notice my mistake.)",
         "answers": [
           "remarquer"
         ]
@@ -24954,6 +24954,4185 @@
           "Je pars sans lui.",
           "Moi, je pars sans lui.",
           "Je m’en vais sans lui."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.hier",
+    "type": "word",
+    "level": "A2",
+    "rank": 200,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "hier",
+        "promptIsTarget": true,
+        "answers": [
+          "yesterday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "yesterday",
+        "answers": [
+          "hier",
+          "Hier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.dernier",
+    "type": "word",
+    "level": "A2",
+    "rank": 150,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dernier, dernière",
+        "promptIsTarget": true,
+        "answers": [
+          "last",
+          "last, the one before this one",
+          "last, of all",
+          "latest",
+          "final",
+          "past"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "last",
+        "answers": [
+          "dernier, dernière",
+          "Dernier, dernière",
+          "dernier",
+          "Dernier",
+          "dernière",
+          "Dernière"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.autrefois",
+    "type": "word",
+    "level": "A2",
+    "rank": 1800,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "autrefois",
+        "promptIsTarget": true,
+        "answers": [
+          "in the past",
+          "long ago",
+          "in the past, long ago",
+          "formerly",
+          "once",
+          "in the old days",
+          "in former times"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "in the past, long ago",
+        "answers": [
+          "autrefois",
+          "Autrefois"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.epoque",
+    "type": "word",
+    "level": "A2",
+    "rank": 700,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’époque (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "time",
+          "the time",
+          "period",
+          "the period",
+          "era",
+          "the era",
+          "age",
+          "the age",
+          "time, period",
+          "epoch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "time, period",
+        "answers": [
+          "l’époque (f.)",
+          "L’époque (f.)",
+          "l’époque",
+          "L’époque",
+          "une époque",
+          "Une époque",
+          "la période",
+          "La période",
+          "une période",
+          "Une période"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.passe",
+    "type": "word",
+    "level": "A2",
+    "rank": 800,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le passé",
+        "promptIsTarget": true,
+        "answers": [
+          "the past",
+          "past"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "the past",
+        "answers": [
+          "le passé",
+          "Le passé",
+          "un passé",
+          "Un passé"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.souvenir",
+    "type": "word",
+    "level": "A2",
+    "rank": 900,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le souvenir",
+        "promptIsTarget": true,
+        "answers": [
+          "memory",
+          "the memory",
+          "souvenir",
+          "the souvenir",
+          "memory, souvenir",
+          "memory; souvenir",
+          "a memory",
+          "a souvenir"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "memory (of something one remembers)",
+        "answers": [
+          "le souvenir",
+          "Le souvenir",
+          "un souvenir",
+          "Un souvenir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.se-souvenir-de",
+    "type": "word",
+    "level": "A2",
+    "rank": 600,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "se souvenir de",
+        "promptIsTarget": true,
+        "answers": [
+          "to remember",
+          "remember",
+          "to recall",
+          "recall"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to remember",
+        "answers": [
+          "se souvenir de",
+          "Se souvenir de",
+          "se souvenir",
+          "Se souvenir",
+          "se rappeler",
+          "Se rappeler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.longtemps",
+    "type": "word",
+    "level": "A2",
+    "rank": 300,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "longtemps",
+        "promptIsTarget": true,
+        "answers": [
+          "for a long time",
+          "a long time",
+          "long",
+          "a long while",
+          "for long"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "for a long time",
+        "answers": [
+          "longtemps",
+          "Longtemps",
+          "pendant longtemps",
+          "Pendant longtemps"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.parfois",
+    "type": "word",
+    "level": "A2",
+    "rank": 500,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "parfois",
+        "promptIsTarget": true,
+        "answers": [
+          "sometimes",
+          "at times",
+          "now and then",
+          "occasionally"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "sometimes",
+        "answers": [
+          "parfois",
+          "Parfois",
+          "quelquefois",
+          "Quelquefois",
+          "des fois",
+          "Des fois",
+          "de temps en temps",
+          "De temps en temps"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-y-avait",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 100,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "il y avait",
+        "promptIsTarget": true,
+        "answers": [
+          "there was",
+          "there were",
+          "there was, there were",
+          "there used to be"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "there was, there were",
+        "answers": [
+          "il y avait",
+          "Il y avait"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.cetait",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 101,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "c’était",
+        "promptIsTarget": true,
+        "answers": [
+          "it was",
+          "that was",
+          "this was",
+          "it used to be"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "it was",
+        "answers": [
+          "c’était",
+          "C’était"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.enfance",
+    "type": "word",
+    "level": "A2",
+    "rank": 1500,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’enfance (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "childhood",
+          "the childhood"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "childhood",
+        "answers": [
+          "l’enfance (f.)",
+          "L’enfance (f.)",
+          "l’enfance",
+          "L’enfance",
+          "une enfance",
+          "Une enfance"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.jeunesse",
+    "type": "word",
+    "level": "A2",
+    "rank": 1400,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la jeunesse",
+        "promptIsTarget": true,
+        "answers": [
+          "youth",
+          "the youth",
+          "youth, the time when one is young",
+          "young people"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "youth, the time when one is young",
+        "answers": [
+          "la jeunesse",
+          "La jeunesse",
+          "une jeunesse",
+          "Une jeunesse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.quand-jetais-petit",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 1000,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quand j’étais petit, quand j’étais petite",
+        "promptIsTarget": true,
+        "answers": [
+          "when I was little",
+          "when I was small",
+          "when I was a child",
+          "when I was young",
+          "when I was a kid"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "when I was little",
+        "answers": [
+          "quand j’étais petit, quand j’étais petite",
+          "Quand j’étais petit, quand j’étais petite",
+          "quand j’étais petit",
+          "Quand j’étais petit",
+          "quand j’étais petite",
+          "Quand j’étais petite"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.jeu",
+    "type": "word",
+    "level": "A2",
+    "rank": 400,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le jeu, les jeux",
+        "promptIsTarget": true,
+        "answers": [
+          "game",
+          "the game",
+          "a game",
+          "game, games",
+          "play"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "game, games",
+        "answers": [
+          "le jeu, les jeux",
+          "Le jeu, les jeux",
+          "un jeu, les jeux",
+          "Un jeu, les jeux",
+          "le jeu",
+          "Le jeu",
+          "les jeux",
+          "Les jeux",
+          "un jeu, des jeux",
+          "Un jeu, des jeux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.jouet",
+    "type": "word",
+    "level": "A2",
+    "rank": 2500,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le jouet",
+        "promptIsTarget": true,
+        "answers": [
+          "toy",
+          "the toy",
+          "a toy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "toy",
+        "answers": [
+          "le jouet",
+          "Le jouet",
+          "un jouet",
+          "Un jouet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.poupee",
+    "type": "word",
+    "level": "A2",
+    "rank": 2600,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la poupée",
+        "promptIsTarget": true,
+        "answers": [
+          "doll",
+          "the doll",
+          "a doll"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "doll",
+        "answers": [
+          "la poupée",
+          "La poupée",
+          "une poupée",
+          "Une poupée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.heureux",
+    "type": "word",
+    "level": "A2",
+    "rank": 450,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "heureux, heureuse",
+        "promptIsTarget": true,
+        "answers": [
+          "happy",
+          "glad"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "happy",
+        "answers": [
+          "heureux, heureuse",
+          "Heureux, heureuse",
+          "heureux",
+          "Heureux",
+          "heureuse",
+          "Heureuse",
+          "content, contente",
+          "Content, contente"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.pauvre",
+    "type": "word",
+    "level": "A2",
+    "rank": 650,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pauvre",
+        "promptIsTarget": true,
+        "answers": [
+          "poor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "poor",
+        "answers": [
+          "pauvre",
+          "Pauvre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.riche",
+    "type": "word",
+    "level": "A2",
+    "rank": 850,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "riche",
+        "promptIsTarget": true,
+        "answers": [
+          "rich",
+          "wealthy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "rich",
+        "answers": [
+          "riche",
+          "Riche"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cour",
+    "type": "word",
+    "level": "A2",
+    "rank": 750,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la cour",
+        "promptIsTarget": true,
+        "answers": [
+          "schoolyard",
+          "the schoolyard",
+          "courtyard",
+          "the courtyard",
+          "playground",
+          "the playground",
+          "yard",
+          "the yard",
+          "schoolyard, courtyard"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "schoolyard, courtyard",
+        "answers": [
+          "la cour",
+          "La cour",
+          "une cour",
+          "Une cour",
+          "la cour de l’école",
+          "La cour de l’école",
+          "la cour de récréation",
+          "La cour de récréation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.maitre",
+    "type": "word",
+    "level": "A2",
+    "rank": 550,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le maître, la maîtresse",
+        "promptIsTarget": true,
+        "answers": [
+          "schoolteacher",
+          "the schoolteacher",
+          "teacher",
+          "the teacher",
+          "schoolmaster",
+          "the schoolmaster",
+          "schoolmistress",
+          "the schoolmistress",
+          "schoolteacher of young children",
+          "primary school teacher",
+          "elementary school teacher"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "schoolteacher (of young children)",
+        "answers": [
+          "le maître, la maîtresse",
+          "Le maître, la maîtresse",
+          "un maître, la maîtresse",
+          "Un maître, la maîtresse",
+          "le maître",
+          "Le maître",
+          "la maîtresse",
+          "La maîtresse",
+          "le maitre, la maitresse",
+          "Le maitre, la maitresse",
+          "le maitre",
+          "Le maitre",
+          "la maitresse",
+          "La maitresse",
+          "un maître",
+          "Un maître",
+          "une maîtresse",
+          "Une maîtresse",
+          "un maitre",
+          "Un maitre",
+          "une maitresse",
+          "Une maitresse",
+          "un maître, une maîtresse",
+          "Un maître, une maîtresse",
+          "l’instituteur, l’institutrice",
+          "L’instituteur, l’institutrice",
+          "l’instituteur",
+          "L’instituteur",
+          "l’institutrice",
+          "L’institutrice"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.encre",
+    "type": "word",
+    "level": "A2",
+    "rank": 3000,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’encre (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "ink",
+          "the ink"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "ink",
+        "answers": [
+          "l’encre (f.)",
+          "L’encre (f.)",
+          "l’encre",
+          "L’encre",
+          "une encre",
+          "Une encre",
+          "de l’encre",
+          "De l’encre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.plume",
+    "type": "word",
+    "level": "A2",
+    "rank": 2400,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la plume",
+        "promptIsTarget": true,
+        "answers": [
+          "pen",
+          "the pen",
+          "feather",
+          "the feather",
+          "steel pen",
+          "the steel pen",
+          "quill",
+          "the quill",
+          "nib",
+          "the nib",
+          "pen; feather",
+          "pen, feather",
+          "a pen",
+          "a feather"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "pen with a steel point; feather",
+        "answers": [
+          "la plume",
+          "La plume",
+          "une plume",
+          "Une plume"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.punir",
+    "type": "word",
+    "level": "A2",
+    "rank": 2300,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "punir",
+        "promptIsTarget": true,
+        "answers": [
+          "to punish",
+          "punish"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to punish",
+        "answers": [
+          "punir",
+          "Punir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.gratuit",
+    "type": "word",
+    "level": "A2",
+    "rank": 1700,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gratuit, gratuite",
+        "promptIsTarget": true,
+        "answers": [
+          "free",
+          "free of charge",
+          "free, at no cost",
+          "at no cost"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "free, at no cost",
+        "answers": [
+          "gratuit, gratuite",
+          "Gratuit, gratuite",
+          "gratuit",
+          "Gratuit",
+          "gratuite",
+          "Gratuite"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.sage",
+    "type": "word",
+    "level": "A2",
+    "rank": 1900,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sage",
+        "promptIsTarget": true,
+        "answers": [
+          "well-behaved",
+          "well behaved",
+          "good",
+          "wise",
+          "well-behaved, wise",
+          "well-behaved; wise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "well-behaved (of a child); wise",
+        "answers": [
+          "sage",
+          "Sage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.severe",
+    "type": "word",
+    "level": "A2",
+    "rank": 2000,
+    "section": "imperfect-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sévère",
+        "promptIsTarget": true,
+        "answers": [
+          "strict",
+          "severe",
+          "harsh",
+          "stern"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "strict",
+        "answers": [
+          "sévère",
+          "Sévère",
+          "strict, stricte",
+          "Strict, stricte",
+          "strict",
+          "Strict"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.imperfect-formation",
+    "type": "construction",
+    "level": "A2",
+    "rank": 210,
+    "section": "imperfect-fr",
+    "requires": [],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the verb in parentheses in the imperfect.",
+        "prompt": "Nous ___ dans un village. (habiter)",
+        "promptIsTarget": true,
+        "answers": [
+          "habitions",
+          "Habitions",
+          "nous habitions",
+          "Nous habitions",
+          "Nous habitions dans un village."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.imperfect-of-etre",
+    "type": "construction",
+    "level": "A2",
+    "rank": 211,
+    "section": "imperfect-fr",
+    "requires": [
+      "fr.rule.imperfect-formation"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the verb in parentheses in the imperfect.",
+        "prompt": "Mes parents ___ pauvres. (être)",
+        "promptIsTarget": true,
+        "answers": [
+          "étaient",
+          "Étaient",
+          "Mes parents étaient pauvres."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.imperfect-of-manger-and-commencer",
+    "type": "construction",
+    "level": "A2",
+    "rank": 212,
+    "section": "imperfect-fr",
+    "requires": [
+      "fr.rule.imperfect-formation"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the verb in parentheses in the imperfect.",
+        "prompt": "Elle ___ toujours à midi. (manger)",
+        "promptIsTarget": true,
+        "answers": [
+          "mangeait",
+          "Mangeait",
+          "elle mangeait",
+          "Elle mangeait",
+          "Elle mangeait toujours à midi."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.imperfect-for-habits",
+    "type": "construction",
+    "level": "A2",
+    "rank": 213,
+    "section": "imperfect-fr",
+    "requires": [
+      "fr.rule.imperfect-formation"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "On Saturdays, we used to go to the market.",
+        "answers": [
+          "Le samedi, nous allions au marché.",
+          "Nous allions au marché le samedi.",
+          "Tous les samedis, nous allions au marché.",
+          "Nous allions au marché tous les samedis.",
+          "Le samedi, on allait au marché.",
+          "On allait au marché le samedi.",
+          "Tous les samedis, on allait au marché.",
+          "On allait au marché tous les samedis."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.imperfect-il-y-avait",
+    "type": "construction",
+    "level": "A2",
+    "rank": 214,
+    "section": "imperfect-fr",
+    "requires": [
+      "fr.chunk.il-y-avait",
+      "fr.chunk.cetait"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "There was a garden.",
+        "answers": [
+          "Il y avait un jardin."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.imperfect-negative-and-reflexive",
+    "type": "construction",
+    "level": "A2",
+    "rank": 215,
+    "section": "imperfect-fr",
+    "requires": [
+      "fr.rule.imperfect-formation"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I did not get up early. (a habit)",
+        "answers": [
+          "Je ne me levais pas tôt.",
+          "Je ne me levais pas de bonne heure.",
+          "D’habitude, je ne me levais pas tôt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.mettre",
+    "type": "word",
+    "level": "A2",
+    "rank": 50,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mettre",
+        "promptIsTarget": true,
+        "answers": [
+          "to put, to put on",
+          "to put",
+          "put",
+          "to put on",
+          "put on",
+          "to place",
+          "place",
+          "to set",
+          "set"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to put, and of clothes, to put on",
+        "answers": [
+          "mettre",
+          "Mettre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.tomber",
+    "type": "word",
+    "level": "A2",
+    "rank": 250,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tomber",
+        "promptIsTarget": true,
+        "answers": [
+          "to fall",
+          "fall",
+          "to fall down",
+          "fall down"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to fall",
+        "answers": [
+          "tomber",
+          "Tomber"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.oublier",
+    "type": "word",
+    "level": "A2",
+    "rank": 300,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oublier",
+        "promptIsTarget": true,
+        "answers": [
+          "to forget",
+          "forget",
+          "to leave behind",
+          "leave behind"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to forget",
+        "answers": [
+          "oublier",
+          "Oublier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.porter",
+    "type": "word",
+    "level": "A2",
+    "rank": 220,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "porter",
+        "promptIsTarget": true,
+        "answers": [
+          "to carry, to wear",
+          "to wear, to carry",
+          "to carry",
+          "carry",
+          "to wear",
+          "wear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to carry, and of clothes, to wear",
+        "answers": [
+          "porter",
+          "Porter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.frapper",
+    "type": "word",
+    "level": "A2",
+    "rank": 650,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "frapper",
+        "promptIsTarget": true,
+        "answers": [
+          "to knock, to hit",
+          "to hit, to knock",
+          "to knock",
+          "knock",
+          "to hit",
+          "hit",
+          "to strike",
+          "strike",
+          "to beat",
+          "beat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to knock, to hit",
+        "answers": [
+          "frapper",
+          "Frapper"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.crier",
+    "type": "word",
+    "level": "A2",
+    "rank": 700,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "crier",
+        "promptIsTarget": true,
+        "answers": [
+          "to shout",
+          "shout",
+          "to scream",
+          "scream",
+          "to yell",
+          "yell",
+          "to cry out",
+          "cry out"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to shout",
+        "answers": [
+          "crier",
+          "Crier",
+          "hurler",
+          "Hurler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.courir",
+    "type": "word",
+    "level": "A2",
+    "rank": 500,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "courir",
+        "promptIsTarget": true,
+        "answers": [
+          "to run",
+          "run"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to run",
+        "answers": [
+          "courir",
+          "Courir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.rire",
+    "type": "word",
+    "level": "A2",
+    "rank": 550,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rire",
+        "promptIsTarget": true,
+        "answers": [
+          "to laugh",
+          "laugh"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to laugh",
+        "answers": [
+          "rire",
+          "Rire",
+          "rigoler",
+          "Rigoler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.pleurer",
+    "type": "word",
+    "level": "A2",
+    "rank": 750,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pleurer",
+        "promptIsTarget": true,
+        "answers": [
+          "to cry",
+          "cry",
+          "to weep",
+          "weep"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to cry, with tears",
+        "answers": [
+          "pleurer",
+          "Pleurer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.avoir-peur-de",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 400,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "avoir peur (de)",
+        "promptIsTarget": true,
+        "answers": [
+          "to be afraid (of)",
+          "to be afraid",
+          "be afraid",
+          "to be afraid of",
+          "be afraid of",
+          "to be scared",
+          "be scared",
+          "to be scared of",
+          "be scared of",
+          "to fear",
+          "fear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to be afraid (of)",
+        "answers": [
+          "avoir peur (de)",
+          "Avoir peur (de)",
+          "avoir peur",
+          "Avoir peur",
+          "avoir peur de",
+          "Avoir peur de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.quest-ce-qui-sest-passe",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 500,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Qu’est-ce qui s’est passé ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What happened?",
+          "What has happened?",
+          "What went on?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What happened?",
+        "answers": [
+          "Qu’est-ce qui s’est passé ?",
+          "Que s’est-il passé ?",
+          "Qu’est-ce qu’il s’est passé ?",
+          "Qu’est-ce qui est arrivé ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-etait-une-fois",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 900,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "il était une fois",
+        "promptIsTarget": true,
+        "answers": [
+          "once upon a time",
+          "once upon a time there was",
+          "once upon a time there were"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "once upon a time (the first words of a tale)",
+        "answers": [
+          "il était une fois",
+          "Il était une fois"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.soudain",
+    "type": "word",
+    "level": "A2",
+    "rank": 800,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "soudain",
+        "promptIsTarget": true,
+        "answers": [
+          "suddenly",
+          "all of a sudden",
+          "all at once"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "suddenly (one word)",
+        "answers": [
+          "soudain",
+          "Soudain",
+          "soudainement",
+          "Soudainement",
+          "tout à coup",
+          "Tout à coup",
+          "tout d’un coup",
+          "Tout d’un coup"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tout-a-coup",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 700,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tout à coup",
+        "promptIsTarget": true,
+        "answers": [
+          "all at once",
+          "suddenly",
+          "all of a sudden"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "all at once, suddenly (three words)",
+        "answers": [
+          "tout à coup",
+          "Tout à coup",
+          "tout d’un coup",
+          "Tout d’un coup",
+          "soudain",
+          "Soudain"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.puis",
+    "type": "word",
+    "level": "A2",
+    "rank": 150,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "puis",
+        "promptIsTarget": true,
+        "answers": [
+          "then",
+          "and then",
+          "next",
+          "after that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "then (He closed the door, then he left.)",
+        "answers": [
+          "puis",
+          "Puis",
+          "et puis",
+          "Et puis",
+          "ensuite",
+          "Ensuite",
+          "après",
+          "Après"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.alors",
+    "type": "word",
+    "level": "A2",
+    "rank": 100,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "alors",
+        "promptIsTarget": true,
+        "answers": [
+          "then, so",
+          "so, then",
+          "then",
+          "so",
+          "in that case"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "so, then (It was raining, so I took the bus.)",
+        "answers": [
+          "alors",
+          "Alors",
+          "donc",
+          "Donc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.enfin",
+    "type": "word",
+    "level": "A2",
+    "rank": 250,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "enfin",
+        "promptIsTarget": true,
+        "answers": [
+          "at last, finally",
+          "at last",
+          "finally"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "at last, finally",
+        "answers": [
+          "enfin",
+          "Enfin",
+          "finalement",
+          "Finalement"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.pendant-que",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 400,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pendant que",
+        "promptIsTarget": true,
+        "answers": [
+          "while",
+          "as"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "while (While I was reading, my brother was playing.)",
+        "answers": [
+          "pendant que",
+          "Pendant que",
+          "tandis que",
+          "Tandis que"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.conte",
+    "type": "word",
+    "level": "A2",
+    "rank": 1500,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le conte",
+        "promptIsTarget": true,
+        "answers": [
+          "tale",
+          "the tale",
+          "a tale",
+          "fairy tale",
+          "the fairy tale",
+          "a fairy tale",
+          "story"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "tale",
+        "answers": [
+          "le conte",
+          "Le conte",
+          "un conte",
+          "Un conte",
+          "le conte de fées",
+          "Le conte de fées"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.loup",
+    "type": "word",
+    "level": "A2",
+    "rank": 1400,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le loup",
+        "promptIsTarget": true,
+        "answers": [
+          "wolf",
+          "the wolf",
+          "a wolf"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "wolf",
+        "answers": [
+          "le loup",
+          "Le loup",
+          "un loup",
+          "Un loup"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.chasseur",
+    "type": "word",
+    "level": "A2",
+    "rank": 1800,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le chasseur",
+        "promptIsTarget": true,
+        "answers": [
+          "hunter",
+          "the hunter",
+          "a hunter",
+          "huntsman"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "hunter",
+        "answers": [
+          "le chasseur",
+          "Le chasseur",
+          "un chasseur",
+          "Un chasseur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.foret",
+    "type": "word",
+    "level": "A2",
+    "rank": 900,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la forêt",
+        "promptIsTarget": true,
+        "answers": [
+          "forest",
+          "the forest",
+          "a forest"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "forest",
+        "answers": [
+          "la forêt",
+          "La forêt",
+          "une forêt",
+          "Une forêt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bois",
+    "type": "word",
+    "level": "A2",
+    "rank": 700,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le bois",
+        "promptIsTarget": true,
+        "answers": [
+          "wood, woods",
+          "wood",
+          "woods",
+          "the woods",
+          "the wood",
+          "a wood"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "wood, woods",
+        "answers": [
+          "le bois",
+          "Le bois",
+          "un bois",
+          "Un bois",
+          "les bois",
+          "Les bois",
+          "du bois",
+          "Du bois"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.panier",
+    "type": "word",
+    "level": "A2",
+    "rank": 2000,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le panier",
+        "promptIsTarget": true,
+        "answers": [
+          "basket",
+          "the basket",
+          "a basket"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "basket",
+        "answers": [
+          "le panier",
+          "Le panier",
+          "un panier",
+          "Un panier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.voix",
+    "type": "word",
+    "level": "A2",
+    "rank": 350,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la voix",
+        "promptIsTarget": true,
+        "answers": [
+          "voice",
+          "the voice",
+          "a voice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "voice",
+        "answers": [
+          "la voix",
+          "La voix",
+          "une voix",
+          "Une voix"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bouche",
+    "type": "word",
+    "level": "A2",
+    "rank": 800,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la bouche",
+        "promptIsTarget": true,
+        "answers": [
+          "mouth",
+          "the mouth",
+          "a mouth"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "mouth",
+        "answers": [
+          "la bouche",
+          "La bouche",
+          "une bouche",
+          "Une bouche"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.oreille",
+    "type": "word",
+    "level": "A2",
+    "rank": 1000,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’oreille (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "ear",
+          "the ear",
+          "an ear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "ear",
+        "answers": [
+          "l’oreille (f.)",
+          "L’oreille (f.)",
+          "l’oreille",
+          "L’oreille",
+          "une oreille",
+          "Une oreille"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mechant",
+    "type": "word",
+    "level": "A2",
+    "rank": 1100,
+    "section": "imperfect-and-passe-compose-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "méchant, méchante",
+        "promptIsTarget": true,
+        "answers": [
+          "wicked, mean",
+          "mean",
+          "wicked",
+          "nasty",
+          "bad"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "wicked, mean",
+        "answers": [
+          "méchant, méchante",
+          "Méchant, méchante",
+          "méchant",
+          "Méchant",
+          "méchante",
+          "Méchante",
+          "méchant et méchante",
+          "Méchant et méchante",
+          "méchante, méchant",
+          "Méchante, méchant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.scene-and-event",
+    "type": "construction",
+    "level": "A2",
+    "rank": 610,
+    "section": "imperfect-and-passe-compose-fr",
+    "requires": [
+      "fr.verb.etre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the verb in parentheses in the imperfect or in the passé composé.",
+        "prompt": "Quand elle a ouvert la fenêtre, la rue ___ vide. (être)",
+        "promptIsTarget": true,
+        "answers": [
+          "était",
+          "Était",
+          "Quand elle a ouvert la fenêtre, la rue était vide."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.going-on-and-event",
+    "type": "construction",
+    "level": "A2",
+    "rank": 612,
+    "section": "imperfect-and-passe-compose-fr",
+    "requires": [
+      "fr.chunk.pendant-que"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I was sleeping when he arrived.",
+        "answers": [
+          "Je dormais quand il est arrivé.",
+          "Quand il est arrivé, je dormais.",
+          "Moi, je dormais quand il est arrivé.",
+          "Je dormais lorsqu’il est arrivé.",
+          "J’étais en train de dormir quand il est arrivé."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.habit-or-one-occasion",
+    "type": "construction",
+    "level": "A2",
+    "rank": 616,
+    "section": "imperfect-and-passe-compose-fr",
+    "requires": [],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the verb in parentheses in the imperfect or in the passé composé.",
+        "prompt": "D’habitude, elle prenait le bus, mais hier elle ___ à pied. (venir)",
+        "promptIsTarget": true,
+        "answers": [
+          "est venue",
+          "Est venue",
+          "elle est venue",
+          "Elle est venue",
+          "D’habitude, elle prenait le bus, mais hier elle est venue à pied."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.length-of-time-in-the-past",
+    "type": "construction",
+    "level": "A2",
+    "rank": 618,
+    "section": "imperfect-and-passe-compose-fr",
+    "requires": [
+      "fr.word.pendant"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the verb in parentheses in the imperfect or in the passé composé.",
+        "prompt": "Il ___ à Paris pendant un an, puis il est rentré. (habiter)",
+        "promptIsTarget": true,
+        "answers": [
+          "a habité",
+          "A habité",
+          "il a habité",
+          "Il a habité",
+          "Il a habité à Paris pendant un an, puis il est rentré."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.avais-peur-or-ai-eu-peur",
+    "type": "construction",
+    "level": "A2",
+    "rank": 620,
+    "section": "imperfect-and-passe-compose-fr",
+    "requires": [
+      "fr.chunk.avoir-peur-de"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "She was afraid of the wolf.",
+        "answers": [
+          "Elle avait peur du loup.",
+          "Le loup lui faisait peur."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.mettre-courir-rire",
+    "type": "construction",
+    "level": "A2",
+    "rank": 622,
+    "section": "imperfect-and-passe-compose-fr",
+    "requires": [
+      "fr.verb.mettre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Aujourd’hui, vous ___ vos lunettes. (mettre)",
+        "promptIsTarget": true,
+        "answers": [
+          "mettez",
+          "Mettez",
+          "vous mettez",
+          "Vous mettez",
+          "Aujourd’hui, vous mettez vos lunettes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.lettre",
+    "type": "word",
+    "level": "A2",
+    "rank": 900,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la lettre",
+        "promptIsTarget": true,
+        "answers": [
+          "letter",
+          "the letter",
+          "a letter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "letter",
+        "answers": [
+          "la lettre",
+          "La lettre",
+          "une lettre",
+          "Une lettre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.enveloppe",
+    "type": "word",
+    "level": "A2",
+    "rank": 2900,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’enveloppe (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "envelope",
+          "the envelope",
+          "an envelope"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "envelope",
+        "answers": [
+          "l’enveloppe (f.)",
+          "L’enveloppe (f.)",
+          "l’enveloppe",
+          "L’enveloppe",
+          "une enveloppe",
+          "Une enveloppe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.timbre",
+    "type": "word",
+    "level": "A2",
+    "rank": 3600,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le timbre",
+        "promptIsTarget": true,
+        "answers": [
+          "stamp",
+          "the stamp",
+          "postage stamp",
+          "the postage stamp",
+          "a stamp"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "stamp",
+        "answers": [
+          "le timbre",
+          "Le timbre",
+          "un timbre",
+          "Un timbre",
+          "le timbre-poste",
+          "Le timbre-poste"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.carte-postale",
+    "type": "word",
+    "level": "A2",
+    "rank": 2700,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la carte postale",
+        "promptIsTarget": true,
+        "answers": [
+          "postcard",
+          "the postcard",
+          "a postcard"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "postcard",
+        "answers": [
+          "la carte postale",
+          "La carte postale",
+          "une carte postale",
+          "Une carte postale"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.colis",
+    "type": "word",
+    "level": "A2",
+    "rank": 3500,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le colis",
+        "promptIsTarget": true,
+        "answers": [
+          "package",
+          "the package",
+          "parcel",
+          "the parcel",
+          "a package",
+          "a parcel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "package",
+        "answers": [
+          "le colis",
+          "Le colis",
+          "un colis",
+          "Un colis",
+          "le paquet",
+          "Le paquet",
+          "un paquet",
+          "Un paquet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.courrier",
+    "type": "word",
+    "level": "A2",
+    "rank": 2000,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le courrier",
+        "promptIsTarget": true,
+        "answers": [
+          "mail",
+          "the mail",
+          "post",
+          "the post"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "mail",
+        "answers": [
+          "le courrier",
+          "Le courrier",
+          "un courrier",
+          "Un courrier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.facteur",
+    "type": "word",
+    "level": "A2",
+    "rank": 3300,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le facteur, la factrice",
+        "promptIsTarget": true,
+        "answers": [
+          "mail carrier",
+          "mailman, mailwoman",
+          "the mail carrier",
+          "a mail carrier",
+          "mailman",
+          "the mailman",
+          "postman",
+          "the postman",
+          "postman, postwoman",
+          "letter carrier"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article, for a man and then for a woman.",
+        "prompt": "mail carrier",
+        "answers": [
+          "le facteur, la factrice",
+          "Le facteur, la factrice",
+          "le facteur",
+          "Le facteur",
+          "la factrice",
+          "La factrice",
+          "un facteur, une factrice",
+          "Un facteur, une factrice",
+          "un facteur",
+          "Un facteur",
+          "une factrice",
+          "Une factrice",
+          "le facteur et la factrice",
+          "Le facteur et la factrice",
+          "le facteur ou la factrice",
+          "Le facteur ou la factrice",
+          "la factrice, le facteur",
+          "La factrice, le facteur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.boite-aux-lettres",
+    "type": "word",
+    "level": "A2",
+    "rank": 3400,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la boîte aux lettres",
+        "promptIsTarget": true,
+        "answers": [
+          "mailbox",
+          "the mailbox",
+          "letterbox",
+          "the letterbox",
+          "a mailbox",
+          "mail box"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "mailbox",
+        "answers": [
+          "la boîte aux lettres",
+          "La boîte aux lettres",
+          "une boîte aux lettres",
+          "Une boîte aux lettres",
+          "la boite aux lettres",
+          "La boite aux lettres",
+          "une boite aux lettres",
+          "Une boite aux lettres",
+          "la boîte à lettres",
+          "La boîte à lettres",
+          "la boite à lettres",
+          "La boite à lettres",
+          "une boîte à lettres",
+          "Une boîte à lettres",
+          "une boite à lettres",
+          "Une boite à lettres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.envoyer",
+    "type": "word",
+    "level": "A2",
+    "rank": 650,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "envoyer",
+        "promptIsTarget": true,
+        "answers": [
+          "to send",
+          "send",
+          "to mail",
+          "mail"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to send",
+        "answers": [
+          "envoyer",
+          "Envoyer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.recevoir",
+    "type": "word",
+    "level": "A2",
+    "rank": 480,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "recevoir",
+        "promptIsTarget": true,
+        "answers": [
+          "to receive, to get",
+          "to receive",
+          "receive",
+          "to get",
+          "get"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to receive, to get",
+        "answers": [
+          "recevoir",
+          "Recevoir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.message",
+    "type": "word",
+    "level": "A2",
+    "rank": 850,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le message",
+        "promptIsTarget": true,
+        "answers": [
+          "message",
+          "the message",
+          "a message"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "message",
+        "answers": [
+          "le message",
+          "Le message",
+          "un message",
+          "Un message"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.texto",
+    "type": "word",
+    "level": "A2",
+    "rank": 3800,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le texto",
+        "promptIsTarget": true,
+        "answers": [
+          "text message",
+          "the text message",
+          "text",
+          "the text",
+          "a text message",
+          "a text"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "text message",
+        "answers": [
+          "le texto",
+          "Le texto",
+          "un texto",
+          "Un texto",
+          "le SMS",
+          "Le SMS",
+          "un SMS",
+          "Un SMS",
+          "le message",
+          "Le message",
+          "un message",
+          "Un message"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.appeler",
+    "type": "word",
+    "level": "A2",
+    "rank": 300,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "appeler",
+        "promptIsTarget": true,
+        "answers": [
+          "to call",
+          "call",
+          "to phone",
+          "phone",
+          "to telephone",
+          "telephone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to call",
+        "answers": [
+          "appeler",
+          "Appeler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.rappeler",
+    "type": "word",
+    "level": "A2",
+    "rank": 600,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rappeler",
+        "promptIsTarget": true,
+        "answers": [
+          "to call back, to remind",
+          "to call back; to remind",
+          "to call back",
+          "call back",
+          "to remind",
+          "remind",
+          "to call again",
+          "call again"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to call back, to remind",
+        "answers": [
+          "rappeler",
+          "Rappeler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.demander",
+    "type": "word",
+    "level": "A2",
+    "rank": 150,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "demander",
+        "promptIsTarget": true,
+        "answers": [
+          "to ask, to ask for",
+          "to ask",
+          "ask",
+          "to ask for",
+          "ask for",
+          "to request",
+          "request"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to ask, to ask for",
+        "answers": [
+          "demander",
+          "Demander"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.expliquer",
+    "type": "word",
+    "level": "A2",
+    "rank": 420,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "expliquer",
+        "promptIsTarget": true,
+        "answers": [
+          "to explain",
+          "explain"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to explain",
+        "answers": [
+          "expliquer",
+          "Expliquer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.raconter",
+    "type": "word",
+    "level": "A2",
+    "rank": 560,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "raconter",
+        "promptIsTarget": true,
+        "answers": [
+          "to tell a story, to tell about something",
+          "to tell a story",
+          "tell a story",
+          "to tell",
+          "tell",
+          "to tell about",
+          "tell about",
+          "to tell about something",
+          "tell about something",
+          "to recount",
+          "recount",
+          "to narrate",
+          "narrate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to tell a story",
+        "answers": [
+          "raconter",
+          "Raconter",
+          "raconter une histoire",
+          "Raconter une histoire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.remercier",
+    "type": "word",
+    "level": "A2",
+    "rank": 1100,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "remercier",
+        "promptIsTarget": true,
+        "answers": [
+          "to thank",
+          "thank"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to thank",
+        "answers": [
+          "remercier",
+          "Remercier",
+          "dire merci",
+          "Dire merci",
+          "dire merci à",
+          "Dire merci à"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.embrasser",
+    "type": "word",
+    "level": "A2",
+    "rank": 1500,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "embrasser",
+        "promptIsTarget": true,
+        "answers": [
+          "to kiss, to hug",
+          "to kiss",
+          "kiss",
+          "to hug",
+          "hug",
+          "to embrace",
+          "embrace"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to kiss, to hug",
+        "answers": [
+          "embrasser",
+          "Embrasser"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bises",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 3000,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Bises !",
+        "promptIsTarget": true,
+        "answers": [
+          "Love",
+          "Love,",
+          "Love, at the end of a message",
+          "Kisses",
+          "Kisses!",
+          "Lots of love",
+          "Hugs and kisses",
+          "XO"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Love, at the end of a message to a friend",
+        "answers": [
+          "Bises !",
+          "Bisous !",
+          "Grosses bises !",
+          "Gros bisous !",
+          "Je t’embrasse.",
+          "Je t’embrasse !",
+          "Je vous embrasse."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.offrir",
+    "type": "word",
+    "level": "A2",
+    "rank": 620,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "offrir",
+        "promptIsTarget": true,
+        "answers": [
+          "to give as a present, to offer",
+          "to give as a present",
+          "give as a present",
+          "to give as a gift",
+          "give as a gift",
+          "to offer",
+          "offer",
+          "to give",
+          "give"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to give as a present, to offer",
+        "answers": [
+          "offrir",
+          "Offrir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.preter",
+    "type": "word",
+    "level": "A2",
+    "rank": 1700,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prêter",
+        "promptIsTarget": true,
+        "answers": [
+          "to lend",
+          "lend",
+          "to loan",
+          "loan"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to lend",
+        "answers": [
+          "prêter",
+          "Prêter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.emprunter",
+    "type": "word",
+    "level": "A2",
+    "rank": 2100,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "emprunter",
+        "promptIsTarget": true,
+        "answers": [
+          "to borrow",
+          "borrow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to borrow",
+        "answers": [
+          "emprunter",
+          "Emprunter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.surprise",
+    "type": "word",
+    "level": "A2",
+    "rank": 1600,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la surprise",
+        "promptIsTarget": true,
+        "answers": [
+          "surprise",
+          "the surprise",
+          "a surprise"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "surprise",
+        "answers": [
+          "la surprise",
+          "La surprise",
+          "une surprise",
+          "Une surprise"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.liste",
+    "type": "word",
+    "level": "A2",
+    "rank": 1300,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la liste",
+        "promptIsTarget": true,
+        "answers": [
+          "list",
+          "the list",
+          "a list"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "list",
+        "answers": [
+          "la liste",
+          "La liste",
+          "une liste",
+          "Une liste"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.noel",
+    "type": "word",
+    "level": "A2",
+    "rank": 1400,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Noël (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "Christmas",
+          "Xmas"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Christmas",
+        "answers": [
+          "Noël (m.)",
+          "Noël",
+          "la fête de Noël",
+          "La fête de Noël",
+          "le Noël",
+          "Le Noël"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pere-noel",
+    "type": "word",
+    "level": "A2",
+    "rank": 3100,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le Père Noël",
+        "promptIsTarget": true,
+        "answers": [
+          "Father Christmas, Santa Claus",
+          "Father Christmas",
+          "Santa Claus",
+          "Santa",
+          "Father Christmas or Santa Claus"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "Father Christmas, Santa Claus",
+        "answers": [
+          "le Père Noël",
+          "Le Père Noël",
+          "un Père Noël",
+          "Un Père Noël",
+          "le père Noël",
+          "Le père Noël"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.gentil",
+    "type": "word",
+    "level": "A2",
+    "rank": 800,
+    "section": "object-pronouns-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gentil, gentille",
+        "promptIsTarget": true,
+        "answers": [
+          "kind, nice",
+          "nice, kind",
+          "kind",
+          "nice",
+          "sweet"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "kind, nice",
+        "answers": [
+          "gentil, gentille",
+          "Gentil, gentille",
+          "gentil",
+          "Gentil",
+          "gentille",
+          "Gentille",
+          "gentil et gentille",
+          "Gentil et gentille",
+          "gentille, gentil",
+          "Gentille, gentil",
+          "sympathique",
+          "Sympathique",
+          "sympa",
+          "Sympa",
+          "aimable",
+          "Aimable"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.envoyer-recevoir-offrir-present",
+    "type": "construction",
+    "level": "A2",
+    "rank": 800,
+    "section": "object-pronouns-fr",
+    "requires": [
+      "fr.verb.envoyer",
+      "fr.verb.recevoir",
+      "fr.verb.offrir",
+      "fr.verb.appeler"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Mes grands-parents ___ beaucoup de courrier. (recevoir)",
+        "promptIsTarget": true,
+        "answers": [
+          "reçoivent",
+          "Reçoivent",
+          "Mes grands-parents reçoivent beaucoup de courrier."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.direct-object-pronouns",
+    "type": "construction",
+    "level": "A2",
+    "rank": 801,
+    "section": "object-pronouns-fr",
+    "requires": [],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write *le*, *la*, *l’*, *les*, *lui*, or *leur*.",
+        "prompt": "Voici ma tante. Tu ___ connais ?",
+        "promptIsTarget": true,
+        "answers": [
+          "la",
+          "La",
+          "la connais",
+          "La connais",
+          "tu la",
+          "Tu la",
+          "tu la connais",
+          "Tu la connais",
+          "Tu la connais ?",
+          "Voici ma tante. Tu la connais ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.indirect-object-pronouns",
+    "type": "construction",
+    "level": "A2",
+    "rank": 802,
+    "section": "object-pronouns-fr",
+    "requires": [
+      "fr.rule.direct-object-pronouns"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write *le*, *la*, *l’*, *les*, *lui*, or *leur*.",
+        "prompt": "Mes parents sont à Lyon. Je ___ téléphone ce soir.",
+        "promptIsTarget": true,
+        "answers": [
+          "leur",
+          "Leur",
+          "leur téléphone",
+          "Leur téléphone",
+          "je leur",
+          "Je leur",
+          "je leur téléphone",
+          "Je leur téléphone",
+          "Je leur téléphone ce soir.",
+          "Mes parents sont à Lyon. Je leur téléphone ce soir."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.me-te-nous-vous",
+    "type": "construction",
+    "level": "A2",
+    "rank": 803,
+    "section": "object-pronouns-fr",
+    "requires": [
+      "fr.verb.appeler"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "He is calling me.",
+        "answers": [
+          "Il m’appelle.",
+          "Il me téléphone.",
+          "Il est en train de m’appeler."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.object-pronoun-place",
+    "type": "construction",
+    "level": "A2",
+    "rank": 804,
+    "section": "object-pronouns-fr",
+    "requires": [
+      "fr.rule.direct-object-pronouns",
+      "fr.rule.indirect-object-pronouns"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I do not want to see them.",
+        "answers": [
+          "Je ne veux pas les voir.",
+          "Moi, je ne veux pas les voir."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.object-pronoun-passe-compose",
+    "type": "construction",
+    "level": "A2",
+    "rank": 805,
+    "section": "object-pronouns-fr",
+    "requires": [
+      "fr.rule.indirect-object-pronouns",
+      "fr.rule.passe-compose-avoir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I answered her.",
+        "answers": [
+          "Je lui ai répondu.",
+          "Moi, je lui ai répondu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.plus-que",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 60,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "plus … que",
+        "promptIsTarget": true,
+        "answers": [
+          "more … than",
+          "more than",
+          "more"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "more … than",
+        "answers": [
+          "plus … que",
+          "Plus … que",
+          "plus que",
+          "Plus que",
+          "plus … qu’",
+          "Plus … qu’",
+          "plus qu’",
+          "Plus qu’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.moins-que",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 150,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "moins … que",
+        "promptIsTarget": true,
+        "answers": [
+          "less … than",
+          "less than",
+          "not as … as",
+          "not so … as",
+          "less",
+          "fewer … than",
+          "less … than, not as … as"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "less … than",
+        "answers": [
+          "moins … que",
+          "Moins … que",
+          "moins que",
+          "Moins que",
+          "moins … qu’",
+          "Moins … qu’",
+          "moins qu’",
+          "Moins qu’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.aussi-que",
+    "type": "chunk",
+    "level": "A2",
+    "rank": 160,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aussi … que",
+        "promptIsTarget": true,
+        "answers": [
+          "as … as",
+          "as as",
+          "just as … as"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "as … as",
+        "answers": [
+          "aussi … que",
+          "Aussi … que",
+          "aussi que",
+          "Aussi que",
+          "aussi … qu’",
+          "Aussi … qu’",
+          "aussi qu’",
+          "Aussi qu’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.meilleur",
+    "type": "word",
+    "level": "A2",
+    "rank": 220,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "meilleur, meilleure",
+        "promptIsTarget": true,
+        "answers": [
+          "better",
+          "better (of a thing or a person)",
+          "better, of a thing or a person"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "better, of a thing or a person",
+        "answers": [
+          "meilleur, meilleure",
+          "Meilleur, meilleure",
+          "meilleur",
+          "Meilleur",
+          "meilleure",
+          "Meilleure",
+          "meilleur et meilleure",
+          "Meilleur et meilleure",
+          "meilleure, meilleur",
+          "Meilleure, meilleur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mieux",
+    "type": "word",
+    "level": "A2",
+    "rank": 210,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mieux",
+        "promptIsTarget": true,
+        "answers": [
+          "better",
+          "better (of how a thing is done)",
+          "better, of how a thing is done"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "better, as in She sings better",
+        "answers": [
+          "mieux",
+          "Mieux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.pire",
+    "type": "word",
+    "level": "A2",
+    "rank": 900,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pire",
+        "promptIsTarget": true,
+        "answers": [
+          "worse"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "worse",
+        "answers": [
+          "pire",
+          "Pire",
+          "plus mauvais",
+          "Plus mauvais",
+          "plus mauvaise",
+          "Plus mauvaise"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.comme",
+    "type": "word",
+    "level": "A2",
+    "rank": 50,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "comme",
+        "promptIsTarget": true,
+        "answers": [
+          "like, as",
+          "like",
+          "as"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "like, as in He swims like a fish",
+        "answers": [
+          "comme",
+          "Comme"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.meme",
+    "type": "word",
+    "level": "A2",
+    "rank": 70,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "même",
+        "promptIsTarget": true,
+        "answers": [
+          "same, even",
+          "same",
+          "even",
+          "the same",
+          "same; even"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "same",
+        "answers": [
+          "même",
+          "Même",
+          "le même",
+          "Le même",
+          "la même",
+          "La même",
+          "les mêmes",
+          "Les mêmes",
+          "le même, la même",
+          "Le même, la même"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.different",
+    "type": "word",
+    "level": "A2",
+    "rank": 330,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "différent, différente",
+        "promptIsTarget": true,
+        "answers": [
+          "different"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "different",
+        "answers": [
+          "différent, différente",
+          "Différent, différente",
+          "différent",
+          "Différent",
+          "différente",
+          "Différente",
+          "différent et différente",
+          "Différent et différente",
+          "différente, différent",
+          "Différente, différent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.haut",
+    "type": "word",
+    "level": "A2",
+    "rank": 340,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "haut, haute",
+        "promptIsTarget": true,
+        "answers": [
+          "high, tall",
+          "high",
+          "tall",
+          "high, tall (of a thing)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "high, tall, of a thing",
+        "answers": [
+          "haut, haute",
+          "Haut, haute",
+          "haut",
+          "Haut",
+          "haute",
+          "Haute",
+          "haut et haute",
+          "Haut et haute",
+          "haute, haut",
+          "Haute, haut",
+          "élevé",
+          "Élevé",
+          "élevée",
+          "Élevée",
+          "élevé, élevée",
+          "Élevé, élevée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.bas",
+    "type": "word",
+    "level": "A2",
+    "rank": 420,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bas, basse",
+        "promptIsTarget": true,
+        "answers": [
+          "low"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "low",
+        "answers": [
+          "bas, basse",
+          "Bas, basse",
+          "bas",
+          "Bas",
+          "basse",
+          "Basse",
+          "bas et basse",
+          "Bas et basse",
+          "basse, bas",
+          "Basse, bas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.long",
+    "type": "word",
+    "level": "A2",
+    "rank": 260,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "long, longue",
+        "promptIsTarget": true,
+        "answers": [
+          "long"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "long",
+        "answers": [
+          "long, longue",
+          "Long, longue",
+          "long",
+          "Long",
+          "longue",
+          "Longue",
+          "long et longue",
+          "Long et longue",
+          "longue, long",
+          "Longue, long"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.court",
+    "type": "word",
+    "level": "A2",
+    "rank": 470,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "court, courte",
+        "promptIsTarget": true,
+        "answers": [
+          "short",
+          "short (of a thing or a time)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "short, of a thing or a time",
+        "answers": [
+          "court, courte",
+          "Court, courte",
+          "court",
+          "Court",
+          "courte",
+          "Courte",
+          "court et courte",
+          "Court et courte",
+          "courte, court",
+          "Courte, court"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.large",
+    "type": "word",
+    "level": "A2",
+    "rank": 520,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "large",
+        "promptIsTarget": true,
+        "answers": [
+          "wide",
+          "broad",
+          "wide, broad"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "wide",
+        "answers": [
+          "large",
+          "Large"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.gros",
+    "type": "word",
+    "level": "A2",
+    "rank": 310,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gros, grosse",
+        "promptIsTarget": true,
+        "answers": [
+          "big, fat",
+          "big",
+          "fat",
+          "large",
+          "thick"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "big, fat",
+        "answers": [
+          "gros, grosse",
+          "Gros, grosse",
+          "gros",
+          "Gros",
+          "grosse",
+          "Grosse",
+          "gros et grosse",
+          "Gros et grosse",
+          "grosse, gros",
+          "Grosse, gros"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mince",
+    "type": "word",
+    "level": "A2",
+    "rank": 980,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mince",
+        "promptIsTarget": true,
+        "answers": [
+          "thin, slim",
+          "thin",
+          "slim",
+          "slender"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "thin, slim",
+        "answers": [
+          "mince",
+          "Mince"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.lourd",
+    "type": "word",
+    "level": "A2",
+    "rank": 560,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lourd, lourde",
+        "promptIsTarget": true,
+        "answers": [
+          "heavy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "heavy",
+        "answers": [
+          "lourd, lourde",
+          "Lourd, lourde",
+          "lourd",
+          "Lourd",
+          "lourde",
+          "Lourde",
+          "lourd et lourde",
+          "Lourd et lourde",
+          "lourde, lourd",
+          "Lourde, lourd"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.leger",
+    "type": "word",
+    "level": "A2",
+    "rank": 570,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "léger, légère",
+        "promptIsTarget": true,
+        "answers": [
+          "light",
+          "light (not heavy)",
+          "light, not heavy"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "light, not heavy",
+        "answers": [
+          "léger, légère",
+          "Léger, légère",
+          "léger",
+          "Léger",
+          "légère",
+          "Légère",
+          "léger et légère",
+          "Léger et légère",
+          "légère, léger",
+          "Légère, léger"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.fort",
+    "type": "word",
+    "level": "A2",
+    "rank": 290,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "fort, forte",
+        "promptIsTarget": true,
+        "answers": [
+          "strong, loud",
+          "strong",
+          "loud"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "strong, loud",
+        "answers": [
+          "fort, forte",
+          "Fort, forte",
+          "fort",
+          "Fort",
+          "forte",
+          "Forte",
+          "fort et forte",
+          "Fort et forte",
+          "forte, fort",
+          "Forte, fort"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.faible",
+    "type": "word",
+    "level": "A2",
+    "rank": 540,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "faible",
+        "promptIsTarget": true,
+        "answers": [
+          "weak"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "weak",
+        "answers": [
+          "faible",
+          "Faible"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.rapide",
+    "type": "word",
+    "level": "A2",
+    "rank": 530,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rapide",
+        "promptIsTarget": true,
+        "answers": [
+          "fast",
+          "quick",
+          "rapid",
+          "fast, quick"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "fast, of a thing or a person",
+        "answers": [
+          "rapide",
+          "Rapide"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.lent",
+    "type": "word",
+    "level": "A2",
+    "rank": 760,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "lent, lente",
+        "promptIsTarget": true,
+        "answers": [
+          "slow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "slow",
+        "answers": [
+          "lent, lente",
+          "Lent, lente",
+          "lent",
+          "Lent",
+          "lente",
+          "Lente",
+          "lent et lente",
+          "Lent et lente",
+          "lente, lent",
+          "Lente, lent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.age",
+    "type": "word",
+    "level": "A2",
+    "rank": 640,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "âgé, âgée",
+        "promptIsTarget": true,
+        "answers": [
+          "old",
+          "old (of a person)",
+          "old, of a person",
+          "aged",
+          "elderly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "old, of a person",
+        "answers": [
+          "âgé, âgée",
+          "Âgé, âgée",
+          "âgé",
+          "Âgé",
+          "âgée",
+          "Âgée",
+          "âgé et âgée",
+          "Âgé et âgée",
+          "âgée, âgé",
+          "Âgée, âgé"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.geant",
+    "type": "word",
+    "level": "A2",
+    "rank": 970,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le géant, la géante",
+        "promptIsTarget": true,
+        "answers": [
+          "giant",
+          "the giant",
+          "a giant",
+          "giant, giantess",
+          "giant (man), giant (woman)",
+          "the giant (man), the giant (woman)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article, for a man and then for a woman.",
+        "prompt": "giant",
+        "answers": [
+          "le géant, la géante",
+          "Le géant, la géante",
+          "le géant",
+          "Le géant",
+          "la géante",
+          "La géante",
+          "un géant, une géante",
+          "Un géant, une géante",
+          "un géant",
+          "Un géant",
+          "une géante",
+          "Une géante",
+          "le géant et la géante",
+          "Le géant et la géante",
+          "le géant ou la géante",
+          "Le géant ou la géante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.taille",
+    "type": "word",
+    "level": "A2",
+    "rank": 480,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la taille",
+        "promptIsTarget": true,
+        "answers": [
+          "height, size",
+          "size, height",
+          "height",
+          "size",
+          "the height",
+          "the size",
+          "waist"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "height, size",
+        "answers": [
+          "la taille",
+          "La taille",
+          "une taille",
+          "Une taille"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.poids",
+    "type": "word",
+    "level": "A2",
+    "rank": 500,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le poids",
+        "promptIsTarget": true,
+        "answers": [
+          "a weight",
+          "weights",
+          "weight",
+          "the weight"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "weight",
+        "answers": [
+          "le poids",
+          "Le poids",
+          "un poids",
+          "Un poids"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.metre",
+    "type": "word",
+    "level": "A2",
+    "rank": 440,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le mètre",
+        "promptIsTarget": true,
+        "answers": [
+          "a meter",
+          "metre",
+          "the metre",
+          "a metre",
+          "meter",
+          "the meter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "meter",
+        "answers": [
+          "le mètre",
+          "Le mètre",
+          "un mètre",
+          "Un mètre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.mesurer",
+    "type": "word",
+    "level": "A2",
+    "rank": 600,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mesurer",
+        "promptIsTarget": true,
+        "answers": [
+          "to measure, to be … tall",
+          "to measure",
+          "measure",
+          "to be … tall",
+          "be … tall",
+          "to be tall",
+          "be tall"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to measure, to be … tall",
+        "answers": [
+          "mesurer",
+          "Mesurer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.peser",
+    "type": "word",
+    "level": "A2",
+    "rank": 610,
+    "section": "comparisons-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "peser",
+        "promptIsTarget": true,
+        "answers": [
+          "to weigh",
+          "weigh"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to weigh",
+        "answers": [
+          "peser",
+          "Peser"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.comparative-adjective",
+    "type": "construction",
+    "level": "A2",
+    "rank": 200,
+    "section": "comparisons-fr",
+    "requires": [
+      "fr.chunk.plus-que",
+      "fr.chunk.moins-que",
+      "fr.chunk.aussi-que"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap with plus and the adjective in parentheses, in the right form.",
+        "prompt": "Camille est ___ que son frère. (grand)",
+        "promptIsTarget": true,
+        "answers": [
+          "plus grande",
+          "Plus grande",
+          "Camille est plus grande que son frère."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.que-moi",
+    "type": "construction",
+    "level": "A2",
+    "rank": 205,
+    "section": "comparisons-fr",
+    "requires": [
+      "fr.chunk.plus-que"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "She runs faster than me.",
+        "answers": [
+          "Elle court plus vite que moi.",
+          "Elle court plus rapidement que moi."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.meilleur-from-bon",
+    "type": "construction",
+    "level": "A2",
+    "rank": 215,
+    "section": "comparisons-fr",
+    "requires": [
+      "fr.word.meilleur"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "This soup is better.",
+        "answers": [
+          "Cette soupe est meilleure."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.mieux-from-bien",
+    "type": "construction",
+    "level": "A2",
+    "rank": 216,
+    "section": "comparisons-fr",
+    "requires": [
+      "fr.word.mieux"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "He dances better than his sister.",
+        "answers": [
+          "Il danse mieux que sa sœur."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.le-meme-que",
+    "type": "construction",
+    "level": "A2",
+    "rank": 225,
+    "section": "comparisons-fr",
+    "requires": [
+      "fr.word.meme"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I have the same bag as you.",
+        "answers": [
+          "J’ai le même sac que toi.",
+          "J’ai le même sac que vous."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.sizes-and-weights",
+    "type": "construction",
+    "level": "A2",
+    "rank": 605,
+    "section": "comparisons-fr",
+    "requires": [
+      "fr.verb.mesurer",
+      "fr.verb.peser",
+      "fr.noun.metre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "My bag weighs ten kilos.",
+        "answers": [
+          "Mon sac pèse dix kilos.",
+          "Mon sac pèse 10 kilos.",
+          "Mon sac pèse 10 kg.",
+          "Mon sac pèse dix kilogrammes.",
+          "Mon sac fait dix kilos."
         ]
       }
     }

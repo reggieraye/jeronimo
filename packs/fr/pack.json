@@ -43,13 +43,16 @@
       "([Jj]e m[’']appelle|[Jj]e suis|[Mm]oi, c[’']est|[Mm]on prénom est) (Camille|Maude|Emma|Léa|Marie|Julie|Sophie|Chloé|Nina|Claire|Anne|Louise|Jeanne|Manon|Sarah)(?!\\p{L})",
       "[Jj]e (ne )?suis (pas )?(\\p{L}+ )?(contente|allée|venue|née|arrivée|partie|rentrée|restée|sortie|étudiante|française|américaine|canadienne|prête|fatiguée|heureuse|désolée|sûre|grande|petite|occupée)(?!\\p{L})",
       "Enchantée",
-      "Désolée"
+      "Désolée",
+      "[Qq]uand j[’']étais petite"
     ],
     "male": [
       "([Jj]e m[’']appelle|[Jj]e suis|[Mm]oi, c[’']est|[Mm]on prénom est) (Julien|Étienne|Hugo|Louis|Paul|Lucas|Pierre|Jean|Marc|Thomas|Nicolas|Antoine|Léo|Jules|Karim)(?!\\p{L})",
       "[Jj]e (ne )?suis (pas )?(\\p{L}+ )?(content|allé|venu|né|arrivé|parti|rentré|resté|sorti|étudiant|français|américain|canadien|prêt|fatigué|heureux|désolé|sûr|grand|petit|occupé)(?!\\p{L})",
       "Enchanté(?!e)",
-      "Désolé(?!e)"
+      "Désolé(?!e)",
+      "[Qq]uand j[’']étais petit(?!e)",
+      "C[’']est papi|Bises de papi"
     ]
   },
   "welcome": {
@@ -241,16 +244,24 @@
               "draft": true
             },
             {
-              "title": "The Imperfect"
+              "title": "The Imperfect",
+              "file": "sections/imperfect-fr.json",
+              "draft": true
             },
             {
-              "title": "The Imperfect and the Passé Composé"
+              "title": "The Imperfect and the Passé Composé",
+              "file": "sections/imperfect-and-passe-compose-fr.json",
+              "draft": true
             },
             {
-              "title": "Object Pronouns"
+              "title": "Object Pronouns",
+              "file": "sections/object-pronouns-fr.json",
+              "draft": true
             },
             {
-              "title": "Comparisons"
+              "title": "Comparisons",
+              "file": "sections/comparisons-fr.json",
+              "draft": true
             }
           ]
         }
