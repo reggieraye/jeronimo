@@ -1,0 +1,1041 @@
+{
+  "id": "unit-a1-5-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the day, the clock, and plans",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the present tense, in the form that fits the sentence. Write a reflexive verb with its pronoun. Where two verbs stand in parentheses, choose the right one.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Les enfants ___ tard en été. (se coucher)",
+                  "answers": [
+                    "se couchent",
+                    "Se couchent",
+                    "Les enfants se couchent tard en été."
+                  ],
+                  "items": [
+                    "fr.rule.reflexive-present",
+                    "fr.verb.se-coucher"
+                  ]
+                },
+                {
+                  "prompt": "Nous ___ souvent à la campagne. (se promener)",
+                  "answers": [
+                    "nous promenons",
+                    "Nous promenons",
+                    "nous nous promenons",
+                    "Nous nous promenons",
+                    "Nous nous promenons souvent à la campagne."
+                  ],
+                  "items": [
+                    "fr.rule.reflexive-present",
+                    "fr.verb.se-promener"
+                  ]
+                },
+                {
+                  "prompt": "Vous ___ bonjour à vos voisins ? (dire)",
+                  "answers": [
+                    "dites",
+                    "Dites",
+                    "vous dites",
+                    "Vous dites",
+                    "Vous dites bonjour à vos voisins ?"
+                  ],
+                  "items": [
+                    "fr.rule.voir-dire-present",
+                    "fr.verb.dire"
+                  ]
+                },
+                {
+                  "prompt": "Mes cousins ___ le journal en français. (lire)",
+                  "answers": [
+                    "lisent",
+                    "Lisent",
+                    "Mes cousins lisent le journal en français."
+                  ],
+                  "items": [
+                    "fr.rule.ouvrir-lire-ecrire-present",
+                    "fr.verb.lire"
+                  ]
+                },
+                {
+                  "prompt": "Est-ce que tu ___ combien coûte ce vélo ? (savoir, connaître)",
+                  "answers": [
+                    "sais",
+                    "Sais",
+                    "tu sais",
+                    "Tu sais",
+                    "Est-ce que tu sais combien coûte ce vélo ?",
+                    "Est-ce que tu sais combien coute ce vélo ?"
+                  ],
+                  "items": [
+                    "fr.rule.savoir-or-connaitre",
+                    "fr.rule.savoir-connaitre-present",
+                    "fr.verb.savoir"
+                  ]
+                },
+                {
+                  "prompt": "Ma voisine ___ bien la Suisse. (savoir, connaître)",
+                  "answers": [
+                    "connaît",
+                    "Connaît",
+                    "connait",
+                    "Connait",
+                    "Ma voisine connaît bien la Suisse.",
+                    "Ma voisine connait bien la Suisse."
+                  ],
+                  "items": [
+                    "fr.rule.savoir-or-connaitre",
+                    "fr.rule.savoir-connaitre-present",
+                    "fr.verb.connaitre"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write in French words what stands in parentheses, and write every number as a word.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Il est ___. (6:45 in the evening)",
+                  "answers": [
+                    "sept heures moins le quart",
+                    "Sept heures moins le quart",
+                    "il est sept heures moins le quart",
+                    "Il est sept heures moins le quart",
+                    "sept heures moins le quart du soir",
+                    "Sept heures moins le quart du soir",
+                    "il est sept heures moins le quart du soir",
+                    "Il est sept heures moins le quart du soir",
+                    "six heures quarante-cinq",
+                    "Six heures quarante-cinq",
+                    "il est six heures quarante-cinq",
+                    "Il est six heures quarante-cinq",
+                    "six heures quarante-cinq du soir",
+                    "Six heures quarante-cinq du soir",
+                    "il est six heures quarante-cinq du soir",
+                    "Il est six heures quarante-cinq du soir",
+                    "dix-huit heures quarante-cinq",
+                    "Dix-huit heures quarante-cinq",
+                    "il est dix-huit heures quarante-cinq",
+                    "Il est dix-huit heures quarante-cinq",
+                    "Il est sept heures moins le quart.",
+                    "Il est sept heures moins le quart du soir.",
+                    "Il est six heures quarante-cinq.",
+                    "Il est six heures quarante-cinq du soir.",
+                    "Il est dix-huit heures quarante-cinq."
+                  ],
+                  "items": [
+                    "fr.rule.telling-time",
+                    "fr.chunk.moins-le-quart"
+                  ]
+                },
+                {
+                  "prompt": "Le film commence à ___. (20 h 30)",
+                  "answers": [
+                    "vingt heures trente",
+                    "Vingt heures trente",
+                    "à vingt heures trente",
+                    "À vingt heures trente",
+                    "huit heures et demie",
+                    "Huit heures et demie",
+                    "à huit heures et demie",
+                    "À huit heures et demie",
+                    "huit heures et demie du soir",
+                    "Huit heures et demie du soir",
+                    "à huit heures et demie du soir",
+                    "À huit heures et demie du soir",
+                    "huit heures trente",
+                    "Huit heures trente",
+                    "à huit heures trente",
+                    "À huit heures trente",
+                    "huit heures trente du soir",
+                    "Huit heures trente du soir",
+                    "à huit heures trente du soir",
+                    "À huit heures trente du soir",
+                    "Le film commence à vingt heures trente.",
+                    "Le film commence à huit heures et demie.",
+                    "Le film commence à huit heures et demie du soir.",
+                    "Le film commence à huit heures trente.",
+                    "Le film commence à huit heures trente du soir."
+                  ],
+                  "items": [
+                    "fr.rule.clock-of-24-hours",
+                    "fr.rule.a-with-time",
+                    "fr.noun.heure",
+                    "fr.verb.commencer"
+                  ]
+                },
+                {
+                  "prompt": "Les vacances commencent ___. (on February 1)",
+                  "answers": [
+                    "le premier février",
+                    "Le premier février",
+                    "Les vacances commencent le premier février."
+                  ],
+                  "items": [
+                    "fr.rule.date-with-le",
+                    "fr.word.premier",
+                    "fr.word.fevrier"
+                  ]
+                },
+                {
+                  "prompt": "Il pleut souvent à Paris ___. (in the spring)",
+                  "answers": [
+                    "au printemps",
+                    "Au printemps",
+                    "Il pleut souvent à Paris au printemps."
+                  ],
+                  "items": [
+                    "fr.rule.en-or-au-with-season",
+                    "fr.noun.printemps"
+                  ]
+                },
+                {
+                  "prompt": "Mon oncle a une voiture de ___. (1987)",
+                  "answers": [
+                    "mille neuf cent quatre-vingt-sept",
+                    "Mille neuf cent quatre-vingt-sept",
+                    "de mille neuf cent quatre-vingt-sept",
+                    "De mille neuf cent quatre-vingt-sept",
+                    "mille-neuf-cent-quatre-vingt-sept",
+                    "Mille-neuf-cent-quatre-vingt-sept",
+                    "de mille-neuf-cent-quatre-vingt-sept",
+                    "De mille-neuf-cent-quatre-vingt-sept",
+                    "dix-neuf cent quatre-vingt-sept",
+                    "Dix-neuf cent quatre-vingt-sept",
+                    "de dix-neuf cent quatre-vingt-sept",
+                    "De dix-neuf cent quatre-vingt-sept",
+                    "dix-neuf-cent-quatre-vingt-sept",
+                    "Dix-neuf-cent-quatre-vingt-sept",
+                    "de dix-neuf-cent-quatre-vingt-sept",
+                    "De dix-neuf-cent-quatre-vingt-sept",
+                    "Mon oncle a une voiture de mille neuf cent quatre-vingt-sept.",
+                    "Mon oncle a une voiture de mille-neuf-cent-quatre-vingt-sept.",
+                    "Mon oncle a une voiture de dix-neuf cent quatre-vingt-sept.",
+                    "Mon oncle a une voiture de dix-neuf-cent-quatre-vingt-sept."
+                  ],
+                  "items": [
+                    "fr.rule.mille-and-years",
+                    "fr.word.mille"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Where a verb stands in parentheses, write it as an order to the person who is named after it. In the other sentences, write *moi*, *toi*, *lui*, or *elle*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___ la fenêtre, s’il te plaît. (ouvrir, to a friend)",
+                  "answers": [
+                    "ouvre",
+                    "Ouvre",
+                    "Ouvre la fenêtre, s’il te plaît."
+                  ],
+                  "items": [
+                    "fr.rule.imperative-forms",
+                    "fr.rule.ouvrir-lire-ecrire-present",
+                    "fr.verb.ouvrir"
+                  ]
+                },
+                {
+                  "prompt": "___ tout droit jusqu’au feu, madame. (continuer, to a stranger)",
+                  "answers": [
+                    "continuez",
+                    "Continuez",
+                    "Continuez tout droit jusqu’au feu, madame."
+                  ],
+                  "items": [
+                    "fr.rule.imperative-forms",
+                    "fr.verb.continuer"
+                  ]
+                },
+                {
+                  "prompt": "Ne ___ pas cette rue ! (prendre, to a friend)",
+                  "answers": [
+                    "prends",
+                    "Prends",
+                    "ne prends",
+                    "Ne prends",
+                    "ne prends pas",
+                    "Ne prends pas",
+                    "Ne prends pas cette rue !"
+                  ],
+                  "items": [
+                    "fr.rule.imperative-ne-pas",
+                    "fr.rule.imperative-forms"
+                  ]
+                },
+                {
+                  "prompt": "___ là avant midi ! (être, to a class)",
+                  "answers": [
+                    "soyez",
+                    "Soyez",
+                    "Soyez là avant midi !"
+                  ],
+                  "items": [
+                    "fr.rule.sois-soyez"
+                  ]
+                },
+                {
+                  "prompt": "Mon frère part en vacances, et je pars avec ___.",
+                  "answers": [
+                    "lui",
+                    "Lui",
+                    "avec lui",
+                    "Avec lui",
+                    "Mon frère part en vacances, et je pars avec lui."
+                  ],
+                  "items": [
+                    "fr.rule.stressed-pronouns",
+                    "fr.word.lui"
+                  ]
+                },
+                {
+                  "prompt": "Je prépare le dîner ce soir. Tu veux manger chez ___ ?",
+                  "answers": [
+                    "moi",
+                    "Moi",
+                    "chez moi",
+                    "Chez moi",
+                    "Je prépare le dîner ce soir. Tu veux manger chez moi ?"
+                  ],
+                  "items": [
+                    "fr.rule.stressed-pronouns",
+                    "fr.word.moi"
+                  ]
+                },
+                {
+                  "prompt": "___, tu nages, et moi, je dors sur la plage.",
+                  "answers": [
+                    "toi",
+                    "Toi",
+                    "Toi, tu nages, et moi, je dors sur la plage."
+                  ],
+                  "items": [
+                    "fr.rule.stressed-pronouns",
+                    "fr.word.toi"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Where *ne … pas* stands in parentheses, say that it is not so. Where *aller* stands there, put the sentence into the near future. Where *venir de* stands there, put it into the recent past. Keep the rest as it is. For example, *Je pars demain. (aller)* becomes *Je vais partir demain.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Vous vous dépêchez le matin. (ne … pas)",
+                  "answers": [
+                    "Vous ne vous dépêchez pas le matin."
+                  ],
+                  "items": [
+                    "fr.rule.reflexive-ne-pas",
+                    "fr.verb.se-depecher"
+                  ]
+                },
+                {
+                  "prompt": "Il pleut cet après-midi. (aller)",
+                  "answers": [
+                    "Il va pleuvoir cet après-midi."
+                  ],
+                  "items": [
+                    "fr.rule.near-future"
+                  ]
+                },
+                {
+                  "prompt": "Je ne me repose pas après le déjeuner. (aller)",
+                  "answers": [
+                    "Je ne vais pas me reposer après le déjeuner."
+                  ],
+                  "items": [
+                    "fr.rule.near-future-negative",
+                    "fr.rule.near-future-reflexive",
+                    "fr.verb.se-reposer"
+                  ]
+                },
+                {
+                  "prompt": "Nos voisins achètent un bateau. (venir de)",
+                  "answers": [
+                    "Nos voisins viennent d’acheter un bateau."
+                  ],
+                  "items": [
+                    "fr.rule.recent-past",
+                    "fr.noun.bateau"
+                  ]
+                },
+                {
+                  "prompt": "Ma grand-mère se réveille. (venir de)",
+                  "answers": [
+                    "Ma grand-mère vient de se réveiller."
+                  ],
+                  "items": [
+                    "fr.rule.recent-past",
+                    "fr.verb.se-reveiller"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into French.",
+              "prompts": [
+                {
+                  "prompt": "What time do you go to bed? I go to bed at half past ten.",
+                  "answers": [
+                    "Tu te couches à quelle heure ? Je me couche à dix heures et demie.",
+                    "Tu te couches à quelle heure ? Je me couche à dix heures et demie du soir.",
+                    "Tu te couches à quelle heure ? Je me couche à dix heures trente.",
+                    "Tu te couches à quelle heure ? Je me couche à dix heures trente du soir.",
+                    "Tu te couches à quelle heure ? Je me couche à vingt-deux heures trente.",
+                    "Tu te couches à quelle heure ? Je me couche à 10 h 30.",
+                    "Tu te couches à quelle heure ? Je me couche à 22 h 30.",
+                    "Tu te couches à quelle heure ? Je me couche à 10h30.",
+                    "Tu te couches à quelle heure ? Je me couche à 22h30.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à dix heures et demie.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à dix heures et demie du soir.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à dix heures trente.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à dix heures trente du soir.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à vingt-deux heures trente.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à 10 h 30.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à 22 h 30.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à 10h30.",
+                    "Tu te couches à quelle heure ? Moi, je me couche à 22h30.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à dix heures et demie.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à dix heures et demie du soir.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à dix heures trente.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à dix heures trente du soir.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à vingt-deux heures trente.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à 10 h 30.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à 22 h 30.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à 10h30.",
+                    "À quelle heure est-ce que tu te couches ? Je me couche à 22h30.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à dix heures et demie.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à dix heures et demie du soir.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à dix heures trente.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à dix heures trente du soir.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à vingt-deux heures trente.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à 10 h 30.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à 22 h 30.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à 10h30.",
+                    "À quelle heure est-ce que tu te couches ? Moi, je me couche à 22h30.",
+                    "À quelle heure te couches-tu ? Je me couche à dix heures et demie.",
+                    "À quelle heure te couches-tu ? Je me couche à dix heures et demie du soir.",
+                    "À quelle heure te couches-tu ? Je me couche à dix heures trente.",
+                    "À quelle heure te couches-tu ? Je me couche à dix heures trente du soir.",
+                    "À quelle heure te couches-tu ? Je me couche à vingt-deux heures trente.",
+                    "À quelle heure te couches-tu ? Je me couche à 10 h 30.",
+                    "À quelle heure te couches-tu ? Je me couche à 22 h 30.",
+                    "À quelle heure te couches-tu ? Je me couche à 10h30.",
+                    "À quelle heure te couches-tu ? Je me couche à 22h30.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à dix heures et demie.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à dix heures et demie du soir.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à dix heures trente.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à dix heures trente du soir.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à vingt-deux heures trente.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à 10 h 30.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à 22 h 30.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à 10h30.",
+                    "À quelle heure te couches-tu ? Moi, je me couche à 22h30.",
+                    "Vous vous couchez à quelle heure ? Je me couche à dix heures et demie.",
+                    "Vous vous couchez à quelle heure ? Je me couche à dix heures et demie du soir.",
+                    "Vous vous couchez à quelle heure ? Je me couche à dix heures trente.",
+                    "Vous vous couchez à quelle heure ? Je me couche à dix heures trente du soir.",
+                    "Vous vous couchez à quelle heure ? Je me couche à vingt-deux heures trente.",
+                    "Vous vous couchez à quelle heure ? Je me couche à 10 h 30.",
+                    "Vous vous couchez à quelle heure ? Je me couche à 22 h 30.",
+                    "Vous vous couchez à quelle heure ? Je me couche à 10h30.",
+                    "Vous vous couchez à quelle heure ? Je me couche à 22h30.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à dix heures et demie.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à dix heures et demie du soir.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à dix heures trente.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à dix heures trente du soir.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à vingt-deux heures trente.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à 10 h 30.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à 22 h 30.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à 10h30.",
+                    "Vous vous couchez à quelle heure ? Moi, je me couche à 22h30.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à dix heures et demie.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à dix heures et demie du soir.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à dix heures trente.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à dix heures trente du soir.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à vingt-deux heures trente.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à 10 h 30.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à 22 h 30.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à 10h30.",
+                    "À quelle heure est-ce que vous vous couchez ? Je me couche à 22h30.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à dix heures et demie.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à dix heures et demie du soir.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à dix heures trente.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à dix heures trente du soir.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à vingt-deux heures trente.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à 10 h 30.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à 22 h 30.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à 10h30.",
+                    "À quelle heure est-ce que vous vous couchez ? Moi, je me couche à 22h30.",
+                    "À quelle heure vous couchez-vous ? Je me couche à dix heures et demie.",
+                    "À quelle heure vous couchez-vous ? Je me couche à dix heures et demie du soir.",
+                    "À quelle heure vous couchez-vous ? Je me couche à dix heures trente.",
+                    "À quelle heure vous couchez-vous ? Je me couche à dix heures trente du soir.",
+                    "À quelle heure vous couchez-vous ? Je me couche à vingt-deux heures trente.",
+                    "À quelle heure vous couchez-vous ? Je me couche à 10 h 30.",
+                    "À quelle heure vous couchez-vous ? Je me couche à 22 h 30.",
+                    "À quelle heure vous couchez-vous ? Je me couche à 10h30.",
+                    "À quelle heure vous couchez-vous ? Je me couche à 22h30.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à dix heures et demie.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à dix heures et demie du soir.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à dix heures trente.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à dix heures trente du soir.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à vingt-deux heures trente.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à 10 h 30.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à 22 h 30.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à 10h30.",
+                    "À quelle heure vous couchez-vous ? Moi, je me couche à 22h30."
+                  ],
+                  "items": [
+                    "fr.verb.se-coucher",
+                    "fr.rule.reflexive-present",
+                    "fr.rule.a-with-time",
+                    "fr.chunk.et-demie"
+                  ]
+                },
+                {
+                  "prompt": "My parents are going to arrive on May 1, before noon.",
+                  "answers": [
+                    "Mes parents vont arriver le premier mai, avant midi.",
+                    "Mes parents vont arriver le 1er mai, avant midi.",
+                    "Mes parents arrivent le premier mai, avant midi.",
+                    "Mes parents arrivent le 1er mai, avant midi.",
+                    "Mes parents vont arriver avant midi, le premier mai.",
+                    "Mes parents vont arriver avant midi, le 1er mai.",
+                    "Mes parents arrivent avant midi, le premier mai.",
+                    "Mes parents arrivent avant midi, le 1er mai.",
+                    "Le premier mai, mes parents vont arriver avant midi.",
+                    "Le premier mai, mes parents arrivent avant midi.",
+                    "Le 1er mai, mes parents vont arriver avant midi.",
+                    "Le 1er mai, mes parents arrivent avant midi."
+                  ],
+                  "items": [
+                    "fr.rule.near-future",
+                    "fr.verb.arriver",
+                    "fr.rule.date-with-le",
+                    "fr.word.premier",
+                    "fr.word.mai",
+                    "fr.word.avant",
+                    "fr.noun.midi"
+                  ]
+                },
+                {
+                  "prompt": "Everyone has just left, and we are going to rest.",
+                  "answers": [
+                    "Tout le monde vient de partir, et nous allons nous reposer.",
+                    "Tout le monde vient de partir, et on va se reposer.",
+                    "Tout le monde vient de partir, et nous, nous allons nous reposer.",
+                    "Tout le monde vient de partir, et nous, on va se reposer."
+                  ],
+                  "items": [
+                    "fr.chunk.tout-le-monde",
+                    "fr.rule.recent-past",
+                    "fr.rule.near-future-reflexive",
+                    "fr.verb.se-reposer"
+                  ]
+                },
+                {
+                  "prompt": "Take the second street on the right, and go straight ahead as far as the hospital.",
+                  "answers": [
+                    "Prends la deuxième rue à droite, et continue tout droit jusqu’à l’hôpital.",
+                    "Prends la deuxième rue à droite, et va tout droit jusqu’à l’hôpital.",
+                    "Prends la deuxième rue sur la droite, et continue tout droit jusqu’à l’hôpital.",
+                    "Prends la deuxième rue sur la droite, et va tout droit jusqu’à l’hôpital.",
+                    "Prends la seconde rue à droite, et continue tout droit jusqu’à l’hôpital.",
+                    "Prends la seconde rue à droite, et va tout droit jusqu’à l’hôpital.",
+                    "Prends la seconde rue sur la droite, et continue tout droit jusqu’à l’hôpital.",
+                    "Prends la seconde rue sur la droite, et va tout droit jusqu’à l’hôpital.",
+                    "Prends la 2e rue à droite, et continue tout droit jusqu’à l’hôpital.",
+                    "Prends la 2e rue à droite, et va tout droit jusqu’à l’hôpital.",
+                    "Prends la 2e rue sur la droite, et continue tout droit jusqu’à l’hôpital.",
+                    "Prends la 2e rue sur la droite, et va tout droit jusqu’à l’hôpital.",
+                    "Prenez la deuxième rue à droite, et continuez tout droit jusqu’à l’hôpital.",
+                    "Prenez la deuxième rue à droite, et allez tout droit jusqu’à l’hôpital.",
+                    "Prenez la deuxième rue sur la droite, et continuez tout droit jusqu’à l’hôpital.",
+                    "Prenez la deuxième rue sur la droite, et allez tout droit jusqu’à l’hôpital.",
+                    "Prenez la seconde rue à droite, et continuez tout droit jusqu’à l’hôpital.",
+                    "Prenez la seconde rue à droite, et allez tout droit jusqu’à l’hôpital.",
+                    "Prenez la seconde rue sur la droite, et continuez tout droit jusqu’à l’hôpital.",
+                    "Prenez la seconde rue sur la droite, et allez tout droit jusqu’à l’hôpital.",
+                    "Prenez la 2e rue à droite, et continuez tout droit jusqu’à l’hôpital.",
+                    "Prenez la 2e rue à droite, et allez tout droit jusqu’à l’hôpital.",
+                    "Prenez la 2e rue sur la droite, et continuez tout droit jusqu’à l’hôpital.",
+                    "Prenez la 2e rue sur la droite, et allez tout droit jusqu’à l’hôpital."
+                  ],
+                  "items": [
+                    "fr.rule.imperative-forms",
+                    "fr.word.deuxieme",
+                    "fr.chunk.a-droite",
+                    "fr.chunk.tout-droit",
+                    "fr.rule.jusqu-a-with-article"
+                  ]
+                },
+                {
+                  "prompt": "My neighbor knows how to swim, but he does not know where the pool is.",
+                  "answers": [
+                    "Mon voisin sait nager, mais il ne sait pas où est la piscine.",
+                    "Mon voisin sait nager, mais il ne sait pas où se trouve la piscine.",
+                    "Mon voisin sait nager, mais il ne sait pas où la piscine se trouve.",
+                    "Mon voisin sait nager, mais ne sait pas où est la piscine.",
+                    "Mon voisin sait nager, mais ne sait pas où se trouve la piscine.",
+                    "Mon voisin sait nager, mais ne sait pas où la piscine se trouve.",
+                    "Mon voisin sait nager, mais il ignore où est la piscine.",
+                    "Mon voisin sait nager, mais il ignore où se trouve la piscine.",
+                    "Mon voisin sait nager, mais il ignore où la piscine se trouve."
+                  ],
+                  "items": [
+                    "fr.rule.savoir-infinitive",
+                    "fr.verb.nager",
+                    "fr.rule.savoir-or-connaitre",
+                    "fr.verb.savoir"
+                  ]
+                },
+                {
+                  "prompt": "Do you know our neighbors? They say that they are going to travel with me.",
+                  "answers": [
+                    "Tu connais nos voisins ? Ils disent qu’ils vont voyager avec moi.",
+                    "Tu connais nos voisins ? Ils disent qu’ils vont faire un voyage avec moi.",
+                    "Est-ce que tu connais nos voisins ? Ils disent qu’ils vont voyager avec moi.",
+                    "Est-ce que tu connais nos voisins ? Ils disent qu’ils vont faire un voyage avec moi.",
+                    "Connais-tu nos voisins ? Ils disent qu’ils vont voyager avec moi.",
+                    "Connais-tu nos voisins ? Ils disent qu’ils vont faire un voyage avec moi.",
+                    "Vous connaissez nos voisins ? Ils disent qu’ils vont voyager avec moi.",
+                    "Vous connaissez nos voisins ? Ils disent qu’ils vont faire un voyage avec moi.",
+                    "Est-ce que vous connaissez nos voisins ? Ils disent qu’ils vont voyager avec moi.",
+                    "Est-ce que vous connaissez nos voisins ? Ils disent qu’ils vont faire un voyage avec moi.",
+                    "Connaissez-vous nos voisins ? Ils disent qu’ils vont voyager avec moi.",
+                    "Connaissez-vous nos voisins ? Ils disent qu’ils vont faire un voyage avec moi.",
+                    "Tu connais nos voisines ? Elles disent qu’elles vont voyager avec moi.",
+                    "Tu connais nos voisines ? Elles disent qu’elles vont faire un voyage avec moi.",
+                    "Est-ce que tu connais nos voisines ? Elles disent qu’elles vont voyager avec moi.",
+                    "Est-ce que tu connais nos voisines ? Elles disent qu’elles vont faire un voyage avec moi.",
+                    "Connais-tu nos voisines ? Elles disent qu’elles vont voyager avec moi.",
+                    "Connais-tu nos voisines ? Elles disent qu’elles vont faire un voyage avec moi.",
+                    "Vous connaissez nos voisines ? Elles disent qu’elles vont voyager avec moi.",
+                    "Vous connaissez nos voisines ? Elles disent qu’elles vont faire un voyage avec moi.",
+                    "Est-ce que vous connaissez nos voisines ? Elles disent qu’elles vont voyager avec moi.",
+                    "Est-ce que vous connaissez nos voisines ? Elles disent qu’elles vont faire un voyage avec moi.",
+                    "Connaissez-vous nos voisines ? Elles disent qu’elles vont voyager avec moi.",
+                    "Connaissez-vous nos voisines ? Elles disent qu’elles vont faire un voyage avec moi."
+                  ],
+                  "items": [
+                    "fr.rule.savoir-or-connaitre",
+                    "fr.verb.connaitre",
+                    "fr.verb.dire",
+                    "fr.rule.que-after-savoir",
+                    "fr.rule.near-future",
+                    "fr.verb.voyager",
+                    "fr.rule.stressed-pronouns"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Je ne trouve pas mes chaussures, et je dois me dépêcher.",
+                  "target": true,
+                  "answers": [
+                    "I cannot find my shoes, and I have to hurry.",
+                    "I cannot find my shoes, and I have to hurry up.",
+                    "I cannot find my shoes, and I must hurry.",
+                    "I cannot find my shoes, and I must hurry up.",
+                    "I cannot find my shoes, and I need to hurry.",
+                    "I cannot find my shoes, and I need to hurry up.",
+                    "I cannot find my shoes, and I’ve got to hurry.",
+                    "I cannot find my shoes, and I’ve got to hurry up.",
+                    "I can’t find my shoes, and I have to hurry.",
+                    "I can’t find my shoes, and I have to hurry up.",
+                    "I can’t find my shoes, and I must hurry.",
+                    "I can’t find my shoes, and I must hurry up.",
+                    "I can’t find my shoes, and I need to hurry.",
+                    "I can’t find my shoes, and I need to hurry up.",
+                    "I can’t find my shoes, and I’ve got to hurry.",
+                    "I can’t find my shoes, and I’ve got to hurry up.",
+                    "I do not find my shoes, and I have to hurry.",
+                    "I do not find my shoes, and I have to hurry up.",
+                    "I do not find my shoes, and I must hurry.",
+                    "I do not find my shoes, and I must hurry up.",
+                    "I do not find my shoes, and I need to hurry.",
+                    "I do not find my shoes, and I need to hurry up.",
+                    "I do not find my shoes, and I’ve got to hurry.",
+                    "I do not find my shoes, and I’ve got to hurry up.",
+                    "I don’t find my shoes, and I have to hurry.",
+                    "I don’t find my shoes, and I have to hurry up.",
+                    "I don’t find my shoes, and I must hurry.",
+                    "I don’t find my shoes, and I must hurry up.",
+                    "I don’t find my shoes, and I need to hurry.",
+                    "I don’t find my shoes, and I need to hurry up.",
+                    "I don’t find my shoes, and I’ve got to hurry.",
+                    "I don’t find my shoes, and I’ve got to hurry up.",
+                    "I am not finding my shoes, and I have to hurry.",
+                    "I am not finding my shoes, and I have to hurry up.",
+                    "I am not finding my shoes, and I must hurry.",
+                    "I am not finding my shoes, and I must hurry up.",
+                    "I am not finding my shoes, and I need to hurry.",
+                    "I am not finding my shoes, and I need to hurry up.",
+                    "I am not finding my shoes, and I’ve got to hurry.",
+                    "I am not finding my shoes, and I’ve got to hurry up.",
+                    "I’m not finding my shoes, and I have to hurry.",
+                    "I’m not finding my shoes, and I have to hurry up.",
+                    "I’m not finding my shoes, and I must hurry.",
+                    "I’m not finding my shoes, and I must hurry up.",
+                    "I’m not finding my shoes, and I need to hurry.",
+                    "I’m not finding my shoes, and I need to hurry up.",
+                    "I’m not finding my shoes, and I’ve got to hurry.",
+                    "I’m not finding my shoes, and I’ve got to hurry up."
+                  ],
+                  "items": [
+                    "fr.noun.chaussure",
+                    "fr.rule.reflexive-infinitive",
+                    "fr.verb.se-depecher"
+                  ]
+                },
+                {
+                  "prompt": "En hiver, la bibliothèque ferme à dix-sept heures quarante-cinq.",
+                  "target": true,
+                  "answers": [
+                    "In the winter, the library closes at 5:45.",
+                    "In the winter, the library closes at 5:45 p.m.",
+                    "In the winter, the library closes at 5:45 pm.",
+                    "In the winter, the library closes at 5:45 in the afternoon.",
+                    "In the winter, the library closes at 5:45 in the evening.",
+                    "In the winter, the library closes at five forty-five.",
+                    "In the winter, the library closes at five forty-five in the afternoon.",
+                    "In the winter, the library closes at five forty-five in the evening.",
+                    "In the winter, the library closes at a quarter to six.",
+                    "In the winter, the library closes at quarter to six.",
+                    "In the winter, the library closes at a quarter to six in the evening.",
+                    "In the winter, the library closes at 17:45.",
+                    "In the winter, the library shuts at 5:45.",
+                    "In the winter, the library shuts at 5:45 p.m.",
+                    "In the winter, the library shuts at 5:45 pm.",
+                    "In the winter, the library shuts at 5:45 in the afternoon.",
+                    "In the winter, the library shuts at 5:45 in the evening.",
+                    "In the winter, the library shuts at five forty-five.",
+                    "In the winter, the library shuts at five forty-five in the afternoon.",
+                    "In the winter, the library shuts at five forty-five in the evening.",
+                    "In the winter, the library shuts at a quarter to six.",
+                    "In the winter, the library shuts at quarter to six.",
+                    "In the winter, the library shuts at a quarter to six in the evening.",
+                    "In the winter, the library shuts at 17:45.",
+                    "In winter, the library closes at 5:45.",
+                    "In winter, the library closes at 5:45 p.m.",
+                    "In winter, the library closes at 5:45 pm.",
+                    "In winter, the library closes at 5:45 in the afternoon.",
+                    "In winter, the library closes at 5:45 in the evening.",
+                    "In winter, the library closes at five forty-five.",
+                    "In winter, the library closes at five forty-five in the afternoon.",
+                    "In winter, the library closes at five forty-five in the evening.",
+                    "In winter, the library closes at a quarter to six.",
+                    "In winter, the library closes at quarter to six.",
+                    "In winter, the library closes at a quarter to six in the evening.",
+                    "In winter, the library closes at 17:45.",
+                    "In winter, the library shuts at 5:45.",
+                    "In winter, the library shuts at 5:45 p.m.",
+                    "In winter, the library shuts at 5:45 pm.",
+                    "In winter, the library shuts at 5:45 in the afternoon.",
+                    "In winter, the library shuts at 5:45 in the evening.",
+                    "In winter, the library shuts at five forty-five.",
+                    "In winter, the library shuts at five forty-five in the afternoon.",
+                    "In winter, the library shuts at five forty-five in the evening.",
+                    "In winter, the library shuts at a quarter to six.",
+                    "In winter, the library shuts at quarter to six.",
+                    "In winter, the library shuts at a quarter to six in the evening.",
+                    "In winter, the library shuts at 17:45.",
+                    "The library closes at 5:45 in the winter.",
+                    "The library closes at 5:45 in winter.",
+                    "The library closes at 5:45 p.m. in the winter.",
+                    "The library closes at 5:45 p.m. in winter.",
+                    "The library closes at 5:45 pm in the winter.",
+                    "The library closes at 5:45 pm in winter.",
+                    "The library closes at 5:45 in the afternoon in the winter.",
+                    "The library closes at 5:45 in the afternoon in winter.",
+                    "The library closes at 5:45 in the evening in the winter.",
+                    "The library closes at 5:45 in the evening in winter.",
+                    "The library closes at five forty-five in the winter.",
+                    "The library closes at five forty-five in winter.",
+                    "The library closes at five forty-five in the afternoon in the winter.",
+                    "The library closes at five forty-five in the afternoon in winter.",
+                    "The library closes at five forty-five in the evening in the winter.",
+                    "The library closes at five forty-five in the evening in winter.",
+                    "The library closes at a quarter to six in the winter.",
+                    "The library closes at a quarter to six in winter.",
+                    "The library closes at quarter to six in the winter.",
+                    "The library closes at quarter to six in winter.",
+                    "The library closes at a quarter to six in the evening in the winter.",
+                    "The library closes at a quarter to six in the evening in winter.",
+                    "The library closes at 17:45 in the winter.",
+                    "The library closes at 17:45 in winter.",
+                    "The library shuts at 5:45 in the winter.",
+                    "The library shuts at 5:45 in winter.",
+                    "The library shuts at 5:45 p.m. in the winter.",
+                    "The library shuts at 5:45 p.m. in winter.",
+                    "The library shuts at 5:45 pm in the winter.",
+                    "The library shuts at 5:45 pm in winter.",
+                    "The library shuts at 5:45 in the afternoon in the winter.",
+                    "The library shuts at 5:45 in the afternoon in winter.",
+                    "The library shuts at 5:45 in the evening in the winter.",
+                    "The library shuts at 5:45 in the evening in winter.",
+                    "The library shuts at five forty-five in the winter.",
+                    "The library shuts at five forty-five in winter.",
+                    "The library shuts at five forty-five in the afternoon in the winter.",
+                    "The library shuts at five forty-five in the afternoon in winter.",
+                    "The library shuts at five forty-five in the evening in the winter.",
+                    "The library shuts at five forty-five in the evening in winter.",
+                    "The library shuts at a quarter to six in the winter.",
+                    "The library shuts at a quarter to six in winter.",
+                    "The library shuts at quarter to six in the winter.",
+                    "The library shuts at quarter to six in winter.",
+                    "The library shuts at a quarter to six in the evening in the winter.",
+                    "The library shuts at a quarter to six in the evening in winter.",
+                    "The library shuts at 17:45 in the winter.",
+                    "The library shuts at 17:45 in winter."
+                  ],
+                  "items": [
+                    "fr.noun.hiver",
+                    "fr.rule.en-or-au-with-season",
+                    "fr.verb.fermer",
+                    "fr.rule.clock-of-24-hours"
+                  ]
+                },
+                {
+                  "prompt": "Notre avion vient d’arriver, et nous allons téléphoner à nos parents tout de suite.",
+                  "target": true,
+                  "answers": [
+                    "Our plane has just arrived, and we are going to call our parents right away.",
+                    "Our plane has just arrived, and we are going to call our parents immediately.",
+                    "Our plane has just arrived, and we are going to call our parents at once.",
+                    "Our plane has just arrived, and we are going to phone our parents right away.",
+                    "Our plane has just arrived, and we are going to phone our parents immediately.",
+                    "Our plane has just arrived, and we are going to phone our parents at once.",
+                    "Our plane has just arrived, and we are going to telephone our parents right away.",
+                    "Our plane has just arrived, and we are going to telephone our parents immediately.",
+                    "Our plane has just arrived, and we are going to telephone our parents at once.",
+                    "Our plane has just arrived, and we’re going to call our parents right away.",
+                    "Our plane has just arrived, and we’re going to call our parents immediately.",
+                    "Our plane has just arrived, and we’re going to call our parents at once.",
+                    "Our plane has just arrived, and we’re going to phone our parents right away.",
+                    "Our plane has just arrived, and we’re going to phone our parents immediately.",
+                    "Our plane has just arrived, and we’re going to phone our parents at once.",
+                    "Our plane has just arrived, and we’re going to telephone our parents right away.",
+                    "Our plane has just arrived, and we’re going to telephone our parents immediately.",
+                    "Our plane has just arrived, and we’re going to telephone our parents at once.",
+                    "Our plane has just arrived, and we will call our parents right away.",
+                    "Our plane has just arrived, and we will call our parents immediately.",
+                    "Our plane has just arrived, and we will call our parents at once.",
+                    "Our plane has just arrived, and we will phone our parents right away.",
+                    "Our plane has just arrived, and we will phone our parents immediately.",
+                    "Our plane has just arrived, and we will phone our parents at once.",
+                    "Our plane has just arrived, and we will telephone our parents right away.",
+                    "Our plane has just arrived, and we will telephone our parents immediately.",
+                    "Our plane has just arrived, and we will telephone our parents at once.",
+                    "Our plane has just arrived, and we’ll call our parents right away.",
+                    "Our plane has just arrived, and we’ll call our parents immediately.",
+                    "Our plane has just arrived, and we’ll call our parents at once.",
+                    "Our plane has just arrived, and we’ll phone our parents right away.",
+                    "Our plane has just arrived, and we’ll phone our parents immediately.",
+                    "Our plane has just arrived, and we’ll phone our parents at once.",
+                    "Our plane has just arrived, and we’ll telephone our parents right away.",
+                    "Our plane has just arrived, and we’ll telephone our parents immediately.",
+                    "Our plane has just arrived, and we’ll telephone our parents at once.",
+                    "Our plane just arrived, and we are going to call our parents right away.",
+                    "Our plane just arrived, and we are going to call our parents immediately.",
+                    "Our plane just arrived, and we are going to call our parents at once.",
+                    "Our plane just arrived, and we are going to phone our parents right away.",
+                    "Our plane just arrived, and we are going to phone our parents immediately.",
+                    "Our plane just arrived, and we are going to phone our parents at once.",
+                    "Our plane just arrived, and we are going to telephone our parents right away.",
+                    "Our plane just arrived, and we are going to telephone our parents immediately.",
+                    "Our plane just arrived, and we are going to telephone our parents at once.",
+                    "Our plane just arrived, and we’re going to call our parents right away.",
+                    "Our plane just arrived, and we’re going to call our parents immediately.",
+                    "Our plane just arrived, and we’re going to call our parents at once.",
+                    "Our plane just arrived, and we’re going to phone our parents right away.",
+                    "Our plane just arrived, and we’re going to phone our parents immediately.",
+                    "Our plane just arrived, and we’re going to phone our parents at once.",
+                    "Our plane just arrived, and we’re going to telephone our parents right away.",
+                    "Our plane just arrived, and we’re going to telephone our parents immediately.",
+                    "Our plane just arrived, and we’re going to telephone our parents at once.",
+                    "Our plane just arrived, and we will call our parents right away.",
+                    "Our plane just arrived, and we will call our parents immediately.",
+                    "Our plane just arrived, and we will call our parents at once.",
+                    "Our plane just arrived, and we will phone our parents right away.",
+                    "Our plane just arrived, and we will phone our parents immediately.",
+                    "Our plane just arrived, and we will phone our parents at once.",
+                    "Our plane just arrived, and we will telephone our parents right away.",
+                    "Our plane just arrived, and we will telephone our parents immediately.",
+                    "Our plane just arrived, and we will telephone our parents at once.",
+                    "Our plane just arrived, and we’ll call our parents right away.",
+                    "Our plane just arrived, and we’ll call our parents immediately.",
+                    "Our plane just arrived, and we’ll call our parents at once.",
+                    "Our plane just arrived, and we’ll phone our parents right away.",
+                    "Our plane just arrived, and we’ll phone our parents immediately.",
+                    "Our plane just arrived, and we’ll phone our parents at once.",
+                    "Our plane just arrived, and we’ll telephone our parents right away.",
+                    "Our plane just arrived, and we’ll telephone our parents immediately.",
+                    "Our plane just arrived, and we’ll telephone our parents at once."
+                  ],
+                  "items": [
+                    "fr.rule.recent-past",
+                    "fr.verb.arriver",
+                    "fr.rule.near-future",
+                    "fr.verb.telephoner",
+                    "fr.chunk.tout-de-suite"
+                  ]
+                },
+                {
+                  "prompt": "Traversez l’avenue, et ne tournez pas avant le pont.",
+                  "target": true,
+                  "answers": [
+                    "Cross the avenue, and do not turn before the bridge.",
+                    "Cross the avenue, and do not turn until the bridge.",
+                    "Cross the avenue, and do not turn before you get to the bridge.",
+                    "Cross the avenue, and do not turn until you get to the bridge.",
+                    "Cross the avenue, and do not turn before you reach the bridge.",
+                    "Cross the avenue, and do not turn until you reach the bridge.",
+                    "Cross the avenue, and don’t turn before the bridge.",
+                    "Cross the avenue, and don’t turn until the bridge.",
+                    "Cross the avenue, and don’t turn before you get to the bridge.",
+                    "Cross the avenue, and don’t turn until you get to the bridge.",
+                    "Cross the avenue, and don’t turn before you reach the bridge.",
+                    "Cross the avenue, and don’t turn until you reach the bridge.",
+                    "Go across the avenue, and do not turn before the bridge.",
+                    "Go across the avenue, and do not turn until the bridge.",
+                    "Go across the avenue, and do not turn before you get to the bridge.",
+                    "Go across the avenue, and do not turn until you get to the bridge.",
+                    "Go across the avenue, and do not turn before you reach the bridge.",
+                    "Go across the avenue, and do not turn until you reach the bridge.",
+                    "Go across the avenue, and don’t turn before the bridge.",
+                    "Go across the avenue, and don’t turn until the bridge.",
+                    "Go across the avenue, and don’t turn before you get to the bridge.",
+                    "Go across the avenue, and don’t turn until you get to the bridge.",
+                    "Go across the avenue, and don’t turn before you reach the bridge.",
+                    "Go across the avenue, and don’t turn until you reach the bridge."
+                  ],
+                  "items": [
+                    "fr.verb.traverser",
+                    "fr.noun.avenue",
+                    "fr.verb.tourner",
+                    "fr.word.avant",
+                    "fr.rule.imperative-ne-pas"
+                  ]
+                },
+                {
+                  "prompt": "Lui, il connaît cette chanson par cœur, mais il ne sait pas chanter.",
+                  "target": true,
+                  "answers": [
+                    "He knows this song by heart, but he cannot sing.",
+                    "He knows this song by heart, but he can’t sing.",
+                    "He knows this song by heart, but he does not know how to sing.",
+                    "He knows this song by heart, but he doesn’t know how to sing.",
+                    "He knows that song by heart, but he cannot sing.",
+                    "He knows that song by heart, but he can’t sing.",
+                    "He knows that song by heart, but he does not know how to sing.",
+                    "He knows that song by heart, but he doesn’t know how to sing.",
+                    "Him, he knows this song by heart, but he cannot sing.",
+                    "Him, he knows this song by heart, but he can’t sing.",
+                    "Him, he knows this song by heart, but he does not know how to sing.",
+                    "Him, he knows this song by heart, but he doesn’t know how to sing.",
+                    "Him, he knows that song by heart, but he cannot sing.",
+                    "Him, he knows that song by heart, but he can’t sing.",
+                    "Him, he knows that song by heart, but he does not know how to sing.",
+                    "Him, he knows that song by heart, but he doesn’t know how to sing.",
+                    "As for him, he knows this song by heart, but he cannot sing.",
+                    "As for him, he knows this song by heart, but he can’t sing.",
+                    "As for him, he knows this song by heart, but he does not know how to sing.",
+                    "As for him, he knows this song by heart, but he doesn’t know how to sing.",
+                    "As for him, he knows that song by heart, but he cannot sing.",
+                    "As for him, he knows that song by heart, but he can’t sing.",
+                    "As for him, he knows that song by heart, but he does not know how to sing.",
+                    "As for him, he knows that song by heart, but he doesn’t know how to sing."
+                  ],
+                  "items": [
+                    "fr.word.lui",
+                    "fr.rule.stressed-pronouns",
+                    "fr.verb.connaitre",
+                    "fr.chunk.par-coeur",
+                    "fr.rule.savoir-infinitive"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like. Write the numbers as words.",
+              "text": [],
+              "dictation": [
+                "D’habitude, je me lève tôt, et je m’habille vite.",
+                "En été, le train part à six heures moins le quart.",
+                "Mes grands-parents viennent d’arriver, et nous allons manger ensemble.",
+                "Traversez le pont, et prenez la première rue à gauche.",
+                "Mon oncle sait conduire, mais il ne voit pas très bien.",
+                "Est-ce que vous savez où est la station de métro ?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French to a friend about your day, about next weekend, and about the way to your school. First tell your day, from the morning to the night. Say what time you get up, what time your classes begin, and what time you go to bed, and write the times as words. Then say two things that you are going to do next weekend, and one thing that you are not going to do. You can begin with *Le week-end prochain, je vais*. Last, tell your friend the way from your home to your school, with orders such as *Prends* and *Tourne*, and with *jusqu’à*. Say *tu* to your friend. You may invent the day and the way.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.reflexive-present",
+                    "fr.rule.a-with-time",
+                    "fr.rule.telling-time",
+                    "fr.rule.near-future",
+                    "fr.rule.near-future-negative",
+                    "fr.rule.near-future-reflexive",
+                    "fr.rule.imperative-forms",
+                    "fr.rule.jusqu-a-with-article",
+                    "fr.rule.ordinals"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

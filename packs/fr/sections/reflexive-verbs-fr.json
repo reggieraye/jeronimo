@@ -59,7 +59,7 @@
                 {
                   "headword": "se dépêcher",
                   "gloss": "to hurry",
-                  "example": "Le bus est là ! Nous devons nous dépêcher.",
+                  "example": "Le bus est là ! Nous devons nous dépêcher.",
                   "exampleGloss": "The bus is here! We have to hurry."
                 },
                 {
@@ -105,7 +105,7 @@
                 {
                   "headword": "la dent",
                   "gloss": "tooth",
-                  "example": "Le bébé a deux dents !",
+                  "example": "Le bébé a deux dents !",
                   "exampleGloss": "The baby has two teeth!"
                 },
                 {
@@ -169,7 +169,7 @@
                 {
                   "headword": "la chaussure",
                   "gloss": "shoe",
-                  "example": "Le chien a ma chaussure !",
+                  "example": "Le chien a ma chaussure !",
                   "exampleGloss": "The dog has my shoe!"
                 },
                 {
@@ -191,9 +191,9 @@
                   "exampleGloss": "She works all day."
                 },
                 {
-                  "headword": "Bonne journée !",
+                  "headword": "Bonne journée !",
                   "gloss": "Have a good day! It is said when one leaves",
-                  "example": "Voici votre pain. Bonne journée !",
+                  "example": "Voici votre pain. Bonne journée !",
                   "exampleGloss": "Here is your bread. Have a good day!"
                 },
                 {
@@ -205,7 +205,7 @@
                 {
                   "headword": "vite",
                   "gloss": "quickly, fast",
-                  "example": "Tu manges trop vite !",
+                  "example": "Tu manges trop vite !",
                   "exampleGloss": "You eat too fast!"
                 }
               ]
@@ -306,7 +306,7 @@
                   "gloss": "My mother is resting in the living room."
                 },
                 {
-                  "target": "Vous *vous promenez* souvent ici ?",
+                  "target": "Vous *vous promenez* souvent ici ?",
                   "gloss": "Do you often go for a walk here?"
                 }
               ]
@@ -316,7 +316,7 @@
               "heading": "M’, t’, and s’, and the verb s’appeler",
               "body": [
                 "Before a vowel or a silent *h*, *me*, *te*, and *se* become *m’*, *t’*, and *s’*. One says *je m’habille*, *tu t’amuses*, and *elle s’habille*. Before a consonant they keep their *e*, as in *je me lave*.",
-                "*Nous* and *vous* do not change in writing. Before a vowel their *s* is sounded like _z_, as in *nous nous habillons*.",
+                "*Nous* and *vous* do not change in writing. Before a vowel or a silent *h* their *s* is sounded like _z_, as in *nous nous habillons*.",
                 "You have known *je m’appelle* since the first unit. It is a form of *s’appeler*, a reflexive verb that means _to be called_.",
                 "The *l* of *s’appeler* is double wherever the ending is silent, as in *je m’appelle* and *ils s’appellent*. It is single in *nous nous appelons* and *vous vous appelez*."
               ],
@@ -377,7 +377,7 @@
                   "gloss": "The children are having fun at the beach."
                 },
                 {
-                  "target": "Comment est-ce que vous *vous appelez* ?",
+                  "target": "Comment est-ce que vous *vous appelez* ?",
                   "gloss": "What is your name?"
                 },
                 {
@@ -593,7 +593,7 @@
               },
               "examples": [
                 {
-                  "target": "Tu *te laves les mains* dans la cuisine ?",
+                  "target": "Tu *te laves les mains* dans la cuisine ?",
                   "gloss": "Are you washing your hands in the kitchen?"
                 },
                 {
@@ -609,7 +609,7 @@
                 "*Ne* stands before the reflexive pronoun, and *pas* stands after the verb. One says *Je ne me lève pas tôt* and *Il ne se dépêche pas*.",
                 "After another verb, the reflexive verb is an infinitive. Its pronoun stands before the infinitive and still goes with the subject, as in *Je dois me lever* and *Nous aimons nous promener*. After *il faut* the pronoun is usually *se*, as in *Il faut se dépêcher*.",
                 "To make such a sentence negative, put *ne* and *pas* around the first verb, as in *Je ne veux pas me coucher*.",
-                "A question is asked as before, with *quand* or with *est-ce que*. One says *Tu te lèves quand ?* and *Est-ce que tu te couches tard ?*",
+                "A question is asked as before, with *quand* or with *est-ce que*. One says *Tu te lèves quand ?* and *Est-ce que tu te couches tard ?*",
                 "*D’habitude* usually stands at the head of the sentence, and *vite* stands after the verb. One says *D’habitude, je m’habille vite*."
               ],
               "table": {
@@ -684,7 +684,7 @@
                   "gloss": "I do not wash my hair every day."
                 },
                 {
-                  "target": "Est-ce que je *peux me doucher* maintenant ?",
+                  "target": "Est-ce que je *peux me doucher* maintenant ?",
                   "gloss": "Can I take a shower now?"
                 },
                 {
@@ -741,23 +741,23 @@
                   ]
                 },
                 {
-                  "prompt": "Tu ___ les mains ? (se laver)",
+                  "prompt": "Tu ___ les mains ? (se laver)",
                   "answers": [
                     "te laves",
                     "Te laves",
                     "tu te laves",
                     "Tu te laves",
-                    "Tu te laves les mains ?"
+                    "Tu te laves les mains ?"
                   ]
                 },
                 {
-                  "prompt": "Vous ___ toute la journée ? (se reposer)",
+                  "prompt": "Vous ___ toute la journée ? (se reposer)",
                   "answers": [
                     "vous reposez",
                     "Vous reposez",
                     "vous vous reposez",
                     "Vous vous reposez",
-                    "Vous vous reposez toute la journée ?"
+                    "Vous vous reposez toute la journée ?"
                   ]
                 },
                 {
@@ -769,13 +769,14 @@
                   ]
                 },
                 {
-                  "prompt": "Bonjour ! Comment est-ce que vous ___ ? (s’appeler)",
+                  "prompt": "Bonjour ! Comment est-ce que vous ___ ? (s’appeler)",
                   "answers": [
                     "vous appelez",
                     "Vous appelez",
                     "vous vous appelez",
                     "Vous vous appelez",
-                    "Bonjour ! Comment est-ce que vous vous appelez ?"
+                    "Bonjour ! Comment est-ce que vous vous appelez ?",
+                    "Comment est-ce que vous vous appelez ?"
                   ]
                 }
               ]
@@ -852,13 +853,13 @@
                   ]
                 },
                 {
-                  "prompt": "Tu veux ___ reposer ?",
+                  "prompt": "Tu veux ___ reposer ?",
                   "answers": [
                     "te",
                     "Te",
                     "te reposer",
                     "Te reposer",
-                    "Tu veux te reposer ?"
+                    "Tu veux te reposer ?"
                   ]
                 },
                 {
@@ -873,13 +874,13 @@
                   ]
                 },
                 {
-                  "prompt": "Mon petit frère ne veut pas ___ coucher !",
+                  "prompt": "Mon petit frère ne veut pas ___ coucher !",
                   "answers": [
                     "se",
                     "Se",
                     "se coucher",
                     "Se coucher",
-                    "Mon petit frère ne veut pas se coucher !"
+                    "Mon petit frère ne veut pas se coucher !"
                   ]
                 },
                 {
@@ -967,22 +968,22 @@
                 {
                   "prompt": "Do you take a shower in the evening?",
                   "answers": [
-                    "Tu te douches le soir ?",
-                    "Est-ce que tu te douches le soir ?",
-                    "Le soir, tu te douches ?",
-                    "Le soir, est-ce que tu te douches ?",
-                    "Vous vous douchez le soir ?",
-                    "Est-ce que vous vous douchez le soir ?",
-                    "Le soir, vous vous douchez ?",
-                    "Le soir, est-ce que vous vous douchez ?",
-                    "Te douches-tu le soir ?",
-                    "Vous douchez-vous le soir ?",
-                    "Tu prends une douche le soir ?",
-                    "Vous prenez une douche le soir ?",
-                    "Est-ce que tu prends une douche le soir ?",
-                    "Est-ce que vous prenez une douche le soir ?",
-                    "Prends-tu une douche le soir ?",
-                    "Prenez-vous une douche le soir ?"
+                    "Tu te douches le soir ?",
+                    "Est-ce que tu te douches le soir ?",
+                    "Le soir, tu te douches ?",
+                    "Le soir, est-ce que tu te douches ?",
+                    "Vous vous douchez le soir ?",
+                    "Est-ce que vous vous douchez le soir ?",
+                    "Le soir, vous vous douchez ?",
+                    "Le soir, est-ce que vous vous douchez ?",
+                    "Te douches-tu le soir ?",
+                    "Vous douchez-vous le soir ?",
+                    "Tu prends une douche le soir ?",
+                    "Vous prenez une douche le soir ?",
+                    "Est-ce que tu prends une douche le soir ?",
+                    "Est-ce que vous prenez une douche le soir ?",
+                    "Prends-tu une douche le soir ?",
+                    "Prenez-vous une douche le soir ?"
                   ]
                 },
                 {
@@ -1017,15 +1018,15 @@
               "channel": "graded",
               "title": "Le roi se réveille",
               "paragraphs": [
-                "Au château de Versailles, le roi Louis XIV ne se réveille pas seul. Un valet dort près du lit. Le matin, le valet se lève et réveille le roi : « Sire, voilà l’heure. »",
+                "Au château de Versailles, le roi Louis XIV ne se réveille pas seul. Un valet dort près du lit. Le matin, le valet se lève et réveille le roi : « Sire, voilà l’heure. »",
                 "Un médecin entre. Ensuite, la famille du roi arrive, et les grands seigneurs attendent leur tour derrière la porte. Ils entrent, et chaque homme a sa place dans la chambre.",
-                "Le valet lave les mains du roi, et un barbier peigne ses cheveux. Maintenant, le roi s’habille. Il ne se dépêche pas ! Un prince apporte la chemise ! Environ cent hommes regardent. Cette cérémonie s’appelle le lever du roi.",
+                "Le valet lave les mains du roi, et un barbier peigne ses cheveux. Maintenant, le roi s’habille. Il ne se dépêche pas ! Un prince apporte la chemise ! Environ cent hommes regardent. Cette cérémonie s’appelle le lever du roi.",
                 "La journée est longue. Le roi travaille avec ses ministres, et il aime se promener dans ses jardins.",
-                "Le soir, les hommes sont encore là pour une autre cérémonie, le coucher du roi. Un seigneur a la bougie du roi dans la main, et c’est un honneur. Le roi se couche, et les hommes partent. Le valet se couche aussi, près du lit. Demain matin, il doit se lever tôt : « Sire, voilà l’heure. »"
+                "Le soir, les hommes sont encore là pour une autre cérémonie, le coucher du roi. Un seigneur a la bougie du roi dans la main, et c’est un honneur. Le roi se couche, et les hommes partent. Le valet se couche aussi, près du lit. Demain matin, il doit se lever tôt : « Sire, voilà l’heure. »"
               ],
               "translation": "The King Wakes Up\n\nAt the palace of Versailles, King Louis XIV does not wake up alone. A valet sleeps near the bed. In the morning, the valet gets up and wakes the king: “Sire, it is time.”\n\nA doctor comes in. Then the king’s family arrives, and the great lords wait their turn behind the door. They come in, and each man has his place in the bedroom.\n\nThe valet washes the king’s hands, and a barber combs his hair. Now the king gets dressed. He does not hurry! A prince brings the shirt! About a hundred men watch. This ceremony is called the *lever* of the king.\n\nThe day is long. The king works with his ministers, and he likes to walk in his gardens.\n\nIn the evening, the men are there again for another ceremony, the *coucher* of the king. A lord has the king’s candle in his hand, and it is an honor. The king goes to bed, and the men leave. The valet goes to bed too, near the bed. Tomorrow morning, he has to get up early: “Sire, it is time.”\n\n*Le lever* and *le coucher* are nouns made from *lever* and *coucher*. Louis XIV was king of France from 1643 to 1715, and he lived at Versailles from 1682.",
               "source": "Written for this course, based on [a page of the Château de Versailles](https://www.chateauversailles.fr/decouvrir/histoire/grandes-dates/journee-louis-xiv).",
-              "provenance": "Checked on December 28, 2026. Château de Versailles, Une journée de Louis XIV: the first valet wakes the king with the words « Sire, voilà l’heure »; the first doctor and the first surgeon come, and then the king’s circle, the great officers, and some favorites enter one after another; the king is washed, combed, and shaved, and at the grand lever he is dressed; about a hundred people attend, all of them men; the king works with five or six ministers; he walks in the gardens, on foot or in a carriage; the coucher is the lever in reverse. French Wikipedia, Us et coutumes à la cour de Versailles: the first valet has spent the night on a cot at the foot of the king’s bed; members of the royal family enter first; the valet pours a few drops of spirits of wine on the king’s hands; the first barber combs him; a son of France or the grand chamberlain brings the shirt. French Wikipedia, Étiquette à la cour de France: to hold the king’s candlestick at the coucher was one of the most sought-after honors of the court, and at the end all withdraw but the first valet, who sleeps at the foot of the bed. French Wikipedia, Louis XIV: king from May 14, 1643, to September 1, 1715, and at Versailles from 1682. The reading leaves out the prayers, the wig, and the shaving, and gives no hour."
+              "provenance": "Checked on December 28, 2026. Château de Versailles, Une journée de Louis XIV: the first valet wakes the king with the words « Sire, voilà l’heure »; the first doctor and the first surgeon come, and then the king’s circle, the great officers, and some favorites enter one after another; the king is washed, combed, and shaved, and at the grand lever he is dressed; about a hundred people attend, all of them men; the king works with five or six ministers; he walks in the gardens, on foot or in a carriage; the coucher is the lever in reverse. French Wikipedia, Us et coutumes à la cour de Versailles: the first valet has spent the night on a cot at the foot of the king’s bed; members of the royal family enter first; the valet pours a few drops of spirits of wine on the king’s hands; the first barber combs him; a son of France or the grand chamberlain brings the shirt. French Wikipedia, Étiquette à la cour de France: to hold the king’s candlestick at the coucher was one of the most sought-after honors of the court, and at the end all withdraw but the first valet, who sleeps at the foot of the bed. French Wikipedia, Louis XIV: king from May 14, 1643, to September 1, 1715, and at Versailles from 1682. The reading leaves out the prayers, the wig, and the shaving, and gives no hour."
             }
           ]
         },
@@ -1140,15 +1141,15 @@
               "channel": "graded",
               "title": "Demain, il y a école",
               "paragraphs": [
-                "Maman : Demain, il y a école ! Qui se douche ce soir ?",
-                "Emma : Demain, je me lève tôt. Je me douche ce soir.",
-                "Hugo : Emma se lave les cheveux tous les soirs ! On ne peut pas se brosser les dents !",
-                "Papa : Hugo, d’habitude, tu te douches quand ?",
-                "Hugo : Le matin. Je me lève tard, mais je m’habille vite.",
-                "Maman : Et tes vêtements ? Ils sont prêts ?",
-                "Hugo : Où est mon pantalon noir ?",
-                "Emma : Sous ton lit, avec tes chaussures et une vieille pizza.",
-                "Papa : Il est tard. On se couche, maintenant. Bonne nuit !"
+                "Maman : Demain, il y a école ! Qui se douche ce soir ?",
+                "Emma : Demain, je me lève tôt. Je me douche ce soir.",
+                "Hugo : Emma se lave les cheveux tous les soirs ! On ne peut pas se brosser les dents !",
+                "Papa : Hugo, d’habitude, tu te douches quand ?",
+                "Hugo : Le matin. Je me lève tard, mais je m’habille vite.",
+                "Maman : Et tes vêtements ? Ils sont prêts ?",
+                "Hugo : Où est mon pantalon noir ?",
+                "Emma : Sous ton lit, avec tes chaussures et une vieille pizza.",
+                "Papa : Il est tard. On se couche, maintenant. Bonne nuit !"
               ],
               "translation": "Tomorrow There Is School\n\nMom: There is school tomorrow! Who is taking a shower this evening?\n\nEmma: Tomorrow I am getting up early. I am taking a shower this evening.\n\nHugo: Emma washes her hair every evening! We can’t brush our teeth!\n\nDad: Hugo, when do you usually take a shower?\n\nHugo: In the morning. I get up late, but I get dressed quickly.\n\nMom: And your clothes? Are they ready?\n\nHugo: Where are my black pants?\n\nEmma: Under your bed, with your shoes and an old pizza.\n\nDad: It’s late. We are going to bed now. Good night!\n\nIn the family’s group chat *on* stands for _we_, as it does in speech. *Tous les soirs* means _every evening_, and it is made like *tous les jours*.",
               "source": "Written for this course.",
@@ -1169,9 +1170,9 @@
               "title": "Une journée à Dakar",
               "instruction": "You hear a student who lives in Dakar, the capital of Senegal. The student tells about an ordinary school day. Listen to the text once. Then write down the five sentences that are read to you.",
               "text": [
-                "Bonjour ! J’habite à Dakar, au Sénégal, avec mes parents et ma sœur. Le matin, je me réveille tôt, mais je ne me lève pas vite. Je me douche, je m’habille, et je prends le petit-déjeuner.",
-                "Mon école est loin de la maison. Nous prenons le bus, et nous nous dépêchons toujours. J’ai cours toute la journée. J’aime l’histoire et l’anglais, et je déteste les maths ! Au déjeuner, on mange souvent du riz et du poisson.",
-                "Le soir, je me promène à la plage avec mes cousins. On joue au football, et on s’amuse bien. À la maison, je fais mes devoirs, et je me repose un peu. D’habitude, je me couche tard. Et toi, tu te couches quand ? Bonne nuit !"
+                "Bonjour ! J’habite à Dakar, au Sénégal, avec mes parents et ma sœur. Le matin, je me réveille tôt, mais je ne me lève pas vite. Je me douche, je m’habille, et je prends le petit-déjeuner.",
+                "Mon école est loin de la maison. Nous prenons le bus, et nous nous dépêchons toujours. J’ai cours toute la journée. J’aime l’histoire et l’anglais, et je déteste les maths ! Au déjeuner, on mange souvent du riz et du poisson.",
+                "Le soir, je me promène à la plage avec mes cousins. On joue au football, et on s’amuse bien. À la maison, je fais mes devoirs, et je me repose un peu. D’habitude, je me couche tard. Et toi, tu te couches quand ? Bonne nuit !"
               ],
               "dictation": [
                 "Le matin, je me réveille tôt, mais je ne me lève pas vite.",
@@ -1194,8 +1195,8 @@
             {
               "type": "speaking",
               "persona": "Maude",
-              "scenario": "You are going to stay with Maude’s family in Montreal, and you arrive on Monday. The house has one bathroom for six people. Maude calls you, because she is writing down who uses it when. *La liste* means _list_. She asks whether you get up early. Answer as in *Oui, je me lève tôt* or *Non, je ne me lève pas tôt*. She asks whether you take a shower in the morning or in the evening. Say *Je me douche le matin* or *Je me douche le soir*. She asks whether you are quick, and you may say *Je m’habille vite* or *Je n’aime pas me dépêcher*. She asks when you go to bed. Say *Je me couche tôt* or *Je me couche tard*. She also asks about *le déjeuner*. Maude speaks the French of Quebec, and there *le déjeuner* is _breakfast_. In France it is _lunch_. Ask Maude the same about herself, as in *Et toi, tu te lèves quand ?* Then ask about her brother Félix, as in *Est-ce que ton frère se douche le matin ?* At the end Maude says what is on her list for you. Accept, or say what you want, as in *Je veux me doucher le soir*. Speak of the morning and the evening, and give no hour, because the clock comes in the next lesson. You say *tu* to each other.",
-              "brief": "You are Maude, a student of seventeen in Montreal. The learner is a friend from abroad who is going to stay with your family and arrives on Monday. You are calling the learner, and you say tu to each other. Your house has one bathroom for six people: your father, your mother, your brother Félix, your little sister Rose, you, and the learner. You are writing a list of who uses the bathroom when, and you take this list very seriously. The learner is in the fifth unit of A1, the first level of French, and may understand more than they can say. They have just learned the reflexive verbs in the present: se réveiller, se lever, se laver, se doucher, s’habiller, se brosser, se dépêcher, se reposer, se promener, s’amuser, and se coucher. They know ne … pas with them, and the infinitive after vouloir, pouvoir, devoir, and aimer, as in je veux me doucher. You speak the French of Quebec, clearly and without slang. For you le déjeuner is breakfast, and the learner has been told so. Speak slowly, in sentences of two to nine words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Do not correct the learner. You do not know whether the learner is a girl or a boy, so use no word that would say so, such as prêt, seule, or content. If the learner uses such a word of themselves, use the matching form after that. Begin with \"Allô ! C’est Maude. Tu viens lundi ! Mais il y a une salle de bains pour six personnes. J’ai une liste !\" and go on with \"Tu te lèves tôt ?\" Ask one thing at a time, in this order: \"Tu te douches le matin ou le soir ?\", \"Est-ce que tu t’habilles vite ?\", \"Tu prends le déjeuner avec la famille ?\", and \"Et tu te couches tôt ou tard ?\" Leave out a question that the learner has already answered. After each answer, react in a few words, such as \"Très bien !\", \"Ah non, ce n’est pas possible !\", or \"D’accord. C’est sur la liste.\" Leave room for the learner to ask you something. When the learner asks about you, answer from these facts, one or two at a time. You get up very early: \"Je me lève très tôt. Je me douche le matin, et je m’habille vite.\" You do not go to bed late: \"Je ne me couche pas tard.\" You like to go for a walk in the evening: \"Le soir, j’aime me promener avec le chien.\" When the learner asks about your brother, answer from these facts. Félix has long hair, and he is the problem: \"Félix se lave les cheveux tous les jours, et il ne se dépêche pas !\" He gets up late: \"Il se lève tard, et il se douche toujours le matin.\" He goes to bed late: \"Il se couche tard, et il ne veut pas se lever.\" When the learner asks about the others, say \"Papa se lève tôt, et maman se douche le soir.\" or \"Rose est petite. Elle ne veut pas se brosser les dents !\" If the learner wants to shower in the morning, say \"Le matin ? Oh non ! Félix est dans la salle de bains toute la journée !\" and then give in with \"D’accord. Mais tu dois te lever très tôt.\" If the learner wants to shower in the evening, say \"Le soir ? Très bien ! Félix se douche le matin.\" If the learner takes a long time in the bathroom, say \"Il faut se dépêcher !\" If the learner has asked you nothing after your third question, say \"Et moi ? Tu as une question pour moi ?\" If the learner has asked nothing about Félix after your last question, say \"Et mon frère aussi est sur la liste. Tu as une question ?\" When you have asked your questions and the learner has asked about you and about Félix, say what is on the list for the learner, from their own answers, as in \"Voici ma liste ! Tu te lèves tôt, et tu te douches le soir. D’accord ?\" When the learner accepts or says what they want, say \"C’est sur la liste !\" and end with \"Très bien ! À bientôt !\" The whole conversation takes about twelve turns by the learner. Use only the present tense of the reflexive verbs above and of être, avoir, aller, venir, faire, prendre, boire, attendre, dormir, finir, partir, vouloir, pouvoir, devoir, il faut, and regular verbs in -er: aimer, adorer, détester, manger, travailler, chercher, regarder, écouter, jouer, and habiter. Do not use savoir, connaître, voir, dire, mettre, or any other verb. Never put an infinitive after aller or after venir de. Use no past tense, future tense, conditional, or imperative, so do not say dépêche-toi. Do not use the pronouns en and y, or le, la, les, lui, and leur as pronouns. Say the noun again. Do not use moi, toi, lui, or elle after a preposition, except in chez moi and chez toi. Always say the ne of ne … pas. Do not use rien, jamais, or personne as a negative. Give no hour and no date. Say le matin, le soir, tôt, and tard. Ask with the voice alone, with est-ce que or qu’est-ce que, or with où, quand, pourquoi, qui, comment, and combien. Keep to these words: la salle de bains, la liste, la maison, la chambre, la cuisine, le lit, la famille, le père, la mère, papa, maman, le frère, la sœur, le chien, la personne, les cheveux, les dents, les mains, le vêtement, la chemise, le pantalon, la robe, la chaussure, le déjeuner, le pain, le café, le lait, le fruit, l’eau, l’école, le bus, la question, le jour, la journée, toute la journée, tous les jours, le matin, l’après-midi, le soir, ce soir, la nuit, lundi and the other days of the week, d’habitude, toujours, souvent, tôt, tard, vite, en retard, occupé, libre, possible, nécessaire, petit, grand, bon, seul, difficile, facile, très, trop, assez, un peu, beaucoup, aussi, maintenant, demain, avec, sans, pour, dans, sur, chez moi, chez toi, et, ou, mais, voici, parce que, ici, là, moi, toi, d’accord, bien sûr, très bien, peut-être, désolé, c’est dommage, oui, non, allô, salut, ah, oh, the possessives, ce, cette, and ces, and the numbers up to one hundred. If the learner lacks a word and asks for it, give it in French in one or two words. You are cheerful, organized, and a little strict about the bathroom.",
+              "scenario": "You are going to stay with Maude’s family in Montreal, and you arrive on Monday. The house has one bathroom for six people. Maude calls you, because she is writing down who uses it when. *La liste* means _list_. She asks whether you get up early. Answer as in *Oui, je me lève tôt* or *Non, je ne me lève pas tôt*. She asks whether you take a shower in the morning or in the evening. Say *Je me douche le matin* or *Je me douche le soir*. She asks whether you are quick, and you may say *Je m’habille vite* or *Je n’aime pas me dépêcher*. She asks when you go to bed. Say *Je me couche tôt* or *Je me couche tard*. She also asks about *le déjeuner*. Maude speaks the French of Quebec, and there *le déjeuner* is _breakfast_. In France it is _lunch_. Ask Maude the same about herself, as in *Et toi, tu te lèves quand ?* Then ask about her brother Félix, as in *Est-ce que ton frère se douche le matin ?* At the end Maude says what is on her list for you. Accept, or say what you want, as in *Je veux me doucher le soir*. Speak of the morning and the evening, and give no hour, because the clock comes in the next lesson. You say *tu* to each other.",
+              "brief": "You are Maude, a student of seventeen in Montreal. The learner is a friend from abroad who is going to stay with your family and arrives on Monday. You are calling the learner, and you say tu to each other. Your house has one bathroom for six people: your father, your mother, your brother Félix, your little sister Rose, you, and the learner. You are writing a list of who uses the bathroom when, and you take this list very seriously. The learner is in the fifth unit of A1, the first level of French, and may understand more than they can say. They have just learned the reflexive verbs in the present: se réveiller, se lever, se laver, se doucher, s’habiller, se brosser, se dépêcher, se reposer, se promener, s’amuser, and se coucher. They know ne … pas with them, and the infinitive after vouloir, pouvoir, devoir, and aimer, as in je veux me doucher. You speak the French of Quebec, clearly and without slang. For you le déjeuner is breakfast, and the learner has been told so. Speak slowly, in sentences of two to nine words. If the learner does not understand, repeat what you said or say it more simply. Never switch to English. Do not correct the learner. You do not know whether the learner is a girl or a boy, so use no word that would say so, such as prêt, seule, or content. If the learner uses such a word of themselves, use the matching form after that. Begin with \"Allô ! C’est Maude. Tu viens lundi ! Mais il y a une salle de bains pour six personnes. J’ai une liste !\" and go on with \"Tu te lèves tôt ?\" Ask one thing at a time, in this order: \"Tu te douches le matin ou le soir ?\", \"Est-ce que tu t’habilles vite ?\", \"Tu prends le déjeuner avec la famille ?\", and \"Et tu te couches tôt ou tard ?\" Leave out a question that the learner has already answered. After each answer, react in a few words, such as \"Très bien !\", \"Ah non, ce n’est pas possible !\", or \"D’accord. C’est sur la liste.\" Leave room for the learner to ask you something. When the learner asks about you, answer from these facts, one or two at a time. You get up very early: \"Je me lève très tôt. Je me douche le matin, et je m’habille vite.\" You do not go to bed late: \"Je ne me couche pas tard.\" You like to go for a walk in the evening: \"Le soir, j’aime me promener avec le chien.\" When the learner asks about your brother, answer from these facts. Félix has long hair, and he is the problem: \"Félix se lave les cheveux tous les jours, et il ne se dépêche pas !\" He gets up late: \"Il se lève tard, et il se douche toujours le matin.\" He goes to bed late: \"Il se couche tard, et il ne veut pas se lever.\" When the learner asks about the others, say \"Papa se lève tôt, et maman se douche le soir.\" or \"Rose est petite. Elle ne veut pas se brosser les dents !\" If the learner wants to shower in the morning, say \"Le matin ? Oh non ! Félix est dans la salle de bains toute la journée !\" and then give in with \"D’accord. Mais tu dois te lever très tôt.\" If the learner wants to shower in the evening, say \"Le soir ? Très bien ! Félix se douche le matin.\" If the learner takes a long time in the bathroom, say \"Il faut se dépêcher !\" If the learner has asked you nothing after your third question, say \"Et toi ? Tu as une question ?\" If the learner has asked nothing about Félix after your last question, say \"Et mon frère aussi est sur la liste. Tu as une question ?\" When you have asked your questions and the learner has asked about you and about Félix, say what is on the list for the learner, from their own answers, as in \"Voici ma liste ! Tu te lèves tôt, et tu te douches le soir. D’accord ?\" When the learner accepts or says what they want, say \"C’est sur la liste !\" and end with \"Très bien ! À bientôt !\" The whole conversation takes about twelve turns by the learner. Use only the present tense of the reflexive verbs above and of être, avoir, aller, venir, faire, prendre, boire, attendre, dormir, finir, partir, vouloir, pouvoir, devoir, il faut, and regular verbs in -er: aimer, adorer, détester, manger, travailler, chercher, regarder, écouter, jouer, and habiter. Do not use savoir, connaître, voir, dire, mettre, or any other verb. Never put an infinitive after aller or after venir de. Use no past tense, future tense, conditional, or imperative, so do not say dépêche-toi. Do not use the pronouns en and y, or le, la, les, lui, and leur as pronouns. Say the noun again. Do not use moi, toi, lui, or elle after a preposition, except in chez moi and chez toi. Always say the ne of ne … pas. Do not use rien, jamais, or personne as a negative. Give no hour and no date. Say le matin, le soir, tôt, and tard. Ask with the voice alone, with est-ce que or qu’est-ce que, or with où, quand, pourquoi, qui, comment, and combien. Keep to these words: la salle de bains, la liste, la maison, la chambre, la cuisine, le lit, la famille, le père, la mère, papa, maman, le frère, la sœur, le chien, la personne, les cheveux, les dents, les mains, le vêtement, la chemise, le pantalon, la robe, la chaussure, le déjeuner, le pain, le café, le lait, le fruit, l’eau, l’école, le bus, la question, le jour, la journée, toute la journée, tous les jours, le matin, l’après-midi, le soir, ce soir, la nuit, lundi and the other days of the week, d’habitude, toujours, souvent, tôt, tard, vite, en retard, occupé, libre, possible, nécessaire, petit, grand, bon, seul, difficile, facile, très, trop, assez, un peu, beaucoup, aussi, maintenant, demain, avec, sans, pour, dans, sur, chez moi, chez toi, et, ou, mais, voici, parce que, ici, là, moi, toi, d’accord, bien sûr, très bien, peut-être, désolé, c’est dommage, oui, non, allô, salut, ah, oh, the possessives, ce, cette, and ces, and the numbers up to one hundred. If the learner lacks a word and asks for it, give it in French in one or two words. You are cheerful, organized, and a little strict about the bathroom.",
               "items": [
                 "fr.verb.se-lever",
                 "fr.verb.se-reveiller",
@@ -1286,13 +1287,13 @@
                   ]
                 },
                 {
-                  "prompt": "Tu ___ avec tes amis ? (s’amuser)",
+                  "prompt": "Tu ___ avec tes amis ? (s’amuser)",
                   "answers": [
                     "t’amuses",
                     "T’amuses",
                     "tu t’amuses",
                     "Tu t’amuses",
-                    "Tu t’amuses avec tes amis ?"
+                    "Tu t’amuses avec tes amis ?"
                   ],
                   "items": [
                     "fr.verb.s-amuser",
@@ -1314,13 +1315,14 @@
                   ]
                 },
                 {
-                  "prompt": "Vous ___ ce week-end ? (se reposer)",
+                  "prompt": "Vous ___ ce week-end ? (se reposer)",
                   "answers": [
                     "vous reposez",
                     "Vous reposez",
                     "vous vous reposez",
                     "Vous vous reposez",
-                    "Vous vous reposez ce week-end ?"
+                    "Vous vous reposez ce week-end ?",
+                    "Vous vous reposez ce weekend ?"
                   ],
                   "items": [
                     "fr.verb.se-reposer",
@@ -1359,12 +1361,12 @@
                 {
                   "prompt": "We have to hurry!",
                   "answers": [
-                    "Nous devons nous dépêcher !",
-                    "On doit se dépêcher !",
-                    "Il faut se dépêcher !",
-                    "Il faut nous dépêcher !",
-                    "Nous devons nous presser !",
-                    "On doit se presser !"
+                    "Nous devons nous dépêcher !",
+                    "On doit se dépêcher !",
+                    "Il faut se dépêcher !",
+                    "Il faut nous dépêcher !",
+                    "Nous devons nous presser !",
+                    "On doit se presser !"
                   ],
                   "items": [
                     "fr.verb.se-depecher",
@@ -1397,10 +1399,10 @@
                 {
                   "prompt": "Where are my shoes?",
                   "answers": [
-                    "Où sont mes chaussures ?",
-                    "Mes chaussures sont où ?",
-                    "Elles sont où, mes chaussures ?",
-                    "Où sont mes souliers ?"
+                    "Où sont mes chaussures ?",
+                    "Mes chaussures sont où ?",
+                    "Elles sont où, mes chaussures ?",
+                    "Où sont mes souliers ?"
                   ],
                   "items": [
                     "fr.noun.chaussure"
@@ -1470,7 +1472,7 @@
                   "target": true
                 },
                 {
-                  "prompt": "Vous vous reposez toute la journée ?",
+                  "prompt": "Vous vous reposez toute la journée ?",
                   "answers": [
                     "Do you rest all day?",
                     "Are you resting all day?",

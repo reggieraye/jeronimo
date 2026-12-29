@@ -311,6 +311,12 @@ describe('checking answers', () => {
     expect(matches('Strzelił i trafił... blisko', ['Strzelił i trafił… blisko.'], true)).toBe(true);
     // The joined letter of French, typed as two.
     expect(matches('Ma soeur a deux oeufs', ['Ma sœur a deux œufs.'], true)).toBe(true);
+    // The spelling of 1990 drops the circumflex on i and u, except where it tells two words apart.
+    expect(matches('Elle connait la chanson', ['Elle connaît la chanson.'], true)).toBe(true);
+    expect(matches('Le diner coute cher en aout', ['Le dîner coûte cher en août.'], true)).toBe(true);
+    expect(matches('Je suis sur', ['Je suis sûr.'], true)).toBe(false);
+    expect(matches('Il a du partir', ['Il a dû partir.'], true)).toBe(false);
+    expect(matches('Elle connait', ['Elle connaît'], true) && matches('la foret', ['la forêt'], true)).toBe(false);
     // Arabic marks, and vowel marks that a learner adds.
     expect(matches('أين المحطة', ['أين المحطة؟'], true)).toBe(true);
     expect(matches('كَتَبَ الولدُ رسالةً', ['كتب الولد رسالة'], true)).toBe(true);

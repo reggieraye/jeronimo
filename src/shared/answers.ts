@@ -2,6 +2,9 @@
 // fixed-answer checking that works offline; open answers go to a language
 // model from phase 3.
 
+/** French words whose circumflex on i or u is kept by the spelling of 1990, because it tells them from another word. */
+const KEEPS_CIRCUMFLEX = /^(dû|mûre?s?|sûre?s?|jeûnes?)$/i;
+
 function tidy(text: string): string {
   return text
     .normalize('NFC')
@@ -10,6 +13,9 @@ function tidy(text: string): string {
     .replace(/œ/g, 'oe')
     .replace(/Œ/g, 'Oe')
     .replace(/æ/g, 'ae')
+    // French spelling since 1990 writes i and u without the circumflex, as in connait, diner, and aout, and both spellings are right.
+    // The few words that the circumflex tells apart from another word keep it.
+    .replace(/[\p{L}]+/gu, (word) => (/[îûÎÛ]/.test(word) && !KEEPS_CIRCUMFLEX.test(word) ? word.replace(/î/g, 'i').replace(/û/g, 'u').replace(/Î/g, 'I').replace(/Û/g, 'U') : word))
     // Quotation marks are typed in many ways, and none of them is what an exercise tests.
     .replace(/[„”“"«»]/g, '')
     // A colon and a dash cannot be heard in a dictation, and no exercise turns on them.
