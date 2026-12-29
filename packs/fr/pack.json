@@ -41,13 +41,15 @@
   "speakerCues": {
     "female": [
       "([Jj]e m[’']appelle|[Jj]e suis|[Mm]oi, c[’']est|[Mm]on prénom est) (Camille|Maude|Emma|Léa|Marie|Julie|Sophie|Chloé|Nina|Claire|Anne|Louise|Jeanne|Manon|Sarah)(?!\\p{L})",
-      "[Jj]e (ne )?suis (pas )?(\\p{L}+ )?(contente|allée|venue|née|arrivée|partie|rentrée|restée|sortie|étudiante|française|américaine|canadienne|prête|fatiguée|heureuse|désolée|sûre|grande|petite)(?!\\p{L})",
-      "Enchantée"
+      "[Jj]e (ne )?suis (pas )?(\\p{L}+ )?(contente|allée|venue|née|arrivée|partie|rentrée|restée|sortie|étudiante|française|américaine|canadienne|prête|fatiguée|heureuse|désolée|sûre|grande|petite|occupée)(?!\\p{L})",
+      "Enchantée",
+      "Désolée"
     ],
     "male": [
       "([Jj]e m[’']appelle|[Jj]e suis|[Mm]oi, c[’']est|[Mm]on prénom est) (Julien|Étienne|Hugo|Louis|Paul|Lucas|Pierre|Jean|Marc|Thomas|Nicolas|Antoine|Léo|Jules|Karim)(?!\\p{L})",
-      "[Jj]e (ne )?suis (pas )?(\\p{L}+ )?(content|allé|venu|né|arrivé|parti|rentré|resté|sorti|étudiant|français|américain|canadien|prêt|fatigué|heureux|désolé|sûr|grand|petit)(?!\\p{L})",
-      "Enchanté(?!e)"
+      "[Jj]e (ne )?suis (pas )?(\\p{L}+ )?(content|allé|venu|né|arrivé|parti|rentré|resté|sorti|étudiant|français|américain|canadien|prêt|fatigué|heureux|désolé|sûr|grand|petit|occupé)(?!\\p{L})",
+      "Enchanté(?!e)",
+      "Désolé(?!e)"
     ]
   },
   "welcome": {
@@ -151,6 +153,36 @@
             {
               "title": "Review Test",
               "file": "sections/unit-a1-3-review.json",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "title": "Food, Quantities, and More Verbs",
+          "sections": [
+            {
+              "title": "The Partitive",
+              "file": "sections/partitive-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Quantities, and Ce, Cette, Ces",
+              "file": "sections/quantities-and-ce-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Prendre, Boire, and Verbs in -re",
+              "file": "sections/prendre-boire-and-re-verbs-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Verbs in -ir",
+              "file": "sections/verbs-in-ir-fr.json",
+              "draft": true
+            },
+            {
+              "title": "Vouloir, Pouvoir, Devoir, and the Infinitive",
+              "file": "sections/vouloir-pouvoir-devoir-fr.json",
               "draft": true
             }
           ]

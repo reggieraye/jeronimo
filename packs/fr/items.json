@@ -15288,5 +15288,4717 @@
         ]
       }
     }
+  },
+  {
+    "id": "fr.verb.manger",
+    "type": "word",
+    "level": "A1",
+    "rank": 180,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "manger",
+        "promptIsTarget": true,
+        "answers": [
+          "to eat",
+          "eat",
+          "eating",
+          "to have (a meal)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to eat",
+        "answers": [
+          "manger",
+          "Manger"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.acheter",
+    "type": "word",
+    "level": "A1",
+    "rank": 230,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "acheter",
+        "promptIsTarget": true,
+        "answers": [
+          "to buy",
+          "buy",
+          "buying",
+          "to purchase",
+          "purchase"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to buy",
+        "answers": [
+          "acheter",
+          "Acheter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.du",
+    "type": "word",
+    "level": "A1",
+    "rank": 10,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "du, de la, de l’",
+        "promptIsTarget": true,
+        "answers": [
+          "some",
+          "any",
+          "some, any",
+          "some, of a thing that is not counted",
+          "an amount of",
+          "some or any"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "some, of a thing that is not counted: the masculine, the feminine, and the form before a vowel",
+        "answers": [
+          "du, de la, de l’",
+          "Du, de la, de l’",
+          "du, de la et de l’",
+          "Du, de la et de l’",
+          "du, de la, de l’, des",
+          "Du, de la, de l’, des"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.repas",
+    "type": "word",
+    "level": "A1",
+    "rank": 620,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le repas",
+        "promptIsTarget": true,
+        "answers": [
+          "meal",
+          "the meal",
+          "meals"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "meal",
+        "answers": [
+          "le repas",
+          "Le repas",
+          "un repas",
+          "Un repas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.petit-dejeuner",
+    "type": "word",
+    "level": "A1",
+    "rank": 630,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le petit-déjeuner",
+        "promptIsTarget": true,
+        "answers": [
+          "breakfast",
+          "the breakfast"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "breakfast, in France",
+        "answers": [
+          "le petit-déjeuner",
+          "Le petit-déjeuner",
+          "le petit déjeuner",
+          "Le petit déjeuner",
+          "un petit-déjeuner",
+          "Un petit-déjeuner",
+          "un petit déjeuner",
+          "Un petit déjeuner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.au-petit-dejeuner",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 632,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "au petit-déjeuner",
+        "promptIsTarget": true,
+        "answers": [
+          "for breakfast, at breakfast",
+          "for breakfast",
+          "at breakfast",
+          "at breakfast, for breakfast",
+          "at breakfast time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "for breakfast, at breakfast",
+        "answers": [
+          "au petit-déjeuner",
+          "Au petit-déjeuner",
+          "au petit déjeuner",
+          "Au petit déjeuner",
+          "pour le petit-déjeuner",
+          "Pour le petit-déjeuner",
+          "pour le petit déjeuner",
+          "Pour le petit déjeuner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.dejeuner",
+    "type": "word",
+    "level": "A1",
+    "rank": 635,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le déjeuner",
+        "promptIsTarget": true,
+        "answers": [
+          "lunch",
+          "the lunch",
+          "lunch, in France"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "lunch, in France",
+        "answers": [
+          "le déjeuner",
+          "Le déjeuner",
+          "un déjeuner",
+          "Un déjeuner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.diner",
+    "type": "word",
+    "level": "A1",
+    "rank": 640,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le dîner",
+        "promptIsTarget": true,
+        "answers": [
+          "dinner",
+          "the dinner",
+          "supper",
+          "dinner, in France"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "dinner, in France",
+        "answers": [
+          "le dîner",
+          "Le dîner",
+          "un dîner",
+          "Un dîner",
+          "le diner",
+          "Le diner",
+          "un diner",
+          "Un diner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.viande",
+    "type": "word",
+    "level": "A1",
+    "rank": 650,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la viande",
+        "promptIsTarget": true,
+        "answers": [
+          "meat",
+          "the meat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "meat",
+        "answers": [
+          "la viande",
+          "La viande",
+          "de la viande",
+          "De la viande",
+          "une viande",
+          "Une viande"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.poulet",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le poulet",
+        "promptIsTarget": true,
+        "answers": [
+          "chicken",
+          "the chicken"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "chicken",
+        "answers": [
+          "le poulet",
+          "Le poulet",
+          "du poulet",
+          "Du poulet",
+          "un poulet",
+          "Un poulet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.poisson",
+    "type": "word",
+    "level": "A1",
+    "rank": 660,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le poisson",
+        "promptIsTarget": true,
+        "answers": [
+          "fish",
+          "the fish"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "fish",
+        "answers": [
+          "le poisson",
+          "Le poisson",
+          "du poisson",
+          "Du poisson",
+          "un poisson",
+          "Un poisson"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.oeuf",
+    "type": "word",
+    "level": "A1",
+    "rank": 670,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’œuf (m.), les œufs",
+        "promptIsTarget": true,
+        "answers": [
+          "egg",
+          "the egg",
+          "egg, eggs",
+          "eggs"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "egg",
+        "answers": [
+          "l’œuf (m.), les œufs",
+          "L’œuf (m.), les œufs",
+          "l’œuf",
+          "L’œuf",
+          "un œuf",
+          "Un œuf",
+          "l’œuf, les œufs",
+          "L’œuf, les œufs",
+          "un œuf, des œufs",
+          "Un œuf, des œufs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.riz",
+    "type": "word",
+    "level": "A1",
+    "rank": 720,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le riz",
+        "promptIsTarget": true,
+        "answers": [
+          "rice",
+          "the rice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "rice",
+        "answers": [
+          "le riz",
+          "Le riz",
+          "du riz",
+          "Du riz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pates",
+    "type": "word",
+    "level": "A1",
+    "rank": 730,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les pâtes (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "pasta",
+          "the pasta",
+          "noodles"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "pasta",
+        "answers": [
+          "les pâtes (f.)",
+          "Les pâtes (f.)",
+          "les pâtes",
+          "Les pâtes",
+          "des pâtes",
+          "Des pâtes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pomme-de-terre",
+    "type": "word",
+    "level": "A1",
+    "rank": 690,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la pomme de terre",
+        "promptIsTarget": true,
+        "answers": [
+          "potato",
+          "the potato",
+          "potatoes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "potato",
+        "answers": [
+          "la pomme de terre",
+          "La pomme de terre",
+          "une pomme de terre",
+          "Une pomme de terre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.legume",
+    "type": "word",
+    "level": "A1",
+    "rank": 680,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le légume",
+        "promptIsTarget": true,
+        "answers": [
+          "vegetable",
+          "the vegetable",
+          "vegetables"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "vegetable",
+        "answers": [
+          "le légume",
+          "Le légume",
+          "un légume",
+          "Un légume"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.soupe",
+    "type": "word",
+    "level": "A1",
+    "rank": 740,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la soupe",
+        "promptIsTarget": true,
+        "answers": [
+          "soup",
+          "the soup"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "soup",
+        "answers": [
+          "la soupe",
+          "La soupe",
+          "de la soupe",
+          "De la soupe",
+          "une soupe",
+          "Une soupe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.soupe-de-legumes",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 745,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la soupe de légumes",
+        "promptIsTarget": true,
+        "answers": [
+          "vegetable soup",
+          "the vegetable soup",
+          "soup with vegetables"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "vegetable soup",
+        "answers": [
+          "la soupe de légumes",
+          "La soupe de légumes",
+          "une soupe de légumes",
+          "Une soupe de légumes",
+          "de la soupe de légumes",
+          "De la soupe de légumes",
+          "la soupe aux légumes",
+          "La soupe aux légumes",
+          "une soupe aux légumes",
+          "Une soupe aux légumes",
+          "de la soupe aux légumes",
+          "De la soupe aux légumes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.salade",
+    "type": "word",
+    "level": "A1",
+    "rank": 710,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la salade",
+        "promptIsTarget": true,
+        "answers": [
+          "salad, lettuce",
+          "salad; lettuce",
+          "salad",
+          "lettuce",
+          "the salad",
+          "the lettuce"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "salad, lettuce",
+        "answers": [
+          "la salade",
+          "La salade",
+          "une salade",
+          "Une salade",
+          "de la salade",
+          "De la salade"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fruit",
+    "type": "word",
+    "level": "A1",
+    "rank": 675,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le fruit",
+        "promptIsTarget": true,
+        "answers": [
+          "fruit",
+          "the fruit",
+          "a piece of fruit",
+          "piece of fruit",
+          "fruit, a piece of fruit"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "fruit",
+        "answers": [
+          "le fruit",
+          "Le fruit",
+          "un fruit",
+          "Un fruit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.salade-de-fruits",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 715,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la salade de fruits",
+        "promptIsTarget": true,
+        "answers": [
+          "fruit salad",
+          "the fruit salad"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "fruit salad",
+        "answers": [
+          "la salade de fruits",
+          "La salade de fruits",
+          "une salade de fruits",
+          "Une salade de fruits",
+          "de la salade de fruits",
+          "De la salade de fruits"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.beurre",
+    "type": "word",
+    "level": "A1",
+    "rank": 750,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le beurre",
+        "promptIsTarget": true,
+        "answers": [
+          "butter",
+          "the butter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "butter",
+        "answers": [
+          "le beurre",
+          "Le beurre",
+          "du beurre",
+          "Du beurre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.confiture",
+    "type": "word",
+    "level": "A1",
+    "rank": 770,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la confiture",
+        "promptIsTarget": true,
+        "answers": [
+          "jam",
+          "the jam",
+          "jelly",
+          "preserves",
+          "jam, jelly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "jam",
+        "answers": [
+          "la confiture",
+          "La confiture",
+          "de la confiture",
+          "De la confiture",
+          "une confiture",
+          "Une confiture"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.sel",
+    "type": "word",
+    "level": "A1",
+    "rank": 760,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le sel",
+        "promptIsTarget": true,
+        "answers": [
+          "salt",
+          "the salt"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "salt",
+        "answers": [
+          "le sel",
+          "Le sel",
+          "du sel",
+          "Du sel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.jus",
+    "type": "word",
+    "level": "A1",
+    "rank": 780,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le jus",
+        "promptIsTarget": true,
+        "answers": [
+          "juice",
+          "the juice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "juice",
+        "answers": [
+          "le jus",
+          "Le jus",
+          "un jus",
+          "Un jus",
+          "du jus",
+          "Du jus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.vin",
+    "type": "word",
+    "level": "A1",
+    "rank": 665,
+    "section": "partitive-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le vin",
+        "promptIsTarget": true,
+        "answers": [
+          "wine",
+          "the wine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "wine",
+        "answers": [
+          "le vin",
+          "Le vin",
+          "du vin",
+          "Du vin",
+          "un vin",
+          "Un vin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.partitive",
+    "type": "construction",
+    "level": "A1",
+    "rank": 320,
+    "section": "partitive-fr",
+    "requires": [
+      "fr.word.du",
+      "fr.noun.viande"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I am eating bread and meat.",
+        "answers": [
+          "Je mange du pain et de la viande.",
+          "Je suis en train de manger du pain et de la viande.",
+          "Je mange du pain avec de la viande."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.partitive-negative",
+    "type": "construction",
+    "level": "A1",
+    "rank": 321,
+    "section": "partitive-fr",
+    "requires": [
+      "fr.word.du",
+      "fr.verb.manger",
+      "fr.noun.poisson"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence again. Say that it is not so, with ne and pas.",
+        "prompt": "Je mange du poisson.",
+        "promptIsTarget": true,
+        "answers": [
+          "Je ne mange pas de poisson."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.le-or-du",
+    "type": "construction",
+    "level": "A1",
+    "rank": 322,
+    "section": "partitive-fr",
+    "requires": [
+      "fr.verb.aimer",
+      "fr.verb.manger",
+      "fr.noun.fromage"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I like cheese, but I do not eat cheese.",
+        "answers": [
+          "J’aime le fromage, mais je ne mange pas de fromage.",
+          "J’aime le fromage, mais je n’en mange pas."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.manger-and-acheter",
+    "type": "construction",
+    "level": "A1",
+    "rank": 323,
+    "section": "partitive-fr",
+    "requires": [
+      "fr.verb.manger",
+      "fr.verb.acheter"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Nous ___ du riz. (manger)",
+        "promptIsTarget": true,
+        "answers": [
+          "mangeons",
+          "Mangeons",
+          "nous mangeons",
+          "Nous mangeons",
+          "Nous mangeons du riz."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.au-with-meal",
+    "type": "construction",
+    "level": "A1",
+    "rank": 324,
+    "section": "partitive-fr",
+    "requires": [
+      "fr.noun.dejeuner",
+      "fr.noun.legume"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "We eat vegetables for lunch.",
+        "answers": [
+          "Nous mangeons des légumes au déjeuner.",
+          "Au déjeuner, nous mangeons des légumes.",
+          "On mange des légumes au déjeuner.",
+          "Au déjeuner, on mange des légumes.",
+          "Nous mangeons des légumes pour le déjeuner.",
+          "Pour le déjeuner, nous mangeons des légumes.",
+          "On mange des légumes pour le déjeuner.",
+          "Pour le déjeuner, on mange des légumes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.ce",
+    "type": "word",
+    "level": "A1",
+    "rank": 45,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ce, cet, cette, ces",
+        "promptIsTarget": true,
+        "answers": [
+          "this, that, these, those",
+          "this, that; these, those",
+          "this, these",
+          "this",
+          "that",
+          "these",
+          "those",
+          "this or that",
+          "this, that"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French. Name the forms you know.",
+        "prompt": "this, that, these, those (all the forms)",
+        "answers": [
+          "ce, cet, cette, ces",
+          "Ce, cet, cette, ces",
+          "ce, cet, cette et ces",
+          "ce, cette, cet, ces",
+          "ce, cette, ces",
+          "ce",
+          "cet",
+          "cette",
+          "ces"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.combien-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 335,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "combien de",
+        "promptIsTarget": true,
+        "answers": [
+          "how much, how many",
+          "how many, how much",
+          "how much",
+          "how many",
+          "how much of",
+          "how many of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "how much, how many (before a noun)",
+        "answers": [
+          "combien de",
+          "Combien de",
+          "combien d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.trop",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trop (de)",
+        "promptIsTarget": true,
+        "answers": [
+          "too, too much, too many",
+          "too; too much, too many",
+          "too much",
+          "too many",
+          "too",
+          "too much, too many"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "too, too much, too many",
+        "answers": [
+          "trop (de)",
+          "trop",
+          "Trop",
+          "trop de",
+          "Trop de",
+          "trop d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.assez",
+    "type": "word",
+    "level": "A1",
+    "rank": 240,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "assez (de)",
+        "promptIsTarget": true,
+        "answers": [
+          "enough, fairly",
+          "enough; fairly",
+          "enough",
+          "fairly",
+          "quite",
+          "enough of",
+          "rather"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "enough, fairly",
+        "answers": [
+          "assez (de)",
+          "assez",
+          "Assez",
+          "assez de",
+          "Assez de",
+          "assez d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.prix",
+    "type": "word",
+    "level": "A1",
+    "rank": 420,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le prix",
+        "promptIsTarget": true,
+        "answers": [
+          "price",
+          "a price",
+          "the price"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "price",
+        "answers": [
+          "le prix",
+          "Le prix"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.cest-trop-cher",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 500,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "C’est trop cher.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is too expensive.",
+          "It’s too expensive.",
+          "That is too expensive.",
+          "That’s too expensive.",
+          "This is too expensive.",
+          "It costs too much.",
+          "That costs too much."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is too expensive.",
+        "answers": [
+          "C’est trop cher.",
+          "Ça coûte trop cher."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.deux-cents",
+    "type": "word",
+    "level": "A1",
+    "rank": 710,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "deux cents",
+        "promptIsTarget": true,
+        "answers": [
+          "two hundred",
+          "200"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in words.",
+        "prompt": "two hundred",
+        "answers": [
+          "deux cents",
+          "Deux cents",
+          "deux-cents",
+          "Deux-cents"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ce-soir",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 300,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ce soir",
+        "promptIsTarget": true,
+        "answers": [
+          "this evening, tonight",
+          "this evening",
+          "tonight",
+          "tonight, this evening"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "this evening, tonight",
+        "answers": [
+          "ce soir",
+          "Ce soir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.un-kilo-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 720,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "un kilo de",
+        "promptIsTarget": true,
+        "answers": [
+          "a kilogram of",
+          "a kilogram",
+          "one kilogram of",
+          "a kilo of",
+          "a kilo",
+          "one kilo of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a kilogram of",
+        "answers": [
+          "un kilo de",
+          "Un kilo de",
+          "un kilo",
+          "Un kilo",
+          "un kilo d’",
+          "un kilogramme de"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.gramme",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le gramme",
+        "promptIsTarget": true,
+        "answers": [
+          "gram",
+          "a gram",
+          "the gram"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "gram",
+        "answers": [
+          "le gramme",
+          "Le gramme",
+          "un gramme"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.trois-euros-le-kilo",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 730,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "trois euros le kilo",
+        "promptIsTarget": true,
+        "answers": [
+          "three euros a kilogram",
+          "three euros a kilo",
+          "three euros per kilogram",
+          "three euros per kilo",
+          "3 euros a kilo",
+          "3 euros a kilogram",
+          "3 euros per kilo",
+          "three euros for a kilo"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "three euros a kilogram",
+        "answers": [
+          "trois euros le kilo",
+          "Trois euros le kilo",
+          "C’est trois euros le kilo.",
+          "trois euros le kilogramme"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.un-litre-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 910,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "un litre de",
+        "promptIsTarget": true,
+        "answers": [
+          "a liter of",
+          "a liter",
+          "one liter of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a liter of",
+        "answers": [
+          "un litre de",
+          "Un litre de",
+          "un litre",
+          "Un litre",
+          "un litre d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.une-bouteille-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 620,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "une bouteille de",
+        "promptIsTarget": true,
+        "answers": [
+          "a bottle of",
+          "a bottle",
+          "one bottle of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a bottle of",
+        "answers": [
+          "une bouteille de",
+          "Une bouteille de",
+          "une bouteille",
+          "Une bouteille",
+          "une bouteille d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.un-verre-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 520,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "un verre de",
+        "promptIsTarget": true,
+        "answers": [
+          "a glass of",
+          "a glass",
+          "one glass of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a glass of",
+        "answers": [
+          "un verre de",
+          "Un verre de",
+          "un verre",
+          "Un verre",
+          "un verre d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.une-tasse-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 930,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "une tasse de",
+        "promptIsTarget": true,
+        "answers": [
+          "a cup of",
+          "a cup",
+          "one cup of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a cup of",
+        "answers": [
+          "une tasse de",
+          "Une tasse de",
+          "une tasse",
+          "Une tasse",
+          "une tasse d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.une-boite-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 610,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "une boîte de",
+        "promptIsTarget": true,
+        "answers": [
+          "a box of",
+          "a box",
+          "one box of",
+          "a can of",
+          "a can",
+          "one can of",
+          "a carton of",
+          "a carton",
+          "one carton of",
+          "a tin of",
+          "a tin",
+          "one tin of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a box of, a can of",
+        "answers": [
+          "une boîte de",
+          "Une boîte de",
+          "une boîte",
+          "Une boîte",
+          "une boîte d’",
+          "une boite de",
+          "une boite"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.un-morceau-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "un morceau de",
+        "promptIsTarget": true,
+        "answers": [
+          "a piece of",
+          "a piece",
+          "one piece of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a piece of",
+        "answers": [
+          "un morceau de",
+          "Un morceau de",
+          "un morceau",
+          "Un morceau",
+          "un morceau d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.une-tranche-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 940,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "une tranche de",
+        "promptIsTarget": true,
+        "answers": [
+          "a slice of",
+          "a slice",
+          "one slice of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a slice of",
+        "answers": [
+          "une tranche de",
+          "Une tranche de",
+          "une tranche",
+          "Une tranche",
+          "une tranche d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.une-douzaine-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 950,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "une douzaine de",
+        "promptIsTarget": true,
+        "answers": [
+          "a dozen",
+          "a dozen of",
+          "one dozen",
+          "dozen",
+          "about twelve"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "a dozen",
+        "answers": [
+          "une douzaine de",
+          "Une douzaine de",
+          "une douzaine",
+          "Une douzaine",
+          "une douzaine d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pomme",
+    "type": "word",
+    "level": "A1",
+    "rank": 850,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la pomme",
+        "promptIsTarget": true,
+        "answers": [
+          "apple",
+          "an apple",
+          "the apple"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "apple",
+        "answers": [
+          "la pomme",
+          "La pomme"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.orange",
+    "type": "word",
+    "level": "A1",
+    "rank": 960,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’orange (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "orange",
+          "an orange",
+          "the orange"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "orange",
+        "answers": [
+          "l’orange (f.)",
+          "l’orange",
+          "L’orange",
+          "une orange"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fraise",
+    "type": "word",
+    "level": "A1",
+    "rank": 980,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la fraise",
+        "promptIsTarget": true,
+        "answers": [
+          "strawberry",
+          "a strawberry",
+          "the strawberry"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "strawberry",
+        "answers": [
+          "la fraise",
+          "La fraise"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.tomate",
+    "type": "word",
+    "level": "A1",
+    "rank": 970,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la tomate",
+        "promptIsTarget": true,
+        "answers": [
+          "tomato",
+          "a tomato",
+          "the tomato"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "tomato",
+        "answers": [
+          "la tomate",
+          "La tomate"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.carotte",
+    "type": "word",
+    "level": "A1",
+    "rank": 985,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la carotte",
+        "promptIsTarget": true,
+        "answers": [
+          "carrot",
+          "a carrot",
+          "the carrot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "carrot",
+        "answers": [
+          "la carotte",
+          "La carotte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.oignon",
+    "type": "word",
+    "level": "A1",
+    "rank": 975,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’oignon (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "onion",
+          "an onion",
+          "the onion"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "onion",
+        "answers": [
+          "l’oignon (m.)",
+          "l’oignon",
+          "L’oignon",
+          "l’ognon",
+          "un oignon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.gateau",
+    "type": "word",
+    "level": "A1",
+    "rank": 640,
+    "section": "quantities-and-ce-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le gâteau, les gâteaux",
+        "promptIsTarget": true,
+        "answers": [
+          "cake",
+          "cake, cakes",
+          "a cake",
+          "the cake",
+          "the cake, the cakes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article and its plural.",
+        "prompt": "cake",
+        "answers": [
+          "le gâteau, les gâteaux",
+          "Le gâteau, les gâteaux",
+          "le gâteau",
+          "Le gâteau",
+          "un gâteau",
+          "un gâteau, des gâteaux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.de-after-quantity",
+    "type": "construction",
+    "level": "A1",
+    "rank": 245,
+    "section": "quantities-and-ce-fr",
+    "requires": [
+      "fr.chunk.un-kilo-de",
+      "fr.noun.tomate"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Put the quantity in parentheses in place of the article.",
+        "prompt": "des tomates (un kilo)",
+        "promptIsTarget": true,
+        "answers": [
+          "un kilo de tomates",
+          "Un kilo de tomates"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.combien-de-noun",
+    "type": "construction",
+    "level": "A1",
+    "rank": 340,
+    "section": "quantities-and-ce-fr",
+    "requires": [
+      "fr.chunk.combien-de"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the question again with est-ce que. Put combien and its noun first.",
+        "prompt": "Tu as combien de frères ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Combien de frères est-ce que tu as ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.trop-and-assez",
+    "type": "construction",
+    "level": "A1",
+    "rank": 250,
+    "section": "quantities-and-ce-fr",
+    "requires": [
+      "fr.word.trop",
+      "fr.word.assez"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write trop or trop de.",
+        "prompt": "Il y a ___ sucre dans ce café.",
+        "promptIsTarget": true,
+        "answers": [
+          "trop de",
+          "Trop de",
+          "Il y a trop de sucre dans ce café."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.ce-before-noun",
+    "type": "construction",
+    "level": "A1",
+    "rank": 50,
+    "section": "quantities-and-ce-fr",
+    "requires": [
+      "fr.word.ce",
+      "fr.noun.oignon"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the phrase again with ce, cet, cette, or ces in place of the article.",
+        "prompt": "l’oignon",
+        "promptIsTarget": true,
+        "answers": [
+          "cet oignon",
+          "Cet oignon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.hundreds",
+    "type": "construction",
+    "level": "A1",
+    "rank": 715,
+    "section": "quantities-and-ce-fr",
+    "requires": [
+      "fr.word.deux-cents",
+      "fr.noun.gramme"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the amount in words.",
+        "prompt": "250 grammes",
+        "promptIsTarget": true,
+        "answers": [
+          "deux cent cinquante grammes",
+          "Deux cent cinquante grammes",
+          "deux-cent-cinquante grammes",
+          "Deux-cent-cinquante grammes",
+          "deux cent cinquante",
+          "deux-cent-cinquante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.prendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to take, to have",
+          "to take; to have",
+          "to take or to have",
+          "to take, to have (food, drink)",
+          "to take",
+          "take",
+          "to have",
+          "have"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to take; to have, of food and drink",
+        "answers": [
+          "prendre",
+          "Prendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.apprendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "apprendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to learn",
+          "learn"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to learn",
+        "answers": [
+          "apprendre",
+          "Apprendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.comprendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 160,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "comprendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to understand",
+          "understand"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to understand",
+        "answers": [
+          "comprendre",
+          "Comprendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.boire",
+    "type": "word",
+    "level": "A1",
+    "rank": 420,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "boire",
+        "promptIsTarget": true,
+        "answers": [
+          "to drink",
+          "drink"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to drink",
+        "answers": [
+          "boire",
+          "Boire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.attendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "attendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to wait, to wait for",
+          "to wait; to wait for",
+          "to wait or to wait for",
+          "to wait",
+          "wait",
+          "to wait for",
+          "wait for"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to wait, to wait for",
+        "answers": [
+          "attendre",
+          "Attendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.vendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 430,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to sell",
+          "sell"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to sell",
+        "answers": [
+          "vendre",
+          "Vendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.repondre",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "répondre",
+        "promptIsTarget": true,
+        "answers": [
+          "to answer",
+          "answer",
+          "to reply",
+          "reply",
+          "to respond",
+          "respond"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to answer",
+        "answers": [
+          "répondre",
+          "Répondre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.entendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "entendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to hear",
+          "hear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to hear",
+        "answers": [
+          "entendre",
+          "Entendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.descendre",
+    "type": "word",
+    "level": "A1",
+    "rank": 360,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "descendre",
+        "promptIsTarget": true,
+        "answers": [
+          "to go down, to get off",
+          "to go down; to get off",
+          "to go down or to get off",
+          "to go down",
+          "go down",
+          "to get off",
+          "get off",
+          "to come down",
+          "come down",
+          "to descend",
+          "descend"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to go down, to get off",
+        "answers": [
+          "descendre",
+          "Descendre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.boisson",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la boisson",
+        "promptIsTarget": true,
+        "answers": [
+          "drink",
+          "the drink",
+          "beverage",
+          "the beverage",
+          "a drink"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "drink",
+        "answers": [
+          "la boisson",
+          "La boisson",
+          "une boisson",
+          "Une boisson"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.carte",
+    "type": "word",
+    "level": "A1",
+    "rank": 520,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la carte",
+        "promptIsTarget": true,
+        "answers": [
+          "menu, map, card",
+          "menu; map; card",
+          "menu",
+          "the menu",
+          "map",
+          "the map",
+          "card",
+          "the card"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "menu, the list of dishes and prices",
+        "answers": [
+          "la carte",
+          "La carte",
+          "une carte",
+          "Une carte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.menu",
+    "type": "word",
+    "level": "A1",
+    "rank": 910,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le menu",
+        "promptIsTarget": true,
+        "answers": [
+          "set meal",
+          "the set meal",
+          "set menu",
+          "the set menu",
+          "fixed-price meal",
+          "the fixed-price meal",
+          "fixed-price menu",
+          "the fixed-price menu",
+          "prix fixe",
+          "the prix fixe",
+          "a set meal",
+          "a meal at a set price",
+          "a meal of several courses at one price"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "set meal, several courses at one price",
+        "answers": [
+          "le menu",
+          "Le menu",
+          "un menu",
+          "Un menu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.entree",
+    "type": "word",
+    "level": "A1",
+    "rank": 560,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’entrée (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "first course, entrance",
+          "first course; entrance",
+          "starter",
+          "appetizer",
+          "first course",
+          "the first course",
+          "entrance",
+          "the entrance"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "first course; entrance",
+        "answers": [
+          "l’entrée (f.)",
+          "L’entrée (f.)",
+          "l’entrée",
+          "L’entrée",
+          "une entrée",
+          "Une entrée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.plat",
+    "type": "word",
+    "level": "A1",
+    "rank": 570,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le plat",
+        "promptIsTarget": true,
+        "answers": [
+          "dish, main course",
+          "dish; main course",
+          "entree",
+          "entrée",
+          "dish",
+          "the dish",
+          "main course",
+          "the main course",
+          "main dish",
+          "the main dish"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "dish, main course",
+        "answers": [
+          "le plat",
+          "Le plat",
+          "un plat",
+          "Un plat",
+          "le plat principal",
+          "Le plat principal",
+          "un plat principal",
+          "Un plat principal"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.dessert",
+    "type": "word",
+    "level": "A1",
+    "rank": 920,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le dessert",
+        "promptIsTarget": true,
+        "answers": [
+          "dessert",
+          "the dessert",
+          "a dessert"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "dessert",
+        "answers": [
+          "le dessert",
+          "Le dessert",
+          "un dessert",
+          "Un dessert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.glace",
+    "type": "word",
+    "level": "A1",
+    "rank": 930,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la glace",
+        "promptIsTarget": true,
+        "answers": [
+          "ice cream, ice",
+          "ice cream; ice",
+          "an ice cream",
+          "ice cream",
+          "the ice cream",
+          "ice",
+          "the ice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "ice cream; ice",
+        "answers": [
+          "la glace",
+          "La glace",
+          "une glace",
+          "Une glace",
+          "de la glace",
+          "De la glace",
+          "la crème glacée",
+          "La crème glacée",
+          "une crème glacée",
+          "Une crème glacée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.sandwich",
+    "type": "word",
+    "level": "A1",
+    "rank": 940,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le sandwich",
+        "promptIsTarget": true,
+        "answers": [
+          "sandwich",
+          "the sandwich",
+          "a sandwich"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "sandwich",
+        "answers": [
+          "le sandwich",
+          "Le sandwich",
+          "un sandwich",
+          "Un sandwich"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.frites",
+    "type": "word",
+    "level": "A1",
+    "rank": 950,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les frites (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "fries",
+          "the fries",
+          "French fries",
+          "the French fries",
+          "chips"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "fries",
+        "answers": [
+          "les frites (f.)",
+          "Les frites (f.)",
+          "les frites",
+          "Les frites",
+          "des frites",
+          "Des frites",
+          "les pommes frites",
+          "Les pommes frites"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.serveur",
+    "type": "word",
+    "level": "A1",
+    "rank": 960,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le serveur, la serveuse",
+        "promptIsTarget": true,
+        "answers": [
+          "waiter, waitress",
+          "waiter; waitress",
+          "waiter or waitress",
+          "server",
+          "the server",
+          "the waiter, the waitress",
+          "waiter",
+          "the waiter",
+          "waitress",
+          "the waitress"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article, for a man and then for a woman.",
+        "prompt": "waiter, waitress",
+        "answers": [
+          "le serveur, la serveuse",
+          "Le serveur, la serveuse",
+          "le serveur",
+          "Le serveur",
+          "la serveuse",
+          "La serveuse",
+          "un serveur, une serveuse",
+          "Un serveur, une serveuse",
+          "un serveur",
+          "Un serveur",
+          "une serveuse",
+          "Une serveuse",
+          "le serveur et la serveuse",
+          "Le serveur et la serveuse",
+          "le serveur ou la serveuse",
+          "Le serveur ou la serveuse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.terrasse",
+    "type": "word",
+    "level": "A1",
+    "rank": 970,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la terrasse",
+        "promptIsTarget": true,
+        "answers": [
+          "terrace",
+          "the terrace",
+          "patio",
+          "the patio",
+          "the tables outside",
+          "the tables outside a café",
+          "sidewalk seating"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "terrace; the tables outside a café",
+        "answers": [
+          "la terrasse",
+          "La terrasse",
+          "une terrasse",
+          "Une terrasse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-terrasse",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 975,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en terrasse",
+        "promptIsTarget": true,
+        "answers": [
+          "at a table outside",
+          "outside",
+          "on the terrace",
+          "at an outside table",
+          "at an outdoor table",
+          "outdoors",
+          "on the patio"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "at a table outside a café",
+        "answers": [
+          "en terrasse",
+          "En terrasse",
+          "à la terrasse",
+          "À la terrasse",
+          "sur la terrasse",
+          "Sur la terrasse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.addition",
+    "type": "word",
+    "level": "A1",
+    "rank": 980,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’addition (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "bill, check",
+          "bill; check",
+          "bill",
+          "the bill",
+          "check",
+          "the check"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "bill, check, in a café",
+        "answers": [
+          "l’addition (f.)",
+          "L’addition (f.)",
+          "l’addition",
+          "L’addition",
+          "une addition",
+          "Une addition",
+          "la note",
+          "La note"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.laddition-sil-vous-plait",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 985,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "L’addition, s’il vous plaît.",
+        "promptIsTarget": true,
+        "answers": [
+          "The check, please.",
+          "The bill, please.",
+          "Check, please.",
+          "The check, if you please.",
+          "May I have the check, please?",
+          "Can I have the check, please?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "The check, please. (to a waiter)",
+        "answers": [
+          "L’addition, s’il vous plaît.",
+          "Je voudrais l’addition, s’il vous plaît."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bien-sur",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 330,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bien sûr",
+        "promptIsTarget": true,
+        "answers": [
+          "of course",
+          "sure",
+          "certainly",
+          "surely",
+          "naturally"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "of course",
+        "answers": [
+          "bien sûr",
+          "Bien sûr",
+          "bien entendu",
+          "Bien entendu",
+          "naturellement",
+          "Naturellement",
+          "évidemment",
+          "Évidemment"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.prendre-le-petit-dejeuner",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 620,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prendre le petit-déjeuner",
+        "promptIsTarget": true,
+        "answers": [
+          "to have breakfast",
+          "have breakfast",
+          "to eat breakfast",
+          "eat breakfast",
+          "to take breakfast",
+          "take breakfast"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to have breakfast",
+        "answers": [
+          "prendre le petit-déjeuner",
+          "Prendre le petit-déjeuner",
+          "prendre le petit déjeuner",
+          "Prendre le petit déjeuner",
+          "prendre son petit-déjeuner",
+          "Prendre son petit-déjeuner",
+          "prendre son petit déjeuner",
+          "Prendre son petit déjeuner",
+          "petit-déjeuner",
+          "Petit-déjeuner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.prendre-le-bus",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 630,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prendre le bus",
+        "promptIsTarget": true,
+        "answers": [
+          "to take the bus",
+          "take the bus",
+          "to ride the bus",
+          "ride the bus",
+          "to catch the bus",
+          "catch the bus",
+          "to take a bus",
+          "take a bus"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to take the bus",
+        "answers": [
+          "prendre le bus",
+          "Prendre le bus",
+          "prendre l’autobus",
+          "Prendre l’autobus",
+          "prendre un bus",
+          "Prendre un bus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.descendre-du-bus",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 640,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "descendre du bus",
+        "promptIsTarget": true,
+        "answers": [
+          "to get off the bus",
+          "get off the bus",
+          "to get out of the bus",
+          "get out of the bus",
+          "to step off the bus",
+          "step off the bus"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to get off the bus",
+        "answers": [
+          "descendre du bus",
+          "Descendre du bus",
+          "descendre de l’autobus",
+          "Descendre de l’autobus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.prendre-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 330,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "requires": [
+      "fr.verb.prendre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Mes amis ___ le train. (prendre)",
+        "promptIsTarget": true,
+        "answers": [
+          "prennent",
+          "Prennent",
+          "Mes amis prennent le train."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.prendre-to-order",
+    "type": "construction",
+    "level": "A1",
+    "rank": 331,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "requires": [
+      "fr.verb.prendre",
+      "fr.noun.sandwich"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I am having a sandwich.",
+        "answers": [
+          "Je prends un sandwich.",
+          "Je mange un sandwich.",
+          "Moi, je prends un sandwich.",
+          "Je suis en train de manger un sandwich."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.boire-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 332,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "requires": [
+      "fr.verb.boire"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence again. Say that it is not so, with ne and pas.",
+        "prompt": "Nous buvons du café.",
+        "promptIsTarget": true,
+        "answers": [
+          "Nous ne buvons pas de café."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.re-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 333,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "requires": [
+      "fr.verb.attendre",
+      "fr.verb.vendre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Il ___ le bus. (attendre)",
+        "promptIsTarget": true,
+        "answers": [
+          "attend",
+          "Attend",
+          "il attend",
+          "Il attend",
+          "Il attend le bus."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.attendre-and-repondre",
+    "type": "construction",
+    "level": "A1",
+    "rank": 334,
+    "section": "prendre-boire-and-re-verbs-fr",
+    "requires": [
+      "fr.verb.attendre",
+      "fr.verb.repondre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I am waiting for the teacher.",
+        "answers": [
+          "J’attends le professeur.",
+          "J’attends la professeure.",
+          "J’attends le prof.",
+          "J’attends la prof.",
+          "J’attends mon professeur.",
+          "J’attends ma professeure."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.finir",
+    "type": "word",
+    "level": "A1",
+    "rank": 140,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "finir",
+        "promptIsTarget": true,
+        "answers": [
+          "to finish",
+          "finish",
+          "to end",
+          "end"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to finish",
+        "answers": [
+          "finir",
+          "Finir",
+          "terminer",
+          "Terminer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.choisir",
+    "type": "word",
+    "level": "A1",
+    "rank": 310,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "choisir",
+        "promptIsTarget": true,
+        "answers": [
+          "to choose",
+          "choose",
+          "to pick",
+          "pick",
+          "to select",
+          "select"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to choose",
+        "answers": [
+          "choisir",
+          "Choisir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.reflechir",
+    "type": "word",
+    "level": "A1",
+    "rank": 540,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "réfléchir",
+        "promptIsTarget": true,
+        "answers": [
+          "to think it over",
+          "think it over",
+          "to think",
+          "think",
+          "to think about it",
+          "think about it",
+          "to reflect",
+          "reflect",
+          "to think something over",
+          "think something over"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to think it over",
+        "answers": [
+          "réfléchir",
+          "Réfléchir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.remplir",
+    "type": "word",
+    "level": "A1",
+    "rank": 780,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "remplir",
+        "promptIsTarget": true,
+        "answers": [
+          "to fill, to fill in",
+          "to fill; to fill in",
+          "to fill or to fill in",
+          "to fill",
+          "fill",
+          "to fill in",
+          "fill in",
+          "to fill out",
+          "fill out",
+          "to fill up",
+          "fill up"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to fill, to fill in",
+        "answers": [
+          "remplir",
+          "Remplir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.grandir",
+    "type": "word",
+    "level": "A1",
+    "rank": 790,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "grandir",
+        "promptIsTarget": true,
+        "answers": [
+          "to grow, to grow up",
+          "to grow; to grow up",
+          "to grow or to grow up",
+          "to grow",
+          "grow",
+          "to grow up",
+          "grow up",
+          "to get taller",
+          "get taller",
+          "to get bigger",
+          "get bigger"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to grow, to grow up",
+        "answers": [
+          "grandir",
+          "Grandir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.dormir",
+    "type": "word",
+    "level": "A1",
+    "rank": 240,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dormir",
+        "promptIsTarget": true,
+        "answers": [
+          "to sleep",
+          "sleep",
+          "to be asleep",
+          "be asleep"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to sleep",
+        "answers": [
+          "dormir",
+          "Dormir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.servir",
+    "type": "word",
+    "level": "A1",
+    "rank": 260,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "servir",
+        "promptIsTarget": true,
+        "answers": [
+          "to serve",
+          "serve"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to serve",
+        "answers": [
+          "servir",
+          "Servir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.sentir",
+    "type": "word",
+    "level": "A1",
+    "rank": 270,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sentir",
+        "promptIsTarget": true,
+        "answers": [
+          "to smell, to feel",
+          "to smell; to feel",
+          "to smell or to feel",
+          "to smell",
+          "smell",
+          "to feel",
+          "feel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to smell; to feel",
+        "answers": [
+          "sentir",
+          "Sentir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.voyage",
+    "type": "word",
+    "level": "A1",
+    "rank": 450,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le voyage",
+        "promptIsTarget": true,
+        "answers": [
+          "trip, journey",
+          "trip; journey",
+          "a trip",
+          "trip",
+          "the trip",
+          "journey",
+          "the journey"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "trip, journey",
+        "answers": [
+          "le voyage",
+          "Le voyage",
+          "un voyage",
+          "Un voyage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-voyage",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 860,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en voyage",
+        "promptIsTarget": true,
+        "answers": [
+          "on a trip, traveling",
+          "on a trip",
+          "traveling",
+          "away on a trip",
+          "on a journey",
+          "away"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "on a trip",
+        "answers": [
+          "en voyage",
+          "En voyage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bon-voyage",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 870,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Bon voyage !",
+        "promptIsTarget": true,
+        "answers": [
+          "Have a good trip!",
+          "Have a nice trip!",
+          "Have a great trip!",
+          "Good trip!",
+          "Enjoy your trip!",
+          "Have a good journey!",
+          "Have a safe trip!",
+          "Bon voyage!"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Have a good trip!",
+        "answers": [
+          "Bon voyage !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.valise",
+    "type": "word",
+    "level": "A1",
+    "rank": 820,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la valise",
+        "promptIsTarget": true,
+        "answers": [
+          "a suitcase",
+          "suitcase",
+          "the suitcase",
+          "bag",
+          "the bag"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "suitcase",
+        "answers": [
+          "la valise",
+          "La valise",
+          "une valise",
+          "Une valise"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.faire-sa-valise",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 880,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "faire sa valise",
+        "promptIsTarget": true,
+        "answers": [
+          "to pack one’s suitcase",
+          "pack one’s suitcase",
+          "to pack",
+          "pack",
+          "to pack a suitcase",
+          "pack a suitcase",
+          "to pack one’s bag",
+          "pack one’s bag",
+          "to pack your suitcase",
+          "pack your suitcase",
+          "to pack his suitcase",
+          "pack his suitcase",
+          "to pack her suitcase",
+          "pack her suitcase"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to pack one’s suitcase",
+        "answers": [
+          "faire sa valise",
+          "Faire sa valise",
+          "faire la valise",
+          "Faire la valise",
+          "faire une valise",
+          "Faire une valise",
+          "faire ses valises",
+          "Faire ses valises"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.billet",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le billet",
+        "promptIsTarget": true,
+        "answers": [
+          "a ticket",
+          "ticket",
+          "the ticket",
+          "bill",
+          "the bill",
+          "banknote",
+          "the banknote"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "ticket, for a train or a plane",
+        "answers": [
+          "le billet",
+          "Le billet",
+          "un billet",
+          "Un billet",
+          "le ticket",
+          "Le ticket",
+          "un ticket",
+          "Un ticket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.billet-de-train",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 890,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le billet de train",
+        "promptIsTarget": true,
+        "answers": [
+          "train ticket",
+          "the train ticket",
+          "a train ticket"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "train ticket",
+        "answers": [
+          "le billet de train",
+          "Le billet de train",
+          "un billet de train",
+          "Un billet de train"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.avion",
+    "type": "word",
+    "level": "A1",
+    "rank": 460,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’avion (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "a plane",
+          "an airplane",
+          "airplane",
+          "the airplane",
+          "plane",
+          "the plane"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "airplane",
+        "answers": [
+          "l’avion (m.)",
+          "L’avion (m.)",
+          "l’avion",
+          "L’avion",
+          "un avion",
+          "Un avion"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.aeroport",
+    "type": "word",
+    "level": "A1",
+    "rank": 830,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’aéroport (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "an airport",
+          "airport",
+          "the airport"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "airport",
+        "answers": [
+          "l’aéroport (m.)",
+          "L’aéroport (m.)",
+          "l’aéroport",
+          "L’aéroport",
+          "un aéroport",
+          "Un aéroport"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.hotel",
+    "type": "word",
+    "level": "A1",
+    "rank": 470,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’hôtel (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "a hotel",
+          "hotel",
+          "the hotel"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "hotel",
+        "answers": [
+          "l’hôtel (m.)",
+          "L’hôtel (m.)",
+          "l’hôtel",
+          "L’hôtel",
+          "un hôtel",
+          "Un hôtel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.depart",
+    "type": "word",
+    "level": "A1",
+    "rank": 480,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le départ",
+        "promptIsTarget": true,
+        "answers": [
+          "a departure",
+          "departure",
+          "the departure"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "departure",
+        "answers": [
+          "le départ",
+          "Le départ",
+          "un départ",
+          "Un départ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.arrivee",
+    "type": "word",
+    "level": "A1",
+    "rank": 490,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’arrivée (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "an arrival",
+          "arrival",
+          "the arrival"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "arrival",
+        "answers": [
+          "l’arrivée (f.)",
+          "L’arrivée (f.)",
+          "l’arrivée",
+          "L’arrivée",
+          "une arrivée",
+          "Une arrivée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.choix",
+    "type": "word",
+    "level": "A1",
+    "rank": 510,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le choix",
+        "promptIsTarget": true,
+        "answers": [
+          "a choice",
+          "choice",
+          "the choice"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "choice",
+        "answers": [
+          "le choix",
+          "Le choix",
+          "un choix",
+          "Un choix"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.tot",
+    "type": "word",
+    "level": "A1",
+    "rank": 280,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tôt",
+        "promptIsTarget": true,
+        "answers": [
+          "early",
+          "soon"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "early, at an early hour",
+        "answers": [
+          "tôt",
+          "Tôt",
+          "de bonne heure",
+          "De bonne heure"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.tard",
+    "type": "word",
+    "level": "A1",
+    "rank": 290,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tard",
+        "promptIsTarget": true,
+        "answers": [
+          "late",
+          "late, at a late hour",
+          "at a late hour"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "late, at a late hour",
+        "answers": [
+          "tard",
+          "Tard"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-retard",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 550,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en retard",
+        "promptIsTarget": true,
+        "answers": [
+          "late",
+          "late (for something)",
+          "late, later than one should be",
+          "later than one should be",
+          "behind schedule",
+          "running late",
+          "not on time"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "late, later than one should be",
+        "answers": [
+          "en retard",
+          "En retard"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.seul",
+    "type": "word",
+    "level": "A1",
+    "rank": 170,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "seul, seule",
+        "promptIsTarget": true,
+        "answers": [
+          "alone",
+          "only",
+          "single",
+          "by oneself",
+          "on one’s own"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, for a man and then for a woman.",
+        "prompt": "alone",
+        "answers": [
+          "seul, seule",
+          "Seul, seule",
+          "seul",
+          "Seul",
+          "seule",
+          "Seule",
+          "tout seul, toute seule",
+          "Tout seul, toute seule",
+          "tout seul",
+          "Tout seul",
+          "toute seule",
+          "Toute seule"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.pret",
+    "type": "word",
+    "level": "A1",
+    "rank": 530,
+    "section": "verbs-in-ir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prêt, prête",
+        "promptIsTarget": true,
+        "answers": [
+          "ready"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, for a man and then for a woman.",
+        "prompt": "ready",
+        "answers": [
+          "prêt, prête",
+          "Prêt, prête",
+          "prêt",
+          "Prêt",
+          "prête",
+          "Prête"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.finir-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 340,
+    "section": "verbs-in-ir-fr",
+    "requires": [
+      "fr.verb.finir",
+      "fr.verb.choisir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Mes parents ___ un hôtel. (choisir)",
+        "promptIsTarget": true,
+        "answers": [
+          "choisissent",
+          "Choisissent",
+          "Mes parents choisissent un hôtel."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.dormir-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 341,
+    "section": "verbs-in-ir-fr",
+    "requires": [
+      "fr.verb.dormir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Nous ___ dans le train. (dormir)",
+        "promptIsTarget": true,
+        "answers": [
+          "dormons",
+          "Dormons",
+          "nous dormons",
+          "Nous dormons",
+          "Nous dormons dans le train."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.partir-sortir-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 342,
+    "section": "verbs-in-ir-fr",
+    "requires": [
+      "fr.verb.dormir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Ils ___ demain matin. (partir)",
+        "promptIsTarget": true,
+        "answers": [
+          "partent",
+          "Partent",
+          "Ils partent demain matin."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.partir-de-pour",
+    "type": "construction",
+    "level": "A1",
+    "rank": 343,
+    "section": "verbs-in-ir-fr",
+    "requires": [
+      "fr.noun.avion",
+      "fr.rule.partir-sortir-present"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "The plane leaves from Paris.",
+        "answers": [
+          "L’avion part de Paris."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.tard-en-retard",
+    "type": "construction",
+    "level": "A1",
+    "rank": 344,
+    "section": "verbs-in-ir-fr",
+    "requires": [
+      "fr.word.tard",
+      "fr.chunk.en-retard"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "The train is late!",
+        "answers": [
+          "Le train est en retard !",
+          "Le train a du retard !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.vouloir",
+    "type": "word",
+    "level": "A1",
+    "rank": 30,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vouloir",
+        "promptIsTarget": true,
+        "answers": [
+          "to want",
+          "want"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to want",
+        "answers": [
+          "vouloir",
+          "Vouloir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.pouvoir",
+    "type": "word",
+    "level": "A1",
+    "rank": 25,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pouvoir",
+        "promptIsTarget": true,
+        "answers": [
+          "can, to be able to",
+          "can",
+          "to be able to",
+          "be able to",
+          "may",
+          "to be able",
+          "can, may"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "can, to be able to",
+        "answers": [
+          "pouvoir",
+          "Pouvoir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.devoir",
+    "type": "word",
+    "level": "A1",
+    "rank": 28,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "devoir",
+        "promptIsTarget": true,
+        "answers": [
+          "must, to have to",
+          "must",
+          "to have to",
+          "have to",
+          "to need to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "must, to have to",
+        "answers": [
+          "devoir",
+          "Devoir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.aider",
+    "type": "word",
+    "level": "A1",
+    "rank": 300,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aider",
+        "promptIsTarget": true,
+        "answers": [
+          "to help",
+          "help"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to help",
+        "answers": [
+          "aider",
+          "Aider"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.inviter",
+    "type": "word",
+    "level": "A1",
+    "rank": 620,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "inviter",
+        "promptIsTarget": true,
+        "answers": [
+          "to invite",
+          "invite"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to invite",
+        "answers": [
+          "inviter",
+          "Inviter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.donner",
+    "type": "word",
+    "level": "A1",
+    "rank": 120,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "donner",
+        "promptIsTarget": true,
+        "answers": [
+          "to give",
+          "give"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to give",
+        "answers": [
+          "donner",
+          "Donner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.apporter",
+    "type": "word",
+    "level": "A1",
+    "rank": 560,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "apporter",
+        "promptIsTarget": true,
+        "answers": [
+          "to bring",
+          "bring"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to bring (a thing)",
+        "answers": [
+          "apporter",
+          "Apporter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.preparer",
+    "type": "word",
+    "level": "A1",
+    "rank": 430,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "préparer",
+        "promptIsTarget": true,
+        "answers": [
+          "to prepare",
+          "prepare",
+          "to make ready",
+          "make ready",
+          "to get ready",
+          "get ready"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to prepare",
+        "answers": [
+          "préparer",
+          "Préparer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.montrer",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "montrer",
+        "promptIsTarget": true,
+        "answers": [
+          "to show",
+          "show"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to show",
+        "answers": [
+          "montrer",
+          "Montrer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.payer",
+    "type": "word",
+    "level": "A1",
+    "rank": 340,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "payer",
+        "promptIsTarget": true,
+        "answers": [
+          "to pay, to pay for",
+          "to pay",
+          "pay",
+          "to pay for",
+          "pay for"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to pay, to pay for",
+        "answers": [
+          "payer",
+          "Payer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-faut",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 60,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "il faut",
+        "promptIsTarget": true,
+        "answers": [
+          "one must, it is necessary to",
+          "one must",
+          "it is necessary to",
+          "it’s necessary to",
+          "it is necessary",
+          "one has to",
+          "you have to",
+          "you must",
+          "we have to",
+          "we must",
+          "one needs to",
+          "you need to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "one must, it is necessary to (of people in general)",
+        "answers": [
+          "il faut",
+          "Il faut"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-ne-faut-pas",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 65,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "il ne faut pas",
+        "promptIsTarget": true,
+        "answers": [
+          "one must not",
+          "you must not",
+          "one mustn’t",
+          "you mustn’t",
+          "we must not",
+          "one should not",
+          "you should not",
+          "you shouldn’t"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "one must not (of people in general)",
+        "answers": [
+          "il ne faut pas",
+          "Il ne faut pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.possible",
+    "type": "word",
+    "level": "A1",
+    "rank": 310,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "possible",
+        "promptIsTarget": true,
+        "answers": [
+          "possible"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "possible",
+        "answers": [
+          "possible",
+          "Possible"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.necessaire",
+    "type": "word",
+    "level": "A1",
+    "rank": 520,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nécessaire",
+        "promptIsTarget": true,
+        "answers": [
+          "necessary",
+          "needed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "necessary",
+        "answers": [
+          "nécessaire",
+          "Nécessaire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ce-nest-pas-necessaire",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 525,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ce n’est pas nécessaire.",
+        "promptIsTarget": true,
+        "answers": [
+          "That is not necessary.",
+          "That’s not necessary.",
+          "It is not necessary.",
+          "It’s not necessary.",
+          "It isn’t necessary.",
+          "That isn’t necessary.",
+          "You don’t have to.",
+          "You do not have to.",
+          "There is no need.",
+          "There’s no need."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "That is not necessary.",
+        "answers": [
+          "Ce n’est pas nécessaire."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tu-peux-maider",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 535,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tu peux m’aider ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Can you help me?",
+          "Could you help me?",
+          "Will you help me?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Can you help me?",
+        "answers": [
+          "Tu peux m’aider ?",
+          "Vous pouvez m’aider ?",
+          "Est-ce que tu peux m’aider ?",
+          "Est-ce que vous pouvez m’aider ?",
+          "Peux-tu m’aider ?",
+          "Pouvez-vous m’aider ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fete",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la fête",
+        "promptIsTarget": true,
+        "answers": [
+          "party, holiday",
+          "party; holiday",
+          "party",
+          "the party",
+          "holiday",
+          "the holiday",
+          "celebration",
+          "the celebration",
+          "party",
+          "holiday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "party, holiday",
+        "answers": [
+          "la fête",
+          "La fête",
+          "une fête",
+          "Une fête"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cadeau",
+    "type": "word",
+    "level": "A1",
+    "rank": 640,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le cadeau, les cadeaux",
+        "promptIsTarget": true,
+        "answers": [
+          "present, gift",
+          "present",
+          "gift",
+          "the present",
+          "the gift",
+          "gift, present"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "present, gift",
+        "answers": [
+          "le cadeau, les cadeaux",
+          "Le cadeau, les cadeaux",
+          "le cadeau",
+          "Le cadeau",
+          "un cadeau",
+          "Un cadeau",
+          "un cadeau, des cadeaux",
+          "Un cadeau, des cadeaux",
+          "le cadeau les cadeaux",
+          "Le cadeau les cadeaux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.argent",
+    "type": "word",
+    "level": "A1",
+    "rank": 220,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’argent (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "money",
+          "the money",
+          "silver"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "money",
+        "answers": [
+          "l’argent (m.)",
+          "L’argent (m.)",
+          "l’argent",
+          "L’argent",
+          "un argent",
+          "Un argent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tu-veux-venir",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 545,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tu veux venir ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Do you want to come?",
+          "Do you want to come along?",
+          "Would you like to come?",
+          "You want to come?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Do you want to come?",
+        "answers": [
+          "Tu veux venir ?",
+          "Vous voulez venir ?",
+          "Est-ce que tu veux venir ?",
+          "Est-ce que vous voulez venir ?",
+          "Veux-tu venir ?",
+          "Voulez-vous venir ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.avec-plaisir",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 650,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "avec plaisir",
+        "promptIsTarget": true,
+        "answers": [
+          "gladly, with pleasure",
+          "gladly",
+          "with pleasure",
+          "my pleasure",
+          "I’d love to",
+          "I would love to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "gladly, with pleasure",
+        "answers": [
+          "avec plaisir",
+          "Avec plaisir",
+          "volontiers",
+          "Volontiers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.peut-etre",
+    "type": "word",
+    "level": "A1",
+    "rank": 150,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "peut-être",
+        "promptIsTarget": true,
+        "answers": [
+          "maybe",
+          "perhaps",
+          "maybe, perhaps",
+          "possibly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "maybe",
+        "answers": [
+          "peut-être",
+          "Peut-être"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.libre",
+    "type": "word",
+    "level": "A1",
+    "rank": 380,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "libre",
+        "promptIsTarget": true,
+        "answers": [
+          "free",
+          "available"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "free (not busy)",
+        "answers": [
+          "libre",
+          "Libre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.occupe",
+    "type": "word",
+    "level": "A1",
+    "rank": 660,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "occupé, occupée",
+        "promptIsTarget": true,
+        "answers": [
+          "busy",
+          "occupied"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, for a man and then for a woman.",
+        "prompt": "busy",
+        "answers": [
+          "occupé, occupée",
+          "Occupé, occupée",
+          "occupé",
+          "Occupé",
+          "occupée",
+          "Occupée",
+          "occupé occupée",
+          "Occupé occupée",
+          "occupé et occupée",
+          "Occupé et occupée",
+          "occupée, occupé",
+          "Occupée, occupé"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.desole",
+    "type": "word",
+    "level": "A1",
+    "rank": 390,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "désolé, désolée",
+        "promptIsTarget": true,
+        "answers": [
+          "sorry",
+          "very sorry"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, for a man and then for a woman.",
+        "prompt": "sorry",
+        "answers": [
+          "désolé, désolée",
+          "Désolé, désolée",
+          "désolé",
+          "Désolé",
+          "désolée",
+          "Désolée",
+          "désolé désolée",
+          "Désolé désolée",
+          "désolé et désolée",
+          "Désolé et désolée",
+          "désolée, désolé",
+          "Désolée, désolé"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-ne-peux-pas",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 540,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Je ne peux pas.",
+        "promptIsTarget": true,
+        "answers": [
+          "I can’t.",
+          "I cannot.",
+          "I can not.",
+          "I am not able to.",
+          "I’m not able to."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I can’t.",
+        "answers": [
+          "Je ne peux pas."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.cest-dommage",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 670,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "C’est dommage.",
+        "promptIsTarget": true,
+        "answers": [
+          "That is a pity.",
+          "That’s a pity.",
+          "It is a pity.",
+          "It’s a pity.",
+          "What a pity.",
+          "That’s a shame.",
+          "That is a shame.",
+          "It’s a shame.",
+          "It is a shame.",
+          "What a shame.",
+          "That’s too bad.",
+          "That is too bad.",
+          "Too bad."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "That is a pity.",
+        "answers": [
+          "C’est dommage.",
+          "Quel dommage !",
+          "Dommage !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.vouloir-pouvoir-devoir-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 380,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "requires": [
+      "fr.verb.vouloir",
+      "fr.verb.pouvoir",
+      "fr.verb.devoir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Ils ___ venir ce soir. (pouvoir)",
+        "promptIsTarget": true,
+        "answers": [
+          "peuvent",
+          "Peuvent",
+          "Ils peuvent venir ce soir.",
+          "ils peuvent",
+          "Ils peuvent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.infinitive-after-vouloir",
+    "type": "construction",
+    "level": "A1",
+    "rank": 381,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "requires": [
+      "fr.verb.vouloir",
+      "fr.verb.danser"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I want to dance.",
+        "answers": [
+          "Je veux danser.",
+          "Moi, je veux danser."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.ne-pas-with-infinitive",
+    "type": "construction",
+    "level": "A1",
+    "rank": 382,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "requires": [
+      "fr.verb.pouvoir",
+      "fr.verb.venir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence again. Say that it is not so, with ne and pas.",
+        "prompt": "Elle peut venir.",
+        "promptIsTarget": true,
+        "answers": [
+          "Elle ne peut pas venir."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.il-faut-or-devoir",
+    "type": "construction",
+    "level": "A1",
+    "rank": 383,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "requires": [
+      "fr.chunk.il-faut",
+      "fr.chunk.il-ne-faut-pas",
+      "fr.verb.payer"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "You must not pay here.",
+        "answers": [
+          "Il ne faut pas payer ici.",
+          "Tu ne dois pas payer ici.",
+          "Vous ne devez pas payer ici.",
+          "On ne doit pas payer ici."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.veux-or-voudrais",
+    "type": "construction",
+    "level": "A1",
+    "rank": 384,
+    "section": "vouloir-pouvoir-devoir-fr",
+    "requires": [
+      "fr.verb.vouloir",
+      "fr.noun.the"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French. You are speaking to a waiter.",
+        "prompt": "I would like a tea, please.",
+        "answers": [
+          "Je voudrais un thé, s’il vous plaît.",
+          "S’il vous plaît, je voudrais un thé.",
+          "J’aimerais un thé, s’il vous plaît."
+        ]
+      }
+    }
   }
 ]
