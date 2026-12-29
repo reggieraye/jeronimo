@@ -63,6 +63,10 @@ Your supplement gives the exact wording of the repeated instructions in your lan
 - A question on a passage asserts nothing that the passage leaves in doubt, and a rule's statement about a passage of the lesson is true of that passage.
 - A link, written [name](https://…), works in the body of a rule and in the credit under a reading, and nowhere else.
 - Every dictation that holds a number says "Write the numbers as words." in its instruction.
+- A dictation sentence holds no word or form that sounds like another that would also fit the sentence, such as *ses* and *ces* in French. Where a form could be heard two ways, the rest of the sentence settles it.
+- A gap whose prompt has more than one sentence accepts the sentence with the gap by itself, as well as the missing words and the whole prompt.
+- A gap that stands before a word joined to it in writing, as with French *l’* and *d’*, accepts the answer written with that word.
+- A sentence put into a dictation or a test by an editor after the lesson was written is checked as the author's were: its words are taught, and its instruction still fits it.
 - An open task (the conversation, the retelling, the composition) does not lead the learner toward a form that has not been taught. Where the natural sentence would need one, the task says how to say it with what has been taught. A task about the learner's own life (their city, their languages, their work, their nationality) lists the words and phrases they may use, since the lesson cannot have taught everyone's.
 - An answer list is written, or built from parts that have each been read. A list made by joining every opening to every ending holds answers that are not English or not the language, such as "every newspapers". Read each list once it is built, and take out what no one would write.
 - Where a gloss on hover would give an answer away, the exercise carries `"glosses": false`. That is so where the learner corrects a form written wrongly on purpose, or reads a number or a word whose gloss states it.
