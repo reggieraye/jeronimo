@@ -1,0 +1,1273 @@
+{
+  "id": "unit-a2-1-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: telling what happened",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the tense that is named after it. Write a reflexive verb with its pronoun. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ma tante ___ du train à midi. (descendre, passé composé)",
+                  "answers": [
+                    "est descendue",
+                    "Est descendue",
+                    "ma tante est descendue",
+                    "Ma tante est descendue",
+                    "Ma tante est descendue du train à midi."
+                  ],
+                  "items": [
+                    "fr.verb.descendre",
+                    "fr.rule.passe-compose-etre",
+                    "fr.rule.passe-compose-agreement"
+                  ]
+                },
+                {
+                  "prompt": "Autrefois, les cours ___ à neuf heures. (commencer, imperfect)",
+                  "answers": [
+                    "commençaient",
+                    "Commençaient",
+                    "les cours commençaient",
+                    "Les cours commençaient",
+                    "Autrefois, les cours commençaient à neuf heures."
+                  ],
+                  "items": [
+                    "fr.verb.commencer",
+                    "fr.word.autrefois",
+                    "fr.rule.imperfect-of-manger-and-commencer"
+                  ]
+                },
+                {
+                  "prompt": "Nous ___ la vérité à nos parents. (dire, passé composé)",
+                  "answers": [
+                    "avons dit",
+                    "Avons dit",
+                    "nous avons dit",
+                    "Nous avons dit",
+                    "Nous avons dit la vérité à nos parents."
+                  ],
+                  "items": [
+                    "fr.verb.dire",
+                    "fr.rule.passe-compose-irregular-participle",
+                    "fr.rule.passe-compose-avoir"
+                  ]
+                },
+                {
+                  "prompt": "Vous ___ sages à cette époque ? (être, imperfect)",
+                  "answers": [
+                    "étiez",
+                    "Étiez",
+                    "vous étiez",
+                    "Vous étiez",
+                    "Vous étiez sages à cette époque ?"
+                  ],
+                  "items": [
+                    "fr.word.sage",
+                    "fr.noun.epoque",
+                    "fr.rule.imperfect-of-etre"
+                  ]
+                },
+                {
+                  "prompt": "Mes cousines ___ de Belgique hier soir. (revenir, passé composé)",
+                  "answers": [
+                    "sont revenues",
+                    "Sont revenues",
+                    "mes cousines sont revenues",
+                    "Mes cousines sont revenues",
+                    "Mes cousines sont revenues de Belgique hier soir."
+                  ],
+                  "items": [
+                    "fr.word.revenir",
+                    "fr.rule.passe-compose-etre",
+                    "fr.rule.passe-compose-agreement"
+                  ]
+                },
+                {
+                  "prompt": "Au printemps, nous ___ tôt tous les matins. (se lever, imperfect)",
+                  "answers": [
+                    "nous levions",
+                    "Nous levions",
+                    "nous nous levions",
+                    "Nous nous levions",
+                    "Au printemps, nous nous levions tôt tous les matins."
+                  ],
+                  "items": [
+                    "fr.verb.se-lever",
+                    "fr.rule.imperfect-formation",
+                    "fr.rule.imperfect-negative-and-reflexive"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The six lines tell one story. Write the verb in parentheses in the imperfect or in the passé composé. Type what is missing, or the whole line.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Il était tard. Emma ___ dans son lit quand elle a entendu une grosse voix dans la rue. (lire)",
+                  "answers": [
+                    "lisait",
+                    "Lisait",
+                    "Emma lisait",
+                    "Emma lisait dans son lit quand elle a entendu une grosse voix dans la rue.",
+                    "Il était tard. Emma lisait dans son lit quand elle a entendu une grosse voix dans la rue."
+                  ],
+                  "items": [
+                    "fr.verb.lire",
+                    "fr.noun.voix",
+                    "fr.rule.going-on-and-event"
+                  ]
+                },
+                {
+                  "prompt": "Elle ___ son manteau, puis elle est sortie dans la cour. (mettre)",
+                  "answers": [
+                    "a mis",
+                    "A mis",
+                    "elle a mis",
+                    "Elle a mis",
+                    "Elle a mis son manteau, puis elle est sortie dans la cour."
+                  ],
+                  "items": [
+                    "fr.verb.mettre",
+                    "fr.word.puis",
+                    "fr.rule.mettre-courir-rire",
+                    "fr.rule.scene-and-event"
+                  ]
+                },
+                {
+                  "prompt": "Il ___ froid, et Emma avait un peu peur. (faire)",
+                  "answers": [
+                    "faisait",
+                    "Faisait",
+                    "il faisait",
+                    "Il faisait",
+                    "Il faisait froid, et Emma avait un peu peur."
+                  ],
+                  "items": [
+                    "fr.chunk.il-fait-froid",
+                    "fr.rule.scene-and-event",
+                    "fr.rule.imperfect-il-y-avait"
+                  ]
+                },
+                {
+                  "prompt": "Soudain, un homme ___ dans la cour. (entrer)",
+                  "answers": [
+                    "est entré",
+                    "Est entré",
+                    "un homme est entré",
+                    "Un homme est entré",
+                    "Soudain, un homme est entré dans la cour."
+                  ],
+                  "items": [
+                    "fr.chunk.entrer-dans",
+                    "fr.word.soudain",
+                    "fr.rule.scene-and-event",
+                    "fr.rule.passe-compose-etre"
+                  ]
+                },
+                {
+                  "prompt": "C’était le Père Noël ! Il ___ un grand panier, et il riait. (porter)",
+                  "answers": [
+                    "portait",
+                    "Portait",
+                    "il portait",
+                    "Il portait",
+                    "Il portait un grand panier, et il riait.",
+                    "C’était le Père Noël ! Il portait un grand panier, et il riait."
+                  ],
+                  "items": [
+                    "fr.verb.porter",
+                    "fr.noun.panier",
+                    "fr.rule.scene-and-event"
+                  ]
+                },
+                {
+                  "prompt": "Il ___ un jouet à Emma, puis il est parti dans la nuit. (donner)",
+                  "answers": [
+                    "a donné",
+                    "A donné",
+                    "il a donné",
+                    "Il a donné",
+                    "Il a donné un jouet à Emma, puis il est parti dans la nuit."
+                  ],
+                  "items": [
+                    "fr.verb.donner",
+                    "fr.noun.jouet",
+                    "fr.word.puis",
+                    "fr.rule.scene-and-event"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Where *ne … pas* stands in parentheses, say that it is not so. Where words from the sentence stand there, put a pronoun in their place. Keep the rest as it is. For example, *Je vois Paul. (Paul)* becomes *Je le vois.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Emma est tombée dans l’escalier. (ne … pas)",
+                  "answers": [
+                    "Emma n’est pas tombée dans l’escalier."
+                  ],
+                  "items": [
+                    "fr.verb.tomber",
+                    "fr.word.escalier",
+                    "fr.rule.passe-compose-negation"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons oublié nos billets. (ne … pas)",
+                  "answers": [
+                    "Nous n’avons pas oublié nos billets."
+                  ],
+                  "items": [
+                    "fr.verb.oublier",
+                    "fr.rule.passe-compose-negation"
+                  ]
+                },
+                {
+                  "prompt": "Le facteur apporte les colis tous les matins. (les colis)",
+                  "answers": [
+                    "Le facteur les apporte tous les matins."
+                  ],
+                  "items": [
+                    "fr.noun.colis",
+                    "fr.noun.facteur",
+                    "fr.rule.direct-object-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "Hugo écrit à ses grands-parents. (à ses grands-parents)",
+                  "answers": [
+                    "Hugo leur écrit."
+                  ],
+                  "items": [
+                    "fr.verb.ecrire",
+                    "fr.rule.indirect-object-pronouns"
+                  ]
+                },
+                {
+                  "prompt": "Je ne connais pas la factrice. (la factrice)",
+                  "answers": [
+                    "Je ne la connais pas."
+                  ],
+                  "items": [
+                    "fr.noun.facteur",
+                    "fr.rule.direct-object-pronouns",
+                    "fr.rule.object-pronoun-place"
+                  ]
+                },
+                {
+                  "prompt": "Tu peux téléphoner à ta voisine ce soir. (à ta voisine)",
+                  "answers": [
+                    "Tu peux lui téléphoner ce soir."
+                  ],
+                  "items": [
+                    "fr.verb.telephoner",
+                    "fr.rule.indirect-object-pronouns",
+                    "fr.rule.object-pronoun-place"
+                  ]
+                },
+                {
+                  "prompt": "J’ai caché le cadeau sous mon lit. (le cadeau)",
+                  "answers": [
+                    "Je l’ai caché sous mon lit."
+                  ],
+                  "items": [
+                    "fr.word.cacher",
+                    "fr.rule.direct-object-pronouns",
+                    "fr.rule.object-pronoun-passe-compose"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Build the comparison with the word in parentheses, in the right form. The sign + asks for *plus*, the sign – for *moins*, and the sign = for *aussi*. Two of the words have a comparison of their own, without *plus*. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Les montagnes de Suisse sont ___ que les montagnes de Belgique. (+, haut)",
+                  "answers": [
+                    "plus hautes",
+                    "Plus hautes",
+                    "plus hautes que",
+                    "Plus hautes que",
+                    "Les montagnes de Suisse sont plus hautes que les montagnes de Belgique."
+                  ],
+                  "items": [
+                    "fr.word.haut",
+                    "fr.chunk.plus-que",
+                    "fr.rule.comparative-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Ma cousine est ___ que mon frère. (–, fort)",
+                  "answers": [
+                    "moins forte",
+                    "Moins forte",
+                    "moins forte que",
+                    "Moins forte que",
+                    "Ma cousine est moins forte que mon frère."
+                  ],
+                  "items": [
+                    "fr.word.fort",
+                    "fr.chunk.moins-que",
+                    "fr.rule.comparative-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Ces enveloppes sont ___ que la lettre. (=, léger)",
+                  "answers": [
+                    "aussi légères",
+                    "Aussi légères",
+                    "aussi légères que",
+                    "Aussi légères que",
+                    "Ces enveloppes sont aussi légères que la lettre."
+                  ],
+                  "items": [
+                    "fr.word.leger",
+                    "fr.noun.enveloppe",
+                    "fr.chunk.aussi-que",
+                    "fr.rule.comparative-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Ces tomates sont ___ que les tomates du supermarché. (+, bon)",
+                  "answers": [
+                    "meilleures",
+                    "Meilleures",
+                    "meilleures que",
+                    "Meilleures que",
+                    "Ces tomates sont meilleures que les tomates du supermarché."
+                  ],
+                  "items": [
+                    "fr.word.meilleur",
+                    "fr.rule.meilleur-from-bon"
+                  ]
+                },
+                {
+                  "prompt": "Mon petit frère dessine ___ que moi. (+, bien)",
+                  "answers": [
+                    "mieux",
+                    "Mieux",
+                    "mieux que",
+                    "Mieux que",
+                    "Mon petit frère dessine mieux que moi."
+                  ],
+                  "items": [
+                    "fr.word.mieux",
+                    "fr.verb.dessiner",
+                    "fr.rule.mieux-from-bien"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "Last week, my sister lost her keys at the train station.",
+                  "answers": [
+                    "La semaine dernière, ma sœur a perdu ses clés à la gare.",
+                    "La semaine dernière, ma sœur a perdu ses clés dans la gare.",
+                    "La semaine dernière, ma sœur a perdu ses clefs à la gare.",
+                    "La semaine dernière, ma sœur a perdu ses clefs dans la gare.",
+                    "La semaine passée, ma sœur a perdu ses clés à la gare.",
+                    "La semaine passée, ma sœur a perdu ses clés dans la gare.",
+                    "La semaine passée, ma sœur a perdu ses clefs à la gare.",
+                    "La semaine passée, ma sœur a perdu ses clefs dans la gare.",
+                    "Ma sœur a perdu ses clés à la gare la semaine dernière.",
+                    "Ma sœur a perdu ses clés à la gare la semaine passée.",
+                    "Ma sœur a perdu ses clés dans la gare la semaine dernière.",
+                    "Ma sœur a perdu ses clés dans la gare la semaine passée.",
+                    "Ma sœur a perdu ses clefs à la gare la semaine dernière.",
+                    "Ma sœur a perdu ses clefs à la gare la semaine passée.",
+                    "Ma sœur a perdu ses clefs dans la gare la semaine dernière.",
+                    "Ma sœur a perdu ses clefs dans la gare la semaine passée.",
+                    "Ma sœur a perdu ses clés la semaine dernière à la gare.",
+                    "Ma sœur a perdu ses clés la semaine dernière dans la gare.",
+                    "Ma sœur a perdu ses clés la semaine passée à la gare.",
+                    "Ma sœur a perdu ses clés la semaine passée dans la gare.",
+                    "Ma sœur a perdu ses clefs la semaine dernière à la gare.",
+                    "Ma sœur a perdu ses clefs la semaine dernière dans la gare.",
+                    "Ma sœur a perdu ses clefs la semaine passée à la gare.",
+                    "Ma sœur a perdu ses clefs la semaine passée dans la gare."
+                  ],
+                  "items": [
+                    "fr.word.dernier",
+                    "fr.word.perdre",
+                    "fr.word.gare",
+                    "fr.rule.passe-compose-avoir"
+                  ]
+                },
+                {
+                  "prompt": "When I was little, we used to eat at my grandparents’ home on Sundays.",
+                  "answers": [
+                    "Quand j’étais petit, nous mangions chez mes grands-parents le dimanche.",
+                    "Quand j’étais petit, nous mangions le dimanche chez mes grands-parents.",
+                    "Quand j’étais petit, nous mangions chez mes grands-parents tous les dimanches.",
+                    "Quand j’étais petit, nous mangions tous les dimanches chez mes grands-parents.",
+                    "Quand j’étais petit, on mangeait chez mes grands-parents le dimanche.",
+                    "Quand j’étais petit, on mangeait le dimanche chez mes grands-parents.",
+                    "Quand j’étais petit, on mangeait chez mes grands-parents tous les dimanches.",
+                    "Quand j’étais petit, on mangeait tous les dimanches chez mes grands-parents.",
+                    "Quand j’étais petite, nous mangions chez mes grands-parents le dimanche.",
+                    "Quand j’étais petite, nous mangions le dimanche chez mes grands-parents.",
+                    "Quand j’étais petite, nous mangions chez mes grands-parents tous les dimanches.",
+                    "Quand j’étais petite, nous mangions tous les dimanches chez mes grands-parents.",
+                    "Quand j’étais petite, on mangeait chez mes grands-parents le dimanche.",
+                    "Quand j’étais petite, on mangeait le dimanche chez mes grands-parents.",
+                    "Quand j’étais petite, on mangeait chez mes grands-parents tous les dimanches.",
+                    "Quand j’étais petite, on mangeait tous les dimanches chez mes grands-parents.",
+                    "Quand j’étais enfant, nous mangions chez mes grands-parents le dimanche.",
+                    "Quand j’étais enfant, nous mangions le dimanche chez mes grands-parents.",
+                    "Quand j’étais enfant, nous mangions chez mes grands-parents tous les dimanches.",
+                    "Quand j’étais enfant, nous mangions tous les dimanches chez mes grands-parents.",
+                    "Quand j’étais enfant, on mangeait chez mes grands-parents le dimanche.",
+                    "Quand j’étais enfant, on mangeait le dimanche chez mes grands-parents.",
+                    "Quand j’étais enfant, on mangeait chez mes grands-parents tous les dimanches.",
+                    "Quand j’étais enfant, on mangeait tous les dimanches chez mes grands-parents.",
+                    "Lorsque j’étais petit, nous mangions chez mes grands-parents le dimanche.",
+                    "Lorsque j’étais petit, nous mangions le dimanche chez mes grands-parents.",
+                    "Lorsque j’étais petit, nous mangions chez mes grands-parents tous les dimanches.",
+                    "Lorsque j’étais petit, nous mangions tous les dimanches chez mes grands-parents.",
+                    "Lorsque j’étais petit, on mangeait chez mes grands-parents le dimanche.",
+                    "Lorsque j’étais petit, on mangeait le dimanche chez mes grands-parents.",
+                    "Lorsque j’étais petit, on mangeait chez mes grands-parents tous les dimanches.",
+                    "Lorsque j’étais petit, on mangeait tous les dimanches chez mes grands-parents.",
+                    "Lorsque j’étais petite, nous mangions chez mes grands-parents le dimanche.",
+                    "Lorsque j’étais petite, nous mangions le dimanche chez mes grands-parents.",
+                    "Lorsque j’étais petite, nous mangions chez mes grands-parents tous les dimanches.",
+                    "Lorsque j’étais petite, nous mangions tous les dimanches chez mes grands-parents.",
+                    "Lorsque j’étais petite, on mangeait chez mes grands-parents le dimanche.",
+                    "Lorsque j’étais petite, on mangeait le dimanche chez mes grands-parents.",
+                    "Lorsque j’étais petite, on mangeait chez mes grands-parents tous les dimanches.",
+                    "Lorsque j’étais petite, on mangeait tous les dimanches chez mes grands-parents.",
+                    "Lorsque j’étais enfant, nous mangions chez mes grands-parents le dimanche.",
+                    "Lorsque j’étais enfant, nous mangions le dimanche chez mes grands-parents.",
+                    "Lorsque j’étais enfant, nous mangions chez mes grands-parents tous les dimanches.",
+                    "Lorsque j’étais enfant, nous mangions tous les dimanches chez mes grands-parents.",
+                    "Lorsque j’étais enfant, on mangeait chez mes grands-parents le dimanche.",
+                    "Lorsque j’étais enfant, on mangeait le dimanche chez mes grands-parents.",
+                    "Lorsque j’étais enfant, on mangeait chez mes grands-parents tous les dimanches.",
+                    "Lorsque j’étais enfant, on mangeait tous les dimanches chez mes grands-parents.",
+                    "Quand j’étais petit, le dimanche, nous mangions chez mes grands-parents.",
+                    "Quand j’étais petit, tous les dimanches, nous mangions chez mes grands-parents.",
+                    "Quand j’étais petit, le dimanche, on mangeait chez mes grands-parents.",
+                    "Quand j’étais petit, tous les dimanches, on mangeait chez mes grands-parents.",
+                    "Quand j’étais petite, le dimanche, nous mangions chez mes grands-parents.",
+                    "Quand j’étais petite, tous les dimanches, nous mangions chez mes grands-parents.",
+                    "Quand j’étais petite, le dimanche, on mangeait chez mes grands-parents.",
+                    "Quand j’étais petite, tous les dimanches, on mangeait chez mes grands-parents.",
+                    "Quand j’étais enfant, le dimanche, nous mangions chez mes grands-parents.",
+                    "Quand j’étais enfant, tous les dimanches, nous mangions chez mes grands-parents.",
+                    "Quand j’étais enfant, le dimanche, on mangeait chez mes grands-parents.",
+                    "Quand j’étais enfant, tous les dimanches, on mangeait chez mes grands-parents.",
+                    "Le dimanche, quand j’étais petit, nous mangions chez mes grands-parents.",
+                    "Tous les dimanches, quand j’étais petit, nous mangions chez mes grands-parents.",
+                    "Le dimanche, quand j’étais petit, on mangeait chez mes grands-parents.",
+                    "Tous les dimanches, quand j’étais petit, on mangeait chez mes grands-parents.",
+                    "Le dimanche, quand j’étais petite, nous mangions chez mes grands-parents.",
+                    "Tous les dimanches, quand j’étais petite, nous mangions chez mes grands-parents.",
+                    "Le dimanche, quand j’étais petite, on mangeait chez mes grands-parents.",
+                    "Tous les dimanches, quand j’étais petite, on mangeait chez mes grands-parents.",
+                    "Le dimanche, quand j’étais enfant, nous mangions chez mes grands-parents.",
+                    "Tous les dimanches, quand j’étais enfant, nous mangions chez mes grands-parents.",
+                    "Le dimanche, quand j’étais enfant, on mangeait chez mes grands-parents.",
+                    "Tous les dimanches, quand j’étais enfant, on mangeait chez mes grands-parents.",
+                    "Le dimanche, nous mangions chez mes grands-parents quand j’étais petit.",
+                    "Tous les dimanches, nous mangions chez mes grands-parents quand j’étais petit.",
+                    "Le dimanche, on mangeait chez mes grands-parents quand j’étais petit.",
+                    "Tous les dimanches, on mangeait chez mes grands-parents quand j’étais petit.",
+                    "Le dimanche, nous mangions chez mes grands-parents quand j’étais petite.",
+                    "Tous les dimanches, nous mangions chez mes grands-parents quand j’étais petite.",
+                    "Le dimanche, on mangeait chez mes grands-parents quand j’étais petite.",
+                    "Tous les dimanches, on mangeait chez mes grands-parents quand j’étais petite.",
+                    "Le dimanche, nous mangions chez mes grands-parents quand j’étais enfant.",
+                    "Tous les dimanches, nous mangions chez mes grands-parents quand j’étais enfant.",
+                    "Le dimanche, on mangeait chez mes grands-parents quand j’étais enfant.",
+                    "Tous les dimanches, on mangeait chez mes grands-parents quand j’étais enfant.",
+                    "Nous mangions chez mes grands-parents le dimanche quand j’étais petit.",
+                    "Nous mangions chez mes grands-parents tous les dimanches quand j’étais petit.",
+                    "On mangeait chez mes grands-parents le dimanche quand j’étais petit.",
+                    "On mangeait chez mes grands-parents tous les dimanches quand j’étais petit.",
+                    "Nous mangions chez mes grands-parents le dimanche quand j’étais petite.",
+                    "Nous mangions chez mes grands-parents tous les dimanches quand j’étais petite.",
+                    "On mangeait chez mes grands-parents le dimanche quand j’étais petite.",
+                    "On mangeait chez mes grands-parents tous les dimanches quand j’étais petite.",
+                    "Nous mangions chez mes grands-parents le dimanche quand j’étais enfant.",
+                    "Nous mangions chez mes grands-parents tous les dimanches quand j’étais enfant.",
+                    "On mangeait chez mes grands-parents le dimanche quand j’étais enfant.",
+                    "On mangeait chez mes grands-parents tous les dimanches quand j’étais enfant."
+                  ],
+                  "items": [
+                    "fr.chunk.quand-jetais-petit",
+                    "fr.rule.imperfect-for-habits",
+                    "fr.rule.imperfect-of-manger-and-commencer",
+                    "fr.rule.day-with-le",
+                    "fr.rule.chez-person"
+                  ]
+                },
+                {
+                  "prompt": "We were crossing the bridge when my phone fell into the water.",
+                  "answers": [
+                    "Nous traversions le pont quand mon téléphone est tombé dans l’eau.",
+                    "Nous traversions le pont quand mon téléphone est tombé à l’eau.",
+                    "Nous traversions le pont quand mon portable est tombé dans l’eau.",
+                    "Nous traversions le pont quand mon portable est tombé à l’eau.",
+                    "Nous traversions le pont lorsque mon téléphone est tombé dans l’eau.",
+                    "Nous traversions le pont lorsque mon téléphone est tombé à l’eau.",
+                    "Nous traversions le pont lorsque mon portable est tombé dans l’eau.",
+                    "Nous traversions le pont lorsque mon portable est tombé à l’eau.",
+                    "On traversait le pont quand mon téléphone est tombé dans l’eau.",
+                    "On traversait le pont quand mon téléphone est tombé à l’eau.",
+                    "On traversait le pont quand mon portable est tombé dans l’eau.",
+                    "On traversait le pont quand mon portable est tombé à l’eau.",
+                    "On traversait le pont lorsque mon téléphone est tombé dans l’eau.",
+                    "On traversait le pont lorsque mon téléphone est tombé à l’eau.",
+                    "On traversait le pont lorsque mon portable est tombé dans l’eau.",
+                    "On traversait le pont lorsque mon portable est tombé à l’eau.",
+                    "Nous étions en train de traverser le pont quand mon téléphone est tombé dans l’eau.",
+                    "Nous étions en train de traverser le pont quand mon téléphone est tombé à l’eau.",
+                    "Nous étions en train de traverser le pont quand mon portable est tombé dans l’eau.",
+                    "Nous étions en train de traverser le pont quand mon portable est tombé à l’eau.",
+                    "Nous étions en train de traverser le pont lorsque mon téléphone est tombé dans l’eau.",
+                    "Nous étions en train de traverser le pont lorsque mon téléphone est tombé à l’eau.",
+                    "Nous étions en train de traverser le pont lorsque mon portable est tombé dans l’eau.",
+                    "Nous étions en train de traverser le pont lorsque mon portable est tombé à l’eau.",
+                    "On était en train de traverser le pont quand mon téléphone est tombé dans l’eau.",
+                    "On était en train de traverser le pont quand mon téléphone est tombé à l’eau.",
+                    "On était en train de traverser le pont quand mon portable est tombé dans l’eau.",
+                    "On était en train de traverser le pont quand mon portable est tombé à l’eau.",
+                    "On était en train de traverser le pont lorsque mon téléphone est tombé dans l’eau.",
+                    "On était en train de traverser le pont lorsque mon téléphone est tombé à l’eau.",
+                    "On était en train de traverser le pont lorsque mon portable est tombé dans l’eau.",
+                    "On était en train de traverser le pont lorsque mon portable est tombé à l’eau.",
+                    "Quand mon téléphone est tombé dans l’eau, nous traversions le pont.",
+                    "Quand mon téléphone est tombé à l’eau, nous traversions le pont.",
+                    "Quand mon portable est tombé dans l’eau, nous traversions le pont.",
+                    "Quand mon portable est tombé à l’eau, nous traversions le pont.",
+                    "Lorsque mon téléphone est tombé dans l’eau, nous traversions le pont.",
+                    "Lorsque mon téléphone est tombé à l’eau, nous traversions le pont.",
+                    "Lorsque mon portable est tombé dans l’eau, nous traversions le pont.",
+                    "Lorsque mon portable est tombé à l’eau, nous traversions le pont.",
+                    "Quand mon téléphone est tombé dans l’eau, on traversait le pont.",
+                    "Quand mon téléphone est tombé à l’eau, on traversait le pont.",
+                    "Quand mon portable est tombé dans l’eau, on traversait le pont.",
+                    "Quand mon portable est tombé à l’eau, on traversait le pont.",
+                    "Lorsque mon téléphone est tombé dans l’eau, on traversait le pont.",
+                    "Lorsque mon téléphone est tombé à l’eau, on traversait le pont.",
+                    "Lorsque mon portable est tombé dans l’eau, on traversait le pont.",
+                    "Lorsque mon portable est tombé à l’eau, on traversait le pont.",
+                    "Quand mon téléphone est tombé dans l’eau, nous étions en train de traverser le pont.",
+                    "Quand mon téléphone est tombé à l’eau, nous étions en train de traverser le pont.",
+                    "Quand mon portable est tombé dans l’eau, nous étions en train de traverser le pont.",
+                    "Quand mon portable est tombé à l’eau, nous étions en train de traverser le pont.",
+                    "Lorsque mon téléphone est tombé dans l’eau, nous étions en train de traverser le pont.",
+                    "Lorsque mon téléphone est tombé à l’eau, nous étions en train de traverser le pont.",
+                    "Lorsque mon portable est tombé dans l’eau, nous étions en train de traverser le pont.",
+                    "Lorsque mon portable est tombé à l’eau, nous étions en train de traverser le pont.",
+                    "Quand mon téléphone est tombé dans l’eau, on était en train de traverser le pont.",
+                    "Quand mon téléphone est tombé à l’eau, on était en train de traverser le pont.",
+                    "Quand mon portable est tombé dans l’eau, on était en train de traverser le pont.",
+                    "Quand mon portable est tombé à l’eau, on était en train de traverser le pont.",
+                    "Lorsque mon téléphone est tombé dans l’eau, on était en train de traverser le pont.",
+                    "Lorsque mon téléphone est tombé à l’eau, on était en train de traverser le pont.",
+                    "Lorsque mon portable est tombé dans l’eau, on était en train de traverser le pont.",
+                    "Lorsque mon portable est tombé à l’eau, on était en train de traverser le pont."
+                  ],
+                  "items": [
+                    "fr.verb.traverser",
+                    "fr.verb.tomber",
+                    "fr.word.portable",
+                    "fr.rule.going-on-and-event"
+                  ]
+                },
+                {
+                  "prompt": "She called me last night, but I did not answer her.",
+                  "answers": [
+                    "Elle m’a appelé hier soir, mais je ne lui ai pas répondu.",
+                    "Elle m’a appelé hier soir, mais moi, je ne lui ai pas répondu.",
+                    "Elle m’a appelée hier soir, mais je ne lui ai pas répondu.",
+                    "Elle m’a appelée hier soir, mais moi, je ne lui ai pas répondu.",
+                    "Elle m’a téléphoné hier soir, mais je ne lui ai pas répondu.",
+                    "Elle m’a téléphoné hier soir, mais moi, je ne lui ai pas répondu.",
+                    "Hier soir, elle m’a appelé, mais je ne lui ai pas répondu.",
+                    "Hier soir, elle m’a appelé, mais moi, je ne lui ai pas répondu.",
+                    "Hier soir, elle m’a appelée, mais je ne lui ai pas répondu.",
+                    "Hier soir, elle m’a appelée, mais moi, je ne lui ai pas répondu.",
+                    "Hier soir, elle m’a téléphoné, mais je ne lui ai pas répondu.",
+                    "Hier soir, elle m’a téléphoné, mais moi, je ne lui ai pas répondu."
+                  ],
+                  "items": [
+                    "fr.verb.appeler",
+                    "fr.verb.repondre",
+                    "fr.rule.me-te-nous-vous",
+                    "fr.rule.indirect-object-pronouns",
+                    "fr.rule.object-pronoun-passe-compose",
+                    "fr.rule.passe-compose-negation"
+                  ]
+                },
+                {
+                  "prompt": "You run faster than me, but I swim better than you.",
+                  "answers": [
+                    "Tu cours plus vite que moi, mais je nage mieux que toi.",
+                    "Tu cours plus vite que moi, mais moi, je nage mieux que toi.",
+                    "Tu cours plus rapidement que moi, mais je nage mieux que toi.",
+                    "Tu cours plus rapidement que moi, mais moi, je nage mieux que toi.",
+                    "Vous courez plus vite que moi, mais je nage mieux que vous.",
+                    "Vous courez plus vite que moi, mais moi, je nage mieux que vous.",
+                    "Vous courez plus rapidement que moi, mais je nage mieux que vous.",
+                    "Vous courez plus rapidement que moi, mais moi, je nage mieux que vous."
+                  ],
+                  "items": [
+                    "fr.verb.courir",
+                    "fr.word.vite",
+                    "fr.word.mieux",
+                    "fr.rule.mettre-courir-rire",
+                    "fr.rule.mieux-from-bien",
+                    "fr.rule.que-moi"
+                  ]
+                },
+                {
+                  "prompt": "My brother is older than me, and he weighs seventy kilos.",
+                  "answers": [
+                    "Mon frère est plus âgé que moi, et il pèse soixante-dix kilos.",
+                    "Mon frère est plus âgé que moi, et il pèse 70 kilos.",
+                    "Mon frère est plus âgé que moi, et il pèse 70 kg.",
+                    "Mon frère est plus âgé que moi, et il pèse soixante-dix kilogrammes.",
+                    "Mon frère est plus âgé que moi, et pèse soixante-dix kilos.",
+                    "Mon frère est plus âgé que moi, et pèse 70 kilos.",
+                    "Mon frère est plus âgé que moi, et pèse 70 kg.",
+                    "Mon frère est plus âgé que moi, et pèse soixante-dix kilogrammes.",
+                    "Mon frère est plus vieux que moi, et il pèse soixante-dix kilos.",
+                    "Mon frère est plus vieux que moi, et il pèse 70 kilos.",
+                    "Mon frère est plus vieux que moi, et il pèse 70 kg.",
+                    "Mon frère est plus vieux que moi, et il pèse soixante-dix kilogrammes.",
+                    "Mon frère est plus vieux que moi, et pèse soixante-dix kilos.",
+                    "Mon frère est plus vieux que moi, et pèse 70 kilos.",
+                    "Mon frère est plus vieux que moi, et pèse 70 kg.",
+                    "Mon frère est plus vieux que moi, et pèse soixante-dix kilogrammes."
+                  ],
+                  "items": [
+                    "fr.word.age",
+                    "fr.verb.peser",
+                    "fr.rule.comparative-adjective",
+                    "fr.rule.que-moi",
+                    "fr.rule.sizes-and-weights"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Nous ne sommes pas sortis hier, parce que nous attendions un colis.",
+                  "target": true,
+                  "answers": [
+                    "We did not go out yesterday, because we were waiting for a package.",
+                    "We did not go out yesterday, because we were waiting for a parcel.",
+                    "We did not go out yesterday, because we were expecting a package.",
+                    "We did not go out yesterday, because we were expecting a parcel.",
+                    "We did not go out yesterday, because we were awaiting a package.",
+                    "We did not go out yesterday, because we were awaiting a parcel.",
+                    "We did not go out yesterday because we were waiting for a package.",
+                    "We did not go out yesterday because we were waiting for a parcel.",
+                    "We did not go out yesterday because we were expecting a package.",
+                    "We did not go out yesterday because we were expecting a parcel.",
+                    "We did not go out yesterday because we were awaiting a package.",
+                    "We did not go out yesterday because we were awaiting a parcel.",
+                    "We did not go out yesterday since we were waiting for a package.",
+                    "We did not go out yesterday since we were waiting for a parcel.",
+                    "We did not go out yesterday since we were expecting a package.",
+                    "We did not go out yesterday since we were expecting a parcel.",
+                    "We did not go out yesterday since we were awaiting a package.",
+                    "We did not go out yesterday since we were awaiting a parcel.",
+                    "We did not go out yesterday, since we were waiting for a package.",
+                    "We did not go out yesterday, since we were waiting for a parcel.",
+                    "We did not go out yesterday, since we were expecting a package.",
+                    "We did not go out yesterday, since we were expecting a parcel.",
+                    "We did not go out yesterday, since we were awaiting a package.",
+                    "We did not go out yesterday, since we were awaiting a parcel.",
+                    "We didn’t go out yesterday, because we were waiting for a package.",
+                    "We didn’t go out yesterday, because we were waiting for a parcel.",
+                    "We didn’t go out yesterday, because we were expecting a package.",
+                    "We didn’t go out yesterday, because we were expecting a parcel.",
+                    "We didn’t go out yesterday, because we were awaiting a package.",
+                    "We didn’t go out yesterday, because we were awaiting a parcel.",
+                    "We didn’t go out yesterday because we were waiting for a package.",
+                    "We didn’t go out yesterday because we were waiting for a parcel.",
+                    "We didn’t go out yesterday because we were expecting a package.",
+                    "We didn’t go out yesterday because we were expecting a parcel.",
+                    "We didn’t go out yesterday because we were awaiting a package.",
+                    "We didn’t go out yesterday because we were awaiting a parcel.",
+                    "We didn’t go out yesterday since we were waiting for a package.",
+                    "We didn’t go out yesterday since we were waiting for a parcel.",
+                    "We didn’t go out yesterday since we were expecting a package.",
+                    "We didn’t go out yesterday since we were expecting a parcel.",
+                    "We didn’t go out yesterday since we were awaiting a package.",
+                    "We didn’t go out yesterday since we were awaiting a parcel.",
+                    "We didn’t go out yesterday, since we were waiting for a package.",
+                    "We didn’t go out yesterday, since we were waiting for a parcel.",
+                    "We didn’t go out yesterday, since we were expecting a package.",
+                    "We didn’t go out yesterday, since we were expecting a parcel.",
+                    "We didn’t go out yesterday, since we were awaiting a package.",
+                    "We didn’t go out yesterday, since we were awaiting a parcel.",
+                    "Yesterday, we did not go out, because we were waiting for a package.",
+                    "Yesterday, we did not go out, because we were waiting for a parcel.",
+                    "Yesterday, we did not go out, because we were expecting a package.",
+                    "Yesterday, we did not go out, because we were expecting a parcel.",
+                    "Yesterday, we did not go out, because we were awaiting a package.",
+                    "Yesterday, we did not go out, because we were awaiting a parcel.",
+                    "Yesterday, we did not go out because we were waiting for a package.",
+                    "Yesterday, we did not go out because we were waiting for a parcel.",
+                    "Yesterday, we did not go out because we were expecting a package.",
+                    "Yesterday, we did not go out because we were expecting a parcel.",
+                    "Yesterday, we did not go out because we were awaiting a package.",
+                    "Yesterday, we did not go out because we were awaiting a parcel.",
+                    "Yesterday, we did not go out since we were waiting for a package.",
+                    "Yesterday, we did not go out since we were waiting for a parcel.",
+                    "Yesterday, we did not go out since we were expecting a package.",
+                    "Yesterday, we did not go out since we were expecting a parcel.",
+                    "Yesterday, we did not go out since we were awaiting a package.",
+                    "Yesterday, we did not go out since we were awaiting a parcel.",
+                    "Yesterday, we did not go out, since we were waiting for a package.",
+                    "Yesterday, we did not go out, since we were waiting for a parcel.",
+                    "Yesterday, we did not go out, since we were expecting a package.",
+                    "Yesterday, we did not go out, since we were expecting a parcel.",
+                    "Yesterday, we did not go out, since we were awaiting a package.",
+                    "Yesterday, we did not go out, since we were awaiting a parcel.",
+                    "Yesterday, we didn’t go out, because we were waiting for a package.",
+                    "Yesterday, we didn’t go out, because we were waiting for a parcel.",
+                    "Yesterday, we didn’t go out, because we were expecting a package.",
+                    "Yesterday, we didn’t go out, because we were expecting a parcel.",
+                    "Yesterday, we didn’t go out, because we were awaiting a package.",
+                    "Yesterday, we didn’t go out, because we were awaiting a parcel.",
+                    "Yesterday, we didn’t go out because we were waiting for a package.",
+                    "Yesterday, we didn’t go out because we were waiting for a parcel.",
+                    "Yesterday, we didn’t go out because we were expecting a package.",
+                    "Yesterday, we didn’t go out because we were expecting a parcel.",
+                    "Yesterday, we didn’t go out because we were awaiting a package.",
+                    "Yesterday, we didn’t go out because we were awaiting a parcel.",
+                    "Yesterday, we didn’t go out since we were waiting for a package.",
+                    "Yesterday, we didn’t go out since we were waiting for a parcel.",
+                    "Yesterday, we didn’t go out since we were expecting a package.",
+                    "Yesterday, we didn’t go out since we were expecting a parcel.",
+                    "Yesterday, we didn’t go out since we were awaiting a package.",
+                    "Yesterday, we didn’t go out since we were awaiting a parcel.",
+                    "Yesterday, we didn’t go out, since we were waiting for a package.",
+                    "Yesterday, we didn’t go out, since we were waiting for a parcel.",
+                    "Yesterday, we didn’t go out, since we were expecting a package.",
+                    "Yesterday, we didn’t go out, since we were expecting a parcel.",
+                    "Yesterday, we didn’t go out, since we were awaiting a package.",
+                    "Yesterday, we didn’t go out, since we were awaiting a parcel."
+                  ],
+                  "items": [
+                    "fr.word.sortir",
+                    "fr.noun.colis",
+                    "fr.rule.passe-compose-negation",
+                    "fr.rule.passe-compose-etre",
+                    "fr.rule.scene-and-event"
+                  ]
+                },
+                {
+                  "prompt": "Mon oncle se souvient souvent de son enfance. Sa famille était pauvre, mais heureuse.",
+                  "target": true,
+                  "answers": [
+                    "My uncle often remembers his childhood. His family was poor, but happy.",
+                    "My uncle often remembers his childhood. His family was poor, but it was happy.",
+                    "My uncle often remembers his childhood. His family was poor, but they were happy.",
+                    "My uncle often remembers his childhood. His family was poor but happy.",
+                    "My uncle often remembers his childhood. His family was poor but it was happy.",
+                    "My uncle often remembers his childhood. His family was poor but they were happy.",
+                    "My uncle often thinks back to his childhood. His family was poor, but happy.",
+                    "My uncle often thinks back to his childhood. His family was poor, but it was happy.",
+                    "My uncle often thinks back to his childhood. His family was poor, but they were happy.",
+                    "My uncle often thinks back to his childhood. His family was poor but happy.",
+                    "My uncle often thinks back to his childhood. His family was poor but it was happy.",
+                    "My uncle often thinks back to his childhood. His family was poor but they were happy.",
+                    "My uncle often recalls his childhood. His family was poor, but happy.",
+                    "My uncle often recalls his childhood. His family was poor, but it was happy.",
+                    "My uncle often recalls his childhood. His family was poor, but they were happy.",
+                    "My uncle often recalls his childhood. His family was poor but happy.",
+                    "My uncle often recalls his childhood. His family was poor but it was happy.",
+                    "My uncle often recalls his childhood. His family was poor but they were happy.",
+                    "My uncle often remembers his childhood. His family were poor, but happy.",
+                    "My uncle often remembers his childhood. His family were poor, but they were happy.",
+                    "My uncle often remembers his childhood. His family were poor but happy.",
+                    "My uncle often remembers his childhood. His family were poor but they were happy."
+                  ],
+                  "items": [
+                    "fr.verb.se-souvenir-de",
+                    "fr.noun.enfance",
+                    "fr.word.pauvre",
+                    "fr.word.heureux",
+                    "fr.rule.imperfect-of-etre"
+                  ]
+                },
+                {
+                  "prompt": "Le voisin a frappé à la porte pendant que je mettais mon manteau.",
+                  "target": true,
+                  "answers": [
+                    "The neighbor knocked on the door while I was putting on my coat.",
+                    "The neighbor knocked on the door while I was putting my coat on.",
+                    "The neighbor knocked on the door as I was putting on my coat.",
+                    "The neighbor knocked on the door as I was putting my coat on.",
+                    "The neighbor knocked at the door while I was putting on my coat.",
+                    "The neighbor knocked at the door while I was putting my coat on.",
+                    "The neighbor knocked at the door as I was putting on my coat.",
+                    "The neighbor knocked at the door as I was putting my coat on.",
+                    "The neighbour knocked on the door while I was putting on my coat.",
+                    "The neighbour knocked on the door while I was putting my coat on.",
+                    "The neighbour knocked on the door as I was putting on my coat.",
+                    "The neighbour knocked on the door as I was putting my coat on.",
+                    "The neighbour knocked at the door while I was putting on my coat.",
+                    "The neighbour knocked at the door while I was putting my coat on.",
+                    "The neighbour knocked at the door as I was putting on my coat.",
+                    "The neighbour knocked at the door as I was putting my coat on.",
+                    "My neighbor knocked on the door while I was putting on my coat.",
+                    "My neighbor knocked on the door while I was putting my coat on.",
+                    "My neighbor knocked on the door as I was putting on my coat.",
+                    "My neighbor knocked on the door as I was putting my coat on.",
+                    "My neighbor knocked at the door while I was putting on my coat.",
+                    "My neighbor knocked at the door while I was putting my coat on.",
+                    "My neighbor knocked at the door as I was putting on my coat.",
+                    "My neighbor knocked at the door as I was putting my coat on.",
+                    "While I was putting on my coat, the neighbor knocked on the door.",
+                    "While I was putting my coat on, the neighbor knocked on the door.",
+                    "As I was putting on my coat, the neighbor knocked on the door.",
+                    "As I was putting my coat on, the neighbor knocked on the door.",
+                    "While I was putting on my coat, the neighbor knocked at the door.",
+                    "While I was putting my coat on, the neighbor knocked at the door.",
+                    "As I was putting on my coat, the neighbor knocked at the door.",
+                    "As I was putting my coat on, the neighbor knocked at the door."
+                  ],
+                  "items": [
+                    "fr.verb.frapper",
+                    "fr.chunk.pendant-que",
+                    "fr.verb.mettre",
+                    "fr.rule.going-on-and-event"
+                  ]
+                },
+                {
+                  "prompt": "Julien m’a emprunté dix euros. Je vais lui demander l’argent demain.",
+                  "target": true,
+                  "answers": [
+                    "Julien borrowed ten euros from me. I am going to ask him for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I am going to ask him for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I am going to ask him for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I am going to ask for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I am going to ask for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I am going to ask for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I’m going to ask him for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I’m going to ask him for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I’m going to ask him for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I’m going to ask for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I’m going to ask for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I’m going to ask for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I will ask him for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I will ask him for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I will ask him for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I will ask for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I will ask for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I will ask for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I’ll ask him for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I’ll ask him for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I’ll ask him for my money tomorrow.",
+                    "Julien borrowed ten euros from me. I’ll ask for the money tomorrow.",
+                    "Julien borrowed ten euros from me. I’ll ask for the money back tomorrow.",
+                    "Julien borrowed ten euros from me. I’ll ask for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I am going to ask him for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I am going to ask him for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I am going to ask him for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I am going to ask for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I am going to ask for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I am going to ask for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’m going to ask him for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’m going to ask him for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I’m going to ask him for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’m going to ask for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’m going to ask for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I’m going to ask for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I will ask him for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I will ask him for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I will ask him for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I will ask for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I will ask for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I will ask for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’ll ask him for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’ll ask him for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I’ll ask him for my money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’ll ask for the money tomorrow.",
+                    "Julien borrowed 10 euros from me. I’ll ask for the money back tomorrow.",
+                    "Julien borrowed 10 euros from me. I’ll ask for my money tomorrow.",
+                    "Julien borrowed €10 from me. I am going to ask him for the money tomorrow.",
+                    "Julien borrowed €10 from me. I am going to ask him for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I am going to ask him for my money tomorrow.",
+                    "Julien borrowed €10 from me. I am going to ask for the money tomorrow.",
+                    "Julien borrowed €10 from me. I am going to ask for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I am going to ask for my money tomorrow.",
+                    "Julien borrowed €10 from me. I’m going to ask him for the money tomorrow.",
+                    "Julien borrowed €10 from me. I’m going to ask him for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I’m going to ask him for my money tomorrow.",
+                    "Julien borrowed €10 from me. I’m going to ask for the money tomorrow.",
+                    "Julien borrowed €10 from me. I’m going to ask for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I’m going to ask for my money tomorrow.",
+                    "Julien borrowed €10 from me. I will ask him for the money tomorrow.",
+                    "Julien borrowed €10 from me. I will ask him for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I will ask him for my money tomorrow.",
+                    "Julien borrowed €10 from me. I will ask for the money tomorrow.",
+                    "Julien borrowed €10 from me. I will ask for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I will ask for my money tomorrow.",
+                    "Julien borrowed €10 from me. I’ll ask him for the money tomorrow.",
+                    "Julien borrowed €10 from me. I’ll ask him for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I’ll ask him for my money tomorrow.",
+                    "Julien borrowed €10 from me. I’ll ask for the money tomorrow.",
+                    "Julien borrowed €10 from me. I’ll ask for the money back tomorrow.",
+                    "Julien borrowed €10 from me. I’ll ask for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I am going to ask him for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I am going to ask him for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I am going to ask him for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I am going to ask for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I am going to ask for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I am going to ask for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’m going to ask him for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’m going to ask him for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I’m going to ask him for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’m going to ask for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’m going to ask for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I’m going to ask for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I will ask him for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I will ask him for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I will ask him for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I will ask for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I will ask for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I will ask for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’ll ask him for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’ll ask him for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I’ll ask him for my money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’ll ask for the money tomorrow.",
+                    "Julien has borrowed ten euros from me. I’ll ask for the money back tomorrow.",
+                    "Julien has borrowed ten euros from me. I’ll ask for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I am going to ask him for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I am going to ask him for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I am going to ask him for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I am going to ask for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I am going to ask for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I am going to ask for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’m going to ask him for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’m going to ask him for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’m going to ask him for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’m going to ask for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’m going to ask for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’m going to ask for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I will ask him for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I will ask him for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I will ask him for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I will ask for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I will ask for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I will ask for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’ll ask him for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’ll ask him for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’ll ask him for my money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’ll ask for the money tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’ll ask for the money back tomorrow.",
+                    "Julien has borrowed 10 euros from me. I’ll ask for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I am going to ask him for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I am going to ask him for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I am going to ask him for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I am going to ask for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I am going to ask for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I am going to ask for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I’m going to ask him for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I’m going to ask him for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I’m going to ask him for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I’m going to ask for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I’m going to ask for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I’m going to ask for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I will ask him for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I will ask him for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I will ask him for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I will ask for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I will ask for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I will ask for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I’ll ask him for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I’ll ask him for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I’ll ask him for my money tomorrow.",
+                    "Julien has borrowed €10 from me. I’ll ask for the money tomorrow.",
+                    "Julien has borrowed €10 from me. I’ll ask for the money back tomorrow.",
+                    "Julien has borrowed €10 from me. I’ll ask for my money tomorrow.",
+                    "Julien borrowed ten euros from me. Tomorrow, I am going to ask him for the money.",
+                    "Julien borrowed ten euros from me. Tomorrow, I am going to ask him for the money back.",
+                    "Julien borrowed ten euros from me. Tomorrow, I’m going to ask him for the money.",
+                    "Julien borrowed ten euros from me. Tomorrow, I’m going to ask him for the money back.",
+                    "Julien borrowed ten euros from me. Tomorrow, I will ask him for the money.",
+                    "Julien borrowed ten euros from me. Tomorrow, I will ask him for the money back.",
+                    "Julien borrowed ten euros from me. Tomorrow, I’ll ask him for the money.",
+                    "Julien borrowed ten euros from me. Tomorrow, I’ll ask him for the money back.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I am going to ask him for the money.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I am going to ask him for the money back.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I’m going to ask him for the money.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I’m going to ask him for the money back.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I will ask him for the money.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I will ask him for the money back.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I’ll ask him for the money.",
+                    "Julien borrowed 10 euros from me. Tomorrow, I’ll ask him for the money back.",
+                    "Julien borrowed €10 from me. Tomorrow, I am going to ask him for the money.",
+                    "Julien borrowed €10 from me. Tomorrow, I am going to ask him for the money back.",
+                    "Julien borrowed €10 from me. Tomorrow, I’m going to ask him for the money.",
+                    "Julien borrowed €10 from me. Tomorrow, I’m going to ask him for the money back.",
+                    "Julien borrowed €10 from me. Tomorrow, I will ask him for the money.",
+                    "Julien borrowed €10 from me. Tomorrow, I will ask him for the money back.",
+                    "Julien borrowed €10 from me. Tomorrow, I’ll ask him for the money.",
+                    "Julien borrowed €10 from me. Tomorrow, I’ll ask him for the money back.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I am going to ask him for the money.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I am going to ask him for the money back.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I’m going to ask him for the money.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I’m going to ask him for the money back.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I will ask him for the money.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I will ask him for the money back.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I’ll ask him for the money.",
+                    "Julien has borrowed ten euros from me. Tomorrow, I’ll ask him for the money back.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I am going to ask him for the money.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I am going to ask him for the money back.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I’m going to ask him for the money.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I’m going to ask him for the money back.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I will ask him for the money.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I will ask him for the money back.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I’ll ask him for the money.",
+                    "Julien has borrowed 10 euros from me. Tomorrow, I’ll ask him for the money back.",
+                    "Julien has borrowed €10 from me. Tomorrow, I am going to ask him for the money.",
+                    "Julien has borrowed €10 from me. Tomorrow, I am going to ask him for the money back.",
+                    "Julien has borrowed €10 from me. Tomorrow, I’m going to ask him for the money.",
+                    "Julien has borrowed €10 from me. Tomorrow, I’m going to ask him for the money back.",
+                    "Julien has borrowed €10 from me. Tomorrow, I will ask him for the money.",
+                    "Julien has borrowed €10 from me. Tomorrow, I will ask him for the money back.",
+                    "Julien has borrowed €10 from me. Tomorrow, I’ll ask him for the money.",
+                    "Julien has borrowed €10 from me. Tomorrow, I’ll ask him for the money back."
+                  ],
+                  "items": [
+                    "fr.verb.emprunter",
+                    "fr.verb.demander",
+                    "fr.rule.me-te-nous-vous",
+                    "fr.rule.indirect-object-pronouns",
+                    "fr.rule.object-pronoun-place"
+                  ]
+                },
+                {
+                  "prompt": "Ma cousine a la même taille que moi, mais elle est plus mince.",
+                  "target": true,
+                  "answers": [
+                    "My cousin is the same height as me, but she is slimmer.",
+                    "My cousin is the same height as me, but she is thinner.",
+                    "My cousin is the same height as me, but she is more slender.",
+                    "My cousin is the same height as me, but she is skinnier.",
+                    "My cousin is the same height as me, but she’s slimmer.",
+                    "My cousin is the same height as me, but she’s thinner.",
+                    "My cousin is the same height as me, but she’s more slender.",
+                    "My cousin is the same height as me, but she’s skinnier.",
+                    "My cousin is the same height as I am, but she is slimmer.",
+                    "My cousin is the same height as I am, but she is thinner.",
+                    "My cousin is the same height as I am, but she is more slender.",
+                    "My cousin is the same height as I am, but she is skinnier.",
+                    "My cousin is the same height as I am, but she’s slimmer.",
+                    "My cousin is the same height as I am, but she’s thinner.",
+                    "My cousin is the same height as I am, but she’s more slender.",
+                    "My cousin is the same height as I am, but she’s skinnier.",
+                    "My cousin is the same height as I, but she is slimmer.",
+                    "My cousin is the same height as I, but she is thinner.",
+                    "My cousin is the same height as I, but she is more slender.",
+                    "My cousin is the same height as I, but she is skinnier.",
+                    "My cousin is the same height as I, but she’s slimmer.",
+                    "My cousin is the same height as I, but she’s thinner.",
+                    "My cousin is the same height as I, but she’s more slender.",
+                    "My cousin is the same height as I, but she’s skinnier.",
+                    "My cousin is the same size as me, but she is slimmer.",
+                    "My cousin is the same size as me, but she is thinner.",
+                    "My cousin is the same size as me, but she is more slender.",
+                    "My cousin is the same size as me, but she is skinnier.",
+                    "My cousin is the same size as me, but she’s slimmer.",
+                    "My cousin is the same size as me, but she’s thinner.",
+                    "My cousin is the same size as me, but she’s more slender.",
+                    "My cousin is the same size as me, but she’s skinnier.",
+                    "My cousin is the same size as I am, but she is slimmer.",
+                    "My cousin is the same size as I am, but she is thinner.",
+                    "My cousin is the same size as I am, but she is more slender.",
+                    "My cousin is the same size as I am, but she is skinnier.",
+                    "My cousin is the same size as I am, but she’s slimmer.",
+                    "My cousin is the same size as I am, but she’s thinner.",
+                    "My cousin is the same size as I am, but she’s more slender.",
+                    "My cousin is the same size as I am, but she’s skinnier.",
+                    "My cousin is the same size as I, but she is slimmer.",
+                    "My cousin is the same size as I, but she is thinner.",
+                    "My cousin is the same size as I, but she is more slender.",
+                    "My cousin is the same size as I, but she is skinnier.",
+                    "My cousin is the same size as I, but she’s slimmer.",
+                    "My cousin is the same size as I, but she’s thinner.",
+                    "My cousin is the same size as I, but she’s more slender.",
+                    "My cousin is the same size as I, but she’s skinnier.",
+                    "My cousin has the same height as me, but she is slimmer.",
+                    "My cousin has the same height as me, but she is thinner.",
+                    "My cousin has the same height as me, but she is more slender.",
+                    "My cousin has the same height as me, but she is skinnier.",
+                    "My cousin has the same height as me, but she’s slimmer.",
+                    "My cousin has the same height as me, but she’s thinner.",
+                    "My cousin has the same height as me, but she’s more slender.",
+                    "My cousin has the same height as me, but she’s skinnier.",
+                    "My cousin has the same height as I am, but she is slimmer.",
+                    "My cousin has the same height as I am, but she is thinner.",
+                    "My cousin has the same height as I am, but she is more slender.",
+                    "My cousin has the same height as I am, but she is skinnier.",
+                    "My cousin has the same height as I am, but she’s slimmer.",
+                    "My cousin has the same height as I am, but she’s thinner.",
+                    "My cousin has the same height as I am, but she’s more slender.",
+                    "My cousin has the same height as I am, but she’s skinnier.",
+                    "My cousin has the same height as I, but she is slimmer.",
+                    "My cousin has the same height as I, but she is thinner.",
+                    "My cousin has the same height as I, but she is more slender.",
+                    "My cousin has the same height as I, but she is skinnier.",
+                    "My cousin has the same height as I, but she’s slimmer.",
+                    "My cousin has the same height as I, but she’s thinner.",
+                    "My cousin has the same height as I, but she’s more slender.",
+                    "My cousin has the same height as I, but she’s skinnier.",
+                    "My cousin is as tall as me, but she is slimmer.",
+                    "My cousin is as tall as me, but she is thinner.",
+                    "My cousin is as tall as me, but she is more slender.",
+                    "My cousin is as tall as me, but she is skinnier.",
+                    "My cousin is as tall as me, but she’s slimmer.",
+                    "My cousin is as tall as me, but she’s thinner.",
+                    "My cousin is as tall as me, but she’s more slender.",
+                    "My cousin is as tall as me, but she’s skinnier.",
+                    "My cousin is as tall as I am, but she is slimmer.",
+                    "My cousin is as tall as I am, but she is thinner.",
+                    "My cousin is as tall as I am, but she is more slender.",
+                    "My cousin is as tall as I am, but she is skinnier.",
+                    "My cousin is as tall as I am, but she’s slimmer.",
+                    "My cousin is as tall as I am, but she’s thinner.",
+                    "My cousin is as tall as I am, but she’s more slender.",
+                    "My cousin is as tall as I am, but she’s skinnier.",
+                    "My cousin is as tall as I, but she is slimmer.",
+                    "My cousin is as tall as I, but she is thinner.",
+                    "My cousin is as tall as I, but she is more slender.",
+                    "My cousin is as tall as I, but she is skinnier.",
+                    "My cousin is as tall as I, but she’s slimmer.",
+                    "My cousin is as tall as I, but she’s thinner.",
+                    "My cousin is as tall as I, but she’s more slender.",
+                    "My cousin is as tall as I, but she’s skinnier.",
+                    "My cousin is just as tall as me, but she is slimmer.",
+                    "My cousin is just as tall as me, but she is thinner.",
+                    "My cousin is just as tall as me, but she is more slender.",
+                    "My cousin is just as tall as me, but she is skinnier.",
+                    "My cousin is just as tall as me, but she’s slimmer.",
+                    "My cousin is just as tall as me, but she’s thinner.",
+                    "My cousin is just as tall as me, but she’s more slender.",
+                    "My cousin is just as tall as me, but she’s skinnier.",
+                    "My cousin is just as tall as I am, but she is slimmer.",
+                    "My cousin is just as tall as I am, but she is thinner.",
+                    "My cousin is just as tall as I am, but she is more slender.",
+                    "My cousin is just as tall as I am, but she is skinnier.",
+                    "My cousin is just as tall as I am, but she’s slimmer.",
+                    "My cousin is just as tall as I am, but she’s thinner.",
+                    "My cousin is just as tall as I am, but she’s more slender.",
+                    "My cousin is just as tall as I am, but she’s skinnier.",
+                    "My cousin is just as tall as I, but she is slimmer.",
+                    "My cousin is just as tall as I, but she is thinner.",
+                    "My cousin is just as tall as I, but she is more slender.",
+                    "My cousin is just as tall as I, but she is skinnier.",
+                    "My cousin is just as tall as I, but she’s slimmer.",
+                    "My cousin is just as tall as I, but she’s thinner.",
+                    "My cousin is just as tall as I, but she’s more slender.",
+                    "My cousin is just as tall as I, but she’s skinnier."
+                  ],
+                  "items": [
+                    "fr.noun.taille",
+                    "fr.word.meme",
+                    "fr.word.mince",
+                    "fr.rule.le-meme-que",
+                    "fr.rule.que-moi"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Écoutez chaque phrase et écrivez-la. Vous pouvez écouter une phrase autant de fois que vous voulez.",
+                "english": "Listen to each sentence, and write it down. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "D’abord, nous avons visité le musée, et ensuite, nous avons pris le bus.",
+                "Quand mon père était petit, il y avait une école dans ce village.",
+                "Je dormais dans le jardin quand mon frère a crié.",
+                "Je ne la connais pas, mais je lui ai écrit un message.",
+                "Ce chemin est plus long, mais il est moins difficile.",
+                "Nous avons le même professeur que l’année dernière."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French about your past. First say what you did last weekend. Say where you went, what you did there, and one thing that you did not do. Then say what your home was like when you were eight. You can begin with *Quand j’avais huit ans*. Compare that home with your home today, with *plus*, *moins*, or *aussi*. Last, tell of a day when something went wrong. Say where you were and what you were doing, and then say what happened. Use *soudain* or *tout à coup*. In one of the sentences, use *le*, *la*, *les*, *lui*, or *leur* in place of a noun that you have already named. Write the forms that fit you, such as *je suis allé* or *je suis allée*. You may invent what you tell.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.passe-compose-avoir",
+                    "fr.rule.passe-compose-etre",
+                    "fr.rule.passe-compose-negation",
+                    "fr.rule.imperfect-formation",
+                    "fr.rule.imperfect-il-y-avait",
+                    "fr.rule.scene-and-event",
+                    "fr.rule.going-on-and-event",
+                    "fr.rule.direct-object-pronouns",
+                    "fr.rule.indirect-object-pronouns",
+                    "fr.rule.comparative-adjective"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
