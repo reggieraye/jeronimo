@@ -30,4 +30,5 @@ A recording is read by a voice of either sex, so its speaker never says which th
 
 - It takes an i or a u with or without its circumflex (*connait*, *plait*, *diner*, *aout*), except in *sûr*, *dû*, *mûr*, and *jeûne*. No answer list needs the second spelling for that.
 - It takes *œ* typed as *oe*.
+- It takes *clef* for *clé*, and *clefs* for *clés*.
 - It does not drop a hyphen. An answer with *week-end* lists *weekend* as well.

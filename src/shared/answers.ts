@@ -13,6 +13,8 @@ function tidy(text: string): string {
     .replace(/œ/g, 'oe')
     .replace(/Œ/g, 'Oe')
     .replace(/æ/g, 'ae')
+    // French spells the word for a key in two ways, clé and clef, and both are right.
+    .replace(/(?<![\p{L}])([Cc])lef(s?)(?![\p{L}])/gu, '$1lé$2')
     // French spelling since 1990 writes i and u without the circumflex, as in connait, diner, and aout, and both spellings are right.
     // The few words that the circumflex tells apart from another word keep it.
     .replace(/[\p{L}]+/gu, (word) => (/[îûÎÛ]/.test(word) && !KEEPS_CIRCUMFLEX.test(word) ? word.replace(/î/g, 'i').replace(/û/g, 'u').replace(/Î/g, 'I').replace(/Û/g, 'U') : word))

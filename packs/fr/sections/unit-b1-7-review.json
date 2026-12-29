@@ -1,0 +1,1146 @@
+{
+  "id": "unit-b1-7-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: verbs, adjectives, and their prepositions",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase sans les mots entre parenthèses. Pour une chose ou une action, utilisez « y ». Pour une personne, utilisez un pronom avant le verbe, ou un pronom après « à ». C’est le verbe qui décide. Ne changez rien d’autre.",
+                "english": "Write the sentence again without the words in parentheses. For a thing or an action, use *y*. For a person, use a pronoun before the verb, or a pronoun after *à*. The verb decides. Change nothing else."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Vous pensez (à votre voyage) ?",
+                  "answers": [
+                    "Vous y pensez ?"
+                  ],
+                  "items": [
+                    "fr.chunk.penser-a",
+                    "fr.rule.y-for-a-thing-a-lui-for-a-person"
+                  ]
+                },
+                {
+                  "prompt": "Elle s’habitue (à ses nouveaux voisins).",
+                  "answers": [
+                    "Elle s’habitue à eux."
+                  ],
+                  "items": [
+                    "fr.verb.s-habituer-a",
+                    "fr.rule.lui-before-or-a-lui-after"
+                  ]
+                },
+                {
+                  "prompt": "Cette robe ne plaît pas (à mes sœurs).",
+                  "answers": [
+                    "Cette robe ne leur plaît pas."
+                  ],
+                  "items": [
+                    "fr.verb.plaire",
+                    "fr.rule.lui-before-or-a-lui-after"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons renoncé (à déménager).",
+                  "answers": [
+                    "Nous y avons renoncé."
+                  ],
+                  "items": [
+                    "fr.verb.renoncer-a",
+                    "fr.rule.y-for-a-thing-a-lui-for-a-person"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase sans les mots entre parenthèses. Pour une chose ou une action, utilisez « en ». Pour une personne, utilisez « de » ou « d’ » avec « lui », « elle », « eux » ou « elles ». Ne changez rien d’autre.",
+                "english": "Write the sentence again without the words in parentheses. For a thing or an action, use *en*. For a person, use *de* or *d’* with *lui*, *elle*, *eux*, or *elles*. Change nothing else."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Elle s’approche (du feu).",
+                  "answers": [
+                    "Elle s’en approche."
+                  ],
+                  "items": [
+                    "fr.verb.s-approcher-de",
+                    "fr.rule.en-or-de-lui"
+                  ]
+                },
+                {
+                  "prompt": "Je me méfie (de ces vendeurs).",
+                  "answers": [
+                    "Je me méfie d’eux."
+                  ],
+                  "items": [
+                    "fr.verb.se-mefier-de",
+                    "fr.rule.en-or-de-lui"
+                  ]
+                },
+                {
+                  "prompt": "Ils se sont occupés (de leur grand-mère).",
+                  "answers": [
+                    "Ils se sont occupés d’elle."
+                  ],
+                  "items": [
+                    "fr.verb.s-occuper-de",
+                    "fr.rule.en-or-de-lui"
+                  ]
+                },
+                {
+                  "prompt": "Nous sommes contents (des résultats).",
+                  "answers": [
+                    "Nous en sommes contents."
+                  ],
+                  "items": [
+                    "fr.rule.pronouns-after-an-adjective"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la question avec « à quoi », « à qui », « de quoi » ou « de qui ». Utilisez chaque expression une seule fois. Regardez le verbe, et regardez si la réponse parle d’une personne ou d’une chose. Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Fill in the gap in the question with *à quoi*, *à qui*, *de quoi*, or *de qui*. Use each expression only once. Look at the verb, and see whether the answer speaks of a person or of a thing. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "— ___ te plains-tu ? — Ma chambre est trop froide.",
+                  "answers": [
+                    "de quoi",
+                    "De quoi",
+                    "— de quoi te plains-tu ?",
+                    "— De quoi te plains-tu ? — Ma chambre est trop froide."
+                  ],
+                  "items": [
+                    "fr.verb.se-plaindre-de",
+                    "fr.rule.de-quoi-or-de-qui"
+                  ]
+                },
+                {
+                  "prompt": "— ___ écris-tu ? — Ma tante attend une lettre.",
+                  "answers": [
+                    "à qui",
+                    "À qui",
+                    "— à qui écris-tu ?",
+                    "— À qui écris-tu ? — Ma tante attend une lettre."
+                  ],
+                  "items": [
+                    "fr.rule.a-quoi-or-a-qui"
+                  ]
+                },
+                {
+                  "prompt": "— ___ a-t-il renoncé ? — Le voyage coûtait trop cher.",
+                  "answers": [
+                    "à quoi",
+                    "À quoi",
+                    "— à quoi a-t-il renoncé ?",
+                    "— À quoi a-t-il renoncé ? — Le voyage coûtait trop cher."
+                  ],
+                  "items": [
+                    "fr.verb.renoncer-a",
+                    "fr.rule.a-quoi-or-a-qui"
+                  ]
+                },
+                {
+                  "prompt": "— ___ vous occupez-vous ? — Mes parents sont très vieux.",
+                  "answers": [
+                    "de qui",
+                    "De qui",
+                    "— de qui vous occupez-vous ?",
+                    "— De qui vous occupez-vous ? — Mes parents sont très vieux."
+                  ],
+                  "items": [
+                    "fr.verb.s-occuper-de",
+                    "fr.rule.de-quoi-or-de-qui"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Faites une seule phrase. Gardez toute la première phrase. Utilisez « dont », ou une préposition avec « qui » pour une personne, ou une préposition avec la bonne forme de « lequel » pour une chose. Avec « à » et « de », « lequel » change parfois, comme dans « auquel » et « duquel ». Par exemple, « C’est un stylo. J’écris avec ce stylo. » devient « C’est un stylo avec lequel j’écris. »",
+                "english": "Make one sentence. Keep the whole of the first sentence. Use *dont*, or a preposition with *qui* for a person, or a preposition with the right form of *lequel* for a thing. After *à* and *de*, *lequel* sometimes changes, as in *auquel* and *duquel*. For example, *C’est un stylo. J’écris avec ce stylo.* becomes *C’est un stylo avec lequel j’écris.*"
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "C’est une voisine. Je joue aux cartes avec cette voisine.",
+                  "answers": [
+                    "C’est une voisine avec qui je joue aux cartes."
+                  ],
+                  "items": [
+                    "fr.rule.qui-after-a-preposition"
+                  ]
+                },
+                {
+                  "prompt": "Voici un vieux tapis. J’ai caché la clé sous ce tapis.",
+                  "answers": [
+                    "Voici un vieux tapis sous lequel j’ai caché la clé."
+                  ],
+                  "items": [
+                    "fr.rule.lequel-after-a-preposition"
+                  ]
+                },
+                {
+                  "prompt": "Ce sont deux petites réunions. J’ai assisté à ces réunions.",
+                  "answers": [
+                    "Ce sont deux petites réunions auxquelles j’ai assisté."
+                  ],
+                  "items": [
+                    "fr.word.auquel",
+                    "fr.verb.assister-a",
+                    "fr.rule.auquel-after-a"
+                  ]
+                },
+                {
+                  "prompt": "Voilà un grand couteau. Je me sers souvent de ce couteau.",
+                  "answers": [
+                    "Voilà un grand couteau dont je me sers souvent."
+                  ],
+                  "items": [
+                    "fr.verb.se-servir-de",
+                    "fr.rule.dont-or-duquel"
+                  ]
+                },
+                {
+                  "prompt": "C’est une petite église. Il y a des arbres autour de cette église.",
+                  "answers": [
+                    "C’est une petite église autour de laquelle il y a des arbres."
+                  ],
+                  "items": [
+                    "fr.word.duquel",
+                    "fr.chunk.autour-de",
+                    "fr.rule.dont-or-duquel"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase avec « à », « au », « aux », « de », « du », « des » ou « d’ ». Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Fill in the gap with *à*, *au*, *aux*, *de*, *du*, *des*, or *d’*. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Nous sommes habitués ___ bruit des voitures.",
+                  "answers": [
+                    "au",
+                    "Au",
+                    "au bruit",
+                    "Au bruit",
+                    "au bruit des voitures",
+                    "Au bruit des voitures",
+                    "Nous sommes habitués au bruit des voitures."
+                  ],
+                  "items": [
+                    "fr.word.habitue",
+                    "fr.rule.adjectives-with-a"
+                  ]
+                },
+                {
+                  "prompt": "Ma nièce est fière ___ avoir réparé la machine.",
+                  "answers": [
+                    "d’",
+                    "D’",
+                    "d’avoir",
+                    "D’avoir",
+                    "d’avoir réparé la machine",
+                    "D’avoir réparé la machine",
+                    "Ma nièce est fière d’avoir réparé la machine."
+                  ],
+                  "items": [
+                    "fr.word.fier",
+                    "fr.noun.neveu",
+                    "fr.rule.adjectives-with-de"
+                  ]
+                },
+                {
+                  "prompt": "Léa est toujours la première ___ rire.",
+                  "answers": [
+                    "à",
+                    "À",
+                    "à rire",
+                    "À rire",
+                    "Léa est toujours la première à rire."
+                  ],
+                  "items": [
+                    "fr.rule.adjectives-with-a"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase. Commencez par la chose, et changez ce qu’il faut changer. Par exemple, « Il est facile de faire ce gâteau. » devient « Ce gâteau est facile à faire. »",
+                "english": "Write the sentence again. Begin with the thing, and change what must be changed. For example, *Il est facile de faire ce gâteau.* becomes *Ce gâteau est facile à faire.*"
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Il est difficile de déchiffrer cette écriture.",
+                  "answers": [
+                    "Cette écriture est difficile à déchiffrer.",
+                    "cette écriture est difficile à déchiffrer."
+                  ],
+                  "items": [
+                    "fr.verb.dechiffrer",
+                    "fr.noun.ecriture",
+                    "fr.rule.facile-a-or-facile-de"
+                  ]
+                },
+                {
+                  "prompt": "Il est impossible d’ouvrir ces tiroirs.",
+                  "answers": [
+                    "Ces tiroirs sont impossibles à ouvrir.",
+                    "ces tiroirs sont impossibles à ouvrir."
+                  ],
+                  "items": [
+                    "fr.noun.tiroir",
+                    "fr.rule.facile-a-or-facile-de"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase avec un des deux choix entre parenthèses, comme dans un texte écrit avec soin. Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Fill in the gap with one of the two choices in parentheses, as in careful writing. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Voici ma belle-sœur. ___ fonctionnaire. (c’est, elle est)",
+                  "answers": [
+                    "elle est",
+                    "Elle est",
+                    "Elle est fonctionnaire.",
+                    "Voici ma belle-sœur. Elle est fonctionnaire.",
+                    "elle est fonctionnaire."
+                  ],
+                  "items": [
+                    "fr.noun.belle-soeur",
+                    "fr.noun.fonctionnaire",
+                    "fr.rule.cest-un-medecin-or-il-est-medecin"
+                  ]
+                },
+                {
+                  "prompt": "Tu connais Hugo ? ___ un violoniste très doué. (c’est, il est)",
+                  "answers": [
+                    "c’est",
+                    "C’est",
+                    "C’est un violoniste très doué.",
+                    "Tu connais Hugo ? C’est un violoniste très doué.",
+                    "c’est un violoniste très doué."
+                  ],
+                  "items": [
+                    "fr.noun.violoniste",
+                    "fr.word.doue",
+                    "fr.rule.cest-un-bon-medecin"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons visité la mosquée. ___ très belle. (c’est, elle est)",
+                  "answers": [
+                    "elle est",
+                    "Elle est",
+                    "Elle est très belle.",
+                    "Nous avons visité la mosquée. Elle est très belle.",
+                    "elle est très belle."
+                  ],
+                  "items": [
+                    "fr.noun.mosquee",
+                    "fr.rule.il-est-grand-or-cest-beau"
+                  ]
+                },
+                {
+                  "prompt": "Marcher sous la pluie, ___ agréable. (c’est, il est)",
+                  "answers": [
+                    "c’est",
+                    "C’est",
+                    "c’est agréable",
+                    "C’est agréable",
+                    "Marcher sous la pluie, c’est agréable."
+                  ],
+                  "items": [
+                    "fr.word.agreable",
+                    "fr.rule.il-est-grand-or-cest-beau"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "She cares about her friends, and she often writes to them.",
+                  "answers": [
+                    "Elle tient à ses amis, et elle leur écrit souvent.",
+                    "Elle tient à ses amis, et leur écrit souvent.",
+                    "Elle tient à ses amies, et elle leur écrit souvent.",
+                    "Elle tient à ses amies, et leur écrit souvent.",
+                    "Elle est attachée à ses amis, et elle leur écrit souvent.",
+                    "Elle est attachée à ses amis, et leur écrit souvent.",
+                    "Elle est attachée à ses amies, et elle leur écrit souvent.",
+                    "Elle est attachée à ses amies, et leur écrit souvent.",
+                    "Elle tient beaucoup à ses amis, et elle leur écrit souvent.",
+                    "Elle tient beaucoup à ses amis, et leur écrit souvent.",
+                    "Elle tient beaucoup à ses amies, et elle leur écrit souvent.",
+                    "Elle tient beaucoup à ses amies, et leur écrit souvent."
+                  ],
+                  "items": [
+                    "fr.chunk.tenir-a",
+                    "fr.rule.lui-before-or-a-lui-after"
+                  ]
+                },
+                {
+                  "prompt": "We remember this trip. (Use the verb se rappeler.)",
+                  "answers": [
+                    "Nous nous rappelons ce voyage.",
+                    "Nous nous rappelons ce voyage-là.",
+                    "Nous nous rappelons ce voyage-ci.",
+                    "On se rappelle ce voyage.",
+                    "On se rappelle ce voyage-là.",
+                    "On se rappelle ce voyage-ci.",
+                    "Nous, on se rappelle ce voyage.",
+                    "Nous, on se rappelle ce voyage-là.",
+                    "Nous, on se rappelle ce voyage-ci."
+                  ],
+                  "items": [
+                    "fr.verb.se-rappeler",
+                    "fr.rule.se-souvenir-or-se-rappeler"
+                  ]
+                },
+                {
+                  "prompt": "We got the wrong bus, and we are ashamed of it.",
+                  "answers": [
+                    "Nous nous sommes trompés de bus, et nous en avons honte.",
+                    "Nous nous sommes trompés de bus, et on en a honte.",
+                    "Nous nous sommes trompés d’autobus, et nous en avons honte.",
+                    "Nous nous sommes trompés d’autobus, et on en a honte.",
+                    "Nous nous sommes trompées de bus, et nous en avons honte.",
+                    "Nous nous sommes trompées de bus, et on en a honte.",
+                    "Nous nous sommes trompées d’autobus, et nous en avons honte.",
+                    "Nous nous sommes trompées d’autobus, et on en a honte.",
+                    "On s’est trompés de bus, et on en a honte.",
+                    "On s’est trompés de bus, et nous en avons honte.",
+                    "On s’est trompés d’autobus, et on en a honte.",
+                    "On s’est trompés d’autobus, et nous en avons honte.",
+                    "On s’est trompé de bus, et on en a honte.",
+                    "On s’est trompé de bus, et nous en avons honte.",
+                    "On s’est trompé d’autobus, et on en a honte.",
+                    "On s’est trompé d’autobus, et nous en avons honte.",
+                    "On s’est trompées de bus, et on en a honte.",
+                    "On s’est trompées de bus, et nous en avons honte.",
+                    "On s’est trompées d’autobus, et on en a honte.",
+                    "On s’est trompées d’autobus, et nous en avons honte.",
+                    "Nous avons pris le mauvais bus, et nous en avons honte.",
+                    "On a pris le mauvais bus, et on en a honte."
+                  ],
+                  "items": [
+                    "fr.chunk.avoir-honte-de",
+                    "fr.rule.changer-de-and-manquer-de",
+                    "fr.rule.en-or-de-lui"
+                  ]
+                },
+                {
+                  "prompt": "The woman I am talking to is my sister-in-law.",
+                  "answers": [
+                    "La femme à qui je parle est ma belle-sœur.",
+                    "La femme à laquelle je parle est ma belle-sœur.",
+                    "La femme à qui je suis en train de parler est ma belle-sœur.",
+                    "La femme avec qui je parle est ma belle-sœur.",
+                    "La femme avec laquelle je parle est ma belle-sœur.",
+                    "La dame à qui je parle est ma belle-sœur.",
+                    "La dame à laquelle je parle est ma belle-sœur.",
+                    "La dame à qui je suis en train de parler est ma belle-sœur.",
+                    "La dame avec qui je parle est ma belle-sœur.",
+                    "La dame avec laquelle je parle est ma belle-sœur."
+                  ],
+                  "items": [
+                    "fr.noun.belle-soeur",
+                    "fr.rule.qui-after-a-preposition"
+                  ]
+                },
+                {
+                  "prompt": "My parents are proud of me, and I am proud of them.",
+                  "answers": [
+                    "Mes parents sont fiers de moi, et je suis fier d’eux.",
+                    "Mes parents sont fiers de moi, et je suis fière d’eux.",
+                    "Mes parents sont fiers de moi, et moi, je suis fier d’eux.",
+                    "Mes parents sont fiers de moi, et moi, je suis fière d’eux.",
+                    "Mes parents sont fiers de moi, et moi aussi, je suis fier d’eux.",
+                    "Mes parents sont fiers de moi, et moi aussi, je suis fière d’eux."
+                  ],
+                  "items": [
+                    "fr.word.fier",
+                    "fr.rule.adjectives-with-de",
+                    "fr.rule.pronouns-after-an-adjective"
+                  ]
+                },
+                {
+                  "prompt": "It is Sunday, and it is too early to get up.",
+                  "answers": [
+                    "C’est dimanche, et il est trop tôt pour se lever.",
+                    "C’est dimanche, et il est trop tôt pour me lever.",
+                    "C’est dimanche, et il est trop tôt pour nous lever.",
+                    "C’est dimanche, et il est trop tôt pour te lever.",
+                    "C’est dimanche, et il est trop tôt pour vous lever.",
+                    "C’est dimanche, et c’est trop tôt pour se lever.",
+                    "C’est dimanche, et c’est trop tôt pour me lever.",
+                    "C’est dimanche, et c’est trop tôt pour nous lever.",
+                    "C’est dimanche, et c’est trop tôt pour te lever.",
+                    "C’est dimanche, et c’est trop tôt pour vous lever.",
+                    "On est dimanche, et il est trop tôt pour se lever.",
+                    "On est dimanche, et il est trop tôt pour me lever.",
+                    "On est dimanche, et il est trop tôt pour nous lever.",
+                    "On est dimanche, et il est trop tôt pour te lever.",
+                    "On est dimanche, et il est trop tôt pour vous lever.",
+                    "On est dimanche, et c’est trop tôt pour se lever.",
+                    "On est dimanche, et c’est trop tôt pour me lever.",
+                    "On est dimanche, et c’est trop tôt pour nous lever.",
+                    "On est dimanche, et c’est trop tôt pour te lever.",
+                    "On est dimanche, et c’est trop tôt pour vous lever.",
+                    "Nous sommes dimanche, et il est trop tôt pour se lever.",
+                    "Nous sommes dimanche, et il est trop tôt pour me lever.",
+                    "Nous sommes dimanche, et il est trop tôt pour nous lever.",
+                    "Nous sommes dimanche, et il est trop tôt pour te lever.",
+                    "Nous sommes dimanche, et il est trop tôt pour vous lever.",
+                    "Nous sommes dimanche, et c’est trop tôt pour se lever.",
+                    "Nous sommes dimanche, et c’est trop tôt pour me lever.",
+                    "Nous sommes dimanche, et c’est trop tôt pour nous lever.",
+                    "Nous sommes dimanche, et c’est trop tôt pour te lever.",
+                    "Nous sommes dimanche, et c’est trop tôt pour vous lever.",
+                    "Aujourd’hui, c’est dimanche, et il est trop tôt pour se lever.",
+                    "Aujourd’hui, c’est dimanche, et il est trop tôt pour me lever.",
+                    "Aujourd’hui, c’est dimanche, et il est trop tôt pour nous lever.",
+                    "Aujourd’hui, c’est dimanche, et il est trop tôt pour te lever.",
+                    "Aujourd’hui, c’est dimanche, et il est trop tôt pour vous lever.",
+                    "Aujourd’hui, c’est dimanche, et c’est trop tôt pour se lever.",
+                    "Aujourd’hui, c’est dimanche, et c’est trop tôt pour me lever.",
+                    "Aujourd’hui, c’est dimanche, et c’est trop tôt pour nous lever.",
+                    "Aujourd’hui, c’est dimanche, et c’est trop tôt pour te lever.",
+                    "Aujourd’hui, c’est dimanche, et c’est trop tôt pour vous lever."
+                  ],
+                  "items": [
+                    "fr.rule.the-hour-the-day-and-il-est-important-de"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Un savant qui assistait à la réunion s’est évanoui.",
+                  "target": true,
+                  "answers": [
+                    "A scholar who was attending the meeting fainted.",
+                    "A scholar who was attending the meeting has fainted.",
+                    "A scholar who was attending the meeting passed out.",
+                    "A scholar who attended the meeting fainted.",
+                    "A scholar who attended the meeting has fainted.",
+                    "A scholar who attended the meeting passed out.",
+                    "A scholar who was at the meeting fainted.",
+                    "A scholar who was at the meeting has fainted.",
+                    "A scholar who was at the meeting passed out.",
+                    "A scholar who was present at the meeting fainted.",
+                    "A scholar who was present at the meeting has fainted.",
+                    "A scholar who was present at the meeting passed out.",
+                    "A scholar attending the meeting fainted.",
+                    "A scholar attending the meeting has fainted.",
+                    "A scholar attending the meeting passed out.",
+                    "A scholar at the meeting fainted.",
+                    "A scholar at the meeting has fainted.",
+                    "A scholar at the meeting passed out.",
+                    "A scientist who was attending the meeting fainted.",
+                    "A scientist who was attending the meeting has fainted.",
+                    "A scientist who was attending the meeting passed out.",
+                    "A scientist who attended the meeting fainted.",
+                    "A scientist who attended the meeting has fainted.",
+                    "A scientist who attended the meeting passed out.",
+                    "A scientist who was at the meeting fainted.",
+                    "A scientist who was at the meeting has fainted.",
+                    "A scientist who was at the meeting passed out.",
+                    "A scientist who was present at the meeting fainted.",
+                    "A scientist who was present at the meeting has fainted.",
+                    "A scientist who was present at the meeting passed out.",
+                    "A scientist attending the meeting fainted.",
+                    "A scientist attending the meeting has fainted.",
+                    "A scientist attending the meeting passed out.",
+                    "A scientist at the meeting fainted.",
+                    "A scientist at the meeting has fainted.",
+                    "A scientist at the meeting passed out."
+                  ],
+                  "items": [
+                    "fr.noun.savant",
+                    "fr.verb.assister-a",
+                    "fr.verb.s-evanouir"
+                  ]
+                },
+                {
+                  "prompt": "Je n’étais pas au courant de cette plainte.",
+                  "target": true,
+                  "answers": [
+                    "I did not know about this complaint.",
+                    "I did not know about that complaint.",
+                    "I didn’t know about this complaint.",
+                    "I didn’t know about that complaint.",
+                    "I was not aware of this complaint.",
+                    "I was not aware of that complaint.",
+                    "I wasn’t aware of this complaint.",
+                    "I wasn’t aware of that complaint.",
+                    "I had not heard of this complaint.",
+                    "I had not heard of that complaint.",
+                    "I hadn’t heard of this complaint.",
+                    "I hadn’t heard of that complaint.",
+                    "I had not heard about this complaint.",
+                    "I had not heard about that complaint.",
+                    "I hadn’t heard about this complaint.",
+                    "I hadn’t heard about that complaint.",
+                    "I was not informed of this complaint.",
+                    "I was not informed of that complaint.",
+                    "I wasn’t informed of this complaint.",
+                    "I wasn’t informed of that complaint.",
+                    "I was not informed about this complaint.",
+                    "I was not informed about that complaint.",
+                    "I wasn’t informed about this complaint.",
+                    "I wasn’t informed about that complaint."
+                  ],
+                  "items": [
+                    "fr.chunk.etre-au-courant-de",
+                    "fr.noun.plainte"
+                  ]
+                },
+                {
+                  "prompt": "Parmi les indices, il y a une épée sur laquelle un nom est gravé.",
+                  "target": true,
+                  "answers": [
+                    "Among the clues, there is a sword on which a name is engraved.",
+                    "Among the clues, there is a sword on which a name is carved.",
+                    "Among the clues, there is a sword with a name engraved on it.",
+                    "Among the clues, there is a sword with a name carved on it.",
+                    "Among the clues, there is a sword that has a name engraved on it.",
+                    "Among the clues, there is a sword that has a name carved on it.",
+                    "Among the clues, there is a sword which has a name engraved on it.",
+                    "Among the clues, there is a sword which has a name carved on it.",
+                    "Among the clues, there is a sword on which there is a name engraved.",
+                    "Among the clues, there is a sword on which there is a name carved.",
+                    "Among the clues, there’s a sword on which a name is engraved.",
+                    "Among the clues, there’s a sword on which a name is carved.",
+                    "Among the clues, there’s a sword with a name engraved on it.",
+                    "Among the clues, there’s a sword with a name carved on it.",
+                    "Among the clues, there’s a sword that has a name engraved on it.",
+                    "Among the clues, there’s a sword that has a name carved on it.",
+                    "Among the clues, there’s a sword which has a name engraved on it.",
+                    "Among the clues, there’s a sword which has a name carved on it.",
+                    "Among the clues, there’s a sword on which there is a name engraved.",
+                    "Among the clues, there’s a sword on which there is a name carved.",
+                    "Among the clues is a sword on which a name is engraved.",
+                    "Among the clues is a sword on which a name is carved.",
+                    "Among the clues is a sword with a name engraved on it.",
+                    "Among the clues is a sword with a name carved on it.",
+                    "Among the clues is a sword that has a name engraved on it.",
+                    "Among the clues is a sword that has a name carved on it.",
+                    "Among the clues is a sword which has a name engraved on it.",
+                    "Among the clues is a sword which has a name carved on it.",
+                    "Among the clues is a sword on which there is a name engraved.",
+                    "Among the clues is a sword on which there is a name carved.",
+                    "There is a sword among the clues on which a name is engraved.",
+                    "There is a sword among the clues on which a name is carved.",
+                    "There is a sword among the clues with a name engraved on it.",
+                    "There is a sword among the clues with a name carved on it.",
+                    "There is a sword among the clues that has a name engraved on it.",
+                    "There is a sword among the clues that has a name carved on it.",
+                    "There is a sword among the clues which has a name engraved on it.",
+                    "There is a sword among the clues which has a name carved on it.",
+                    "There is a sword among the clues on which there is a name engraved.",
+                    "There is a sword among the clues on which there is a name carved."
+                  ],
+                  "items": [
+                    "fr.word.parmi",
+                    "fr.noun.indice",
+                    "fr.noun.epee",
+                    "fr.verb.graver",
+                    "fr.rule.lequel-after-a-preposition"
+                  ]
+                },
+                {
+                  "prompt": "Les maçons enduisent les murs d’argile avant la saison des pluies.",
+                  "target": true,
+                  "answers": [
+                    "The masons coat the walls with clay before the rainy season.",
+                    "The masons coat the walls with clay before the rains.",
+                    "The masons coat the walls in clay before the rainy season.",
+                    "The masons coat the walls in clay before the rains.",
+                    "The masons coat walls with clay before the rainy season.",
+                    "The masons coat walls with clay before the rains.",
+                    "The masons coat walls in clay before the rainy season.",
+                    "The masons coat walls in clay before the rains.",
+                    "The masons are coating the walls with clay before the rainy season.",
+                    "The masons are coating the walls with clay before the rains.",
+                    "The masons are coating the walls in clay before the rainy season.",
+                    "The masons are coating the walls in clay before the rains.",
+                    "The masons are coating walls with clay before the rainy season.",
+                    "The masons are coating walls with clay before the rains.",
+                    "The masons are coating walls in clay before the rainy season.",
+                    "The masons are coating walls in clay before the rains.",
+                    "The masons cover the walls with clay before the rainy season.",
+                    "The masons cover the walls with clay before the rains.",
+                    "The masons cover the walls in clay before the rainy season.",
+                    "The masons cover the walls in clay before the rains.",
+                    "The masons cover walls with clay before the rainy season.",
+                    "The masons cover walls with clay before the rains.",
+                    "The masons cover walls in clay before the rainy season.",
+                    "The masons cover walls in clay before the rains.",
+                    "The masons plaster the walls with clay before the rainy season.",
+                    "The masons plaster the walls with clay before the rains.",
+                    "The masons plaster the walls in clay before the rainy season.",
+                    "The masons plaster the walls in clay before the rains.",
+                    "The masons plaster walls with clay before the rainy season.",
+                    "The masons plaster walls with clay before the rains.",
+                    "The masons plaster walls in clay before the rainy season.",
+                    "The masons plaster walls in clay before the rains.",
+                    "Masons coat the walls with clay before the rainy season.",
+                    "Masons coat the walls with clay before the rains.",
+                    "Masons coat the walls in clay before the rainy season.",
+                    "Masons coat the walls in clay before the rains.",
+                    "Masons coat walls with clay before the rainy season.",
+                    "Masons coat walls with clay before the rains.",
+                    "Masons coat walls in clay before the rainy season.",
+                    "Masons coat walls in clay before the rains.",
+                    "Masons are coating the walls with clay before the rainy season.",
+                    "Masons are coating the walls with clay before the rains.",
+                    "Masons are coating the walls in clay before the rainy season.",
+                    "Masons are coating the walls in clay before the rains.",
+                    "Masons are coating walls with clay before the rainy season.",
+                    "Masons are coating walls with clay before the rains.",
+                    "Masons are coating walls in clay before the rainy season.",
+                    "Masons are coating walls in clay before the rains.",
+                    "Masons cover the walls with clay before the rainy season.",
+                    "Masons cover the walls with clay before the rains.",
+                    "Masons cover the walls in clay before the rainy season.",
+                    "Masons cover the walls in clay before the rains.",
+                    "Masons cover walls with clay before the rainy season.",
+                    "Masons cover walls with clay before the rains.",
+                    "Masons cover walls in clay before the rainy season.",
+                    "Masons cover walls in clay before the rains.",
+                    "Masons plaster the walls with clay before the rainy season.",
+                    "Masons plaster the walls with clay before the rains.",
+                    "Masons plaster the walls in clay before the rainy season.",
+                    "Masons plaster the walls in clay before the rains.",
+                    "Masons plaster walls with clay before the rainy season.",
+                    "Masons plaster walls with clay before the rains.",
+                    "Masons plaster walls in clay before the rainy season.",
+                    "Masons plaster walls in clay before the rains.",
+                    "The bricklayers coat the walls with clay before the rainy season.",
+                    "The bricklayers coat the walls with clay before the rains.",
+                    "The bricklayers coat the walls in clay before the rainy season.",
+                    "The bricklayers coat the walls in clay before the rains.",
+                    "The bricklayers coat walls with clay before the rainy season.",
+                    "The bricklayers coat walls with clay before the rains.",
+                    "The bricklayers coat walls in clay before the rainy season.",
+                    "The bricklayers coat walls in clay before the rains.",
+                    "The bricklayers are coating the walls with clay before the rainy season.",
+                    "The bricklayers are coating the walls with clay before the rains.",
+                    "The bricklayers are coating the walls in clay before the rainy season.",
+                    "The bricklayers are coating the walls in clay before the rains.",
+                    "The bricklayers are coating walls with clay before the rainy season.",
+                    "The bricklayers are coating walls with clay before the rains.",
+                    "The bricklayers are coating walls in clay before the rainy season.",
+                    "The bricklayers are coating walls in clay before the rains.",
+                    "The bricklayers cover the walls with clay before the rainy season.",
+                    "The bricklayers cover the walls with clay before the rains.",
+                    "The bricklayers cover the walls in clay before the rainy season.",
+                    "The bricklayers cover the walls in clay before the rains.",
+                    "The bricklayers cover walls with clay before the rainy season.",
+                    "The bricklayers cover walls with clay before the rains.",
+                    "The bricklayers cover walls in clay before the rainy season.",
+                    "The bricklayers cover walls in clay before the rains.",
+                    "The bricklayers plaster the walls with clay before the rainy season.",
+                    "The bricklayers plaster the walls with clay before the rains.",
+                    "The bricklayers plaster the walls in clay before the rainy season.",
+                    "The bricklayers plaster the walls in clay before the rains.",
+                    "The bricklayers plaster walls with clay before the rainy season.",
+                    "The bricklayers plaster walls with clay before the rains.",
+                    "The bricklayers plaster walls in clay before the rainy season.",
+                    "The bricklayers plaster walls in clay before the rains.",
+                    "Bricklayers coat the walls with clay before the rainy season.",
+                    "Bricklayers coat the walls with clay before the rains.",
+                    "Bricklayers coat the walls in clay before the rainy season.",
+                    "Bricklayers coat the walls in clay before the rains.",
+                    "Bricklayers coat walls with clay before the rainy season.",
+                    "Bricklayers coat walls with clay before the rains.",
+                    "Bricklayers coat walls in clay before the rainy season.",
+                    "Bricklayers coat walls in clay before the rains.",
+                    "Bricklayers are coating the walls with clay before the rainy season.",
+                    "Bricklayers are coating the walls with clay before the rains.",
+                    "Bricklayers are coating the walls in clay before the rainy season.",
+                    "Bricklayers are coating the walls in clay before the rains.",
+                    "Bricklayers are coating walls with clay before the rainy season.",
+                    "Bricklayers are coating walls with clay before the rains.",
+                    "Bricklayers are coating walls in clay before the rainy season.",
+                    "Bricklayers are coating walls in clay before the rains.",
+                    "Bricklayers cover the walls with clay before the rainy season.",
+                    "Bricklayers cover the walls with clay before the rains.",
+                    "Bricklayers cover the walls in clay before the rainy season.",
+                    "Bricklayers cover the walls in clay before the rains.",
+                    "Bricklayers cover walls with clay before the rainy season.",
+                    "Bricklayers cover walls with clay before the rains.",
+                    "Bricklayers cover walls in clay before the rainy season.",
+                    "Bricklayers cover walls in clay before the rains.",
+                    "Bricklayers plaster the walls with clay before the rainy season.",
+                    "Bricklayers plaster the walls with clay before the rains.",
+                    "Bricklayers plaster the walls in clay before the rainy season.",
+                    "Bricklayers plaster the walls in clay before the rains.",
+                    "Bricklayers plaster walls with clay before the rainy season.",
+                    "Bricklayers plaster walls with clay before the rains.",
+                    "Bricklayers plaster walls in clay before the rainy season.",
+                    "Bricklayers plaster walls in clay before the rains.",
+                    "The masons coat the clay walls before the rainy season.",
+                    "The masons coat the walls of clay before the rainy season.",
+                    "The masons are coating the clay walls before the rainy season.",
+                    "The masons are coating the walls of clay before the rainy season.",
+                    "The masons plaster the clay walls before the rainy season.",
+                    "The masons plaster the walls of clay before the rainy season.",
+                    "Masons coat the clay walls before the rainy season.",
+                    "Masons coat the walls of clay before the rainy season.",
+                    "Masons are coating the clay walls before the rainy season.",
+                    "Masons are coating the walls of clay before the rainy season.",
+                    "Masons plaster the clay walls before the rainy season.",
+                    "Masons plaster the walls of clay before the rainy season.",
+                    "Before the rainy season, the masons coat the walls with clay.",
+                    "Before the rainy season, the masons coat the walls in clay.",
+                    "Before the rainy season, masons coat the walls with clay.",
+                    "Before the rainy season, masons coat the walls in clay."
+                  ],
+                  "items": [
+                    "fr.verb.enduire",
+                    "fr.noun.argile",
+                    "fr.noun.saison-des-pluies"
+                  ]
+                },
+                {
+                  "prompt": "— C’est mon neveu qui dirige l’orchestre. — Tu plaisantes !",
+                  "target": true,
+                  "answers": [
+                    "“My nephew is the one who conducts the orchestra.” “You’re joking!”",
+                    "“My nephew is the one who conducts the orchestra.” “You are joking!”",
+                    "“My nephew is the one who conducts the orchestra.” “You’re kidding!”",
+                    "“My nephew is the one who conducts the orchestra.” “You are kidding!”",
+                    "“My nephew is the one who conducts the orchestra.” “You must be joking!”",
+                    "“My nephew is the one who conducts the orchestra.” “You must be kidding!”",
+                    "“My nephew is the one who is conducting the orchestra.” “You’re joking!”",
+                    "“My nephew is the one who is conducting the orchestra.” “You are joking!”",
+                    "“My nephew is the one who is conducting the orchestra.” “You’re kidding!”",
+                    "“My nephew is the one who is conducting the orchestra.” “You are kidding!”",
+                    "“My nephew is the one who is conducting the orchestra.” “You must be joking!”",
+                    "“My nephew is the one who is conducting the orchestra.” “You must be kidding!”",
+                    "“My nephew is the one who directs the orchestra.” “You’re joking!”",
+                    "“My nephew is the one who directs the orchestra.” “You are joking!”",
+                    "“My nephew is the one who directs the orchestra.” “You’re kidding!”",
+                    "“My nephew is the one who directs the orchestra.” “You are kidding!”",
+                    "“My nephew is the one who directs the orchestra.” “You must be joking!”",
+                    "“My nephew is the one who directs the orchestra.” “You must be kidding!”",
+                    "“My nephew is the one who is directing the orchestra.” “You’re joking!”",
+                    "“My nephew is the one who is directing the orchestra.” “You are joking!”",
+                    "“My nephew is the one who is directing the orchestra.” “You’re kidding!”",
+                    "“My nephew is the one who is directing the orchestra.” “You are kidding!”",
+                    "“My nephew is the one who is directing the orchestra.” “You must be joking!”",
+                    "“My nephew is the one who is directing the orchestra.” “You must be kidding!”",
+                    "“My nephew is the one who leads the orchestra.” “You’re joking!”",
+                    "“My nephew is the one who leads the orchestra.” “You are joking!”",
+                    "“My nephew is the one who leads the orchestra.” “You’re kidding!”",
+                    "“My nephew is the one who leads the orchestra.” “You are kidding!”",
+                    "“My nephew is the one who leads the orchestra.” “You must be joking!”",
+                    "“My nephew is the one who leads the orchestra.” “You must be kidding!”",
+                    "“My nephew is the one who is leading the orchestra.” “You’re joking!”",
+                    "“My nephew is the one who is leading the orchestra.” “You are joking!”",
+                    "“My nephew is the one who is leading the orchestra.” “You’re kidding!”",
+                    "“My nephew is the one who is leading the orchestra.” “You are kidding!”",
+                    "“My nephew is the one who is leading the orchestra.” “You must be joking!”",
+                    "“My nephew is the one who is leading the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew who conducts the orchestra.” “You’re joking!”",
+                    "“It’s my nephew who conducts the orchestra.” “You are joking!”",
+                    "“It’s my nephew who conducts the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew who conducts the orchestra.” “You are kidding!”",
+                    "“It’s my nephew who conducts the orchestra.” “You must be joking!”",
+                    "“It’s my nephew who conducts the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew who is conducting the orchestra.” “You’re joking!”",
+                    "“It’s my nephew who is conducting the orchestra.” “You are joking!”",
+                    "“It’s my nephew who is conducting the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew who is conducting the orchestra.” “You are kidding!”",
+                    "“It’s my nephew who is conducting the orchestra.” “You must be joking!”",
+                    "“It’s my nephew who is conducting the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew who directs the orchestra.” “You’re joking!”",
+                    "“It’s my nephew who directs the orchestra.” “You are joking!”",
+                    "“It’s my nephew who directs the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew who directs the orchestra.” “You are kidding!”",
+                    "“It’s my nephew who directs the orchestra.” “You must be joking!”",
+                    "“It’s my nephew who directs the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew who is directing the orchestra.” “You’re joking!”",
+                    "“It’s my nephew who is directing the orchestra.” “You are joking!”",
+                    "“It’s my nephew who is directing the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew who is directing the orchestra.” “You are kidding!”",
+                    "“It’s my nephew who is directing the orchestra.” “You must be joking!”",
+                    "“It’s my nephew who is directing the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew who leads the orchestra.” “You’re joking!”",
+                    "“It’s my nephew who leads the orchestra.” “You are joking!”",
+                    "“It’s my nephew who leads the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew who leads the orchestra.” “You are kidding!”",
+                    "“It’s my nephew who leads the orchestra.” “You must be joking!”",
+                    "“It’s my nephew who leads the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew who is leading the orchestra.” “You’re joking!”",
+                    "“It’s my nephew who is leading the orchestra.” “You are joking!”",
+                    "“It’s my nephew who is leading the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew who is leading the orchestra.” “You are kidding!”",
+                    "“It’s my nephew who is leading the orchestra.” “You must be joking!”",
+                    "“It’s my nephew who is leading the orchestra.” “You must be kidding!”",
+                    "“It is my nephew who conducts the orchestra.” “You’re joking!”",
+                    "“It is my nephew who conducts the orchestra.” “You are joking!”",
+                    "“It is my nephew who conducts the orchestra.” “You’re kidding!”",
+                    "“It is my nephew who conducts the orchestra.” “You are kidding!”",
+                    "“It is my nephew who conducts the orchestra.” “You must be joking!”",
+                    "“It is my nephew who conducts the orchestra.” “You must be kidding!”",
+                    "“It is my nephew who is conducting the orchestra.” “You’re joking!”",
+                    "“It is my nephew who is conducting the orchestra.” “You are joking!”",
+                    "“It is my nephew who is conducting the orchestra.” “You’re kidding!”",
+                    "“It is my nephew who is conducting the orchestra.” “You are kidding!”",
+                    "“It is my nephew who is conducting the orchestra.” “You must be joking!”",
+                    "“It is my nephew who is conducting the orchestra.” “You must be kidding!”",
+                    "“It is my nephew who directs the orchestra.” “You’re joking!”",
+                    "“It is my nephew who directs the orchestra.” “You are joking!”",
+                    "“It is my nephew who directs the orchestra.” “You’re kidding!”",
+                    "“It is my nephew who directs the orchestra.” “You are kidding!”",
+                    "“It is my nephew who directs the orchestra.” “You must be joking!”",
+                    "“It is my nephew who directs the orchestra.” “You must be kidding!”",
+                    "“It is my nephew who is directing the orchestra.” “You’re joking!”",
+                    "“It is my nephew who is directing the orchestra.” “You are joking!”",
+                    "“It is my nephew who is directing the orchestra.” “You’re kidding!”",
+                    "“It is my nephew who is directing the orchestra.” “You are kidding!”",
+                    "“It is my nephew who is directing the orchestra.” “You must be joking!”",
+                    "“It is my nephew who is directing the orchestra.” “You must be kidding!”",
+                    "“It is my nephew who leads the orchestra.” “You’re joking!”",
+                    "“It is my nephew who leads the orchestra.” “You are joking!”",
+                    "“It is my nephew who leads the orchestra.” “You’re kidding!”",
+                    "“It is my nephew who leads the orchestra.” “You are kidding!”",
+                    "“It is my nephew who leads the orchestra.” “You must be joking!”",
+                    "“It is my nephew who leads the orchestra.” “You must be kidding!”",
+                    "“It is my nephew who is leading the orchestra.” “You’re joking!”",
+                    "“It is my nephew who is leading the orchestra.” “You are joking!”",
+                    "“It is my nephew who is leading the orchestra.” “You’re kidding!”",
+                    "“It is my nephew who is leading the orchestra.” “You are kidding!”",
+                    "“It is my nephew who is leading the orchestra.” “You must be joking!”",
+                    "“It is my nephew who is leading the orchestra.” “You must be kidding!”",
+                    "“My nephew is the person who conducts the orchestra.” “You’re joking!”",
+                    "“My nephew is the person who conducts the orchestra.” “You are joking!”",
+                    "“My nephew is the person who conducts the orchestra.” “You’re kidding!”",
+                    "“My nephew is the person who conducts the orchestra.” “You are kidding!”",
+                    "“My nephew is the person who conducts the orchestra.” “You must be joking!”",
+                    "“My nephew is the person who conducts the orchestra.” “You must be kidding!”",
+                    "“My nephew is the person who is conducting the orchestra.” “You’re joking!”",
+                    "“My nephew is the person who is conducting the orchestra.” “You are joking!”",
+                    "“My nephew is the person who is conducting the orchestra.” “You’re kidding!”",
+                    "“My nephew is the person who is conducting the orchestra.” “You are kidding!”",
+                    "“My nephew is the person who is conducting the orchestra.” “You must be joking!”",
+                    "“My nephew is the person who is conducting the orchestra.” “You must be kidding!”",
+                    "“My nephew is the person who directs the orchestra.” “You’re joking!”",
+                    "“My nephew is the person who directs the orchestra.” “You are joking!”",
+                    "“My nephew is the person who directs the orchestra.” “You’re kidding!”",
+                    "“My nephew is the person who directs the orchestra.” “You are kidding!”",
+                    "“My nephew is the person who directs the orchestra.” “You must be joking!”",
+                    "“My nephew is the person who directs the orchestra.” “You must be kidding!”",
+                    "“My nephew is the person who is directing the orchestra.” “You’re joking!”",
+                    "“My nephew is the person who is directing the orchestra.” “You are joking!”",
+                    "“My nephew is the person who is directing the orchestra.” “You’re kidding!”",
+                    "“My nephew is the person who is directing the orchestra.” “You are kidding!”",
+                    "“My nephew is the person who is directing the orchestra.” “You must be joking!”",
+                    "“My nephew is the person who is directing the orchestra.” “You must be kidding!”",
+                    "“My nephew is the person who leads the orchestra.” “You’re joking!”",
+                    "“My nephew is the person who leads the orchestra.” “You are joking!”",
+                    "“My nephew is the person who leads the orchestra.” “You’re kidding!”",
+                    "“My nephew is the person who leads the orchestra.” “You are kidding!”",
+                    "“My nephew is the person who leads the orchestra.” “You must be joking!”",
+                    "“My nephew is the person who leads the orchestra.” “You must be kidding!”",
+                    "“My nephew is the person who is leading the orchestra.” “You’re joking!”",
+                    "“My nephew is the person who is leading the orchestra.” “You are joking!”",
+                    "“My nephew is the person who is leading the orchestra.” “You’re kidding!”",
+                    "“My nephew is the person who is leading the orchestra.” “You are kidding!”",
+                    "“My nephew is the person who is leading the orchestra.” “You must be joking!”",
+                    "“My nephew is the person who is leading the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew that conducts the orchestra.” “You’re joking!”",
+                    "“It’s my nephew that conducts the orchestra.” “You are joking!”",
+                    "“It’s my nephew that conducts the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew that conducts the orchestra.” “You are kidding!”",
+                    "“It’s my nephew that conducts the orchestra.” “You must be joking!”",
+                    "“It’s my nephew that conducts the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew that is conducting the orchestra.” “You’re joking!”",
+                    "“It’s my nephew that is conducting the orchestra.” “You are joking!”",
+                    "“It’s my nephew that is conducting the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew that is conducting the orchestra.” “You are kidding!”",
+                    "“It’s my nephew that is conducting the orchestra.” “You must be joking!”",
+                    "“It’s my nephew that is conducting the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew that directs the orchestra.” “You’re joking!”",
+                    "“It’s my nephew that directs the orchestra.” “You are joking!”",
+                    "“It’s my nephew that directs the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew that directs the orchestra.” “You are kidding!”",
+                    "“It’s my nephew that directs the orchestra.” “You must be joking!”",
+                    "“It’s my nephew that directs the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew that is directing the orchestra.” “You’re joking!”",
+                    "“It’s my nephew that is directing the orchestra.” “You are joking!”",
+                    "“It’s my nephew that is directing the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew that is directing the orchestra.” “You are kidding!”",
+                    "“It’s my nephew that is directing the orchestra.” “You must be joking!”",
+                    "“It’s my nephew that is directing the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew that leads the orchestra.” “You’re joking!”",
+                    "“It’s my nephew that leads the orchestra.” “You are joking!”",
+                    "“It’s my nephew that leads the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew that leads the orchestra.” “You are kidding!”",
+                    "“It’s my nephew that leads the orchestra.” “You must be joking!”",
+                    "“It’s my nephew that leads the orchestra.” “You must be kidding!”",
+                    "“It’s my nephew that is leading the orchestra.” “You’re joking!”",
+                    "“It’s my nephew that is leading the orchestra.” “You are joking!”",
+                    "“It’s my nephew that is leading the orchestra.” “You’re kidding!”",
+                    "“It’s my nephew that is leading the orchestra.” “You are kidding!”",
+                    "“It’s my nephew that is leading the orchestra.” “You must be joking!”",
+                    "“It’s my nephew that is leading the orchestra.” “You must be kidding!”",
+                    "“It is my nephew that conducts the orchestra.” “You’re joking!”",
+                    "“It is my nephew that conducts the orchestra.” “You are joking!”",
+                    "“It is my nephew that conducts the orchestra.” “You’re kidding!”",
+                    "“It is my nephew that conducts the orchestra.” “You are kidding!”",
+                    "“It is my nephew that conducts the orchestra.” “You must be joking!”",
+                    "“It is my nephew that conducts the orchestra.” “You must be kidding!”",
+                    "“It is my nephew that is conducting the orchestra.” “You’re joking!”",
+                    "“It is my nephew that is conducting the orchestra.” “You are joking!”",
+                    "“It is my nephew that is conducting the orchestra.” “You’re kidding!”",
+                    "“It is my nephew that is conducting the orchestra.” “You are kidding!”",
+                    "“It is my nephew that is conducting the orchestra.” “You must be joking!”",
+                    "“It is my nephew that is conducting the orchestra.” “You must be kidding!”",
+                    "“It is my nephew that directs the orchestra.” “You’re joking!”",
+                    "“It is my nephew that directs the orchestra.” “You are joking!”",
+                    "“It is my nephew that directs the orchestra.” “You’re kidding!”",
+                    "“It is my nephew that directs the orchestra.” “You are kidding!”",
+                    "“It is my nephew that directs the orchestra.” “You must be joking!”",
+                    "“It is my nephew that directs the orchestra.” “You must be kidding!”",
+                    "“It is my nephew that is directing the orchestra.” “You’re joking!”",
+                    "“It is my nephew that is directing the orchestra.” “You are joking!”",
+                    "“It is my nephew that is directing the orchestra.” “You’re kidding!”",
+                    "“It is my nephew that is directing the orchestra.” “You are kidding!”",
+                    "“It is my nephew that is directing the orchestra.” “You must be joking!”",
+                    "“It is my nephew that is directing the orchestra.” “You must be kidding!”",
+                    "“It is my nephew that leads the orchestra.” “You’re joking!”",
+                    "“It is my nephew that leads the orchestra.” “You are joking!”",
+                    "“It is my nephew that leads the orchestra.” “You’re kidding!”",
+                    "“It is my nephew that leads the orchestra.” “You are kidding!”",
+                    "“It is my nephew that leads the orchestra.” “You must be joking!”",
+                    "“It is my nephew that leads the orchestra.” “You must be kidding!”",
+                    "“It is my nephew that is leading the orchestra.” “You’re joking!”",
+                    "“It is my nephew that is leading the orchestra.” “You are joking!”",
+                    "“It is my nephew that is leading the orchestra.” “You’re kidding!”",
+                    "“It is my nephew that is leading the orchestra.” “You are kidding!”",
+                    "“It is my nephew that is leading the orchestra.” “You must be joking!”",
+                    "“It is my nephew that is leading the orchestra.” “You must be kidding!”"
+                  ],
+                  "items": [
+                    "fr.noun.neveu",
+                    "fr.verb.diriger",
+                    "fr.noun.orchestre",
+                    "fr.chunk.tu-plaisantes",
+                    "fr.rule.cest-before-a-name-or-a-pronoun"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Écoutez chaque phrase et écrivez-la. Écrivez aussi les lettres qu’on n’entend pas. Vous pouvez écouter une phrase autant de fois que vous voulez.",
+                "english": "Listen to each sentence, and write it down. Write the silent letters too. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Ma tante s’intéresse à ce projet, et elle y pense chaque jour.",
+                "Le bébé pleure, et son père s’occupe de lui.",
+                "Voici la boîte dans laquelle je garde mes lettres.",
+                "Ce cadenas est facile à ouvrir, mais difficile à fermer.",
+                "Il est midi, et mon frère est prêt à partir.",
+                "Ma cousine est avocate, et c’est une avocate célèbre."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Écrivez deux textes. Le premier est le portrait d’une personne que vous admirez, vraie ou inventée. Écrivez six phrases. Dites qui c’est avec « c’est », puis son métier avec « il est » ou « elle est ». Dites à quoi cette personne s’intéresse, de quoi elle est fière, et ce qu’elle est capable de faire. Dites enfin quand vous pensez à elle ou à lui. Le deuxième texte est un courriel à une école. Vous vous êtes inscrit ou inscrite à un cours, et vous avez une question ou un problème. Écrivez six phrases, et dites « vous ». Présentez-vous, et parlez du cours auquel vous vous êtes inscrit ou inscrite. Parlez aussi d’une personne avec qui vous avez parlé, ou d’une chose dont vous avez besoin. Utilisez une fois « y » ou « en », et une fois « il est » avec un adjectif et « de », comme dans « Il est difficile de … ». Posez une question, et dites merci à la fin.",
+                "english": "Write two texts. The first is the portrait of a person you admire, real or invented. Write six sentences. Say who it is with *c’est*, and then the person’s trade with *il est* or *elle est*. Say what this person is interested in, what they are proud of, and what they are able to do. Finally, say when you think of her or him. The second text is an email to a school. You have signed up for a class, and you have a question or a problem. Write six sentences, and say *vous*. Introduce yourself, and speak of the class for which you have signed up. Speak also of a person with whom you have talked, or of a thing you need. Use *y* or *en* once, and use *il est* with an adjective and *de* once, as in *Il est difficile de …* Ask a question, and say thank you at the end."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.cest-un-medecin-or-il-est-medecin",
+                    "fr.rule.verbs-with-a-before-a-noun",
+                    "fr.rule.adjectives-with-de",
+                    "fr.rule.lui-before-or-a-lui-after",
+                    "fr.rule.auquel-after-a",
+                    "fr.rule.qui-after-a-preposition",
+                    "fr.rule.en-or-de-lui",
+                    "fr.rule.facile-a-or-facile-de"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Réponses à revoir",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -315,6 +315,9 @@ describe('checking answers', () => {
     expect(matches('Elle connait la chanson', ['Elle connaît la chanson.'], true)).toBe(true);
     expect(matches('Le diner coute cher en aout', ['Le dîner coûte cher en août.'], true)).toBe(true);
     expect(matches('Je suis sur', ['Je suis sûr.'], true)).toBe(false);
+    // The word for a key has two spellings.
+    expect(matches('Nous n’avons qu’une clef', ['Nous n’avons qu’une clé.'], true)).toBe(true);
+    expect(matches('les clefs', ['les clés'], true)).toBe(true);
     expect(matches('Il a du partir', ['Il a dû partir.'], true)).toBe(false);
     expect(matches('Elle connait', ['Elle connaît'], true) && matches('la foret', ['la forêt'], true)).toBe(false);
     // Arabic marks, and vowel marks that a learner adds.
