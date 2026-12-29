@@ -232,7 +232,7 @@
               "heading": "Quel before a noun",
               "body": [
                 "*Quel* asks _which_ or _what_ about a noun. You know it from *Tu as quel âge ?* and *Quel temps fait-il ?* It stands in the place of the article, so _which day_ is *quel jour*, with no *le*.",
-                "*Quel* agrees with its noun, as an adjective does. It is *quel* before a masculine noun and *quelle* before a feminine one. Before a plural noun it takes *-s*, and so *quels* and *quelles*.",
+                "*Quel* agrees with its noun, as an adjective does. It is *quel* before a masculine noun and *quelle* before a feminine one. Before a plural noun it takes *-s*, which gives *quels* and *quelles*.",
                 "The four forms sound the same. Before a vowel, the *-s* of the plural is sounded as _z_, as in *quels amis* and *quelles écoles*.",
                 "There are two ways to build the question. With the voice alone, *quel* and its noun stand after the verb, as in *Tu aimes quelle couleur ?* With *est-ce que*, they stand first, as in *Quelle couleur est-ce que tu aimes ?* The first is everyday speech, and the second is right everywhere.",
                 "A word such as *à* or *dans* stays in front of *quel*, as in *Tu habites dans quelle rue ?* and *Dans quelle rue est-ce que tu habites ?* English can leave it at the end, as in _Which street do you live on?_, and French cannot."
@@ -719,7 +719,9 @@
                     "combien",
                     "Combien",
                     "Ça coûte combien ?",
-                    "Ça coûte combien ? Vingt euros."
+                    "Ça coûte combien ? Vingt euros.",
+                    "Ça coute combien ?",
+                    "Ça coute combien ? Vingt euros."
                   ]
                 },
                 {
@@ -930,6 +932,9 @@
                     "Quel jour sommes-nous ? On est jeudi.",
                     "Quel jour sommes-nous ? C’est jeudi.",
                     "Nous sommes quel jour ? Nous sommes jeudi.",
+                    "Nous sommes quel jour ? On est jeudi.",
+                    "Nous sommes quel jour ? C’est jeudi.",
+                    "On est quel jour ? Nous sommes jeudi.",
                     "Quel jour est-ce que nous sommes ? Nous sommes jeudi.",
                     "On est quel jour aujourd’hui ? On est jeudi.",
                     "On est quel jour aujourd’hui ? C’est jeudi."
@@ -964,7 +969,7 @@
                 "Quelle est votre couleur préférée ? Marcel aime toutes les couleurs. Et quelle est votre fleur préférée ? « Je ne sais pas. »",
                 "Quelle est votre occupation préférée ? La lecture, l’histoire et le théâtre. Quel est votre poète préféré ? Alfred de Musset. Quels sont vos musiciens préférés ? Mozart et Gounod. Et quel est votre pays préféré ? C’est le « pays de l’idéal » !",
                 "Quand est-ce que Marcel est triste ? Quand il est loin de sa maman. Et quels sont ses prénoms préférés ? Là, il n’y a pas de réponse. Pourquoi ? Mystère !",
-                "Aujourd’hui, Marcel Proust est un écrivain très célèbre, et les questions sont toujours à la mode. En 2003, à Paris, ses réponses sont à vendre. Combien est-ce qu’elles coûtent ? 102 000 euros ! Et vous, quelle est votre couleur préférée ?"
+                "Aujourd’hui, Marcel Proust est un écrivain très célèbre, et les questions sont toujours à la mode. En 2003, à Paris, ses réponses sont à vendre. Combien est-ce qu’elles coûtent ? 102 000 euros ! Et vous, quelle est votre couleur préférée ?"
               ],
               "translation": "Marcel Proust’s Questions\n\nIn Paris, Antoinette Faure has a small red album with questions in English. It is the fashion! Antoinette’s friends give their answers in the album. In 1887, a student of sixteen gives his answers. His name is Marcel Proust.\n\nWhat is your favorite color? Marcel likes all the colors. And what is your favorite flower? “I do not know.”\n\nWhat is your favorite occupation? Reading, history, and the theater. Who is your favorite poet? Alfred de Musset. Who are your favorite musicians? Mozart and Gounod. And what is your favorite country? It is the “land of the ideal”!\n\nWhen is Marcel sad? When he is far from his mom. And what are his favorite first names? There, no answer is given. Why? It is a mystery!\n\nToday, Marcel Proust is a very famous writer, and the questions are still in fashion. In 2003, in Paris, his answers are for sale. How much do they cost? 102,000 euros! And you, what is your favorite color?\n\nThe questions are worded for this course from the headings of the album. For the country, the album asks where one would like to live. For sadness, it asks for one’s idea of misery. French asks *Quel est votre poète préféré ?* where English asks _Who_.",
               "source": "Written for this course, based on the Wikipedia article [Questionnaire de Proust](https://fr.wikipedia.org/wiki/Questionnaire_de_Proust).",
@@ -1238,7 +1243,9 @@
                     "combien",
                     "Combien",
                     "Ça coûte combien ?",
-                    "Ça coûte combien ? Trente euros."
+                    "Ça coûte combien ? Trente euros.",
+                    "Ça coute combien ?",
+                    "Ça coute combien ? Trente euros."
                   ],
                   "items": [
                     "fr.word.combien",
@@ -1471,6 +1478,7 @@
                     "In the afternoon, he always plays the piano.",
                     "In the afternoon, he always plays piano.",
                     "In the afternoon, he still plays the piano.",
+                    "In the afternoon, he still plays piano.",
                     "He always plays the piano in the afternoons.",
                     "He always plays piano in the afternoons.",
                     "He still plays the piano in the afternoons."

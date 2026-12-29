@@ -475,7 +475,7 @@
               "heading": "Where one comes from",
               "body": [
                 "The name of a city usually has no article, so *de* stands alone, as in *de Paris* and *d’Ottawa*.",
-                "With a country, look at the article of its name. A feminine country takes *de* and drops its article, as in *Je viens de France*. Before a vowel this is *d’*, as in *d’Italie*. A masculine country that begins with a consonant takes *du*, as in *du Canada*. A plural one takes *des*, as in *des États-Unis*.",
+                "With a country, look at the article of its name. A feminine country takes *de* and drops its article, as in *Je viens de France*. Before a vowel this is *d’*, as in *d’Italie*. A masculine country that begins with a consonant takes *du*, as in *du Canada*. One that begins with a vowel takes *d’*, as in *d’Iran*. A plural one takes *des*, as in *des États-Unis*.",
                 "In phrases such as *le nord de la France* and *le centre de la France*, nobody comes from the country, and it keeps its article.",
                 "Here are two ways to ask. *Tu viens d’où ?* is the way of everyday speech. *D’où est-ce que tu viens ?* puts *d’où* first. To someone you call *vous*, say *Vous venez d’où ?* or *D’où est-ce que vous venez ?*"
               ],
@@ -952,7 +952,8 @@
                   "prompt": "My mother comes from Switzerland.",
                   "answers": [
                     "Ma mère vient de Suisse.",
-                    "Maman vient de Suisse."
+                    "Maman vient de Suisse.",
+                    "Ma mère est de Suisse."
                   ]
                 },
                 {
@@ -990,7 +991,9 @@
                   "prompt": "They do not come from the United States.",
                   "answers": [
                     "Ils ne viennent pas des États-Unis.",
-                    "Elles ne viennent pas des États-Unis."
+                    "Elles ne viennent pas des États-Unis.",
+                    "Ils ne sont pas des États-Unis.",
+                    "Elles ne sont pas des États-Unis."
                   ]
                 }
               ]
@@ -1016,7 +1019,7 @@
                 "En 1885, la statue traverse l’océan. Elle est en 350 pièces. Depuis 1886, elle est sur une île, au sud de Manhattan. Elle est loin de la rue de Chazelles.",
                 "Mais il y a aussi une petite statue de la Liberté à Paris. Elle est sur une île de la Seine, à côté du pont de Grenelle. La statue de Paris regarde vers New York, et la statue de New York regarde vers la France."
               ],
-              "translation": "The Statue of Liberty Comes from France\n\nThe Statue of Liberty is in New York, but it comes from France. Auguste Bartholdi, the sculptor, comes from Colmar, a city in the east of France.\n\nIn 1884, the statue is in Paris, in the rue de Chazelles, near the parc Monceau. The workshop is called Gaget. The statue is 46 meters tall. Next to the statue, the houses of the street are very small. The president of the Republic comes to the workshop, and the writer Victor Hugo does too. One finds the statue in miniature, with the name of Gaget. The story goes that the word “gadget” comes from there!\n\nIn 1885, the statue crosses the ocean. It is in 350 pieces. Since 1886, it has been on an island, south of Manhattan. It is far from the rue de Chazelles.\n\nBut there is also a small Statue of Liberty in Paris. It is on an island in the Seine, next to the pont de Grenelle. The statue in Paris looks toward New York, and the statue in New York looks toward France.",
+              "translation": "The Statue of Liberty Comes from France\n\nThe Statue of Liberty is in New York, but it comes from France. Auguste Bartholdi, the sculptor, comes from Colmar, a city in the east of France.\n\nIn 1884, the statue is in Paris, on the rue de Chazelles, near the parc Monceau. The workshop is called Gaget. The statue is 46 meters tall. Next to the statue, the houses on the street are very small. The president of the Republic comes to the workshop, and the writer Victor Hugo does too. One finds the statue in miniature, with the name of Gaget. The story goes that the word “gadget” comes from there!\n\nIn 1885, the statue crosses the ocean. It is in 350 pieces. Since 1886, it has been on an island, south of Manhattan. It is far from the rue de Chazelles.\n\nBut there is also a small Statue of Liberty in Paris. It is on an island in the Seine, next to the pont de Grenelle. The statue in Paris looks toward New York, and the statue in New York looks toward France.",
               "source": "Written for this course, based on the Wikipedia article [Statue de la Liberté](https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9).",
               "provenance": "Checked on December 28, 2026, against the French Wikipedia. Auguste Bartholdi: Frédéric Auguste Bartholdi was born in Colmar in 1834. Statue de la Liberté: the statue was put together in the workshops of Gaget-Gauthier in the rue de Chazelles, close to the parc Monceau, from 1881 to 1884; it is 46.05 meters tall without its base; President Jules Grévy and Victor Hugo visited it; miniatures with the name Gaget on the base were sold, and by legend the word gadget comes from that name; it was handed over on July 4, 1884, taken apart from February 1885, and shipped in 350 pieces; it entered the port of New York on June 17, 1885, and was inaugurated on October 28, 1886; it stands on Liberty Island, south of Manhattan; its face is turned toward the Atlantic and France; the copy at the end of the île aux Cygnes, by the pont de Grenelle, is 11.50 meters tall and faces the statue of New York. Rue de Chazelles: the workshops stood at number 25, and Victor Hugo went through the two floors inside the statue."
             }
@@ -1062,7 +1065,7 @@
                   ]
                 },
                 {
-                  "prompt": "Which park is near the workshop in the rue de Chazelles?",
+                  "prompt": "Which park is near the workshop on the rue de Chazelles?",
                   "answers": [
                     "The parc Monceau.",
                     "Parc Monceau.",
@@ -1152,14 +1155,14 @@
               "text": [
                 "Bonjour ! Vous venez d’où ? De Belgique ? Des États-Unis ? Très bien ! Moi, je viens d’un village près d’ici. Nous sommes à Bruère-Allichamps, à la campagne, loin de Paris et loin de la mer.",
                 "Et voici la borne, avec un drapeau. Elle est sur la place, au centre du village. Ici, nous sommes entre le nord et le sud, et entre l’est et l’ouest. C’est le centre de la France !",
-                "Mais au sud d’ici, il y a le village de Saulzais-le-Potier. Là aussi, il y a un monument, et là aussi, c’est le centre de la France ! Et à côté, à Vesdun, il y a une mosaïque. C’est encore le centre de la France ! Les trois villages ne sont pas loin. Les visiteurs viennent souvent en voiture, et ils trouvent trois centres !"
+                "Mais au sud d’ici, il y a le village de Saulzais-le-Potier. Là aussi, il y a un monument, et là aussi, c’est le centre de la France ! Et à côté, à Vesdun, il y a une mosaïque. C’est encore le centre de la France ! Les trois villages ne sont pas loin. Les gens viennent souvent en voiture, et ils trouvent trois centres !"
               ],
               "dictation": [
                 "Moi, je viens d’un village près d’ici.",
                 "Elle est sur la place, au centre du village.",
                 "Ici, nous sommes entre le nord et le sud, et entre l’est et l’ouest.",
                 "C’est le centre de la France !",
-                "Les visiteurs viennent souvent en voiture, et ils trouvent trois centres !"
+                "Les gens viennent souvent en voiture, et ils trouvent trois centres !"
               ]
             }
           ]
@@ -1335,7 +1338,8 @@
                   "prompt": "I come from Canada.",
                   "answers": [
                     "Je viens du Canada.",
-                    "Moi, je viens du Canada."
+                    "Moi, je viens du Canada.",
+                    "Je suis du Canada."
                   ],
                   "items": [
                     "fr.verb.venir",
@@ -1446,7 +1450,8 @@
                     "You’re not coming to the market?",
                     "You aren’t coming to the market?",
                     "Don’t you come to the market?",
-                    "Do you not come to the market?"
+                    "Do you not come to the market?",
+                    "You don’t come to the market?"
                   ],
                   "items": [
                     "fr.verb.venir",

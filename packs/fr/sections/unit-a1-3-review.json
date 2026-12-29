@@ -1,0 +1,783 @@
+{
+  "id": "unit-a1-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: places, possession, and questions",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write the verb in parentheses in the present tense, in the form that fits the sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Je ne ___ pas à la banque aujourd’hui. (aller)",
+                  "answers": [
+                    "vais",
+                    "Vais",
+                    "ne vais",
+                    "Ne vais",
+                    "ne vais pas",
+                    "Ne vais pas",
+                    "je ne vais pas",
+                    "Je ne vais pas",
+                    "Je ne vais pas à la banque aujourd’hui."
+                  ],
+                  "items": [
+                    "fr.rule.aller-present",
+                    "fr.rule.aller-ne-pas",
+                    "fr.verb.aller",
+                    "fr.noun.banque"
+                  ]
+                },
+                {
+                  "prompt": "Mes voisins ___ souvent au restaurant. (aller)",
+                  "answers": [
+                    "vont",
+                    "Vont",
+                    "Mes voisins vont souvent au restaurant."
+                  ],
+                  "items": [
+                    "fr.rule.aller-present",
+                    "fr.verb.aller",
+                    "fr.noun.voisin",
+                    "fr.noun.restaurant"
+                  ]
+                },
+                {
+                  "prompt": "Nous ___ du marché. (venir)",
+                  "answers": [
+                    "venons",
+                    "Venons",
+                    "nous venons",
+                    "Nous venons",
+                    "Nous venons du marché."
+                  ],
+                  "items": [
+                    "fr.rule.venir-present",
+                    "fr.verb.venir",
+                    "fr.noun.marche"
+                  ]
+                },
+                {
+                  "prompt": "Tes cousins ___ dimanche ? (venir)",
+                  "answers": [
+                    "viennent",
+                    "Viennent",
+                    "Tes cousins viennent dimanche ?"
+                  ],
+                  "items": [
+                    "fr.rule.venir-present",
+                    "fr.verb.venir",
+                    "fr.noun.cousin"
+                  ]
+                },
+                {
+                  "prompt": "Qu’est-ce que vous ___ le soir ? (faire)",
+                  "answers": [
+                    "faites",
+                    "Faites",
+                    "vous faites",
+                    "Vous faites",
+                    "Qu’est-ce que vous faites le soir ?"
+                  ],
+                  "items": [
+                    "fr.rule.faire-present",
+                    "fr.verb.faire",
+                    "fr.noun.soir"
+                  ]
+                },
+                {
+                  "prompt": "Nous ne ___ pas de ski. (faire)",
+                  "answers": [
+                    "faisons",
+                    "Faisons",
+                    "ne faisons",
+                    "Ne faisons",
+                    "ne faisons pas",
+                    "Ne faisons pas",
+                    "nous ne faisons pas",
+                    "Nous ne faisons pas",
+                    "Nous ne faisons pas de ski."
+                  ],
+                  "items": [
+                    "fr.rule.faire-present",
+                    "fr.verb.faire",
+                    "fr.noun.ski"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Write *à*, *au*, *à la*, *à l’*, *aux*, *en*, *chez*, *de*, *du*, *de la*, *de l’*, or *des*. Where an English word stands in parentheses, it tells you which meaning is needed.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Mon oncle va ___ poste en bus. (to)",
+                  "answers": [
+                    "à la",
+                    "À la",
+                    "à la poste",
+                    "À la poste",
+                    "Mon oncle va à la poste en bus."
+                  ],
+                  "items": [
+                    "fr.rule.a-with-article",
+                    "fr.noun.poste",
+                    "fr.chunk.en-bus"
+                  ]
+                },
+                {
+                  "prompt": "Elles vont ___ Suisse. (to)",
+                  "answers": [
+                    "en",
+                    "En",
+                    "en Suisse",
+                    "En Suisse",
+                    "Elles vont en Suisse."
+                  ],
+                  "items": [
+                    "fr.rule.countries",
+                    "fr.noun.suisse"
+                  ]
+                },
+                {
+                  "prompt": "Le dimanche, nous allons ___ nos grands-parents.",
+                  "answers": [
+                    "chez",
+                    "Chez",
+                    "chez nos grands-parents",
+                    "Chez nos grands-parents",
+                    "Le dimanche, nous allons chez nos grands-parents."
+                  ],
+                  "items": [
+                    "fr.rule.chez-person",
+                    "fr.word.chez",
+                    "fr.noun.grands-parents"
+                  ]
+                },
+                {
+                  "prompt": "Mes voisins viennent ___ États-Unis. (from)",
+                  "answers": [
+                    "des",
+                    "Des",
+                    "des États-Unis",
+                    "Des États-Unis",
+                    "Mes voisins viennent des États-Unis."
+                  ],
+                  "items": [
+                    "fr.rule.de-with-country",
+                    "fr.verb.venir",
+                    "fr.noun.etats-unis"
+                  ]
+                },
+                {
+                  "prompt": "Le café est en face ___ église.",
+                  "answers": [
+                    "de l’",
+                    "De l’",
+                    "de l’église",
+                    "De l’église",
+                    "Le café est en face de l’église."
+                  ],
+                  "items": [
+                    "fr.rule.de-with-article",
+                    "fr.chunk.en-face-de",
+                    "fr.noun.eglise"
+                  ]
+                },
+                {
+                  "prompt": "Je ne joue pas ___ tennis.",
+                  "answers": [
+                    "au",
+                    "Au",
+                    "au tennis",
+                    "Au tennis",
+                    "Je ne joue pas au tennis."
+                  ],
+                  "items": [
+                    "fr.rule.jouer-a-game",
+                    "fr.noun.tennis"
+                  ]
+                },
+                {
+                  "prompt": "Ma sœur ne fait pas ___ natation.",
+                  "answers": [
+                    "de",
+                    "De",
+                    "de natation",
+                    "De natation",
+                    "Ma sœur ne fait pas de natation."
+                  ],
+                  "items": [
+                    "fr.rule.faire-de-activity",
+                    "fr.noun.natation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. The word in parentheses names the owner. Write the possessive that goes with it and fits the noun.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___ amie Léa habite en Belgique. (je)",
+                  "answers": [
+                    "mon",
+                    "Mon",
+                    "mon amie",
+                    "Mon amie",
+                    "mon amie Léa",
+                    "Mon amie Léa",
+                    "Mon amie Léa habite en Belgique."
+                  ],
+                  "items": [
+                    "fr.rule.mon-before-vowel",
+                    "fr.word.mon",
+                    "fr.noun.ami"
+                  ]
+                },
+                {
+                  "prompt": "Paul va à la plage avec ___ cousine. (il)",
+                  "answers": [
+                    "sa",
+                    "Sa",
+                    "sa cousine",
+                    "Sa cousine",
+                    "Paul va à la plage avec sa cousine."
+                  ],
+                  "items": [
+                    "fr.rule.son-sa-ses",
+                    "fr.word.son",
+                    "fr.noun.cousine"
+                  ]
+                },
+                {
+                  "prompt": "Claire est chez ___ oncle. (elle)",
+                  "answers": [
+                    "son",
+                    "Son",
+                    "son oncle",
+                    "Son oncle",
+                    "Claire est chez son oncle."
+                  ],
+                  "items": [
+                    "fr.rule.son-sa-ses",
+                    "fr.word.son",
+                    "fr.noun.oncle"
+                  ]
+                },
+                {
+                  "prompt": "J’aime beaucoup ___ photos. (vous)",
+                  "answers": [
+                    "vos",
+                    "Vos",
+                    "vos photos",
+                    "Vos photos",
+                    "J’aime beaucoup vos photos."
+                  ],
+                  "items": [
+                    "fr.rule.possessive-agreement",
+                    "fr.word.votre",
+                    "fr.noun.photo"
+                  ]
+                },
+                {
+                  "prompt": "___ fille est dans notre équipe. (ils)",
+                  "answers": [
+                    "leur",
+                    "Leur",
+                    "leur fille",
+                    "Leur fille",
+                    "Leur fille est dans notre équipe."
+                  ],
+                  "items": [
+                    "fr.rule.leur-leurs",
+                    "fr.word.leur-possessif",
+                    "fr.noun.fille",
+                    "fr.noun.equipe"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Read the question and its answer, and write *quel*, *quelle*, *quels*, *quelles*, *quand*, *pourquoi*, or *combien*.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___ sont tes sports préférés ? Le tennis et le vélo.",
+                  "answers": [
+                    "quels",
+                    "Quels",
+                    "Quels sont tes sports préférés ? Le tennis et le vélo.",
+                    "Quels sont tes sports préférés ?"
+                  ],
+                  "items": [
+                    "fr.rule.quel-with-etre",
+                    "fr.word.quel",
+                    "fr.word.prefere",
+                    "fr.noun.sport"
+                  ]
+                },
+                {
+                  "prompt": "Tu cherches ___ clé ? La clé de la voiture.",
+                  "answers": [
+                    "quelle",
+                    "Quelle",
+                    "quelle clé",
+                    "Quelle clé",
+                    "Tu cherches quelle clé ? La clé de la voiture.",
+                    "Tu cherches quelle clé ?"
+                  ],
+                  "items": [
+                    "fr.rule.quel-before-noun",
+                    "fr.word.quel",
+                    "fr.noun.cle"
+                  ]
+                },
+                {
+                  "prompt": "Vous allez à Montréal ___ ? Lundi matin.",
+                  "answers": [
+                    "quand",
+                    "Quand",
+                    "Vous allez à Montréal quand ? Lundi matin.",
+                    "Vous allez à Montréal quand ?"
+                  ],
+                  "items": [
+                    "fr.rule.quand-and-combien",
+                    "fr.word.quand",
+                    "fr.noun.matin"
+                  ]
+                },
+                {
+                  "prompt": "Le vélo coûte ___ ? Cent euros.",
+                  "answers": [
+                    "combien",
+                    "Combien",
+                    "Le vélo coûte combien ? Cent euros.",
+                    "Le vélo coûte combien ?",
+                    "Le vélo coute combien ?",
+                    "Le vélo coute combien ? Cent euros."
+                  ],
+                  "items": [
+                    "fr.rule.quand-and-combien",
+                    "fr.word.combien",
+                    "fr.verb.couter",
+                    "fr.noun.velo"
+                  ]
+                },
+                {
+                  "prompt": "___ est-ce que vous n’allez pas à la plage ? Parce qu’il pleut.",
+                  "answers": [
+                    "pourquoi",
+                    "Pourquoi",
+                    "Pourquoi est-ce que vous n’allez pas à la plage ? Parce qu’il pleut.",
+                    "Pourquoi est-ce que vous n’allez pas à la plage ?"
+                  ],
+                  "items": [
+                    "fr.rule.pourquoi-parce-que",
+                    "fr.word.pourquoi",
+                    "fr.chunk.il-pleut"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Translate into French.",
+              "prompts": [
+                {
+                  "prompt": "When are you going to your aunt’s place? On Sunday.",
+                  "answers": [
+                    "Tu vas chez ta tante quand ? Dimanche.",
+                    "Quand est-ce que tu vas chez ta tante ? Dimanche.",
+                    "Tu vas quand chez ta tante ? Dimanche.",
+                    "Quand vas-tu chez ta tante ? Dimanche.",
+                    "Vous allez chez votre tante quand ? Dimanche.",
+                    "Quand est-ce que vous allez chez votre tante ? Dimanche.",
+                    "Vous allez quand chez votre tante ? Dimanche.",
+                    "Quand allez-vous chez votre tante ? Dimanche."
+                  ],
+                  "items": [
+                    "fr.rule.quand-and-combien",
+                    "fr.rule.chez-person",
+                    "fr.rule.aller-present",
+                    "fr.word.ton",
+                    "fr.noun.tante",
+                    "fr.rule.day-with-le"
+                  ]
+                },
+                {
+                  "prompt": "The library is next to the post office, across from the park.",
+                  "answers": [
+                    "La bibliothèque est à côté de la poste, en face du parc.",
+                    "La bibliothèque est à côté de la poste, et en face du parc.",
+                    "La bibliothèque est à côté du bureau de poste, en face du parc.",
+                    "La bibliothèque est à côté du bureau de poste, et en face du parc.",
+                    "La bibliothèque se trouve à côté de la poste, en face du parc.",
+                    "La bibliothèque se trouve à côté de la poste, et en face du parc.",
+                    "La bibliothèque se trouve à côté du bureau de poste, en face du parc.",
+                    "La bibliothèque se trouve à côté du bureau de poste, et en face du parc."
+                  ],
+                  "items": [
+                    "fr.rule.words-of-place",
+                    "fr.rule.de-with-article",
+                    "fr.chunk.a-cote-de",
+                    "fr.chunk.en-face-de",
+                    "fr.noun.bibliotheque",
+                    "fr.noun.poste",
+                    "fr.noun.parc"
+                  ]
+                },
+                {
+                  "prompt": "Where does your neighbor come from? He comes from Belgium.",
+                  "answers": [
+                    "D’où est-ce que ton voisin vient ? Il vient de Belgique.",
+                    "Ton voisin vient d’où ? Il vient de Belgique.",
+                    "Il vient d’où, ton voisin ? Il vient de Belgique.",
+                    "Ton voisin, il vient d’où ? Il vient de Belgique.",
+                    "D’où est-ce qu’il vient, ton voisin ? Il vient de Belgique.",
+                    "D’où vient ton voisin ? Il vient de Belgique.",
+                    "D’où ton voisin vient-il ? Il vient de Belgique.",
+                    "D’où est-ce que votre voisin vient ? Il vient de Belgique.",
+                    "Votre voisin vient d’où ? Il vient de Belgique.",
+                    "Il vient d’où, votre voisin ? Il vient de Belgique.",
+                    "Votre voisin, il vient d’où ? Il vient de Belgique.",
+                    "D’où est-ce qu’il vient, votre voisin ? Il vient de Belgique.",
+                    "D’où vient votre voisin ? Il vient de Belgique.",
+                    "D’où votre voisin vient-il ? Il vient de Belgique."
+                  ],
+                  "items": [
+                    "fr.rule.venir-present",
+                    "fr.rule.de-with-country",
+                    "fr.word.d-ou",
+                    "fr.word.ton",
+                    "fr.noun.voisin",
+                    "fr.noun.belgique"
+                  ]
+                },
+                {
+                  "prompt": "In the evening, my cousins play the piano. They do not play sports.",
+                  "answers": [
+                    "Le soir, mes cousins jouent du piano. Ils ne font pas de sport.",
+                    "Mes cousins jouent du piano le soir. Ils ne font pas de sport.",
+                    "Le soir, mes cousins font du piano. Ils ne font pas de sport.",
+                    "Mes cousins font du piano le soir. Ils ne font pas de sport.",
+                    "Le soir, mes cousines jouent du piano. Elles ne font pas de sport.",
+                    "Mes cousines jouent du piano le soir. Elles ne font pas de sport.",
+                    "Le soir, mes cousines font du piano. Elles ne font pas de sport.",
+                    "Mes cousines font du piano le soir. Elles ne font pas de sport."
+                  ],
+                  "items": [
+                    "fr.rule.parts-of-the-day",
+                    "fr.rule.jouer-de-instrument",
+                    "fr.rule.faire-de-activity",
+                    "fr.word.mes",
+                    "fr.noun.cousin",
+                    "fr.noun.piano",
+                    "fr.noun.sport"
+                  ]
+                },
+                {
+                  "prompt": "What is the weather like in Lyon? It is windy, but it is not cold.",
+                  "answers": [
+                    "Quel temps fait-il à Lyon ? Il y a du vent, mais il ne fait pas froid.",
+                    "Quel temps fait-il à Lyon ? Il fait du vent, mais il ne fait pas froid.",
+                    "Il fait quel temps à Lyon ? Il y a du vent, mais il ne fait pas froid.",
+                    "Il fait quel temps à Lyon ? Il fait du vent, mais il ne fait pas froid.",
+                    "Quel temps est-ce qu’il fait à Lyon ? Il y a du vent, mais il ne fait pas froid.",
+                    "Quel temps est-ce qu’il fait à Lyon ? Il fait du vent, mais il ne fait pas froid.",
+                    "À Lyon, quel temps fait-il ? Il y a du vent, mais il ne fait pas froid.",
+                    "À Lyon, quel temps fait-il ? Il fait du vent, mais il ne fait pas froid.",
+                    "À Lyon, il fait quel temps ? Il y a du vent, mais il ne fait pas froid.",
+                    "À Lyon, il fait quel temps ? Il fait du vent, mais il ne fait pas froid."
+                  ],
+                  "items": [
+                    "fr.chunk.quel-temps-fait-il",
+                    "fr.rule.weather-il",
+                    "fr.chunk.il-y-a-du-vent",
+                    "fr.chunk.il-fait-froid"
+                  ]
+                },
+                {
+                  "prompt": "Why are you going to the store? Because I am looking for a coat.",
+                  "answers": [
+                    "Pourquoi est-ce que tu vas au magasin ? Parce que je cherche un manteau.",
+                    "Pourquoi est-ce que vous allez au magasin ? Parce que je cherche un manteau.",
+                    "Pourquoi tu vas au magasin ? Parce que je cherche un manteau.",
+                    "Pourquoi vous allez au magasin ? Parce que je cherche un manteau.",
+                    "Pourquoi vas-tu au magasin ? Parce que je cherche un manteau.",
+                    "Pourquoi allez-vous au magasin ? Parce que je cherche un manteau."
+                  ],
+                  "items": [
+                    "fr.rule.pourquoi-parce-que",
+                    "fr.rule.aller-present",
+                    "fr.rule.a-with-article",
+                    "fr.chunk.parce-que",
+                    "fr.noun.magasin",
+                    "fr.noun.manteau"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Translate into English.",
+              "prompts": [
+                {
+                  "prompt": "Leur maison est à la campagne, loin de la ville.",
+                  "target": true,
+                  "answers": [
+                    "Their house is in the country, far from the city.",
+                    "Their house is in the country, far from the town.",
+                    "Their house is in the country, far from town.",
+                    "Their house is in the country, a long way from the city.",
+                    "Their house is in the country, a long way from the town.",
+                    "Their house is in the country, a long way from town.",
+                    "Their house is in the country, far away from the city.",
+                    "Their house is in the country, far away from the town.",
+                    "Their house is in the country, far away from town.",
+                    "Their house is in the countryside, far from the city.",
+                    "Their house is in the countryside, far from the town.",
+                    "Their house is in the countryside, far from town.",
+                    "Their house is in the countryside, a long way from the city.",
+                    "Their house is in the countryside, a long way from the town.",
+                    "Their house is in the countryside, a long way from town.",
+                    "Their house is in the countryside, far away from the city.",
+                    "Their house is in the countryside, far away from the town.",
+                    "Their house is in the countryside, far away from town.",
+                    "Their home is in the country, far from the city.",
+                    "Their home is in the country, far from the town.",
+                    "Their home is in the country, far from town.",
+                    "Their home is in the country, a long way from the city.",
+                    "Their home is in the country, a long way from the town.",
+                    "Their home is in the country, a long way from town.",
+                    "Their home is in the country, far away from the city.",
+                    "Their home is in the country, far away from the town.",
+                    "Their home is in the country, far away from town.",
+                    "Their home is in the countryside, far from the city.",
+                    "Their home is in the countryside, far from the town.",
+                    "Their home is in the countryside, far from town.",
+                    "Their home is in the countryside, a long way from the city.",
+                    "Their home is in the countryside, a long way from the town.",
+                    "Their home is in the countryside, a long way from town.",
+                    "Their home is in the countryside, far away from the city.",
+                    "Their home is in the countryside, far away from the town.",
+                    "Their home is in the countryside, far away from town."
+                  ],
+                  "items": [
+                    "fr.rule.leur-leurs",
+                    "fr.word.leur-possessif",
+                    "fr.noun.campagne",
+                    "fr.chunk.loin-de",
+                    "fr.noun.ville"
+                  ]
+                },
+                {
+                  "prompt": "Ses parents ne viennent pas aujourd’hui parce qu’ils travaillent.",
+                  "target": true,
+                  "answers": [
+                    "His parents are not coming today because they are working.",
+                    "His parents are not coming today because they’re working.",
+                    "His parents are not coming today because they work.",
+                    "His parents aren’t coming today because they are working.",
+                    "His parents aren’t coming today because they’re working.",
+                    "His parents aren’t coming today because they work.",
+                    "Her parents are not coming today because they are working.",
+                    "Her parents are not coming today because they’re working.",
+                    "Her parents are not coming today because they work.",
+                    "Her parents aren’t coming today because they are working.",
+                    "Her parents aren’t coming today because they’re working.",
+                    "Her parents aren’t coming today because they work."
+                  ],
+                  "items": [
+                    "fr.rule.son-sa-ses",
+                    "fr.rule.venir-present",
+                    "fr.rule.pourquoi-parce-que",
+                    "fr.noun.parents",
+                    "fr.chunk.parce-que",
+                    "fr.verb.travailler"
+                  ]
+                },
+                {
+                  "prompt": "Quelle est ta chanson préférée ? C’est une chanson de mon pays.",
+                  "target": true,
+                  "answers": [
+                    "What is your favorite song? It is a song from my country.",
+                    "What is your favorite song? It is a song of my country.",
+                    "What is your favorite song? It’s a song from my country.",
+                    "What is your favorite song? It’s a song of my country.",
+                    "What is your favorite song? This is a song from my country.",
+                    "What is your favorite song? This is a song of my country.",
+                    "What’s your favorite song? It is a song from my country.",
+                    "What’s your favorite song? It is a song of my country.",
+                    "What’s your favorite song? It’s a song from my country.",
+                    "What’s your favorite song? It’s a song of my country.",
+                    "What’s your favorite song? This is a song from my country.",
+                    "What’s your favorite song? This is a song of my country.",
+                    "Which is your favorite song? It is a song from my country.",
+                    "Which is your favorite song? It is a song of my country.",
+                    "Which is your favorite song? It’s a song from my country.",
+                    "Which is your favorite song? It’s a song of my country.",
+                    "Which is your favorite song? This is a song from my country.",
+                    "Which is your favorite song? This is a song of my country.",
+                    "Which song is your favorite? It is a song from my country.",
+                    "Which song is your favorite? It is a song of my country.",
+                    "Which song is your favorite? It’s a song from my country.",
+                    "Which song is your favorite? It’s a song of my country.",
+                    "Which song is your favorite? This is a song from my country.",
+                    "Which song is your favorite? This is a song of my country."
+                  ],
+                  "items": [
+                    "fr.rule.quel-with-etre",
+                    "fr.word.quel",
+                    "fr.word.prefere",
+                    "fr.noun.chanson",
+                    "fr.noun.pays"
+                  ]
+                },
+                {
+                  "prompt": "Quand il fait beau, nous jouons aux boules devant l’église.",
+                  "target": true,
+                  "answers": [
+                    "When the weather is fine, we play boules in front of the church.",
+                    "When the weather is fine, we play bocce in front of the church.",
+                    "When the weather’s fine, we play boules in front of the church.",
+                    "When the weather’s fine, we play bocce in front of the church.",
+                    "When the weather is nice, we play boules in front of the church.",
+                    "When the weather is nice, we play bocce in front of the church.",
+                    "When the weather’s nice, we play boules in front of the church.",
+                    "When the weather’s nice, we play bocce in front of the church.",
+                    "When the weather is good, we play boules in front of the church.",
+                    "When the weather is good, we play bocce in front of the church.",
+                    "When the weather’s good, we play boules in front of the church.",
+                    "When the weather’s good, we play bocce in front of the church.",
+                    "When the weather is beautiful, we play boules in front of the church.",
+                    "When the weather is beautiful, we play bocce in front of the church.",
+                    "When it is nice out, we play boules in front of the church.",
+                    "When it is nice out, we play bocce in front of the church.",
+                    "When it’s nice out, we play boules in front of the church.",
+                    "When it’s nice out, we play bocce in front of the church.",
+                    "When it is nice, we play boules in front of the church.",
+                    "When it is nice, we play bocce in front of the church.",
+                    "When it’s nice, we play boules in front of the church.",
+                    "When it’s nice, we play bocce in front of the church.",
+                    "We play boules in front of the church when the weather is fine.",
+                    "We play boules in front of the church when the weather is nice.",
+                    "We play boules in front of the church when the weather is good.",
+                    "We play boules in front of the church when it is nice out.",
+                    "We play boules in front of the church when it’s nice out."
+                  ],
+                  "items": [
+                    "fr.word.quand",
+                    "fr.chunk.il-fait-beau",
+                    "fr.rule.jouer-a-game",
+                    "fr.noun.boules",
+                    "fr.word.devant",
+                    "fr.noun.eglise"
+                  ]
+                },
+                {
+                  "prompt": "Le matin, ma voisine va à l’hôpital en métro.",
+                  "target": true,
+                  "answers": [
+                    "In the morning, my neighbor goes to the hospital by subway.",
+                    "In the morning, my neighbor goes to the hospital on the subway.",
+                    "In the morning, my neighbor goes to the hospital by metro.",
+                    "In the morning, my neighbor takes the subway to the hospital.",
+                    "In the morning, my neighbor takes the metro to the hospital.",
+                    "In the mornings, my neighbor goes to the hospital by subway.",
+                    "In the mornings, my neighbor goes to the hospital on the subway.",
+                    "In the mornings, my neighbor goes to the hospital by metro.",
+                    "In the mornings, my neighbor takes the subway to the hospital.",
+                    "In the mornings, my neighbor takes the metro to the hospital.",
+                    "My neighbor goes to the hospital by subway in the morning.",
+                    "My neighbor goes to the hospital on the subway in the morning.",
+                    "My neighbor goes to the hospital by metro in the morning.",
+                    "My neighbor takes the subway to the hospital in the morning.",
+                    "My neighbor takes the metro to the hospital in the morning.",
+                    "My neighbor goes to the hospital by subway in the mornings.",
+                    "My neighbor goes to the hospital on the subway in the mornings.",
+                    "My neighbor goes to the hospital by metro in the mornings.",
+                    "My neighbor takes the subway to the hospital in the mornings.",
+                    "My neighbor takes the metro to the hospital in the mornings."
+                  ],
+                  "items": [
+                    "fr.rule.parts-of-the-day",
+                    "fr.rule.a-with-article",
+                    "fr.noun.voisine",
+                    "fr.noun.hopital",
+                    "fr.chunk.en-metro"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Le mardi soir, nous allons au cinéma à pied.",
+                "Elles viennent des États-Unis, mais elles habitent en Suisse.",
+                "Mon oncle et ma tante sont derrière la maison avec leurs enfants.",
+                "Il ne fait pas très chaud, et il y a du vent.",
+                "Où est-ce que vous faites vos devoirs l’après-midi ?",
+                "Pourquoi est-ce que tu es toujours triste ?"
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French about yourself, your family, and your week. Say where you come from, with *venir*, and what your town is near or far from, with *près de* or *loin de*. Say who is in your family, with *mon*, *ma*, or *mes*, and say something about one of these people with *son*, *sa*, or *ses*. Say where you go on two days of the week, with *le* and the name of the day, and how you go there. Say what you do in fine weather and in bad weather. You can begin with *Quand il fait beau, je* and *Quand il pleut, je*. Use *ne … pas* once and *parce que* once. You may invent the person.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.venir-present",
+                    "fr.rule.words-of-place",
+                    "fr.rule.possessive-agreement",
+                    "fr.rule.son-sa-ses",
+                    "fr.rule.aller-present",
+                    "fr.rule.a-with-article",
+                    "fr.rule.day-with-le",
+                    "fr.rule.faire-present",
+                    "fr.rule.faire-de-activity",
+                    "fr.rule.weather-il",
+                    "fr.rule.pourquoi-parce-que"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
