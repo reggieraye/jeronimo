@@ -1,0 +1,869 @@
+{
+  "id": "unit-b1-2-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: the pluperfect and longer stories",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase. Mettez le verbe entre parenthèses au plus-que-parfait. Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Fill in the gap. Put the verb in parentheses into the pluperfect. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "La rue était blanche. Il ___ toute la nuit. (neiger)",
+                  "answers": [
+                    "avait neigé",
+                    "Avait neigé",
+                    "il avait neigé",
+                    "Il avait neigé",
+                    "avait neigé toute la nuit",
+                    "Avait neigé toute la nuit",
+                    "Il avait neigé toute la nuit.",
+                    "La rue était blanche. Il avait neigé toute la nuit."
+                  ],
+                  "items": [
+                    "fr.rule.pluperfect-with-avoir"
+                  ]
+                },
+                {
+                  "prompt": "Ma tante n’était plus chez elle. Elle ___ à l’hôpital. (aller)",
+                  "answers": [
+                    "était allée",
+                    "Était allée",
+                    "elle était allée",
+                    "Elle était allée",
+                    "était allée à l’hôpital",
+                    "Était allée à l’hôpital",
+                    "Elle était allée à l’hôpital.",
+                    "Ma tante n’était plus chez elle. Elle était allée à l’hôpital."
+                  ],
+                  "items": [
+                    "fr.rule.pluperfect-with-etre"
+                  ]
+                },
+                {
+                  "prompt": "Mes cousins étaient fatigués, parce qu’ils ___ très tard. (se coucher)",
+                  "answers": [
+                    "s’étaient couchés",
+                    "S’étaient couchés",
+                    "ils s’étaient couchés",
+                    "Ils s’étaient couchés",
+                    "qu’ils s’étaient couchés",
+                    "Qu’ils s’étaient couchés",
+                    "parce qu’ils s’étaient couchés",
+                    "Parce qu’ils s’étaient couchés",
+                    "s’étaient couchés très tard",
+                    "S’étaient couchés très tard",
+                    "ils s’étaient couchés très tard",
+                    "Ils s’étaient couchés très tard",
+                    "parce qu’ils s’étaient couchés très tard",
+                    "Parce qu’ils s’étaient couchés très tard",
+                    "Mes cousins étaient fatigués, parce qu’ils s’étaient couchés très tard."
+                  ],
+                  "items": [
+                    "fr.verb.se-coucher",
+                    "fr.rule.pluperfect-with-etre"
+                  ]
+                },
+                {
+                  "prompt": "Nina avait peur dans la brousse. Elle ___ de lion. (ne jamais voir)",
+                  "answers": [
+                    "n’avait jamais vu",
+                    "N’avait jamais vu",
+                    "elle n’avait jamais vu",
+                    "Elle n’avait jamais vu",
+                    "n’avait jamais vu de lion",
+                    "N’avait jamais vu de lion",
+                    "Elle n’avait jamais vu de lion.",
+                    "Nina avait peur dans la brousse. Elle n’avait jamais vu de lion."
+                  ],
+                  "items": [
+                    "fr.noun.lion",
+                    "fr.noun.brousse",
+                    "fr.rule.pluperfect-with-not-and-already"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase avec le participe passé du verbe entre parenthèses. Accordez-le si la règle le demande. Écrivez le participe, ou toute la phrase.",
+                "english": "Fill in the gap with the past participle of the verb in parentheses. Make it agree if the rule asks for it. Write the participle, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "La tente que nous avons ___ est trop petite. (acheter)",
+                  "answers": [
+                    "achetée",
+                    "Achetée",
+                    "avons achetée",
+                    "Avons achetée",
+                    "nous avons achetée",
+                    "Nous avons achetée",
+                    "que nous avons achetée",
+                    "Que nous avons achetée",
+                    "la tente que nous avons achetée",
+                    "La tente que nous avons achetée",
+                    "La tente que nous avons achetée est trop petite."
+                  ],
+                  "items": [
+                    "fr.noun.tente",
+                    "fr.rule.participle-after-que"
+                  ]
+                },
+                {
+                  "prompt": "Mes sœurs ont ___ la lampe sur la table. (mettre)",
+                  "answers": [
+                    "mis",
+                    "Mis",
+                    "ont mis",
+                    "Ont mis",
+                    "mes sœurs ont mis",
+                    "Mes sœurs ont mis",
+                    "mis la lampe",
+                    "Mis la lampe",
+                    "mis la lampe sur la table",
+                    "Mis la lampe sur la table",
+                    "Mes sœurs ont mis la lampe sur la table."
+                  ],
+                  "items": [
+                    "fr.noun.lampe",
+                    "fr.rule.participle-after-an-object-pronoun"
+                  ]
+                },
+                {
+                  "prompt": "Quelles valises avez-vous ___ ? (ouvrir)",
+                  "answers": [
+                    "ouvertes",
+                    "Ouvertes",
+                    "avez-vous ouvertes",
+                    "Avez-vous ouvertes",
+                    "Quelles valises avez-vous ouvertes ?"
+                  ],
+                  "items": [
+                    "fr.noun.valise",
+                    "fr.rule.participle-in-a-question",
+                    "fr.rule.participle-with-a-feminine-heard"
+                  ]
+                },
+                {
+                  "prompt": "Nos voisines ? Je leur ai ___ la vérité. (dire)",
+                  "answers": [
+                    "dit",
+                    "Dit",
+                    "ai dit",
+                    "Ai dit",
+                    "leur ai dit",
+                    "Leur ai dit",
+                    "je leur ai dit",
+                    "Je leur ai dit",
+                    "dit la vérité",
+                    "Dit la vérité",
+                    "Je leur ai dit la vérité.",
+                    "Nos voisines ? Je leur ai dit la vérité."
+                  ],
+                  "items": [
+                    "fr.chunk.dire-la-verite",
+                    "fr.rule.no-agreement-with-lui-leur-en"
+                  ]
+                },
+                {
+                  "prompt": "Où sont les vieux tapis ? Nous les avons ___. (vendre)",
+                  "answers": [
+                    "vendus",
+                    "Vendus",
+                    "avons vendus",
+                    "Avons vendus",
+                    "les avons vendus",
+                    "Les avons vendus",
+                    "nous les avons vendus",
+                    "Nous les avons vendus",
+                    "Nous les avons vendus.",
+                    "Où sont les vieux tapis ? Nous les avons vendus."
+                  ],
+                  "items": [
+                    "fr.noun.tapis",
+                    "fr.rule.participle-after-an-object-pronoun"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase. Les six phrases racontent une seule histoire, dans l’ordre. Mettez le verbe entre parenthèses à l’imparfait pour la scène, au passé composé pour un événement, ou au plus-que-parfait pour ce qui était déjà arrivé. Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Fill in the gap. The six sentences tell one story, in order. Put the verb in parentheses into the imperfect for the scene, into the passé composé for an event, or into the pluperfect for what had already happened. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "C’était l’hiver, et les rues ___ vides. (être)",
+                  "answers": [
+                    "étaient",
+                    "Étaient",
+                    "les rues étaient",
+                    "Les rues étaient",
+                    "étaient vides",
+                    "Étaient vides",
+                    "les rues étaient vides",
+                    "Les rues étaient vides",
+                    "et les rues étaient vides",
+                    "Et les rues étaient vides",
+                    "C’était l’hiver, et les rues étaient vides."
+                  ],
+                  "items": [
+                    "fr.word.vide",
+                    "fr.rule.three-past-tenses"
+                  ]
+                },
+                {
+                  "prompt": "J’avais froid. Une heure plus tôt, j’___ mon manteau à la gare. (oublier)",
+                  "answers": [
+                    "avais oublié",
+                    "Avais oublié",
+                    "j’avais oublié",
+                    "J’avais oublié",
+                    "avais oublié mon manteau",
+                    "Avais oublié mon manteau",
+                    "j’avais oublié mon manteau",
+                    "J’avais oublié mon manteau",
+                    "j’avais oublié mon manteau à la gare",
+                    "J’avais oublié mon manteau à la gare",
+                    "Une heure plus tôt, j’avais oublié mon manteau à la gare.",
+                    "J’avais froid. Une heure plus tôt, j’avais oublié mon manteau à la gare."
+                  ],
+                  "items": [
+                    "fr.noun.manteau",
+                    "fr.rule.three-past-tenses",
+                    "fr.rule.pluperfect-or-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Tout à coup, un gros chien ___ devant moi. (arriver)",
+                  "answers": [
+                    "est arrivé",
+                    "Est arrivé",
+                    "un gros chien est arrivé",
+                    "Un gros chien est arrivé",
+                    "est arrivé devant moi",
+                    "Est arrivé devant moi",
+                    "un gros chien est arrivé devant moi",
+                    "Un gros chien est arrivé devant moi",
+                    "Tout à coup, un gros chien est arrivé devant moi."
+                  ],
+                  "items": [
+                    "fr.rule.three-past-tenses"
+                  ]
+                },
+                {
+                  "prompt": "Il ___ mon manteau sur le dos ! (avoir)",
+                  "answers": [
+                    "avait",
+                    "Avait",
+                    "il avait",
+                    "Il avait",
+                    "avait mon manteau",
+                    "Avait mon manteau",
+                    "il avait mon manteau",
+                    "Il avait mon manteau",
+                    "Il avait mon manteau sur le dos !"
+                  ],
+                  "items": [
+                    "fr.noun.manteau",
+                    "fr.rule.three-past-tenses"
+                  ]
+                },
+                {
+                  "prompt": "J’ai pris le manteau, puis le chien ___ sans faire de bruit. (partir)",
+                  "answers": [
+                    "est parti",
+                    "Est parti",
+                    "le chien est parti",
+                    "Le chien est parti",
+                    "puis le chien est parti",
+                    "Puis le chien est parti",
+                    "est parti sans faire de bruit",
+                    "Est parti sans faire de bruit",
+                    "le chien est parti sans faire de bruit",
+                    "Le chien est parti sans faire de bruit",
+                    "puis le chien est parti sans faire de bruit",
+                    "Puis le chien est parti sans faire de bruit",
+                    "J’ai pris le manteau, puis le chien est parti sans faire de bruit."
+                  ],
+                  "items": [
+                    "fr.rule.three-past-tenses",
+                    "fr.rule.pluperfect-or-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Un jour plus tard, un gardien de la gare m’a dit que ce chien ___ trois ans plus tôt. (mourir)",
+                  "answers": [
+                    "était mort",
+                    "Était mort",
+                    "ce chien était mort",
+                    "Ce chien était mort",
+                    "que ce chien était mort",
+                    "Que ce chien était mort",
+                    "était mort trois ans plus tôt",
+                    "Était mort trois ans plus tôt",
+                    "ce chien était mort trois ans plus tôt",
+                    "Ce chien était mort trois ans plus tôt",
+                    "que ce chien était mort trois ans plus tôt",
+                    "Que ce chien était mort trois ans plus tôt",
+                    "Un jour plus tard, un gardien de la gare m’a dit que ce chien était mort trois ans plus tôt."
+                  ],
+                  "items": [
+                    "fr.verb.mourir",
+                    "fr.rule.passe-compose-to-pluperfect-in-a-report",
+                    "fr.rule.time-words-in-a-story"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Faites une seule phrase avec les mots entre parenthèses. Après « après », mettez l’infinitif passé. N’écrivez pas « ensuite ».",
+                "english": "Make one sentence with the words in parentheses. After *après*, use the past infinitive. Do not write *ensuite*."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Le moine a fermé le temple. Ensuite, il est rentré chez lui. (après)",
+                  "answers": [
+                    "Après avoir fermé le temple, le moine est rentré chez lui.",
+                    "Le moine est rentré chez lui après avoir fermé le temple.",
+                    "Après avoir fermé le temple, il est rentré chez lui.",
+                    "Il est rentré chez lui après avoir fermé le temple."
+                  ],
+                  "items": [
+                    "fr.noun.moine",
+                    "fr.noun.temple",
+                    "fr.rule.past-infinitive-with-avoir"
+                  ]
+                },
+                {
+                  "prompt": "Mes sœurs sont revenues du marché. Ensuite, elles ont préparé le dîner. (après)",
+                  "answers": [
+                    "Après être revenues du marché, mes sœurs ont préparé le dîner.",
+                    "Mes sœurs ont préparé le dîner après être revenues du marché.",
+                    "Après être revenues du marché, elles ont préparé le dîner.",
+                    "Elles ont préparé le dîner après être revenues du marché."
+                  ],
+                  "items": [
+                    "fr.rule.past-infinitive-with-etre"
+                  ]
+                },
+                {
+                  "prompt": "Ils se sont lavés. Ensuite, ils ont pris le petit-déjeuner. (après)",
+                  "answers": [
+                    "Après s’être lavés, ils ont pris le petit-déjeuner.",
+                    "Ils ont pris le petit-déjeuner après s’être lavés."
+                  ],
+                  "items": [
+                    "fr.verb.se-laver",
+                    "fr.rule.past-infinitive-of-a-reflexive-verb"
+                  ]
+                },
+                {
+                  "prompt": "Elle a vérifié l’adresse. Ensuite, elle a envoyé la lettre. (avant de)",
+                  "answers": [
+                    "Avant d’envoyer la lettre, elle a vérifié l’adresse.",
+                    "Elle a vérifié l’adresse avant d’envoyer la lettre."
+                  ],
+                  "items": [
+                    "fr.chunk.avant-de",
+                    "fr.verb.verifier"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Trouvez le verbe au passé simple, et écrivez son infinitif. Par exemple, pour « Il prit son chapeau. », écrivez « prendre ».",
+                "english": "Find the verb in the passé simple, and write its infinitive. For example, for *Il prit son chapeau.*, write *prendre*."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Victor Hugo naquit en 1802.",
+                  "answers": [
+                    "naître",
+                    "Naître"
+                  ],
+                  "items": [
+                    "fr.verb.naitre",
+                    "fr.rule.passe-simple-in-it",
+                    "fr.rule.passe-simple-find-the-verb"
+                  ]
+                },
+                {
+                  "prompt": "Le griot reçut un cadeau du roi.",
+                  "answers": [
+                    "recevoir",
+                    "Recevoir"
+                  ],
+                  "items": [
+                    "fr.noun.griot",
+                    "fr.rule.passe-simple-in-ut",
+                    "fr.rule.passe-simple-find-the-verb"
+                  ]
+                },
+                {
+                  "prompt": "Les élèves firent deux erreurs.",
+                  "answers": [
+                    "faire",
+                    "Faire"
+                  ],
+                  "items": [
+                    "fr.noun.erreur",
+                    "fr.rule.passe-simple-in-it",
+                    "fr.rule.passe-simple-find-the-verb"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase. Mettez le passé simple au passé composé, et faites l’accord du participe passé si la règle le demande. Ne changez pas l’imparfait.",
+                "english": "Write the sentence again. Put the passé simple into the passé composé, and make the past participle agree if the rule asks for it. Do not change the imperfect."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Les bergères descendirent de la montagne.",
+                  "answers": [
+                    "Les bergères sont descendues de la montagne."
+                  ],
+                  "items": [
+                    "fr.noun.berger",
+                    "fr.rule.passe-simple-regular",
+                    "fr.rule.passe-simple-to-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Le petit singe ne voulut pas partager son dessert.",
+                  "answers": [
+                    "Le petit singe n’a pas voulu partager son dessert."
+                  ],
+                  "items": [
+                    "fr.noun.singe",
+                    "fr.verb.partager",
+                    "fr.rule.passe-simple-in-ut",
+                    "fr.rule.passe-simple-to-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "Le conteur écrivit une longue lettre, et il la jeta.",
+                  "answers": [
+                    "Le conteur a écrit une longue lettre, et il l’a jetée."
+                  ],
+                  "items": [
+                    "fr.noun.conteur",
+                    "fr.rule.passe-simple-to-passe-compose",
+                    "fr.rule.participle-after-an-object-pronoun"
+                  ]
+                },
+                {
+                  "prompt": "Il neigeait, et le loup s’enfuit dans la forêt.",
+                  "answers": [
+                    "Il neigeait, et le loup s’est enfui dans la forêt."
+                  ],
+                  "items": [
+                    "fr.verb.s-enfuir",
+                    "fr.rule.passe-simple-in-it",
+                    "fr.rule.passe-simple-to-passe-compose"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "When the lion arrived, the monkey had already fallen into the trap.",
+                  "answers": [
+                    "Quand le lion est arrivé, le singe était déjà tombé dans le piège.",
+                    "Le singe était déjà tombé dans le piège quand le lion est arrivé."
+                  ],
+                  "items": [
+                    "fr.noun.lion",
+                    "fr.noun.singe",
+                    "fr.noun.piege",
+                    "fr.rule.pluperfect-with-etre",
+                    "fr.rule.pluperfect-with-not-and-already"
+                  ]
+                },
+                {
+                  "prompt": "The error? I corrected it yesterday.",
+                  "answers": [
+                    "L’erreur ? Je l’ai corrigée hier.",
+                    "L’erreur, je l’ai corrigée hier.",
+                    "La faute ? Je l’ai corrigée hier.",
+                    "La faute, je l’ai corrigée hier."
+                  ],
+                  "items": [
+                    "fr.noun.erreur",
+                    "fr.verb.corriger",
+                    "fr.rule.participle-after-an-object-pronoun"
+                  ]
+                },
+                {
+                  "prompt": "I had just turned off the light when my father came in.",
+                  "answers": [
+                    "Quand mon père est entré, je venais d’éteindre la lumière.",
+                    "Quand mon père est entré, je venais juste d’éteindre la lumière.",
+                    "Quand mon père est entré, je venais de fermer la lumière.",
+                    "Quand mon père est rentré, je venais d’éteindre la lumière.",
+                    "Quand mon père est rentré, je venais juste d’éteindre la lumière.",
+                    "Quand mon père est rentré, je venais de fermer la lumière.",
+                    "Quand papa est entré, je venais d’éteindre la lumière.",
+                    "Quand papa est entré, je venais juste d’éteindre la lumière.",
+                    "Quand papa est entré, je venais de fermer la lumière.",
+                    "Je venais d’éteindre la lumière quand mon père est entré.",
+                    "Je venais juste d’éteindre la lumière quand mon père est entré.",
+                    "Je venais de fermer la lumière quand mon père est entré.",
+                    "Je venais d’éteindre la lumière quand mon père est rentré.",
+                    "Je venais juste d’éteindre la lumière quand mon père est rentré.",
+                    "Je venais de fermer la lumière quand mon père est rentré.",
+                    "Je venais d’éteindre la lumière quand papa est entré.",
+                    "Je venais juste d’éteindre la lumière quand papa est entré.",
+                    "Je venais de fermer la lumière quand papa est entré."
+                  ],
+                  "items": [
+                    "fr.verb.eteindre",
+                    "fr.rule.venait-de"
+                  ]
+                },
+                {
+                  "prompt": "Thank you for welcoming us.",
+                  "answers": [
+                    "Merci de nous avoir accueillis.",
+                    "Merci de nous avoir accueillies.",
+                    "Merci de nous avoir reçus.",
+                    "Merci de nous avoir reçues.",
+                    "Je vous remercie de nous avoir accueillis.",
+                    "Je vous remercie de nous avoir accueillies.",
+                    "Je vous remercie de nous avoir reçus.",
+                    "Je vous remercie de nous avoir reçues.",
+                    "Je te remercie de nous avoir accueillis.",
+                    "Je te remercie de nous avoir accueillies.",
+                    "Je te remercie de nous avoir reçus.",
+                    "Je te remercie de nous avoir reçues."
+                  ],
+                  "items": [
+                    "fr.verb.accueillir",
+                    "fr.rule.merci-de-and-the-past-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "After reading the letter, he went out without saying anything.",
+                  "answers": [
+                    "Après avoir lu la lettre, il est sorti sans rien dire.",
+                    "Après avoir lu la lettre, il est sorti sans avoir rien dit.",
+                    "Après avoir lu la lettre, il est sorti sans dire un mot.",
+                    "Après avoir lu la lettre, il est parti sans rien dire.",
+                    "Il est sorti sans rien dire après avoir lu la lettre.",
+                    "Il est sorti sans avoir rien dit après avoir lu la lettre.",
+                    "Il est sorti sans dire un mot après avoir lu la lettre.",
+                    "Il est parti sans rien dire après avoir lu la lettre."
+                  ],
+                  "items": [
+                    "fr.rule.past-infinitive-with-avoir",
+                    "fr.rule.sans-with-an-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "She realized that she had lost her compass.",
+                  "answers": [
+                    "Elle s’est rendu compte qu’elle avait perdu sa boussole.",
+                    "Elle s’est aperçue qu’elle avait perdu sa boussole."
+                  ],
+                  "items": [
+                    "fr.verb.se-rendre-compte",
+                    "fr.noun.boussole",
+                    "fr.rule.passe-compose-to-pluperfect-in-a-report"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Le lièvre vit le piège et s’enfuit.",
+                  "target": true,
+                  "answers": [
+                    "The hare saw the trap and ran away.",
+                    "The hare saw the trap and ran off.",
+                    "The hare saw the trap and fled.",
+                    "The hare saw the trap and escaped.",
+                    "The hare saw the trap and it ran away.",
+                    "The hare saw the trap and it ran off.",
+                    "The hare saw the trap and it fled.",
+                    "The hare saw the trap and it escaped.",
+                    "The hare saw the trap and he ran away.",
+                    "The hare saw the trap and he ran off.",
+                    "The hare saw the trap and he fled.",
+                    "The hare saw the trap and he escaped.",
+                    "The hare saw the trap and then ran away.",
+                    "The hare saw the trap and then ran off.",
+                    "The hare saw the trap and then fled.",
+                    "The hare saw the trap and then escaped."
+                  ],
+                  "items": [
+                    "fr.noun.piege",
+                    "fr.verb.s-enfuir",
+                    "fr.rule.passe-simple-in-it"
+                  ]
+                },
+                {
+                  "prompt": "Combien de cartons as-tu abîmés ?",
+                  "target": true,
+                  "answers": [
+                    "How many boxes did you damage?",
+                    "How many boxes have you damaged?",
+                    "How many boxes did you ruin?",
+                    "How many boxes have you ruined?",
+                    "How many cardboard boxes did you damage?",
+                    "How many cardboard boxes have you damaged?",
+                    "How many cardboard boxes did you ruin?",
+                    "How many cardboard boxes have you ruined?"
+                  ],
+                  "items": [
+                    "fr.noun.carton",
+                    "fr.verb.abimer",
+                    "fr.rule.participle-in-a-question"
+                  ]
+                },
+                {
+                  "prompt": "Il gelait depuis trois jours, et les soldats n’avaient plus de couvertures.",
+                  "target": true,
+                  "answers": [
+                    "It had been freezing for three days, and the soldiers had no blankets left.",
+                    "It had been freezing for three days, and the soldiers had no more blankets.",
+                    "It had been freezing for three days, and the soldiers no longer had blankets.",
+                    "It had been freezing for three days, and the soldiers no longer had any blankets.",
+                    "It had been freezing for three days, and the soldiers didn’t have any blankets left.",
+                    "It had been freezing for three days, and the soldiers did not have any blankets left.",
+                    "It had been freezing for three days, and the soldiers didn’t have any more blankets.",
+                    "It had been freezing for three days, and the soldiers did not have any more blankets.",
+                    "It had been freezing for three days, and the soldiers didn’t have blankets anymore.",
+                    "It had been freezing for three days, and the soldiers didn’t have any blankets anymore."
+                  ],
+                  "items": [
+                    "fr.verb.geler",
+                    "fr.noun.soldat",
+                    "fr.noun.couverture",
+                    "fr.rule.imperfect-with-depuis"
+                  ]
+                },
+                {
+                  "prompt": "Je regrette d’être parti sans vous avoir remerciés.",
+                  "target": true,
+                  "answers": [
+                    "I regret leaving without thanking you.",
+                    "I regret leaving without having thanked you.",
+                    "I regret leaving without thanking you all.",
+                    "I regret having left without thanking you.",
+                    "I regret having left without having thanked you.",
+                    "I regret having left without thanking you all.",
+                    "I regret that I left without thanking you.",
+                    "I regret that I left without having thanked you.",
+                    "I regret that I left without thanking you all.",
+                    "I am sorry I left without thanking you.",
+                    "I am sorry I left without having thanked you.",
+                    "I am sorry I left without thanking you all.",
+                    "I’m sorry I left without thanking you.",
+                    "I’m sorry I left without having thanked you.",
+                    "I’m sorry I left without thanking you all.",
+                    "I am sorry that I left without thanking you.",
+                    "I am sorry that I left without having thanked you.",
+                    "I am sorry that I left without thanking you all.",
+                    "I’m sorry that I left without thanking you.",
+                    "I’m sorry that I left without having thanked you.",
+                    "I’m sorry that I left without thanking you all.",
+                    "I am sorry to have left without thanking you.",
+                    "I am sorry to have left without having thanked you.",
+                    "I am sorry to have left without thanking you all.",
+                    "I’m sorry to have left without thanking you.",
+                    "I’m sorry to have left without having thanked you.",
+                    "I’m sorry to have left without thanking you all.",
+                    "I am sorry for leaving without thanking you.",
+                    "I am sorry for leaving without having thanked you.",
+                    "I am sorry for leaving without thanking you all.",
+                    "I’m sorry for leaving without thanking you.",
+                    "I’m sorry for leaving without having thanked you.",
+                    "I’m sorry for leaving without thanking you all."
+                  ],
+                  "items": [
+                    "fr.rule.sans-with-an-infinitive",
+                    "fr.rule.past-infinitive-with-etre",
+                    "fr.rule.past-infinitive-with-an-object-pronoun"
+                  ]
+                },
+                {
+                  "prompt": "Le facteur s’est aperçu qu’il avait oublié un colis.",
+                  "target": true,
+                  "answers": [
+                    "The mail carrier noticed that he had forgotten a package.",
+                    "The mail carrier noticed that he had forgotten a parcel.",
+                    "The mail carrier noticed he had forgotten a package.",
+                    "The mail carrier noticed he had forgotten a parcel.",
+                    "The mail carrier noticed that he’d forgotten a package.",
+                    "The mail carrier noticed that he’d forgotten a parcel.",
+                    "The mail carrier noticed he’d forgotten a package.",
+                    "The mail carrier noticed he’d forgotten a parcel.",
+                    "The mail carrier realized that he had forgotten a package.",
+                    "The mail carrier realized that he had forgotten a parcel.",
+                    "The mail carrier realized he had forgotten a package.",
+                    "The mail carrier realized he had forgotten a parcel.",
+                    "The mail carrier realized that he’d forgotten a package.",
+                    "The mail carrier realized that he’d forgotten a parcel.",
+                    "The mail carrier realized he’d forgotten a package.",
+                    "The mail carrier realized he’d forgotten a parcel.",
+                    "The mailman noticed that he had forgotten a package.",
+                    "The mailman noticed that he had forgotten a parcel.",
+                    "The mailman noticed he had forgotten a package.",
+                    "The mailman noticed he had forgotten a parcel.",
+                    "The mailman noticed that he’d forgotten a package.",
+                    "The mailman noticed that he’d forgotten a parcel.",
+                    "The mailman noticed he’d forgotten a package.",
+                    "The mailman noticed he’d forgotten a parcel.",
+                    "The mailman realized that he had forgotten a package.",
+                    "The mailman realized that he had forgotten a parcel.",
+                    "The mailman realized he had forgotten a package.",
+                    "The mailman realized he had forgotten a parcel.",
+                    "The mailman realized that he’d forgotten a package.",
+                    "The mailman realized that he’d forgotten a parcel.",
+                    "The mailman realized he’d forgotten a package.",
+                    "The mailman realized he’d forgotten a parcel.",
+                    "The postman noticed that he had forgotten a package.",
+                    "The postman noticed that he had forgotten a parcel.",
+                    "The postman noticed he had forgotten a package.",
+                    "The postman noticed he had forgotten a parcel.",
+                    "The postman noticed that he’d forgotten a package.",
+                    "The postman noticed that he’d forgotten a parcel.",
+                    "The postman noticed he’d forgotten a package.",
+                    "The postman noticed he’d forgotten a parcel.",
+                    "The postman realized that he had forgotten a package.",
+                    "The postman realized that he had forgotten a parcel.",
+                    "The postman realized he had forgotten a package.",
+                    "The postman realized he had forgotten a parcel.",
+                    "The postman realized that he’d forgotten a package.",
+                    "The postman realized that he’d forgotten a parcel.",
+                    "The postman realized he’d forgotten a package.",
+                    "The postman realized he’d forgotten a parcel.",
+                    "The letter carrier noticed that he had forgotten a package.",
+                    "The letter carrier noticed that he had forgotten a parcel.",
+                    "The letter carrier noticed he had forgotten a package.",
+                    "The letter carrier noticed he had forgotten a parcel.",
+                    "The letter carrier noticed that he’d forgotten a package.",
+                    "The letter carrier noticed that he’d forgotten a parcel.",
+                    "The letter carrier noticed he’d forgotten a package.",
+                    "The letter carrier noticed he’d forgotten a parcel.",
+                    "The letter carrier realized that he had forgotten a package.",
+                    "The letter carrier realized that he had forgotten a parcel.",
+                    "The letter carrier realized he had forgotten a package.",
+                    "The letter carrier realized he had forgotten a parcel.",
+                    "The letter carrier realized that he’d forgotten a package.",
+                    "The letter carrier realized that he’d forgotten a parcel.",
+                    "The letter carrier realized he’d forgotten a package.",
+                    "The letter carrier realized he’d forgotten a parcel."
+                  ],
+                  "items": [
+                    "fr.verb.s-apercevoir",
+                    "fr.noun.colis",
+                    "fr.rule.passe-compose-to-pluperfect-in-a-report"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Écoutez chaque phrase et écrivez-la. Écrivez les nombres en lettres. Écrivez aussi les lettres qu’on n’entend pas. Vous pouvez écouter une phrase autant de fois que vous voulez.",
+                "english": "Listen to each sentence, and write it down. Write the numbers as words. Write the silent letters too. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Ma sœur avait oublié son portable dans le train.",
+                "La chanson que tu as écrite est très belle.",
+                "Où sont les trois photos ? Je les ai mises sur la table.",
+                "Il pleuvait depuis trois jours quand le soleil est revenu.",
+                "Avant de sortir, ma mère a fermé les deux fenêtres.",
+                "Le lion a dit que le singe était tombé dans le puits."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Racontez en dix phrases un jour où vous êtes arrivé ou arrivée trop tard chez des amis. L’histoire peut être vraie ou inventée. Commencez par la scène, à l’imparfait. Dites ensuite ce qui était arrivé avant, avec deux verbes au plus-que-parfait. Racontez les événements dans l’ordre, au passé composé, et utilisez « avant de » et « après avoir » ou « après être ». Écrivez une phrase avec « l’ » ou « les » et un participe qui s’accorde, comme « La porte ? Je l’ai fermée. » À la fin de l’histoire, vous avez dormi chez vos amis. Écrivez-leur ensuite un message de deux phrases, avec deux infinitifs passés. Remerciez-les avec « Merci de m’avoir… », et excusez-vous avec « Je suis désolé de… » ou « Je suis désolée de… ». N’employez pas le passé simple.",
+                "english": "Tell in ten sentences about a day when you arrived too late at the home of friends. The story can be true or invented. Begin with the scene, in the imperfect. Then say what had happened before, with two verbs in the pluperfect. Tell the events in their order, in the passé composé, and use *avant de* and either *après avoir* or *après être*. Write one sentence with *l’* or *les* and a participle that agrees, such as *La porte ? Je l’ai fermée.* At the end of the story, you slept at your friends’ home. Then write them a message of two sentences, with two past infinitives. Thank them with *Merci de m’avoir …*, and apologize with *Je suis désolé de …* or *Je suis désolée de …* Do not use the passé simple."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.three-past-tenses",
+                    "fr.rule.pluperfect-with-avoir",
+                    "fr.rule.pluperfect-with-etre",
+                    "fr.rule.participle-after-an-object-pronoun",
+                    "fr.chunk.avant-de",
+                    "fr.rule.past-infinitive-with-avoir",
+                    "fr.rule.past-infinitive-with-etre",
+                    "fr.rule.merci-de-and-the-past-infinitive"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Réponses à revoir",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
