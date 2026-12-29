@@ -1,0 +1,807 @@
+{
+  "id": "unit-b1-3-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: pronouns in full",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase. Remplacez les noms qui suivent le verbe par des pronoms : il y aura deux pronoms devant le verbe. Ne changez pas le sujet ni le temps du verbe. Avec « en », gardez le nombre. Accordez le participe s’il le faut.",
+                "english": "Write the sentence again. Replace the nouns that follow the verb with pronouns, so that two pronouns stand before the verb. Do not change the subject or the tense of the verb. With *en*, keep the number. Make the participle agree if it has to."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Léa me prête son parapluie.",
+                  "answers": [
+                    "Léa me le prête."
+                  ],
+                  "items": [
+                    "fr.noun.parapluie",
+                    "fr.rule.me-le-before-the-verb"
+                  ]
+                },
+                {
+                  "prompt": "Le facteur remet les colis à mes voisins.",
+                  "answers": [
+                    "Le facteur les leur remet."
+                  ],
+                  "items": [
+                    "fr.noun.colis",
+                    "fr.verb.remettre",
+                    "fr.rule.le-lui-before-the-verb"
+                  ]
+                },
+                {
+                  "prompt": "Camille n’a pas montré la lettre à son père.",
+                  "answers": [
+                    "Camille ne la lui a pas montrée."
+                  ],
+                  "items": [
+                    "fr.rule.ne-before-two-pronouns",
+                    "fr.rule.two-pronouns-in-the-passe-compose"
+                  ]
+                },
+                {
+                  "prompt": "J’ai donné quatre écharpes à mes cousines.",
+                  "answers": [
+                    "Je leur en ai donné quatre."
+                  ],
+                  "items": [
+                    "fr.noun.echarpe",
+                    "fr.rule.en-and-y-after-another-pronoun",
+                    "fr.rule.two-pronouns-in-the-passe-compose"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase. Mettez « le », « la », « les », « lui », « leur », « en » ou « y » à la place des mots entre parenthèses. Attention à l’ordre des pronoms et aux traits d’union.",
+                "english": "Write the sentence again. Put *le*, *la*, *les*, *lui*, *leur*, *en*, or *y* in place of the words in parentheses. Take care with the order of the pronouns and with the hyphens."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Apporte l’huile à ton père. (l’huile, à ton père)",
+                  "answers": [
+                    "Apporte-la-lui."
+                  ],
+                  "items": [
+                    "fr.noun.huile",
+                    "fr.rule.two-pronouns-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "Donnez-moi du poivre. (du poivre)",
+                  "answers": [
+                    "Donnez-m’en."
+                  ],
+                  "items": [
+                    "fr.noun.poivre",
+                    "fr.rule.en-and-y-last-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "Elle ne veut pas me prêter ses gants. (ses gants)",
+                  "answers": [
+                    "Elle ne veut pas me les prêter."
+                  ],
+                  "items": [
+                    "fr.noun.gant",
+                    "fr.rule.two-pronouns-before-an-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "Hugo a oublié de rendre le marteau au voisin. (le marteau, au voisin)",
+                  "answers": [
+                    "Hugo a oublié de le lui rendre."
+                  ],
+                  "items": [
+                    "fr.noun.marteau",
+                    "fr.rule.two-pronouns-after-a-or-de"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase. Si elle dit de faire une chose, dites à la même personne de ne pas la faire, avec « ne … pas ». Si elle dit de ne pas la faire, dites de la faire. Gardez les pronoms. Changez leur place, et leur forme quand il le faut.",
+                "english": "Write the sentence again. If it tells someone to do a thing, tell the same person not to do it, with *ne … pas*. If it tells someone not to do a thing, tell the same person to do it. Keep the pronouns. Change their place, and their form where you must."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Montre-les-moi.",
+                  "answers": [
+                    "Ne me les montre pas."
+                  ],
+                  "items": [
+                    "fr.rule.two-pronouns-in-an-order-not-to"
+                  ]
+                },
+                {
+                  "prompt": "Ne la lui rendez pas.",
+                  "answers": [
+                    "Rendez-la-lui."
+                  ],
+                  "items": [
+                    "fr.rule.two-pronouns-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "Parlez-leur-en.",
+                  "answers": [
+                    "Ne leur en parlez pas."
+                  ],
+                  "items": [
+                    "fr.rule.two-pronouns-in-an-order-not-to",
+                    "fr.rule.en-and-y-last-after-an-order"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Remplacez les mots entre parenthèses par « moi », « toi », « lui », « elle », « soi », « nous », « vous », « eux » ou « elles ». Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Replace the words in parentheses with *moi*, *toi*, *lui*, *elle*, *soi*, *nous*, *vous*, *eux*, or *elles*. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ma tante est plus gourmande que ___. (je)",
+                  "answers": [
+                    "moi",
+                    "Moi",
+                    "que moi",
+                    "Que moi",
+                    "plus gourmande que moi",
+                    "Plus gourmande que moi",
+                    "Ma tante est plus gourmande que moi."
+                  ],
+                  "items": [
+                    "fr.word.moi",
+                    "fr.word.gourmand",
+                    "fr.rule.stressed-pronouns-in-full"
+                  ]
+                },
+                {
+                  "prompt": "Hugo et ses sœurs jouent dehors, et le chien court derrière ___. (Hugo et ses sœurs)",
+                  "answers": [
+                    "eux",
+                    "Eux",
+                    "derrière eux",
+                    "Derrière eux",
+                    "court derrière eux",
+                    "Court derrière eux",
+                    "le chien court derrière eux",
+                    "Le chien court derrière eux",
+                    "et le chien court derrière eux",
+                    "Et le chien court derrière eux",
+                    "Hugo et ses sœurs jouent dehors, et le chien court derrière eux."
+                  ],
+                  "items": [
+                    "fr.word.eux",
+                    "fr.rule.stressed-pronouns-in-full"
+                  ]
+                },
+                {
+                  "prompt": "Quand on est malade, on reste chez ___. (on)",
+                  "answers": [
+                    "soi",
+                    "Soi",
+                    "chez soi",
+                    "Chez soi",
+                    "reste chez soi",
+                    "Reste chez soi",
+                    "on reste chez soi",
+                    "On reste chez soi",
+                    "Quand on est malade, on reste chez soi."
+                  ],
+                  "items": [
+                    "fr.word.soi",
+                    "fr.rule.stressed-pronouns-in-full"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la phrase avec « c’est … qui », « ce sont … qui » ou « c’est … que ». Donnez du poids aux mots entre parenthèses, et gardez le temps du verbe. Accordez le participe s’il le faut.",
+                "english": "Write the sentence again with *c’est … qui*, *ce sont … qui*, or *c’est … que*. Put weight on the words in parentheses, and keep the tense of the verb. Make the participle agree if it has to."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "J’ai confondu les étiquettes. (je)",
+                  "answers": [
+                    "C’est moi qui ai confondu les étiquettes.",
+                    "c’est moi qui ai confondu les étiquettes."
+                  ],
+                  "items": [
+                    "fr.verb.confondre",
+                    "fr.noun.etiquette",
+                    "fr.rule.verb-after-cest-moi-qui"
+                  ]
+                },
+                {
+                  "prompt": "Ils ont la clé du vestiaire. (ils)",
+                  "answers": [
+                    "Ce sont eux qui ont la clé du vestiaire.",
+                    "C’est eux qui ont la clé du vestiaire.",
+                    "ce sont eux qui ont la clé du vestiaire.",
+                    "c’est eux qui ont la clé du vestiaire."
+                  ],
+                  "items": [
+                    "fr.word.eux",
+                    "fr.noun.vestiaire",
+                    "fr.rule.verb-after-cest-moi-qui"
+                  ]
+                },
+                {
+                  "prompt": "J’ai rencontré l’historienne à Namur. (à Namur)",
+                  "answers": [
+                    "C’est à Namur que j’ai rencontré l’historienne.",
+                    "c’est à Namur que j’ai rencontré l’historienne."
+                  ],
+                  "items": [
+                    "fr.noun.historien",
+                    "fr.rule.cest-que-for-weight"
+                  ]
+                },
+                {
+                  "prompt": "Tu as ouvert cette lettre. (cette lettre)",
+                  "answers": [
+                    "C’est cette lettre que tu as ouverte.",
+                    "c’est cette lettre que tu as ouverte."
+                  ],
+                  "items": [
+                    "fr.rule.cest-que-for-weight",
+                    "fr.rule.participle-after-que"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Remplacez les mots entre parenthèses par un pronom possessif. S’il y a « à » ou « de » entre parenthèses, joignez l’article quand il le faut. Écrivez ce qui manque, ou toute la phrase.",
+                "english": "Replace the words in parentheses with a possessive pronoun. If there is *à* or *de* in the parentheses, join the article where it is needed. Write what is missing, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ta fourchette est propre, mais ___ est sale. (ma fourchette)",
+                  "answers": [
+                    "la mienne",
+                    "La mienne",
+                    "la mienne est sale",
+                    "La mienne est sale",
+                    "mais la mienne est sale",
+                    "Mais la mienne est sale",
+                    "Ta fourchette est propre, mais la mienne est sale."
+                  ],
+                  "items": [
+                    "fr.noun.fourchette",
+                    "fr.word.le-mien",
+                    "fr.rule.possessive-pronoun-forms"
+                  ]
+                },
+                {
+                  "prompt": "Notre cathédrale est vieille, mais ___ est encore plus vieille. (votre cathédrale)",
+                  "answers": [
+                    "la vôtre",
+                    "La vôtre",
+                    "la vôtre est encore plus vieille",
+                    "La vôtre est encore plus vieille",
+                    "mais la vôtre est encore plus vieille",
+                    "Mais la vôtre est encore plus vieille",
+                    "Notre cathédrale est vieille, mais la vôtre est encore plus vieille."
+                  ],
+                  "items": [
+                    "fr.noun.cathedrale",
+                    "fr.word.le-votre",
+                    "fr.rule.notre-or-le-notre"
+                  ]
+                },
+                {
+                  "prompt": "J’ai pris mes bottes, mais mes cousins ont oublié ___. (leurs bottes)",
+                  "answers": [
+                    "les leurs",
+                    "Les leurs",
+                    "oublié les leurs",
+                    "Oublié les leurs",
+                    "ont oublié les leurs",
+                    "Ont oublié les leurs",
+                    "mes cousins ont oublié les leurs",
+                    "Mes cousins ont oublié les leurs",
+                    "mais mes cousins ont oublié les leurs",
+                    "Mais mes cousins ont oublié les leurs",
+                    "J’ai pris mes bottes, mais mes cousins ont oublié les leurs."
+                  ],
+                  "items": [
+                    "fr.word.le-leur",
+                    "fr.rule.possessive-pronoun-forms"
+                  ]
+                },
+                {
+                  "prompt": "Je réponds à mes lettres, et Léa répond ___. (à ses lettres)",
+                  "answers": [
+                    "aux siennes",
+                    "Aux siennes",
+                    "répond aux siennes",
+                    "Répond aux siennes",
+                    "Léa répond aux siennes",
+                    "et Léa répond aux siennes",
+                    "Et Léa répond aux siennes",
+                    "Je réponds à mes lettres, et Léa répond aux siennes."
+                  ],
+                  "items": [
+                    "fr.word.le-sien",
+                    "fr.rule.le-sien-his-or-hers",
+                    "fr.rule.possessive-pronoun-after-a-or-de"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase avec « c’ », « ce », « ça » ou « cela ». Les mots entre parenthèses disent à qui vous écrivez. Devant un autre verbe que « être », écrivez « ça » à un ami, et « cela » à une personne que vous ne connaissez pas. Écrivez le mot qui manque, ou toute la phrase.",
+                "english": "Fill in the gap with *c’*, *ce*, *ça*, or *cela*. The words in parentheses say to whom you are writing. Before a verb other than *être*, write *ça* to a friend, and *cela* to a person you do not know. Write the missing word, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___ était mon premier match. (à un ami)",
+                  "answers": [
+                    "c’",
+                    "C’",
+                    "c’était",
+                    "C’était",
+                    "c’était mon premier match",
+                    "C’était mon premier match",
+                    "C’était mon premier match."
+                  ],
+                  "items": [
+                    "fr.noun.match",
+                    "fr.rule.ce-or-ca-as-subject"
+                  ]
+                },
+                {
+                  "prompt": "___ sent bon dans ta cuisine ! (à un ami)",
+                  "answers": [
+                    "ça",
+                    "Ça",
+                    "ça sent",
+                    "Ça sent",
+                    "ça sent bon",
+                    "Ça sent bon",
+                    "ça sent bon dans ta cuisine",
+                    "Ça sent bon dans ta cuisine",
+                    "Ça sent bon dans ta cuisine !"
+                  ],
+                  "items": [
+                    "fr.word.ca",
+                    "fr.verb.sentir",
+                    "fr.rule.ce-or-ca-as-subject"
+                  ]
+                },
+                {
+                  "prompt": "___ sont les plus beaux vitraux de la ville. (à un ami)",
+                  "answers": [
+                    "ce",
+                    "Ce",
+                    "ce sont",
+                    "Ce sont",
+                    "ce sont les plus beaux vitraux de la ville",
+                    "Ce sont les plus beaux vitraux de la ville",
+                    "Ce sont les plus beaux vitraux de la ville."
+                  ],
+                  "items": [
+                    "fr.noun.vitrail",
+                    "fr.rule.ce-or-ca-as-subject"
+                  ]
+                },
+                {
+                  "prompt": "Votre imprimerie ouvre à sept heures. ___ me convient très bien. (à une personne que vous ne connaissez pas)",
+                  "answers": [
+                    "cela",
+                    "Cela",
+                    "cela me convient",
+                    "Cela me convient",
+                    "cela me convient très bien",
+                    "Cela me convient très bien",
+                    "Cela me convient très bien.",
+                    "Votre imprimerie ouvre à sept heures. Cela me convient très bien."
+                  ],
+                  "items": [
+                    "fr.word.cela",
+                    "fr.verb.convenir",
+                    "fr.rule.ca-or-cela"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "The umbrella? I gave it back to her yesterday.",
+                  "answers": [
+                    "Le parapluie ? Je le lui ai rendu hier.",
+                    "Le parapluie ? Hier, je le lui ai rendu.",
+                    "Le parapluie ? Je le lui ai redonné hier."
+                  ],
+                  "items": [
+                    "fr.noun.parapluie",
+                    "fr.rule.two-pronouns-in-the-passe-compose",
+                    "fr.rule.le-lui-before-the-verb"
+                  ]
+                },
+                {
+                  "prompt": "Your earphones? Lend them to me, please.",
+                  "answers": [
+                    "Tes écouteurs ? Prête-les-moi, s’il te plaît.",
+                    "Vos écouteurs ? Prêtez-les-moi, s’il vous plaît.",
+                    "Tes écouteurs ? S’il te plaît, prête-les-moi.",
+                    "Vos écouteurs ? S’il vous plaît, prêtez-les-moi."
+                  ],
+                  "items": [
+                    "fr.noun.ecouteurs",
+                    "fr.rule.two-pronouns-after-an-order"
+                  ]
+                },
+                {
+                  "prompt": "My sister never bargains. Neither do I.",
+                  "answers": [
+                    "Ma sœur ne marchande jamais. Moi non plus.",
+                    "Ma sœur ne marchande jamais, et moi non plus.",
+                    "Ma sœur ne marchande jamais. Moi non plus, je ne marchande jamais."
+                  ],
+                  "items": [
+                    "fr.verb.marchander",
+                    "fr.rule.moi-aussi-or-moi-non-plus"
+                  ]
+                },
+                {
+                  "prompt": "You are the one who has the tickets.",
+                  "answers": [
+                    "C’est toi qui as les billets.",
+                    "C’est vous qui avez les billets."
+                  ],
+                  "items": [
+                    "fr.noun.billet",
+                    "fr.rule.verb-after-cest-moi-qui"
+                  ]
+                },
+                {
+                  "prompt": "Their kingdom is smaller than ours.",
+                  "answers": [
+                    "Leur royaume est plus petit que le nôtre.",
+                    "Leur royaume est moins grand que le nôtre."
+                  ],
+                  "items": [
+                    "fr.noun.royaume",
+                    "fr.word.le-notre",
+                    "fr.rule.notre-or-le-notre"
+                  ]
+                },
+                {
+                  "prompt": "Do you like rugby? Yes, I love it.",
+                  "answers": [
+                    "Tu aimes le rugby ? Oui, j’adore ça.",
+                    "Tu aimes le rugby ? Oui, j’aime beaucoup ça.",
+                    "Est-ce que tu aimes le rugby ? Oui, j’adore ça.",
+                    "Est-ce que tu aimes le rugby ? Oui, j’aime beaucoup ça.",
+                    "Aimes-tu le rugby ? Oui, j’adore ça.",
+                    "Aimes-tu le rugby ? Oui, j’aime beaucoup ça.",
+                    "Vous aimez le rugby ? Oui, j’adore ça.",
+                    "Vous aimez le rugby ? Oui, j’aime beaucoup ça.",
+                    "Est-ce que vous aimez le rugby ? Oui, j’adore ça.",
+                    "Est-ce que vous aimez le rugby ? Oui, j’aime beaucoup ça.",
+                    "Aimez-vous le rugby ? Oui, j’adore ça.",
+                    "Aimez-vous le rugby ? Oui, j’aime beaucoup ça."
+                  ],
+                  "items": [
+                    "fr.noun.rugby",
+                    "fr.rule.jaime-ca-or-je-laime"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Le duc a la couronne, et il ne veut pas nous la rendre.",
+                  "target": true,
+                  "answers": [
+                    "The duke has the crown, and he does not want to give it back to us.",
+                    "The duke has the crown, and he does not want to return it to us.",
+                    "The duke has the crown, and he does not want to give us it back.",
+                    "The duke has the crown, and he doesn’t want to give it back to us.",
+                    "The duke has the crown, and he doesn’t want to return it to us.",
+                    "The duke has the crown, and he doesn’t want to give us it back.",
+                    "The duke has the crown, and he will not give it back to us.",
+                    "The duke has the crown, and he will not return it to us.",
+                    "The duke has the crown, and he will not give us it back.",
+                    "The duke has the crown, and he won’t give it back to us.",
+                    "The duke has the crown, and he won’t return it to us.",
+                    "The duke has the crown, and he won’t give us it back."
+                  ],
+                  "items": [
+                    "fr.noun.duc",
+                    "fr.noun.couronne",
+                    "fr.rule.two-pronouns-before-an-infinitive"
+                  ]
+                },
+                {
+                  "prompt": "Ce n’est pas nous qui avons confondu les valises, ce sont eux.",
+                  "target": true,
+                  "answers": [
+                    "We are not the ones who mixed up the suitcases, they are.",
+                    "We are not the ones who mixed up the suitcases, it is they.",
+                    "We are not the ones who mixed up the suitcases, it’s them.",
+                    "We are not the ones who mixed up the suitcases, it is them.",
+                    "We are not the ones who confused the suitcases, they are.",
+                    "We are not the ones who confused the suitcases, it is they.",
+                    "We are not the ones who confused the suitcases, it’s them.",
+                    "We are not the ones who confused the suitcases, it is them.",
+                    "We’re not the ones who mixed up the suitcases, they are.",
+                    "We’re not the ones who mixed up the suitcases, it is they.",
+                    "We’re not the ones who mixed up the suitcases, it’s them.",
+                    "We’re not the ones who mixed up the suitcases, it is them.",
+                    "We’re not the ones who confused the suitcases, they are.",
+                    "We’re not the ones who confused the suitcases, it is they.",
+                    "We’re not the ones who confused the suitcases, it’s them.",
+                    "We’re not the ones who confused the suitcases, it is them.",
+                    "We aren’t the ones who mixed up the suitcases, they are.",
+                    "We aren’t the ones who mixed up the suitcases, it is they.",
+                    "We aren’t the ones who mixed up the suitcases, it’s them.",
+                    "We aren’t the ones who mixed up the suitcases, it is them.",
+                    "We aren’t the ones who confused the suitcases, they are.",
+                    "We aren’t the ones who confused the suitcases, it is they.",
+                    "We aren’t the ones who confused the suitcases, it’s them.",
+                    "We aren’t the ones who confused the suitcases, it is them.",
+                    "It is not we who mixed up the suitcases, they are.",
+                    "It is not we who mixed up the suitcases, it is they.",
+                    "It is not we who mixed up the suitcases, it’s them.",
+                    "It is not we who mixed up the suitcases, it is them.",
+                    "It is not we who confused the suitcases, they are.",
+                    "It is not we who confused the suitcases, it is they.",
+                    "It is not we who confused the suitcases, it’s them.",
+                    "It is not we who confused the suitcases, it is them.",
+                    "It was not we who mixed up the suitcases, it was they.",
+                    "It was not we who mixed up the suitcases, it was them.",
+                    "It was not we who mixed up the suitcases, they were.",
+                    "It was not we who mixed up the suitcases, they did.",
+                    "It was not we who confused the suitcases, it was they.",
+                    "It was not we who confused the suitcases, it was them.",
+                    "It was not we who confused the suitcases, they were.",
+                    "It was not we who confused the suitcases, they did.",
+                    "It was not us who mixed up the suitcases, it was they.",
+                    "It was not us who mixed up the suitcases, it was them.",
+                    "It was not us who mixed up the suitcases, they were.",
+                    "It was not us who mixed up the suitcases, they did.",
+                    "It was not us who confused the suitcases, it was they.",
+                    "It was not us who confused the suitcases, it was them.",
+                    "It was not us who confused the suitcases, they were.",
+                    "It was not us who confused the suitcases, they did.",
+                    "It wasn’t us who mixed up the suitcases, it was they.",
+                    "It wasn’t us who mixed up the suitcases, it was them.",
+                    "It wasn’t us who mixed up the suitcases, they were.",
+                    "It wasn’t us who mixed up the suitcases, they did.",
+                    "It wasn’t us who confused the suitcases, it was they.",
+                    "It wasn’t us who confused the suitcases, it was them.",
+                    "It wasn’t us who confused the suitcases, they were.",
+                    "It wasn’t us who confused the suitcases, they did.",
+                    "It wasn’t we who mixed up the suitcases, it was they.",
+                    "It wasn’t we who mixed up the suitcases, it was them.",
+                    "It wasn’t we who mixed up the suitcases, they were.",
+                    "It wasn’t we who mixed up the suitcases, they did.",
+                    "It wasn’t we who confused the suitcases, it was they.",
+                    "It wasn’t we who confused the suitcases, it was them.",
+                    "It wasn’t we who confused the suitcases, they were.",
+                    "It wasn’t we who confused the suitcases, they did.",
+                    "We were not the ones who mixed up the suitcases, it was they.",
+                    "We were not the ones who mixed up the suitcases, it was them.",
+                    "We were not the ones who mixed up the suitcases, they were.",
+                    "We were not the ones who mixed up the suitcases, they did.",
+                    "We were not the ones who confused the suitcases, it was they.",
+                    "We were not the ones who confused the suitcases, it was them.",
+                    "We were not the ones who confused the suitcases, they were.",
+                    "We were not the ones who confused the suitcases, they did.",
+                    "We weren’t the ones who mixed up the suitcases, it was they.",
+                    "We weren’t the ones who mixed up the suitcases, it was them.",
+                    "We weren’t the ones who mixed up the suitcases, they were.",
+                    "We weren’t the ones who mixed up the suitcases, they did.",
+                    "We weren’t the ones who confused the suitcases, it was they.",
+                    "We weren’t the ones who confused the suitcases, it was them.",
+                    "We weren’t the ones who confused the suitcases, they were.",
+                    "We weren’t the ones who confused the suitcases, they did."
+                  ],
+                  "items": [
+                    "fr.verb.confondre",
+                    "fr.word.eux",
+                    "fr.rule.verb-after-cest-moi-qui"
+                  ]
+                },
+                {
+                  "prompt": "Ces bottes sont pareilles aux tiennes, mais les miennes sont plus chaudes.",
+                  "target": true,
+                  "answers": [
+                    "These boots are the same as yours, but mine are warmer.",
+                    "These boots are just like yours, but mine are warmer.",
+                    "These boots are like yours, but mine are warmer.",
+                    "These boots are identical to yours, but mine are warmer.",
+                    "These boots look just like yours, but mine are warmer.",
+                    "Those boots are the same as yours, but mine are warmer.",
+                    "Those boots are just like yours, but mine are warmer.",
+                    "Those boots are like yours, but mine are warmer.",
+                    "Those boots are identical to yours, but mine are warmer.",
+                    "Those boots look just like yours, but mine are warmer."
+                  ],
+                  "items": [
+                    "fr.word.pareil",
+                    "fr.word.le-tien",
+                    "fr.rule.possessive-pronoun-after-a-or-de"
+                  ]
+                },
+                {
+                  "prompt": "Cela dit, ce violon ne vaut pas deux cents euros.",
+                  "target": true,
+                  "answers": [
+                    "That said, this violin is not worth two hundred euros.",
+                    "That said, this violin is not worth 200 euros.",
+                    "That said, this violin isn’t worth two hundred euros.",
+                    "That said, this violin isn’t worth 200 euros.",
+                    "That said, that violin is not worth two hundred euros.",
+                    "That said, that violin is not worth 200 euros.",
+                    "That said, that violin isn’t worth two hundred euros.",
+                    "That said, that violin isn’t worth 200 euros.",
+                    "That being said, this violin is not worth two hundred euros.",
+                    "That being said, this violin is not worth 200 euros.",
+                    "That being said, this violin isn’t worth two hundred euros.",
+                    "That being said, this violin isn’t worth 200 euros.",
+                    "That being said, that violin is not worth two hundred euros.",
+                    "That being said, that violin is not worth 200 euros.",
+                    "That being said, that violin isn’t worth two hundred euros.",
+                    "That being said, that violin isn’t worth 200 euros.",
+                    "Having said that, this violin is not worth two hundred euros.",
+                    "Having said that, this violin is not worth 200 euros.",
+                    "Having said that, this violin isn’t worth two hundred euros.",
+                    "Having said that, this violin isn’t worth 200 euros.",
+                    "Having said that, that violin is not worth two hundred euros.",
+                    "Having said that, that violin is not worth 200 euros.",
+                    "Having said that, that violin isn’t worth two hundred euros.",
+                    "Having said that, that violin isn’t worth 200 euros."
+                  ],
+                  "items": [
+                    "fr.noun.violon",
+                    "fr.verb.valoir",
+                    "fr.word.cela",
+                    "fr.rule.valoir-and-convenir-present"
+                  ]
+                },
+                {
+                  "prompt": "Je te dois trente euros. Je te les rendrai demain.",
+                  "target": true,
+                  "answers": [
+                    "I owe you thirty euros. I will give them back to you tomorrow.",
+                    "I owe you thirty euros. I will return them to you tomorrow.",
+                    "I owe you thirty euros. I will pay them back to you tomorrow.",
+                    "I owe you thirty euros. I will give it back to you tomorrow.",
+                    "I owe you thirty euros. I will pay it back to you tomorrow.",
+                    "I owe you thirty euros. I will pay you back tomorrow.",
+                    "I owe you thirty euros. I’ll give them back to you tomorrow.",
+                    "I owe you thirty euros. I’ll return them to you tomorrow.",
+                    "I owe you thirty euros. I’ll pay them back to you tomorrow.",
+                    "I owe you thirty euros. I’ll give it back to you tomorrow.",
+                    "I owe you thirty euros. I’ll pay it back to you tomorrow.",
+                    "I owe you thirty euros. I’ll pay you back tomorrow.",
+                    "I owe you 30 euros. I will give them back to you tomorrow.",
+                    "I owe you 30 euros. I will return them to you tomorrow.",
+                    "I owe you 30 euros. I will pay them back to you tomorrow.",
+                    "I owe you 30 euros. I will give it back to you tomorrow.",
+                    "I owe you 30 euros. I will pay it back to you tomorrow.",
+                    "I owe you 30 euros. I will pay you back tomorrow.",
+                    "I owe you 30 euros. I’ll give them back to you tomorrow.",
+                    "I owe you 30 euros. I’ll return them to you tomorrow.",
+                    "I owe you 30 euros. I’ll pay them back to you tomorrow.",
+                    "I owe you 30 euros. I’ll give it back to you tomorrow.",
+                    "I owe you 30 euros. I’ll pay it back to you tomorrow.",
+                    "I owe you 30 euros. I’ll pay you back tomorrow."
+                  ],
+                  "items": [
+                    "fr.rule.devoir-to-owe",
+                    "fr.rule.me-le-before-the-verb"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Écoutez chaque phrase et écrivez-la. Écrivez les nombres en lettres. Écrivez aussi les lettres qu’on n’entend pas. Vous pouvez écouter une phrase autant de fois que vous voulez.",
+                "english": "Listen to each sentence, and write it down. Write the numbers as words. Write the silent letters too. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Le trophée ? L’arbitre me l’a remis hier soir.",
+                "Ma mère a une bonne recette, et elle va me la donner.",
+                "Ce n’est pas moi qui commande ici, c’est la reine.",
+                "Ton manteau est noir, et le mien est gris.",
+                "Les deux rois ont signé la paix, et la guerre est finie.",
+                "Ça a duré trois heures, mais le spectacle était magnifique."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Écrivez d’abord une conversation de huit lignes entre deux colocataires qui se disputent. Un parapluie, un violon ou un autre objet n’est plus à la maison. Chacun dit que l’objet est à lui, et que c’est l’autre qui l’a perdu. Utilisez deux pronoms possessifs, comme « le mien » ou « la tienne », et une phrase avec « c’est … qui ». Écrivez aussi une phrase au passé composé avec deux pronoms, comme « Je te l’ai rendu », et un ordre avec deux pronoms, comme « Rends-le-moi ! » À la fin, quelqu’un a trouvé l’objet. Écrivez alors deux fois le même message de deux phrases, d’abord à un ami ou à une amie, puis à une personne que vous ne connaissez pas. Dites quel jour vous voulez venir chercher l’objet, et demandez si ce jour convient. Utilisez « tu » et « ça » dans le premier message, et « vous » et « cela » dans le second.",
+                "english": "First write a conversation of eight lines between two roommates who are quarreling. An umbrella, a violin, or another object is no longer in the house. Each says that the object is theirs, and that the other is the one who lost it. Use two possessive pronouns, such as *le mien* or *la tienne*, and one sentence with *c’est … qui*. Write also one sentence in the passé composé with two pronouns, such as *Je te l’ai rendu*, and one order with two pronouns, such as *Rends-le-moi !* At the end, someone has found the object. Then write the same message of two sentences twice, first to a friend, and then to a person you do not know. Say on what day you want to come and pick up the object, and ask whether this day is suitable. Use *tu* and *ça* in the first message, and *vous* and *cela* in the second."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.possessive-pronoun-forms",
+                    "fr.rule.a-moi-or-le-mien",
+                    "fr.rule.verb-after-cest-moi-qui",
+                    "fr.rule.two-pronouns-in-the-passe-compose",
+                    "fr.rule.two-pronouns-after-an-order",
+                    "fr.rule.ca-or-cela",
+                    "fr.rule.valoir-and-convenir-present"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Réponses à revoir",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
