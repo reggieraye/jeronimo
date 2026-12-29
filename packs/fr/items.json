@@ -10696,5 +10696,4597 @@
         ]
       }
     }
+  },
+  {
+    "id": "fr.verb.aller",
+    "type": "word",
+    "level": "A1",
+    "rank": 20,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aller",
+        "promptIsTarget": true,
+        "answers": [
+          "to go",
+          "go"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to go",
+        "answers": [
+          "aller",
+          "Aller"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.a",
+    "type": "word",
+    "level": "A1",
+    "rank": 4,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "à",
+        "promptIsTarget": true,
+        "answers": [
+          "to, at, in",
+          "to",
+          "at",
+          "in",
+          "to, at",
+          "to, at, in (a city)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to, at (before a place, as in ___ la banque)",
+        "answers": [
+          "à",
+          "À"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.chez",
+    "type": "word",
+    "level": "A1",
+    "rank": 170,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chez",
+        "promptIsTarget": true,
+        "answers": [
+          "at the home of, at the place of",
+          "at the home of",
+          "to the home of",
+          "at the place of",
+          "to the place of",
+          "at the house of",
+          "to the house of",
+          "at someone’s home",
+          "at someone’s place",
+          "at somebody’s place",
+          "at the home of, to the home of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "at the home of, to the home of (before a person)",
+        "answers": [
+          "chez",
+          "Chez"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.chez-moi",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 400,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chez moi, chez toi",
+        "promptIsTarget": true,
+        "answers": [
+          "at my home, at your home",
+          "to my home, to your home",
+          "at my place, at your place",
+          "to my place, to your place",
+          "at my house, at your house",
+          "to my house, to your house",
+          "my place, your place",
+          "my home, your home",
+          "my house, your house"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "at my home, at your home (to someone called tu)",
+        "answers": [
+          "chez moi, chez toi",
+          "Chez moi, chez toi",
+          "chez moi et chez toi",
+          "Chez moi et chez toi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.daccord",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 260,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "d’accord",
+        "promptIsTarget": true,
+        "answers": [
+          "all right, agreed",
+          "all right",
+          "agreed",
+          "OK",
+          "okay",
+          "I agree",
+          "alright"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "all right, agreed (to accept a plan)",
+        "answers": [
+          "d’accord",
+          "D’accord",
+          "entendu",
+          "Entendu",
+          "OK"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-ville",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 900,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en ville",
+        "promptIsTarget": true,
+        "answers": [
+          "in town, into town",
+          "in town",
+          "into town",
+          "to town",
+          "downtown",
+          "in the city",
+          "into the city"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "in town, into town",
+        "answers": [
+          "en ville",
+          "En ville",
+          "au centre-ville",
+          "Au centre-ville"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.comment-vas-tu",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 800,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Comment vas-tu ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How are you?",
+          "How are you doing?",
+          "How’s it going?",
+          "How is it going?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How are you? (to someone called tu)",
+        "answers": [
+          "Comment vas-tu ?",
+          "comment vas-tu ?",
+          "Comment tu vas ?",
+          "comment tu vas ?",
+          "Comment est-ce que tu vas ?",
+          "comment est-ce que tu vas ?",
+          "Ça va ?",
+          "ça va ?",
+          "Comment ça va ?",
+          "comment ça va ?",
+          "Tu vas bien ?",
+          "tu vas bien ?",
+          "Est-ce que tu vas bien ?",
+          "est-ce que tu vas bien ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.comment-allez-vous",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 810,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Comment allez-vous ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How are you?",
+          "How are you doing?",
+          "How is it going?",
+          "How’s it going?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How are you? (to someone called vous)",
+        "answers": [
+          "Comment allez-vous ?",
+          "comment allez-vous ?",
+          "Comment vous allez ?",
+          "comment vous allez ?",
+          "Comment est-ce que vous allez ?",
+          "comment est-ce que vous allez ?",
+          "Vous allez bien ?",
+          "vous allez bien ?",
+          "Allez-vous bien ?",
+          "allez-vous bien ?",
+          "Est-ce que vous allez bien ?",
+          "est-ce que vous allez bien ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-vais-bien",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 600,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Je vais bien.",
+        "promptIsTarget": true,
+        "answers": [
+          "I am well.",
+          "I am fine.",
+          "I’m well.",
+          "I’m fine.",
+          "I am doing well.",
+          "I’m doing well.",
+          "I’m good.",
+          "I am good.",
+          "I am OK.",
+          "I’m OK."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I am fine, I am well",
+        "answers": [
+          "Je vais bien.",
+          "je vais bien.",
+          "Ça va.",
+          "ça va.",
+          "Ça va bien.",
+          "ça va bien.",
+          "Je vais très bien.",
+          "je vais très bien.",
+          "Moi, je vais bien.",
+          "moi, je vais bien."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cinema",
+    "type": "word",
+    "level": "A1",
+    "rank": 640,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le cinéma",
+        "promptIsTarget": true,
+        "answers": [
+          "movie theater",
+          "the movie theater",
+          "a movie theater",
+          "cinema",
+          "the movies",
+          "movies",
+          "movie theater, the movies"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "movie theater",
+        "answers": [
+          "le cinéma",
+          "Le cinéma",
+          "un cinéma",
+          "Un cinéma",
+          "le ciné",
+          "Le ciné",
+          "un ciné",
+          "Un ciné"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.restaurant",
+    "type": "word",
+    "level": "A1",
+    "rank": 720,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le restaurant",
+        "promptIsTarget": true,
+        "answers": [
+          "restaurant",
+          "the restaurant",
+          "a restaurant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "restaurant",
+        "answers": [
+          "le restaurant",
+          "Le restaurant",
+          "un restaurant",
+          "Un restaurant",
+          "le resto",
+          "Le resto",
+          "un resto",
+          "Un resto"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.parc",
+    "type": "word",
+    "level": "A1",
+    "rank": 1100,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le parc",
+        "promptIsTarget": true,
+        "answers": [
+          "park",
+          "the park",
+          "a park"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "park",
+        "answers": [
+          "le parc",
+          "Le parc",
+          "un parc",
+          "Un parc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.magasin",
+    "type": "word",
+    "level": "A1",
+    "rank": 880,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le magasin",
+        "promptIsTarget": true,
+        "answers": [
+          "store",
+          "the store",
+          "a store",
+          "shop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "store",
+        "answers": [
+          "le magasin",
+          "Le magasin",
+          "un magasin",
+          "Un magasin",
+          "la boutique",
+          "La boutique",
+          "une boutique",
+          "Une boutique"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.supermarche",
+    "type": "word",
+    "level": "A1",
+    "rank": 2600,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le supermarché",
+        "promptIsTarget": true,
+        "answers": [
+          "supermarket",
+          "the supermarket",
+          "a supermarket",
+          "grocery store"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "supermarket",
+        "answers": [
+          "le supermarché",
+          "Le supermarché",
+          "un supermarché",
+          "Un supermarché"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.marche",
+    "type": "word",
+    "level": "A1",
+    "rank": 340,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le marché",
+        "promptIsTarget": true,
+        "answers": [
+          "market",
+          "the market",
+          "a market"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "market",
+        "answers": [
+          "le marché",
+          "Le marché",
+          "un marché",
+          "Un marché"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bibliotheque",
+    "type": "word",
+    "level": "A1",
+    "rank": 1700,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la bibliothèque",
+        "promptIsTarget": true,
+        "answers": [
+          "library",
+          "the library",
+          "a library"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "library",
+        "answers": [
+          "la bibliothèque",
+          "La bibliothèque",
+          "une bibliothèque",
+          "Une bibliothèque"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.piscine",
+    "type": "word",
+    "level": "A1",
+    "rank": 2300,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la piscine",
+        "promptIsTarget": true,
+        "answers": [
+          "swimming pool",
+          "the swimming pool",
+          "a swimming pool",
+          "pool"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "swimming pool",
+        "answers": [
+          "la piscine",
+          "La piscine",
+          "une piscine",
+          "Une piscine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.banque",
+    "type": "word",
+    "level": "A1",
+    "rank": 740,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la banque",
+        "promptIsTarget": true,
+        "answers": [
+          "bank",
+          "the bank",
+          "a bank"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "bank",
+        "answers": [
+          "la banque",
+          "La banque",
+          "une banque",
+          "Une banque"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.poste",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la poste",
+        "promptIsTarget": true,
+        "answers": [
+          "post office",
+          "the post office",
+          "a post office"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "post office",
+        "answers": [
+          "la poste",
+          "La poste",
+          "le bureau de poste",
+          "Le bureau de poste",
+          "un bureau de poste",
+          "Un bureau de poste"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.hopital",
+    "type": "word",
+    "level": "A1",
+    "rank": 780,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’hôpital (m.), les hôpitaux",
+        "promptIsTarget": true,
+        "answers": [
+          "hospital",
+          "the hospital",
+          "hospital, hospitals",
+          "a hospital"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "hospital",
+        "answers": [
+          "l’hôpital (m.), les hôpitaux",
+          "L’hôpital (m.), les hôpitaux",
+          "l’hôpital (m.)",
+          "L’hôpital (m.)",
+          "l’hôpital",
+          "L’hôpital",
+          "un hôpital",
+          "Un hôpital",
+          "l’hôpital, les hôpitaux",
+          "L’hôpital, les hôpitaux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.eglise",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’église (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "church",
+          "the church",
+          "a church"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "church",
+        "answers": [
+          "l’église (f.)",
+          "L’église (f.)",
+          "l’église",
+          "L’église",
+          "une église",
+          "Une église"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.rue",
+    "type": "word",
+    "level": "A1",
+    "rank": 270,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la rue",
+        "promptIsTarget": true,
+        "answers": [
+          "street",
+          "the street",
+          "a street"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "street",
+        "answers": [
+          "la rue",
+          "La rue",
+          "une rue",
+          "Une rue"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.plage",
+    "type": "word",
+    "level": "A1",
+    "rank": 1500,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la plage",
+        "promptIsTarget": true,
+        "answers": [
+          "beach",
+          "the beach",
+          "a beach"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "beach",
+        "answers": [
+          "la plage",
+          "La plage",
+          "une plage",
+          "Une plage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.metro",
+    "type": "word",
+    "level": "A1",
+    "rank": 1600,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le métro",
+        "promptIsTarget": true,
+        "answers": [
+          "subway",
+          "the subway",
+          "a subway",
+          "metro",
+          "subway train"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "subway",
+        "answers": [
+          "le métro",
+          "Le métro",
+          "un métro",
+          "Un métro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bus",
+    "type": "word",
+    "level": "A1",
+    "rank": 1550,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le bus",
+        "promptIsTarget": true,
+        "answers": [
+          "bus",
+          "the bus",
+          "a bus"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "bus",
+        "answers": [
+          "le bus",
+          "Le bus",
+          "un bus",
+          "Un bus",
+          "l’autobus",
+          "L’autobus",
+          "un autobus",
+          "Un autobus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.a-pied",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1000,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "à pied",
+        "promptIsTarget": true,
+        "answers": [
+          "on foot",
+          "walking",
+          "by foot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "on foot",
+        "answers": [
+          "à pied",
+          "À pied"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-bus",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1560,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en bus",
+        "promptIsTarget": true,
+        "answers": [
+          "by bus",
+          "on the bus",
+          "on a bus"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "by bus",
+        "answers": [
+          "en bus",
+          "En bus",
+          "en autobus",
+          "En autobus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-metro",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1610,
+    "section": "aller-and-a-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en métro",
+        "promptIsTarget": true,
+        "answers": [
+          "by subway",
+          "on the subway",
+          "by metro",
+          "on the metro"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "by subway",
+        "answers": [
+          "en métro",
+          "En métro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.aller-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 350,
+    "section": "aller-and-a-fr",
+    "requires": [
+      "fr.verb.aller"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Nous ___ en ville. (aller)",
+        "promptIsTarget": true,
+        "answers": [
+          "allons",
+          "Allons",
+          "nous allons",
+          "Nous allons",
+          "Nous allons en ville."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.a-with-article",
+    "type": "construction",
+    "level": "A1",
+    "rank": 351,
+    "section": "aller-and-a-fr",
+    "requires": [
+      "fr.word.a",
+      "fr.noun.restaurant"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write à, au, à la, à l’, aux, en, or chez.",
+        "prompt": "Je vais ___ restaurant.",
+        "promptIsTarget": true,
+        "answers": [
+          "au",
+          "Au",
+          "au restaurant",
+          "Au restaurant",
+          "Je vais au restaurant."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.countries",
+    "type": "construction",
+    "level": "A1",
+    "rank": 352,
+    "section": "aller-and-a-fr",
+    "requires": [
+      "fr.chunk.en-france",
+      "fr.chunk.au-canada"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Emma is going to Canada.",
+        "answers": [
+          "Emma va au Canada."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.chez-person",
+    "type": "construction",
+    "level": "A1",
+    "rank": 353,
+    "section": "aller-and-a-fr",
+    "requires": [
+      "fr.word.chez"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I am going to Paul’s place.",
+        "answers": [
+          "Je vais chez Paul.",
+          "Moi, je vais chez Paul."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.aller-ne-pas",
+    "type": "construction",
+    "level": "A1",
+    "rank": 354,
+    "section": "aller-and-a-fr",
+    "requires": [
+      "fr.verb.aller",
+      "fr.chunk.ne-pas",
+      "fr.noun.parc"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence again. Say that it is not so, with ne and pas.",
+        "prompt": "Nous allons au parc.",
+        "promptIsTarget": true,
+        "answers": [
+          "Nous n’allons pas au parc."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.day-with-le",
+    "type": "construction",
+    "level": "A1",
+    "rank": 355,
+    "section": "aller-and-a-fr",
+    "requires": [
+      "fr.verb.aller",
+      "fr.word.samedi",
+      "fr.noun.marche"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "On Saturdays, I go to the market.",
+        "answers": [
+          "Le samedi, je vais au marché.",
+          "Je vais au marché le samedi.",
+          "Tous les samedis, je vais au marché.",
+          "Je vais au marché tous les samedis."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.venir",
+    "type": "word",
+    "level": "A1",
+    "rank": 70,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "venir",
+        "promptIsTarget": true,
+        "answers": [
+          "to come",
+          "come"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to come",
+        "answers": [
+          "venir",
+          "Venir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.de",
+    "type": "word",
+    "level": "A1",
+    "rank": 2,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "de",
+        "promptIsTarget": true,
+        "answers": [
+          "from, of",
+          "from",
+          "of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "from, of",
+        "answers": [
+          "de",
+          "De",
+          "d’",
+          "D’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.d-ou",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "d’où",
+        "promptIsTarget": true,
+        "answers": [
+          "from where",
+          "where from",
+          "where … from",
+          "from which place"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "from where",
+        "answers": [
+          "d’où",
+          "D’où"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tu-viens-dou",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 360,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tu viens d’où ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Where do you come from?",
+          "Where are you from?",
+          "Where are you coming from?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Where do you come from? (to a friend)",
+        "answers": [
+          "Tu viens d’où ?",
+          "D’où est-ce que tu viens ?",
+          "D’où viens-tu ?",
+          "D’où tu viens ?",
+          "Tu es d’où ?",
+          "D’où es-tu ?",
+          "D’où est-ce que tu es ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.belgique",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la Belgique",
+        "promptIsTarget": true,
+        "answers": [
+          "Belgium"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "Belgium",
+        "answers": [
+          "la Belgique",
+          "La Belgique"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.suisse",
+    "type": "word",
+    "level": "A1",
+    "rank": 880,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la Suisse",
+        "promptIsTarget": true,
+        "answers": [
+          "Switzerland"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "Switzerland",
+        "answers": [
+          "la Suisse",
+          "La Suisse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.pres-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 220,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "près de",
+        "promptIsTarget": true,
+        "answers": [
+          "near",
+          "close to",
+          "near to"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "near",
+        "answers": [
+          "près de",
+          "Près de",
+          "près d’",
+          "Près d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.loin-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 280,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "loin de",
+        "promptIsTarget": true,
+        "answers": [
+          "far from",
+          "a long way from",
+          "far away from"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "far from",
+        "answers": [
+          "loin de",
+          "Loin de",
+          "loin d’",
+          "Loin d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.a-cote-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 270,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "à côté de",
+        "promptIsTarget": true,
+        "answers": [
+          "next to, beside",
+          "next to",
+          "beside"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "next to, beside",
+        "answers": [
+          "à côté de",
+          "À côté de",
+          "à côté d’",
+          "À côté d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-face-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 480,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en face de",
+        "promptIsTarget": true,
+        "answers": [
+          "across from, facing",
+          "across from",
+          "facing",
+          "opposite"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "across from, facing",
+        "answers": [
+          "en face de",
+          "En face de",
+          "en face d’",
+          "En face d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.devant",
+    "type": "word",
+    "level": "A1",
+    "rank": 180,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "devant",
+        "promptIsTarget": true,
+        "answers": [
+          "in front of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "in front of",
+        "answers": [
+          "devant",
+          "Devant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.derriere",
+    "type": "word",
+    "level": "A1",
+    "rank": 320,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "derrière",
+        "promptIsTarget": true,
+        "answers": [
+          "behind"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "behind",
+        "answers": [
+          "derrière",
+          "Derrière"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.entre",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "entre",
+        "promptIsTarget": true,
+        "answers": [
+          "between"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "between",
+        "answers": [
+          "entre",
+          "Entre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.centre",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le centre",
+        "promptIsTarget": true,
+        "answers": [
+          "center",
+          "the center",
+          "the middle",
+          "middle",
+          "downtown"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "center",
+        "answers": [
+          "le centre",
+          "Le centre",
+          "un centre",
+          "Un centre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.au-centre-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 410,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "au centre de",
+        "promptIsTarget": true,
+        "answers": [
+          "in the center of, in the middle of",
+          "in the center of",
+          "in the middle of",
+          "at the center of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "in the center of",
+        "answers": [
+          "au centre de",
+          "Au centre de",
+          "au centre d’",
+          "Au centre d’",
+          "dans le centre de",
+          "Dans le centre de",
+          "dans le centre d’",
+          "Dans le centre d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pont",
+    "type": "word",
+    "level": "A1",
+    "rank": 610,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le pont",
+        "promptIsTarget": true,
+        "answers": [
+          "bridge",
+          "the bridge",
+          "a bridge"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "bridge",
+        "answers": [
+          "le pont",
+          "Le pont",
+          "un pont",
+          "Un pont"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.mer",
+    "type": "word",
+    "level": "A1",
+    "rank": 430,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la mer",
+        "promptIsTarget": true,
+        "answers": [
+          "sea",
+          "the sea",
+          "a sea"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "sea",
+        "answers": [
+          "la mer",
+          "La mer",
+          "une mer",
+          "Une mer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.montagne",
+    "type": "word",
+    "level": "A1",
+    "rank": 640,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la montagne",
+        "promptIsTarget": true,
+        "answers": [
+          "mountain",
+          "the mountain",
+          "a mountain",
+          "mountains",
+          "the mountains"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "mountain",
+        "answers": [
+          "la montagne",
+          "La montagne",
+          "une montagne",
+          "Une montagne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.village",
+    "type": "word",
+    "level": "A1",
+    "rank": 520,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le village",
+        "promptIsTarget": true,
+        "answers": [
+          "village",
+          "the village",
+          "a village"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "village",
+        "answers": [
+          "le village",
+          "Le village",
+          "un village",
+          "Un village"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.campagne",
+    "type": "word",
+    "level": "A1",
+    "rank": 590,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la campagne",
+        "promptIsTarget": true,
+        "answers": [
+          "country, countryside",
+          "countryside",
+          "the countryside",
+          "the country",
+          "country"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "countryside",
+        "answers": [
+          "la campagne",
+          "La campagne",
+          "une campagne",
+          "Une campagne"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.nord",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le nord",
+        "promptIsTarget": true,
+        "answers": [
+          "north",
+          "the north"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "north",
+        "answers": [
+          "le nord",
+          "Le nord",
+          "nord",
+          "Nord"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.sud",
+    "type": "word",
+    "level": "A1",
+    "rank": 510,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le sud",
+        "promptIsTarget": true,
+        "answers": [
+          "south",
+          "the south"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "south",
+        "answers": [
+          "le sud",
+          "Le sud",
+          "sud",
+          "Sud"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.est",
+    "type": "word",
+    "level": "A1",
+    "rank": 530,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’est (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "east",
+          "the east"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "east",
+        "answers": [
+          "l’est (m.)",
+          "L’est (m.)",
+          "l’est",
+          "L’est",
+          "est",
+          "Est"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.ouest",
+    "type": "word",
+    "level": "A1",
+    "rank": 550,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’ouest (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "west",
+          "the west"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "west",
+        "answers": [
+          "l’ouest (m.)",
+          "L’ouest (m.)",
+          "l’ouest",
+          "L’ouest",
+          "ouest",
+          "Ouest"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.au-nord-de",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 560,
+    "section": "venir-and-de-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "au nord de",
+        "promptIsTarget": true,
+        "answers": [
+          "north of",
+          "to the north of"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "north of",
+        "answers": [
+          "au nord de",
+          "Au nord de",
+          "au nord d’",
+          "Au nord d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.venir-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 255,
+    "section": "venir-and-de-fr",
+    "requires": [
+      "fr.verb.venir"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Ils ___ de Lyon. (venir)",
+        "promptIsTarget": true,
+        "answers": [
+          "viennent",
+          "Viennent",
+          "ils viennent",
+          "Ils viennent",
+          "Ils viennent de Lyon."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.de-with-article",
+    "type": "construction",
+    "level": "A1",
+    "rank": 256,
+    "section": "venir-and-de-fr",
+    "requires": [
+      "fr.word.de",
+      "fr.noun.pont"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write du, de la, de l’, or des.",
+        "prompt": "J’habite près ___ pont.",
+        "promptIsTarget": true,
+        "answers": [
+          "du",
+          "Du",
+          "du pont",
+          "J’habite près du pont."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.de-with-country",
+    "type": "construction",
+    "level": "A1",
+    "rank": 257,
+    "section": "venir-and-de-fr",
+    "requires": [
+      "fr.verb.venir",
+      "fr.noun.etats-unis"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "She comes from the United States.",
+        "answers": [
+          "Elle vient des États-Unis."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.words-of-place",
+    "type": "construction",
+    "level": "A1",
+    "rank": 258,
+    "section": "venir-and-de-fr",
+    "requires": [
+      "fr.word.devant",
+      "fr.noun.voiture",
+      "fr.noun.maison"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "The car is in front of the house.",
+        "answers": [
+          "La voiture est devant la maison.",
+          "La voiture se trouve devant la maison."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.de-noun-owner",
+    "type": "construction",
+    "level": "A1",
+    "rank": 259,
+    "section": "venir-and-de-fr",
+    "requires": [
+      "fr.word.de",
+      "fr.noun.livre",
+      "fr.noun.professeur"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "It is the teacher’s book.",
+        "answers": [
+          "C’est le livre du professeur.",
+          "C’est le livre de la professeure.",
+          "C’est le livre du prof.",
+          "C’est le livre de la prof.",
+          "C’est le livre de la professeur."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mes",
+    "type": "word",
+    "level": "A1",
+    "rank": 28,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mes",
+        "promptIsTarget": true,
+        "answers": [
+          "my",
+          "my (before more than one thing)",
+          "my (plural)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "my (with livres)",
+        "answers": [
+          "mes",
+          "Mes",
+          "mes livres"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.ton",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ton, ta, tes",
+        "promptIsTarget": true,
+        "answers": [
+          "your",
+          "your (to someone called tu)",
+          "your (informal)",
+          "your (familiar)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "your, said to a friend (with livre, then chaise, then livres)",
+        "answers": [
+          "ton, ta, tes",
+          "ton ta tes",
+          "ton, ta et tes",
+          "ton, ta, et tes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.son",
+    "type": "word",
+    "level": "A1",
+    "rank": 32,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "son, sa, ses",
+        "promptIsTarget": true,
+        "answers": [
+          "his, her, its",
+          "his, her",
+          "his",
+          "her",
+          "its",
+          "his or her",
+          "his, her, or its",
+          "his and her"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "his, her (with livre, then chaise, then livres)",
+        "answers": [
+          "son, sa, ses",
+          "son sa ses",
+          "son, sa et ses",
+          "son, sa, et ses"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.notre",
+    "type": "word",
+    "level": "A1",
+    "rank": 75,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "notre, nos",
+        "promptIsTarget": true,
+        "answers": [
+          "our"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "our (with livre, then livres)",
+        "answers": [
+          "notre, nos",
+          "notre nos",
+          "notre et nos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.votre",
+    "type": "word",
+    "level": "A1",
+    "rank": 70,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "votre, vos",
+        "promptIsTarget": true,
+        "answers": [
+          "your",
+          "your (to someone called vous)",
+          "your (formal)",
+          "your (formal or plural)",
+          "your (plural)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "your, said to someone you call vous (with livre, then livres)",
+        "answers": [
+          "votre, vos",
+          "votre vos",
+          "votre et vos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.leur-possessif",
+    "type": "word",
+    "level": "A1",
+    "rank": 55,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "leur, leurs",
+        "promptIsTarget": true,
+        "answers": [
+          "their"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "their (with livre, then livres)",
+        "answers": [
+          "leur, leurs",
+          "leur leurs",
+          "leur et leurs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.parents",
+    "type": "word",
+    "level": "A1",
+    "rank": 210,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les parents (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "parents",
+          "the parents",
+          "parents, mother and father",
+          "mother and father"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "parents",
+        "answers": [
+          "les parents (m.)",
+          "les parents",
+          "des parents",
+          "mes parents"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.grands-parents",
+    "type": "word",
+    "level": "A1",
+    "rank": 620,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les grands-parents (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "grandparents",
+          "the grandparents"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "grandparents",
+        "answers": [
+          "les grands-parents (m.)",
+          "les grands-parents",
+          "des grands-parents",
+          "mes grands-parents"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.oncle",
+    "type": "word",
+    "level": "A1",
+    "rank": 560,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’oncle (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "uncle",
+          "the uncle"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "uncle",
+        "answers": [
+          "l’oncle (m.)",
+          "l’oncle",
+          "un oncle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.tante",
+    "type": "word",
+    "level": "A1",
+    "rank": 570,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la tante",
+        "promptIsTarget": true,
+        "answers": [
+          "aunt",
+          "the aunt"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "aunt",
+        "answers": [
+          "la tante",
+          "une tante"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cousin",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le cousin",
+        "promptIsTarget": true,
+        "answers": [
+          "cousin",
+          "the cousin",
+          "cousin (a boy or a man)",
+          "male cousin"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "cousin (a boy or a man)",
+        "answers": [
+          "le cousin",
+          "un cousin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cousine",
+    "type": "word",
+    "level": "A1",
+    "rank": 605,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la cousine",
+        "promptIsTarget": true,
+        "answers": [
+          "cousin",
+          "the cousin",
+          "cousin (a girl or a woman)",
+          "female cousin"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "cousin (a girl or a woman)",
+        "answers": [
+          "la cousine",
+          "une cousine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.mari",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le mari",
+        "promptIsTarget": true,
+        "answers": [
+          "husband",
+          "the husband"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "husband",
+        "answers": [
+          "le mari",
+          "un mari"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bebe",
+    "type": "word",
+    "level": "A1",
+    "rank": 450,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le bébé",
+        "promptIsTarget": true,
+        "answers": [
+          "baby",
+          "the baby"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "baby",
+        "answers": [
+          "le bébé",
+          "un bébé"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.petit-fils",
+    "type": "word",
+    "level": "A1",
+    "rank": 950,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le petit-fils",
+        "promptIsTarget": true,
+        "answers": [
+          "grandson",
+          "the grandson"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "grandson",
+        "answers": [
+          "le petit-fils",
+          "un petit-fils"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.petite-fille",
+    "type": "word",
+    "level": "A1",
+    "rank": 955,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la petite-fille",
+        "promptIsTarget": true,
+        "answers": [
+          "granddaughter",
+          "the granddaughter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "granddaughter",
+        "answers": [
+          "la petite-fille",
+          "une petite-fille"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.voisin",
+    "type": "word",
+    "level": "A1",
+    "rank": 520,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le voisin",
+        "promptIsTarget": true,
+        "answers": [
+          "neighbor",
+          "the neighbor",
+          "neighbour",
+          "neighbor (a boy or a man)",
+          "male neighbor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "neighbor (a boy or a man)",
+        "answers": [
+          "le voisin",
+          "un voisin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.voisine",
+    "type": "word",
+    "level": "A1",
+    "rank": 525,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la voisine",
+        "promptIsTarget": true,
+        "answers": [
+          "neighbor",
+          "the neighbor",
+          "neighbour",
+          "neighbor (a girl or a woman)",
+          "female neighbor"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "neighbor (a girl or a woman)",
+        "answers": [
+          "la voisine",
+          "une voisine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.copain",
+    "type": "word",
+    "level": "A1",
+    "rank": 480,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le copain",
+        "promptIsTarget": true,
+        "answers": [
+          "friend, pal",
+          "friend",
+          "pal",
+          "buddy",
+          "boyfriend",
+          "the friend",
+          "friend (a boy or a man)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "friend, pal (a boy or a man, in everyday speech)",
+        "answers": [
+          "le copain",
+          "un copain"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.copine",
+    "type": "word",
+    "level": "A1",
+    "rank": 485,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la copine",
+        "promptIsTarget": true,
+        "answers": [
+          "friend, pal",
+          "friend",
+          "pal",
+          "buddy",
+          "girlfriend",
+          "the friend",
+          "friend (a girl or a woman)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "friend, pal (a girl or a woman, in everyday speech)",
+        "answers": [
+          "la copine",
+          "une copine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.photo",
+    "type": "word",
+    "level": "A1",
+    "rank": 400,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la photo",
+        "promptIsTarget": true,
+        "answers": [
+          "photograph",
+          "photo",
+          "picture",
+          "the photograph",
+          "the photo",
+          "the picture"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "photograph",
+        "answers": [
+          "la photo",
+          "une photo",
+          "la photographie",
+          "une photographie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.telephone",
+    "type": "word",
+    "level": "A1",
+    "rank": 380,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le téléphone",
+        "promptIsTarget": true,
+        "answers": [
+          "telephone",
+          "phone",
+          "the telephone",
+          "the phone"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "telephone",
+        "answers": [
+          "le téléphone",
+          "un téléphone"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.lunettes",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les lunettes (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "glasses",
+          "eyeglasses",
+          "the glasses",
+          "spectacles"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "glasses (for the eyes)",
+        "answers": [
+          "les lunettes (f.)",
+          "les lunettes",
+          "des lunettes"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.montre",
+    "type": "word",
+    "level": "A1",
+    "rank": 880,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la montre",
+        "promptIsTarget": true,
+        "answers": [
+          "watch",
+          "the watch",
+          "wristwatch"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "watch (the kind one wears)",
+        "answers": [
+          "la montre",
+          "une montre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.manteau",
+    "type": "word",
+    "level": "A1",
+    "rank": 860,
+    "section": "possessives-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le manteau, les manteaux",
+        "promptIsTarget": true,
+        "answers": [
+          "coat",
+          "the coat",
+          "overcoat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "coat",
+        "answers": [
+          "le manteau, les manteaux",
+          "le manteau",
+          "un manteau",
+          "le manteau et les manteaux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.possessive-agreement",
+    "type": "construction",
+    "level": "A1",
+    "rank": 300,
+    "section": "possessives-fr",
+    "requires": [
+      "fr.word.ton",
+      "fr.noun.lunettes"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap with the possessive of the owner in parentheses.",
+        "prompt": "Où sont ___ lunettes ? (tu)",
+        "promptIsTarget": true,
+        "answers": [
+          "tes",
+          "Tes",
+          "Où sont tes lunettes ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.mon-before-vowel",
+    "type": "construction",
+    "level": "A1",
+    "rank": 301,
+    "section": "possessives-fr",
+    "requires": [
+      "fr.word.mon",
+      "fr.noun.ecole"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "My school is big.",
+        "answers": [
+          "Mon école est grande."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.son-sa-ses",
+    "type": "construction",
+    "level": "A1",
+    "rank": 302,
+    "section": "possessives-fr",
+    "requires": [
+      "fr.word.son",
+      "fr.noun.mari"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Emma is looking for her husband.",
+        "answers": [
+          "Emma cherche son mari."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.leur-leurs",
+    "type": "construction",
+    "level": "A1",
+    "rank": 303,
+    "section": "possessives-fr",
+    "requires": [
+      "fr.word.leur-possessif"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Their children are here.",
+        "answers": [
+          "Leurs enfants sont ici.",
+          "Leurs enfants sont là."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.owner-by-name",
+    "type": "construction",
+    "level": "A1",
+    "rank": 304,
+    "section": "possessives-fr",
+    "requires": [
+      "fr.word.son",
+      "fr.noun.tante"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence again. Put son, sa, or ses in place of the article, and take out the words that name the owner.",
+        "prompt": "C’est la tante de Paul.",
+        "promptIsTarget": true,
+        "answers": [
+          "C’est sa tante."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.faire",
+    "type": "word",
+    "level": "A1",
+    "rank": 20,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "faire",
+        "promptIsTarget": true,
+        "answers": [
+          "to do, to make",
+          "to do",
+          "to make",
+          "do",
+          "make",
+          "to do or to make",
+          "do, make"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to do, to make",
+        "answers": [
+          "faire",
+          "Faire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.temps",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le temps",
+        "promptIsTarget": true,
+        "answers": [
+          "weather, time",
+          "weather; time",
+          "weather",
+          "time",
+          "the weather",
+          "the time",
+          "weather and time",
+          "time, weather"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "weather, time",
+        "answers": [
+          "le temps",
+          "Le temps"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.quel-temps-fait-il",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 400,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Quel temps fait-il ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What is the weather like?",
+          "What’s the weather like?",
+          "How is the weather?",
+          "How’s the weather?",
+          "What is the weather?",
+          "What’s the weather?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What is the weather like?",
+        "answers": [
+          "Quel temps fait-il ?",
+          "Il fait quel temps ?",
+          "Quel temps est-ce qu’il fait ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-fait-beau",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 410,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il fait beau.",
+        "promptIsTarget": true,
+        "answers": [
+          "The weather is fine.",
+          "The weather is good.",
+          "The weather is nice.",
+          "The weather is beautiful.",
+          "The weather’s fine.",
+          "The weather’s nice.",
+          "It is nice out.",
+          "It’s nice out.",
+          "It is nice outside.",
+          "It’s nice outside.",
+          "It is nice weather.",
+          "It’s nice weather.",
+          "It is fine weather.",
+          "It is beautiful out.",
+          "It’s beautiful out."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "The weather is fine.",
+        "answers": [
+          "Il fait beau."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-fait-mauvais",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 420,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il fait mauvais.",
+        "promptIsTarget": true,
+        "answers": [
+          "The weather is bad.",
+          "The weather’s bad.",
+          "It is bad weather.",
+          "It’s bad weather.",
+          "The weather is awful.",
+          "The weather is nasty."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "The weather is bad.",
+        "answers": [
+          "Il fait mauvais."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-fait-chaud",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 430,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il fait chaud.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is hot.",
+          "It’s hot.",
+          "It is warm.",
+          "It’s warm.",
+          "It is hot out.",
+          "It’s hot out.",
+          "It is warm out.",
+          "It’s warm out.",
+          "The weather is hot.",
+          "The weather is warm."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is hot.",
+        "answers": [
+          "Il fait chaud."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-fait-froid",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 440,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il fait froid.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is cold.",
+          "It’s cold.",
+          "It is cold out.",
+          "It’s cold out.",
+          "The weather is cold."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is cold.",
+        "answers": [
+          "Il fait froid."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-fait-vingt-degres",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 450,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il fait vingt degrés.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is twenty degrees.",
+          "It’s twenty degrees.",
+          "It is 20 degrees.",
+          "It’s 20 degrees.",
+          "The temperature is twenty degrees.",
+          "The temperature is 20 degrees."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is twenty degrees.",
+        "answers": [
+          "Il fait vingt degrés.",
+          "Il fait 20 degrés."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-pleut",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 460,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il pleut.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is raining.",
+          "It’s raining.",
+          "It rains."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is raining.",
+        "answers": [
+          "Il pleut."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-neige",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 470,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il neige.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is snowing.",
+          "It’s snowing.",
+          "It snows."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is snowing.",
+        "answers": [
+          "Il neige."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.soleil",
+    "type": "word",
+    "level": "A1",
+    "rank": 480,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le soleil",
+        "promptIsTarget": true,
+        "answers": [
+          "sun",
+          "the sun",
+          "sunshine"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "sun",
+        "answers": [
+          "le soleil",
+          "Le soleil",
+          "un soleil",
+          "Un soleil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-y-a-du-soleil",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 485,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il y a du soleil.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is sunny.",
+          "It’s sunny.",
+          "The sun is shining.",
+          "The sun is out.",
+          "There is sun.",
+          "There’s sun."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is sunny.",
+        "answers": [
+          "Il y a du soleil.",
+          "Il fait soleil.",
+          "Il fait du soleil."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.vent",
+    "type": "word",
+    "level": "A1",
+    "rank": 490,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le vent",
+        "promptIsTarget": true,
+        "answers": [
+          "wind",
+          "the wind"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "wind",
+        "answers": [
+          "le vent",
+          "Le vent",
+          "un vent",
+          "Un vent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-y-a-du-vent",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 495,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il y a du vent.",
+        "promptIsTarget": true,
+        "answers": [
+          "It is windy.",
+          "It’s windy.",
+          "There is wind.",
+          "There’s wind.",
+          "There is a wind.",
+          "The wind is blowing."
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "It is windy.",
+        "answers": [
+          "Il y a du vent.",
+          "Il fait du vent."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.sport",
+    "type": "word",
+    "level": "A1",
+    "rank": 500,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le sport",
+        "promptIsTarget": true,
+        "answers": [
+          "sport, sports",
+          "sport",
+          "sports",
+          "the sport",
+          "athletics"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "sport, sports",
+        "answers": [
+          "le sport",
+          "Le sport",
+          "les sports",
+          "Les sports"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.football",
+    "type": "word",
+    "level": "A1",
+    "rank": 510,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le football",
+        "promptIsTarget": true,
+        "answers": [
+          "soccer",
+          "football",
+          "association football"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "soccer (in France)",
+        "answers": [
+          "le football",
+          "Le football",
+          "le foot",
+          "Le foot"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.tennis",
+    "type": "word",
+    "level": "A1",
+    "rank": 530,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le tennis",
+        "promptIsTarget": true,
+        "answers": [
+          "tennis"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "tennis",
+        "answers": [
+          "le tennis",
+          "Le tennis"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.boules",
+    "type": "word",
+    "level": "A1",
+    "rank": 870,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les boules (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "boules",
+          "the game of boules",
+          "boules, the game",
+          "balls",
+          "the balls",
+          "bowls",
+          "lawn bowling"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "the French game with heavy balls that are thrown toward a small one",
+        "answers": [
+          "les boules (f.)",
+          "Les boules (f.)",
+          "les boules",
+          "Les boules",
+          "la pétanque",
+          "La pétanque",
+          "le jeu de boules",
+          "Le jeu de boules"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.velo",
+    "type": "word",
+    "level": "A1",
+    "rank": 540,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le vélo",
+        "promptIsTarget": true,
+        "answers": [
+          "bicycle, cycling",
+          "bicycle",
+          "bike",
+          "cycling",
+          "the bicycle",
+          "the bike",
+          "bicycle, bike",
+          "biking"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "bicycle, cycling",
+        "answers": [
+          "le vélo",
+          "Le vélo",
+          "un vélo",
+          "Un vélo",
+          "la bicyclette",
+          "La bicyclette",
+          "une bicyclette",
+          "Une bicyclette"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.natation",
+    "type": "word",
+    "level": "A1",
+    "rank": 810,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la natation",
+        "promptIsTarget": true,
+        "answers": [
+          "swimming"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "swimming, as a sport",
+        "answers": [
+          "la natation",
+          "La natation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.ski",
+    "type": "word",
+    "level": "A1",
+    "rank": 820,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le ski",
+        "promptIsTarget": true,
+        "answers": [
+          "skiing, ski",
+          "skiing",
+          "ski",
+          "skiing; ski",
+          "the ski"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "skiing, ski",
+        "answers": [
+          "le ski",
+          "Le ski",
+          "un ski",
+          "Un ski"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.match",
+    "type": "word",
+    "level": "A1",
+    "rank": 515,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le match",
+        "promptIsTarget": true,
+        "answers": [
+          "game, match",
+          "game",
+          "match",
+          "the game",
+          "the match"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "game, match (between two teams)",
+        "answers": [
+          "le match",
+          "Le match",
+          "un match",
+          "Un match"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.equipe",
+    "type": "word",
+    "level": "A1",
+    "rank": 518,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’équipe (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "team",
+          "the team"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "team",
+        "answers": [
+          "l’équipe (f.)",
+          "L’équipe (f.)",
+          "l’équipe",
+          "L’équipe",
+          "une équipe",
+          "Une équipe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.gagner",
+    "type": "word",
+    "level": "A1",
+    "rank": 350,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "gagner",
+        "promptIsTarget": true,
+        "answers": [
+          "to win",
+          "win",
+          "to win, to earn",
+          "to win; to earn",
+          "to earn",
+          "earn"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to win",
+        "answers": [
+          "gagner",
+          "Gagner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.piano",
+    "type": "word",
+    "level": "A1",
+    "rank": 830,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le piano",
+        "promptIsTarget": true,
+        "answers": [
+          "piano",
+          "the piano"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "piano",
+        "answers": [
+          "le piano",
+          "Le piano",
+          "un piano",
+          "Un piano"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.devoirs",
+    "type": "word",
+    "level": "A1",
+    "rank": 610,
+    "section": "faire-weather-and-sports-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les devoirs (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "homework",
+          "the homework",
+          "homework assignments",
+          "assignments"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "homework",
+        "answers": [
+          "les devoirs (m.)",
+          "Les devoirs (m.)",
+          "les devoirs",
+          "Les devoirs",
+          "mes devoirs",
+          "Mes devoirs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.faire-present",
+    "type": "construction",
+    "level": "A1",
+    "rank": 310,
+    "section": "faire-weather-and-sports-fr",
+    "requires": [
+      "fr.verb.faire"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write the form of the verb in parentheses.",
+        "prompt": "Vous ___ du sport ? (faire)",
+        "promptIsTarget": true,
+        "answers": [
+          "faites",
+          "Faites",
+          "vous faites",
+          "Vous faites",
+          "Vous faites du sport ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.weather-il",
+    "type": "construction",
+    "level": "A1",
+    "rank": 311,
+    "section": "faire-weather-and-sports-fr",
+    "requires": [
+      "fr.chunk.il-pleut",
+      "fr.chunk.il-fait-froid"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "It is not raining, but it is cold.",
+        "answers": [
+          "Il ne pleut pas, mais il fait froid."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.faire-de-activity",
+    "type": "construction",
+    "level": "A1",
+    "rank": 312,
+    "section": "faire-weather-and-sports-fr",
+    "requires": [
+      "fr.verb.faire",
+      "fr.noun.velo"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence again. Say that it is not so, with ne and pas.",
+        "prompt": "Je fais du vélo.",
+        "promptIsTarget": true,
+        "answers": [
+          "Je ne fais pas de vélo."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.jouer-a-game",
+    "type": "construction",
+    "level": "A1",
+    "rank": 313,
+    "section": "faire-weather-and-sports-fr",
+    "requires": [
+      "fr.verb.jouer",
+      "fr.noun.tennis"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "They play tennis.",
+        "answers": [
+          "Ils jouent au tennis.",
+          "Elles jouent au tennis.",
+          "Ils font du tennis.",
+          "Elles font du tennis."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.jouer-de-instrument",
+    "type": "construction",
+    "level": "A1",
+    "rank": 314,
+    "section": "faire-weather-and-sports-fr",
+    "requires": [
+      "fr.verb.jouer",
+      "fr.noun.piano"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "She plays the piano.",
+        "answers": [
+          "Elle joue du piano.",
+          "Elle fait du piano."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.quel",
+    "type": "word",
+    "level": "A1",
+    "rank": 60,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quel, quelle",
+        "promptIsTarget": true,
+        "answers": [
+          "which, what",
+          "what, which",
+          "which",
+          "what"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "which, what (before a noun)",
+        "answers": [
+          "quel, quelle",
+          "Quel, quelle",
+          "quel",
+          "Quel",
+          "quelle",
+          "Quelle",
+          "quel et quelle",
+          "Quel et quelle",
+          "quelle, quel",
+          "Quelle, quel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.quand",
+    "type": "word",
+    "level": "A1",
+    "rank": 50,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "quand",
+        "promptIsTarget": true,
+        "answers": [
+          "when"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "when",
+        "answers": [
+          "quand",
+          "Quand"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.pourquoi",
+    "type": "word",
+    "level": "A1",
+    "rank": 90,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pourquoi",
+        "promptIsTarget": true,
+        "answers": [
+          "why"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "why",
+        "answers": [
+          "pourquoi",
+          "Pourquoi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.parce-que",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 95,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "parce que",
+        "promptIsTarget": true,
+        "answers": [
+          "because"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "because",
+        "answers": [
+          "parce que",
+          "Parce que",
+          "parce qu’",
+          "Parce qu’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.combien",
+    "type": "word",
+    "level": "A1",
+    "rank": 330,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "combien",
+        "promptIsTarget": true,
+        "answers": [
+          "how much, how many",
+          "how much",
+          "how many",
+          "how many, how much"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "how much, how many",
+        "answers": [
+          "combien",
+          "Combien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.couter",
+    "type": "word",
+    "level": "A1",
+    "rank": 900,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "coûter",
+        "promptIsTarget": true,
+        "answers": [
+          "to cost",
+          "cost"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to cost",
+        "answers": [
+          "coûter",
+          "Coûter",
+          "couter",
+          "Couter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ca-coute-combien",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 950,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ça coûte combien ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How much does it cost?",
+          "How much is it?",
+          "How much does that cost?",
+          "How much is that?",
+          "What does it cost?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How much does it cost? (with coûter)",
+        "answers": [
+          "Ça coûte combien ?",
+          "Combien est-ce que ça coûte ?",
+          "Combien ça coûte ?",
+          "Combien coûte-t-il ?",
+          "Il coûte combien ?",
+          "Elle coûte combien ?",
+          "Ça coute combien ?",
+          "Combien est-ce que ça coute ?",
+          "Combien ça coute ?",
+          "Combien coute-t-il ?",
+          "Il coute combien ?",
+          "Elle coute combien ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.question",
+    "type": "word",
+    "level": "A1",
+    "rank": 190,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la question",
+        "promptIsTarget": true,
+        "answers": [
+          "question",
+          "the question",
+          "a question"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "question",
+        "answers": [
+          "la question",
+          "La question",
+          "une question",
+          "Une question"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.reponse",
+    "type": "word",
+    "level": "A1",
+    "rank": 380,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la réponse",
+        "promptIsTarget": true,
+        "answers": [
+          "answer",
+          "the answer",
+          "an answer",
+          "the reply",
+          "reply",
+          "response"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "answer",
+        "answers": [
+          "la réponse",
+          "La réponse",
+          "une réponse",
+          "Une réponse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.prefere",
+    "type": "word",
+    "level": "A1",
+    "rank": 1200,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "préféré, préférée",
+        "promptIsTarget": true,
+        "answers": [
+          "favorite",
+          "favourite",
+          "preferred"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "favorite",
+        "answers": [
+          "préféré, préférée",
+          "Préféré, préférée",
+          "préféré",
+          "Préféré",
+          "préférée",
+          "Préférée",
+          "favori, favorite",
+          "Favori, favorite",
+          "favori",
+          "Favori",
+          "favorite",
+          "Favorite",
+          "préféré et préférée",
+          "Préféré et préférée",
+          "préférée, préféré",
+          "Préférée, préféré"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.jour",
+    "type": "word",
+    "level": "A1",
+    "rank": 80,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le jour",
+        "promptIsTarget": true,
+        "answers": [
+          "day",
+          "the day",
+          "a day"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "day",
+        "answers": [
+          "le jour",
+          "Le jour",
+          "un jour",
+          "Un jour",
+          "la journée",
+          "La journée",
+          "une journée",
+          "Une journée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.semaine",
+    "type": "word",
+    "level": "A1",
+    "rank": 230,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la semaine",
+        "promptIsTarget": true,
+        "answers": [
+          "week",
+          "the week",
+          "a week"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "week",
+        "answers": [
+          "la semaine",
+          "La semaine",
+          "une semaine",
+          "Une semaine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.mois",
+    "type": "word",
+    "level": "A1",
+    "rank": 170,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le mois",
+        "promptIsTarget": true,
+        "answers": [
+          "month",
+          "the month",
+          "a month",
+          "months",
+          "month, months"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "month",
+        "answers": [
+          "le mois",
+          "Le mois",
+          "un mois",
+          "Un mois"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.annee",
+    "type": "word",
+    "level": "A1",
+    "rank": 140,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’année (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "year",
+          "the year",
+          "a year"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "year",
+        "answers": [
+          "l’année (f.)",
+          "L’année (f.)",
+          "l’année",
+          "L’année",
+          "une année",
+          "Une année",
+          "l’an",
+          "L’an",
+          "l’an (m.)",
+          "L’an (m.)",
+          "un an",
+          "Un an"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.matin",
+    "type": "word",
+    "level": "A1",
+    "rank": 240,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le matin",
+        "promptIsTarget": true,
+        "answers": [
+          "morning",
+          "the morning",
+          "a morning",
+          "in the morning",
+          "morning; in the morning",
+          "in the mornings"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "morning",
+        "answers": [
+          "le matin",
+          "Le matin",
+          "un matin",
+          "Un matin",
+          "la matinée",
+          "La matinée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.apres-midi",
+    "type": "word",
+    "level": "A1",
+    "rank": 700,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’après-midi (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "afternoon",
+          "the afternoon",
+          "an afternoon",
+          "in the afternoon",
+          "afternoon; in the afternoon",
+          "in the afternoons"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "afternoon",
+        "answers": [
+          "l’après-midi (m.)",
+          "L’après-midi (m.)",
+          "l’après-midi",
+          "L’après-midi",
+          "l’après-midi (f.)",
+          "L’après-midi (f.)",
+          "un après-midi",
+          "Un après-midi",
+          "une après-midi",
+          "Une après-midi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.soir",
+    "type": "word",
+    "level": "A1",
+    "rank": 200,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le soir",
+        "promptIsTarget": true,
+        "answers": [
+          "evening",
+          "the evening",
+          "an evening",
+          "in the evening",
+          "evening; in the evening",
+          "in the evenings",
+          "night"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "evening",
+        "answers": [
+          "le soir",
+          "Le soir",
+          "un soir",
+          "Un soir",
+          "la soirée",
+          "La soirée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.nuit",
+    "type": "word",
+    "level": "A1",
+    "rank": 220,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la nuit",
+        "promptIsTarget": true,
+        "answers": [
+          "night",
+          "the night",
+          "a night",
+          "at night",
+          "night; at night"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "night",
+        "answers": [
+          "la nuit",
+          "La nuit",
+          "une nuit",
+          "Une nuit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.on-est-quel-jour",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1100,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "On est quel jour ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What day is it?",
+          "What day is it today?",
+          "What day is today?",
+          "Which day is it?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What day is it?",
+        "answers": [
+          "On est quel jour ?",
+          "C’est quel jour ?",
+          "Quel jour on est ?",
+          "Quel jour est-ce qu’on est ?",
+          "Quel jour sommes-nous ?",
+          "Nous sommes quel jour ?",
+          "Quel jour est-ce que nous sommes ?",
+          "On est quel jour aujourd’hui ?",
+          "C’est quel jour aujourd’hui ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tous-les-jours",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 400,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tous les jours",
+        "promptIsTarget": true,
+        "answers": [
+          "every day",
+          "each day",
+          "daily"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "every day",
+        "answers": [
+          "tous les jours",
+          "Tous les jours",
+          "chaque jour",
+          "Chaque jour"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.toujours",
+    "type": "word",
+    "level": "A1",
+    "rank": 75,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "toujours",
+        "promptIsTarget": true,
+        "answers": [
+          "always; still",
+          "always, still",
+          "always",
+          "still"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "always; still",
+        "answers": [
+          "toujours",
+          "Toujours"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.cours",
+    "type": "word",
+    "level": "A1",
+    "rank": 250,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le cours",
+        "promptIsTarget": true,
+        "answers": [
+          "class, lesson",
+          "class",
+          "lesson",
+          "a class",
+          "a lesson",
+          "the class",
+          "the lesson",
+          "course",
+          "a course",
+          "the course"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "class, lesson (the hour that is taught)",
+        "answers": [
+          "le cours",
+          "Le cours",
+          "un cours",
+          "Un cours",
+          "la leçon",
+          "La leçon",
+          "une leçon",
+          "Une leçon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.cours-de-francais",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1300,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le cours de français",
+        "promptIsTarget": true,
+        "answers": [
+          "French class",
+          "the French class",
+          "French lesson",
+          "the French lesson",
+          "a French class",
+          "a French lesson"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "French class",
+        "answers": [
+          "le cours de français",
+          "Le cours de français",
+          "un cours de français",
+          "Un cours de français",
+          "cours de français",
+          "Cours de français",
+          "la classe de français",
+          "La classe de français"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.histoire",
+    "type": "word",
+    "level": "A1",
+    "rank": 180,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’histoire (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "history; story",
+          "history, story",
+          "history",
+          "story",
+          "a story",
+          "the story"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "history; story",
+        "answers": [
+          "l’histoire (f.)",
+          "L’histoire (f.)",
+          "l’histoire",
+          "L’histoire",
+          "une histoire",
+          "Une histoire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.vacances",
+    "type": "word",
+    "level": "A1",
+    "rank": 600,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les vacances (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "vacation",
+          "the vacation",
+          "a vacation",
+          "holidays",
+          "the holidays",
+          "vacations"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "vacation",
+        "answers": [
+          "les vacances (f.)",
+          "Les vacances (f.)",
+          "les vacances",
+          "Les vacances",
+          "des vacances",
+          "Des vacances"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-vacances",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 800,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en vacances",
+        "promptIsTarget": true,
+        "answers": [
+          "on vacation",
+          "on holiday"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "on vacation",
+        "answers": [
+          "en vacances",
+          "En vacances"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.anniversaire",
+    "type": "word",
+    "level": "A1",
+    "rank": 1000,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’anniversaire (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "birthday",
+          "the birthday",
+          "a birthday",
+          "anniversary",
+          "an anniversary"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "birthday",
+        "answers": [
+          "l’anniversaire (m.)",
+          "L’anniversaire (m.)",
+          "l’anniversaire",
+          "L’anniversaire",
+          "un anniversaire",
+          "Un anniversaire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bon-anniversaire",
+    "type": "chunk",
+    "level": "A1",
+    "rank": 1400,
+    "section": "question-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Bon anniversaire !",
+        "promptIsTarget": true,
+        "answers": [
+          "Happy birthday!"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Happy birthday!",
+        "answers": [
+          "Bon anniversaire !",
+          "Joyeux anniversaire !",
+          "Bonne fête !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.quel-before-noun",
+    "type": "construction",
+    "level": "A1",
+    "rank": 360,
+    "section": "question-words-fr",
+    "requires": [
+      "fr.word.quel",
+      "fr.noun.langue"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Write quel, quelle, quels, or quelles.",
+        "prompt": "Tu parles ___ langues ?",
+        "promptIsTarget": true,
+        "answers": [
+          "quelles",
+          "Quelles",
+          "Tu parles quelles langues ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.quel-with-etre",
+    "type": "construction",
+    "level": "A1",
+    "rank": 361,
+    "section": "question-words-fr",
+    "requires": [
+      "fr.word.quel",
+      "fr.word.prefere",
+      "fr.noun.chanson"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "What is your favorite song?",
+        "answers": [
+          "Quelle est ta chanson préférée ?",
+          "Quelle est votre chanson préférée ?",
+          "C’est quoi, ta chanson préférée ?",
+          "C’est quoi, votre chanson préférée ?",
+          "C’est quoi ta chanson préférée ?",
+          "C’est quoi votre chanson préférée ?",
+          "Quelle chanson est-ce que tu préfères ?",
+          "Quelle chanson est-ce que vous préférez ?",
+          "Tu préfères quelle chanson ?",
+          "Vous préférez quelle chanson ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.quand-and-combien",
+    "type": "construction",
+    "level": "A1",
+    "rank": 362,
+    "section": "question-words-fr",
+    "requires": [
+      "fr.word.quand",
+      "fr.verb.aller"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the question again with est-ce que. Put the question word first.",
+        "prompt": "Elle va à Lyon quand ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Quand est-ce qu’elle va à Lyon ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.pourquoi-parce-que",
+    "type": "construction",
+    "level": "A1",
+    "rank": 363,
+    "section": "question-words-fr",
+    "requires": [
+      "fr.word.pourquoi",
+      "fr.chunk.parce-que"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Why is he tired? Because he works a lot.",
+        "answers": [
+          "Pourquoi est-ce qu’il est fatigué ? Parce qu’il travaille beaucoup.",
+          "Pourquoi il est fatigué ? Parce qu’il travaille beaucoup.",
+          "Pourquoi est-il fatigué ? Parce qu’il travaille beaucoup."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.parts-of-the-day",
+    "type": "construction",
+    "level": "A1",
+    "rank": 364,
+    "section": "question-words-fr",
+    "requires": [
+      "fr.noun.soir",
+      "fr.word.toujours"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "In the evening, she always listens to music.",
+        "answers": [
+          "Le soir, elle écoute toujours la musique.",
+          "Le soir, elle écoute toujours de la musique.",
+          "Elle écoute toujours la musique le soir.",
+          "Elle écoute toujours de la musique le soir."
+        ]
+      }
+    }
   }
 ]
