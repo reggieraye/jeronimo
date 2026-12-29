@@ -275,7 +275,8 @@ Limits:
 - Politics is treated as history, as language, and as satire. The course takes no side in a current contest.
 - Facts are real and carry a source. Folklore is the actual folklore of a named people or place.
 - Invented scenes are plainly invented. No invented words are presented as a real quotation.
-- A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's.
+- A figure from the past may be played in conversation. A living person may be discussed and is not played. No voice imitates a real person's. The scenario says that it is a game, and the brief gives the partner no fact that a source does not give.
+- A later lesson may tell again a subject that an earlier lesson told, at its own level. An outline does this on purpose and says so, and the two tellings agree on every fact.
 
 ### Hard subjects, hostility, and jokes about real people
 

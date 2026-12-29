@@ -4,6 +4,8 @@ What Reggie has decided, newest first. Each line says what was decided and where
 
 ## December 29, 2026
 
+- A later lesson may tell again a subject that an earlier lesson told, at its own level. The French lesson on the pluperfect keeps the mail carrier Cheval's Palais idéal, which an A2 lesson also tells. `docs/course.md`, "Writing a lesson".
+- A partner may play a figure from the past, as one plays Alexandra David-Néel in French B1. Reggie confirmed the rule that `docs/course.md` already had. The scenario says that it is a game, and the brief gives the partner no fact that a source does not give.
 - On the Contents page, the Review button stands on the line that counts the reviews, with its middle on the middle of that line. The sentence that says what reviews are stands beneath the two, in lines of even length. `src/renderer/src/styles.css`, `.contents-due`.
 - French goes on to Level B1 as soon as its A2 is written, without waiting for the A1 and A2 of Spanish and Mandarin. `docs/status.md`.
 
