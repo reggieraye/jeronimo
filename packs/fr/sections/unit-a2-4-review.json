@@ -1,0 +1,1316 @@
+{
+  "id": "unit-a2-4-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: describing and choosing",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write the sentence again. Add the adjective in parentheses, in the right form, to the noun after *un*, *une*, or *des*. Put it before or after that noun. Write *de* or *d’* in place of *des* where the rule asks for it. Change nothing else. For example, *J’ai un chat. (petit)* becomes *J’ai un petit chat.*",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Un acteur habite dans notre immeuble. (vieux)",
+                  "answers": [
+                    "Un vieil acteur habite dans notre immeuble."
+                  ],
+                  "items": [
+                    "fr.word.vieux",
+                    "fr.rule.beau-bel-belle",
+                    "fr.rule.adjectives-before-the-noun"
+                  ]
+                },
+                {
+                  "prompt": "Il y a des tableaux dans cette salle. (beau)",
+                  "answers": [
+                    "Il y a de beaux tableaux dans cette salle."
+                  ],
+                  "items": [
+                    "fr.word.beau",
+                    "fr.rule.beau-bel-belle",
+                    "fr.rule.de-before-an-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Elle a rencontré une chanteuse. (étranger)",
+                  "answers": [
+                    "Elle a rencontré une chanteuse étrangère."
+                  ],
+                  "items": [
+                    "fr.word.etranger",
+                    "fr.rule.feminine-patterns",
+                    "fr.rule.adjectives-before-the-noun"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons visité des théâtres. (national)",
+                  "answers": [
+                    "Nous avons visité des théâtres nationaux."
+                  ],
+                  "items": [
+                    "fr.word.national",
+                    "fr.rule.feminine-patterns",
+                    "fr.rule.de-before-an-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons vu des châteaux. (autre)",
+                  "answers": [
+                    "Nous avons vu d’autres châteaux."
+                  ],
+                  "items": [
+                    "fr.word.autre",
+                    "fr.noun.chateau",
+                    "fr.rule.de-before-an-adjective"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap. Where an adjective stands in parentheses, build its superlative with *le plus*, in the right form. One of the adjectives has a superlative of its own, without *plus*. Where a noun stands in parentheses, compare the amounts, and write the noun too. The sign + asks for *plus de*, the sign – for *moins de*, and the sign = for *autant de*. Type what is missing, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Nous visitons les quartiers ___ de la capitale. (ancien)",
+                  "answers": [
+                    "les plus anciens",
+                    "Les plus anciens",
+                    "les quartiers les plus anciens",
+                    "Les quartiers les plus anciens",
+                    "nous visitons les quartiers les plus anciens",
+                    "Nous visitons les quartiers les plus anciens",
+                    "Nous visitons les quartiers les plus anciens de la capitale."
+                  ],
+                  "items": [
+                    "fr.word.ancien",
+                    "fr.chunk.le-plus",
+                    "fr.rule.superlative-of-an-adjective"
+                  ]
+                },
+                {
+                  "prompt": "Voici ___ photos de notre voyage. (bon)",
+                  "answers": [
+                    "les meilleures",
+                    "Les meilleures",
+                    "voici les meilleures",
+                    "Voici les meilleures",
+                    "les meilleures photos",
+                    "Les meilleures photos",
+                    "Voici les meilleures photos de notre voyage."
+                  ],
+                  "items": [
+                    "fr.rule.superlative-best-and-adverbs"
+                  ]
+                },
+                {
+                  "prompt": "La Chine a ___ que le Japon. (+, habitants)",
+                  "answers": [
+                    "plus d’habitants",
+                    "Plus d’habitants",
+                    "a plus d’habitants",
+                    "A plus d’habitants",
+                    "la Chine a plus d’habitants",
+                    "La Chine a plus d’habitants",
+                    "La Chine a plus d’habitants que le Japon."
+                  ],
+                  "items": [
+                    "fr.chunk.plus-de",
+                    "fr.rule.plus-de-with-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "En hiver, nous avons ___ qu’en été. (–, lumière)",
+                  "answers": [
+                    "moins de lumière",
+                    "Moins de lumière",
+                    "nous avons moins de lumière",
+                    "Nous avons moins de lumière",
+                    "en hiver, nous avons moins de lumière",
+                    "En hiver, nous avons moins de lumière",
+                    "moins de lumière qu’en été",
+                    "Moins de lumière qu’en été",
+                    "En hiver, nous avons moins de lumière qu’en été."
+                  ],
+                  "items": [
+                    "fr.chunk.moins-de",
+                    "fr.noun.lumiere",
+                    "fr.rule.plus-de-with-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "Il y a ___ dans ma classe que dans ta classe. (=, garçons)",
+                  "answers": [
+                    "autant de garçons",
+                    "Autant de garçons",
+                    "il y a autant de garçons",
+                    "Il y a autant de garçons",
+                    "Il y a autant de garçons dans ma classe que dans ta classe."
+                  ],
+                  "items": [
+                    "fr.chunk.autant-de",
+                    "fr.rule.plus-de-with-a-noun",
+                    "fr.rule.autant-or-aussi"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap with a form of *lequel* or of *celui*. The parentheses give the English. Use *-ci* for _this_ and _these_, and *-là* for _that_ and _those_. Type the missing word, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Il y a deux bus pour la plage. Vous attendez ___ ? (which one)",
+                  "answers": [
+                    "lequel",
+                    "Lequel",
+                    "vous attendez lequel",
+                    "Vous attendez lequel",
+                    "Vous attendez lequel ?",
+                    "Il y a deux bus pour la plage. Vous attendez lequel ?"
+                  ],
+                  "items": [
+                    "fr.word.lequel",
+                    "fr.rule.lequel"
+                  ]
+                },
+                {
+                  "prompt": "Voici les crêpes. ___ sont pour moi ? (which ones)",
+                  "answers": [
+                    "lesquelles",
+                    "Lesquelles",
+                    "lesquelles sont pour moi",
+                    "Lesquelles sont pour moi",
+                    "Lesquelles sont pour moi ?",
+                    "Voici les crêpes. Lesquelles sont pour moi ?",
+                    "Voici les crêpes. lesquelles sont pour moi ?"
+                  ],
+                  "items": [
+                    "fr.word.lequel",
+                    "fr.rule.lequel"
+                  ]
+                },
+                {
+                  "prompt": "Cette casquette n’est pas à moi. C’est ___ de mon frère. (the one)",
+                  "answers": [
+                    "celle",
+                    "Celle",
+                    "c’est celle",
+                    "C’est celle",
+                    "C’est celle de mon frère.",
+                    "Cette casquette n’est pas à moi. C’est celle de mon frère."
+                  ],
+                  "items": [
+                    "fr.word.celui",
+                    "fr.noun.casquette",
+                    "fr.rule.celui-with-de-or-a-clause"
+                  ]
+                },
+                {
+                  "prompt": "J’aime ces gâteaux, mais je préfère ___ que ma mère prépare. (the ones)",
+                  "answers": [
+                    "ceux",
+                    "Ceux",
+                    "je préfère ceux",
+                    "Je préfère ceux",
+                    "mais je préfère ceux",
+                    "Mais je préfère ceux",
+                    "J’aime ces gâteaux, mais je préfère ceux que ma mère prépare."
+                  ],
+                  "items": [
+                    "fr.word.celui",
+                    "fr.verb.preferer",
+                    "fr.rule.celui-with-de-or-a-clause"
+                  ]
+                },
+                {
+                  "prompt": "Ce couteau est sale. Prends ___. (that one)",
+                  "answers": [
+                    "celui-là",
+                    "Celui-là",
+                    "prends celui-là",
+                    "Prends celui-là",
+                    "Prends celui-là.",
+                    "Ce couteau est sale. Prends celui-là."
+                  ],
+                  "items": [
+                    "fr.word.celui-la",
+                    "fr.rule.celui-ci-celui-la"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap with *à*, *en*, *au*, *aux*, *de*, *d’*, *du*, or *des*. Type the missing word, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Notre professeur est né ___ Portugal.",
+                  "answers": [
+                    "au",
+                    "Au",
+                    "au Portugal",
+                    "Au Portugal",
+                    "né au",
+                    "Né au",
+                    "est né au",
+                    "Est né au",
+                    "Notre professeur est né au Portugal."
+                  ],
+                  "items": [
+                    "fr.noun.portugal",
+                    "fr.rule.country-in-to-from",
+                    "fr.rule.gender-of-countries"
+                  ]
+                },
+                {
+                  "prompt": "Ma cousine a étudié deux ans ___ Chine.",
+                  "answers": [
+                    "en",
+                    "En",
+                    "en Chine",
+                    "En Chine",
+                    "Ma cousine a étudié deux ans en Chine."
+                  ],
+                  "items": [
+                    "fr.noun.chine",
+                    "fr.rule.country-in-to-from",
+                    "fr.rule.gender-of-countries"
+                  ]
+                },
+                {
+                  "prompt": "Ces fleurs viennent ___ Pays-Bas.",
+                  "answers": [
+                    "des",
+                    "Des",
+                    "des Pays-Bas",
+                    "Des Pays-Bas",
+                    "viennent des",
+                    "Viennent des",
+                    "Ces fleurs viennent des Pays-Bas."
+                  ],
+                  "items": [
+                    "fr.noun.pays-bas",
+                    "fr.rule.country-in-to-from",
+                    "fr.rule.verbs-with-a-place"
+                  ]
+                },
+                {
+                  "prompt": "Au Canada, ma tante habite ___ Québec. (the city)",
+                  "answers": [
+                    "à",
+                    "À",
+                    "à Québec",
+                    "À Québec",
+                    "habite à",
+                    "Habite à",
+                    "Au Canada, ma tante habite à Québec."
+                  ],
+                  "items": [
+                    "fr.rule.city-province-state"
+                  ]
+                },
+                {
+                  "prompt": "Le roi a traversé la forêt ___ cheval.",
+                  "answers": [
+                    "à",
+                    "À",
+                    "à cheval",
+                    "À cheval",
+                    "Le roi a traversé la forêt à cheval."
+                  ],
+                  "items": [
+                    "fr.chunk.a-cheval",
+                    "fr.rule.en-or-a-with-transport"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": "Fill in the gap with *tout*, *tous*, *toutes*, *chaque*, *quelques*, or *plusieurs*. Use each one once. Type the missing word, or the whole sentence.",
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Ma tante joue au tennis ___ samedi.",
+                  "answers": [
+                    "chaque",
+                    "Chaque",
+                    "chaque samedi",
+                    "Chaque samedi",
+                    "Ma tante joue au tennis chaque samedi."
+                  ],
+                  "items": [
+                    "fr.word.chaque",
+                    "fr.rule.chaque-and-chacun"
+                  ]
+                },
+                {
+                  "prompt": "J’ai ___ préparé. Il ne manque rien.",
+                  "answers": [
+                    "tout",
+                    "Tout",
+                    "j’ai tout",
+                    "J’ai tout",
+                    "j’ai tout préparé",
+                    "J’ai tout préparé",
+                    "J’ai tout préparé.",
+                    "J’ai tout préparé. Il ne manque rien."
+                  ],
+                  "items": [
+                    "fr.word.tout",
+                    "fr.rule.tout-and-tous-alone"
+                  ]
+                },
+                {
+                  "prompt": "Elle a éteint ___ les lumières de la maison.",
+                  "answers": [
+                    "toutes",
+                    "Toutes",
+                    "toutes les lumières",
+                    "Toutes les lumières",
+                    "Elle a éteint toutes les lumières de la maison."
+                  ],
+                  "items": [
+                    "fr.word.tout",
+                    "fr.verb.eteindre",
+                    "fr.noun.lumiere",
+                    "fr.rule.tout-before-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "Attends ! Il faut seulement ___ minutes.",
+                  "answers": [
+                    "quelques",
+                    "Quelques",
+                    "quelques minutes",
+                    "Quelques minutes",
+                    "il faut seulement quelques",
+                    "Il faut seulement quelques",
+                    "Il faut seulement quelques minutes.",
+                    "Attends ! Il faut seulement quelques minutes."
+                  ],
+                  "items": [
+                    "fr.word.quelques",
+                    "fr.rule.quelques-and-plusieurs"
+                  ]
+                },
+                {
+                  "prompt": "Des écharpes ? Ma tante en a ___.",
+                  "answers": [
+                    "plusieurs",
+                    "Plusieurs",
+                    "en a plusieurs",
+                    "En a plusieurs",
+                    "Ma tante en a plusieurs.",
+                    "Des écharpes ? Ma tante en a plusieurs."
+                  ],
+                  "items": [
+                    "fr.word.plusieurs",
+                    "fr.noun.echarpe",
+                    "fr.rule.quelques-and-plusieurs"
+                  ]
+                },
+                {
+                  "prompt": "Nos voisins sont ___ partis en vacances.",
+                  "answers": [
+                    "tous",
+                    "Tous",
+                    "sont tous",
+                    "Sont tous",
+                    "nos voisins sont tous",
+                    "Nos voisins sont tous",
+                    "Nos voisins sont tous partis en vacances."
+                  ],
+                  "items": [
+                    "fr.word.tout",
+                    "fr.rule.tout-and-tous-alone"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français.",
+                "english": "Translate into French."
+              },
+              "prompts": [
+                {
+                  "prompt": "My former teacher lives in a beautiful apartment building.",
+                  "answers": [
+                    "Mon ancien professeur habite dans un bel immeuble.",
+                    "Mon ancien professeur habite dans un très bel immeuble.",
+                    "Mon ancien professeur habite dans un immeuble magnifique.",
+                    "Mon ancien professeur vit dans un bel immeuble.",
+                    "Mon ancien professeur vit dans un très bel immeuble.",
+                    "Mon ancien professeur vit dans un immeuble magnifique.",
+                    "Mon ancien prof habite dans un bel immeuble.",
+                    "Mon ancien prof habite dans un très bel immeuble.",
+                    "Mon ancien prof habite dans un immeuble magnifique.",
+                    "Mon ancien prof vit dans un bel immeuble.",
+                    "Mon ancien prof vit dans un très bel immeuble.",
+                    "Mon ancien prof vit dans un immeuble magnifique.",
+                    "Mon ancienne professeure habite dans un bel immeuble.",
+                    "Mon ancienne professeure habite dans un très bel immeuble.",
+                    "Mon ancienne professeure habite dans un immeuble magnifique.",
+                    "Mon ancienne professeure vit dans un bel immeuble.",
+                    "Mon ancienne professeure vit dans un très bel immeuble.",
+                    "Mon ancienne professeure vit dans un immeuble magnifique.",
+                    "Mon ancienne prof habite dans un bel immeuble.",
+                    "Mon ancienne prof habite dans un très bel immeuble.",
+                    "Mon ancienne prof habite dans un immeuble magnifique.",
+                    "Mon ancienne prof vit dans un bel immeuble.",
+                    "Mon ancienne prof vit dans un très bel immeuble.",
+                    "Mon ancienne prof vit dans un immeuble magnifique."
+                  ],
+                  "items": [
+                    "fr.word.ancien",
+                    "fr.word.beau",
+                    "fr.noun.immeuble",
+                    "fr.rule.ancien-propre-cher",
+                    "fr.rule.beau-bel-belle"
+                  ]
+                },
+                {
+                  "prompt": "It is the deepest lake in the region, and most of the tourists swim there.",
+                  "answers": [
+                    "C’est le lac le plus profond de la région, et la plupart des touristes y nagent.",
+                    "C’est le lac le plus profond de la région, et la plupart des touristes s’y baignent.",
+                    "C’est le lac le plus profond de la région, et la plupart des touristes nagent là."
+                  ],
+                  "items": [
+                    "fr.word.profond",
+                    "fr.noun.lac",
+                    "fr.chunk.la-plupart",
+                    "fr.rule.superlative-of-an-adjective",
+                    "fr.rule.la-plupart-and-la-moitie"
+                  ]
+                },
+                {
+                  "prompt": "Here are two coats. Which one do you prefer, this one or that one?",
+                  "answers": [
+                    "Voici deux manteaux. Tu préfères lequel, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel est-ce que tu préfères, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel préfères-tu, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel tu préfères, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Vous préférez lequel, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel est-ce que vous préférez, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel préférez-vous, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel vous préférez, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Tu aimes mieux lequel, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel est-ce que tu aimes mieux, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel aimes-tu mieux, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel tu aimes mieux, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Vous aimez mieux lequel, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel est-ce que vous aimez mieux, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel aimez-vous mieux, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Lequel vous aimez mieux, celui-ci ou celui-là ?",
+                    "Voici deux manteaux. Tu préfères lequel, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel est-ce que tu préfères, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel préfères-tu, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel tu préfères, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Vous préférez lequel, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel est-ce que vous préférez, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel préférez-vous, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel vous préférez, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Tu aimes mieux lequel, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel est-ce que tu aimes mieux, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel aimes-tu mieux, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel tu aimes mieux, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Vous aimez mieux lequel, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel est-ce que vous aimez mieux, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel aimez-vous mieux, celui-là ou celui-ci ?",
+                    "Voici deux manteaux. Lequel vous aimez mieux, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Tu préfères lequel, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel est-ce que tu préfères, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel préfères-tu, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel tu préfères, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Vous préférez lequel, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel est-ce que vous préférez, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel préférez-vous, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel vous préférez, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Tu aimes mieux lequel, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel est-ce que tu aimes mieux, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel aimes-tu mieux, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel tu aimes mieux, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Vous aimez mieux lequel, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel est-ce que vous aimez mieux, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel aimez-vous mieux, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Lequel vous aimez mieux, celui-ci ou celui-là ?",
+                    "Voilà deux manteaux. Tu préfères lequel, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel est-ce que tu préfères, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel préfères-tu, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel tu préfères, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Vous préférez lequel, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel est-ce que vous préférez, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel préférez-vous, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel vous préférez, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Tu aimes mieux lequel, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel est-ce que tu aimes mieux, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel aimes-tu mieux, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel tu aimes mieux, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Vous aimez mieux lequel, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel est-ce que vous aimez mieux, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel aimez-vous mieux, celui-là ou celui-ci ?",
+                    "Voilà deux manteaux. Lequel vous aimez mieux, celui-là ou celui-ci ?"
+                  ],
+                  "items": [
+                    "fr.word.lequel",
+                    "fr.word.celui-ci",
+                    "fr.word.celui-la",
+                    "fr.rule.lequel",
+                    "fr.rule.celui-ci-celui-la"
+                  ]
+                },
+                {
+                  "prompt": "Last summer, I went to Germany by train and to Portugal by plane.",
+                  "answers": [
+                    "L’été dernier, je suis allé en Allemagne en train et au Portugal en avion.",
+                    "L’été dernier, je suis allée en Allemagne en train et au Portugal en avion.",
+                    "L’été dernier, je suis allé en train en Allemagne et en avion au Portugal.",
+                    "L’été dernier, je suis allée en train en Allemagne et en avion au Portugal.",
+                    "L’été dernier, je suis allé en Allemagne en train, et au Portugal en avion.",
+                    "L’été dernier, je suis allée en Allemagne en train, et au Portugal en avion.",
+                    "Je suis allé en Allemagne en train et au Portugal en avion l’été dernier.",
+                    "Je suis allée en Allemagne en train et au Portugal en avion l’été dernier.",
+                    "Je suis allé en train en Allemagne et en avion au Portugal l’été dernier.",
+                    "Je suis allée en train en Allemagne et en avion au Portugal l’été dernier.",
+                    "Je suis allé en Allemagne en train, et au Portugal en avion l’été dernier.",
+                    "Je suis allée en Allemagne en train, et au Portugal en avion l’été dernier.",
+                    "L’été passé, je suis allé en Allemagne en train et au Portugal en avion.",
+                    "L’été passé, je suis allée en Allemagne en train et au Portugal en avion."
+                  ],
+                  "items": [
+                    "fr.noun.allemagne",
+                    "fr.noun.portugal",
+                    "fr.chunk.en-avion",
+                    "fr.rule.country-in-to-from",
+                    "fr.rule.en-or-a-with-transport"
+                  ]
+                },
+                {
+                  "prompt": "The whole neighborhood takes part in the party, and each family brings something.",
+                  "answers": [
+                    "Tout le quartier participe à la fête, et chaque famille apporte quelque chose.",
+                    "Tout le quartier prend part à la fête, et chaque famille apporte quelque chose.",
+                    "Le quartier entier participe à la fête, et chaque famille apporte quelque chose.",
+                    "Le quartier entier prend part à la fête, et chaque famille apporte quelque chose."
+                  ],
+                  "items": [
+                    "fr.word.tout",
+                    "fr.verb.participer",
+                    "fr.word.chaque",
+                    "fr.chunk.quelque-chose",
+                    "fr.rule.tout-before-a-noun"
+                  ]
+                },
+                {
+                  "prompt": "Someone turned off all the lights, and I don’t see anything.",
+                  "answers": [
+                    "Quelqu’un a éteint toutes les lumières, et je ne vois rien.",
+                    "Quelqu’un a éteint toutes les lumières, et moi, je ne vois rien.",
+                    "Quelqu’un a éteint toutes les lumières, et je ne vois plus rien.",
+                    "Quelqu’un a éteint toutes les lumières, et je ne vois rien du tout."
+                  ],
+                  "items": [
+                    "fr.word.quelquun",
+                    "fr.verb.eteindre",
+                    "fr.noun.lumiere",
+                    "fr.rule.tout-before-a-noun",
+                    "fr.rule.quelquun-and-quelque-chose"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Notre nouvel appartement est au deuxième étage d’un vieil immeuble.",
+                  "target": true,
+                  "answers": [
+                    "Our new apartment is on the third floor of an old apartment building.",
+                    "Our new apartment is on the third floor of an old building.",
+                    "Our new apartment is on the second floor of an old apartment building.",
+                    "Our new apartment is on the second floor of an old building.",
+                    "Our new apartment is on the 3rd floor of an old apartment building.",
+                    "Our new apartment is on the 3rd floor of an old building.",
+                    "Our new apartment is on the 2nd floor of an old apartment building.",
+                    "Our new apartment is on the 2nd floor of an old building."
+                  ],
+                  "items": [
+                    "fr.word.nouveau",
+                    "fr.noun.etage",
+                    "fr.word.vieux",
+                    "fr.noun.immeuble"
+                  ]
+                },
+                {
+                  "prompt": "C’est Hugo qui court le plus vite, mais c’est Camille qui nage le mieux.",
+                  "target": true,
+                  "answers": [
+                    "Hugo runs the fastest, but Camille swims the best.",
+                    "Hugo runs the fastest, but Camille swims best.",
+                    "Hugo runs fastest, but Camille swims the best.",
+                    "Hugo runs fastest, but Camille swims best.",
+                    "It is Hugo who runs the fastest, but it is Camille who swims the best.",
+                    "It is Hugo who runs the fastest, but it is Camille who swims best.",
+                    "It is Hugo who runs fastest, but it is Camille who swims the best.",
+                    "It is Hugo who runs fastest, but it is Camille who swims best.",
+                    "It’s Hugo who runs the fastest, but it’s Camille who swims the best.",
+                    "It’s Hugo who runs the fastest, but it’s Camille who swims best.",
+                    "It’s Hugo who runs fastest, but it’s Camille who swims the best.",
+                    "It’s Hugo who runs fastest, but it’s Camille who swims best.",
+                    "Hugo is the one who runs the fastest, but Camille is the one who swims the best.",
+                    "Hugo is the one who runs the fastest, but Camille is the one who swims best.",
+                    "Hugo is the one who runs fastest, but Camille is the one who swims the best.",
+                    "Hugo is the one who runs fastest, but Camille is the one who swims best."
+                  ],
+                  "items": [
+                    "fr.chunk.le-plus",
+                    "fr.rule.superlative-best-and-adverbs"
+                  ]
+                },
+                {
+                  "prompt": "Les bottes de la vitrine sont en cuir, mais celles que tu portes sont plus belles.",
+                  "target": true,
+                  "answers": [
+                    "The boots in the store window are leather, but the ones you are wearing are more beautiful.",
+                    "The boots in the store window are leather, but the ones you are wearing are prettier.",
+                    "The boots in the store window are leather, but the ones you are wearing are nicer.",
+                    "The boots in the store window are leather, but the ones you’re wearing are more beautiful.",
+                    "The boots in the store window are leather, but the ones you’re wearing are prettier.",
+                    "The boots in the store window are leather, but the ones you’re wearing are nicer.",
+                    "The boots in the store window are leather, but the ones that you are wearing are more beautiful.",
+                    "The boots in the store window are leather, but the ones that you are wearing are prettier.",
+                    "The boots in the store window are leather, but the ones that you are wearing are nicer.",
+                    "The boots in the store window are leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots in the store window are leather, but the ones that you’re wearing are prettier.",
+                    "The boots in the store window are leather, but the ones that you’re wearing are nicer.",
+                    "The boots in the store window are made of leather, but the ones you are wearing are more beautiful.",
+                    "The boots in the store window are made of leather, but the ones you are wearing are prettier.",
+                    "The boots in the store window are made of leather, but the ones you are wearing are nicer.",
+                    "The boots in the store window are made of leather, but the ones you’re wearing are more beautiful.",
+                    "The boots in the store window are made of leather, but the ones you’re wearing are prettier.",
+                    "The boots in the store window are made of leather, but the ones you’re wearing are nicer.",
+                    "The boots in the store window are made of leather, but the ones that you are wearing are more beautiful.",
+                    "The boots in the store window are made of leather, but the ones that you are wearing are prettier.",
+                    "The boots in the store window are made of leather, but the ones that you are wearing are nicer.",
+                    "The boots in the store window are made of leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots in the store window are made of leather, but the ones that you’re wearing are prettier.",
+                    "The boots in the store window are made of leather, but the ones that you’re wearing are nicer.",
+                    "The boots in the shop window are leather, but the ones you are wearing are more beautiful.",
+                    "The boots in the shop window are leather, but the ones you are wearing are prettier.",
+                    "The boots in the shop window are leather, but the ones you are wearing are nicer.",
+                    "The boots in the shop window are leather, but the ones you’re wearing are more beautiful.",
+                    "The boots in the shop window are leather, but the ones you’re wearing are prettier.",
+                    "The boots in the shop window are leather, but the ones you’re wearing are nicer.",
+                    "The boots in the shop window are leather, but the ones that you are wearing are more beautiful.",
+                    "The boots in the shop window are leather, but the ones that you are wearing are prettier.",
+                    "The boots in the shop window are leather, but the ones that you are wearing are nicer.",
+                    "The boots in the shop window are leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots in the shop window are leather, but the ones that you’re wearing are prettier.",
+                    "The boots in the shop window are leather, but the ones that you’re wearing are nicer.",
+                    "The boots in the shop window are made of leather, but the ones you are wearing are more beautiful.",
+                    "The boots in the shop window are made of leather, but the ones you are wearing are prettier.",
+                    "The boots in the shop window are made of leather, but the ones you are wearing are nicer.",
+                    "The boots in the shop window are made of leather, but the ones you’re wearing are more beautiful.",
+                    "The boots in the shop window are made of leather, but the ones you’re wearing are prettier.",
+                    "The boots in the shop window are made of leather, but the ones you’re wearing are nicer.",
+                    "The boots in the shop window are made of leather, but the ones that you are wearing are more beautiful.",
+                    "The boots in the shop window are made of leather, but the ones that you are wearing are prettier.",
+                    "The boots in the shop window are made of leather, but the ones that you are wearing are nicer.",
+                    "The boots in the shop window are made of leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots in the shop window are made of leather, but the ones that you’re wearing are prettier.",
+                    "The boots in the shop window are made of leather, but the ones that you’re wearing are nicer.",
+                    "The boots in the window are leather, but the ones you are wearing are more beautiful.",
+                    "The boots in the window are leather, but the ones you are wearing are prettier.",
+                    "The boots in the window are leather, but the ones you are wearing are nicer.",
+                    "The boots in the window are leather, but the ones you’re wearing are more beautiful.",
+                    "The boots in the window are leather, but the ones you’re wearing are prettier.",
+                    "The boots in the window are leather, but the ones you’re wearing are nicer.",
+                    "The boots in the window are leather, but the ones that you are wearing are more beautiful.",
+                    "The boots in the window are leather, but the ones that you are wearing are prettier.",
+                    "The boots in the window are leather, but the ones that you are wearing are nicer.",
+                    "The boots in the window are leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots in the window are leather, but the ones that you’re wearing are prettier.",
+                    "The boots in the window are leather, but the ones that you’re wearing are nicer.",
+                    "The boots in the window are made of leather, but the ones you are wearing are more beautiful.",
+                    "The boots in the window are made of leather, but the ones you are wearing are prettier.",
+                    "The boots in the window are made of leather, but the ones you are wearing are nicer.",
+                    "The boots in the window are made of leather, but the ones you’re wearing are more beautiful.",
+                    "The boots in the window are made of leather, but the ones you’re wearing are prettier.",
+                    "The boots in the window are made of leather, but the ones you’re wearing are nicer.",
+                    "The boots in the window are made of leather, but the ones that you are wearing are more beautiful.",
+                    "The boots in the window are made of leather, but the ones that you are wearing are prettier.",
+                    "The boots in the window are made of leather, but the ones that you are wearing are nicer.",
+                    "The boots in the window are made of leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots in the window are made of leather, but the ones that you’re wearing are prettier.",
+                    "The boots in the window are made of leather, but the ones that you’re wearing are nicer.",
+                    "The boots from the store window are leather, but the ones you are wearing are more beautiful.",
+                    "The boots from the store window are leather, but the ones you are wearing are prettier.",
+                    "The boots from the store window are leather, but the ones you are wearing are nicer.",
+                    "The boots from the store window are leather, but the ones you’re wearing are more beautiful.",
+                    "The boots from the store window are leather, but the ones you’re wearing are prettier.",
+                    "The boots from the store window are leather, but the ones you’re wearing are nicer.",
+                    "The boots from the store window are leather, but the ones that you are wearing are more beautiful.",
+                    "The boots from the store window are leather, but the ones that you are wearing are prettier.",
+                    "The boots from the store window are leather, but the ones that you are wearing are nicer.",
+                    "The boots from the store window are leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots from the store window are leather, but the ones that you’re wearing are prettier.",
+                    "The boots from the store window are leather, but the ones that you’re wearing are nicer.",
+                    "The boots from the store window are made of leather, but the ones you are wearing are more beautiful.",
+                    "The boots from the store window are made of leather, but the ones you are wearing are prettier.",
+                    "The boots from the store window are made of leather, but the ones you are wearing are nicer.",
+                    "The boots from the store window are made of leather, but the ones you’re wearing are more beautiful.",
+                    "The boots from the store window are made of leather, but the ones you’re wearing are prettier.",
+                    "The boots from the store window are made of leather, but the ones you’re wearing are nicer.",
+                    "The boots from the store window are made of leather, but the ones that you are wearing are more beautiful.",
+                    "The boots from the store window are made of leather, but the ones that you are wearing are prettier.",
+                    "The boots from the store window are made of leather, but the ones that you are wearing are nicer.",
+                    "The boots from the store window are made of leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots from the store window are made of leather, but the ones that you’re wearing are prettier.",
+                    "The boots from the store window are made of leather, but the ones that you’re wearing are nicer.",
+                    "The boots from the shop window are leather, but the ones you are wearing are more beautiful.",
+                    "The boots from the shop window are leather, but the ones you are wearing are prettier.",
+                    "The boots from the shop window are leather, but the ones you are wearing are nicer.",
+                    "The boots from the shop window are leather, but the ones you’re wearing are more beautiful.",
+                    "The boots from the shop window are leather, but the ones you’re wearing are prettier.",
+                    "The boots from the shop window are leather, but the ones you’re wearing are nicer.",
+                    "The boots from the shop window are leather, but the ones that you are wearing are more beautiful.",
+                    "The boots from the shop window are leather, but the ones that you are wearing are prettier.",
+                    "The boots from the shop window are leather, but the ones that you are wearing are nicer.",
+                    "The boots from the shop window are leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots from the shop window are leather, but the ones that you’re wearing are prettier.",
+                    "The boots from the shop window are leather, but the ones that you’re wearing are nicer.",
+                    "The boots from the shop window are made of leather, but the ones you are wearing are more beautiful.",
+                    "The boots from the shop window are made of leather, but the ones you are wearing are prettier.",
+                    "The boots from the shop window are made of leather, but the ones you are wearing are nicer.",
+                    "The boots from the shop window are made of leather, but the ones you’re wearing are more beautiful.",
+                    "The boots from the shop window are made of leather, but the ones you’re wearing are prettier.",
+                    "The boots from the shop window are made of leather, but the ones you’re wearing are nicer.",
+                    "The boots from the shop window are made of leather, but the ones that you are wearing are more beautiful.",
+                    "The boots from the shop window are made of leather, but the ones that you are wearing are prettier.",
+                    "The boots from the shop window are made of leather, but the ones that you are wearing are nicer.",
+                    "The boots from the shop window are made of leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots from the shop window are made of leather, but the ones that you’re wearing are prettier.",
+                    "The boots from the shop window are made of leather, but the ones that you’re wearing are nicer.",
+                    "The boots from the window are leather, but the ones you are wearing are more beautiful.",
+                    "The boots from the window are leather, but the ones you are wearing are prettier.",
+                    "The boots from the window are leather, but the ones you are wearing are nicer.",
+                    "The boots from the window are leather, but the ones you’re wearing are more beautiful.",
+                    "The boots from the window are leather, but the ones you’re wearing are prettier.",
+                    "The boots from the window are leather, but the ones you’re wearing are nicer.",
+                    "The boots from the window are leather, but the ones that you are wearing are more beautiful.",
+                    "The boots from the window are leather, but the ones that you are wearing are prettier.",
+                    "The boots from the window are leather, but the ones that you are wearing are nicer.",
+                    "The boots from the window are leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots from the window are leather, but the ones that you’re wearing are prettier.",
+                    "The boots from the window are leather, but the ones that you’re wearing are nicer.",
+                    "The boots from the window are made of leather, but the ones you are wearing are more beautiful.",
+                    "The boots from the window are made of leather, but the ones you are wearing are prettier.",
+                    "The boots from the window are made of leather, but the ones you are wearing are nicer.",
+                    "The boots from the window are made of leather, but the ones you’re wearing are more beautiful.",
+                    "The boots from the window are made of leather, but the ones you’re wearing are prettier.",
+                    "The boots from the window are made of leather, but the ones you’re wearing are nicer.",
+                    "The boots from the window are made of leather, but the ones that you are wearing are more beautiful.",
+                    "The boots from the window are made of leather, but the ones that you are wearing are prettier.",
+                    "The boots from the window are made of leather, but the ones that you are wearing are nicer.",
+                    "The boots from the window are made of leather, but the ones that you’re wearing are more beautiful.",
+                    "The boots from the window are made of leather, but the ones that you’re wearing are prettier.",
+                    "The boots from the window are made of leather, but the ones that you’re wearing are nicer."
+                  ],
+                  "items": [
+                    "fr.noun.botte",
+                    "fr.noun.vitrine",
+                    "fr.noun.cuir",
+                    "fr.word.celui",
+                    "fr.rule.celui-with-de-or-a-clause",
+                    "fr.rule.cloth-and-color"
+                  ]
+                },
+                {
+                  "prompt": "Environ cinq cents personnes ont participé au carnaval, et chacune portait un masque.",
+                  "target": true,
+                  "answers": [
+                    "About five hundred people took part in the carnival, and each one was wearing a mask.",
+                    "About five hundred people took part in the carnival, and each one wore a mask.",
+                    "About five hundred people took part in the carnival, and each was wearing a mask.",
+                    "About five hundred people took part in the carnival, and each wore a mask.",
+                    "About five hundred people took part in the carnival, and each of them was wearing a mask.",
+                    "About five hundred people took part in the carnival, and each of them wore a mask.",
+                    "About five hundred people took part in the carnival, and each person was wearing a mask.",
+                    "About five hundred people took part in the carnival, and each person wore a mask.",
+                    "About five hundred people took part in the carnival, and everyone was wearing a mask.",
+                    "About five hundred people took part in the carnival, and everyone wore a mask.",
+                    "About five hundred people took part in the carnival, and every one was wearing a mask.",
+                    "About five hundred people took part in the carnival, and every one wore a mask.",
+                    "About five hundred people participated in the carnival, and each one was wearing a mask.",
+                    "About five hundred people participated in the carnival, and each one wore a mask.",
+                    "About five hundred people participated in the carnival, and each was wearing a mask.",
+                    "About five hundred people participated in the carnival, and each wore a mask.",
+                    "About five hundred people participated in the carnival, and each of them was wearing a mask.",
+                    "About five hundred people participated in the carnival, and each of them wore a mask.",
+                    "About five hundred people participated in the carnival, and each person was wearing a mask.",
+                    "About five hundred people participated in the carnival, and each person wore a mask.",
+                    "About five hundred people participated in the carnival, and everyone was wearing a mask.",
+                    "About five hundred people participated in the carnival, and everyone wore a mask.",
+                    "About five hundred people participated in the carnival, and every one was wearing a mask.",
+                    "About five hundred people participated in the carnival, and every one wore a mask.",
+                    "About 500 people took part in the carnival, and each one was wearing a mask.",
+                    "About 500 people took part in the carnival, and each one wore a mask.",
+                    "About 500 people took part in the carnival, and each was wearing a mask.",
+                    "About 500 people took part in the carnival, and each wore a mask.",
+                    "About 500 people took part in the carnival, and each of them was wearing a mask.",
+                    "About 500 people took part in the carnival, and each of them wore a mask.",
+                    "About 500 people took part in the carnival, and each person was wearing a mask.",
+                    "About 500 people took part in the carnival, and each person wore a mask.",
+                    "About 500 people took part in the carnival, and everyone was wearing a mask.",
+                    "About 500 people took part in the carnival, and everyone wore a mask.",
+                    "About 500 people took part in the carnival, and every one was wearing a mask.",
+                    "About 500 people took part in the carnival, and every one wore a mask.",
+                    "About 500 people participated in the carnival, and each one was wearing a mask.",
+                    "About 500 people participated in the carnival, and each one wore a mask.",
+                    "About 500 people participated in the carnival, and each was wearing a mask.",
+                    "About 500 people participated in the carnival, and each wore a mask.",
+                    "About 500 people participated in the carnival, and each of them was wearing a mask.",
+                    "About 500 people participated in the carnival, and each of them wore a mask.",
+                    "About 500 people participated in the carnival, and each person was wearing a mask.",
+                    "About 500 people participated in the carnival, and each person wore a mask.",
+                    "About 500 people participated in the carnival, and everyone was wearing a mask.",
+                    "About 500 people participated in the carnival, and everyone wore a mask.",
+                    "About 500 people participated in the carnival, and every one was wearing a mask.",
+                    "About 500 people participated in the carnival, and every one wore a mask.",
+                    "Around five hundred people took part in the carnival, and each one was wearing a mask.",
+                    "Around five hundred people took part in the carnival, and each one wore a mask.",
+                    "Around five hundred people took part in the carnival, and each was wearing a mask.",
+                    "Around five hundred people took part in the carnival, and each wore a mask.",
+                    "Around five hundred people took part in the carnival, and each of them was wearing a mask.",
+                    "Around five hundred people took part in the carnival, and each of them wore a mask.",
+                    "Around five hundred people took part in the carnival, and each person was wearing a mask.",
+                    "Around five hundred people took part in the carnival, and each person wore a mask.",
+                    "Around five hundred people took part in the carnival, and everyone was wearing a mask.",
+                    "Around five hundred people took part in the carnival, and everyone wore a mask.",
+                    "Around five hundred people took part in the carnival, and every one was wearing a mask.",
+                    "Around five hundred people took part in the carnival, and every one wore a mask.",
+                    "Around five hundred people participated in the carnival, and each one was wearing a mask.",
+                    "Around five hundred people participated in the carnival, and each one wore a mask.",
+                    "Around five hundred people participated in the carnival, and each was wearing a mask.",
+                    "Around five hundred people participated in the carnival, and each wore a mask.",
+                    "Around five hundred people participated in the carnival, and each of them was wearing a mask.",
+                    "Around five hundred people participated in the carnival, and each of them wore a mask.",
+                    "Around five hundred people participated in the carnival, and each person was wearing a mask.",
+                    "Around five hundred people participated in the carnival, and each person wore a mask.",
+                    "Around five hundred people participated in the carnival, and everyone was wearing a mask.",
+                    "Around five hundred people participated in the carnival, and everyone wore a mask.",
+                    "Around five hundred people participated in the carnival, and every one was wearing a mask.",
+                    "Around five hundred people participated in the carnival, and every one wore a mask.",
+                    "Around 500 people took part in the carnival, and each one was wearing a mask.",
+                    "Around 500 people took part in the carnival, and each one wore a mask.",
+                    "Around 500 people took part in the carnival, and each was wearing a mask.",
+                    "Around 500 people took part in the carnival, and each wore a mask.",
+                    "Around 500 people took part in the carnival, and each of them was wearing a mask.",
+                    "Around 500 people took part in the carnival, and each of them wore a mask.",
+                    "Around 500 people took part in the carnival, and each person was wearing a mask.",
+                    "Around 500 people took part in the carnival, and each person wore a mask.",
+                    "Around 500 people took part in the carnival, and everyone was wearing a mask.",
+                    "Around 500 people took part in the carnival, and everyone wore a mask.",
+                    "Around 500 people took part in the carnival, and every one was wearing a mask.",
+                    "Around 500 people took part in the carnival, and every one wore a mask.",
+                    "Around 500 people participated in the carnival, and each one was wearing a mask.",
+                    "Around 500 people participated in the carnival, and each one wore a mask.",
+                    "Around 500 people participated in the carnival, and each was wearing a mask.",
+                    "Around 500 people participated in the carnival, and each wore a mask.",
+                    "Around 500 people participated in the carnival, and each of them was wearing a mask.",
+                    "Around 500 people participated in the carnival, and each of them wore a mask.",
+                    "Around 500 people participated in the carnival, and each person was wearing a mask.",
+                    "Around 500 people participated in the carnival, and each person wore a mask.",
+                    "Around 500 people participated in the carnival, and everyone was wearing a mask.",
+                    "Around 500 people participated in the carnival, and everyone wore a mask.",
+                    "Around 500 people participated in the carnival, and every one was wearing a mask.",
+                    "Around 500 people participated in the carnival, and every one wore a mask.",
+                    "Roughly five hundred people took part in the carnival, and each one was wearing a mask.",
+                    "Roughly five hundred people took part in the carnival, and each one wore a mask.",
+                    "Roughly five hundred people took part in the carnival, and each was wearing a mask.",
+                    "Roughly five hundred people took part in the carnival, and each wore a mask.",
+                    "Roughly five hundred people took part in the carnival, and each of them was wearing a mask.",
+                    "Roughly five hundred people took part in the carnival, and each of them wore a mask.",
+                    "Roughly five hundred people took part in the carnival, and each person was wearing a mask.",
+                    "Roughly five hundred people took part in the carnival, and each person wore a mask.",
+                    "Roughly five hundred people took part in the carnival, and everyone was wearing a mask.",
+                    "Roughly five hundred people took part in the carnival, and everyone wore a mask.",
+                    "Roughly five hundred people took part in the carnival, and every one was wearing a mask.",
+                    "Roughly five hundred people took part in the carnival, and every one wore a mask.",
+                    "Roughly five hundred people participated in the carnival, and each one was wearing a mask.",
+                    "Roughly five hundred people participated in the carnival, and each one wore a mask.",
+                    "Roughly five hundred people participated in the carnival, and each was wearing a mask.",
+                    "Roughly five hundred people participated in the carnival, and each wore a mask.",
+                    "Roughly five hundred people participated in the carnival, and each of them was wearing a mask.",
+                    "Roughly five hundred people participated in the carnival, and each of them wore a mask.",
+                    "Roughly five hundred people participated in the carnival, and each person was wearing a mask.",
+                    "Roughly five hundred people participated in the carnival, and each person wore a mask.",
+                    "Roughly five hundred people participated in the carnival, and everyone was wearing a mask.",
+                    "Roughly five hundred people participated in the carnival, and everyone wore a mask.",
+                    "Roughly five hundred people participated in the carnival, and every one was wearing a mask.",
+                    "Roughly five hundred people participated in the carnival, and every one wore a mask.",
+                    "Roughly 500 people took part in the carnival, and each one was wearing a mask.",
+                    "Roughly 500 people took part in the carnival, and each one wore a mask.",
+                    "Roughly 500 people took part in the carnival, and each was wearing a mask.",
+                    "Roughly 500 people took part in the carnival, and each wore a mask.",
+                    "Roughly 500 people took part in the carnival, and each of them was wearing a mask.",
+                    "Roughly 500 people took part in the carnival, and each of them wore a mask.",
+                    "Roughly 500 people took part in the carnival, and each person was wearing a mask.",
+                    "Roughly 500 people took part in the carnival, and each person wore a mask.",
+                    "Roughly 500 people took part in the carnival, and everyone was wearing a mask.",
+                    "Roughly 500 people took part in the carnival, and everyone wore a mask.",
+                    "Roughly 500 people took part in the carnival, and every one was wearing a mask.",
+                    "Roughly 500 people took part in the carnival, and every one wore a mask.",
+                    "Roughly 500 people participated in the carnival, and each one was wearing a mask.",
+                    "Roughly 500 people participated in the carnival, and each one wore a mask.",
+                    "Roughly 500 people participated in the carnival, and each was wearing a mask.",
+                    "Roughly 500 people participated in the carnival, and each wore a mask.",
+                    "Roughly 500 people participated in the carnival, and each of them was wearing a mask.",
+                    "Roughly 500 people participated in the carnival, and each of them wore a mask.",
+                    "Roughly 500 people participated in the carnival, and each person was wearing a mask.",
+                    "Roughly 500 people participated in the carnival, and each person wore a mask.",
+                    "Roughly 500 people participated in the carnival, and everyone was wearing a mask.",
+                    "Roughly 500 people participated in the carnival, and everyone wore a mask.",
+                    "Roughly 500 people participated in the carnival, and every one was wearing a mask.",
+                    "Roughly 500 people participated in the carnival, and every one wore a mask.",
+                    "Approximately five hundred people took part in the carnival, and each one was wearing a mask.",
+                    "Approximately five hundred people took part in the carnival, and each one wore a mask.",
+                    "Approximately five hundred people took part in the carnival, and each was wearing a mask.",
+                    "Approximately five hundred people took part in the carnival, and each wore a mask.",
+                    "Approximately five hundred people took part in the carnival, and each of them was wearing a mask.",
+                    "Approximately five hundred people took part in the carnival, and each of them wore a mask.",
+                    "Approximately five hundred people took part in the carnival, and each person was wearing a mask.",
+                    "Approximately five hundred people took part in the carnival, and each person wore a mask.",
+                    "Approximately five hundred people took part in the carnival, and everyone was wearing a mask.",
+                    "Approximately five hundred people took part in the carnival, and everyone wore a mask.",
+                    "Approximately five hundred people took part in the carnival, and every one was wearing a mask.",
+                    "Approximately five hundred people took part in the carnival, and every one wore a mask.",
+                    "Approximately five hundred people participated in the carnival, and each one was wearing a mask.",
+                    "Approximately five hundred people participated in the carnival, and each one wore a mask.",
+                    "Approximately five hundred people participated in the carnival, and each was wearing a mask.",
+                    "Approximately five hundred people participated in the carnival, and each wore a mask.",
+                    "Approximately five hundred people participated in the carnival, and each of them was wearing a mask.",
+                    "Approximately five hundred people participated in the carnival, and each of them wore a mask.",
+                    "Approximately five hundred people participated in the carnival, and each person was wearing a mask.",
+                    "Approximately five hundred people participated in the carnival, and each person wore a mask.",
+                    "Approximately five hundred people participated in the carnival, and everyone was wearing a mask.",
+                    "Approximately five hundred people participated in the carnival, and everyone wore a mask.",
+                    "Approximately five hundred people participated in the carnival, and every one was wearing a mask.",
+                    "Approximately five hundred people participated in the carnival, and every one wore a mask.",
+                    "Approximately 500 people took part in the carnival, and each one was wearing a mask.",
+                    "Approximately 500 people took part in the carnival, and each one wore a mask.",
+                    "Approximately 500 people took part in the carnival, and each was wearing a mask.",
+                    "Approximately 500 people took part in the carnival, and each wore a mask.",
+                    "Approximately 500 people took part in the carnival, and each of them was wearing a mask.",
+                    "Approximately 500 people took part in the carnival, and each of them wore a mask.",
+                    "Approximately 500 people took part in the carnival, and each person was wearing a mask.",
+                    "Approximately 500 people took part in the carnival, and each person wore a mask.",
+                    "Approximately 500 people took part in the carnival, and everyone was wearing a mask.",
+                    "Approximately 500 people took part in the carnival, and everyone wore a mask.",
+                    "Approximately 500 people took part in the carnival, and every one was wearing a mask.",
+                    "Approximately 500 people took part in the carnival, and every one wore a mask.",
+                    "Approximately 500 people participated in the carnival, and each one was wearing a mask.",
+                    "Approximately 500 people participated in the carnival, and each one wore a mask.",
+                    "Approximately 500 people participated in the carnival, and each was wearing a mask.",
+                    "Approximately 500 people participated in the carnival, and each wore a mask.",
+                    "Approximately 500 people participated in the carnival, and each of them was wearing a mask.",
+                    "Approximately 500 people participated in the carnival, and each of them wore a mask.",
+                    "Approximately 500 people participated in the carnival, and each person was wearing a mask.",
+                    "Approximately 500 people participated in the carnival, and each person wore a mask.",
+                    "Approximately 500 people participated in the carnival, and everyone was wearing a mask.",
+                    "Approximately 500 people participated in the carnival, and everyone wore a mask.",
+                    "Approximately 500 people participated in the carnival, and every one was wearing a mask.",
+                    "Approximately 500 people participated in the carnival, and every one wore a mask."
+                  ],
+                  "items": [
+                    "fr.word.environ",
+                    "fr.verb.participer",
+                    "fr.noun.carnaval",
+                    "fr.word.chacun",
+                    "fr.noun.masque"
+                  ]
+                },
+                {
+                  "prompt": "À la douane, quelqu’un a ouvert toutes nos valises, sauf celle de maman.",
+                  "target": true,
+                  "answers": [
+                    "At customs, someone opened all our suitcases, except Mom’s.",
+                    "At customs, someone opened all our suitcases, except Mom’s suitcase.",
+                    "At customs, someone opened all our suitcases, except Mom’s bag.",
+                    "At customs, someone opened all our suitcases, except my mom’s.",
+                    "At customs, someone opened all our suitcases, except Mother’s.",
+                    "At customs, someone opened all our suitcases, except my mother’s.",
+                    "At customs, someone opened all our suitcases, except for Mom’s.",
+                    "At customs, someone opened all our suitcases, except for Mom’s suitcase.",
+                    "At customs, someone opened all our suitcases, except for Mom’s bag.",
+                    "At customs, someone opened all our suitcases, except for my mom’s.",
+                    "At customs, someone opened all our suitcases, except for Mother’s.",
+                    "At customs, someone opened all our suitcases, except for my mother’s.",
+                    "At customs, someone opened all our bags, except Mom’s.",
+                    "At customs, someone opened all our bags, except Mom’s suitcase.",
+                    "At customs, someone opened all our bags, except Mom’s bag.",
+                    "At customs, someone opened all our bags, except my mom’s.",
+                    "At customs, someone opened all our bags, except Mother’s.",
+                    "At customs, someone opened all our bags, except my mother’s.",
+                    "At customs, someone opened all our bags, except for Mom’s.",
+                    "At customs, someone opened all our bags, except for Mom’s suitcase.",
+                    "At customs, someone opened all our bags, except for Mom’s bag.",
+                    "At customs, someone opened all our bags, except for my mom’s.",
+                    "At customs, someone opened all our bags, except for Mother’s.",
+                    "At customs, someone opened all our bags, except for my mother’s.",
+                    "At customs, someone opened all of our suitcases, except Mom’s.",
+                    "At customs, someone opened all of our suitcases, except Mom’s suitcase.",
+                    "At customs, someone opened all of our suitcases, except Mom’s bag.",
+                    "At customs, someone opened all of our suitcases, except my mom’s.",
+                    "At customs, someone opened all of our suitcases, except Mother’s.",
+                    "At customs, someone opened all of our suitcases, except my mother’s.",
+                    "At customs, someone opened all of our suitcases, except for Mom’s.",
+                    "At customs, someone opened all of our suitcases, except for Mom’s suitcase.",
+                    "At customs, someone opened all of our suitcases, except for Mom’s bag.",
+                    "At customs, someone opened all of our suitcases, except for my mom’s.",
+                    "At customs, someone opened all of our suitcases, except for Mother’s.",
+                    "At customs, someone opened all of our suitcases, except for my mother’s.",
+                    "At customs, someone opened all of our bags, except Mom’s.",
+                    "At customs, someone opened all of our bags, except Mom’s suitcase.",
+                    "At customs, someone opened all of our bags, except Mom’s bag.",
+                    "At customs, someone opened all of our bags, except my mom’s.",
+                    "At customs, someone opened all of our bags, except Mother’s.",
+                    "At customs, someone opened all of our bags, except my mother’s.",
+                    "At customs, someone opened all of our bags, except for Mom’s.",
+                    "At customs, someone opened all of our bags, except for Mom’s suitcase.",
+                    "At customs, someone opened all of our bags, except for Mom’s bag.",
+                    "At customs, someone opened all of our bags, except for my mom’s.",
+                    "At customs, someone opened all of our bags, except for Mother’s.",
+                    "At customs, someone opened all of our bags, except for my mother’s.",
+                    "At customs, somebody opened all our suitcases, except Mom’s.",
+                    "At customs, somebody opened all our suitcases, except Mom’s suitcase.",
+                    "At customs, somebody opened all our suitcases, except Mom’s bag.",
+                    "At customs, somebody opened all our suitcases, except my mom’s.",
+                    "At customs, somebody opened all our suitcases, except Mother’s.",
+                    "At customs, somebody opened all our suitcases, except my mother’s.",
+                    "At customs, somebody opened all our suitcases, except for Mom’s.",
+                    "At customs, somebody opened all our suitcases, except for Mom’s suitcase.",
+                    "At customs, somebody opened all our suitcases, except for Mom’s bag.",
+                    "At customs, somebody opened all our suitcases, except for my mom’s.",
+                    "At customs, somebody opened all our suitcases, except for Mother’s.",
+                    "At customs, somebody opened all our suitcases, except for my mother’s.",
+                    "At customs, somebody opened all our bags, except Mom’s.",
+                    "At customs, somebody opened all our bags, except Mom’s suitcase.",
+                    "At customs, somebody opened all our bags, except Mom’s bag.",
+                    "At customs, somebody opened all our bags, except my mom’s.",
+                    "At customs, somebody opened all our bags, except Mother’s.",
+                    "At customs, somebody opened all our bags, except my mother’s.",
+                    "At customs, somebody opened all our bags, except for Mom’s.",
+                    "At customs, somebody opened all our bags, except for Mom’s suitcase.",
+                    "At customs, somebody opened all our bags, except for Mom’s bag.",
+                    "At customs, somebody opened all our bags, except for my mom’s.",
+                    "At customs, somebody opened all our bags, except for Mother’s.",
+                    "At customs, somebody opened all our bags, except for my mother’s.",
+                    "At customs, somebody opened all of our suitcases, except Mom’s.",
+                    "At customs, somebody opened all of our suitcases, except Mom’s suitcase.",
+                    "At customs, somebody opened all of our suitcases, except Mom’s bag.",
+                    "At customs, somebody opened all of our suitcases, except my mom’s.",
+                    "At customs, somebody opened all of our suitcases, except Mother’s.",
+                    "At customs, somebody opened all of our suitcases, except my mother’s.",
+                    "At customs, somebody opened all of our suitcases, except for Mom’s.",
+                    "At customs, somebody opened all of our suitcases, except for Mom’s suitcase.",
+                    "At customs, somebody opened all of our suitcases, except for Mom’s bag.",
+                    "At customs, somebody opened all of our suitcases, except for my mom’s.",
+                    "At customs, somebody opened all of our suitcases, except for Mother’s.",
+                    "At customs, somebody opened all of our suitcases, except for my mother’s.",
+                    "At customs, somebody opened all of our bags, except Mom’s.",
+                    "At customs, somebody opened all of our bags, except Mom’s suitcase.",
+                    "At customs, somebody opened all of our bags, except Mom’s bag.",
+                    "At customs, somebody opened all of our bags, except my mom’s.",
+                    "At customs, somebody opened all of our bags, except Mother’s.",
+                    "At customs, somebody opened all of our bags, except my mother’s.",
+                    "At customs, somebody opened all of our bags, except for Mom’s.",
+                    "At customs, somebody opened all of our bags, except for Mom’s suitcase.",
+                    "At customs, somebody opened all of our bags, except for Mom’s bag.",
+                    "At customs, somebody opened all of our bags, except for my mom’s.",
+                    "At customs, somebody opened all of our bags, except for Mother’s.",
+                    "At customs, somebody opened all of our bags, except for my mother’s.",
+                    "At the customs, someone opened all our suitcases, except Mom’s.",
+                    "At the customs, someone opened all our suitcases, except Mom’s suitcase.",
+                    "At the customs, someone opened all our suitcases, except Mom’s bag.",
+                    "At the customs, someone opened all our suitcases, except my mom’s.",
+                    "At the customs, someone opened all our suitcases, except Mother’s.",
+                    "At the customs, someone opened all our suitcases, except my mother’s.",
+                    "At the customs, someone opened all our suitcases, except for Mom’s.",
+                    "At the customs, someone opened all our suitcases, except for Mom’s suitcase.",
+                    "At the customs, someone opened all our suitcases, except for Mom’s bag.",
+                    "At the customs, someone opened all our suitcases, except for my mom’s.",
+                    "At the customs, someone opened all our suitcases, except for Mother’s.",
+                    "At the customs, someone opened all our suitcases, except for my mother’s.",
+                    "At the customs, someone opened all our bags, except Mom’s.",
+                    "At the customs, someone opened all our bags, except Mom’s suitcase.",
+                    "At the customs, someone opened all our bags, except Mom’s bag.",
+                    "At the customs, someone opened all our bags, except my mom’s.",
+                    "At the customs, someone opened all our bags, except Mother’s.",
+                    "At the customs, someone opened all our bags, except my mother’s.",
+                    "At the customs, someone opened all our bags, except for Mom’s.",
+                    "At the customs, someone opened all our bags, except for Mom’s suitcase.",
+                    "At the customs, someone opened all our bags, except for Mom’s bag.",
+                    "At the customs, someone opened all our bags, except for my mom’s.",
+                    "At the customs, someone opened all our bags, except for Mother’s.",
+                    "At the customs, someone opened all our bags, except for my mother’s.",
+                    "At the customs, someone opened all of our suitcases, except Mom’s.",
+                    "At the customs, someone opened all of our suitcases, except Mom’s suitcase.",
+                    "At the customs, someone opened all of our suitcases, except Mom’s bag.",
+                    "At the customs, someone opened all of our suitcases, except my mom’s.",
+                    "At the customs, someone opened all of our suitcases, except Mother’s.",
+                    "At the customs, someone opened all of our suitcases, except my mother’s.",
+                    "At the customs, someone opened all of our suitcases, except for Mom’s.",
+                    "At the customs, someone opened all of our suitcases, except for Mom’s suitcase.",
+                    "At the customs, someone opened all of our suitcases, except for Mom’s bag.",
+                    "At the customs, someone opened all of our suitcases, except for my mom’s.",
+                    "At the customs, someone opened all of our suitcases, except for Mother’s.",
+                    "At the customs, someone opened all of our suitcases, except for my mother’s.",
+                    "At the customs, someone opened all of our bags, except Mom’s.",
+                    "At the customs, someone opened all of our bags, except Mom’s suitcase.",
+                    "At the customs, someone opened all of our bags, except Mom’s bag.",
+                    "At the customs, someone opened all of our bags, except my mom’s.",
+                    "At the customs, someone opened all of our bags, except Mother’s.",
+                    "At the customs, someone opened all of our bags, except my mother’s.",
+                    "At the customs, someone opened all of our bags, except for Mom’s.",
+                    "At the customs, someone opened all of our bags, except for Mom’s suitcase.",
+                    "At the customs, someone opened all of our bags, except for Mom’s bag.",
+                    "At the customs, someone opened all of our bags, except for my mom’s.",
+                    "At the customs, someone opened all of our bags, except for Mother’s.",
+                    "At the customs, someone opened all of our bags, except for my mother’s.",
+                    "At the customs, somebody opened all our suitcases, except Mom’s.",
+                    "At the customs, somebody opened all our suitcases, except Mom’s suitcase.",
+                    "At the customs, somebody opened all our suitcases, except Mom’s bag.",
+                    "At the customs, somebody opened all our suitcases, except my mom’s.",
+                    "At the customs, somebody opened all our suitcases, except Mother’s.",
+                    "At the customs, somebody opened all our suitcases, except my mother’s.",
+                    "At the customs, somebody opened all our suitcases, except for Mom’s.",
+                    "At the customs, somebody opened all our suitcases, except for Mom’s suitcase.",
+                    "At the customs, somebody opened all our suitcases, except for Mom’s bag.",
+                    "At the customs, somebody opened all our suitcases, except for my mom’s.",
+                    "At the customs, somebody opened all our suitcases, except for Mother’s.",
+                    "At the customs, somebody opened all our suitcases, except for my mother’s.",
+                    "At the customs, somebody opened all our bags, except Mom’s.",
+                    "At the customs, somebody opened all our bags, except Mom’s suitcase.",
+                    "At the customs, somebody opened all our bags, except Mom’s bag.",
+                    "At the customs, somebody opened all our bags, except my mom’s.",
+                    "At the customs, somebody opened all our bags, except Mother’s.",
+                    "At the customs, somebody opened all our bags, except my mother’s.",
+                    "At the customs, somebody opened all our bags, except for Mom’s.",
+                    "At the customs, somebody opened all our bags, except for Mom’s suitcase.",
+                    "At the customs, somebody opened all our bags, except for Mom’s bag.",
+                    "At the customs, somebody opened all our bags, except for my mom’s.",
+                    "At the customs, somebody opened all our bags, except for Mother’s.",
+                    "At the customs, somebody opened all our bags, except for my mother’s.",
+                    "At the customs, somebody opened all of our suitcases, except Mom’s.",
+                    "At the customs, somebody opened all of our suitcases, except Mom’s suitcase.",
+                    "At the customs, somebody opened all of our suitcases, except Mom’s bag.",
+                    "At the customs, somebody opened all of our suitcases, except my mom’s.",
+                    "At the customs, somebody opened all of our suitcases, except Mother’s.",
+                    "At the customs, somebody opened all of our suitcases, except my mother’s.",
+                    "At the customs, somebody opened all of our suitcases, except for Mom’s.",
+                    "At the customs, somebody opened all of our suitcases, except for Mom’s suitcase.",
+                    "At the customs, somebody opened all of our suitcases, except for Mom’s bag.",
+                    "At the customs, somebody opened all of our suitcases, except for my mom’s.",
+                    "At the customs, somebody opened all of our suitcases, except for Mother’s.",
+                    "At the customs, somebody opened all of our suitcases, except for my mother’s.",
+                    "At the customs, somebody opened all of our bags, except Mom’s.",
+                    "At the customs, somebody opened all of our bags, except Mom’s suitcase.",
+                    "At the customs, somebody opened all of our bags, except Mom’s bag.",
+                    "At the customs, somebody opened all of our bags, except my mom’s.",
+                    "At the customs, somebody opened all of our bags, except Mother’s.",
+                    "At the customs, somebody opened all of our bags, except my mother’s.",
+                    "At the customs, somebody opened all of our bags, except for Mom’s.",
+                    "At the customs, somebody opened all of our bags, except for Mom’s suitcase.",
+                    "At the customs, somebody opened all of our bags, except for Mom’s bag.",
+                    "At the customs, somebody opened all of our bags, except for my mom’s.",
+                    "At the customs, somebody opened all of our bags, except for Mother’s.",
+                    "At the customs, somebody opened all of our bags, except for my mother’s."
+                  ],
+                  "items": [
+                    "fr.noun.douane",
+                    "fr.word.quelquun",
+                    "fr.word.tout",
+                    "fr.word.celui",
+                    "fr.rule.celui-with-de-or-a-clause"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": "Listen to each sentence, and write it down. Write the numbers as words. You may play a sentence as often as you like.",
+              "text": [],
+              "dictation": [
+                "Le vieux roi habitait dans un palais magnifique, loin de la capitale.",
+                "C’est le plus haut sommet du continent, et il y neige souvent.",
+                "Cette veste en laine est trop serrée, mais celle-là te va bien.",
+                "Mon cousin revient d’Allemagne en voiture, et ma tante arrive du Maroc en avion.",
+                "Chaque année, il y a plus de mille personnes dans la rue pour le défilé.",
+                "Nous avons allumé plusieurs bougies, et quelqu’un a chanté une belle chanson."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": "Write eight sentences in French. First describe your home and your street. Use *beau*, *nouveau*, or *vieux* before a noun, as in *J’habite dans une vieille maison*. Compare your home with the home of a friend or a neighbor, as in *Ma maison est plus petite que celle de Paul*. Say what is the largest, the oldest, or the most beautiful thing in your street, as in *Le plus bel arbre de la rue est dans mon jardin*. Then write about countries. Name one that you have seen, and say how you traveled there, as in *Je suis allé au Canada en voiture* or *Je suis allée au Canada en voiture*. Name one that you would like to see. Last, tell about a holiday that your whole town keeps. Say when it takes place, with *avoir lieu*, and say what everyone does. Use *chaque*, *quelques*, or *plusieurs* once. You may use English for the name of the holiday, and you may invent what you tell.",
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.beau-bel-belle",
+                    "fr.rule.adjectives-before-the-noun",
+                    "fr.rule.superlative-of-an-adjective",
+                    "fr.rule.celui-with-de-or-a-clause",
+                    "fr.rule.country-in-to-from",
+                    "fr.rule.en-or-a-with-transport",
+                    "fr.rule.tout-before-a-noun",
+                    "fr.rule.chaque-and-chacun",
+                    "fr.rule.quelques-and-plusieurs",
+                    "fr.chunk.avoir-lieu"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": "Answers to review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
