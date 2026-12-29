@@ -2,6 +2,10 @@
 
 What Reggie has decided, newest first. Each line says what was decided and where it is written down. Add to the top.
 
+## December 29, 2026
+
+- French goes on to Level B1 as soon as its A2 is written, without waiting for the A1 and A2 of Spanish and Mandarin. `docs/status.md`.
+
 ## December 28, 2026
 
 - Version 0.1.3 is released at once for the Mac and for Windows, to mend what Reggie found on his PC. It goes out before he has seen the changes, by his word. `docs/status.md`.
