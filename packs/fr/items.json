@@ -87395,5 +87395,5118 @@
         ]
       }
     }
+  },
+  {
+    "id": "fr.chunk.t-es",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 30,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "t’es",
+        "promptIsTarget": true,
+        "answers": [
+          "you are",
+          "you’re"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "t’es",
+        "promptIsTarget": true,
+        "answers": [
+          "tu es",
+          "Tu es"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.t-as",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 31,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "t’as",
+        "promptIsTarget": true,
+        "answers": [
+          "you have",
+          "you’ve got",
+          "you’ve",
+          "you have got"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "t’as",
+        "promptIsTarget": true,
+        "answers": [
+          "tu as",
+          "Tu as"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.y-a",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 32,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "y a",
+        "promptIsTarget": true,
+        "answers": [
+          "there is",
+          "there are",
+          "there’s",
+          "there is, there are"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "y a",
+        "promptIsTarget": true,
+        "answers": [
+          "il y a",
+          "Il y a"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.faut",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 33,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "faut",
+        "promptIsTarget": true,
+        "answers": [
+          "one must",
+          "it is necessary",
+          "you have to",
+          "we have to",
+          "you must",
+          "we must",
+          "one has to",
+          "it’s necessary",
+          "must",
+          "have to"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "faut",
+        "promptIsTarget": true,
+        "answers": [
+          "il faut",
+          "Il faut"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.c-est-pas",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 34,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "c’est pas",
+        "promptIsTarget": true,
+        "answers": [
+          "it is not",
+          "it’s not",
+          "it isn’t",
+          "that is not",
+          "that’s not",
+          "that isn’t",
+          "this is not",
+          "this isn’t"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "c’est pas",
+        "promptIsTarget": true,
+        "answers": [
+          "ce n’est pas",
+          "Ce n’est pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.chais-pas",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 35,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chais pas",
+        "promptIsTarget": true,
+        "answers": [
+          "I do not know",
+          "I don’t know",
+          "dunno",
+          "I dunno"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "chais pas",
+        "promptIsTarget": true,
+        "answers": [
+          "je ne sais pas",
+          "Je ne sais pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.ouais",
+    "type": "word",
+    "level": "B1",
+    "rank": 400,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ouais",
+        "promptIsTarget": true,
+        "answers": [
+          "yeah",
+          "yes",
+          "yep"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "yes, among friends",
+        "answers": [
+          "ouais",
+          "Ouais"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.oral",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’oral (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "speech",
+          "the speech",
+          "spoken language",
+          "the spoken language",
+          "oral exam",
+          "the oral exam",
+          "spoken form",
+          "the spoken form",
+          "oral"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "speech, the spoken language (the opposite of writing)",
+        "answers": [
+          "l’oral (m.)",
+          "L’oral (m.)",
+          "l’oral",
+          "L’oral",
+          "un oral",
+          "Un oral",
+          "la langue parlée",
+          "La langue parlée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.ecrit",
+    "type": "word",
+    "level": "B1",
+    "rank": 1950,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’écrit (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "writing",
+          "the writing",
+          "written language",
+          "the written language",
+          "written form",
+          "the written form",
+          "written exam"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "writing, the written language (the opposite of speech)",
+        "answers": [
+          "l’écrit (m.)",
+          "L’écrit (m.)",
+          "l’écrit",
+          "L’écrit",
+          "un écrit",
+          "Un écrit",
+          "la langue écrite",
+          "La langue écrite"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.negation",
+    "type": "word",
+    "level": "B1",
+    "rank": 3200,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la négation",
+        "promptIsTarget": true,
+        "answers": [
+          "negation",
+          "the negation",
+          "negative",
+          "the negative",
+          "a negation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "negation",
+        "answers": [
+          "la négation",
+          "La négation",
+          "une négation",
+          "Une négation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.syllabe",
+    "type": "word",
+    "level": "B1",
+    "rank": 3000,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la syllabe",
+        "promptIsTarget": true,
+        "answers": [
+          "syllable",
+          "the syllable",
+          "a syllable"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "syllable",
+        "answers": [
+          "la syllabe",
+          "La syllabe",
+          "une syllabe",
+          "Une syllabe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.registre",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le registre",
+        "promptIsTarget": true,
+        "answers": [
+          "register",
+          "the register",
+          "level of language",
+          "the level of language",
+          "a register"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "register, level of language",
+        "answers": [
+          "le registre",
+          "Le registre",
+          "un registre",
+          "Un registre",
+          "le niveau de langue",
+          "Le niveau de langue"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.familier",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "familier, familière",
+        "promptIsTarget": true,
+        "answers": [
+          "familiar",
+          "informal",
+          "familiar, informal",
+          "colloquial"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "familiar, informal (said of a word)",
+        "answers": [
+          "familier, familière",
+          "Familier, familière",
+          "familier familière",
+          "Familier familière",
+          "familier / familière",
+          "Familier / familière",
+          "familier/familière",
+          "Familier/familière",
+          "familier et familière",
+          "Familier et familière"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.soutenu",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "soutenu, soutenue",
+        "promptIsTarget": true,
+        "answers": [
+          "formal",
+          "elevated"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "formal (said of language)",
+        "answers": [
+          "soutenu, soutenue",
+          "Soutenu, soutenue",
+          "soutenu soutenue",
+          "Soutenu soutenue",
+          "soutenu / soutenue",
+          "Soutenu / soutenue",
+          "soutenu/soutenue",
+          "Soutenu/soutenue",
+          "soutenu et soutenue",
+          "Soutenu et soutenue"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.spontane",
+    "type": "word",
+    "level": "B1",
+    "rank": 2500,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "spontané, spontanée",
+        "promptIsTarget": true,
+        "answers": [
+          "spontaneous",
+          "unprepared",
+          "spontaneous, unprepared"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "spontaneous, unprepared",
+        "answers": [
+          "spontané, spontanée",
+          "Spontané, spontanée",
+          "spontané spontanée",
+          "Spontané spontanée",
+          "spontané / spontanée",
+          "Spontané / spontanée",
+          "spontané/spontanée",
+          "Spontané/spontanée",
+          "spontané et spontanée",
+          "Spontané et spontanée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.prononcer",
+    "type": "word",
+    "level": "B1",
+    "rank": 1000,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "prononcer",
+        "promptIsTarget": true,
+        "answers": [
+          "to pronounce",
+          "pronounce",
+          "to say",
+          "say",
+          "to utter",
+          "utter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to pronounce",
+        "answers": [
+          "prononcer",
+          "Prononcer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.articuler",
+    "type": "word",
+    "level": "B1",
+    "rank": 3300,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "articuler",
+        "promptIsTarget": true,
+        "answers": [
+          "to articulate",
+          "articulate",
+          "to speak clearly",
+          "speak clearly",
+          "to enunciate",
+          "enunciate",
+          "to speak each sound clearly",
+          "speak each sound clearly",
+          "to pronounce clearly",
+          "pronounce clearly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to speak each sound clearly",
+        "answers": [
+          "articuler",
+          "Articuler",
+          "parler clairement",
+          "Parler clairement"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.avaler",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "avaler",
+        "promptIsTarget": true,
+        "answers": [
+          "to swallow",
+          "swallow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to swallow",
+        "answers": [
+          "avaler",
+          "Avaler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.marmonner",
+    "type": "word",
+    "level": "B1",
+    "rank": 4200,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "marmonner",
+        "promptIsTarget": true,
+        "answers": [
+          "to mumble",
+          "mumble",
+          "to mutter",
+          "mutter"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to mumble",
+        "answers": [
+          "marmonner",
+          "Marmonner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.bavarder",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bavarder",
+        "promptIsTarget": true,
+        "answers": [
+          "to chat",
+          "chat",
+          "to chatter",
+          "chatter",
+          "to gossip",
+          "gossip"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to chat",
+        "answers": [
+          "bavarder",
+          "Bavarder",
+          "discuter",
+          "Discuter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.raccourcir",
+    "type": "word",
+    "level": "B1",
+    "rank": 3100,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "raccourcir",
+        "promptIsTarget": true,
+        "answers": [
+          "to shorten",
+          "shorten",
+          "to make shorter",
+          "make shorter",
+          "to cut short",
+          "cut short"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to shorten",
+        "answers": [
+          "raccourcir",
+          "Raccourcir"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.renforcer",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "renforcer",
+        "promptIsTarget": true,
+        "answers": [
+          "to strengthen",
+          "strengthen",
+          "to reinforce",
+          "reinforce",
+          "to make stronger",
+          "make stronger"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to strengthen",
+        "answers": [
+          "renforcer",
+          "Renforcer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.miette",
+    "type": "word",
+    "level": "B1",
+    "rank": 3400,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la miette",
+        "promptIsTarget": true,
+        "answers": [
+          "crumb",
+          "the crumb",
+          "a crumb"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "crumb",
+        "answers": [
+          "la miette",
+          "La miette",
+          "une miette",
+          "Une miette"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.goutte",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la goutte",
+        "promptIsTarget": true,
+        "answers": [
+          "drop",
+          "the drop",
+          "a drop"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "drop (of water)",
+        "answers": [
+          "la goutte",
+          "La goutte",
+          "une goutte",
+          "Une goutte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.bah",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bah",
+        "promptIsTarget": true,
+        "answers": [
+          "well",
+          "oh well",
+          "oh",
+          "oh, well"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "oh well (it shrugs a thing off)",
+        "answers": [
+          "bah",
+          "Bah"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.t-inquiete",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 901,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "t’inquiète",
+        "promptIsTarget": true,
+        "answers": [
+          "don’t worry",
+          "do not worry",
+          "no worries"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "don’t worry (to a friend, in its shortest form)",
+        "answers": [
+          "t’inquiète",
+          "T’inquiète",
+          "t’inquiète pas",
+          "T’inquiète pas",
+          "ne t’inquiète pas",
+          "Ne t’inquiète pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.pas-grave",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 902,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pas grave",
+        "promptIsTarget": true,
+        "answers": [
+          "it’s all right",
+          "no harm done",
+          "it’s all right, no harm done",
+          "no problem",
+          "not serious",
+          "it doesn’t matter",
+          "no big deal",
+          "never mind",
+          "that’s all right",
+          "it’s okay",
+          "it’s OK",
+          "no worries"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "no harm done (a short answer to someone who is sorry)",
+        "answers": [
+          "pas grave",
+          "Pas grave",
+          "c’est pas grave",
+          "C’est pas grave",
+          "ce n’est pas grave",
+          "Ce n’est pas grave",
+          "pas de souci",
+          "Pas de souci"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.j-y-crois-pas",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 903,
+    "section": "dropped-ne-and-short-forms-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "j’y crois pas",
+        "promptIsTarget": true,
+        "answers": [
+          "I can’t believe it",
+          "I cannot believe it",
+          "I don’t believe it",
+          "I do not believe it",
+          "unbelievable"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I can’t believe it (to a friend, about a piece of news)",
+        "answers": [
+          "j’y crois pas",
+          "J’y crois pas",
+          "je n’y crois pas",
+          "Je n’y crois pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.three-registers",
+    "type": "construction",
+    "level": "B1",
+    "rank": 120,
+    "section": "dropped-ne-and-short-forms-fr",
+    "requires": [
+      "fr.word.familier",
+      "fr.word.soutenu"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Say which register the sentence belongs to, familier, courant, or soutenu.",
+        "prompt": "T’as pas un stylo ?",
+        "promptIsTarget": true,
+        "answers": [
+          "familier",
+          "Familier",
+          "le registre familier",
+          "Le registre familier",
+          "registre familier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.dropped-ne-in-speech",
+    "type": "construction",
+    "level": "B1",
+    "rank": 121,
+    "section": "dropped-ne-and-short-forms-fr",
+    "requires": [
+      "fr.noun.negation"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence in full, with ne.",
+        "prompt": "J’ai rien vu.",
+        "promptIsTarget": true,
+        "answers": [
+          "Je n’ai rien vu."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.where-ne-stays",
+    "type": "construction",
+    "level": "B1",
+    "rank": 122,
+    "section": "dropped-ne-and-short-forms-fr",
+    "requires": [
+      "fr.rule.dropped-ne-in-speech"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "I have not received your answer. (in an email, with vous)",
+        "answers": [
+          "Je n’ai pas reçu votre réponse.",
+          "Je n’ai pas eu votre réponse."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.short-forms-t-y-a-faut",
+    "type": "construction",
+    "level": "B1",
+    "rank": 123,
+    "section": "dropped-ne-and-short-forms-fr",
+    "requires": [
+      "fr.chunk.t-as",
+      "fr.chunk.y-a"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "T’as faim ? Y a du pain.",
+        "promptIsTarget": true,
+        "answers": [
+          "Tu as faim ? Il y a du pain."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.weak-e-in-fast-speech",
+    "type": "construction",
+    "level": "B1",
+    "rank": 124,
+    "section": "dropped-ne-and-short-forms-fr",
+    "requires": [
+      "fr.chunk.chais-pas"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence in full, with ne.",
+        "prompt": "Chuis pas en retard.",
+        "promptIsTarget": true,
+        "answers": [
+          "Je ne suis pas en retard."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tu-fais-quoi",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 300,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tu fais quoi ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What are you doing?",
+          "What do you do?",
+          "What are you up to?",
+          "what are you doing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What are you doing? (as one friend asks another)",
+        "answers": [
+          "Tu fais quoi ?",
+          "Qu’est-ce que tu fais ?",
+          "Que fais-tu ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.c-est-qui",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 400,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "C’est qui ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Who is it?",
+          "Who’s it?",
+          "Who is that?",
+          "Who’s that?",
+          "Who is he?",
+          "Who is she?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Who is it? (as one friend asks another)",
+        "answers": [
+          "C’est qui ?",
+          "Qui est-ce ?",
+          "Qui c’est ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.c-est-quoi",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 350,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "C’est quoi ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What is it?",
+          "What’s it?",
+          "What is that?",
+          "What’s that?",
+          "What is this?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What is it? (as one friend asks another)",
+        "answers": [
+          "C’est quoi ?",
+          "C’est quoi, ça ?",
+          "Qu’est-ce que c’est ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tu-vas-ou",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 500,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Tu vas où ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Where are you going?",
+          "Where do you go?",
+          "Where are you off to?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Where are you going? (as one friend asks another)",
+        "answers": [
+          "Tu vas où ?",
+          "Où est-ce que tu vas ?",
+          "Où vas-tu ?",
+          "Où tu vas ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.il-vient-quand",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 700,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Il vient quand ?",
+        "promptIsTarget": true,
+        "answers": [
+          "When is he coming?",
+          "When’s he coming?",
+          "When does he come?",
+          "When will he come?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "When is he coming? (as one friend asks another)",
+        "answers": [
+          "Il vient quand ?",
+          "Quand est-ce qu’il vient ?",
+          "Quand vient-il ?",
+          "Quand il vient ?",
+          "Il arrive quand ?",
+          "Quand est-ce qu’il arrive ?",
+          "Quand arrive-t-il ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.c-est-comment",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 800,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "C’est comment ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What is it like?",
+          "What’s it like?",
+          "How is it?",
+          "What’s that like?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What is it like? (as one friend asks another)",
+        "answers": [
+          "C’est comment ?",
+          "Comment est-ce que c’est ?",
+          "Comment c’est ?",
+          "Comment est-ce ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ca-veut-dire-quoi",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 600,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ça veut dire quoi ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What does that mean?",
+          "What does it mean?",
+          "What does this mean?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What does that mean? (as one friend asks another)",
+        "answers": [
+          "Ça veut dire quoi ?",
+          "Qu’est-ce que ça veut dire ?",
+          "Qu’est-ce que cela veut dire ?",
+          "Cela veut dire quoi ?",
+          "Ça signifie quoi ?",
+          "Qu’est-ce que ça signifie ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.pour-quoi-faire",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1100,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Pour quoi faire ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What for?",
+          "For what?",
+          "To do what?",
+          "what for",
+          "For what purpose?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What for? (three words)",
+        "answers": [
+          "Pour quoi faire ?",
+          "Pour faire quoi ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.comment-ca",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 700,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Comment ça ?",
+        "promptIsTarget": true,
+        "answers": [
+          "How so? What do you mean?",
+          "How so?",
+          "What do you mean?",
+          "How do you mean?",
+          "How’s that?",
+          "How come?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "How so? What do you mean? (two words)",
+        "answers": [
+          "Comment ça ?",
+          "Qu’est-ce que tu veux dire ?",
+          "Tu veux dire quoi ?",
+          "Qu’est-ce que vous voulez dire ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.pourquoi-ca",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1000,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Pourquoi ça ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Why is that?",
+          "Why’s that?",
+          "Why?",
+          "Why so?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "Why is that? (two words)",
+        "answers": [
+          "Pourquoi ça ?",
+          "Pourquoi ?",
+          "Pourquoi cela ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.quoi-de-neuf",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1500,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Quoi de neuf ?",
+        "promptIsTarget": true,
+        "answers": [
+          "What is new?",
+          "What’s new?",
+          "What’s up?",
+          "Any news?",
+          "What’s going on?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "What is new? (to a friend)",
+        "answers": [
+          "Quoi de neuf ?",
+          "Quoi de nouveau ?",
+          "Alors, quoi de neuf ?",
+          "Qu’est-ce qu’il y a de neuf ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.intonation",
+    "type": "word",
+    "level": "B1",
+    "rank": 3500,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’intonation (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "intonation",
+          "the intonation",
+          "an intonation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "intonation",
+        "answers": [
+          "l’intonation (f.)",
+          "L’intonation (f.)",
+          "l’intonation",
+          "L’intonation",
+          "une intonation",
+          "Une intonation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.interrogation",
+    "type": "word",
+    "level": "B1",
+    "rank": 3200,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’interrogation (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "question, questioning",
+          "the question, questioning",
+          "questioning",
+          "the questioning",
+          "question",
+          "the question",
+          "interrogation",
+          "the interrogation",
+          "a question"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "question, questioning (the word of grammar)",
+        "answers": [
+          "l’interrogation (f.)",
+          "L’interrogation (f.)",
+          "l’interrogation",
+          "L’interrogation",
+          "une interrogation",
+          "Une interrogation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.interroger",
+    "type": "word",
+    "level": "B1",
+    "rank": 1200,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "interroger",
+        "promptIsTarget": true,
+        "answers": [
+          "to question",
+          "question",
+          "to interrogate",
+          "interrogate",
+          "to ask questions of",
+          "ask questions of",
+          "to ask",
+          "ask"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to question",
+        "answers": [
+          "interroger",
+          "Interroger",
+          "questionner",
+          "Questionner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.curieux",
+    "type": "word",
+    "level": "B1",
+    "rank": 1400,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "curieux, curieuse",
+        "promptIsTarget": true,
+        "answers": [
+          "curious",
+          "nosy",
+          "inquisitive",
+          "strange",
+          "odd"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "curious",
+        "answers": [
+          "curieux, curieuse",
+          "Curieux, curieuse",
+          "curieux",
+          "Curieux",
+          "curieuse",
+          "Curieuse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.indiscret",
+    "type": "word",
+    "level": "B1",
+    "rank": 3600,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "indiscret, indiscrète",
+        "promptIsTarget": true,
+        "answers": [
+          "indiscreet, prying",
+          "indiscreet",
+          "prying",
+          "nosy",
+          "intrusive"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "indiscreet, prying",
+        "answers": [
+          "indiscret, indiscrète",
+          "Indiscret, indiscrète",
+          "indiscret",
+          "Indiscret",
+          "indiscrète",
+          "Indiscrète"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.se-meler-de",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "se mêler de",
+        "promptIsTarget": true,
+        "answers": [
+          "to meddle in",
+          "meddle in",
+          "to interfere in",
+          "interfere in",
+          "to interfere with",
+          "interfere with",
+          "to get involved in",
+          "get involved in",
+          "to meddle with",
+          "meddle with"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to meddle in",
+        "answers": [
+          "se mêler de",
+          "Se mêler de",
+          "se mêler d’",
+          "Se mêler d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.s-etonner",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "s’étonner (de)",
+        "promptIsTarget": true,
+        "answers": [
+          "to be surprised (at)",
+          "be surprised (at)",
+          "to be surprised",
+          "be surprised",
+          "to be surprised at",
+          "be surprised at",
+          "to be surprised by",
+          "be surprised by",
+          "to be amazed at",
+          "be amazed at",
+          "to be astonished at",
+          "be astonished at",
+          "to wonder at",
+          "wonder at"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to be surprised (at) (a verb with se)",
+        "answers": [
+          "s’étonner (de)",
+          "S’étonner (de)",
+          "s’étonner",
+          "S’étonner",
+          "s’étonner de",
+          "S’étonner de",
+          "s’étonner d’",
+          "S’étonner d’"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.bizarre",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bizarre",
+        "promptIsTarget": true,
+        "answers": [
+          "odd",
+          "strange",
+          "weird",
+          "bizarre",
+          "peculiar",
+          "funny"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "odd (it begins with b)",
+        "answers": [
+          "bizarre",
+          "Bizarre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.dialecte",
+    "type": "word",
+    "level": "B1",
+    "rank": 3400,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le dialecte",
+        "promptIsTarget": true,
+        "answers": [
+          "dialect",
+          "the dialect",
+          "a dialect"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "dialect",
+        "answers": [
+          "le dialecte",
+          "Le dialecte",
+          "un dialecte",
+          "Un dialecte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.patois",
+    "type": "word",
+    "level": "B1",
+    "rank": 4200,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le patois",
+        "promptIsTarget": true,
+        "answers": [
+          "local speech of a country district",
+          "the local speech of a country district",
+          "patois",
+          "the patois",
+          "local dialect",
+          "the local dialect",
+          "dialect",
+          "the dialect",
+          "country speech",
+          "the country speech",
+          "local speech",
+          "the local speech",
+          "a patois",
+          "a local dialect"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "local speech of a country district",
+        "answers": [
+          "le patois",
+          "Le patois",
+          "un patois",
+          "Un patois"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.rural",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rural, rurale",
+        "promptIsTarget": true,
+        "answers": [
+          "rural, of the country",
+          "rural",
+          "of the country",
+          "country"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "rural, of the country",
+        "answers": [
+          "rural, rurale",
+          "Rural, rurale",
+          "rural",
+          "Rural",
+          "rurale",
+          "Rurale"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.colon",
+    "type": "word",
+    "level": "B1",
+    "rank": 3300,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le colon",
+        "promptIsTarget": true,
+        "answers": [
+          "settler",
+          "the settler",
+          "colonist",
+          "the colonist",
+          "a settler",
+          "a colonist"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "settler",
+        "answers": [
+          "le colon",
+          "Le colon",
+          "un colon",
+          "Un colon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.survivre",
+    "type": "word",
+    "level": "B1",
+    "rank": 1600,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "survivre",
+        "promptIsTarget": true,
+        "answers": [
+          "to survive",
+          "survive",
+          "to live on",
+          "live on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to survive",
+        "answers": [
+          "survivre",
+          "Survivre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ah-oui",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 300,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "ah oui ?",
+        "promptIsTarget": true,
+        "answers": [
+          "oh yes? really?",
+          "oh yes?",
+          "oh yeah?",
+          "really?",
+          "oh really?",
+          "is that so?",
+          "yeah?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "oh yes? really? (it asks for more)",
+        "answers": [
+          "ah oui ?",
+          "Ah oui ?",
+          "ah bon ?",
+          "Ah bon ?",
+          "vraiment ?",
+          "Vraiment ?",
+          "c’est vrai ?",
+          "C’est vrai ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.genre",
+    "type": "word",
+    "level": "B1",
+    "rank": 500,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "genre",
+        "promptIsTarget": true,
+        "answers": [
+          "like, sort of",
+          "like",
+          "sort of",
+          "kind of",
+          "kind",
+          "type",
+          "gender"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "like, sort of (it gives an example or a rough idea)",
+        "answers": [
+          "genre",
+          "Genre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.c-est-pas-possible",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 900,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "c’est pas possible",
+        "promptIsTarget": true,
+        "answers": [
+          "that can’t be, no way",
+          "that can’t be",
+          "no way",
+          "it’s not possible",
+          "it is not possible",
+          "that’s not possible",
+          "that is not possible",
+          "that’s impossible",
+          "it’s impossible",
+          "I don’t believe it",
+          "it can’t be"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "that can’t be, no way (one cannot take in the news)",
+        "answers": [
+          "c’est pas possible",
+          "C’est pas possible",
+          "ce n’est pas possible",
+          "Ce n’est pas possible",
+          "c’est impossible",
+          "C’est impossible",
+          "pas possible",
+          "Pas possible",
+          "pas possible !",
+          "Pas possible !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.et-apres",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 800,
+    "section": "questions-in-speech-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "et après ?",
+        "promptIsTarget": true,
+        "answers": [
+          "and then? so what?",
+          "and then?",
+          "so what?",
+          "and after that?",
+          "what then?",
+          "and what happened next?",
+          "then what?",
+          "and?"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "and then? so what?",
+        "answers": [
+          "et après ?",
+          "Et après ?",
+          "et ensuite ?",
+          "Et ensuite ?",
+          "et alors ?",
+          "Et alors ?",
+          "et puis ?",
+          "Et puis ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.question-word-last",
+    "type": "construction",
+    "level": "B1",
+    "rank": 120,
+    "section": "questions-in-speech-fr",
+    "requires": [
+      "fr.chunk.tu-vas-ou"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the question again as a friend would ask it, with the question word at the end.",
+        "prompt": "Comment est-ce que tu rentres ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Tu rentres comment ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.quoi-last-and-pourquoi-first",
+    "type": "construction",
+    "level": "B1",
+    "rank": 121,
+    "section": "questions-in-speech-fr",
+    "requires": [
+      "fr.chunk.tu-fais-quoi",
+      "fr.rule.question-word-last"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "What do you want? (to a friend, with the question word at the end)",
+        "answers": [
+          "Tu veux quoi ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.questions-with-c-est",
+    "type": "construction",
+    "level": "B1",
+    "rank": 122,
+    "section": "questions-in-speech-fr",
+    "requires": [
+      "fr.chunk.c-est-qui",
+      "fr.chunk.c-est-quoi"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Where is it? (the concert, to a friend)",
+        "answers": [
+          "C’est où ?",
+          "Où est-ce que c’est ?",
+          "Où est-ce ?",
+          "Où c’est ?",
+          "Il est où ?",
+          "Où est-il ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.question-to-a-stranger",
+    "type": "construction",
+    "level": "B1",
+    "rank": 123,
+    "section": "questions-in-speech-fr",
+    "requires": [
+      "fr.rule.question-word-last"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Ask a stranger the same question. Say *vous*, and put the question word at the beginning.",
+        "prompt": "Tu cherches quoi ?",
+        "promptIsTarget": true,
+        "answers": [
+          "Qu’est-ce que vous cherchez ?",
+          "Que cherchez-vous ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.interroger-survivre-se-meler",
+    "type": "construction",
+    "level": "B1",
+    "rank": 124,
+    "section": "questions-in-speech-fr",
+    "requires": [
+      "fr.verb.interroger",
+      "fr.verb.survivre",
+      "fr.verb.se-meler-de"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Put the verb in parentheses into the present.",
+        "prompt": "Nous ___ tous les témoins. (interroger)",
+        "promptIsTarget": true,
+        "answers": [
+          "interrogeons",
+          "Interrogeons",
+          "nous interrogeons",
+          "Nous interrogeons",
+          "Nous interrogeons tous les témoins."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.truc",
+    "type": "word",
+    "level": "B1",
+    "rank": 700,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le truc",
+        "promptIsTarget": true,
+        "answers": [
+          "thing, trick",
+          "the thing, trick",
+          "thing",
+          "the thing",
+          "trick",
+          "the trick",
+          "thingy",
+          "the thingy",
+          "stuff",
+          "the stuff",
+          "knack",
+          "the knack"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "thing, trick (the familiar word)",
+        "answers": [
+          "le truc",
+          "Le truc",
+          "un truc",
+          "Un truc",
+          "le machin",
+          "Le machin",
+          "un machin",
+          "Un machin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.machin",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le machin",
+        "promptIsTarget": true,
+        "answers": [
+          "thing, what’s-its-name",
+          "the thing, what’s-its-name",
+          "thing",
+          "the thing",
+          "what’s-its-name",
+          "the what’s-its-name",
+          "thingamajig",
+          "the thingamajig",
+          "thingy",
+          "the thingy",
+          "whatsit",
+          "the whatsit",
+          "what’s-it",
+          "the what’s-it",
+          "contraption",
+          "the contraption"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "thing, what’s-its-name (the familiar word that is not le truc)",
+        "answers": [
+          "le machin",
+          "Le machin",
+          "un machin",
+          "Un machin",
+          "le bidule",
+          "Le bidule",
+          "un bidule",
+          "Un bidule"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.boulot",
+    "type": "word",
+    "level": "B1",
+    "rank": 1100,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le boulot",
+        "promptIsTarget": true,
+        "answers": [
+          "work, job",
+          "the work, job",
+          "work",
+          "the work",
+          "job",
+          "the job"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "work, job (the familiar word)",
+        "answers": [
+          "le boulot",
+          "Le boulot",
+          "un boulot",
+          "Un boulot",
+          "du boulot",
+          "Du boulot",
+          "le job",
+          "Le job",
+          "un job",
+          "Un job",
+          "le taf",
+          "Le taf",
+          "boulot",
+          "Boulot"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bouquin",
+    "type": "word",
+    "level": "B1",
+    "rank": 1800,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le bouquin",
+        "promptIsTarget": true,
+        "answers": [
+          "book",
+          "the book"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "book (the familiar word)",
+        "answers": [
+          "le bouquin",
+          "Le bouquin",
+          "un bouquin",
+          "Un bouquin",
+          "bouquin",
+          "Bouquin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bouquiniste",
+    "type": "word",
+    "level": "B1",
+    "rank": 4900,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le bouquiniste, la bouquiniste",
+        "promptIsTarget": true,
+        "answers": [
+          "seller of secondhand books",
+          "the seller of secondhand books",
+          "secondhand bookseller",
+          "the secondhand bookseller",
+          "second-hand bookseller",
+          "the second-hand bookseller",
+          "bookseller",
+          "the bookseller",
+          "secondhand book dealer",
+          "the secondhand book dealer",
+          "seller of old books",
+          "the seller of old books",
+          "used-book seller",
+          "the used-book seller"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "seller of secondhand books, on the quays of the Seine (a man, then a woman)",
+        "answers": [
+          "le bouquiniste, la bouquiniste",
+          "Le bouquiniste, la bouquiniste",
+          "le bouquiniste",
+          "Le bouquiniste",
+          "la bouquiniste",
+          "La bouquiniste",
+          "un bouquiniste, une bouquiniste",
+          "Un bouquiniste, une bouquiniste",
+          "un bouquiniste",
+          "Un bouquiniste",
+          "une bouquiniste",
+          "Une bouquiniste",
+          "bouquiniste",
+          "Bouquiniste"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bagnole",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la bagnole",
+        "promptIsTarget": true,
+        "answers": [
+          "car",
+          "the car"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "car (the familiar word)",
+        "answers": [
+          "la bagnole",
+          "La bagnole",
+          "une bagnole",
+          "Une bagnole",
+          "la caisse",
+          "La caisse",
+          "une caisse",
+          "Une caisse",
+          "bagnole",
+          "Bagnole"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.fringues",
+    "type": "word",
+    "level": "B1",
+    "rank": 3000,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "les fringues (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "clothes",
+          "the clothes",
+          "clothing",
+          "the clothing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "clothes (the familiar word)",
+        "answers": [
+          "les fringues (f.)",
+          "Les fringues (f.)",
+          "les fringues",
+          "Les fringues",
+          "des fringues",
+          "Des fringues",
+          "les sapes",
+          "Les sapes",
+          "des sapes",
+          "Des sapes",
+          "fringues",
+          "Fringues"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bouffe",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la bouffe",
+        "promptIsTarget": true,
+        "answers": [
+          "food",
+          "the food",
+          "grub",
+          "the grub"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "food (the familiar word)",
+        "answers": [
+          "la bouffe",
+          "La bouffe",
+          "une bouffe",
+          "Une bouffe",
+          "de la bouffe",
+          "De la bouffe",
+          "bouffe",
+          "Bouffe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.resto",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le resto",
+        "promptIsTarget": true,
+        "answers": [
+          "restaurant",
+          "the restaurant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "restaurant (the short, familiar word)",
+        "answers": [
+          "le resto",
+          "Le resto",
+          "un resto",
+          "Un resto",
+          "le restau",
+          "Le restau",
+          "un restau",
+          "Un restau",
+          "resto",
+          "Resto"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.appart",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’appart (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "apartment",
+          "the apartment",
+          "flat",
+          "the flat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "apartment (the short, familiar word)",
+        "answers": [
+          "l’appart (m.)",
+          "L’appart (m.)",
+          "l’appart",
+          "L’appart",
+          "un appart",
+          "Un appart",
+          "appart",
+          "Appart"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.pote",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le pote",
+        "promptIsTarget": true,
+        "answers": [
+          "friend, pal",
+          "the friend, pal",
+          "friend",
+          "the friend",
+          "pal",
+          "the pal",
+          "buddy",
+          "the buddy",
+          "mate",
+          "the mate"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "friend, pal (the familiar word that is not le copain)",
+        "answers": [
+          "le pote",
+          "Le pote",
+          "un pote",
+          "Un pote",
+          "la pote",
+          "La pote",
+          "une pote",
+          "Une pote",
+          "pote",
+          "Pote"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.type",
+    "type": "word",
+    "level": "B1",
+    "rank": 600,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le type",
+        "promptIsTarget": true,
+        "answers": [
+          "guy",
+          "the guy",
+          "man",
+          "the man",
+          "fellow",
+          "the fellow",
+          "type",
+          "the type"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "guy (the familiar word)",
+        "answers": [
+          "le type",
+          "Le type",
+          "un type",
+          "Un type",
+          "le mec",
+          "Le mec",
+          "un mec",
+          "Un mec",
+          "le gars",
+          "Le gars",
+          "un gars",
+          "Un gars"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.gamin",
+    "type": "word",
+    "level": "B1",
+    "rank": 1600,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le gamin, la gamine",
+        "promptIsTarget": true,
+        "answers": [
+          "kid",
+          "the kid",
+          "child",
+          "the child"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "kid (the familiar word that begins with ga; a boy, then a girl)",
+        "answers": [
+          "le gamin, la gamine",
+          "Le gamin, la gamine",
+          "le gamin",
+          "Le gamin",
+          "la gamine",
+          "La gamine",
+          "un gamin, une gamine",
+          "Un gamin, une gamine",
+          "un gamin",
+          "Un gamin",
+          "une gamine",
+          "Une gamine",
+          "gamin",
+          "Gamin",
+          "gamine",
+          "Gamine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.gosse",
+    "type": "word",
+    "level": "B1",
+    "rank": 1650,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le gosse, la gosse",
+        "promptIsTarget": true,
+        "answers": [
+          "kid",
+          "the kid",
+          "child",
+          "the child"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "kid (the familiar word that begins with go; a boy, then a girl)",
+        "answers": [
+          "le gosse, la gosse",
+          "Le gosse, la gosse",
+          "le gosse",
+          "Le gosse",
+          "la gosse",
+          "La gosse",
+          "un gosse, une gosse",
+          "Un gosse, une gosse",
+          "un gosse",
+          "Un gosse",
+          "une gosse",
+          "Une gosse",
+          "gosse",
+          "Gosse"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.sympa",
+    "type": "word",
+    "level": "B1",
+    "rank": 1000,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "sympa",
+        "promptIsTarget": true,
+        "answers": [
+          "nice",
+          "friendly",
+          "likable",
+          "pleasant"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "nice (the short, familiar word)",
+        "answers": [
+          "sympa",
+          "Sympa"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.marrant",
+    "type": "word",
+    "level": "B1",
+    "rank": 1950,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "marrant, marrante",
+        "promptIsTarget": true,
+        "answers": [
+          "funny",
+          "amusing"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "funny (the familiar word)",
+        "answers": [
+          "marrant, marrante",
+          "Marrant, marrante",
+          "marrant",
+          "Marrant",
+          "marrante",
+          "Marrante",
+          "marrant et marrante",
+          "Marrant et marrante",
+          "marrante, marrant",
+          "Marrante, marrant",
+          "rigolo, rigolote",
+          "Rigolo, rigolote",
+          "rigolo",
+          "Rigolo",
+          "rigolote",
+          "Rigolote"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.genial",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "génial, géniale",
+        "promptIsTarget": true,
+        "answers": [
+          "great",
+          "brilliant",
+          "fantastic",
+          "awesome"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "great (the familiar word)",
+        "answers": [
+          "génial, géniale",
+          "Génial, géniale",
+          "génial",
+          "Génial",
+          "géniale",
+          "Géniale",
+          "génial et géniale",
+          "Génial et géniale",
+          "géniale, génial",
+          "Géniale, génial"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.nul",
+    "type": "word",
+    "level": "B1",
+    "rank": 1250,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "nul, nulle",
+        "promptIsTarget": true,
+        "answers": [
+          "useless, very bad",
+          "useless",
+          "very bad",
+          "terrible",
+          "awful",
+          "lousy",
+          "rubbish",
+          "no good",
+          "hopeless"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "useless, very bad (the familiar word)",
+        "answers": [
+          "nul, nulle",
+          "Nul, nulle",
+          "nul",
+          "Nul",
+          "nulle",
+          "Nulle",
+          "nul et nulle",
+          "Nul et nulle",
+          "nulle, nul",
+          "Nulle, nul"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.moche",
+    "type": "word",
+    "level": "B1",
+    "rank": 2400,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "moche",
+        "promptIsTarget": true,
+        "answers": [
+          "ugly"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "ugly (the familiar word)",
+        "answers": [
+          "moche",
+          "Moche"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.dingue",
+    "type": "word",
+    "level": "B1",
+    "rank": 1850,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dingue",
+        "promptIsTarget": true,
+        "answers": [
+          "crazy",
+          "mad",
+          "insane",
+          "unbelievable",
+          "incredible"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "crazy (the familiar word)",
+        "answers": [
+          "dingue",
+          "Dingue"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.creve",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "crevé, crevée",
+        "promptIsTarget": true,
+        "answers": [
+          "worn out",
+          "exhausted",
+          "very tired",
+          "dead tired",
+          "beat",
+          "wiped out",
+          "shattered"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "worn out (the familiar word)",
+        "answers": [
+          "crevé, crevée",
+          "Crevé, crevée",
+          "crevé",
+          "Crevé",
+          "crevée",
+          "Crevée",
+          "crevé et crevée",
+          "Crevé et crevée",
+          "crevée, crevé",
+          "Crevée, crevé",
+          "claqué, claquée",
+          "Claqué, claquée",
+          "claqué",
+          "Claqué",
+          "claquée",
+          "Claquée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.vachement",
+    "type": "word",
+    "level": "B1",
+    "rank": 1750,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vachement",
+        "promptIsTarget": true,
+        "answers": [
+          "really, very",
+          "really",
+          "very",
+          "very much",
+          "a lot"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "really, very (the familiar word)",
+        "answers": [
+          "vachement",
+          "Vachement"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.rigoler",
+    "type": "word",
+    "level": "B1",
+    "rank": 1200,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "rigoler",
+        "promptIsTarget": true,
+        "answers": [
+          "to laugh, joke",
+          "laugh, joke",
+          "to laugh",
+          "laugh",
+          "to joke",
+          "joke",
+          "to have a laugh",
+          "have a laugh",
+          "to have fun",
+          "have fun",
+          "to kid",
+          "kid",
+          "to kid around",
+          "kid around",
+          "to laugh, to joke"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to laugh, to joke (the familiar word)",
+        "answers": [
+          "rigoler",
+          "Rigoler",
+          "se marrer",
+          "Se marrer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.piger",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "piger",
+        "promptIsTarget": true,
+        "answers": [
+          "to get, understand",
+          "get, understand",
+          "to get",
+          "get",
+          "to understand",
+          "understand",
+          "to get it",
+          "get it",
+          "to catch on",
+          "catch on",
+          "to get, to understand"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to get, to understand (the familiar word)",
+        "answers": [
+          "piger",
+          "Piger"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-meme-temps",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 800,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en même temps",
+        "promptIsTarget": true,
+        "answers": [
+          "then again",
+          "at the same time",
+          "but then",
+          "mind you",
+          "but then again"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "then again (it softens what was just said)",
+        "answers": [
+          "en même temps",
+          "En même temps",
+          "cela dit",
+          "Cela dit",
+          "ceci dit",
+          "Ceci dit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.mouais",
+    "type": "word",
+    "level": "B1",
+    "rank": 2900,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mouais",
+        "promptIsTarget": true,
+        "answers": [
+          "I guess",
+          "I guess so",
+          "I suppose",
+          "I suppose so",
+          "meh",
+          "hm",
+          "kind of",
+          "yeah, I guess"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I guess (one word, a yes that is not convinced)",
+        "answers": [
+          "mouais",
+          "Mouais",
+          "ouais, bof",
+          "Ouais, bof",
+          "bof",
+          "Bof"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.enfin-bref",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2200,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "enfin bref",
+        "promptIsTarget": true,
+        "answers": [
+          "anyway",
+          "in short",
+          "to cut a long story short",
+          "to make a long story short",
+          "long story short",
+          "anyhow"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "anyway (it cuts a long story short)",
+        "answers": [
+          "enfin bref",
+          "Enfin bref",
+          "bref",
+          "Bref"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.t-as-raison",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 900,
+    "section": "colloquial-words-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "t’as raison",
+        "promptIsTarget": true,
+        "answers": [
+          "you’re right",
+          "you are right"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "you’re right (to a friend, as it is said)",
+        "answers": [
+          "t’as raison",
+          "T’as raison",
+          "tu as raison",
+          "Tu as raison"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.familiar-word-beside-the-standard",
+    "type": "construction",
+    "level": "B1",
+    "rank": 140,
+    "section": "colloquial-words-fr",
+    "requires": [
+      "fr.noun.bouquin",
+      "fr.noun.boulot",
+      "fr.noun.livre"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Say it to a friend, with the familiar noun.",
+        "prompt": "I am looking for a book. (le livre)",
+        "answers": [
+          "Je cherche un bouquin."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.truc-machin-type",
+    "type": "construction",
+    "level": "B1",
+    "rank": 141,
+    "section": "colloquial-words-fr",
+    "requires": [
+      "fr.noun.truc",
+      "fr.noun.type"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "What is this thing for? (to a friend)",
+        "answers": [
+          "À quoi sert ce truc ?",
+          "À quoi sert ce machin ?",
+          "À quoi sert cette chose ?",
+          "À quoi sert cet objet ?",
+          "À quoi est-ce que ce truc sert ?",
+          "À quoi est-ce que ce machin sert ?",
+          "À quoi est-ce que cette chose sert ?",
+          "À quoi est-ce que cet objet sert ?",
+          "Ce truc sert à quoi ?",
+          "Ce machin sert à quoi ?",
+          "Cette chose sert à quoi ?",
+          "Cet objet sert à quoi ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.words-cut-short",
+    "type": "construction",
+    "level": "B1",
+    "rank": 142,
+    "section": "colloquial-words-fr",
+    "requires": [
+      "fr.noun.resto",
+      "fr.word.sympa"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Put the word in parentheses into its short, familiar form.",
+        "prompt": "On va au ___ ce soir ? (cinéma)",
+        "promptIsTarget": true,
+        "answers": [
+          "ciné",
+          "Ciné",
+          "On va au ciné ce soir ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.familiar-adjectives-vachement-trop",
+    "type": "construction",
+    "level": "B1",
+    "rank": 143,
+    "section": "colloquial-words-fr",
+    "requires": [
+      "fr.word.genial",
+      "fr.word.nul"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap with the right form of the adjective in parentheses.",
+        "prompt": "Ces chansons sont ___. (nul)",
+        "promptIsTarget": true,
+        "answers": [
+          "nulles",
+          "Nulles",
+          "Ces chansons sont nulles."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.familiar-word-for-whom",
+    "type": "construction",
+    "level": "B1",
+    "rank": 144,
+    "section": "colloquial-words-fr",
+    "requires": [
+      "fr.verb.piger"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "You are writing to a teacher. Write the sentence again in standard French, with *comprendre* and with *ne*.",
+        "prompt": "J’ai pas pigé la question.",
+        "promptIsTarget": true,
+        "answers": [
+          "Je n’ai pas compris la question."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.gros-mot",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le gros mot",
+        "promptIsTarget": true,
+        "answers": [
+          "swear word",
+          "the swear word",
+          "swearword",
+          "the swearword",
+          "curse word",
+          "the curse word",
+          "bad word",
+          "the bad word",
+          "dirty word",
+          "the dirty word",
+          "cuss word",
+          "the cuss word",
+          "a swear word",
+          "a curse word",
+          "a bad word"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "swear word",
+        "answers": [
+          "le gros mot",
+          "Le gros mot",
+          "un gros mot",
+          "Un gros mot",
+          "les gros mots",
+          "Les gros mots",
+          "le juron",
+          "Le juron",
+          "un juron",
+          "Un juron"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.grossier",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "grossier, grossière",
+        "promptIsTarget": true,
+        "answers": [
+          "rude, coarse",
+          "rude",
+          "coarse",
+          "crude",
+          "foul-mouthed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, in the masculine and then in the feminine.",
+        "prompt": "rude, coarse",
+        "answers": [
+          "grossier, grossière",
+          "Grossier, grossière",
+          "grossier",
+          "Grossier",
+          "grossière",
+          "Grossière"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.vulgaire",
+    "type": "word",
+    "level": "B1",
+    "rank": 2500,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "vulgaire",
+        "promptIsTarget": true,
+        "answers": [
+          "vulgar",
+          "coarse",
+          "crude"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "vulgar",
+        "answers": [
+          "vulgaire",
+          "Vulgaire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.insulter",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "insulter",
+        "promptIsTarget": true,
+        "answers": [
+          "to insult",
+          "insult",
+          "to call names",
+          "call names"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to insult",
+        "answers": [
+          "insulter",
+          "Insulter"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.s-enerver",
+    "type": "word",
+    "level": "B1",
+    "rank": 1700,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "s’énerver",
+        "promptIsTarget": true,
+        "answers": [
+          "to get worked up",
+          "get worked up",
+          "to get annoyed",
+          "get annoyed",
+          "to get angry",
+          "get angry",
+          "to lose one’s temper",
+          "lose one’s temper",
+          "to get irritated",
+          "get irritated",
+          "to lose your temper",
+          "lose your temper"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to get worked up",
+        "answers": [
+          "s’énerver",
+          "S’énerver",
+          "énerver",
+          "Énerver"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.flute",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3400,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "flûte",
+        "promptIsTarget": true,
+        "answers": [
+          "darn (mild, and a little old)",
+          "darn",
+          "darn!",
+          "shoot",
+          "flute",
+          "oh dear",
+          "bother",
+          "drat"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "darn (mild, a little old, and also an instrument)",
+        "answers": [
+          "flûte",
+          "Flûte",
+          "flute",
+          "Flute"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.punaise",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3300,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "punaise",
+        "promptIsTarget": true,
+        "answers": [
+          "darn (mild)",
+          "darn",
+          "darn!",
+          "shoot",
+          "gosh",
+          "wow",
+          "bug",
+          "thumbtack"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "darn (mild, and also a thumbtack)",
+        "answers": [
+          "punaise",
+          "Punaise"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.puree",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3200,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "purée",
+        "promptIsTarget": true,
+        "answers": [
+          "darn (mild)",
+          "darn",
+          "darn!",
+          "shoot",
+          "gosh",
+          "wow",
+          "mashed potatoes"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "darn (mild, and also a dish of potatoes)",
+        "answers": [
+          "purée",
+          "Purée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-m-en-fiche",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1900,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "je m’en fiche",
+        "promptIsTarget": true,
+        "answers": [
+          "I do not care (familiar)",
+          "I do not care",
+          "I don’t care",
+          "I couldn’t care less",
+          "I do not care about it",
+          "I don’t care about it",
+          "I don’t mind"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "I do not care (familiar, and not vulgar)",
+        "answers": [
+          "je m’en fiche",
+          "Je m’en fiche",
+          "je m’en fiche complètement",
+          "Je m’en fiche complètement"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.merde",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "merde",
+        "promptIsTarget": true,
+        "answers": [
+          "shit",
+          "shit!",
+          "crap",
+          "crap!",
+          "damn",
+          "fuck"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.putain",
+    "type": "word",
+    "level": "B1",
+    "rank": 800,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "putain",
+        "promptIsTarget": true,
+        "answers": [
+          "damn, fuck (as an exclamation)",
+          "damn",
+          "fuck",
+          "damn!",
+          "fuck!",
+          "shit",
+          "goddamn",
+          "whore",
+          "fucking hell"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.connerie",
+    "type": "word",
+    "level": "B1",
+    "rank": 1900,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la connerie",
+        "promptIsTarget": true,
+        "answers": [
+          "stupid thing, crap",
+          "stupid thing",
+          "a stupid thing",
+          "the stupid thing",
+          "crap",
+          "bullshit",
+          "something stupid",
+          "a damn stupid thing",
+          "dumb thing",
+          "a dumb thing",
+          "nonsense",
+          "stupidity"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.chiant",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "chiant, chiante",
+        "promptIsTarget": true,
+        "answers": [
+          "really annoying",
+          "annoying",
+          "a pain in the ass",
+          "pain in the ass",
+          "boring as hell",
+          "damn annoying",
+          "boring",
+          "damn boring"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.faire-chier",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1700,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "faire chier",
+        "promptIsTarget": true,
+        "answers": [
+          "to piss off",
+          "piss off",
+          "to piss someone off",
+          "piss someone off",
+          "to annoy the hell out of",
+          "annoy the hell out of",
+          "to annoy",
+          "annoy",
+          "to bug",
+          "bug",
+          "to bore stiff",
+          "bore stiff"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.emmerder",
+    "type": "word",
+    "level": "B1",
+    "rank": 2000,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "emmerder",
+        "promptIsTarget": true,
+        "answers": [
+          "to annoy, to bother",
+          "annoy, to bother",
+          "to annoy",
+          "annoy",
+          "to bother",
+          "bother",
+          "to piss off",
+          "piss off",
+          "to bug",
+          "bug",
+          "to annoy the hell out of",
+          "annoy the hell out of",
+          "to pester",
+          "pester"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.je-m-en-fous",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1500,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "je m’en fous",
+        "promptIsTarget": true,
+        "answers": [
+          "I do not give a damn",
+          "I don’t give a damn",
+          "I don’t give a shit",
+          "I do not give a shit",
+          "I don’t care",
+          "I do not care",
+          "I don’t give a fuck"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.foutu",
+    "type": "word",
+    "level": "B1",
+    "rank": 1600,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "foutu, foutue",
+        "promptIsTarget": true,
+        "answers": [
+          "done for, wrecked",
+          "done for",
+          "wrecked",
+          "screwed",
+          "ruined",
+          "finished",
+          "fucked",
+          "busted",
+          "shot",
+          "broken"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.bordel",
+    "type": "word",
+    "level": "B1",
+    "rank": 1800,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le bordel",
+        "promptIsTarget": true,
+        "answers": [
+          "mess, chaos",
+          "mess",
+          "chaos",
+          "the mess",
+          "the chaos",
+          "a mess",
+          "brothel",
+          "a brothel",
+          "a goddamn mess",
+          "shambles"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.degueulasse",
+    "type": "word",
+    "level": "B1",
+    "rank": 2200,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dégueulasse",
+        "promptIsTarget": true,
+        "answers": [
+          "disgusting",
+          "gross",
+          "revolting",
+          "foul",
+          "filthy",
+          "vile",
+          "nasty"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.engueuler",
+    "type": "word",
+    "level": "B1",
+    "rank": 2300,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "engueuler",
+        "promptIsTarget": true,
+        "answers": [
+          "to yell at, to tell off",
+          "yell at, to tell off",
+          "to yell at",
+          "yell at",
+          "to tell off",
+          "tell off",
+          "to chew out",
+          "chew out",
+          "to bawl out",
+          "bawl out",
+          "to give hell",
+          "give hell",
+          "to shout at",
+          "shout at",
+          "to scold",
+          "scold"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.word.con",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "con, conne",
+        "promptIsTarget": true,
+        "answers": [
+          "stupid, idiot",
+          "stupid",
+          "idiot",
+          "asshole",
+          "dumb",
+          "damn stupid",
+          "dumbass",
+          "an idiot",
+          "an asshole",
+          "jerk",
+          "moron"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.gueule",
+    "type": "word",
+    "level": "B1",
+    "rank": 1500,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "la gueule",
+        "promptIsTarget": true,
+        "answers": [
+          "mouth, face",
+          "mouth",
+          "face",
+          "the mouth",
+          "the face",
+          "the mouth of an animal",
+          "mouth of an animal",
+          "trap",
+          "mug",
+          "muzzle",
+          "jaws"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.ta-gueule",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1700,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "Ta gueule !",
+        "promptIsTarget": true,
+        "answers": [
+          "Shut up! (very rude)",
+          "Shut up!",
+          "shut up",
+          "Shut the fuck up!",
+          "Shut the hell up!",
+          "Shut your trap!",
+          "Shut your face!",
+          "shut your mouth"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.salaud",
+    "type": "word",
+    "level": "B1",
+    "rank": 2100,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le salaud",
+        "promptIsTarget": true,
+        "answers": [
+          "bastard",
+          "the bastard",
+          "a bastard",
+          "son of a bitch",
+          "asshole",
+          "swine",
+          "scumbag"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.oups",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2800,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "oups",
+        "promptIsTarget": true,
+        "answers": [
+          "oops",
+          "oops!",
+          "whoops",
+          "oh dear"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "oops",
+        "answers": [
+          "oups",
+          "Oups"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.aie",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2600,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "aïe",
+        "promptIsTarget": true,
+        "answers": [
+          "ouch",
+          "ouch!",
+          "ow",
+          "oh no",
+          "ow!"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "ouch",
+        "answers": [
+          "aïe",
+          "Aïe",
+          "aie",
+          "Aie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bon-sang",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2900,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bon sang",
+        "promptIsTarget": true,
+        "answers": [
+          "for heaven’s sake",
+          "for goodness’ sake",
+          "for goodness sake",
+          "darn it",
+          "damn it",
+          "good grief",
+          "good heavens"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "for heaven’s sake (annoyed, and without a rude word)",
+        "answers": [
+          "bon sang",
+          "Bon sang",
+          "bon sang !",
+          "Bon sang !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.mon-dieu",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1100,
+    "section": "vulgar-words-and-their-strength-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mon Dieu",
+        "promptIsTarget": true,
+        "answers": [
+          "my God, goodness",
+          "my God",
+          "my goodness",
+          "goodness",
+          "oh my God",
+          "good heavens",
+          "good God",
+          "God",
+          "good Lord"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "my God (surprised or alarmed)",
+        "answers": [
+          "mon Dieu",
+          "Mon Dieu",
+          "mon Dieu !",
+          "Mon Dieu !",
+          "oh mon Dieu",
+          "Oh mon Dieu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.strength-of-vulgar-words",
+    "type": "construction",
+    "level": "B1",
+    "rank": 111,
+    "section": "vulgar-words-and-their-strength-fr",
+    "requires": [
+      "fr.word.vulgaire",
+      "fr.noun.gros-mot"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "That word is vulgar. Do not repeat it. (to a friend)",
+        "answers": [
+          "Ce mot est vulgaire. Ne le répète pas.",
+          "Ce mot est vulgaire. Le répète pas.",
+          "Ce mot-là est vulgaire. Ne le répète pas.",
+          "C’est un mot vulgaire. Ne le répète pas.",
+          "Ce mot est vulgaire, ne le répète pas."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.insult-or-exclamation",
+    "type": "construction",
+    "level": "B1",
+    "rank": 112,
+    "section": "vulgar-words-and-their-strength-fr",
+    "requires": [
+      "fr.verb.insulter"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Do not insult him! (to a friend)",
+        "answers": [
+          "Ne l’insulte pas !",
+          "L’insulte pas !"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.mild-words-that-stand-in",
+    "type": "construction",
+    "level": "B1",
+    "rank": 113,
+    "section": "vulgar-words-and-their-strength-fr",
+    "requires": [
+      "fr.chunk.je-m-en-fiche"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Put s’en ficher into the present.",
+        "prompt": "Mes parents s’en ___.",
+        "promptIsTarget": true,
+        "answers": [
+          "fichent",
+          "Fichent",
+          "Mes parents s’en fichent."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.families-of-vulgar-words",
+    "type": "construction",
+    "level": "B1",
+    "rank": 114,
+    "section": "vulgar-words-and-their-strength-fr",
+    "requires": [
+      "fr.word.merde",
+      "fr.word.con",
+      "fr.noun.gueule"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap with the ordinary verb that takes the place of the vulgar one. (gronder)",
+        "prompt": "Mon père m’a engueulé, c’est-à-dire qu’il m’a ___.",
+        "promptIsTarget": true,
+        "answers": [
+          "grondé",
+          "Grondé",
+          "m’a grondé",
+          "il m’a grondé",
+          "qu’il m’a grondé",
+          "Mon père m’a engueulé, c’est-à-dire qu’il m’a grondé.",
+          "Mon père m’a grondé."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.reporting-a-swear-word",
+    "type": "construction",
+    "level": "B1",
+    "rank": 115,
+    "section": "vulgar-words-and-their-strength-fr",
+    "requires": [
+      "fr.noun.gros-mot"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Excuse me, it slipped out.",
+        "answers": [
+          "Excuse-moi, ça m’a échappé.",
+          "Excuse-moi, cela m’a échappé.",
+          "Excusez-moi, ça m’a échappé.",
+          "Excusez-moi, cela m’a échappé.",
+          "Pardon, ça m’a échappé.",
+          "Pardon, cela m’a échappé.",
+          "Désolé, ça m’a échappé.",
+          "Désolé, cela m’a échappé.",
+          "Désolée, ça m’a échappé.",
+          "Désolée, cela m’a échappé."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.stp",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2500,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "stp",
+        "promptIsTarget": true,
+        "answers": [
+          "please",
+          "please (to a friend)",
+          "if you please"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "stp",
+        "promptIsTarget": true,
+        "answers": [
+          "s’il te plaît",
+          "S’il te plaît"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.svp",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2501,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "svp",
+        "promptIsTarget": true,
+        "answers": [
+          "please",
+          "please (with vous)",
+          "if you please"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "svp",
+        "promptIsTarget": true,
+        "answers": [
+          "s’il vous plaît",
+          "S’il vous plaît"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.mdr",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2502,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "mdr",
+        "promptIsTarget": true,
+        "answers": [
+          "LOL",
+          "lol",
+          "dead from laughing",
+          "dying of laughter",
+          "dying laughing",
+          "LMAO",
+          "ha ha",
+          "haha"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "mdr",
+        "promptIsTarget": true,
+        "answers": [
+          "mort de rire",
+          "Mort de rire",
+          "morte de rire",
+          "Morte de rire"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bcp",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2503,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bcp",
+        "promptIsTarget": true,
+        "answers": [
+          "a lot",
+          "very much",
+          "much",
+          "many",
+          "lots"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "bcp",
+        "promptIsTarget": true,
+        "answers": [
+          "beaucoup",
+          "Beaucoup"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tkt",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2504,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tkt",
+        "promptIsTarget": true,
+        "answers": [
+          "don’t worry",
+          "do not worry",
+          "no worries"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "tkt",
+        "promptIsTarget": true,
+        "answers": [
+          "t’inquiète",
+          "T’inquiète",
+          "t’inquiète pas",
+          "T’inquiète pas",
+          "ne t’inquiète pas",
+          "Ne t’inquiète pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.jsp",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2505,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "jsp",
+        "promptIsTarget": true,
+        "answers": [
+          "I don’t know",
+          "I do not know",
+          "dunno",
+          "IDK",
+          "idk"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "jsp",
+        "promptIsTarget": true,
+        "answers": [
+          "je sais pas",
+          "Je sais pas",
+          "je ne sais pas",
+          "Je ne sais pas",
+          "j’sais pas",
+          "J’sais pas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.pk",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2506,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "pk",
+        "promptIsTarget": true,
+        "answers": [
+          "why"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "pk",
+        "promptIsTarget": true,
+        "answers": [
+          "pourquoi",
+          "Pourquoi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.dsl",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2507,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dsl",
+        "promptIsTarget": true,
+        "answers": [
+          "sorry",
+          "I’m sorry",
+          "I am sorry"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "dsl",
+        "promptIsTarget": true,
+        "answers": [
+          "désolé",
+          "Désolé",
+          "désolée",
+          "Désolée"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.tjrs",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2508,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "tjrs",
+        "promptIsTarget": true,
+        "answers": [
+          "always, still",
+          "always",
+          "still"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "tjrs",
+        "promptIsTarget": true,
+        "answers": [
+          "toujours",
+          "Toujours"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.qqn",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2509,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "qqn",
+        "promptIsTarget": true,
+        "answers": [
+          "someone, anyone",
+          "someone",
+          "somebody",
+          "anyone",
+          "anybody"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "qqn",
+        "promptIsTarget": true,
+        "answers": [
+          "quelqu’un",
+          "Quelqu’un"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.cc",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2510,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cc",
+        "promptIsTarget": true,
+        "answers": [
+          "hi",
+          "hey",
+          "hello",
+          "hey there",
+          "hi there"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "cc",
+        "promptIsTarget": true,
+        "answers": [
+          "coucou",
+          "Coucou"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.a-plus-short",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2511,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "a+",
+        "promptIsTarget": true,
+        "answers": [
+          "see you later",
+          "later",
+          "see you",
+          "see ya",
+          "see ya later"
+        ]
+      },
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "a+",
+        "promptIsTarget": true,
+        "answers": [
+          "à plus",
+          "À plus",
+          "à plus tard",
+          "À plus tard"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.abreviation",
+    "type": "word",
+    "level": "B1",
+    "rank": 4200,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’abréviation (f.)",
+        "promptIsTarget": true,
+        "answers": [
+          "abbreviation",
+          "the abbreviation"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "abbreviation",
+        "answers": [
+          "l’abréviation (f.)",
+          "L’abréviation (f.)",
+          "l’abréviation",
+          "L’abréviation",
+          "une abréviation",
+          "Une abréviation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.emoji",
+    "type": "word",
+    "level": "B1",
+    "rank": 4600,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "l’émoji (m.)",
+        "promptIsTarget": true,
+        "answers": [
+          "emoji",
+          "the emoji"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "emoji",
+        "answers": [
+          "l’émoji (m.)",
+          "L’émoji (m.)",
+          "l’émoji",
+          "L’émoji",
+          "un émoji",
+          "Un émoji",
+          "l’emoji",
+          "L’emoji",
+          "un emoji",
+          "Un emoji"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.taper",
+    "type": "word",
+    "level": "B1",
+    "rank": 1300,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "taper",
+        "promptIsTarget": true,
+        "answers": [
+          "to type, to hit",
+          "to type",
+          "type",
+          "to hit",
+          "hit",
+          "to type in",
+          "type in",
+          "to knock",
+          "knock"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to type (on a keyboard)",
+        "answers": [
+          "taper",
+          "Taper",
+          "dactylographier",
+          "Dactylographier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.clavier",
+    "type": "word",
+    "level": "B1",
+    "rank": 3500,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le clavier",
+        "promptIsTarget": true,
+        "answers": [
+          "keyboard",
+          "the keyboard"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "keyboard",
+        "answers": [
+          "le clavier",
+          "Le clavier",
+          "un clavier",
+          "Un clavier"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.lien",
+    "type": "word",
+    "level": "B1",
+    "rank": 900,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le lien",
+        "promptIsTarget": true,
+        "answers": [
+          "link",
+          "the link",
+          "tie",
+          "the tie",
+          "bond",
+          "the bond"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "link",
+        "answers": [
+          "le lien",
+          "Le lien",
+          "un lien",
+          "Un lien"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.cliquer",
+    "type": "word",
+    "level": "B1",
+    "rank": 3200,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "cliquer",
+        "promptIsTarget": true,
+        "answers": [
+          "to click",
+          "click",
+          "to click on",
+          "click on"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to click",
+        "answers": [
+          "cliquer",
+          "Cliquer",
+          "cliquer sur",
+          "Cliquer sur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.telecharger",
+    "type": "word",
+    "level": "B1",
+    "rank": 3000,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "télécharger",
+        "promptIsTarget": true,
+        "answers": [
+          "to download",
+          "download"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to download",
+        "answers": [
+          "télécharger",
+          "Télécharger"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.en-ligne",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 1500,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "en ligne",
+        "promptIsTarget": true,
+        "answers": [
+          "online",
+          "on line",
+          "on the internet",
+          "on the Internet"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "online",
+        "answers": [
+          "en ligne",
+          "En ligne",
+          "sur internet",
+          "Sur internet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.reseau-social",
+    "type": "word",
+    "level": "B1",
+    "rank": 2600,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le réseau social, les réseaux sociaux",
+        "promptIsTarget": true,
+        "answers": [
+          "social network",
+          "the social network",
+          "social media",
+          "the social media",
+          "social network, social networks",
+          "the social network, social networks",
+          "social networking site",
+          "the social networking site"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "social network, with its plural",
+        "answers": [
+          "le réseau social, les réseaux sociaux",
+          "Le réseau social, les réseaux sociaux",
+          "le réseau social",
+          "Le réseau social",
+          "un réseau social",
+          "Un réseau social",
+          "les réseaux sociaux",
+          "Les réseaux sociaux",
+          "des réseaux sociaux",
+          "Des réseaux sociaux",
+          "un réseau social, des réseaux sociaux",
+          "Un réseau social, des réseaux sociaux"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.noun.mot-de-passe",
+    "type": "word",
+    "level": "B1",
+    "rank": 2700,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "le mot de passe",
+        "promptIsTarget": true,
+        "answers": [
+          "password",
+          "the password"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French, with its article.",
+        "prompt": "password",
+        "answers": [
+          "le mot de passe",
+          "Le mot de passe",
+          "un mot de passe",
+          "Un mot de passe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.s-abonner",
+    "type": "word",
+    "level": "B1",
+    "rank": 3300,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "s’abonner (à)",
+        "promptIsTarget": true,
+        "answers": [
+          "to subscribe (to), to follow",
+          "to subscribe",
+          "subscribe",
+          "to subscribe to",
+          "subscribe to",
+          "to follow",
+          "follow",
+          "to sign up for",
+          "sign up for",
+          "to follow (a person on a network)"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to subscribe (to)",
+        "answers": [
+          "s’abonner (à)",
+          "S’abonner (à)",
+          "s’abonner",
+          "S’abonner",
+          "s’abonner à",
+          "S’abonner à"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.verb.divulgacher",
+    "type": "word",
+    "level": "B1",
+    "rank": 9000,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "divulgâcher",
+        "promptIsTarget": true,
+        "answers": [
+          "to spoil (the end of a story)",
+          "to spoil",
+          "spoil",
+          "to spoil the end",
+          "spoil the end",
+          "to spoil the ending",
+          "spoil the ending",
+          "to give away the ending",
+          "give away the ending",
+          "to give away the end",
+          "give away the end"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "to spoil (the end of a story), with the word from Quebec",
+        "answers": [
+          "divulgâcher",
+          "Divulgâcher",
+          "spoiler",
+          "Spoiler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.a-plus",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2800,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "à plus",
+        "promptIsTarget": true,
+        "answers": [
+          "see you later",
+          "later",
+          "see you",
+          "see ya",
+          "see you soon"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "see you later (to a friend, in two words)",
+        "answers": [
+          "à plus",
+          "À plus",
+          "à plus tard",
+          "À plus tard",
+          "à tout à l’heure",
+          "À tout à l’heure",
+          "à bientôt",
+          "À bientôt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.bisous",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2900,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "bisous",
+        "promptIsTarget": true,
+        "answers": [
+          "kisses, love",
+          "kisses",
+          "love",
+          "lots of love",
+          "kisses!",
+          "hugs and kisses",
+          "XO",
+          "xoxo"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "kisses, love (at the end of a message to family or a close friend)",
+        "answers": [
+          "bisous",
+          "Bisous",
+          "bises",
+          "Bises",
+          "gros bisous",
+          "Gros bisous",
+          "bisou",
+          "Bisou",
+          "grosses bises",
+          "Grosses bises"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.dac",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 3400,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "dac",
+        "promptIsTarget": true,
+        "answers": [
+          "OK",
+          "okay",
+          "all right",
+          "alright",
+          "sure",
+          "agreed"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "OK (d’accord, cut short)",
+        "answers": [
+          "dac",
+          "Dac",
+          "d’ac",
+          "D’ac",
+          "d’acc",
+          "D’acc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.chunk.c-est-parti",
+    "type": "chunk",
+    "level": "B1",
+    "rank": 2300,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "recognition": {
+        "instruction": "Give the English.",
+        "prompt": "c’est parti",
+        "promptIsTarget": true,
+        "answers": [
+          "here we go",
+          "off we go",
+          "let’s go",
+          "let’s get started",
+          "we’re off",
+          "let’s start",
+          "and we’re off"
+        ]
+      },
+      "production": {
+        "instruction": "Give the French.",
+        "prompt": "here we go (a thing is starting)",
+        "answers": [
+          "c’est parti",
+          "C’est parti"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.message-written-as-speech",
+    "type": "construction",
+    "level": "B1",
+    "rank": 115,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "production": {
+        "instruction": "Write the sentence in full, with ne.",
+        "prompt": "j’ai pas le lien",
+        "promptIsTarget": true,
+        "answers": [
+          "Je n’ai pas le lien."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.how-a-word-is-shortened",
+    "type": "construction",
+    "level": "B1",
+    "rank": 116,
+    "section": "text-messages-and-internet-fr",
+    "requires": [
+      "fr.chunk.bcp"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "rdv",
+        "promptIsTarget": true,
+        "answers": [
+          "rendez-vous",
+          "Rendez-vous",
+          "le rendez-vous",
+          "un rendez-vous"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.letter-for-a-sound",
+    "type": "construction",
+    "level": "B1",
+    "rank": 117,
+    "section": "text-messages-and-internet-fr",
+    "cards": {
+      "production": {
+        "instruction": "Write the full form.",
+        "prompt": "a 2m1",
+        "promptIsTarget": true,
+        "answers": [
+          "à demain",
+          "À demain"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.message-to-whom",
+    "type": "construction",
+    "level": "B1",
+    "rank": 118,
+    "section": "text-messages-and-internet-fr",
+    "requires": [
+      "fr.noun.lien"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Translate into French.",
+        "prompt": "Could you send me the link, please? (to a stranger)",
+        "answers": [
+          "Pourriez-vous m’envoyer le lien, s’il vous plaît ?",
+          "Est-ce que vous pourriez m’envoyer le lien, s’il vous plaît ?",
+          "Vous pourriez m’envoyer le lien, s’il vous plaît ?",
+          "Pouvez-vous m’envoyer le lien, s’il vous plaît ?",
+          "Est-ce que vous pouvez m’envoyer le lien, s’il vous plaît ?",
+          "S’il vous plaît, pourriez-vous m’envoyer le lien ?",
+          "Pourriez-vous, s’il vous plaît, m’envoyer le lien ?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fr.rule.words-for-the-internet",
+    "type": "construction",
+    "level": "B1",
+    "rank": 119,
+    "section": "text-messages-and-internet-fr",
+    "requires": [
+      "fr.verb.telecharger"
+    ],
+    "cards": {
+      "production": {
+        "instruction": "Fill in the gap. Put the verb in parentheses into the present.",
+        "prompt": "Nous ___ une application. (télécharger)",
+        "promptIsTarget": true,
+        "answers": [
+          "téléchargeons",
+          "Téléchargeons",
+          "nous téléchargeons",
+          "Nous téléchargeons",
+          "Nous téléchargeons une application."
+        ]
+      }
+    }
   }
 ]
