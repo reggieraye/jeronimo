@@ -1,0 +1,1200 @@
+{
+  "id": "unit-b1-8-review",
+  "title": "Review Test",
+  "parts": [
+    {
+      "kind": "test",
+      "title": "Test: everyday speech",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Un ami parle vite. Écrivez chaque phrase en entier, avec les formes complètes et avec « ne » s’il manque. Gardez l’ordre des mots. Par exemple, « T’as pas faim ? » devient « Tu n’as pas faim ? »",
+                "english": "A friend is talking fast. Write each sentence in full, with the full forms and with *ne* where it is missing. Keep the order of the words. For example, *T’as pas faim ?* becomes *Tu n’as pas faim ?*"
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "T’écoutes rien !",
+                  "answers": [
+                    "Tu n’écoutes rien !"
+                  ],
+                  "items": [
+                    "fr.rule.dropped-ne-in-speech",
+                    "fr.rule.short-forms-t-y-a-faut"
+                  ]
+                },
+                {
+                  "prompt": "Y a jamais de place ici.",
+                  "answers": [
+                    "Il n’y a jamais de place ici."
+                  ],
+                  "items": [
+                    "fr.rule.short-forms-t-y-a-faut",
+                    "fr.chunk.y-a"
+                  ]
+                },
+                {
+                  "prompt": "Chais pas conduire.",
+                  "answers": [
+                    "Je ne sais pas conduire."
+                  ],
+                  "items": [
+                    "fr.rule.weak-e-in-fast-speech",
+                    "fr.chunk.chais-pas"
+                  ]
+                },
+                {
+                  "prompt": "Faut pas articuler comme ça.",
+                  "answers": [
+                    "Il ne faut pas articuler comme ça."
+                  ],
+                  "items": [
+                    "fr.rule.short-forms-t-y-a-faut",
+                    "fr.chunk.faut",
+                    "fr.verb.articuler"
+                  ]
+                },
+                {
+                  "prompt": "Chuis pas chez moi.",
+                  "answers": [
+                    "Je ne suis pas chez moi."
+                  ],
+                  "items": [
+                    "fr.rule.weak-e-in-fast-speech",
+                    "fr.rule.dropped-ne-in-speech"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Récrivez la question pour la personne entre parenthèses. À un ami, dites « tu » sans « est-ce que », et mettez le mot interrogatif à la fin. À un inconnu, dites « vous », mettez le mot interrogatif au début, et utilisez « est-ce que » ou l’inversion.",
+                "english": "Write the question again for the person in parentheses. To a friend, say *tu* without *est-ce que*, and put the question word at the end. To a stranger, say *vous*, put the question word at the beginning, and use *est-ce que* or inversion."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "Tu finis quand ? (à un inconnu)",
+                  "answers": [
+                    "Quand est-ce que vous finissez ?",
+                    "Quand finissez-vous ?"
+                  ],
+                  "items": [
+                    "fr.rule.question-to-a-stranger"
+                  ]
+                },
+                {
+                  "prompt": "Tu lis quoi ? (à un inconnu)",
+                  "answers": [
+                    "Qu’est-ce que vous lisez ?",
+                    "Que lisez-vous ?"
+                  ],
+                  "items": [
+                    "fr.rule.question-to-a-stranger",
+                    "fr.rule.quoi-last-and-pourquoi-first"
+                  ]
+                },
+                {
+                  "prompt": "Pourquoi tu cries ? (à un inconnu)",
+                  "answers": [
+                    "Pourquoi est-ce que vous criez ?",
+                    "Pourquoi criez-vous ?"
+                  ],
+                  "items": [
+                    "fr.rule.question-to-a-stranger",
+                    "fr.rule.quoi-last-and-pourquoi-first"
+                  ]
+                },
+                {
+                  "prompt": "Tu penses à qui ? (à un inconnu)",
+                  "answers": [
+                    "À qui est-ce que vous pensez ?",
+                    "À qui pensez-vous ?"
+                  ],
+                  "items": [
+                    "fr.rule.question-to-a-stranger"
+                  ]
+                },
+                {
+                  "prompt": "De quoi est-ce que tu rêves ? (à un ami)",
+                  "answers": [
+                    "Tu rêves de quoi ?"
+                  ],
+                  "items": [
+                    "fr.rule.question-word-last",
+                    "fr.rule.quoi-last-and-pourquoi-first"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Vous parlez à une personne que vous ne connaissez pas. Complétez la phrase avec le mot courant qui veut dire la même chose que le mot familier entre parenthèses. Choisissez dans cette liste : « drôle », « enfants », « ri », « vêtements », « voiture ». Utilisez chaque mot une seule fois. Écrivez le mot, ou toute la phrase.",
+                "english": "You are talking to a person you do not know. Fill in the gap with the standard word that means the same as the familiar word in parentheses. Choose from this list: *drôle*, *enfants*, *ri*, *vêtements*, *voiture*. Use each word only once. Write the word, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "La ___ de ma voisine est en panne. (bagnole)",
+                  "answers": [
+                    "voiture",
+                    "Voiture",
+                    "La voiture de ma voisine est en panne."
+                  ],
+                  "items": [
+                    "fr.noun.bagnole",
+                    "fr.rule.familiar-word-beside-the-standard"
+                  ]
+                },
+                {
+                  "prompt": "Ces ___ sont trop petits pour moi. (fringues)",
+                  "answers": [
+                    "vêtements",
+                    "Vêtements",
+                    "Ces vêtements sont trop petits pour moi."
+                  ],
+                  "items": [
+                    "fr.noun.fringues",
+                    "fr.rule.familiar-word-beside-the-standard"
+                  ]
+                },
+                {
+                  "prompt": "Votre histoire est très ___. (marrante)",
+                  "answers": [
+                    "drôle",
+                    "Drôle",
+                    "Votre histoire est très drôle."
+                  ],
+                  "items": [
+                    "fr.word.marrant",
+                    "fr.rule.familiar-word-beside-the-standard"
+                  ]
+                },
+                {
+                  "prompt": "Les ___ jouent dans le jardin. (gamins)",
+                  "answers": [
+                    "enfants",
+                    "Enfants",
+                    "Les enfants jouent dans le jardin."
+                  ],
+                  "items": [
+                    "fr.noun.gamin",
+                    "fr.rule.familiar-word-beside-the-standard"
+                  ]
+                },
+                {
+                  "prompt": "Nous avons beaucoup ___ pendant ce film. (rigolé)",
+                  "answers": [
+                    "ri",
+                    "Ri",
+                    "Nous avons beaucoup ri pendant ce film."
+                  ],
+                  "items": [
+                    "fr.verb.rigoler",
+                    "fr.rule.familiar-word-beside-the-standard"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Vous êtes au travail, et vous parlez à une collègue. Une des deux phrases a un mot vulgaire. Laquelle pouvez-vous dire à votre collègue ? Écrivez « a » ou « b ».",
+                "english": "You are at work, and you are talking to a colleague. One of the two sentences has a vulgar word. Which one can you say to your colleague? Write *a* or *b*."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "a) Ce café est dégueulasse. b) Ce café est très mauvais.",
+                  "answers": [
+                    "b",
+                    "B",
+                    "b)",
+                    "B)",
+                    "Ce café est très mauvais.",
+                    "b) Ce café est très mauvais."
+                  ],
+                  "items": [
+                    "fr.word.degueulasse",
+                    "fr.rule.strength-of-vulgar-words"
+                  ]
+                },
+                {
+                  "prompt": "a) Quel désordre dans ce bureau ! b) Quel bordel dans ce bureau !",
+                  "answers": [
+                    "a",
+                    "A",
+                    "a)",
+                    "A)",
+                    "Quel désordre dans ce bureau !",
+                    "a) Quel désordre dans ce bureau !"
+                  ],
+                  "items": [
+                    "fr.rule.strength-of-vulgar-words"
+                  ]
+                },
+                {
+                  "prompt": "a) Mon ordinateur est foutu. b) Mon ordinateur est cassé.",
+                  "answers": [
+                    "b",
+                    "B",
+                    "b)",
+                    "B)",
+                    "Mon ordinateur est cassé.",
+                    "b) Mon ordinateur est cassé."
+                  ],
+                  "items": [
+                    "fr.word.foutu",
+                    "fr.rule.strength-of-vulgar-words"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Complétez la phrase. À la place du mot vulgaire entre parenthèses, mettez le mot léger qui commence par le même son : « fiche », « mince » ou « punaise ». Utilisez chaque mot une seule fois. Écrivez le mot, ou toute la phrase.",
+                "english": "Fill in the gap. In the place of the vulgar word in parentheses, put the mild word that begins with the same sound, *fiche*, *mince*, or *punaise*. Use each word only once. Write the word, or the whole sentence."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "___, le magasin est déjà fermé ! (putain)",
+                  "answers": [
+                    "punaise",
+                    "Punaise",
+                    "Punaise, le magasin est déjà fermé !",
+                    "punaise, le magasin est déjà fermé !"
+                  ],
+                  "items": [
+                    "fr.chunk.punaise",
+                    "fr.rule.mild-words-that-stand-in"
+                  ]
+                },
+                {
+                  "prompt": "Prends la dernière place, je m’en ___. (fous)",
+                  "answers": [
+                    "fiche",
+                    "Fiche",
+                    "m’en fiche",
+                    "M’en fiche",
+                    "je m’en fiche",
+                    "Je m’en fiche",
+                    "Prends la dernière place, je m’en fiche."
+                  ],
+                  "items": [
+                    "fr.chunk.je-m-en-fiche",
+                    "fr.rule.mild-words-that-stand-in"
+                  ]
+                },
+                {
+                  "prompt": "___, j’ai cassé une assiette ! (merde)",
+                  "answers": [
+                    "mince",
+                    "Mince",
+                    "Mince, j’ai cassé une assiette !",
+                    "mince, j’ai cassé une assiette !"
+                  ],
+                  "items": [
+                    "fr.rule.mild-words-that-stand-in"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Un ami vous écrit. Récrivez son message en entier, avec une majuscule, tous les mots, les accents et « ne ». Gardez l’ordre des mots. Par exemple, « g pas faim » devient « Je n’ai pas faim ».",
+                "english": "A friend is writing to you. Write out the message in full, with a capital letter, all the words, the accents, and *ne*. Keep the order of the words. For example, *g pas faim* becomes *Je n’ai pas faim*."
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "g pas ton adresse",
+                  "answers": [
+                    "Je n’ai pas ton adresse."
+                  ],
+                  "items": [
+                    "fr.rule.letter-for-a-sound",
+                    "fr.rule.message-written-as-speech"
+                  ]
+                },
+                {
+                  "prompt": "jsp pk il rit",
+                  "answers": [
+                    "Je ne sais pas pourquoi il rit."
+                  ],
+                  "items": [
+                    "fr.chunk.jsp",
+                    "fr.chunk.pk",
+                    "fr.rule.how-a-word-is-shortened"
+                  ]
+                },
+                {
+                  "prompt": "qqn vient 2m1 ?",
+                  "answers": [
+                    "Quelqu’un vient demain ?"
+                  ],
+                  "items": [
+                    "fr.chunk.qqn",
+                    "fr.rule.letter-for-a-sound"
+                  ]
+                },
+                {
+                  "prompt": "dsl, g oublié le rdv (une femme écrit)",
+                  "answers": [
+                    "Désolée, j’ai oublié le rendez-vous."
+                  ],
+                  "items": [
+                    "fr.chunk.dsl",
+                    "fr.rule.how-a-word-is-shortened",
+                    "fr.rule.letter-for-a-sound"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Un ami vous a écrit ces messages. Demandez la même chose à votre propriétaire. Commencez par « Pourriez-vous », et finissez par « s’il vous plaît ». Écrivez tous les mots en entier. Par exemple, « tu peux m’écrire stp ? » devient « Pourriez-vous m’écrire, s’il vous plaît ? ».",
+                "english": "A friend has written you these messages. Ask your landlord for the same thing. Begin with *Pourriez-vous*, and end with *s’il vous plaît*. Write every word in full. For example, *tu peux m’écrire stp ?* becomes *Pourriez-vous m’écrire, s’il vous plaît ?*"
+              },
+              "fixed": true,
+              "prompts": [
+                {
+                  "prompt": "tu peux fermer la porte stp ?",
+                  "answers": [
+                    "Pourriez-vous fermer la porte, s’il vous plaît ?"
+                  ],
+                  "items": [
+                    "fr.rule.message-to-whom",
+                    "fr.chunk.stp"
+                  ]
+                },
+                {
+                  "prompt": "tu peux me donner ton numéro stp ?",
+                  "answers": [
+                    "Pourriez-vous me donner votre numéro, s’il vous plaît ?"
+                  ],
+                  "items": [
+                    "fr.rule.message-to-whom",
+                    "fr.chunk.stp"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en français. Écrivez les formes complètes, avec « ne ».",
+                "english": "Translate into French. Write the full forms, with *ne*."
+              },
+              "prompts": [
+                {
+                  "prompt": "No one mumbles in this class.",
+                  "answers": [
+                    "Personne ne marmonne dans cette classe.",
+                    "Personne ne marmonne dans ce cours.",
+                    "Personne ne marmonne dans cette classe-ci.",
+                    "Personne ne marmonne dans cette classe-là.",
+                    "Dans cette classe, personne ne marmonne.",
+                    "Dans ce cours, personne ne marmonne."
+                  ],
+                  "items": [
+                    "fr.verb.marmonner",
+                    "fr.rule.where-ne-stays"
+                  ]
+                },
+                {
+                  "prompt": "What does this word mean?",
+                  "answers": [
+                    "Ce mot veut dire quoi ?",
+                    "Ça veut dire quoi, ce mot ?",
+                    "Il veut dire quoi, ce mot ?",
+                    "Qu’est-ce que ce mot veut dire ?",
+                    "Qu’est-ce que veut dire ce mot ?",
+                    "Qu’est-ce que ça veut dire, ce mot ?",
+                    "Que veut dire ce mot ?",
+                    "Ce mot signifie quoi ?",
+                    "Qu’est-ce que ce mot signifie ?",
+                    "Qu’est-ce que signifie ce mot ?",
+                    "Que signifie ce mot ?"
+                  ],
+                  "items": [
+                    "fr.chunk.ca-veut-dire-quoi",
+                    "fr.rule.question-word-last"
+                  ]
+                },
+                {
+                  "prompt": "My cousin is curious, and she questions everyone. (The cousin is a woman.)",
+                  "answers": [
+                    "Ma cousine est curieuse, et elle interroge tout le monde.",
+                    "Ma cousine est curieuse, et interroge tout le monde.",
+                    "Ma cousine est curieuse, et elle questionne tout le monde.",
+                    "Ma cousine est curieuse, et questionne tout le monde.",
+                    "Ma cousine est curieuse, et elle pose des questions à tout le monde.",
+                    "Ma cousine est curieuse, et pose des questions à tout le monde."
+                  ],
+                  "items": [
+                    "fr.word.curieux",
+                    "fr.verb.interroger",
+                    "fr.rule.interroger-survivre-se-meler"
+                  ]
+                },
+                {
+                  "prompt": "This apartment is ugly, but it is not expensive.",
+                  "answers": [
+                    "Cet appart est moche, mais il n’est pas cher.",
+                    "Cet appart est moche, mais ce n’est pas cher.",
+                    "Cet appart est moche, mais il ne coûte pas cher.",
+                    "Cet appart est laid, mais il n’est pas cher.",
+                    "Cet appart est laid, mais ce n’est pas cher.",
+                    "Cet appart est laid, mais il ne coûte pas cher.",
+                    "Cet appartement est moche, mais il n’est pas cher.",
+                    "Cet appartement est moche, mais ce n’est pas cher.",
+                    "Cet appartement est moche, mais il ne coûte pas cher.",
+                    "Cet appartement est laid, mais il n’est pas cher.",
+                    "Cet appartement est laid, mais ce n’est pas cher.",
+                    "Cet appartement est laid, mais il ne coûte pas cher."
+                  ],
+                  "items": [
+                    "fr.noun.appart",
+                    "fr.word.moche",
+                    "fr.rule.words-cut-short"
+                  ]
+                },
+                {
+                  "prompt": "My brother got worked up, and he said a swear word.",
+                  "answers": [
+                    "Mon frère s’est énervé, et il a dit un gros mot.",
+                    "Mon frère s’est énervé, et il a juré.",
+                    "Mon frère s’est énervé, et a dit un gros mot.",
+                    "Mon frère s’est énervé, et a juré.",
+                    "Mon frère s’est fâché, et il a dit un gros mot.",
+                    "Mon frère s’est fâché, et il a juré.",
+                    "Mon frère s’est fâché, et a dit un gros mot.",
+                    "Mon frère s’est fâché, et a juré.",
+                    "Mon frère s’est mis en colère, et il a dit un gros mot.",
+                    "Mon frère s’est mis en colère, et il a juré.",
+                    "Mon frère s’est mis en colère, et a dit un gros mot.",
+                    "Mon frère s’est mis en colère, et a juré."
+                  ],
+                  "items": [
+                    "fr.verb.s-enerver",
+                    "fr.noun.gros-mot",
+                    "fr.rule.reporting-a-swear-word"
+                  ]
+                },
+                {
+                  "prompt": "I cannot download the photos, because the link does not work.",
+                  "answers": [
+                    "Je ne peux pas télécharger les photos, parce que le lien ne marche pas.",
+                    "Je ne peux pas télécharger les photos, parce que le lien ne fonctionne pas.",
+                    "Je ne peux pas télécharger les photos, car le lien ne marche pas.",
+                    "Je ne peux pas télécharger les photos, car le lien ne fonctionne pas.",
+                    "Je n’arrive pas à télécharger les photos, parce que le lien ne marche pas.",
+                    "Je n’arrive pas à télécharger les photos, parce que le lien ne fonctionne pas.",
+                    "Je n’arrive pas à télécharger les photos, car le lien ne marche pas.",
+                    "Je n’arrive pas à télécharger les photos, car le lien ne fonctionne pas.",
+                    "Je ne parviens pas à télécharger les photos, parce que le lien ne marche pas.",
+                    "Je ne parviens pas à télécharger les photos, parce que le lien ne fonctionne pas.",
+                    "Je ne parviens pas à télécharger les photos, car le lien ne marche pas.",
+                    "Je ne parviens pas à télécharger les photos, car le lien ne fonctionne pas."
+                  ],
+                  "items": [
+                    "fr.verb.telecharger",
+                    "fr.noun.lien",
+                    "fr.rule.words-for-the-internet"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Traduisez en anglais.",
+                "english": "Translate into English."
+              },
+              "prompts": [
+                {
+                  "prompt": "Ce mot est trop long, il faut le raccourcir.",
+                  "target": true,
+                  "answers": [
+                    "This word is too long. It has to be shortened.",
+                    "This word is too long. It must be shortened.",
+                    "This word is too long. It needs to be shortened.",
+                    "This word is too long. It should be shortened.",
+                    "This word is too long. We have to shorten it.",
+                    "This word is too long. We must shorten it.",
+                    "This word is too long. We need to shorten it.",
+                    "This word is too long. We should shorten it.",
+                    "This word is too long. You have to shorten it.",
+                    "This word is too long. You must shorten it.",
+                    "This word is too long. You need to shorten it.",
+                    "This word is too long. You should shorten it.",
+                    "This word is too long. One must shorten it.",
+                    "This word is too long. One has to shorten it.",
+                    "This word is too long. It is necessary to shorten it.",
+                    "This word is too long, and it has to be shortened.",
+                    "This word is too long, and it must be shortened.",
+                    "This word is too long, and it needs to be shortened.",
+                    "This word is too long, and it should be shortened.",
+                    "This word is too long, and we have to shorten it.",
+                    "This word is too long, and we must shorten it.",
+                    "This word is too long, and we need to shorten it.",
+                    "This word is too long, and we should shorten it.",
+                    "This word is too long, and you have to shorten it.",
+                    "This word is too long, and you must shorten it.",
+                    "This word is too long, and you need to shorten it.",
+                    "This word is too long, and you should shorten it.",
+                    "This word is too long, and one must shorten it.",
+                    "This word is too long, and one has to shorten it.",
+                    "This word is too long, and it is necessary to shorten it.",
+                    "This word is too long, so it has to be shortened.",
+                    "This word is too long, so it must be shortened.",
+                    "This word is too long, so it needs to be shortened.",
+                    "This word is too long, so it should be shortened.",
+                    "This word is too long, so we have to shorten it.",
+                    "This word is too long, so we must shorten it.",
+                    "This word is too long, so we need to shorten it.",
+                    "This word is too long, so we should shorten it.",
+                    "This word is too long, so you have to shorten it.",
+                    "This word is too long, so you must shorten it.",
+                    "This word is too long, so you need to shorten it.",
+                    "This word is too long, so you should shorten it.",
+                    "This word is too long, so one must shorten it.",
+                    "This word is too long, so one has to shorten it.",
+                    "This word is too long, so it is necessary to shorten it.",
+                    "That word is too long. It has to be shortened.",
+                    "That word is too long. It must be shortened.",
+                    "That word is too long. It needs to be shortened.",
+                    "That word is too long. It should be shortened.",
+                    "That word is too long. We have to shorten it.",
+                    "That word is too long. We must shorten it.",
+                    "That word is too long. We need to shorten it.",
+                    "That word is too long. We should shorten it.",
+                    "That word is too long. You have to shorten it.",
+                    "That word is too long. You must shorten it.",
+                    "That word is too long. You need to shorten it.",
+                    "That word is too long. You should shorten it.",
+                    "That word is too long. One must shorten it.",
+                    "That word is too long. One has to shorten it.",
+                    "That word is too long. It is necessary to shorten it.",
+                    "That word is too long, and it has to be shortened.",
+                    "That word is too long, and it must be shortened.",
+                    "That word is too long, and it needs to be shortened.",
+                    "That word is too long, and it should be shortened.",
+                    "That word is too long, and we have to shorten it.",
+                    "That word is too long, and we must shorten it.",
+                    "That word is too long, and we need to shorten it.",
+                    "That word is too long, and we should shorten it.",
+                    "That word is too long, and you have to shorten it.",
+                    "That word is too long, and you must shorten it.",
+                    "That word is too long, and you need to shorten it.",
+                    "That word is too long, and you should shorten it.",
+                    "That word is too long, and one must shorten it.",
+                    "That word is too long, and one has to shorten it.",
+                    "That word is too long, and it is necessary to shorten it.",
+                    "That word is too long, so it has to be shortened.",
+                    "That word is too long, so it must be shortened.",
+                    "That word is too long, so it needs to be shortened.",
+                    "That word is too long, so it should be shortened.",
+                    "That word is too long, so we have to shorten it.",
+                    "That word is too long, so we must shorten it.",
+                    "That word is too long, so we need to shorten it.",
+                    "That word is too long, so we should shorten it.",
+                    "That word is too long, so you have to shorten it.",
+                    "That word is too long, so you must shorten it.",
+                    "That word is too long, so you need to shorten it.",
+                    "That word is too long, so you should shorten it.",
+                    "That word is too long, so one must shorten it.",
+                    "That word is too long, so one has to shorten it.",
+                    "That word is too long, so it is necessary to shorten it."
+                  ],
+                  "items": [
+                    "fr.verb.raccourcir"
+                  ]
+                },
+                {
+                  "prompt": "Pourquoi tu t’étonnes de sa réponse ?",
+                  "target": true,
+                  "answers": [
+                    "Why are you surprised at his answer?",
+                    "Why are you surprised at his reply?",
+                    "Why are you surprised at his response?",
+                    "Why are you surprised at her answer?",
+                    "Why are you surprised at her reply?",
+                    "Why are you surprised at her response?",
+                    "Why are you surprised by his answer?",
+                    "Why are you surprised by his reply?",
+                    "Why are you surprised by his response?",
+                    "Why are you surprised by her answer?",
+                    "Why are you surprised by her reply?",
+                    "Why are you surprised by her response?",
+                    "Why are you astonished at his answer?",
+                    "Why are you astonished at his reply?",
+                    "Why are you astonished at his response?",
+                    "Why are you astonished at her answer?",
+                    "Why are you astonished at her reply?",
+                    "Why are you astonished at her response?",
+                    "Why are you astonished by his answer?",
+                    "Why are you astonished by his reply?",
+                    "Why are you astonished by his response?",
+                    "Why are you astonished by her answer?",
+                    "Why are you astonished by her reply?",
+                    "Why are you astonished by her response?",
+                    "Why are you amazed at his answer?",
+                    "Why are you amazed at his reply?",
+                    "Why are you amazed at his response?",
+                    "Why are you amazed at her answer?",
+                    "Why are you amazed at her reply?",
+                    "Why are you amazed at her response?",
+                    "Why are you amazed by his answer?",
+                    "Why are you amazed by his reply?",
+                    "Why are you amazed by his response?",
+                    "Why are you amazed by her answer?",
+                    "Why are you amazed by her reply?",
+                    "Why are you amazed by her response?",
+                    "Why does his answer surprise you?",
+                    "Why does his reply surprise you?",
+                    "Why does his response surprise you?",
+                    "Why does her answer surprise you?",
+                    "Why does her reply surprise you?",
+                    "Why does her response surprise you?"
+                  ],
+                  "items": [
+                    "fr.verb.s-etonner",
+                    "fr.rule.quoi-last-and-pourquoi-first"
+                  ]
+                },
+                {
+                  "prompt": "Le type du resto est vachement sympa.",
+                  "target": true,
+                  "answers": [
+                    "The guy from the restaurant is really nice.",
+                    "The guy from the restaurant is really friendly.",
+                    "The guy from the restaurant is really cool.",
+                    "The guy from the restaurant is really likable.",
+                    "The guy from the restaurant is very nice.",
+                    "The guy from the restaurant is very friendly.",
+                    "The guy from the restaurant is very cool.",
+                    "The guy from the restaurant is very likable.",
+                    "The guy from the restaurant is so nice.",
+                    "The guy from the restaurant is so friendly.",
+                    "The guy from the restaurant is so cool.",
+                    "The guy from the restaurant is so likable.",
+                    "The guy from the restaurant is super nice.",
+                    "The guy from the restaurant is super friendly.",
+                    "The guy from the restaurant is super cool.",
+                    "The guy from the restaurant is super likable.",
+                    "The guy from the restaurant is awfully nice.",
+                    "The guy from the restaurant is awfully friendly.",
+                    "The guy from the restaurant is awfully cool.",
+                    "The guy from the restaurant is awfully likable.",
+                    "The guy at the restaurant is really nice.",
+                    "The guy at the restaurant is really friendly.",
+                    "The guy at the restaurant is really cool.",
+                    "The guy at the restaurant is really likable.",
+                    "The guy at the restaurant is very nice.",
+                    "The guy at the restaurant is very friendly.",
+                    "The guy at the restaurant is very cool.",
+                    "The guy at the restaurant is very likable.",
+                    "The guy at the restaurant is so nice.",
+                    "The guy at the restaurant is so friendly.",
+                    "The guy at the restaurant is so cool.",
+                    "The guy at the restaurant is so likable.",
+                    "The guy at the restaurant is super nice.",
+                    "The guy at the restaurant is super friendly.",
+                    "The guy at the restaurant is super cool.",
+                    "The guy at the restaurant is super likable.",
+                    "The guy at the restaurant is awfully nice.",
+                    "The guy at the restaurant is awfully friendly.",
+                    "The guy at the restaurant is awfully cool.",
+                    "The guy at the restaurant is awfully likable.",
+                    "The guy in the restaurant is really nice.",
+                    "The guy in the restaurant is really friendly.",
+                    "The guy in the restaurant is really cool.",
+                    "The guy in the restaurant is really likable.",
+                    "The guy in the restaurant is very nice.",
+                    "The guy in the restaurant is very friendly.",
+                    "The guy in the restaurant is very cool.",
+                    "The guy in the restaurant is very likable.",
+                    "The guy in the restaurant is so nice.",
+                    "The guy in the restaurant is so friendly.",
+                    "The guy in the restaurant is so cool.",
+                    "The guy in the restaurant is so likable.",
+                    "The guy in the restaurant is super nice.",
+                    "The guy in the restaurant is super friendly.",
+                    "The guy in the restaurant is super cool.",
+                    "The guy in the restaurant is super likable.",
+                    "The guy in the restaurant is awfully nice.",
+                    "The guy in the restaurant is awfully friendly.",
+                    "The guy in the restaurant is awfully cool.",
+                    "The guy in the restaurant is awfully likable.",
+                    "The man from the restaurant is really nice.",
+                    "The man from the restaurant is really friendly.",
+                    "The man from the restaurant is really cool.",
+                    "The man from the restaurant is really likable.",
+                    "The man from the restaurant is very nice.",
+                    "The man from the restaurant is very friendly.",
+                    "The man from the restaurant is very cool.",
+                    "The man from the restaurant is very likable.",
+                    "The man from the restaurant is so nice.",
+                    "The man from the restaurant is so friendly.",
+                    "The man from the restaurant is so cool.",
+                    "The man from the restaurant is so likable.",
+                    "The man from the restaurant is super nice.",
+                    "The man from the restaurant is super friendly.",
+                    "The man from the restaurant is super cool.",
+                    "The man from the restaurant is super likable.",
+                    "The man from the restaurant is awfully nice.",
+                    "The man from the restaurant is awfully friendly.",
+                    "The man from the restaurant is awfully cool.",
+                    "The man from the restaurant is awfully likable.",
+                    "The man at the restaurant is really nice.",
+                    "The man at the restaurant is really friendly.",
+                    "The man at the restaurant is really cool.",
+                    "The man at the restaurant is really likable.",
+                    "The man at the restaurant is very nice.",
+                    "The man at the restaurant is very friendly.",
+                    "The man at the restaurant is very cool.",
+                    "The man at the restaurant is very likable.",
+                    "The man at the restaurant is so nice.",
+                    "The man at the restaurant is so friendly.",
+                    "The man at the restaurant is so cool.",
+                    "The man at the restaurant is so likable.",
+                    "The man at the restaurant is super nice.",
+                    "The man at the restaurant is super friendly.",
+                    "The man at the restaurant is super cool.",
+                    "The man at the restaurant is super likable.",
+                    "The man at the restaurant is awfully nice.",
+                    "The man at the restaurant is awfully friendly.",
+                    "The man at the restaurant is awfully cool.",
+                    "The man at the restaurant is awfully likable.",
+                    "The man in the restaurant is really nice.",
+                    "The man in the restaurant is really friendly.",
+                    "The man in the restaurant is really cool.",
+                    "The man in the restaurant is really likable.",
+                    "The man in the restaurant is very nice.",
+                    "The man in the restaurant is very friendly.",
+                    "The man in the restaurant is very cool.",
+                    "The man in the restaurant is very likable.",
+                    "The man in the restaurant is so nice.",
+                    "The man in the restaurant is so friendly.",
+                    "The man in the restaurant is so cool.",
+                    "The man in the restaurant is so likable.",
+                    "The man in the restaurant is super nice.",
+                    "The man in the restaurant is super friendly.",
+                    "The man in the restaurant is super cool.",
+                    "The man in the restaurant is super likable.",
+                    "The man in the restaurant is awfully nice.",
+                    "The man in the restaurant is awfully friendly.",
+                    "The man in the restaurant is awfully cool.",
+                    "The man in the restaurant is awfully likable.",
+                    "The restaurant guy is really nice.",
+                    "The restaurant guy is really friendly.",
+                    "The restaurant guy is really cool.",
+                    "The restaurant guy is very nice.",
+                    "The restaurant guy is very friendly.",
+                    "The restaurant guy is very cool."
+                  ],
+                  "items": [
+                    "fr.noun.type",
+                    "fr.noun.resto",
+                    "fr.word.vachement",
+                    "fr.word.sympa"
+                  ]
+                },
+                {
+                  "prompt": "La voisine a été grossière, mais je m’en fiche.",
+                  "target": true,
+                  "answers": [
+                    "The neighbor was rude, but I don’t care.",
+                    "The neighbor was rude, but I do not care.",
+                    "The neighbor was rude, but I couldn’t care less.",
+                    "The neighbor was rude, but I could not care less.",
+                    "The neighbor was rude, but I don’t care about it.",
+                    "The neighbor was coarse, but I don’t care.",
+                    "The neighbor was coarse, but I do not care.",
+                    "The neighbor was coarse, but I couldn’t care less.",
+                    "The neighbor was coarse, but I could not care less.",
+                    "The neighbor was coarse, but I don’t care about it.",
+                    "The neighbor was crude, but I don’t care.",
+                    "The neighbor was crude, but I do not care.",
+                    "The neighbor was crude, but I couldn’t care less.",
+                    "The neighbor was crude, but I could not care less.",
+                    "The neighbor was crude, but I don’t care about it.",
+                    "The neighbor was vulgar, but I don’t care.",
+                    "The neighbor was vulgar, but I do not care.",
+                    "The neighbor was vulgar, but I couldn’t care less.",
+                    "The neighbor was vulgar, but I could not care less.",
+                    "The neighbor was vulgar, but I don’t care about it.",
+                    "The neighbor has been rude, but I don’t care.",
+                    "The neighbor has been rude, but I do not care.",
+                    "The neighbor has been rude, but I couldn’t care less.",
+                    "The neighbor has been rude, but I could not care less.",
+                    "The neighbor has been rude, but I don’t care about it.",
+                    "The neighbor has been coarse, but I don’t care.",
+                    "The neighbor has been coarse, but I do not care.",
+                    "The neighbor has been coarse, but I couldn’t care less.",
+                    "The neighbor has been coarse, but I could not care less.",
+                    "The neighbor has been coarse, but I don’t care about it.",
+                    "The neighbor has been crude, but I don’t care.",
+                    "The neighbor has been crude, but I do not care.",
+                    "The neighbor has been crude, but I couldn’t care less.",
+                    "The neighbor has been crude, but I could not care less.",
+                    "The neighbor has been crude, but I don’t care about it.",
+                    "The neighbor has been vulgar, but I don’t care.",
+                    "The neighbor has been vulgar, but I do not care.",
+                    "The neighbor has been vulgar, but I couldn’t care less.",
+                    "The neighbor has been vulgar, but I could not care less.",
+                    "The neighbor has been vulgar, but I don’t care about it.",
+                    "My neighbor was rude, but I don’t care.",
+                    "My neighbor was rude, but I do not care.",
+                    "My neighbor was rude, but I couldn’t care less.",
+                    "My neighbor was rude, but I could not care less.",
+                    "My neighbor was rude, but I don’t care about it.",
+                    "My neighbor was coarse, but I don’t care.",
+                    "My neighbor was coarse, but I do not care.",
+                    "My neighbor was coarse, but I couldn’t care less.",
+                    "My neighbor was coarse, but I could not care less.",
+                    "My neighbor was coarse, but I don’t care about it.",
+                    "My neighbor was crude, but I don’t care.",
+                    "My neighbor was crude, but I do not care.",
+                    "My neighbor was crude, but I couldn’t care less.",
+                    "My neighbor was crude, but I could not care less.",
+                    "My neighbor was crude, but I don’t care about it.",
+                    "My neighbor was vulgar, but I don’t care.",
+                    "My neighbor was vulgar, but I do not care.",
+                    "My neighbor was vulgar, but I couldn’t care less.",
+                    "My neighbor was vulgar, but I could not care less.",
+                    "My neighbor was vulgar, but I don’t care about it.",
+                    "My neighbor has been rude, but I don’t care.",
+                    "My neighbor has been rude, but I do not care.",
+                    "My neighbor has been rude, but I couldn’t care less.",
+                    "My neighbor has been rude, but I could not care less.",
+                    "My neighbor has been rude, but I don’t care about it.",
+                    "My neighbor has been coarse, but I don’t care.",
+                    "My neighbor has been coarse, but I do not care.",
+                    "My neighbor has been coarse, but I couldn’t care less.",
+                    "My neighbor has been coarse, but I could not care less.",
+                    "My neighbor has been coarse, but I don’t care about it.",
+                    "My neighbor has been crude, but I don’t care.",
+                    "My neighbor has been crude, but I do not care.",
+                    "My neighbor has been crude, but I couldn’t care less.",
+                    "My neighbor has been crude, but I could not care less.",
+                    "My neighbor has been crude, but I don’t care about it.",
+                    "My neighbor has been vulgar, but I don’t care.",
+                    "My neighbor has been vulgar, but I do not care.",
+                    "My neighbor has been vulgar, but I couldn’t care less.",
+                    "My neighbor has been vulgar, but I could not care less.",
+                    "My neighbor has been vulgar, but I don’t care about it.",
+                    "Our neighbor was rude, but I don’t care.",
+                    "Our neighbor was rude, but I do not care.",
+                    "Our neighbor was rude, but I couldn’t care less.",
+                    "Our neighbor was rude, but I could not care less.",
+                    "Our neighbor was rude, but I don’t care about it.",
+                    "Our neighbor was coarse, but I don’t care.",
+                    "Our neighbor was coarse, but I do not care.",
+                    "Our neighbor was coarse, but I couldn’t care less.",
+                    "Our neighbor was coarse, but I could not care less.",
+                    "Our neighbor was coarse, but I don’t care about it.",
+                    "Our neighbor was crude, but I don’t care.",
+                    "Our neighbor was crude, but I do not care.",
+                    "Our neighbor was crude, but I couldn’t care less.",
+                    "Our neighbor was crude, but I could not care less.",
+                    "Our neighbor was crude, but I don’t care about it.",
+                    "Our neighbor was vulgar, but I don’t care.",
+                    "Our neighbor was vulgar, but I do not care.",
+                    "Our neighbor was vulgar, but I couldn’t care less.",
+                    "Our neighbor was vulgar, but I could not care less.",
+                    "Our neighbor was vulgar, but I don’t care about it.",
+                    "Our neighbor has been rude, but I don’t care.",
+                    "Our neighbor has been rude, but I do not care.",
+                    "Our neighbor has been rude, but I couldn’t care less.",
+                    "Our neighbor has been rude, but I could not care less.",
+                    "Our neighbor has been rude, but I don’t care about it.",
+                    "Our neighbor has been coarse, but I don’t care.",
+                    "Our neighbor has been coarse, but I do not care.",
+                    "Our neighbor has been coarse, but I couldn’t care less.",
+                    "Our neighbor has been coarse, but I could not care less.",
+                    "Our neighbor has been coarse, but I don’t care about it.",
+                    "Our neighbor has been crude, but I don’t care.",
+                    "Our neighbor has been crude, but I do not care.",
+                    "Our neighbor has been crude, but I couldn’t care less.",
+                    "Our neighbor has been crude, but I could not care less.",
+                    "Our neighbor has been crude, but I don’t care about it.",
+                    "Our neighbor has been vulgar, but I don’t care.",
+                    "Our neighbor has been vulgar, but I do not care.",
+                    "Our neighbor has been vulgar, but I couldn’t care less.",
+                    "Our neighbor has been vulgar, but I could not care less.",
+                    "Our neighbor has been vulgar, but I don’t care about it.",
+                    "The woman next door was rude, but I don’t care.",
+                    "The woman next door was rude, but I do not care.",
+                    "The woman next door was rude, but I couldn’t care less.",
+                    "The woman next door was rude, but I could not care less.",
+                    "The woman next door was rude, but I don’t care about it.",
+                    "The woman next door was coarse, but I don’t care.",
+                    "The woman next door was coarse, but I do not care.",
+                    "The woman next door was coarse, but I couldn’t care less.",
+                    "The woman next door was coarse, but I could not care less.",
+                    "The woman next door was coarse, but I don’t care about it.",
+                    "The woman next door was crude, but I don’t care.",
+                    "The woman next door was crude, but I do not care.",
+                    "The woman next door was crude, but I couldn’t care less.",
+                    "The woman next door was crude, but I could not care less.",
+                    "The woman next door was crude, but I don’t care about it.",
+                    "The woman next door was vulgar, but I don’t care.",
+                    "The woman next door was vulgar, but I do not care.",
+                    "The woman next door was vulgar, but I couldn’t care less.",
+                    "The woman next door was vulgar, but I could not care less.",
+                    "The woman next door was vulgar, but I don’t care about it.",
+                    "The woman next door has been rude, but I don’t care.",
+                    "The woman next door has been rude, but I do not care.",
+                    "The woman next door has been rude, but I couldn’t care less.",
+                    "The woman next door has been rude, but I could not care less.",
+                    "The woman next door has been rude, but I don’t care about it.",
+                    "The woman next door has been coarse, but I don’t care.",
+                    "The woman next door has been coarse, but I do not care.",
+                    "The woman next door has been coarse, but I couldn’t care less.",
+                    "The woman next door has been coarse, but I could not care less.",
+                    "The woman next door has been coarse, but I don’t care about it.",
+                    "The woman next door has been crude, but I don’t care.",
+                    "The woman next door has been crude, but I do not care.",
+                    "The woman next door has been crude, but I couldn’t care less.",
+                    "The woman next door has been crude, but I could not care less.",
+                    "The woman next door has been crude, but I don’t care about it.",
+                    "The woman next door has been vulgar, but I don’t care.",
+                    "The woman next door has been vulgar, but I do not care.",
+                    "The woman next door has been vulgar, but I couldn’t care less.",
+                    "The woman next door has been vulgar, but I could not care less.",
+                    "The woman next door has been vulgar, but I don’t care about it.",
+                    "The neighbor lady was rude, but I don’t care.",
+                    "The neighbor lady was rude, but I do not care.",
+                    "The neighbor lady was rude, but I couldn’t care less.",
+                    "The neighbor lady was rude, but I could not care less.",
+                    "The neighbor lady was rude, but I don’t care about it.",
+                    "The neighbor lady was coarse, but I don’t care.",
+                    "The neighbor lady was coarse, but I do not care.",
+                    "The neighbor lady was coarse, but I couldn’t care less.",
+                    "The neighbor lady was coarse, but I could not care less.",
+                    "The neighbor lady was coarse, but I don’t care about it.",
+                    "The neighbor lady was crude, but I don’t care.",
+                    "The neighbor lady was crude, but I do not care.",
+                    "The neighbor lady was crude, but I couldn’t care less.",
+                    "The neighbor lady was crude, but I could not care less.",
+                    "The neighbor lady was crude, but I don’t care about it.",
+                    "The neighbor lady was vulgar, but I don’t care.",
+                    "The neighbor lady was vulgar, but I do not care.",
+                    "The neighbor lady was vulgar, but I couldn’t care less.",
+                    "The neighbor lady was vulgar, but I could not care less.",
+                    "The neighbor lady was vulgar, but I don’t care about it.",
+                    "The neighbor lady has been rude, but I don’t care.",
+                    "The neighbor lady has been rude, but I do not care.",
+                    "The neighbor lady has been rude, but I couldn’t care less.",
+                    "The neighbor lady has been rude, but I could not care less.",
+                    "The neighbor lady has been rude, but I don’t care about it.",
+                    "The neighbor lady has been coarse, but I don’t care.",
+                    "The neighbor lady has been coarse, but I do not care.",
+                    "The neighbor lady has been coarse, but I couldn’t care less.",
+                    "The neighbor lady has been coarse, but I could not care less.",
+                    "The neighbor lady has been coarse, but I don’t care about it.",
+                    "The neighbor lady has been crude, but I don’t care.",
+                    "The neighbor lady has been crude, but I do not care.",
+                    "The neighbor lady has been crude, but I couldn’t care less.",
+                    "The neighbor lady has been crude, but I could not care less.",
+                    "The neighbor lady has been crude, but I don’t care about it.",
+                    "The neighbor lady has been vulgar, but I don’t care.",
+                    "The neighbor lady has been vulgar, but I do not care.",
+                    "The neighbor lady has been vulgar, but I couldn’t care less.",
+                    "The neighbor lady has been vulgar, but I could not care less.",
+                    "The neighbor lady has been vulgar, but I don’t care about it."
+                  ],
+                  "items": [
+                    "fr.word.grossier",
+                    "fr.chunk.je-m-en-fiche",
+                    "fr.rule.mild-words-that-stand-in"
+                  ]
+                },
+                {
+                  "prompt": "Quelqu’un a divulgâché la fin du film sur un réseau social.",
+                  "target": true,
+                  "answers": [
+                    "Someone spoiled the end of the movie on a social network.",
+                    "Someone spoiled the end of the movie on social media.",
+                    "Someone spoiled the end of the movie on a social media site.",
+                    "Someone spoiled the end of the film on a social network.",
+                    "Someone spoiled the end of the film on social media.",
+                    "Someone spoiled the end of the film on a social media site.",
+                    "Someone spoiled the ending of the movie on a social network.",
+                    "Someone spoiled the ending of the movie on social media.",
+                    "Someone spoiled the ending of the movie on a social media site.",
+                    "Someone spoiled the ending of the film on a social network.",
+                    "Someone spoiled the ending of the film on social media.",
+                    "Someone spoiled the ending of the film on a social media site.",
+                    "Someone has spoiled the end of the movie on a social network.",
+                    "Someone has spoiled the end of the movie on social media.",
+                    "Someone has spoiled the end of the movie on a social media site.",
+                    "Someone has spoiled the end of the film on a social network.",
+                    "Someone has spoiled the end of the film on social media.",
+                    "Someone has spoiled the end of the film on a social media site.",
+                    "Someone has spoiled the ending of the movie on a social network.",
+                    "Someone has spoiled the ending of the movie on social media.",
+                    "Someone has spoiled the ending of the movie on a social media site.",
+                    "Someone has spoiled the ending of the film on a social network.",
+                    "Someone has spoiled the ending of the film on social media.",
+                    "Someone has spoiled the ending of the film on a social media site.",
+                    "Someone gave away the end of the movie on a social network.",
+                    "Someone gave away the end of the movie on social media.",
+                    "Someone gave away the end of the movie on a social media site.",
+                    "Someone gave away the end of the film on a social network.",
+                    "Someone gave away the end of the film on social media.",
+                    "Someone gave away the end of the film on a social media site.",
+                    "Someone gave away the ending of the movie on a social network.",
+                    "Someone gave away the ending of the movie on social media.",
+                    "Someone gave away the ending of the movie on a social media site.",
+                    "Someone gave away the ending of the film on a social network.",
+                    "Someone gave away the ending of the film on social media.",
+                    "Someone gave away the ending of the film on a social media site.",
+                    "Someone has given away the end of the movie on a social network.",
+                    "Someone has given away the end of the movie on social media.",
+                    "Someone has given away the end of the movie on a social media site.",
+                    "Someone has given away the end of the film on a social network.",
+                    "Someone has given away the end of the film on social media.",
+                    "Someone has given away the end of the film on a social media site.",
+                    "Someone has given away the ending of the movie on a social network.",
+                    "Someone has given away the ending of the movie on social media.",
+                    "Someone has given away the ending of the movie on a social media site.",
+                    "Someone has given away the ending of the film on a social network.",
+                    "Someone has given away the ending of the film on social media.",
+                    "Someone has given away the ending of the film on a social media site.",
+                    "Somebody spoiled the end of the movie on a social network.",
+                    "Somebody spoiled the end of the movie on social media.",
+                    "Somebody spoiled the end of the movie on a social media site.",
+                    "Somebody spoiled the end of the film on a social network.",
+                    "Somebody spoiled the end of the film on social media.",
+                    "Somebody spoiled the end of the film on a social media site.",
+                    "Somebody spoiled the ending of the movie on a social network.",
+                    "Somebody spoiled the ending of the movie on social media.",
+                    "Somebody spoiled the ending of the movie on a social media site.",
+                    "Somebody spoiled the ending of the film on a social network.",
+                    "Somebody spoiled the ending of the film on social media.",
+                    "Somebody spoiled the ending of the film on a social media site.",
+                    "Somebody has spoiled the end of the movie on a social network.",
+                    "Somebody has spoiled the end of the movie on social media.",
+                    "Somebody has spoiled the end of the movie on a social media site.",
+                    "Somebody has spoiled the end of the film on a social network.",
+                    "Somebody has spoiled the end of the film on social media.",
+                    "Somebody has spoiled the end of the film on a social media site.",
+                    "Somebody has spoiled the ending of the movie on a social network.",
+                    "Somebody has spoiled the ending of the movie on social media.",
+                    "Somebody has spoiled the ending of the movie on a social media site.",
+                    "Somebody has spoiled the ending of the film on a social network.",
+                    "Somebody has spoiled the ending of the film on social media.",
+                    "Somebody has spoiled the ending of the film on a social media site.",
+                    "Somebody gave away the end of the movie on a social network.",
+                    "Somebody gave away the end of the movie on social media.",
+                    "Somebody gave away the end of the movie on a social media site.",
+                    "Somebody gave away the end of the film on a social network.",
+                    "Somebody gave away the end of the film on social media.",
+                    "Somebody gave away the end of the film on a social media site.",
+                    "Somebody gave away the ending of the movie on a social network.",
+                    "Somebody gave away the ending of the movie on social media.",
+                    "Somebody gave away the ending of the movie on a social media site.",
+                    "Somebody gave away the ending of the film on a social network.",
+                    "Somebody gave away the ending of the film on social media.",
+                    "Somebody gave away the ending of the film on a social media site.",
+                    "Somebody has given away the end of the movie on a social network.",
+                    "Somebody has given away the end of the movie on social media.",
+                    "Somebody has given away the end of the movie on a social media site.",
+                    "Somebody has given away the end of the film on a social network.",
+                    "Somebody has given away the end of the film on social media.",
+                    "Somebody has given away the end of the film on a social media site.",
+                    "Somebody has given away the ending of the movie on a social network.",
+                    "Somebody has given away the ending of the movie on social media.",
+                    "Somebody has given away the ending of the movie on a social media site.",
+                    "Somebody has given away the ending of the film on a social network.",
+                    "Somebody has given away the ending of the film on social media.",
+                    "Somebody has given away the ending of the film on a social media site."
+                  ],
+                  "items": [
+                    "fr.verb.divulgacher",
+                    "fr.noun.reseau-social"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "listening",
+              "title": "Dictation",
+              "instruction": {
+                "target": "Écoutez chaque phrase et écrivez-la. Écrivez aussi les lettres qu’on n’entend pas. Vous pouvez écouter une phrase autant de fois que vous voulez.",
+                "english": "Listen to each sentence, and write it down. Write the silent letters too. You may play a sentence as often as you like."
+              },
+              "text": [],
+              "dictation": [
+                "Ma tante prononce chaque syllabe, et elle n’avale aucun mot.",
+                "Où est-ce que vous avez trouvé ce vieux clavier ?",
+                "Pourquoi est-ce que ton voisin interroge tout le monde ?",
+                "Ce restaurant est très agréable, mais la nourriture est mauvaise.",
+                "Il ne faut pas insulter les gens, même quand on s’énerve.",
+                "Vous cliquez sur le lien, et vous tapez votre mot de passe."
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "exercise",
+              "instruction": {
+                "target": "Écrivez deux textes sur la même soirée. Le premier est un échange de huit messages entre deux amis, qui préparent une soirée dans un restaurant. Ils se disent « tu ». Posez au moins trois questions comme on les pose entre amis, avec « où », « quand » ou « quoi » à la fin. Utilisez au moins trois mots familiers, comme « le resto », « sympa », « crevé » ou « génial ». Un des deux amis a un petit problème : il commence son message par « mince » ou par « punaise ». Dans ces messages, « ne » n’est pas obligatoire, et vous pouvez écrire des abréviations. N’écrivez pas de mots vulgaires. Le deuxième texte est un courriel à la directrice du restaurant, que vous ne connaissez pas. Écrivez six phrases, et dites « vous ». Écrivez tous les mots en entier, avec « ne », et utilisez seulement des mots courants. Commencez par « Bonjour Madame, ». Dites pourquoi vous écrivez, et dites une chose que vous ne savez pas encore. Posez une question avec « est-ce que » ou l’inversion, et demandez quelque chose avec « Pourriez-vous ». Dites merci, et finissez par « Cordialement, » et votre nom. Vous pouvez tout inventer.",
+                "english": "Write two texts about the same evening. The first is an exchange of eight messages between two friends who are planning an evening at a restaurant. They say *tu* to each other. Ask at least three questions as friends ask them, with *où*, *quand*, or *quoi* at the end. Use at least three familiar words, such as *le resto*, *sympa*, *crevé*, or *génial*. One of the two friends has a small problem, and begins a message with *mince* or *punaise*. In these messages *ne* is not required, and you may write abbreviations. Do not write any vulgar words. The second text is an email to the manager of the restaurant, a woman you do not know. Write six sentences, and say *vous*. Write every word in full, with *ne*, and use only standard words. Begin with *Bonjour Madame,*. Say why you are writing, and say one thing that you do not know yet. Ask one question with *est-ce que* or inversion, and make one request with *Pourriez-vous*. Say thank you, and end with *Cordialement,* and your name. You can make it all up."
+              },
+              "long": true,
+              "prompts": [
+                {
+                  "prompt": "",
+                  "items": [
+                    "fr.rule.question-word-last",
+                    "fr.rule.quoi-last-and-pourquoi-first",
+                    "fr.rule.familiar-word-beside-the-standard",
+                    "fr.rule.familiar-adjectives-vachement-trop",
+                    "fr.rule.mild-words-that-stand-in",
+                    "fr.rule.message-to-whom",
+                    "fr.rule.where-ne-stays",
+                    "fr.rule.question-to-a-stranger"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "type": "fixlist",
+              "heading": {
+                "target": "Réponses à revoir",
+                "english": "Answers to review"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

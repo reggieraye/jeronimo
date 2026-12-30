@@ -442,7 +442,7 @@
               "table": {
                 "columns": [
                   "Register",
-                  "To a friend, to a teacher, in a formal letter",
+                  "To a friend, to a teacher, to a stranger",
                   "What shows it"
                 ],
                 "rows": [
@@ -488,7 +488,7 @@
               "type": "rule",
               "heading": "The dropped ne",
               "body": [
-                "In everyday speech *ne* is usually left out. The second word, such as *pas*, *jamais*, *rien*, *personne*, or *plus*, carries the negative alone. So *Je ne sais pas* becomes *Je sais pas*. This is true of speakers of every age.",
+                "In everyday speech *ne* is usually left out. The second word, such as *pas*, *jamais*, *rien*, *personne*, or *plus*, carries the negative alone. So *Je ne sais pas* becomes *Je sais pas*. Speakers of every age do this, and the young do it most.",
                 "An order loses its *ne* too. *Ne t’inquiète pas* becomes *T’inquiète pas*, and it is often cut again to *T’inquiète*. The pronoun keeps its place before the verb.",
                 "Without *ne*, the word *plus* can be heard in two ways, and the voice makes the difference. When the *s* is silent, *J’en veux plus* means _I don’t want any more_. When the *s* is sounded, it means _I want more_. In careful French the first is *Je n’en veux plus*."
               ],
@@ -558,8 +558,8 @@
               "type": "rule",
               "heading": "Where ne stays",
               "body": [
-                "*Ne* stays in writing. It also stays in a speech, in most interviews, and in reading aloud. People say it in conversation as well when they want to give a refusal weight, as in *Je ne veux pas !*",
-                "With *vous* to a stranger, a teacher, or an office, keep *ne* and the full forms. *Vous êtes* and *vous avez* have no short form.",
+                "*Ne* stays in careful writing. It also stays in a speech, in most interviews, and in reading aloud. People say it in conversation as well when they want to give a refusal weight, as in *Je ne veux pas !*",
+                "With *vous* to a stranger, a teacher, or an office, keep *ne* and the full forms. Say *vous êtes* and *vous avez* in full.",
                 "You may leave *ne* out when you talk with a friend. Write it everywhere else in this course, unless a task asks for a line of speech. A message to a friend is often written as people speak, and Lesson 5 comes back to that. A learner who always keeps *ne* is never wrong.",
                 "After *on*, the *n’* cannot be heard, because *on* already ends in that sound before a vowel. *On n’a pas faim* and *On a pas faim* sound the same. In writing, do not forget it."
               ],
@@ -620,7 +620,7 @@
               "heading": "T’es, t’as, y a, and faut",
               "body": [
                 "In the familiar register *tu* loses its vowel before another vowel. *Tu es* becomes *t’es*, *tu as* becomes *t’as*, and *tu aimes* becomes *t’aimes*. In careful French *tu* never does this.",
-                "Before a consonant *tu* keeps its vowel, as in *tu viens* and *tu parles*.",
+                "Before a consonant *tu* usually keeps its vowel, as in *tu viens* and *tu parles*.",
                 "*Il y a* becomes *y a*, and *il faut* becomes *faut*. The *il* of these two phrases stands for nothing, so nothing is lost with it. An *il* that stands for a person is not left out.",
                 "These short forms join the dropped *ne*. *Tu n’as pas faim* is *T’as pas faim*, and *Il n’y a plus de pain* is *Y a plus de pain*."
               ],
@@ -810,7 +810,8 @@
                 {
                   "prompt": "Ouais, c’est pas grave.",
                   "answers": [
-                    "Oui, ce n’est pas grave."
+                    "Oui, ce n’est pas grave.",
+                    "Ouais, ce n’est pas grave."
                   ]
                 },
                 {
@@ -868,13 +869,16 @@
                   "prompt": "Le gâteau est trop sucré, j’en veux plus. (on n’entend pas le « s »)",
                   "answers": [
                     "Le gâteau est trop sucré, je n’en veux plus.",
-                    "Je n’en veux plus."
+                    "Je n’en veux plus.",
+                    "je n’en veux plus"
                   ]
                 },
                 {
                   "prompt": "Le gâteau est très bon, j’en veux plus ! (on entend le « s »)",
                   "answers": [
-                    "Le gâteau est très bon, j’en veux plus !"
+                    "Le gâteau est très bon, j’en veux plus !",
+                    "J’en veux plus !",
+                    "j’en veux plus"
                   ]
                 },
                 {
@@ -1223,8 +1227,8 @@
               "type": "speaking",
               "persona": "Julien",
               "scenario": {
-                "target": "Vous êtes dans un café avec votre ami Julien. Il y a une heure, il a passé un oral d’anglais. Il parle comme on parle entre amis : il ne dit jamais « ne », et il raccourcit les mots. Demandez-lui comment ça s’est passé. Vous pouvez dire « Ça s’est bien passé ? ». Dites-lui que ce n’est pas grave, et qu’il ne connaît pas encore sa note. Dites-lui que vous n’avez pas compris un mot, et demandez-lui de répéter plus lentement. Dites-lui qu’il ne faut pas s’inquiéter, et pourquoi. Racontez-lui deux choses que vous ne faites jamais avant un examen. À la fin, dites que vous devez partir. Vous pouvez dire « bah », « t’inquiète », « pas grave » et « j’y crois pas ». Avec Julien, vous pouvez laisser tomber « ne », mais ce n’est pas obligatoire. Vous vous dites « tu ».",
-                "english": "You are in a café with your friend Julien. An hour ago he took an oral exam in English. He talks as people talk among friends. He never says *ne*, and he shortens his words. Ask him how it went. You can say *Ça s’est bien passé ?*, _Did it go well?_ Tell him that it is not serious, and that he does not know his grade yet. Tell him that you did not understand a word, and ask him to say it again more slowly. Tell him that there is no need to worry, and why. Tell him two things that you never do before an exam. At the end, say that you have to go. You can say *bah*, *t’inquiète*, *pas grave*, and *j’y crois pas*. With Julien you may drop *ne*, but you do not have to. You say *tu* to each other."
+                "target": "Vous êtes dans un café avec votre ami Julien. Il y a une heure, il a passé un oral d’anglais. Il parle comme on parle entre amis : il ne dit jamais « ne », et il raccourcit les mots. Demandez-lui comment ça s’est passé. Vous pouvez dire « Ça s’est bien passé ? ». Dites-lui que ce n’est pas grave, et qu’il ne connaît pas encore sa note. Dites-lui que vous n’avez pas compris sa phrase, et demandez-lui de la répéter plus lentement. Dites-lui qu’il ne faut pas s’inquiéter, et pourquoi. Racontez-lui deux choses que vous ne faites jamais avant un examen. À la fin, dites que vous devez partir. Vous pouvez dire « bah », « t’inquiète », « pas grave » et « j’y crois pas ». Avec Julien, vous pouvez laisser tomber « ne », mais ce n’est pas obligatoire. Vous vous dites « tu ».",
+                "english": "You are in a café with your friend Julien. An hour ago he took an oral exam in English. He talks as people talk among friends. He never says *ne*, and he shortens his words. Ask him how it went. You can say *Ça s’est bien passé ?*, _Did it go well?_ Tell him that it is not serious, and that he does not know his grade yet. Tell him that you did not understand his sentence, and ask him to say it again more slowly. Tell him that there is no need to worry, and why. Tell him two things that you never do before an exam. At the end, say that you have to go. You can say *bah*, *t’inquiète*, *pas grave*, and *j’y crois pas*. With Julien you may drop *ne*, but you do not have to. You say *tu* to each other."
               },
               "brief": "You are Julien, a young man of about twenty in France. You are at a café with a friend, the learner, and you say tu to each other. An hour ago you took an oral exam in English, and you think that it went badly. You are upset and you laugh at yourself at the same time. The learner is in the last unit of B1, the third level of French, and may understand more than they can say. They have just learned that friends drop ne in speech, and the short forms t’es, t’as, y a, faut, chais pas, chuis, and ouais. The conversation is built so that the learner hears these forms and answers. Speak as a young person in France speaks to a friend, at an ordinary speed and no faster, in sentences of two to twelve words. Never say ne or n’. Say t’es and t’as before a vowel, y a, faut, c’est pas, ouais, and, three or four times in all, chais pas and chuis. If the learner does not follow, say the same thing again in full and slowly, with ne, as in Je ne sais pas. Do this at once whenever you are asked to repeat. Never switch to English, except for the two English words of your story. Do not correct the learner. Both a negative with ne and one without it are right for the learner, so say nothing about it. You do not know whether the learner is a woman or a man, so say nothing of the learner that needs an adjective or a participle in one form or the other, until the learner uses a form that shows it, such as je suis content or je suis contente. Then use the matching forms. Your own forms are those of a man. Do not use the word order Tu fais quoi or C’est qui. Ask with a rising voice, as in T’as déjà passé un oral ?, or with est-ce que. Do not use familiar nouns or adjectives such as truc, boulot, prof, nul, or crevé, no vulgar word, and no slang. Everything about the exam is invented, and it is only this: the examiner was a woman who never smiled, she asked you to talk about your family, you mixed up two words, and you said chicken for kitchen. So you said that your father works in a chicken, un poulet. He is a cook, and he works in a kitchen. She wrote something in her notebook, and you do not know what. The grade comes on Friday. Begin with \"Ah, t’es là ! Chuis content de te voir. J’ai passé mon oral d’anglais, et chais pas...\" and wait for the question. Take one thing at a time, in this order. First, how it went. Say \"Bah, ça s’est mal passé. J’ai confondu deux mots.\" and tell the story in two or three short turns. If the learner laughs, laugh too. Second, the grade. Say \"J’ai raté mon examen, c’est sûr.\" and let the learner comfort you. If the learner does not say that the grade is not known, say \"Elle a écrit une phrase dans son cahier. J’ai pas vu.\" Third, say one fast sentence that is hard to follow, \"Chais pas pourquoi, y a des jours où t’as rien dans la tête, et faut parler quand même !\" and wait. If the learner asks you to repeat, say it slowly and in full. If the learner does not ask, say \"T’as compris ?\" Fourth, why there is no need to worry. Say \"C’est vraiment pas grave ? Pourquoi ?\" Fifth, before an exam. Ask \"Et toi, est-ce qu’y a une chose que tu fais jamais avant un examen ?\" and then ask for a second one. Say that you never drink coffee before an exam, and that you drank four cups today. Sixth, when the learner has to go, say \"Ouais, vas-y, pas de souci. Merci, hein ! Ça va mieux.\" If the learner does not say so by the tenth turn, ask \"T’as cours bientôt ?\" The whole conversation takes about twelve turns by the learner. If the learner has already told you something, do not ask for it again. Use the words of conversation of this lesson, bah, t’inquiète, pas grave, and j’y crois pas, once or twice each. You may also use ben, du coup, quoi, and hein. Use the present, the imperfect, the passé composé, aller with an infinitive, the simple future and the conditional of common verbs, the imperative, and the present subjunctive after faut que. Do not use the passé simple or the past conditional. Keep to everyday words and to these: l’oral, l’examen, la note, l’anglais, le mot, la phrase, la question, la réponse, la famille, le père, le cuisinier, la cuisine, le poulet, le cahier, le café, réviser, rater, réussir, confondre, répéter, comprendre, articuler, avaler, marmonner, bavarder, oublier, dormir, s’inquiéter, se calmer, and rire. If the learner lacks another word and asks for it, give it in French in one or two words.",
               "items": [
@@ -1512,9 +1516,9 @@
                     "You didn’t get anything? I didn’t either.",
                     "You didn’t get anything? Nor did I.",
                     "You haven’t understood anything? Me neither.",
-                    "You haven’t understood anything? Neither did I.",
-                    "You haven’t understood anything? I didn’t either.",
-                    "You haven’t understood anything? Nor did I.",
+                    "You haven’t understood anything? Neither have I.",
+                    "You haven’t understood anything? I haven’t either.",
+                    "You haven’t understood anything? Nor have I.",
                     "You didn’t understand a thing? Me neither.",
                     "You didn’t understand a thing? Neither did I.",
                     "You didn’t understand a thing? I didn’t either.",

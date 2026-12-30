@@ -516,15 +516,15 @@
                   {
                     "label": "without the vowels",
                     "cells": [
-                      "*bcp*, *tjrs*, *dsl*, *qqn*, *slt*, *rdv*",
-                      "*beaucoup*, *toujours*, *désolé*, *quelqu’un*, *salut*, *rendez-vous*"
+                      "*bcp*, *tjrs*, *dsl*, *qqn*, *slt*, *rdv*, *cc*",
+                      "*beaucoup*, *toujours*, *désolé*, *quelqu’un*, *salut*, *rendez-vous*, *coucou*"
                     ]
                   },
                   {
                     "label": "first letters",
                     "cells": [
-                      "*stp*, *svp*, *mdr*, *jsp*, *cc*",
-                      "*s’il te plaît*, *s’il vous plaît*, *mort de rire*, *je sais pas*, *coucou*"
+                      "*stp*, *svp*, *mdr*, *jsp*",
+                      "*s’il te plaît*, *s’il vous plaît*, *mort de rire*, *je sais pas*"
                     ]
                   },
                   {
@@ -857,7 +857,11 @@
                     "Tu dors avec tes lunettes ? Mort de rire !",
                     "Tu dors avec tes lunettes ? Morte de rire !",
                     "Mort de rire !",
-                    "Morte de rire !"
+                    "Morte de rire !",
+                    "Je suis mort de rire",
+                    "Je suis morte de rire",
+                    "Je suis mort de rire !",
+                    "Je suis morte de rire !"
                   ]
                 },
                 {
@@ -881,8 +885,8 @@
               "fixed": true,
               "glosses": false,
               "instruction": {
-                "target": "Un ami vous écrit. Récrivez son message en entier, avec tous les mots, les accents et « ne ». Gardez l’ordre des mots. Par exemple, « g pas faim » devient « Je n’ai pas faim ».",
-                "english": "A friend is writing to you. Write out the message in full, with all the words, the accents, and *ne*. Keep the order of the words. For example, *g pas faim* becomes *Je n’ai pas faim*."
+                "target": "Un ami vous écrit. Récrivez son message en entier, avec une majuscule, tous les mots, les accents et « ne ». Gardez l’ordre des mots. Par exemple, « g pas faim » devient « Je n’ai pas faim ».",
+                "english": "A friend is writing to you. Write out the message in full, with a capital letter, all the words, the accents, and *ne*. Keep the order of the words. For example, *g pas faim* becomes *Je n’ai pas faim*."
               },
               "prompts": [
                 {
@@ -919,7 +923,8 @@
                 {
                   "prompt": "a 2m1 !",
                   "answers": [
-                    "À demain !"
+                    "À demain !",
+                    "A demain !"
                   ]
                 },
                 {
@@ -1134,7 +1139,7 @@
               },
               "prompts": [
                 {
-                  "prompt": "In the old dictionary, whom did the word ordinateur describe?",
+                  "prompt": "In the large dictionary, whom did the word ordinateur describe?",
                   "answers": [
                     "God.",
                     "It described God.",
@@ -1356,8 +1361,8 @@
               "type": "exercise",
               "fixed": true,
               "instruction": {
-                "target": "Un ami vous écrit. Récrivez son message en entier, avec tous les mots, les accents et « ne ». Gardez l’ordre des mots. Par exemple, « g pas faim » devient « Je n’ai pas faim ».",
-                "english": "A friend is writing to you. Write out the message in full, with all the words, the accents, and *ne*. Keep the order of the words. For example, *g pas faim* becomes *Je n’ai pas faim*."
+                "target": "Un ami vous écrit. Récrivez son message en entier, avec une majuscule, tous les mots, les accents et « ne ». Gardez l’ordre des mots. Par exemple, « g pas faim » devient « Je n’ai pas faim ».",
+                "english": "A friend is writing to you. Write out the message in full, with a capital letter, all the words, the accents, and *ne*. Keep the order of the words. For example, *g pas faim* becomes *Je n’ai pas faim*."
               },
               "prompts": [
                 {
